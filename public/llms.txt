@@ -1,0 +1,25 @@
+# SettleLoans
+
+> SettleLoans (www.settleloans.in) helps borrowers in India who cannot keep up with personal loan, credit card or other unsecured loan repayments. Its in-house advocates and settlement team review the borrower's full debt position and negotiate settlements with banks and NBFCs. Most guides are written for salaried personal-loan borrowers. SettleLoans is run by the same team as AMA Legal Solutions and CredSettle.
+
+Guides are general information, not legal advice for a specific case. Legal statements cite RBI circulars and the bare acts; outcomes are never guaranteed. Office: Platina Tower, DLF Phase 1, Gurugram, Haryana. Contact: +91 98212 19819, info@settleloans.in.
+
+## About
+- [About SettleLoans](https://www.settleloans.in/about): who runs the site, how cases work, how fees work
+- [Editorial policy](https://www.settleloans.in/editorial-policy): sources, dates, corrections
+
+## Salaried personal-loan guides
+- [Personal loan EMI bounce charges calculator](https://www.settleloans.in/tools/personal-loan-emi-bounce-charges-calculator)
+- [HDFC personal loan EMI bounce charges](https://www.settleloans.in/hdfc-personal-loan-emi-bounce-charges)
+- [Bajaj Finance EMI bounce charges](https://www.settleloans.in/bajaj-finance-emi-bounce-charges)
+- [Salary account auto-debit after personal loan default (HDFC)](https://www.settleloans.in/hdfc-salary-account-auto-debit-personal-loan-default)
+- [Unable to pay personal loan EMI after job loss](https://www.settleloans.in/unable-to-pay-personal-loan-emi-due-to-job-loss)
+- [Loan settlement for salaried people](https://www.settleloans.in/loan-settlement-for-salaried-people)
+
+## Borrower rights
+- [RBI rules for recovery agents](https://www.settleloans.in/rbi-rules-for-recovery-agents)
+- [Recovery agent home visit rules](https://www.settleloans.in/recovery-agent-home-visit-rules)
+- [Charities that help pay off debt in India](https://www.settleloans.in/charities-that-pay-off-debt-in-india)
+
+## Optional
+- [Sitemap](https://www.settleloans.in/sitemap.xml)
