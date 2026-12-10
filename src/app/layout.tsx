@@ -35,10 +35,9 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
+  // No title/description/url here: pages without their own openGraph would otherwise all share the
+  // homepage's og:title and og:url. Crawlers fall back to each page's <title> and canonical.
   openGraph: {
-    title: "Loan Settlement & Debt Relief Services | SettleLoans",
-    description: "Resolve personal loans, credit card dues, and recovery harassment with legal debt settlement and RBI-compliant advisory across India.",
-    url: "https://www.settleloans.in",
     siteName: "SettleLoans",
     images: [
       {
@@ -53,8 +52,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Loan Settlement & Debt Relief Services | SettleLoans",
-    description: "Resolve personal loans, credit card dues, and recovery harassment with legal debt settlement and RBI-compliant advisory across India.",
     images: ["https://www.settleloans.in/twitter-image.jpg"], // Ensure this image exists
   },
   robots: {

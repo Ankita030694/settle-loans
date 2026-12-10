@@ -22,9 +22,11 @@ export const metadata: Metadata = {
     url: "https://www.settleloans.in/",
     siteName: "SettleLoans",
     type: "website",
+    images: [{ url: "https://www.settleloans.in/og-image.jpg", width: 1200, height: 630, alt: "SettleLoans" }],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["https://www.settleloans.in/twitter-image.jpg"],
     title: "Loan Settlement & Debt Relief Services | SettleLoans",
     description:
       "Resolve personal loans, credit card dues, and recovery harassment with legal debt settlement and RBI-compliant advisory across India.",
