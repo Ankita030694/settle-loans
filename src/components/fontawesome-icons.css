@@ -1,0 +1,93 @@
+/*!
+ * Subset of @fortawesome/fontawesome-svg-core 7.x styles.css
+ * Font Awesome Free by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ *
+ * Why this file exists: ~73 server-rendered pages use <FontAwesomeIcon>. Their icon CSS used to be
+ * injected at runtime by the FontAwesome client runtime, which only ran because the global Footer and
+ * WhatsAppWidget were client components using FontAwesome. Those no longer use FontAwesome, so the
+ * rules the pages rely on are shipped statically here instead (also removes the pre-hydration size jump).
+ * Kept unlayered on purpose, like the runtime-injected sheet it replaces.
+ */
+
+.svg-inline--fa {
+  box-sizing: content-box;
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+  width: var(--fa-width, 1.25em);
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285714em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+.fa-2x {
+  font-size: 2em;
+}
+.fa-3x {
+  font-size: 3em;
+}
+.fa-4x {
+  font-size: 4em;
+}
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-2xs {
+  font-size: calc(10 / 16 * 1em);
+  line-height: calc(1 / 10 * 1em);
+  vertical-align: calc((6 / 10 - 0.375) * 1em);
+}
+.fa-xs {
+  font-size: calc(12 / 16 * 1em);
+  line-height: calc(1 / 12 * 1em);
+  vertical-align: calc((6 / 12 - 0.375) * 1em);
+}
+.fa-sm {
+  font-size: calc(14 / 16 * 1em);
+  line-height: calc(1 / 14 * 1em);
+  vertical-align: calc((6 / 14 - 0.375) * 1em);
+}
+.fa-lg {
+  font-size: calc(20 / 16 * 1em);
+  line-height: calc(1 / 20 * 1em);
+  vertical-align: calc((6 / 20 - 0.375) * 1em);
+}
+.fa-xl {
+  font-size: calc(24 / 16 * 1em);
+  line-height: calc(1 / 24 * 1em);
+  vertical-align: calc((6 / 24 - 0.375) * 1em);
+}
+.fa-2xl {
+  font-size: calc(32 / 16 * 1em);
+  line-height: calc(1 / 32 * 1em);
+  vertical-align: calc((6 / 32 - 0.375) * 1em);
+}
+
+.fa-width-auto {
+  --fa-width: auto;
+}
+.fa-fw,
+.fa-width-fixed {
+  --fa-width: 1.25em;
+}

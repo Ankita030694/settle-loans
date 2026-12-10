@@ -151,7 +151,6 @@ export default function Services() {
           width={1200}
           height={768}
           className="w-full h-full object-cover"
-          priority
         />
         {/* Subtle Overlay */}
         <div className="absolute inset-0 bg-white/40 backdrop-blur-[2px]" />

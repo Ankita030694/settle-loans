@@ -2,8 +2,33 @@
 
 import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
-import { doc, setDoc, increment } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+
+const TRACK_URL = '/api/track-view';
+
+/**
+ * Counts the view through /api/track-view only (it writes page_views server-side with firebase-admin).
+ * No Firebase client SDK here: it used to add Firestore/Auth/Analytics to every page and wrote the same
+ * page_views document a second time from the browser.
+ */
+function sendView(path: string) {
+  const body = JSON.stringify({ path, timestamp: Date.now() });
+
+  try {
+    if (typeof navigator !== 'undefined' && typeof navigator.sendBeacon === 'function') {
+      const queued = navigator.sendBeacon(TRACK_URL, new Blob([body], { type: 'application/json' }));
+      if (queued) return;
+    }
+  } catch {
+    // fall through to fetch
+  }
+
+  fetch(TRACK_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body,
+    keepalive: true,
+  }).catch(() => {});
+}
 
 export default function PageViewTracker() {
   const pathname = usePathname();
@@ -14,8 +39,8 @@ export default function PageViewTracker() {
 
     // Ignore admin, api, internal routes
     if (
-      pathname.startsWith('/admin') || 
-      pathname.startsWith('/api') || 
+      pathname.startsWith('/admin') ||
+      pathname.startsWith('/api') ||
       pathname.startsWith('/_next') ||
       pathname.includes('favicon')
     ) {
@@ -26,41 +51,12 @@ export default function PageViewTracker() {
     if (lastTrackedPath.current === pathname) {
       return;
     }
-    lastTrackedPath.current = pathname;
-
-    const trackView = async () => {
-      const sanitizedPath = pathname === '/' ? 'home' : pathname.replace(/^\/+|\/+$/g, '').replace(/\//g, '_');
-      const todayDate = new Date().toISOString().slice(0, 10); // YYYY-MM-DD
-
-      // 1. Send to server tracking endpoint
-      try {
-        fetch('/api/track-view', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ path: pathname, timestamp: Date.now() }),
-        }).catch(() => {});
-      } catch {}
-
-      // 2. Direct Firestore update for real-time sync
-      try {
-        if (db) {
-          const docRef = doc(db, 'page_views', sanitizedPath);
-          await setDoc(docRef, {
-            path: pathname,
-            slug: sanitizedPath,
-            totalViews: increment(1),
-            lastVisited: Date.now(),
-            [`daily_${todayDate}`]: increment(1),
-          }, { merge: true });
-        }
-      } catch (err) {
-        // Silently catch tracking errors so page navigation is never interrupted
-        console.debug('Page view tracking note:', err);
-      }
-    };
 
     // Small delay to ensure client navigation has settled
-    const timeoutId = setTimeout(trackView, 400);
+    const timeoutId = setTimeout(() => {
+      lastTrackedPath.current = pathname;
+      sendView(pathname);
+    }, 400);
     return () => clearTimeout(timeoutId);
   }, [pathname]);
 

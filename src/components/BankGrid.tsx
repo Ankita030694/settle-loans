@@ -108,6 +108,8 @@ export default function BankGrid() {
                   alt={bank.name} 
                   width={200}
                   height={48}
+                  loading="lazy"
+                  decoding="async"
                   className="max-h-12 max-w-[200px] object-contain"
                 />
               </div>

@@ -1,19 +1,13 @@
-'use client';
-
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faEnvelope, faPhone, faMapMarkerAlt, faArrowRight } from '@fortawesome/free-solid-svg-icons';
+import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import HideOnAdmin from './HideOnAdmin';
 
+// Server component: only the /admin check needs the client (HideOnAdmin), so the footer markup,
+// links and icons ship as HTML instead of client JS.
 export default function Footer() {
-  const pathname = usePathname();
-
-  if (pathname?.startsWith('/admin')) {
-    return null;
-  }
-
   return (
+    <HideOnAdmin>
     <footer className="w-full bg-white pt-8 md:pt-[60px] px-4 md:px-[50px] pb-8 md:pb-[60px] mb-0 rounded-t-[20px] md:rounded-t-[40px] overflow-hidden overflow-x-hidden max-w-full">
       <div className="w-full max-w-7xl mx-auto">
         <div className="flex flex-col lg:flex-row justify-between gap-8 md:gap-12 lg:gap-[60px]">
@@ -35,28 +29,28 @@ export default function Footer() {
               <a href="mailto:info@settleloans.in" className="flex items-center justify-between p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
                 <div className="flex items-center gap-3">
                   <div className="text-blue-500 bg-blue-50 p-2 rounded-lg">
-                    <FontAwesomeIcon icon={faEnvelope} className="w-4 h-4" />
+                    <Mail className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <span className="text-sm font-medium text-gray-700">info@settleloans.in</span>
                 </div>
-                <FontAwesomeIcon icon={faArrowRight} className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </a>
 
               {/* Phone Card */}
               <a href="tel:+919821219819" className="flex items-center justify-between p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
                 <div className="flex items-center gap-3">
                   <div className="text-blue-500 bg-blue-50 p-2 rounded-lg">
-                    <FontAwesomeIcon icon={faPhone} className="w-4 h-4" />
+                    <Phone className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <span className="text-sm font-medium text-gray-700">+91 98212 19819</span>
                 </div>
-                <FontAwesomeIcon icon={faArrowRight} className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </a>
 
               {/* Address Card */}
               <a href="https://maps.app.goo.gl/Uqcz1TTYyiqjcQC7A" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow">
                 <div className="text-blue-500 bg-blue-50 p-2 rounded-lg shrink-0 mt-0.5">
-                  <FontAwesomeIcon icon={faMapMarkerAlt} className="w-4 h-4" />
+                  <MapPin className="w-4 h-4" aria-hidden="true" />
                 </div>
                 <p className="text-sm text-gray-700 leading-relaxed">
                   Ground Floor, PLATINA TOWER, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1, Gurugram, Haryana 122002
@@ -111,6 +105,8 @@ export default function Footer() {
               <Link href="/recovery-agent-visiting-workplace-office" className='text-blue-600 hover:text-blue-800 text-base'>Recovery Agent Workplace Visits</Link>
               <Link href="/loan-settlement" className='text-blue-600 hover:text-blue-800 text-base'>Loan Settlement Solutions</Link>
               <Link href="/services/personal-loan-settlement" className='text-blue-600 hover:text-blue-800 text-base'>Personal Loan Settlement</Link>
+              <Link href="/about" className='text-blue-600 hover:text-blue-800 text-base'>About SettleLoans</Link>
+              <Link href="/editorial-policy" className='text-blue-600 hover:text-blue-800 text-base'>Editorial Policy</Link>
             </div>
           </div>
 
@@ -223,5 +219,6 @@ export default function Footer() {
         </p>
       </div>
     </footer>
+    </HideOnAdmin>
   );
 }

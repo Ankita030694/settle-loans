@@ -7,34 +7,88 @@ interface TableOfContentsProps {
   items: { id: string; title: string }[];
 }
 
+// A section becomes "active" once its top edge has scrolled above this line (px from the viewport top).
+const ACTIVE_LINE_PX = 160;
+// Extends the observer root upwards past the top of any realistic page.
+const ROOT_EXTEND_UP_PX = 1000000;
+
 export function TableOfContents({ items = [] }: TableOfContentsProps) {
   const [activeId, setActiveId] = useState<string>(items[0]?.id || "");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  // null until mounted (SSR renders every item); then only ids that exist in the document.
+  const [presentIds, setPresentIds] = useState<Set<string> | null>(null);
+  // Effect key: the list of ids, so a new-but-equal items array does not re-create the observer.
+  const itemsKey = items.map((item) => item.id).join("\n");
 
   useEffect(() => {
     if (items.length === 0) return;
 
-    const handleScroll = () => {
-      const scrollPosition = window.scrollY + 140;
-      let currentId = items[0]?.id || "";
-
-      for (let i = 0; i < items.length; i++) {
-        const el = document.getElementById(items[i].id);
-        if (el) {
-          const top = el.getBoundingClientRect().top + window.scrollY;
-          if (scrollPosition >= top - 20) {
-            currentId = items[i].id;
-          }
-        }
+    // Skip TOC entries whose target section is not on the page (e.g. a removed #reviews block).
+    const targets: { id: string; el: HTMLElement }[] = [];
+    const seen = new Set<string>();
+    for (const item of items) {
+      if (seen.has(item.id)) continue;
+      const el = document.getElementById(item.id);
+      if (el) {
+        seen.add(item.id);
+        targets.push({ id: item.id, el });
       }
-      setActiveId(currentId);
+    }
+    setPresentIds(seen);
+    if (targets.length === 0) return;
+    setActiveId((current) => (seen.has(current) ? current : targets[0].id));
+
+    if (typeof IntersectionObserver === "undefined") return;
+
+    // Replaces the old scroll handler that measured every heading on every scroll event.
+    // The observer root runs from far above the page down to ACTIVE_LINE_PX, so "intersecting" means
+    // "top edge has scrolled above the line". Because the root is one contiguous band, a fast fling
+    // cannot jump a target across it without an intersection change. display:none targets never
+    // intersect, so they are never picked.
+    const idByElement = new Map<Element, string>(targets.map(({ id, el }) => [el, id]));
+    const started = new Map<string, boolean>();
+    let observer: IntersectionObserver | null = null;
+
+    const pickActive = () => {
+      let current = targets[0].id;
+      for (const { id } of targets) {
+        if (started.get(id)) current = id;
+      }
+      setActiveId(current);
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    handleScroll(); // Initialize on mount
+    const observe = () => {
+      observer?.disconnect();
+      const bottomInset = Math.max(0, window.innerHeight - ACTIVE_LINE_PX);
+      observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            const id = idByElement.get(entry.target);
+            if (id) started.set(id, entry.isIntersecting);
+          }
+          pickActive();
+        },
+        { rootMargin: `${ROOT_EXTEND_UP_PX}px 0px -${bottomInset}px 0px`, threshold: 0 }
+      );
+      targets.forEach(({ el }) => observer?.observe(el));
+    };
 
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [items]);
+    observe();
+
+    let resizeTimer: number | undefined;
+    const onResize = () => {
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(observe, 200);
+    };
+    window.addEventListener("resize", onResize, { passive: true });
+
+    return () => {
+      window.clearTimeout(resizeTimer);
+      window.removeEventListener("resize", onResize);
+      observer?.disconnect();
+    };
+    // Keyed on the ids (itemsKey) rather than the items array identity.
+  }, [itemsKey]);
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
     e.preventDefault();
@@ -55,9 +109,11 @@ export function TableOfContents({ items = [] }: TableOfContentsProps) {
     }
   };
 
-  if (items.length === 0) return null;
+  const visibleItems = presentIds ? items.filter((item) => presentIds.has(item.id)) : items;
 
-  const activeItem = items.find(item => item.id === activeId) || items[0];
+  if (visibleItems.length === 0) return null;
+
+  const activeItem = visibleItems.find(item => item.id === activeId) || visibleItems[0];
 
   return (
     <>
@@ -68,7 +124,7 @@ export function TableOfContents({ items = [] }: TableOfContentsProps) {
             <span>Contents Index</span>
           </div>
           <nav className="flex flex-col gap-1 max-h-[calc(100vh-320px)] overflow-y-auto pr-1">
-            {items.map((heading) => {
+            {visibleItems.map((heading) => {
               const isActive = activeId === heading.id;
               return (
                 <a
@@ -95,7 +151,7 @@ export function TableOfContents({ items = [] }: TableOfContentsProps) {
           {isMobileMenuOpen && (
             <div className="max-h-[60vh] overflow-y-auto p-4 bg-gray-50 border-b border-gray-100">
               <div className="flex flex-col gap-2">
-                {items.map((heading) => {
+                {visibleItems.map((heading) => {
                   const isActive = activeId === heading.id;
                   return (
                     <a

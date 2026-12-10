@@ -347,7 +347,7 @@ export default function ContactForm({
                     width={1600}
                     height={836}
                     className="w-full h-full object-cover object-left"
-                    priority
+                    priority={titleAs === 'h1'}
                 />
             </div>
 
