@@ -4670,5 +4670,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'weekly',
             priority: 0.8,
         },
+        // 2026-12-10 SEO audit: live, indexable, self-canonical pages that were missing
+        // from the sitemap. lastModified = last git commit of each page.tsx.
+        { url: `${baseUrl}/cannot-pay-personal-loan-emi`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/multiple-personal-loan-settlement`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/10-lakh-personal-loan-settlement`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/nri-personal-loan-settlement-india`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/no-dues-certificate-after-loan-settlement`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/what-is-haircut-in-loan-settlement`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/arrear-emi-meaning-vs-overdue`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/loan-npa-status`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/check-cibil-defaulter-list`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/cibil-dispute-wrong-overdue-entry`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/remove-settled-status-from-cibil`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/minimum-cibil-score-for-personal-loan`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/how-to-improve-cibil-score`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/loan-write-off-vs-loan-waive-off`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/loan-settlement-vs-debt-consolidation`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/education-loan-settlement-india`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/unsecured-business-loan-settlement`, lastModified: '2026-10-27' },
+        { url: `${baseUrl}/authors/ashish-jhangra`, lastModified: '2026-09-19' },
     ];
 }
