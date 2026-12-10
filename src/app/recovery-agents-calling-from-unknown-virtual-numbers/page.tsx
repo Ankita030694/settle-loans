@@ -749,7 +749,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
               <p className="text-xs sm:text-sm text-slate-600 mb-6">Clear, verified answers to key questions about virtual calls, VoIP dialers, DoT Chakshu complaints. And debt settlement in India.</p>
 
               <div className="space-y-3">
-                {(jsonLdGraph['@graph'][4] as any).mainEntity.map((faq: any, idx: number) => (
+                {((((jsonLdGraph['@graph'] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any).mainEntity.map((faq: any, idx: number) => (
                   <details
                     key={idx}
                     className="group border border-slate-200 rounded-2xl overflow-hidden bg-white shadow-sm transition-all"

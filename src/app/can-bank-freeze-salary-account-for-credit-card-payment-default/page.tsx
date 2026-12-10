@@ -112,7 +112,7 @@ export default function SalaryAccountFreezePage() {
     ]
   };
 
-  const faqs = (jsonLd["@graph"][4] as any).mainEntity || [];
+  const faqs = ((((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any).mainEntity || [];
 
   const tocItems = [
     { id: "the-survival-crisis", title: "The Survival Crisis: Frozen Salary" },

@@ -626,7 +626,7 @@ export default function MobileAppLoanSettlementPage() {
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>
               <div className="space-y-4">
-                {jsonLd["@graph"][4]?.mainEntity?.map((faq: any, i: number) => (
+                {(((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any)?.mainEntity?.map((faq: any, i: number) => (
                   <details key={i} className="group bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-md transition-shadow">
                     <summary className="flex justify-between items-center p-6 cursor-pointer font-black text-[#2E2E2E] list-none bg-gray-50 group-open:bg-white transition-colors">
                       <span className="text-lg">{faq.name}</span>

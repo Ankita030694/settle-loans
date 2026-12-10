@@ -529,7 +529,7 @@ export default function JobLossLoanPage() {
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12">General Queries on Job Loss & EMI</h2>
               <div className="space-y-4 not-prose">
-                {jsonLd["@graph"][4]?.mainEntity?.map((faq: any, i: number) => (
+                {(((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any)?.mainEntity?.map((faq: any, i: number) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-2xl overflow-hidden hover:shadow-md transition-all duration-300">
                     <summary className="flex justify-between items-center p-6 cursor-pointer font-black text-[#2E2E2E] list-none bg-white group-open:bg-[#1F5EFF]/5">
                       <span className="text-lg pr-4">{faq.name}</span>

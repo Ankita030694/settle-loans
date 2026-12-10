@@ -483,7 +483,7 @@ export default function HowToManageLoanNoJobPage() {
             <section id="faqs" className="scroll-mt-32 mb-24">
               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12">Universal Truths: Job Loss & Loan FAQs</h2>
               <div className="space-y-6 not-prose">
-                {jsonLd["@graph"][2]?.mainEntity?.map((faq: any, i: number) => (
+                {(((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any)?.mainEntity?.map((faq: any, i: number) => (
                   <details key={i} className="group bg-white border border-gray-200 rounded-[32px] overflow-hidden transition-all duration-300 open:shadow-xl open:border-[#1F5EFF]/30">
                     <summary className="flex justify-between items-center p-8 cursor-pointer font-black text-[#2E2E2E] list-none bg-white group-open:bg-[#1F5EFF]/5 transition-colors">
                       <span className="text-xl pr-6 leading-tight">{faq.name}</span>

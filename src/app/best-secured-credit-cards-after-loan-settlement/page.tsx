@@ -683,7 +683,7 @@ export default function BestSecuredCreditCardsPage() {
               </p>
 
               <div className="space-y-3">
-                {(jsonLdGraph['@graph'][4] as any).mainEntity.map((faq: any, idx: number) => (
+                {((((jsonLdGraph['@graph'] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any).mainEntity.map((faq: any, idx: number) => (
                   <details
                     key={idx}
                     name="faq-accordion"

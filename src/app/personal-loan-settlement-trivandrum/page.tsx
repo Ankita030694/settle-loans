@@ -811,7 +811,7 @@ export default function Page() {
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">FAQs: Personal Loan Settlement in Trivandrum</h2>
 
                 <div className="space-y-4">
-                  {(jsonLdGraph["@graph"][4] as any).mainEntity.map((faq: any, index: number) => (
+                  {((((jsonLdGraph["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any).mainEntity.map((faq: any, index: number) => (
                     <details
                       key={index}
                       className="group border border-slate-200 rounded-2xl overflow-hidden mb-4 transition-all duration-200 hover:border-slate-300 bg-white shadow-sm"

@@ -861,7 +861,7 @@ export default function RecoveryAgentCallingLateNightPage() {
               </p>
 
               <div className="space-y-3 mt-6">
-                {((jsonLdGraph['@graph'][4] as any)?.mainEntity || []).map((faq: any, index: number) => (
+                {(((((jsonLdGraph['@graph'] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any)?.mainEntity || []).map((faq: any, index: number) => (
                   <details
                     key={index}
                     className="group border border-slate-200 rounded-xl bg-slate-50/50 open:bg-white transition-all duration-200 shadow-sm"
