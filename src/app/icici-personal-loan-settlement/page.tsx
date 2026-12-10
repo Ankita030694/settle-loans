@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ICICI Personal Loan Settlement Guide | SettleLoans',
     description: 'Exhaustive guide to ICICI Bank personal loan settlement. Understand internal OTS policies, NPA provisioning timelines, recovery agent defense.',
-    url: 'https://www.settleloans.in/icici-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/icici-bank',
     siteName: 'SettleLoans',
     images: [
       {

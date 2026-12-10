@@ -83,7 +83,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/au-small-finance-bank-loan-settlement#webpage",
       "url": "https://www.settleloans.in/au-small-finance-bank-loan-settlement",
       "name": "AU Small Finance Bank Loan Settlement: SARB Rules, Legal Defense & Haircut (2026)",
-      "description": "Comprehensive guide to AU Small Finance Bank personal and business loan settlement. Learn how to negotiate directly with AU Bank's SARB, stop NACH bounce charges, halt recovery harassment, defend Section 25 PSSA and arbitration notices, and secure up to 55% OTS haircut under RBI rules.",
+      "description": "Comprehensive guide to AU Small Finance Bank personal and business loan settlement. Learn how to negotiate directly with AU Bank's SARB, stop NACH bounce charges, halt recovery harassment, defend Section 25 PSSA and arbitration notices, and secure a negotiated one-time settlement under RBI rules.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/au-small-finance-bank-loan-settlement#breadcrumb"
       },

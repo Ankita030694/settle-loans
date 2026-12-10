@@ -4,7 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: "Top Debt Settlement Company in India | Reduce Your Debt Today",
+  title: "Debt Settlement Company in India | How SettleLoans Works",
   description: "Looking for the best debt settlement company in India? Settleloans offers expert debt relief for personal loans and credit cards. Protect yourself from harassment.",
   alternates: {
     canonical: "https://www.settleloans.in/debt-settlement-company-in-india",
@@ -19,7 +19,7 @@ export default function DebtSettlementCompanyIndiaPage() {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/debt-settlement-company-in-india#webpage",
         "url": "https://www.settleloans.in/debt-settlement-company-in-india",
-        "name": "Top Debt Settlement Company in India | Reduce Your Debt Today",
+        "name": "Debt Settlement Company in India | How SettleLoans Works",
         "description": "Expert debt settlement company in India helping people settle personal loans and credit cards legally.",
         "breadcrumb": { "@id": "https://www.settleloans.in/debt-settlement-company-in-india#breadcrumb" },
         "inLanguage": "en-IN"
@@ -129,7 +129,7 @@ export default function DebtSettlementCompanyIndiaPage() {
               Debt Relief Solutions
             </span>
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
-              Top Debt Settlement Company <br className="hidden md:block" /> in India
+              Debt Settlement Company <br className="hidden md:block" /> in India
             </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">

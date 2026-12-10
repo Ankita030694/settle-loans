@@ -34,7 +34,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 export const metadata: Metadata = {
   title: 'FlexiLoans Business Loan Settlement | SettleLoans',
   description:
-    'Settle your FlexiLoans business loan default legally. Stop automated collection calls, defend NACH notices, and negotiate up to 60% OTS debt waiver.',
+    'Settle your FlexiLoans business loan default legally. Stop automated collection calls, defend NACH notices, and negotiate a one-time settlement.',
   keywords: [
     'flexiloans loan default settlement',
     'flexiloans business loan settlement',
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'FlexiLoans Business Loan Settlement | SettleLoans',
     description:
-      'Settle your FlexiLoans business loan default legally. Stop automated collection calls, defend NACH notices, and negotiate up to 60% OTS debt waiver.',
+      'Settle your FlexiLoans business loan default legally. Stop automated collection calls, defend NACH notices, and negotiate a one-time settlement.',
     url: 'https://www.settleloans.in/flexiloans-business-loan-settlement-process',
     siteName: 'SettleLoans',
     images: [
@@ -87,7 +87,7 @@ const jsonLdGraph = {
       url: 'https://www.settleloans.in/flexiloans-business-loan-settlement-process',
       name: 'FlexiLoans Business Loan Settlement: Legal OTS Process',
       description:
-        'Settle your FlexiLoans business loan default legally. Stop automated collection calls, defend NACH notices, and negotiate up to 60% OTS debt waiver.',
+        'Settle your FlexiLoans business loan default legally. Stop automated collection calls, defend NACH notices, and negotiate a one-time settlement.',
       breadcrumb: {
         '@id': 'https://www.settleloans.in/flexiloans-business-loan-settlement-process#breadcrumb',
       },
@@ -559,7 +559,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
                       <td>Heavy balance-sheet provisioning absorbed; internal technical write-off evaluation.</td>
                       <td>Unilateral private arbitration notices; Lok Adalat referral notices.</td>
                       <td>
-                        <span className="text-emerald-700 font-bold">Maximum (50%–65% Haircut achievable).</span>
+                        <span className="text-emerald-700 font-bold">Highest (lender decides case by case).</span>
                       </td>
                     </tr>
                   </tbody>

@@ -84,7 +84,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/hdfc-credila-education-loan-settlement#webpage",
       "url": "https://www.settleloans.in/hdfc-credila-education-loan-settlement",
       "name": "HDFC Credila Loan Settlement Process: OTS Rules, Moratorium Interest & Haircut (2026)",
-      "description": "Comprehensive guide to HDFC Credila education loan settlement. Learn how to settle student loans, eliminate compounded moratorium interest, protect co-borrowers, and negotiate up to 60% OTS haircut.",
+      "description": "Comprehensive guide to HDFC Credila education loan settlement. Learn how to settle student loans, eliminate compounded moratorium interest, protect co-borrowers, and negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/hdfc-credila-education-loan-settlement#breadcrumb"
       },

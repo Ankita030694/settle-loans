@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'KrazyBee Services NBFC Loan Settlement: Legal Notice Defense & OTS Guide (2026)',
     description: 'Learn how to settle KrazyBee and KreditBee NBFC loans legally. Stop legal notice harassment and negotiate structured OTS with SettleLoans.',
-    url: 'https://www.settleloans.in/krazybee-services-nbfc-loan-settlement',
+    url: 'https://www.settleloans.in/kreditbee-loan-settlement',
     siteName: 'SettleLoans',
     images: [
       {

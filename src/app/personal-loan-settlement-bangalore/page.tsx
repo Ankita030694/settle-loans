@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: 'Loan Settlement Company in Bangalore | SettleLoans',
     description:
       'Struggling with loan default, recovery harassment, or court summons in Bangalore, Whitefield, or Electronic City? Get premier legal defense, salary account.',
-    url: 'https://www.settleloans.in/personal-loan-settlement-bangalore',
+    url: 'https://www.settleloans.in/loan-settlement/bengaluru',
     siteName: 'SettleLoans',
     images: [
       {

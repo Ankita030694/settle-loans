@@ -34,7 +34,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 export const metadata: Metadata = {
   title: 'Personal Loan Settlement in Jodhpur | SettleLoans',
   description:
-    'Learn how to settle personal loans legally in Jodhpur. Stop recovery agent calls and resolve bank debt with up to 60% OTS waiver via SettleLoans.',
+    'Learn how to settle personal loans legally in Jodhpur. Stop recovery agent calls and resolve bank debt with a negotiated one-time settlement via SettleLoans.',
   keywords: [
     'personal loan settlement lawyer in jodhpur',
     'loan settlement advocate jodhpur',
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Personal Loan Settlement Lawyer in Jodhpur: Legal Defense & OTS Advisory',
     description:
-      'Learn how to settle personal loans legally in Jodhpur. Stop recovery agent calls and resolve bank debt with up to 60% OTS waiver via SettleLoans.',
+      'Learn how to settle personal loans legally in Jodhpur. Stop recovery agent calls and resolve bank debt with a negotiated one-time settlement via SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-jodhpur',
     siteName: 'SettleLoans',
     images: [
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Personal Loan Settlement in Jodhpur | SettleLoans',
     description:
-      'Learn how to settle personal loans legally in Jodhpur. Stop recovery agent calls and resolve bank debt with up to 60% OTS waiver via SettleLoans.',
+      'Learn how to settle personal loans legally in Jodhpur. Stop recovery agent calls and resolve bank debt with a negotiated one-time settlement via SettleLoans.',
     images: ['https://www.settleloans.in/images/infographics/personal-loan-settlement-jodhpur.jpg'],
   },
 };

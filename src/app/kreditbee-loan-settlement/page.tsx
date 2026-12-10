@@ -53,7 +53,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/kreditbee-loan-settlement#webpage",
       "url": "https://www.settleloans.in/kreditbee-loan-settlement",
       "name": "KreditBee Loan Settlement: OTS Rules, Legal Defense & Harassment Shield (2026)",
-      "description": "Complete legal guide to KreditBee and Krazybee Services personal loan settlement. Halt automated recovery calls and WhatsApp harassment, stop NACH bounce charges, defend Section 25 PSSA notices, and negotiate up to 65% OTS haircut under RBI guidelines.",
+      "description": "Complete legal guide to KreditBee and Krazybee Services personal loan settlement. Halt automated recovery calls and WhatsApp harassment, stop NACH bounce charges, defend Section 25 PSSA notices, and negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/kreditbee-loan-settlement#breadcrumb"
       },

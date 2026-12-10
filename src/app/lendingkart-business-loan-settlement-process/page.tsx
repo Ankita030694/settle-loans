@@ -32,7 +32,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Lendingkart Loan Settlement Process | SettleLoans',
-  description: 'Settle your Lendingkart MSME business loan legally. Stop NACH bounce fees, defend arbitration notices, and negotiate up to 55% OTS haircut.',
+  description: 'Settle your Lendingkart MSME business loan legally. Stop NACH bounce fees, defend arbitration notices, and negotiate a one-time settlement.',
   keywords: [
     'lendingkart loan settlement process',
     'lendingkart business loan settlement',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Lendingkart Loan Settlement Process | SettleLoans',
-    description: 'Settle your Lendingkart MSME business loan legally. Stop NACH bounce fees, defend arbitration notices, and negotiate up to 55% OTS haircut.',
+    description: 'Settle your Lendingkart MSME business loan legally. Stop NACH bounce fees, defend arbitration notices, and negotiate a one-time settlement.',
     url: 'https://www.settleloans.in/lendingkart-business-loan-settlement-process',
     siteName: 'SettleLoans',
     images: [
@@ -82,7 +82,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/lendingkart-business-loan-settlement-process#webpage",
       "url": "https://www.settleloans.in/lendingkart-business-loan-settlement-process",
       "name": "Lendingkart Loan Settlement Process: MSME OTS Rules, Legal Defense & Haircut (2026)",
-      "description": "Facing default on a Lendingkart MSME working capital business loan? Learn how to halt NACH bounce penalties, defend Section 25 PSSA and arbitration notices, stop recovery harassment, and negotiate up to 55% OTS haircut under RBI guidelines.",
+      "description": "Facing default on a Lendingkart MSME working capital business loan? Learn how to halt NACH bounce penalties, defend Section 25 PSSA and arbitration notices, stop recovery harassment, and negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/lendingkart-business-loan-settlement-process#breadcrumb"
       },

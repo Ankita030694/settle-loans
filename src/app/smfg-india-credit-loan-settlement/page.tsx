@@ -83,7 +83,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/smfg-india-credit-loan-settlement#webpage",
       "url": "https://www.settleloans.in/smfg-india-credit-loan-settlement",
       "name": "SMFG India Credit Loan Settlement: OTS Rules, Legal Defense & Haircut (2026)",
-      "description": "Comprehensive guide to SMFG India Credit (formerly Fullerton India) loan settlement. Learn how to settle high-ticket personal and business loans, navigate SARB recovery collections, halt aggressive NACH bounce fees, defend Section 25 PSSA and arbitration notices, and negotiate up to 60% OTS haircut under RBI compromise rules.",
+      "description": "Comprehensive guide to SMFG India Credit (formerly Fullerton India) loan settlement. Learn how to settle high-ticket personal and business loans, navigate SARB recovery collections, halt aggressive NACH bounce fees, defend Section 25 PSSA and arbitration notices, and negotiate a one-time settlement under RBI compromise rules.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/smfg-india-credit-loan-settlement#breadcrumb"
       },

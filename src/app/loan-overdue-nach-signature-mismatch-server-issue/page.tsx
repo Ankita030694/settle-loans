@@ -427,7 +427,7 @@ export default function NachBounceGuidePage() {
                       { name: "Stop Harassment Instantly", href: "/how-to-stop-loan-recovery-harassment" },
                       { name: "Cheque Bounce Legal Notice", href: "/section-138-cheque-bounce-loan-default" },
                       { name: "Credit Score Repair Guide", href: "/credit-score-improvement" },
-                      { name: "Debt Settlement Process", href: "/personal-loan-settlement-services" }
+                      { name: "Debt Settlement Process", href: "/services/personal-loan-settlement" }
                     ].map((item, i) => (
                       <li key={i}>
                         <Link href={item.href} className="flex items-center text-gray-600 hover:text-[#1F5EFF] group transition-colors text-sm font-medium">

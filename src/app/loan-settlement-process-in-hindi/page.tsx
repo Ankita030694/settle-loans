@@ -124,7 +124,7 @@ export default function LoanSettlementHindiPage() {
             </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              कर्ज के बोझ को कहें अलविदा। जानिए 2025 के नवीनतम आरबीआई (RBI) नियम, एनपीए (NPA) का सच और कानूनी तरीके से पैसा बचाने के गुप्त तरीके।
+              कर्ज के बोझ को कहें अलविदा। जानिए 2026 के नवीनतम आरबीआई (RBI) नियम, एनपीए (NPA) का सच और कानूनी तरीके से पैसा बचाने के गुप्त तरीके।
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -156,7 +156,7 @@ export default function LoanSettlementHindiPage() {
               items={[
                 { id: "intro", title: "कर्ज मुक्ति की राह" },
                 { id: "loan-status", title: "Settled बनाम Closed" },
-                { id: "rbi-2025", title: "RBI नियम 2025" },
+                { id: "rbi-2025", title: "RBI नियम 2026" },
                 { id: "legal-notice", title: "धारा 138 बनाम धारा 25" },
                 { id: "lok-adalat-2025", title: "लोक अदालत 2025 लिस्ट" },
                 { id: "debt-types", title: "कार्ड बनाम पर्सनल लोन" },
@@ -193,7 +193,7 @@ export default function LoanSettlementHindiPage() {
                 लोन डिफॉल्ट (Loan Default) कोई आपराधिक कृत्य (Criminal Act) नहीं है। यह एक सिविल मामला है। बैंक आपसे बातचीत के जरिए मामला सुलझाने के लिए हमेशा तैयार रहते हैं क्योंकि कोर्ट-कचहरी में उनका भी समय और पैसा बर्बाद होता है। लोन सेटलमेंट उसी "Middle Ground" का नाम है।
               </p>
               <p className="text-lg leading-relaxed text-[var(--color-text-body)] mb-6 font-bold text-blue-800 underline">
-                यह 6000+ शब्दों का विस्तृत मार्गदर्शक आपको 2025 के नवीनतम आरबीआई नियमों, एनपीए की कानूनी बारीकियों और सेटलमेंट के गुप्त तरीकों (Secret Hacks) से रूबरू कराएगा।
+                यह विस्तृत मार्गदर्शक आपको 2026 के नवीनतम आरबीआई नियमों, एनपीए की कानूनी बारीकियों और सेटलमेंट के गुप्त तरीकों (Secret Hacks) से रूबरू कराएगा।
               </p>
             </section>
 

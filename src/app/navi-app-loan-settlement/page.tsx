@@ -53,7 +53,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/navi-app-loan-settlement#webpage",
       "url": "https://www.settleloans.in/navi-app-loan-settlement",
       "name": "Navi App Personal Loan Settlement: OTS Rules, Bounce Fees & Legal Defense (2026)",
-      "description": "Exhaustive legal guide to Navi app personal loan settlement. Learn how Navi Finserv NBFC lending works, stop automated calling & NACH bounce fees, handle Section 25 PSSA notices, and negotiate up to 65% OTS haircut under RBI guidelines.",
+      "description": "Exhaustive legal guide to Navi app personal loan settlement. Learn how Navi Finserv NBFC lending works, stop automated calling & NACH bounce fees, handle Section 25 PSSA notices, and negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/navi-app-loan-settlement#breadcrumb"
       },

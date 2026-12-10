@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Convert CIBIL Status from Settled to Closed | SettleLoans',
     description: 'Real case study: How a borrower converted their CIBIL status from Settled to Closed by paying residual waiver dues, boosting score to 785+ and unlocking.',
-    url: 'https://www.settleloans.in/case-study-cibil-status-settled-to-closed',
+    url: 'https://www.settleloans.in/remove-settled-status-from-cibil',
     siteName: 'SettleLoans',
     images: [
       {

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'HDFC Personal Loan Settlement Guide | SettleLoans',
     description: 'Exhaustive guide to HDFC Bank personal loan settlement. Understand internal OTS policies, NPA provisioning timelines, recovery agent defense.',
-    url: 'https://www.settleloans.in/hdfc-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/hdfc-bank',
     siteName: 'SettleLoans',
     images: [
       {

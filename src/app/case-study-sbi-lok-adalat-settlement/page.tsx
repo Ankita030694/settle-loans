@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'SBI Lok Adalat Settlement Case Study | SettleLoans',
     description: 'Real case study: How a ₹12 Lakh SBI personal loan default was resolved for ₹5. Stop harassment & settle debt legally with SettleLoans.',
-    url: 'https://www.settleloans.in/case-study-sbi-lok-adalat-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/sbi',
     siteName: 'SettleLoans',
     images: [
       {

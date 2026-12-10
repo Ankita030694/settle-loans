@@ -835,7 +835,7 @@ export default function NriPersonalLoanSettlementIndiaClient() {
                       </tr>
                       <tr>
                         <td><strong>Financial Outcome</strong></td>
-                        <td>40% to 70% waiver on total balance</td>
+                        <td>Varies by lender and case; some settle well below the total balance</td>
                         <td>100% compoundable upon settlement</td>
                         <td>Decree for full principal + interest</td>
                         <td>Attachment of mortgaged Indian assets</td>

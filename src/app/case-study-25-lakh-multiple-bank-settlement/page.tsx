@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Settle Multiple Personal Loans: Case Study | SettleLoans',
     description: 'Real case study: How a distressed borrower settled ₹25 Lakhs across 3 personal loans and 4 credit cards for ₹10. 5 Lakhs (58% waiver).',
-    url: 'https://www.settleloans.in/case-study-25-lakh-multiple-bank-settlement',
+    url: 'https://www.settleloans.in/multiple-personal-loan-settlement',
     siteName: 'SettleLoans',
     images: [
       {

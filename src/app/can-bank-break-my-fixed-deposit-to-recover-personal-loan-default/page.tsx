@@ -397,9 +397,9 @@ export default function BankersRightOfSetOffPage() {
                   <div className="text-sm font-black uppercase tracking-widest text-gray-400 border-b pb-4 mb-4">Related Legal Guides</div>
                   <ul className="space-y-4">
                     {[
-                      { text: "RBI Guidelines on Loan Recovery", link: "/rbi-new-recovery-guidelines-july-2026" },
+                      { text: "RBI Guidelines on Loan Recovery", link: "/rbi-rules-for-recovery-agents" },
                       { text: "What to Do If EMI is Missed", link: "/what-happens-if-loan-emi-not-paid" },
-                      { text: "Can Police Arrest for Loan?", link: "/can-i-go-to-jail-for-loan-default-in-india" },
+                      { text: "Can Police Arrest for Loan?", link: "/can-i-go-to-jail-for-loan-default" },
                       { text: "How to Stop Harassment", link: "/how-to-stop-loan-recovery-harassment" }
                     ].map((item, i) => (
                       <li key={i}>

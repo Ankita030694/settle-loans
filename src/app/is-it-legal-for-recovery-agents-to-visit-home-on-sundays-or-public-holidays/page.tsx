@@ -18,7 +18,7 @@ export default function SundayRecoveryRulesPage() {
       {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#webpage",
-        url: "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays",
+        url: "https://www.settleloans.in/recovery-agent-home-visit-rules",
         name: "Is it Legal for Bank Recovery Agents to Visit Your Home on Sundays?",
         description: "A definitive breakdown of the RBI's Fair Practices Code regarding the specific timings and days recovery agents are allowed to visit a defaulter's home.",
         breadcrumb: { "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#breadcrumb" },

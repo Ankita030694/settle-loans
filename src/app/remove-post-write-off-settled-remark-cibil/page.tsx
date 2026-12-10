@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Remove Post-Write-Off Settled CIBIL | SettleLoans',
     description: "Learn how to approach your bank's Principal Nodal Officer to clear post-write-off settled flags and upgrade your compromised loan account to closed status.",
-    url: 'https://www.settleloans.in/remove-post-write-off-settled-remark-cibil',
+    url: 'https://www.settleloans.in/remove-settled-status-from-cibil',
     siteName: 'SettleLoans',
     images: [
       {

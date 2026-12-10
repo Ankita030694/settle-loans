@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'SBI Personal Loan Settlement Guide | SettleLoans',
     description: 'Exhaustive guide to State Bank of India (SBI) personal loan settlement. Understand PSU OTS policies, Rin Samadhan scheme, SARB escalation.',
-    url: 'https://www.settleloans.in/sbi-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/sbi',
     siteName: 'SettleLoans',
     images: [
       {

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'How to Settle 10 Lakh Personal Loan in India | SettleLoans',
     description: 'Complete legal guide to 10 lakh loan settlement process in India. Learn how to handle Section 25 PSSA and Section 138 notices, stop recovery harassment.',
-    url: 'https://www.settleloans.in/10-lakh-personal-loan-settlement',
+    url: 'https://www.settleloans.in/10-lakhs-loan-settlement',
     siteName: 'SettleLoans',
     images: [
       {

@@ -35,7 +35,7 @@ export default function SettleWithoutLawyerPage() {
       {
         "@type": "Article",
         "@id": "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer#article",
-        "headline": "Can I Settle My Loan Without a Lawyer? The 5000+ Word Definite Guide 2025",
+        "headline": "Can I Settle My Loan Without a Lawyer? A Practical Guide (2026)",
         "description": "Discover your legal rights and the exact step by step process to settle bank debt in India without hiring expensive legal representation.",
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },

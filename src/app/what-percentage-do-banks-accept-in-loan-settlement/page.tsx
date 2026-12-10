@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "What Percentage Do Banks Accept in Loan Settlement? | 2026 Guide",
-    description: "Learn what percentage banks accept in loan settlement in India. Our 5500+ word guide covers typical settlement ranges and what drives them, RBI guidelines, and negotiation secrets.",
+    description: "Learn what percentage banks accept in loan settlement in India. This guide covers typical settlement ranges and what drives them, RBI guidelines, and negotiation secrets.",
     alternates: {
         canonical: "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement",
     },
@@ -208,7 +208,7 @@ export default function BankSettlementPercentagePage() {
                                 If you are staring at a bank statement that says you owe ₹10,00,000, but your bank account is empty, you are probably wondering: "What is the absolute minimum amount the bank will take to let me walk away?" This single question is at the heart of the multibillion-rupee debt settlement industry in India.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                The answer is not a fixed percentage. It is a negotiation. Banks call this a "Haircut" a term used to describe the percentage of the debt the bank agrees to chop off and forget. In this massive 5500+ word guide, we will pull back the curtain on how banks calculate these numbers and how you can ensure you get the deepest possible cut without falling into legal traps. At SettleLoans, we have seen thousands of these cases, and the data is clear: those who know the math always pay less.
+                                The answer is not a fixed percentage. It is a negotiation. Banks call this a "Haircut" a term used to describe the percentage of the debt the bank agrees to chop off and forget. In this massive This guide, we will pull back the curtain on how banks calculate these numbers and how you can ensure you get the deepest possible cut without falling into legal traps. At SettleLoans, we have seen thousands of these cases, and the data is clear: those who know the math always pay less.
                             </p>
                             <div className="bg-blue-50 p-8 rounded-2xl border border-blue-100 mb-8">
                                 <h3 className="text-xl font-bold mb-4">The Golden Rule of Settlement</h3>

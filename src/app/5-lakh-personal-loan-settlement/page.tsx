@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'How to Settle 5 Lakh Personal Loan in India | SettleLoans',
     description: 'Step-by-step legal guide to settling a ₹5 Lakh personal loan in India. Stop harassment & settle debt legally with SettleLoans.',
-    url: 'https://www.settleloans.in/5-lakh-personal-loan-settlement',
+    url: 'https://www.settleloans.in/5-lakhs-loan-settlement',
     siteName: 'SettleLoans',
     images: [
       {

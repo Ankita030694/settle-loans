@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'NRI Personal Loan Settlement Case Study | SettleLoans',
     description: 'Case study: How an NRI in Dubai defaulted on a ₹10 Lakh Indian loan and settled for ₹4 Lakhs via legal POA representation and bank OTS.',
-    url: 'https://www.settleloans.in/case-study-nri-loan-settlement-from-dubai',
+    url: 'https://www.settleloans.in/nri-personal-loan-settlement-india',
     siteName: 'SettleLoans',
     images: [
       {

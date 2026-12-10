@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Loan Settlement Lawyer in Delhi NCR | SettleLoans',
     description: 'Expert legal defense and One-Time Settlement (OTS) representation for personal loan defaulters across Delhi, Noida, and Gurugram courts under RBI guidelines.',
-    url: 'https://www.settleloans.in/personal-loan-settlement-delhi-ncr',
+    url: 'https://www.settleloans.in/loan-settlement/delhi',
     siteName: 'SettleLoans',
     images: [
       {

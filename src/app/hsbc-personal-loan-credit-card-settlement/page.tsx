@@ -88,7 +88,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/hsbc-personal-loan-credit-card-settlement#webpage",
       "url": "https://www.settleloans.in/hsbc-personal-loan-credit-card-settlement",
       "name": "HSBC Loan Settlement Process in India: Premier Card & Personal Loan OTS Guide (2026)",
-      "description": "Exhaustive legal guide to HSBC personal loan and Premier credit card settlement in India. Learn corporate workplace privacy defense, cease-and-desist rules under RBI directives, and how to negotiate up to 60% OTS debt haircut.",
+      "description": "Exhaustive legal guide to HSBC personal loan and Premier credit card settlement in India. Learn corporate workplace privacy defense, cease-and-desist rules under RBI directives, and how to negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/hsbc-personal-loan-credit-card-settlement#breadcrumb"
       },

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Kotak Credit Card Settlement Case Study | SettleLoans',
     description: 'Case study: How a ₹4.2 Lakh Kotak Bank credit card debt was settled for ₹1.35 Lakhs with an official No Dues Certificate under RBI OTS.',
-    url: 'https://www.settleloans.in/case-study-kotak-credit-card-settlement',
+    url: 'https://www.settleloans.in/services/credit-card-settlement',
     siteName: 'SettleLoans',
     images: [
       {

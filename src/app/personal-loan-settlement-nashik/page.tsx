@@ -35,7 +35,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 export const metadata: Metadata = {
   title: 'Personal Loan Settlement in Nashik | SettleLoans',
   description:
-    'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with up to 60% OTS waiver via SettleLoans.',
+    'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
   keywords: [
     'loan settlement services in nashik',
     'personal loan settlement in nashik',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Loan Settlement Services in Nashik: Legal Defense',
     description:
-      'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with up to 60% OTS waiver via SettleLoans.',
+      'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-nashik',
     siteName: 'SettleLoans',
     images: [
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Personal Loan Settlement in Nashik | SettleLoans',
     description:
-      'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with up to 60% OTS waiver via SettleLoans.',
+      'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
     images: ['https://www.settleloans.in/images/infographics/personal-loan-settlement-nashik.jpg'],
   },
 };

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Axis Bank Personal Loan Settlement | SettleLoans',
     description: 'Exhaustive guide to Axis Bank personal loan settlement. Understand SARB branch escalation, Burgundy credit card dues, NPA provisioning.',
-    url: 'https://www.settleloans.in/axis-bank-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/axis-bank',
     siteName: 'SettleLoans',
     images: [
       {

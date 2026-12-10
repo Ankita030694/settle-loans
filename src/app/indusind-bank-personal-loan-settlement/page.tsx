@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'IndusInd Bank Personal Loan Settlement | SettleLoans',
     description: 'Comprehensive legal guide to IndusInd Bank personal loan and credit card settlement. Understand recovery calls, Section 25 PSSA notices, NPA provisioning.',
-    url: 'https://www.settleloans.in/indusind-bank-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/indusind-bank',
     siteName: 'SettleLoans',
     images: [
       {

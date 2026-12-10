@@ -408,7 +408,7 @@ export default function KreditBeeLoanSettlementClient() {
                       <td>181+ Days</td>
                       <td>Technical write-off under Ind AS 109; assigned to specialized bad-debt recovery desks.</td>
                       <td>Civil summary recovery suits or permanent Lok Adalat compromise awards.</td>
-                      <td><span className="text-emerald-700 font-black">Maximum (50%–65% Haircut achievable).</span></td>
+                      <td><span className="text-emerald-700 font-black">Highest (lender decides case by case).</span></td>
                     </tr>
                   </tbody>
                 </table>

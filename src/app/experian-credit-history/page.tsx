@@ -391,7 +391,7 @@ export default function ExperianCreditHistoryPage() {
                 </div>
                 <ul className="space-y-4">
                   {[
-                    { title: "Improve CIBIL Fast", link: "/how-to-improve-cibil-score" },
+                    { title: "Improve CIBIL Fast", link: "/credit-score-improvement" },
                     { title: "Check CIBIL Free", link: "/check-free-cibil-score" },
                     { title: "CIBIL Defaulter List", link: "/how-to-check-the-cibil-defaulter-list" },
                     { title: "Loan Pre-Closure", link: "/receive-documents-after-loan-pre-closure" }

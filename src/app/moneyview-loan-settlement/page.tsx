@@ -89,7 +89,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/moneyview-loan-settlement#webpage",
       "url": "https://www.settleloans.in/moneyview-loan-settlement",
       "name": "MoneyView Loan Settlement: OTS Rules, Legal Defense & Haircut (2026)",
-      "description": "Master the MoneyView personal loan settlement process. Learn how Whizdm Finance & partner NBFCs operate, stop NACH bounce charges, halt recovery harassment, defend Section 25 PSSA notices, and negotiate up to 60% OTS haircut under RBI rules.",
+      "description": "Master the MoneyView personal loan settlement process. Learn how Whizdm Finance & partner NBFCs operate, stop NACH bounce charges, halt recovery harassment, defend Section 25 PSSA notices, and negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/moneyview-loan-settlement#breadcrumb"
       },

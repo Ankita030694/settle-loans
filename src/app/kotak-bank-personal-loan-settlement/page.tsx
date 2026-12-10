@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Kotak Mahindra Bank Loan Settlement | SettleLoans',
     description: 'Legal guide to Kotak Mahindra Bank personal loan settlement. Navigate pre-litigation notices, Sec 25 PSSA summons, and Phoenix ARC transfers.',
-    url: 'https://www.settleloans.in/kotak-bank-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/kotak-bank',
     siteName: 'SettleLoans',
     images: [
       {

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'IDFC First Bank Loan Settlement Guide | SettleLoans',
     description: 'Exhaustive legal guide to IDFC First Bank loan settlement. Understand consumer durable and personal loan default, digital portal vs advocate representation.',
-    url: 'https://www.settleloans.in/idfc-first-bank-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/idfc-first-bank',
     siteName: 'SettleLoans',
     images: [
       {

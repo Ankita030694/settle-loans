@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Personal Loan Settlement in Mumbai | SettleLoans',
     description: 'Struggling with personal loan default, recovery agent harassment, or court summons in Mumbai, Thane, or Navi Mumbai? Get premier loan settlement services.',
-    url: 'https://www.settleloans.in/personal-loan-settlement-mumbai',
+    url: 'https://www.settleloans.in/loan-settlement/mumbai',
     siteName: 'SettleLoans',
     images: [
       {

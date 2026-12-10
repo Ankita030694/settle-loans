@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Recovery Agent Calling After 7 PM | SettleLoans',
     description: 'Did a recovery agent call you after 7 PM? Discover RBI regulations, timestamped call logging protocols, advocate legal notices, and statutory defense.',
-    url: 'https://www.settleloans.in/rbi-guidelines-calling-after-7pm-complaint',
+    url: 'https://www.settleloans.in/rbi-guidelines-calling-after-7pm',
     siteName: 'SettleLoans',
     images: [
       {

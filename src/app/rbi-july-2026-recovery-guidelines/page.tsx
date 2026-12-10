@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'RBI Recovery Guidelines: Borrower Rights Guide',
     description: 'RBI recovery rules explained: the 8 AM-7 PM calling window, the final 2026 directions effective 1 January 2027, harassment bans and borrower privacy rights.',
-    url: 'https://www.settleloans.in/rbi-july-2026-recovery-guidelines',
+    url: 'https://www.settleloans.in/rbi-rules-for-recovery-agents',
     type: "article",
     images: ["https://www.settleloans.in/og-image.jpg"],
   },

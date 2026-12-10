@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Can Bank File FIR for Loan Default? Section 420 Myth',
     description: 'Can a bank file an FIR for loan default? Uncover the truth behind Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) threats by collection agencies, Supreme Court precedents.',
-    url: 'https://www.settleloans.in/bank-fir-for-loan-default-reality-check',
+    url: 'https://www.settleloans.in/bank-filed-fir-for-loan-default',
     siteName: 'SettleLoans',
     images: [
       {

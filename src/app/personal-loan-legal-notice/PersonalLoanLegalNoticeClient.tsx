@@ -147,7 +147,7 @@ export default function PersonalLoanLegalNoticeClient() {
       question: "Can I settle my personal loan through a One-Time Settlement (OTS) after receiving a legal notice?",
       answer: (
         <p>
-          <strong>Yes, receiving a legal notice is actually one of the most opportune moments to negotiate a One-Time Settlement (OTS).</strong> Banks issue legal notices precisely because their standard collection mechanisms have failed and they wish to avoid protracted, expensive court litigation. By having an experienced debt settlement advocate reply to the notice, highlighting your documented financial distress (e.g., job loss, medical emergency, business loss), you can negotiate a formal OTS with a <strong>40% to 70% waiver</strong> on accumulated penal interest and charges, with all legal proceedings permanently withdrawn upon payment.
+          <strong>Yes, receiving a legal notice is actually one of the most opportune moments to negotiate a One-Time Settlement (OTS).</strong> Banks issue legal notices precisely because their standard collection mechanisms have failed and they wish to avoid protracted, expensive court litigation. By having an experienced debt settlement advocate reply to the notice, highlighting your documented financial distress (e.g., job loss, medical emergency, business loss), you can ask for a formal OTS in which the lender waives some or all accumulated penal interest and charges and, if agreed in writing, withdraws legal proceedings once you pay.
         </p>
       )
     },
@@ -369,7 +369,7 @@ export default function PersonalLoanLegalNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Settlement Leverage:</strong> Receiving a legal notice is the premier gateway to negotiate a <strong>One-Time Settlement (OTS)</strong> with a 40% to 70% waiver, terminating all court matters upon receipt of an official No Dues Certificate.
+                    <strong>Settlement Leverage:</strong> Receiving a legal notice is the premier gateway to negotiate a <strong>One-Time Settlement (OTS)</strong> where the lender may agree to a reduced amount, terminating all court matters upon receipt of an official No Dues Certificate.
                   </span>
                 </li>
               </ul>

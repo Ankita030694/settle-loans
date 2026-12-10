@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Stop Bajaj Finance Harassment Case Study | SettleLoans',
     description: 'Real case study: How SettleLoans halted illegal Bajaj Finance recovery agent workplace visits for a ₹3 Lakh loan using RBI cease-and-desist notices.',
-    url: 'https://www.settleloans.in/case-study-bajaj-finance-harassment-stopped',
+    url: 'https://www.settleloans.in/loan-settlement/bajaj-finance',
     siteName: 'SettleLoans',
     images: [
       {

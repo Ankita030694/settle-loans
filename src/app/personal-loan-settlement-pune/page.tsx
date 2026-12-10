@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: 'Debt Settlement Services in Pune | SettleLoans',
     description:
       'Struggling with personal loan default, recovery harassment, or court notices in Pune & PCMC? Get expert debt settlement services in Pune.',
-    url: 'https://www.settleloans.in/personal-loan-settlement-pune',
+    url: 'https://www.settleloans.in/loan-settlement/pune',
     siteName: 'SettleLoans',
     images: [
       {
@@ -54,7 +54,7 @@ const jsonLdGraph = {
     {
       '@type': 'WebPage',
       '@id': 'https://www.settleloans.in/personal-loan-settlement-pune#webpage',
-      url: 'https://www.settleloans.in/personal-loan-settlement-pune',
+      url: 'https://www.settleloans.in/loan-settlement/pune',
       name: 'Debt Settlement Services in Pune: Legal Defense & OTS Advisory (2026)',
       description:
         'Struggling with personal loan default, recovery harassment, or court notices in Pune & PCMC? Get expert debt settlement services in Pune, legal shielding for IT/Auto professionals, and 40%–70% OTS waivers.',

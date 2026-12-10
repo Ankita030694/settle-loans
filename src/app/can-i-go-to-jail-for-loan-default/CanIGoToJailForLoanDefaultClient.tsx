@@ -409,7 +409,7 @@ Yours faithfully,
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Zero Immediate Police Arrest:</strong> Defaulting on an unsecured personal loan due to financial inability is a civil breach of contract under the Indian Contract Act, 1872. Police have zero authority to register an FIR or arrest you.
+                    <strong>No arrest for default alone:</strong> Defaulting on an unsecured personal loan because you cannot pay is a civil breach of contract under the Indian Contract Act, 1872. Police act only if a separate offence is alleged, such as cheating or a bounced cheque.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -994,7 +994,7 @@ Yours faithfully,
                   </div>
                   <div className="bg-white/10 rounded-xl p-4 border border-white/10">
                     <span className="text-xs font-black text-blue-300 uppercase tracking-wider block mb-1">
-                      Step 3: OTS Negotiation (40%–70% Waiver)
+                      Step 3: OTS Negotiation
                     </span>
                     <p className="text-xs text-slate-200 leading-relaxed">
                       We negotiate directly with the bank&apos;s credit committee to secure massive waivers on penal interest, late fees, and principal balance.

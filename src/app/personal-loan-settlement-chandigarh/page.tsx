@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Loan Settlement Company in Chandigarh | SettleLoans',
     description: 'Leading loan settlement company in Chandigarh, Mohali & Panchkula. Expert advocate representation for high-ticket personal loans.',
-    url: 'https://www.settleloans.in/personal-loan-settlement-chandigarh',
+    url: 'https://www.settleloans.in/loan-settlement/chandigarh',
     siteName: 'SettleLoans',
     images: [
       {

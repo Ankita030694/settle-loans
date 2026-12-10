@@ -85,7 +85,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/iifl-finance-loan-settlement-process#webpage",
       "url": "https://www.settleloans.in/iifl-finance-loan-settlement-process",
       "name": "IIFL Finance Loan Settlement: OTS Process, Gold Auction Shortfall & Haircut (2026)",
-      "description": "Comprehensive guide to IIFL Finance loan settlement. Learn how to settle personal and business loans, resolve gold loan auction shortfall notices, stop recovery harassment, defend Section 25 PSSA summons, and negotiate up to 60% OTS haircut under RBI rules.",
+      "description": "Comprehensive guide to IIFL Finance loan settlement. Learn how to settle personal and business loans, resolve gold loan auction shortfall notices, stop recovery harassment, defend Section 25 PSSA summons, and negotiate a one-time settlement.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/iifl-finance-loan-settlement-process#breadcrumb"
       },

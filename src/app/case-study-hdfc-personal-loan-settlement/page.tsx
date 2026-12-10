@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'HDFC Personal Loan Settlement Case Study | SettleLoans',
     description: 'Real case study: How an ₹8 Lakh HDFC Bank personal loan was settled for ₹3. Stop harassment & settle debt legally with SettleLoans.',
-    url: 'https://www.settleloans.in/case-study-hdfc-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/hdfc-bank',
     siteName: 'SettleLoans',
     images: [
       {

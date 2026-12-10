@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Bajaj Finance Personal Loan Settlement Guide | SettleLoans',
     description: 'Exhaustive guide to Bajaj Finance personal loan settlement. Understand internal OTS policies, NPA provisioning timelines, NACH bounce defense.',
-    url: 'https://www.settleloans.in/bajaj-finance-personal-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/bajaj-finance',
     siteName: 'SettleLoans',
     images: [
       {

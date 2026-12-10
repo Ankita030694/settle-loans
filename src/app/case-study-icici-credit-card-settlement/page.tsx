@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'ICICI Credit Card Settlement Case Study | SettleLoans',
     description: 'Real case study: How a ₹5 Lakh ICICI Bank credit card debt (₹1.8L principal + ₹3.2L interest/penalties) was settled for ₹1.5 Lakhs (70% total waiver).',
-    url: 'https://www.settleloans.in/case-study-icici-credit-card-settlement',
+    url: 'https://www.settleloans.in/services/credit-card-settlement',
     siteName: 'SettleLoans',
     images: [
       {

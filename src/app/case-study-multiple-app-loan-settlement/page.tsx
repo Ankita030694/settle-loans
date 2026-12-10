@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Instant App Loan Settlement Case Study | SettleLoans',
     description: 'Real case study: How SettleLoans stopped 50+ daily harassment calls across 5 instant loan apps (Navi, KreditBee, MoneyView) totaling ₹2 Lakhs.',
-    url: 'https://www.settleloans.in/case-study-multiple-app-loan-settlement',
+    url: 'https://www.settleloans.in/app-loan-settlement',
     siteName: 'SettleLoans',
     images: [
       {

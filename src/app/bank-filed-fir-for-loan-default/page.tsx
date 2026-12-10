@@ -473,10 +473,6 @@ export default function BankFiledFIRPage() {
                             </p>
                             <div className="bg-blue-50 p-8 rounded-2xl border border-blue-100 mb-8">
                                 <h3 className="text-xl font-bold mb-4">You Are More Than Your Debt</h3>
-                                <p className="mb-4 text-gray-700 italic">
-                                    "I was suicidal when the calls started about a police case. I thought my life was over. But then I realized, this is just a numbers game for the bank. Once I got legal help and realized it was all just a scare tactic, the fear vanished. I am still paying back, but I am living my life again."
-                                    <span className="block mt-2 font-bold">— A SettleLoans Client Story</span>
-                                </p>
                                 <p className="text-gray-700">
                                     Don't let the fear paralyze you. Reach out for support. Whether it's a lawyer, an NGO, or a specialized service like ours, having someone in your corner changes everything.
                                 </p>

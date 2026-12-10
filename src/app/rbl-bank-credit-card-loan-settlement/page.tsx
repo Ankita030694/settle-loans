@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     title: 'RBL Bank Credit Card Settlement Guide | SettleLoans',
     description:
       'Exhaustive guide to RBL Bank credit card settlement. Understand Bajaj SuperCard, Zomato & BookMyShow card debt traps, 48% APR compounding, NPA provisioning.',
-    url: 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/rbl-bank',
     siteName: 'SettleLoans',
     images: [
       {
@@ -83,7 +83,7 @@ const jsonLdGraph = {
     {
       '@type': 'WebPage',
       '@id': 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement#webpage',
-      url: 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement',
+      url: 'https://www.settleloans.in/loan-settlement/rbl-bank',
       name: 'RBL Bank Credit Card Settlement: High-Risk Debt, Co-Branded Cards & OTS Guide (2026)',
       description:
         'Exhaustive guide to RBL Bank credit card settlement. Understand Bajaj SuperCard, Zomato & BookMyShow card debt traps, 48% APR compounding, NPA provisioning, and how to negotiate an OTS under RBI rules.',

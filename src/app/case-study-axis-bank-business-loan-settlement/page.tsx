@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Axis Bank Business Loan Settlement Case Study | SettleLoans',
     description: 'Real case study: How an ₹15 Lakh unsecured Axis Bank business loan was settled for ₹5. Stop harassment & settle debt legally with SettleLoans.',
-    url: 'https://www.settleloans.in/case-study-axis-bank-business-loan-settlement',
+    url: 'https://www.settleloans.in/loan-settlement/axis-bank',
     siteName: 'SettleLoans',
     images: [
       {

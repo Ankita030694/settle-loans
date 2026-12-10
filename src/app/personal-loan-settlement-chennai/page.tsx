@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Personal Loan Settlement in Chennai | SettleLoans',
     description: 'Expert loan settlement services in Chennai and Tamil Nadu. Stop recovery harassment under RBI rules, defend against Egmore & George Town Section 138/25.',
-    url: 'https://www.settleloans.in/personal-loan-settlement-chennai',
+    url: 'https://www.settleloans.in/loan-settlement/chennai',
     siteName: 'SettleLoans',
     images: [
       {

@@ -87,7 +87,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/onecard-slice-uni-credit-card-settlement#webpage",
       "url": "https://www.settleloans.in/onecard-slice-uni-credit-card-settlement",
       "name": "OneCard, Slice & Uni Credit Card Settlement: Partner Bank OTS Rules & Legal Defense (2026)",
-      "description": "Comprehensive guide to OneCard, Slice, and Uni credit card settlement in India. Learn how to settle co-branded fintech cards backed by Federal Bank, SBM Bank, BOB Financial, and NESFB, halt 36%-48% APR compounding, defend recovery harassment under RBI Digital Lending rules, and negotiate up to 60% OTS debt haircuts.",
+      "description": "Comprehensive guide to OneCard, Slice, and Uni credit card settlement in India. Learn how to settle co-branded fintech cards backed by Federal Bank, SBM Bank, BOB Financial, and NESFB, halt 36%-48% APR compounding, defend recovery harassment under RBI Digital Lending rules, and negotiate a one-time settlements.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/onecard-slice-uni-credit-card-settlement#breadcrumb"
       },

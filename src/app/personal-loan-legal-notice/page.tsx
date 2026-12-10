@@ -138,7 +138,7 @@ const jsonLdGraph = {
           "name": "Can I settle my personal loan after receiving a court or advocate legal notice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, absolutely. Receiving a legal notice is often the optimal stage to negotiate a One-Time Settlement (OTS). Banks issue legal notices to create urgency and escalate resolution. By engaging an experienced debt settlement advocate to issue a formal legal reply outlining your genuine financial hardship, you can initiate compromise settlement discussions, negotiate a 40% to 70% waiver on accumulated charges and interest, and withdraw legal proceedings upon payment."
+            "text": "Yes, absolutely. Receiving a legal notice is often the optimal stage to negotiate a One-Time Settlement (OTS). Banks issue legal notices to create urgency and escalate resolution. By engaging an experienced debt settlement advocate to issue a formal legal reply outlining your genuine financial hardship, you can initiate compromise settlement discussions, ask the lender to waive accumulated charges and part of the interest (the lender decides case by case), and withdraw legal proceedings upon payment."
           }
         },
         {

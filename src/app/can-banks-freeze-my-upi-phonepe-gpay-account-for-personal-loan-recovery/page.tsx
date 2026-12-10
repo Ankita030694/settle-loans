@@ -423,7 +423,7 @@ export default function CanBanksFreezeUPIAccountPage() {
                     { name: "Defending Against DRT Notices", href: "/drt-loan-settlement-process" },
                     { name: "How to Stop Recovery Harassment", href: "/how-to-stop-loan-recovery-harassment" },
                     { name: "Understanding RBI Guidelines", href: "/top-10-rbi-rules-for-loan-defaulters-rights" },
-                    { name: "Personal Loan Settlement Process", href: "/personal-loan-settlement-services" },
+                    { name: "Personal Loan Settlement Process", href: "/services/personal-loan-settlement" },
                     { name: "Credit Card Settlement", href: "/services/credit-card-settlement" }
                   ].map((item, i) => (
                     <li key={i}>
