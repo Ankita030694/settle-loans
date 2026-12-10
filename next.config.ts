@@ -103,6 +103,21 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // 2026-12-10 SEO audit: consolidate same-intent pages into the strongest URL.
+      {
+        source: '/personal-loan-settlement-services',
+        destination: '/services/personal-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/personal-loan-settlement-company',
+        destination: '/services/personal-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/how-to-improve-cibil-score',
+        destination: '/credit-score-improvement',
+        permanent: true,
+      },
       // Client case-study pages retired (owner decision 2026-12-10: no testimonials on the site).
       {
         source: '/case-study-hdfc-personal-loan-settlement',
@@ -111,12 +126,12 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/case-study-icici-credit-card-settlement',
-        destination: '/loan-settlement/icici-bank',
+        destination: '/services/credit-card-settlement',
         permanent: true,
       },
       {
         source: '/case-study-kotak-credit-card-settlement',
-        destination: '/loan-settlement/kotak-bank',
+        destination: '/services/credit-card-settlement',
         permanent: true,
       },
       {
@@ -1424,7 +1439,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/best-personal-loan-settlement-company',
-        destination: '/personal-loan-settlement-company',
+        destination: '/services/personal-loan-settlement',
         permanent: true,
       },
       {
