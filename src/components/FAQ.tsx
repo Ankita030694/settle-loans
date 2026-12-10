@@ -80,23 +80,6 @@ const FAQ: React.FC<FAQProps> = ({
               {description}
             </p>
 
-            <div className="flex items-center gap-4 py-2">
-              <div className="flex -space-x-3 overflow-hidden">
-                {[
-                  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
-                  "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
-                  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop"
-                ].map((src, i) => (
-                  <div key={i} className="inline-block h-12 w-12 rounded-full ring-2 ring-white overflow-hidden relative">
-                    <Image src={src} alt="User" width={48} height={48} className="w-full h-full object-cover" />
-                  </div>
-                ))}
-              </div>
-              <div>
-                <p className="text-[#2E2E2E] text-xl font-bold leading-none" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>100+ Successful Settlements</p>
-                <p className="text-[#6D6D6D] text-sm font-medium" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>Last Month</p>
-              </div>
-            </div>
 
             <button className="bg-[#1F5EFF] text-white px-8 py-3 rounded-[10px] text-lg font-medium transition-all duration-300 hover:bg-[#1648CC] hover:shadow-lg active:scale-[0.98]">
               Request help

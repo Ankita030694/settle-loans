@@ -6,7 +6,9 @@ import { GoogleReCaptchaContext, GoogleReCaptchaProvider } from "react-google-re
 const SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
 
 // First real interaction starts the reCAPTCHA download. Passive readers never pay for it.
-const INTERACTION_EVENTS = ["pointerdown", "keydown", "touchstart", "scroll", "focusin"] as const;
+// Only interactions with a form control start the download, so readers who just scroll never pay for it.
+const INTERACTION_EVENTS = ["pointerdown", "keydown", "focusin"] as const;
+const FORM_TARGET = "form, input, select, textarea, label, [role=\"radio\"], [role=\"dialog\"]";
 
 // Stable object: the provider re-runs its effect when JSON.stringify(scriptProps) changes.
 const SCRIPT_PROPS = { async: true, defer: true, appendTo: "head" as const };
@@ -107,7 +109,9 @@ export default function ReCaptchaWrapper({
     }
 
     let done = false;
-    const onFirstInteraction = () => {
+    const onFirstInteraction = (event: Event) => {
+      const target = event.target as Element | null;
+      if (!target || typeof target.closest !== "function" || !target.closest(FORM_TARGET)) return;
       if (done) return;
       done = true;
       removeListeners();

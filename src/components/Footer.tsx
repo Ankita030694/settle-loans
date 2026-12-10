@@ -107,6 +107,7 @@ export default function Footer() {
               <Link href="/services/personal-loan-settlement" className='text-blue-600 hover:text-blue-800 text-base'>Personal Loan Settlement</Link>
               <Link href="/about" className='text-blue-600 hover:text-blue-800 text-base'>About SettleLoans</Link>
               <Link href="/editorial-policy" className='text-blue-600 hover:text-blue-800 text-base'>Editorial Policy</Link>
+              <Link href="/html-sitemap" className='text-blue-600 hover:text-blue-800 text-base'>All Guides (Sitemap)</Link>
             </div>
           </div>
 

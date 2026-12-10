@@ -76,38 +76,21 @@ interface StatsStripProps {
 }
 
 export default function StatsStrip({ className = '' }: StatsStripProps) {
+  // Verifiable facts only (2026-12-10 audit): no unaudited volume or client-count claims.
+  const facts = [
+    { title: 'In-house advocates', text: 'Your case is handled by our own legal team' },
+    { title: 'Free first consultation', text: 'Know your options before you pay anything' },
+    { title: 'Gurugram office', text: 'Platina Tower, DLF Phase 1, Haryana' },
+  ];
   return (
     <section className={`w-full bg-white border-b border-slate-200 py-4 px-3 sm:px-4 md:px-6 lg:px-8 xl:px-10 text-slate-900 ${className}`}>
       <div className="max-w-[1720px] mx-auto grid grid-cols-3 gap-4 md:gap-6 text-center">
-        {/* Metric 2 */}
-        <div className="p-2">
-          <div className="text-xl md:text-3xl font-black text-emerald-600 mb-0.5">
-            <AnimatedCounter end={200} prefix="₹ " suffix="Cr+" />
+        {facts.map((f, i) => (
+          <div key={f.title} className={`p-2${i ? ' border-l border-slate-200' : ''}`}>
+            <div className="text-sm md:text-lg font-black text-[#1F5EFF] mb-0.5">{f.title}</div>
+            <p className="text-xs text-slate-600 font-medium">{f.text}</p>
           </div>
-          <p className="text-xs text-slate-600 font-medium">
-            Debt Settled Across Indian Banks
-          </p>
-        </div>
-
-        {/* Metric 3 */}
-        <div className="p-2 border-l border-slate-200">
-          <div className="text-xl md:text-3xl font-black text-amber-500 mb-0.5">
-            <AnimatedCounter end={10000} suffix="+" />
-          </div>
-          <p className="text-xs text-slate-600 font-medium">
-            Borrowers Protected Legally
-          </p>
-        </div>
-
-        {/* Metric 4 */}
-        <div className="p-2 border-l border-slate-200">
-          <div className="text-xl md:text-3xl font-black text-[#1F5EFF] mb-0.5">
-            <AnimatedCounter end={100} suffix="%" />
-          </div>
-          <p className="text-xs text-slate-600 font-medium">
-            RBI Fair Practices Code Compliant
-          </p>
-        </div>
+        ))}
       </div>
     </section>
   );
