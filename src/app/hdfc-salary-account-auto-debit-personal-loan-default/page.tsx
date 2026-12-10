@@ -778,7 +778,7 @@ export default function HdfcSalaryAccountAutoDebitDefaultPage() {
                 <li><strong>Severe Debt-to-Income (FOIR) Distortion:</strong> Demonstrating via your CIBIL report and salary slips that combined scheduled EMIs across HDFC, other banks, NBFCs, and cards consume 70% to 110%+ of your net monthly take-home pay, making full contractual repayment mathematically impossible without starvation.</li>
                 <li><strong>Documented Income Drop or Variable Pay Wipeout:</strong> Showing previous vs current salary slips or HR letters proving a pay cut, loss of onsite/shift allowance, or switch to a lower-paying survival job after a layoff.</li>
                 <li><strong>Verifiable Medical or Family Dependency Drain:</strong> Hospital bills, chronic care invoices for parents/spouse, or single-earner household budgets that absorb essential cash flow.</li>
-                <li><strong>Clean One-Shot Third-Party Lump-Sum Source:</strong> Explaining clearly that the settlement lump sum (say Rs. 3.1 Lakhs against Rs. 6.4 Lakhs claimed) is being raised as a one-time family assistance loan from parents, gold liquidation, or annual bonus, and will vanish if not closed promptly. For bank-wide OTS nuances, also compare our <Link href="/hdfc-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">HDFC Personal Loan Settlement Guide</Link> and <Link href="/loan-settlement-for-salaried-people" className="text-[#1F5EFF] font-semibold underline">Loan Settlement for Salaried People</Link>.</li>
+                <li><strong>Clean One-Shot Third-Party Lump-Sum Source:</strong> Explaining clearly that the settlement lump sum (say Rs. 3.1 Lakhs against Rs. 6.4 Lakhs claimed) is being raised as a one-time family assistance loan from parents, gold liquidation, or annual bonus, and will vanish if not closed promptly. For bank-wide OTS nuances, also compare our <Link href="/loan-settlement/hdfc-bank" className="text-[#1F5EFF] font-semibold underline">HDFC Personal Loan Settlement Guide</Link> and <Link href="/loan-settlement-for-salaried-people" className="text-[#1F5EFF] font-semibold underline">Loan Settlement for Salaried People</Link>.</li>
               </ul>
             </section>
 
@@ -1049,7 +1049,7 @@ export default function HdfcSalaryAccountAutoDebitDefaultPage() {
                 <Link href="/salary-account-ecs-mandate-cancellation-rules" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ECS &amp; NACH Cancellation Rules
                 </Link>
-                <Link href="/hdfc-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/hdfc-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link href="/loan-settlement-for-salaried-people" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

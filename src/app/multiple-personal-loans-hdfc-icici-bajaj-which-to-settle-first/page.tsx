@@ -511,17 +511,17 @@ export default function MultiplePersonalLoansWhichToSettleFirstPage() {
                 <li>
                   <strong>Tier 1 (First Lump Sum, Months 3 to 4): Bajaj Finance (or Smallest Quick-Kill NBFC Balance)</strong>
                   <br />
-                  Why first? Bajaj Finance compounds overdue stress fastest: up to 36% p.a. penal charges, Rs. 700 to Rs. 1,200 bounce fees, high call/visit intensity, and rapid online arbitration notices. Simultaneously, NBFCs often entertain pragmatic one-shot OTS closures earlier in the 90 to 150 DPD window than commercial banks. Eliminating your <Link href="/bajaj-finance-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">Bajaj Finance personal loan</Link> first immediately cuts 60% of daily collection noise!
+                  Why first? Bajaj Finance compounds overdue stress fastest: up to 36% p.a. penal charges, Rs. 700 to Rs. 1,200 bounce fees, high call/visit intensity, and rapid online arbitration notices. Simultaneously, NBFCs often entertain pragmatic one-shot OTS closures earlier in the 90 to 150 DPD window than commercial banks. Eliminating your <Link href="/loan-settlement/bajaj-finance" className="text-[#1F5EFF] font-semibold underline">Bajaj Finance personal loan</Link> first immediately cuts 60% of daily collection noise!
                 </li>
                 <li>
                   <strong>Tier 2 (Second Lump Sum, Months 6 to 7): HDFC Bank Personal Loan (+ Any Linked HDFC Card)</strong>
                   <br />
-                  Why second? Between HDFC Bank and ICICI Bank, <Link href="/hdfc-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">HDFC Bank</Link> levies substantially steeper penal charges on overdue instalments (up to 24% p.a. vs ICICI&apos;s 5% p.a.) and actively initiates Section 25 PASSA / conciliation camps around 120 to 180 DPD. Remember: if you also hold an HDFC Credit Card or Top-Up under the same Customer ID, settle them together in one HDFC UCIC package.
+                  Why second? Between HDFC Bank and ICICI Bank, <Link href="/loan-settlement/hdfc-bank" className="text-[#1F5EFF] font-semibold underline">HDFC Bank</Link> levies substantially steeper penal charges on overdue instalments (up to 24% p.a. vs ICICI&apos;s 5% p.a.) and actively initiates Section 25 PASSA / conciliation camps around 120 to 180 DPD. Remember: if you also hold an HDFC Credit Card or Top-Up under the same Customer ID, settle them together in one HDFC UCIC package.
                 </li>
                 <li>
                   <strong>Tier 3 (Third Lump Sum, Months 8 to 10): ICICI Bank Personal Loan (+ Any Linked ICICI Card)</strong>
                   <br />
-                  Why third? <Link href="/icici-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">ICICI Bank</Link> carries a comparatively lower 5% p.a. overdue penal tariff, making the 6-to-9-month wait mathematically cheaper while its institutional NPA compromise grid matures toward deeper principal waivers around quarter-end drives.
+                  Why third? <Link href="/loan-settlement/icici-bank" className="text-[#1F5EFF] font-semibold underline">ICICI Bank</Link> carries a comparatively lower 5% p.a. overdue penal tariff, making the 6-to-9-month wait mathematically cheaper while its institutional NPA compromise grid matures toward deeper principal waivers around quarter-end drives.
                 </li>
                 <li>
                   <strong>Bonus Rule (The &quot;Sub-Rs. 80,000 Snowball Exception&quot;):</strong>
@@ -894,13 +894,13 @@ export default function MultiplePersonalLoansWhichToSettleFirstPage() {
                 <Link href="/multiple-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Multiple Personal Loan Settlement Hub
                 </Link>
-                <Link href="/bajaj-finance-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/bajaj-finance" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Bajaj Finance Loan Settlement
                 </Link>
-                <Link href="/hdfc-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/hdfc-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   HDFC Personal Loan Settlement
                 </Link>
-                <Link href="/icici-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/icici-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ICICI Personal Loan Settlement
                 </Link>
                 <Link href="/personal-loan-top-up-default-same-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

@@ -637,7 +637,7 @@ export default function AxisSalaryAccountAutoDebitDefaultPage() {
                 Axis Bank&apos;s retail collections and stressed-assets desks evaluate salaried One-Time Settlement proposals pragmatically once an unsecured personal loan crosses <strong>90+ Days Past Due (NPA)</strong>. If you are still salaried, the negotiation hinges on proving <em>structural cash-flow deficit</em>: showing through salary slips, bank statements, medical/family proofs, and your credit bureau report that servicing 100% contractual EMIs across all lenders is mathematically impossible on your current net salary.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Depending on NPA aging (90 to 180+ days), how many EMIs were serviced prior to default, and whether you can arrange a clean one-shot lump sum (or short 2-to-3-tranche plan) via family support, realistic Axis Bank personal loan settlements frequently land between <strong>40% and 65% of total claimed dues</strong>, beginning with 100% waiver of accumulated 8% penal charges and Rs. 339 to Rs. 500 bounce fees, plus a negotiated haircut on remaining dues. Outcomes are strictly case-by-case and never guaranteed. Also review our <Link href="/axis-bank-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">Axis Bank Personal Loan Settlement Guide</Link> for sanction committee stages.
+                Depending on NPA aging (90 to 180+ days), how many EMIs were serviced prior to default, and whether you can arrange a clean one-shot lump sum (or short 2-to-3-tranche plan) via family support, realistic Axis Bank personal loan settlements frequently land between <strong>40% and 65% of total claimed dues</strong>, beginning with 100% waiver of accumulated 8% penal charges and Rs. 339 to Rs. 500 bounce fees, plus a negotiated haircut on remaining dues. Outcomes are strictly case-by-case and never guaranteed. Also review our <Link href="/loan-settlement/axis-bank" className="text-[#1F5EFF] font-semibold underline">Axis Bank Personal Loan Settlement Guide</Link> for sanction committee stages.
               </p>
             </section>
 
@@ -903,7 +903,7 @@ export default function AxisSalaryAccountAutoDebitDefaultPage() {
                 <Link href="/salary-account-ecs-mandate-cancellation-rules" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ECS &amp; NACH Cancellation Rules
                 </Link>
-                <Link href="/axis-bank-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/axis-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Axis Bank Personal Loan Settlement
                 </Link>
                 <Link href="/loan-settlement-for-salaried-people" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

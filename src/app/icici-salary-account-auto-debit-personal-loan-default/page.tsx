@@ -700,7 +700,7 @@ export default function IciciSalaryAccountAutoDebitDefaultPage() {
               </div>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
-                <strong>Important Caveat:</strong> Settlement percentages are never guaranteed by law or RBI rules. Every ICICI OTS depends on unpaid principal vs interest ratio, loan vintage (how many EMIs you paid before default), NPA aging bucket, and quarter-end provisioning targets. For broader ICICI bank settlement mechanics, also review our <Link href="/icici-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">ICICI Personal Loan Settlement Guide</Link>.
+                <strong>Important Caveat:</strong> Settlement percentages are never guaranteed by law or RBI rules. Every ICICI OTS depends on unpaid principal vs interest ratio, loan vintage (how many EMIs you paid before default), NPA aging bucket, and quarter-end provisioning targets. For broader ICICI bank settlement mechanics, also review our <Link href="/loan-settlement/icici-bank" className="text-[#1F5EFF] font-semibold underline">ICICI Personal Loan Settlement Guide</Link>.
               </p>
             </section>
 
@@ -970,7 +970,7 @@ export default function IciciSalaryAccountAutoDebitDefaultPage() {
                 <Link href="/salary-account-ecs-mandate-cancellation-rules" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ECS &amp; NACH Cancellation Rules
                 </Link>
-                <Link href="/icici-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/icici-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ICICI Personal Loan Settlement
                 </Link>
                 <Link href="/loan-settlement-for-salaried-people" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

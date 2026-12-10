@@ -637,7 +637,7 @@ export default function KotakSalaryAccountAutoDebitDefaultPage() {
                 Once an unsecured Kotak Personal Loan crosses <strong>90 Days Past Due into NPA classification</strong>, Kotak&apos;s collections and stressed-asset recovery hierarchy evaluates One-Time Settlement proposals from salaried borrowers who prove genuine repayment incapacity, such as CIBIL reports showing multi-lender EMI obligations exceeding 70% to 100% of net monthly take-home pay, pay cuts, or severe medical expenses.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                While no waiver percentage is ever guaranteed, verified salaried compromise settlements on Kotak Personal Loans aged 90 to 180+ DPD realistically close in the range of <strong>40% to 65% of total claimed dues</strong> (starting with 100% waiver of accumulated Rs. 750 bounce charges and 8% penal charges, plus a negotiated haircut on remaining principal and interest), particularly when backed by a clean one-shot lump sum or tight 2-to-3-instalment schedule. Also consult our <Link href="/kotak-bank-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">Kotak Bank Personal Loan Settlement Guide</Link>.
+                While no waiver percentage is ever guaranteed, verified salaried compromise settlements on Kotak Personal Loans aged 90 to 180+ DPD realistically close in the range of <strong>40% to 65% of total claimed dues</strong> (starting with 100% waiver of accumulated Rs. 750 bounce charges and 8% penal charges, plus a negotiated haircut on remaining principal and interest), particularly when backed by a clean one-shot lump sum or tight 2-to-3-instalment schedule. Also consult our <Link href="/loan-settlement/kotak-bank" className="text-[#1F5EFF] font-semibold underline">Kotak Bank Personal Loan Settlement Guide</Link>.
               </p>
             </section>
 
@@ -903,7 +903,7 @@ export default function KotakSalaryAccountAutoDebitDefaultPage() {
                 <Link href="/salary-account-ecs-mandate-cancellation-rules" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ECS &amp; NACH Cancellation Rules
                 </Link>
-                <Link href="/kotak-bank-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/kotak-bank" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Kotak Personal Loan Settlement
                 </Link>
                 <Link href="/loan-settlement-for-salaried-people" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

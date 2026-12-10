@@ -632,7 +632,7 @@ export default function SbiSalaryAccountAutoDebitDefaultPage() {
               </p>
               <ul className="list-disc pl-5 space-y-2.5 text-xs sm:text-sm text-slate-700">
                 <li><strong>Private Corporate Borrowers With Job Loss, Pay Cut, or Multi-Debt Insolvency:</strong> When documented through termination letters, reduced salary slips, medical bills, and CIBIL reports showing severe multi-lender over-leverage, SARB/RACC committees evaluate board-approved individual Compromise Settlements based on Net Present Value of recovery vs multi-year civil litigation costs. Realistic outcomes vary widely, from 100% waiver of penal/unapplied interest plus modest principal concessions on newer NPAs, down to <strong>40% to 65% of total claimed dues</strong> on aged Doubtful/Written-Off unsecured accounts (strictly case-specific, never guaranteed).</li>
-                <li><strong>Active Govt / PSU Check-Off Employees:</strong> Where permanent government salary continues uninterrupted through DDO check-off, SBI rarely grants deep principal waivers; resolution typically focuses on lifting excessive CIF holds above the Section 60 CPC limit, re-phasing overdue arrears, or clearing outside high-interest NBFC/private loans first so the low-rate SBI loan becomes serviceable. Read our broader <Link href="/sbi-personal-loan-settlement" className="text-[#1F5EFF] font-semibold underline">SBI Personal Loan Settlement Guide</Link> for committee hierarchies.</li>
+                <li><strong>Active Govt / PSU Check-Off Employees:</strong> Where permanent government salary continues uninterrupted through DDO check-off, SBI rarely grants deep principal waivers; resolution typically focuses on lifting excessive CIF holds above the Section 60 CPC limit, re-phasing overdue arrears, or clearing outside high-interest NBFC/private loans first so the low-rate SBI loan becomes serviceable. Read our broader <Link href="/loan-settlement/sbi" className="text-[#1F5EFF] font-semibold underline">SBI Personal Loan Settlement Guide</Link> for committee hierarchies.</li>
               </ul>
             </section>
 
@@ -898,7 +898,7 @@ export default function SbiSalaryAccountAutoDebitDefaultPage() {
                 <Link href="/salary-account-ecs-mandate-cancellation-rules" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   ECS &amp; NACH Cancellation Rules
                 </Link>
-                <Link href="/sbi-personal-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement/sbi" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   SBI Personal Loan Settlement
                 </Link>
                 <Link href="/loan-settlement-for-salaried-people" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
