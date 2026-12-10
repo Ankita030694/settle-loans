@@ -55,6 +55,19 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Utility routes that must never be indexed (2026-12-10 SEO audit).
+      {
+        source: '/admin',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+      {
+        source: '/admin/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+      {
+        source: '/thank-you',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }],
+      },
     ];
   },
   async rewrites() {
