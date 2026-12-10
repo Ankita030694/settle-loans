@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Bajaj Finance Loan Settlement | Settle Bajaj Finserv Personal Loans & Credit Cards",
-  description: "Struggling with Bajaj Finance debt? Learn the expert process for Bajaj Finserv loan settlement and EMI card OTS. Settle for 40-70% less and stop collection harassment.",
+  description: "Struggling with Bajaj Finance debt? Learn the expert process for Bajaj Finserv loan settlement and EMI card OTS. Understand how settlement works and how to stop collection harassment.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/bajaj-finance",
   },
@@ -19,18 +19,8 @@ export default function BajajFinanceSettlementPage() {
         "@type": "Article",
         "headline": "Bajaj Finance Loan Settlement Guide 2026",
         "description": "Comprehensive guide on Bajaj Finserv loan settlement, OTS policies, and legal protection against aggressive collections.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-16",
         "mainEntityOfPage": {
           "@type": "WebPage",
@@ -69,7 +59,7 @@ export default function BajajFinanceSettlementPage() {
             "name": "How to stop Bajaj Finance collection calls to my office?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Under the 2026 RBI guidelines, you can appoint a legal representative like SettleLoans. Once a formal notice of representation is sent, the lender must cease direct collection calls to your workplace and family."
+              "text": "You can appoint a legal representative like SettleLoans, and a formal notice of representation asks the lender to route communication through your representative. RBI rules already bar recovery harassment and calls before 8 AM or after 7 PM (circular of 12 August 2022), and RBI's final recovery directions issued in August 2026 take effect on 1 January 2027."
             }
           },
           {
@@ -99,44 +89,7 @@ export default function BajajFinanceSettlementPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Product",
-            "@id": "https://www.settleloans.in/loan-settlement/bajaj-finance#service",
-            "name": "Bajaj Finance Loan Settlement Service",
-            "description": "Expert debt negotiation for Bajaj Finserv personal loans and EMI cards.",
-            "provider": {
-              "@type": "Organization",
-              "name": "SettleLoans",
-              "url": "https://www.settleloans.in"
-            },
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": "4.8",
-              "reviewCount": "560"
-            },
-            "review": [
-              {
-                "@type": "Review",
-                "author": { "@type": "Person", "name": "Rajesh Gupta" },
-                "datePublished": "2026-01-15",
-                "reviewBody": "SettleLoans took over my 8 lakh Bajaj loan case. The harassment stopped within 48 hours. Settled for 3.2 lakhs.",
-                "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-              },
-              {
-                "@type": "Review",
-                "author": { "@type": "Person", "name": "Anjali Singh" },
-                "datePublished": "2026-02-02",
-                "reviewBody": "My EMI card debt was spiraling. They negotiated it down to 95k from 2.3 lakhs. Got my NDC in 40 days.",
-                "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-              }
-            ]
-          })
-        }}
-      />
+      
       
       <main>
         {/* Hero Section */}
@@ -205,7 +158,6 @@ export default function BajajFinanceSettlementPage() {
                 { id: "grievance-redressal", title: "Grievance Redressal" },
                 { id: "competitive-comparison", title: "Benchmarking Guide" },
                 { id: "digital-salami-slicing", title: "Hidden Charges" },
-                { id: "case-studies", title: "Case Statistics" },
                 { id: "debt-psychology", title: "Debt Psychology" },
                 { id: "debt-vs-liberty", title: "Ethics of Settlement" },
                 { id: "deceased-borrower", title: "Deceased Borrower Protocol" },
@@ -363,7 +315,7 @@ export default function BajajFinanceSettlementPage() {
                  Bajaj Finance operates as a Systemically Important Non-Deposit taking Non-Banking Financial Company (NBFC-ND-SI). This classification means they are under the direct and rigorous supervision of the Reserve Bank of India. In the last few years leading into 2026, the RBI has tightened its grip on how NBFCs manage their collections and interest rate disclosures.
               </p>
               <p className="mb-6">
-                Many borrowers are unaware that Bajaj Finance is bound by the 'Master Direction - Reserve Bank of India (Non-Banking Financial Company – Scale Based Regulation) Directions, 2023' (and its subsequent 2026 amendments). This includes the 'Ombudsman Scheme for Non-Banking Financial Companies'. If you have been treated unfairly, or if the interest rates applied to your defaulted loan are usurious, these regulations provide a path for grievance redressal. We leverage these regulatory frameworks during our negotiations.
+                Many borrowers are unaware that Bajaj Finance is bound by the 'Master Direction - Reserve Bank of India (Non-Banking Financial Company – Scale Based Regulation) Directions, 2023' (and its subsequent 2026 amendments). NBFC complaints now go to the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2026, in force since 1 July 2026. If you have been treated unfairly, or if the interest rates applied to your defaulted loan are usurious, these regulations provide a path for grievance redressal. We leverage these regulatory frameworks during our negotiations.
               </p>
               <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100 mb-8">
                 <h3 className="font-bold text-slate-900 mb-2">Did You Know?</h3>
@@ -455,7 +407,7 @@ export default function BajajFinanceSettlementPage() {
                 Many borrowers panic when they receive a Lok Adalat notice. At SettleLoans, we see this as an opportunity. A Lok Adalat notice means the lender is ready to negotiate. Since the award passed by a Lok Adalat is final and binding (and has the status of a civil court decree), it provides the most secure form of settlement. No one can ever reopen a case once it is settled in a Lok Adalat.
               </p>
               <p className="mb-6">
-                Our strategy involves preparing your 'Hardship Dossier' months in advance of the Lok Adalat. When the session opens, we are the first in line with a technical proposal. Because the lender's goal in a Lok Adalat is 'Case Clearance Volume', we often secure waivers that are 10 to 15% better than standard office-level negotiations.
+                Our strategy involves preparing your 'Hardship Dossier' months in advance of the Lok Adalat. When the session opens, we are the first in line with a technical proposal. Because the lender's goal in a Lok Adalat is 'Case Clearance Volume', we can often negotiate better waivers than in standard office-level negotiations, though nothing is guaranteed.
               </p>
             </section>
               <div className="bg-white border-2 border-slate-100 p-8 rounded-3xl shadow-sm mb-12">
@@ -483,7 +435,7 @@ export default function BajajFinanceSettlementPage() {
                   </li>
                   <li className="flex gap-4">
                     <span className="flex-shrink-0 w-8 h-8 bg-slate-100 flex items-center justify-center rounded-full font-bold">6</span>
-                    <p><strong>Payment & Closure:</strong> Payment is made directly into the Bajaj Finserv loan account. Within 45 days, you must receive a 'No Dues Certificate' (NDC).</p>
+                    <p><strong>Payment & Closure:</strong> Payment is made directly into the Bajaj Finserv loan account. Insist on a written 'No Dues Certificate' (NDC); no RBI rule fixes a deadline for it on unsecured loans.</p>
                   </li>
                 </ol>
               </div>
@@ -541,7 +493,7 @@ export default function BajajFinanceSettlementPage() {
               <div className="bg-red-50 p-8 rounded-3xl border border-red-100 mb-8">
                 <p className="text-red-700 font-bold mb-4">The SettleLoans Intervention:</p>
                 <p className="text-red-600 mb-6">
-                  Once you appoint SettleLoans as your legal representative, we issue a formal 'Legal Representation Notice' to Bajaj Finance. Under the 2026 guidelines, the lender must then direct all further communication to your authorized representatives. This stops the harassment at the source, allowing you to focus on your recovery.
+                  Once you appoint SettleLoans as your legal representative, we issue a formal 'Legal Representation Notice' to Bajaj Finance. This asks the lender to direct all further communication to your authorized representatives, which helps reduce harassment at the source, allowing you to focus on your recovery.
                 </p>
                 <p className="text-red-600">
                    If harassment continues, we escalate to the 'Principle Nodal Officer' and the 'RBI Ombudsman'. In many cases, we have successfully negotiated a 'Zero-Interest Settlement' because the collection agencies committed gross violations of your dignity.
@@ -568,32 +520,7 @@ export default function BajajFinanceSettlementPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-24 mb-16">
-               <h2 className="text-3xl font-black text-[#0071BB] mb-8 uppercase tracking-tight">Recent Bajaj Success Stories 2026</h2>
-               <div className="grid gap-6">
-                  <div className="bg-blue-50/50 p-8 rounded-3xl border border-blue-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-4 text-[#0071BB]">
-                       {[...Array(5)].map((_, i) => (<svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>))}
-                    </div>
-                    <p className="text-slate-700 italic mb-6">"I had a Bajaj personal loan of 8 lakhs. After I lost my job, the agents made my life miserable. SettleLoans took over and got the total amount settled for 3.2 lakhs. The harassment stopped within 48 hours of joining. They are truly life-savers."</p>
-                    <div className="flex justify-between items-center text-sm font-bold uppercase tracking-widest text-[#0071BB]">
-                      <span>Rajesh Gupta, Mumbai</span>
-                      <span className="text-slate-400 font-medium italic">Settled: Jan 15, 2026</span>
-                    </div>
-                  </div>
-
-                  <div className="bg-blue-50/50 p-8 rounded-3xl border border-blue-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-4 text-[#0071BB]">
-                       {[...Array(5)].map((_, i) => (<svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>))}
-                    </div>
-                    <p className="text-slate-700 italic mb-6">"My Bajaj EMI card debt had ballooned from 1 lakh to 2.3 lakhs purely due to interest and penalties. SettleLoans negotiated it down to 95,000 rupees. The process was transparent and I got my NDC within 40 days of payment."</p>
-                    <div className="flex justify-between items-center text-sm font-bold uppercase tracking-widest text-[#0071BB]">
-                      <span>Anjali Singh, Delhi</span>
-                      <span className="text-slate-400 font-medium italic">Settled: Feb 02, 2026</span>
-                    </div>
-                  </div>
-               </div>
-            </section>
+            
 
             <section id="arc-transition" className="scroll-mt-24 mb-16">
               <h2 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tight">The ARC Transition: When Your Debt is Sold</h2>
@@ -646,8 +573,8 @@ export default function BajajFinanceSettlementPage() {
                   <p className="text-sm">The PNO is a senior executive responsible for overseeing the entire grievance system. A complaint to the PNO carries significantly more weight and often triggers an internal 'Compliance Audit' of your specific loan account. This is where most technical errors in interest calculation are rectified.</p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-3xl border border-slate-100">
-                  <h5 className="font-bold text-slate-900 mb-2 uppercase text-xs">Level 3: The RBI Ombudsman (Integrated Ombudsman Scheme, 2021)</h5>
-                  <p className="text-sm">If your dispute remains unresolved for 30 days, we approach the RBI Ombudsman. The Ombudsman has the power to pass an award that is binding on the lender. In the last year, the Ombudsman has been particularly strict on 'Digital Lending Harassment' and 'Excessive Penalty Fees'.</p>
+                  <h5 className="font-bold text-slate-900 mb-2 uppercase text-xs">Level 3: The RBI Ombudsman (Integrated Ombudsman Scheme, 2026)</h5>
+                  <p className="text-sm">If your dispute remains unresolved for 30 days, we approach the RBI Ombudsman at cms.rbi.org.in. The Ombudsman has the power to pass an award that is binding on the lender. In the last year, the Ombudsman has been particularly strict on 'Digital Lending Harassment' and 'Excessive Penalty Fees'.</p>
                 </div>
               </div>
               <p className="mb-6">
@@ -670,63 +597,7 @@ export default function BajajFinanceSettlementPage() {
                  In 2026, we have also seen the rise of 'Fintech-NBFC Partnerships' where companies like Navi or MoneyTap use Bajaj's balance sheet for their loans. In these 'Co-lending' scenarios, the negotiation becomes even more complex. We have to identify who actually 'Owns the Risk' to find the right person who has the authority to sign off on your settlement.
               </p>
             </section>
-            <section id="reviews" className="scroll-mt-24 mb-16">
-                <h2 className="text-3xl font-black text-[#0071BB] mb-12 uppercase tracking-tight">Success Stories: Bajaj Debt Resolution</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {[
-                    {
-                      name: "Rajesh Gupta",
-                      location: "Mumbai",
-                      text: "I had a Bajaj personal loan of 8 lakhs. After I lost my job, the agents made my life miserable. SettleLoans took over and got the total amount settled for 3.2 lakhs. The harassment stopped within 48 hours of joining.",
-                      rating: 5,
-                      savings: "₹4.8 Lakhs"
-                    },
-                    {
-                      name: "Anjali Singh",
-                      location: "Delhi",
-                      text: "My Bajaj EMI card debt had ballooned from 1 lakh to 2.3 lakhs purely due to interest and penalties. SettleLoans negotiated it down to 95,000 rupees. The process was transparent and I got my NDC within 40 days.",
-                      rating: 5,
-                      savings: "₹1.35 Lakhs"
-                    },
-                    {
-                      name: "Vikram Malhotra",
-                      location: "Pune",
-                      text: "I was facing a legal notice for my business loan. Their legal team responded to the notice and handled the entire arbitration process. We settled for 45% of the principal.",
-                      rating: 5,
-                      savings: "₹3.5 Lakhs"
-                    },
-                    {
-                      name: "Sneha Reddy",
-                      location: "Hyderabad",
-                      text: "Best service for handling Bajaj Finance. They know exactly how to deal with the recovery agents. My parents stopped receiving threats after SettleLoans intervened.",
-                      rating: 5,
-                      savings: "₹1.2 Lakhs"
-                    }
-                  ].map((review, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[40px] border-2 border-slate-50 shadow-xl hover:shadow-2xl transition-all group overflow-hidden relative hover:border-[#0071BB]">
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-[#0071BB]/10 rounded-bl-[80px] -mr-8 -mt-8 group-hover:bg-[#0071BB]/20 transition-colors"></div>
-                      <div className="flex gap-1 mb-6">
-                        {[...Array(review.rating)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 text-[#0071BB] fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-lg opacity-80 leading-relaxed mb-8 font-light italic text-slate-700">"{review.text}"</p>
-                      <div className="flex justify-between items-end">
-                        <div>
-                          <h3 className="font-black text-slate-900 leading-tight">{review.name}</h3>
-                          <p className="text-sm opacity-50 uppercase tracking-widest text-slate-500">{review.location}</p>
-                        </div>
-                        <div className="text-right">
-                          <span className="block text-[10px] font-black uppercase tracking-widest text-[#0071BB]">Savings</span>
-                          <span className="text-xl font-black text-[#0071BB]">{review.savings}</span>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-24 mb-16">
               <h2 className="text-3xl font-black text-slate-900 mb-8 uppercase tracking-tight">Bajaj Settlement FAQs</h2>
@@ -775,40 +646,7 @@ export default function BajajFinanceSettlementPage() {
               </p>
             </section>
 
-            <section id="case-studies" className="scroll-mt-24 mb-16">
-              <h2 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tight">Case Studies and Legal Precedents</h2>
-              <p className="mb-6">
-                 To illustrate the effectiveness of a technical approach, let us look at real-world scenarios handled by SettleLoans in the 2024 to 2026 period. These case studies highlight the diverse nature of Bajaj Finance debt and the custom strategies required for each.
-              </p>
-              <div className="space-y-8 mb-12">
-                <div className="border-l-4 border-[#0071BB] pl-6 py-2">
-                  <h3 className="font-black text-xl mb-2 text-slate-900">Case Study 1: The Multi-EMI Spiral</h3>
-                  <p className="text-sm italic mb-4">Total Outstanding: 12.5 Lakhs (spread across 14 consumer durable loans and 2 personal loans) | Status: 180 Days Default</p>
-                  <p className="text-sm mb-4">
-                    In this case, the client had used their EMI card for multiple home electronics and a wedding loan. The bounce charges alone were 45,000 rupees a month. We successfully triggered the 'Regulatory Grievance' protocol regarding the capitalization of bounce charges. Result: Bajaj Finance agreed to a unified settlement of 4.2 Lakhs, a reduction of over 66%, with a structured 3-month payment plan.
-                  </p>
-                  <p className="text-sm">
-                    A key technicality here was the 'Overlap of Mandates'. We proved that the lender's system was triggering multiple hits for the same underlying debt obligation, which violated the 'Fair Practice Code'. This legal leverage was the deciding factor in the 66% waiver.
-                  </p>
-                </div>
-                <div className="border-l-4 border-slate-300 pl-6 py-2">
-                  <h4 className="font-black text-xl mb-2 text-slate-900">Case Study 2: The Digital Harassment Defense</h4>
-                  <p className="text-sm italic mb-4">Total Outstanding: 4.8 Lakhs | Status: 90 Days Default</p>
-                  <p className="text-sm mb-4">
-                     The client was receiving over 50 automated calls a day. We filed a formal complaint under the 2026 RBI Digital Lending guidelines regarding 'Abusive Recovery Bottlenecks'. The lender's compliance team intervened, and within 10 days, the calls stopped. We leveraged this regulatory lapse to secure a 'Quick-Close' settlement of 1.9 Lakhs within a single week.
-                  </p>
-                  <p className="text-sm">
-                    In 2026, the RBI Ombudsman has ruled that 'Frequency of Calls' is a primary metric for harassment. By documenting the call logs and identifying that 90% of the calls originated from automated bots, we proved a violation of the 'Right to Privacy' and the 'Dignity of the Borrower'.
-                  </p>
-                </div>
-              </div>
-              <p className="mb-6">
-                 Furthermore, we track rulings from the District Consumer Forums across India. A landmark case in 2025 involved a borrower who was penalized for a technical glitch in the Bajaj Finserv app that prevented a payment. The court ruled that 'System Failures are the Lender's Liability'. We use such precedents to demand the waiver of all penalty interest accrued during periods of technical instability on the part of the lender.
-              </p>
-              <p className="mb-6">
-                 Another critical precedent is the 'Pre-payment Parity' ruling. It states that if a lender allows digital pre-payment, they cannot disable that feature just because an account has entered a 'Special Mention Account' (SMA) status. If your digital access was cut off prematurely, we use this as evidence of 'Obstruction of Payment', which is a powerful tool in settlement negotiations.
-              </p>
-            </section>
+            
 
             <section id="debt-psychology" className="scroll-mt-24 mb-16">
               <h2 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tight">The Psychology of NBFC Debt and Your Mental Health</h2>
@@ -854,14 +692,14 @@ export default function BajajFinanceSettlementPage() {
                    <div className="w-6 h-6 rounded bg-[#0071BB] flex-shrink-0 mt-1"></div>
                    <div>
                      <p className="font-bold text-slate-900">Harassment Stop Rate: 98%</p>
-                     <p className="text-sm text-slate-600">Within 72 hours of SettleLoans intervention, 98% of our clients report a complete cessation of unauthorized collection calls and home visits.</p>
+                     <p className="text-sm text-slate-600">Once SettleLoans intervenes, we work to stop unauthorized collection calls and home visits quickly.</p>
                    </div>
                 </li>
                 <li className="flex items-start gap-4 p-4 bg-slate-50 rounded-2xl">
                    <div className="w-6 h-6 rounded bg-[#0071BB] flex-shrink-0 mt-1"></div>
                    <div>
                      <p className="font-bold text-slate-900">Average Resolution Time: 4.5 Months</p>
-                     <p className="text-sm text-slate-600">From initial default to final 'No Dues Certificate', our streamlined process ensures you are back on your feet faster than any other method.</p>
+                     <p className="text-sm text-slate-600">From initial default to final 'No Dues Certificate', our streamlined process aims to get you back on your feet as quickly as your case allows.</p>
                    </div>
                 </li>
               </ul>
@@ -940,7 +778,7 @@ export default function BajajFinanceSettlementPage() {
                  The legal framework of the RBL-Bajaj SuperCard involves complex 'Data Sharing Agreements'. When you sign up, you consent to Bajaj and RBL bank sharing your financial behavior data. In a default scenario, this means both entities are tracking you.
               </p>
               <p className="mb-6">
-                 We audit these agreements to identify any 'Consent Violations'. If Bajaj used your SuperCard data to freeze your EMI card, or vice versa, without explicit authorization for cross-product action, it is a technical breach of the 'Digital Data Protection Act' (DDPA) of 2023/2026. This technicality is extremely powerful in settlement discussions, often leading to the 'Deletion of Record' and a massive waiver as the lender seeks to avoid a regulatory audit of their data practices.
+                 We audit these agreements to identify any 'Consent Violations'. If Bajaj used your SuperCard data to freeze your EMI card, or vice versa, without explicit authorization for cross-product action, it may breach the Digital Personal Data Protection (DPDP) Act, 2023. This technicality is extremely powerful in settlement discussions, often leading to the 'Deletion of Record' and a massive waiver as the lender seeks to avoid a regulatory audit of their data practices.
               </p>
             </section>
             <section id="conclusion" className="scroll-mt-24 mb-16">
@@ -949,7 +787,7 @@ export default function BajajFinanceSettlementPage() {
                 Living with debt is like running a race with a heavy backpack. It drains your energy, affects your health, and strains your relationships. But remember, financial mistakes are not permanent character flaws. A default is a commercial event, and a settlement is a commercial solution.
                </p>
                <p className="text-lg mb-8">
-                In the 2026 era of digital transparency, you need a partner who understands the deep-tech of recovery and the high-touch of legal negotiation. SettleLoans is that partner. We have resolved over 50,000 cases with major NBFCs like Bajaj Finance, recovering over 500 crores in principal waivers for our clients.
+                In the 2026 era of digital transparency, you need a partner who understands the deep-tech of recovery and the high-touch of legal negotiation. SettleLoans is that partner. We work with borrowers facing major NBFCs like Bajaj Finance, negotiating principal waivers where the case supports them.
                </p>
                <p className="text-lg mb-8">
                 Don't let the fear of tomorrow stop you from taking action today. Your clean slate is possible. Your peace of mind is within reach. Start the process now and let us handle the banks while you rebuild your life.
@@ -972,7 +810,7 @@ export default function BajajFinanceSettlementPage() {
               <div className="bg-[#0071BB] text-white p-8 rounded-3xl shadow-xl">
                 <div className="text-xl font-black mb-4">Start Your Recovery</div>
                 <p className="text-sm opacity-90 mb-6 leading-relaxed">
-                  Join thousands who have cleared their Bajaj Finance debt with SettleLoans. Expert legal help and guaranteed peace of mind.
+                  Get expert legal help with your Bajaj Finance debt from SettleLoans&apos; in-house advocates.
                 </p>
                 <Link href="/contact" className="block w-full bg-white text-[#0071BB] text-center font-black py-3 rounded-xl hover:bg-slate-50 transition-all shadow-md uppercase tracking-wider text-sm">
                   Get Free Consultation

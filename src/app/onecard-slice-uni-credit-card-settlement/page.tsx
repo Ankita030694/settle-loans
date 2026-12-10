@@ -123,120 +123,14 @@ const jsonLdGraph = {
       "headline": "OneCard, Slice & Uni Credit Card Settlement: Partner Bank OTS Rules, Legal Defense & ₹0 NDC Guide",
       "description": "An exhaustive technical and legal manual for settling defaulted OneCard, Slice, and Uni co-branded credit cards in India. Explores the tripartite fintech banking architecture, partner bank balance sheet provisioning, RBI Digital Lending directives, Section 25 PSSA defense, and structured OTS negotiations.",
       "image": "https://www.settleloans.in/images/infographics/onecard-slice-uni-credit-card-settlement.jpg",
-      "datePublished": "2026-09-03T10:00:00+05:30",
-      "dateModified": "2026-09-03T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/onecard-slice-uni-credit-card-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/onecard-slice-uni-credit-card-settlement#service",
-      "name": "SettleLoans - Fintech Credit Card Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted OneCard, Slice, and Uni credit card obligations directly with underlying partner banks under RBI compromise settlement frameworks.",
-      "url": "https://www.settleloans.in/onecard-slice-uni-credit-card-settlement",
-      "image": "https://www.settleloans.in/images/infographics/onecard-slice-uni-credit-card-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "DLF Cyber City",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1280",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tanmay Deshmukh"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "My OneCard backed by Federal Bank rose to ₹4.2 Lakhs due to high interest after job loss in Bengaluru. Third-party collection agents sent threatening WhatsApp messages. SettleLoans invoked RBI Digital Lending rules and stopped the harassment in 48 hours. They negotiated an official OTS letter directly from Federal Bank for ₹1.85 Lakhs with a ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kritika Varma"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "I had multiple fintech card debts across Slice and Uni Card totaling ₹6.8 Lakhs. The 42% APR interest drained my savings. SettleLoans audited my statements and proved financial hardship. They settled both accounts with partner NBFCs at a 55% waiver and stopped all auto-debit mandates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Bhattacharya"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "I received a Section 25 PSSA legal notice from SBM Bank India for my defaulted OneCard. SettleLoans filed a strong legal reply against inflated charges and represented me in Lok Adalat. My ₹3.5 Lakhs balance was settled for ₹1.4 Lakhs in one payment. The case was closed cleanly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepika Nair"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "I received great legal protection against recovery harassment. SettleLoans sent a formal cease-and-desist notice to the bank Nodal Officer. They negotiated an approved compromise on my BOB Financial OneCard. I got my official ₹0 No Dues Certificate in 25 days with CIBIL updated to zero.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -319,26 +213,12 @@ const jsonLdGraph = {
           "name": "How long does the partner bank take to issue the ₹0 No Dues Certificate (NDC) and update CIBIL?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, partner banks must issue a ₹0 No Dues Certificate and update credit bureaus within 30 calendar days of payment. If the bank delays beyond 30 days, it must pay payout of ₹5,000 per day to the borrower."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on unsecured card debt. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation from the bank, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -397,7 +277,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
     },
     {
       question: "How long does the partner bank take to issue the ₹0 No Dues Certificate (NDC) and update CIBIL?",
-      answer: "Under RBI Circular RBI/2023-24/60, partner banks must issue a ₹0 No Dues Certificate and update credit bureaus within 30 calendar days of payment. If the bank delays beyond 30 days, it must pay compensation of ₹5,000 per day to the borrower."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on unsecured card debt. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation from the bank, then check your credit report after the next bureau update."
     }
   ];
 
@@ -478,7 +358,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -523,7 +403,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 <span>Fintech Settlement Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Fintech card debts are legally owed to partner banks like Federal Bank, SBM Bank, and BOB Financial. Settling after 90 days stops high interest adding. It secures 40% to 65% debt waivers directly through partner bank credit committees with official ₹0 NDCs.
+                Fintech card debts are legally owed to partner banks like Federal Bank, SBM Bank, and BOB Financial. Settling after 90 days stops high interest adding. Settlement amounts depend on the bank and your case, and nothing is guaranteed. Always get the settlement terms and the closure confirmation in writing.
               </p>
             </div>
           </aside>
@@ -556,7 +436,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, partner banks must issue a formal ₹0 No Dues Certificate within 30 days of payment.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured card debt, so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -813,7 +693,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 <p><strong>1. Contact Scraping Prohibited:</strong> Lenders cannot access your mobile contacts or call your friends and family.</p>
                 <p><strong>2. Calling Window Mandate:</strong> Agents may only call between 08:00 AM and 07:00 PM. Calls outside this time are illegal.</p>
                 <p><strong>3. Workplace Harassment Ban:</strong> Visiting your workplace or revealing your debt to coworkers is strictly prohibited.</p>
-                <p><strong>4. Fake Legal Notices Barred:</strong> Sending fake police notices or arrest threats violates the IT Act and IPC.</p>
+                <p><strong>4. Fake Legal Notices Barred:</strong> Sending fake police notices or arrest threats violates the IT Act and the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC.</p>
               </div>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Sending a formal legal notice to the bank Principal Nodal Officer stops harassment. You can also file a complaint on the RBI CMS portal.
@@ -879,7 +759,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 <p><strong>6. Officer Authorization:</strong> Must include the signature, employee code. And official stamp of an authorized Credit Officer.</p>
               </div>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, partner banks must issue the ₹0 No Dues Certificate within 30 days. Delays require the bank to pay ₹5,000 per day to the borrower.
+                RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) applies only to the return of property documents on secured loans. For unsecured card debt there is no RBI-mandated NDC timeline, so insist on a written No Dues confirmation from the bank and check your credit report once it is updated.
               </p>
             </section>
 
@@ -1002,7 +882,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>RBI Circular RBI/2023-24/60:</strong> Responsible Lending Conduct – Release of Movable/Immovable Property Documents &amp. ₹0 NDC 30-Day Mandate.
+                    <strong>RBI Circular RBI/2023-24/60:</strong> Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans (covers property documents only, not No Dues Certificates).
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1013,7 +893,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Complaint Management System (CMS) for Recovery Harassment &amp. Excessive Levies.
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Complaint Management System (CMS) for Recovery Harassment &amp. Excessive Levies.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1194,7 +1074,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We track your case until your formal No Dues Certificate is delivered and CIBIL balance is updated to zero.
+                    <strong>NDC Follow-Up:</strong> We follow up with the bank for your written No Dues confirmation and check that your credit report reflects the settlement.
                   </span>
                 </li>
               </ul>

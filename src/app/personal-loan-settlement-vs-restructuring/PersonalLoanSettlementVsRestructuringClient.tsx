@@ -259,7 +259,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
 
           {/* Subtitle / Direct Answer Snippet */}
           <p className="text-sm md:text-lg text-[#DEDEDE]/80 mb-5 max-w-3xl mx-auto leading-relaxed font-normal">
-            Restructuring lowers your monthly EMI via tenure extension but increases total interest outgo, while settlement slashes your total liability by 40%–70% via a one-time discounted lump sum payoff. Compare CIBIL score drops (-50 vs -120 pts), RBI rules, and choose the right recovery path.
+            Restructuring lowers your monthly EMI via tenure extension but increases total interest outgo, while settlement reduces your total liability through a one-time discounted lump sum payoff (the amount depends on the lender and your case). Compare CIBIL score drops (-50 vs -120 pts), RBI rules, and choose the right recovery path.
           </p>
 
           {/* Author & Review Metadata Bar */}
@@ -286,7 +286,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
             <div className="hidden sm:block text-white/30">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-[#1F5EFF]" />
-              <span>Updated: August 19, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -832,7 +832,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
                     <h4 className="text-sm font-black text-slate-900 mb-1">Legal Finality</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       <strong>Restructure:</strong> Active contract, re-default risk exists.<br />
-                      <strong>Settlement:</strong> Permanent discharge with ₹0 NDC guarantee.
+                      <strong>Settlement:</strong> Discharge of the debt, with a ₹0 NDC confirmed in writing.
                     </p>
                   </div>
                 </div>
@@ -913,7 +913,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
                     Organized by the National Legal Services Authority (NALSA) under the Legal Services Authorities Act, 1987, Lok Adalats provide an ideal statutory forum for executing binding settlement compromises between borrowers and commercial banks.
                   </p>
                   <p className="text-xs text-slate-500">
-                    <strong>Legal Safeguard:</strong> A Lok Adalat award carries the force of a final Civil Court decree. No appeal lies against a Lok Adalat award, guaranteeing that the lender cannot reopen recovery cases.
+                    <strong>Legal Safeguard:</strong> A Lok Adalat award carries the force of a final Civil Court decree. No appeal lies against a Lok Adalat award (Section 21 of the Legal Services Authorities Act, 1987), so the lender cannot appeal the settled claim.
                   </p>
                 </div>
 
@@ -926,7 +926,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
                     Under the Master Direction on Recovery Agents, lenders are strictly prohibited from visiting debtors before 8:00 AM or after 7:00 PM, calling friends or colleagues, using uncivilized language, or disclosing debt details publicly.
                   </p>
                   <p className="text-xs text-slate-500">
-                    <strong>Legal Safeguard:</strong> SettleLoans advocates issue formal cease-and-desist legal notices to bank nodal officers. Violations are escalated directly to the RBI Banking Ombudsman under the Integrated Ombudsman Scheme, 2021.
+                    <strong>Legal Safeguard:</strong> SettleLoans advocates issue formal cease-and-desist legal notices to bank nodal officers. Violations are escalated to the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), after a complaint to the bank.
                   </p>
                 </div>
               </div>
@@ -1328,7 +1328,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal representations served to lenders under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal representations served to lenders under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1340,7 +1340,7 @@ export default function PersonalLoanSettlementVsRestructuringClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

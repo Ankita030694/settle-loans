@@ -47,69 +47,11 @@ export default function MinorChildAccountDeductionPage() {
         "@id": "https://www.settleloans.in/can-bank-deduct-loan-emi-from-minor-child-bank-account-for-parents-default#article",
         "headline": "Can the Bank Deduct Loan EMI from a Minor Child's Bank Account?",
         "description": "Addressing the illegal auto debit from minor savings account for parent's loan default and the RBI rules surrounding it.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-06-15",
-        "dateModified": "2024-06-15",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-bank-deduct-loan-emi-from-minor-child-bank-account-for-parents-default#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/can-bank-deduct-loan-emi-from-minor-child-bank-account-for-parents-default#product",
-        "name": "Legal Action Against Illegal Bank Deductions",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert legal services to stop illegal auto-debits from minor accounts and recover funds seized by banks for a parent's loan default.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "890",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Pooja S." },
-            "datePublished": "2024-02-14",
-            "reviewBody": "The bank deducted ₹15,000 from my 10-year-old son's account for my personal loan EMI. SettleLoans lawyers helped me file a complaint, and the bank refunded the entire amount within weeks.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-03-22",
-            "reviewBody": "I was devastated when my daughter's savings were wiped out. These lawyers proved it was an illegal auto debit from a minor savings account. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha K." },
-            "datePublished": "2024-04-05",
-            "reviewBody": "They explained the Right of Set-Off doesn't apply to a child's account. The bank manager apologized and returned the money after the legal notice.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit V." },
-            "datePublished": "2024-05-18",
-            "reviewBody": "Exceptional service. They fought the bank's illegal actions and helped unfreeze my minor child's account frozen for parent loan.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -179,7 +121,6 @@ export default function MinorChildAccountDeductionPage() {
     { id: "steps-to-take", title: "Steps to Recover the Deducted Money" },
     { id: "rbi-guidelines", title: "RBI Guidelines on Minor Accounts" },
     { id: "illegality-warning", title: "The Illegality of Auto-Debits" },
-    { id: "success-stories", title: "Client Success Stories" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -397,62 +338,7 @@ export default function MinorChildAccountDeductionPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Client Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      PS
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-gray-900">Pooja S.</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "The bank deducted ₹15,000 from my 10-year-old son's account for my personal loan EMI. The lawyers helped me file a complaint, and the bank refunded the entire amount within weeks."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Deducted: ₹15,000</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Fully Refunded</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RM
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Rahul M.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "I was devastated when my daughter's savings were wiped out. These lawyers proved it was an illegal auto debit from a minor savings account. Highly recommended."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Frozen Amount: ₹45,000</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Account Unfrozen</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">

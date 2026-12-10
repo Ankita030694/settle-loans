@@ -131,120 +131,14 @@ const jsonLdGraph = {
       "headline": "How to File Police FIR with Recovery Agent Call Recording: Section 63 BSA & Section 65B Evidence Act Certificate Guide",
       "description": "Step-by-step legal blueprint explaining how borrowers can transform recorded phone threats from loan recovery agents into legally admissible criminal evidence, draft mandatory electronic certificates under Section 63 of Bharatiya Sakshya Adhiniyam (BSA) / Section 65B of Indian Evidence Act, file police FIRs under BNS/IPC, and negotiate formal debt settlements.",
       "image": "https://www.settleloans.in/images/infographics/how-to-file-police-fir-with-recovery-agent-call-recording.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-file-police-fir-with-recovery-agent-call-recording#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/how-to-file-police-fir-with-recovery-agent-call-recording#service",
-      "name": "SettleLoans - Criminal Defense & Debt Settlement Advisory",
-      "description": "Specialized legal representation for borrowers facing unlawful debt collection harassment, criminal intimidation, extortionate calls, and statutory non-compliance by bank recovery agencies.",
-      "url": "https://www.settleloans.in/how-to-file-police-fir-with-recovery-agent-call-recording",
-      "image": "https://www.settleloans.in/images/infographics/how-to-file-police-fir-with-recovery-agent-call-recording.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Rao"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "A collection agent called 40 times in one day. He made abusive threats against my family. The local police called it a civil matter. SettleLoans drafted a Section 63 BSA certificate. They added SHA-256 hash proof. They escalated the case to the DCP. Police filed an FIR under Sections 308 and 351 BNS. The bank then settled my cards for a 60% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "Recovery agents called my mother with threats. SettleLoans helped copy audio files to a pen drive. They drafted a Section 65B evidence affidavit. Police registered an FIR right away. The bank removed the rogue agency. They gave me a clean No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "An agent used abusive words late at night. SettleLoans filed a Cyber Crime complaint. They filed a Section 175(3) BNSS petition before the magistrate. The court ordered a police probe. The lender agreed to a 50% One-Time Settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Narang"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "I faced threats from recovery agents. SettleLoans showed me how to save call records. They added hash values under BNS rules. All harassment stopped in 24 hours.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -327,26 +221,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue a No Dues Certificate after loan settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue an NDC. The deadline is 30 days. They must update credit bureaus to ₹0 balance. Delays beyond 30 days trigger a penalty. The bank must pay ₹5,000 per day to the borrower."
+            "text": "For unsecured loans there is no RBI-mandated NDC deadline. Insist on a written settlement letter, ask for the NDC in writing, and check that credit bureaus show a ₹0 balance. For secured loans, RBI Circular RBI/2023-24/60 requires property documents to be returned within 30 days. Delays the lender causes cost ₹5,000 per day."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -438,7 +318,7 @@ export default function PoliceFirWithCallRecordingPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -756,7 +636,7 @@ export default function PoliceFirWithCallRecordingPage() {
               </p>
 
               <p className="text-sm sm:text-base leading-relaxed text-slate-700">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue an NDC. The deadline is 30 days. They must update all credit bureaus to zero balance. Any delay beyond 30 days incurs a mandatory penalty. The bank must pay <strong>₹5,000 per day</strong> to you.
+                For unsecured loans there is no RBI-mandated NDC deadline. Insist on a written settlement letter and NDC, and check that all credit bureaus show a zero balance. For secured loans, <strong>RBI Circular RBI/2023-24/60</strong> requires property documents to be returned within 30 days. Delays the lender causes cost <strong>₹5,000 per day</strong>, payable to you.
               </p>
             </section>
 
@@ -808,9 +688,9 @@ export default function PoliceFirWithCallRecordingPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Refusing NDC after settlement.</td>
-                      <td>Breaches settlement terms and RBI timelines.</td>
-                      <td>RBI Circular RBI/2023-24/60 with ₹5,000 daily penalty.</td>
-                      <td>Claim daily delay penalty. File RBI Ombudsman complaint.</td>
+                      <td>Breaches settlement terms.</td>
+                      <td>Settlement letter terms; RBI Circular RBI/2023-24/60 (property documents on secured loans, ₹5,000 daily compensation).</td>
+                      <td>Send written demand. File RBI Ombudsman complaint.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -941,7 +821,7 @@ export default function PoliceFirWithCallRecordingPage() {
                     <ChevronDown className="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform flex-shrink-0" />
                   </summary>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
-                    Under RBI Circular RBI/2023-24/60, lenders must issue an NDC. The deadline is 30 days. They must update credit bureaus to ₹0 balance. Delays beyond 30 days trigger a penalty. The bank must pay ₹5,000 per day to the borrower.
+                    For unsecured loans there is no RBI-mandated NDC deadline. Insist on a written settlement letter, ask for the NDC in writing, and check that credit bureaus show a ₹0 balance. For secured loans, RBI Circular RBI/2023-24/60 requires property documents to be returned within 30 days. Delays the lender causes cost ₹5,000 per day.
                   </p>
                 </details>
               </div>

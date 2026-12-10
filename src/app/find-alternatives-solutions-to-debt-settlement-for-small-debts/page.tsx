@@ -47,41 +47,11 @@ export default function SmallDebtAlternativesPage() {
         "@id": "https://www.settleloans.in/find-alternatives-solutions-to-debt-settlement-for-small-debts#article",
         "headline": "Small Debt Recovery: Why Settlement Isn't Always the Best Choice for Under 2 Lakhs",
         "description": "A deep dive into debt consolidation, credit counseling, and the snowball method for Indian borrowers with manageable debt.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-18",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/find-alternatives-solutions-to-debt-settlement-for-small-debts#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/find-alternatives-solutions-to-debt-settlement-for-small-debts#product",
-        "name": "Debt Consolidation & Credit Coaching",
-        "description": "Professional guidance to restructure your small debts without the massive credit score hit of a formal settlement.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ankit Mehra" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "For my 1.5 lakh credit card debt, I thought settlement was my only choice. SettleLoans suggested a balance transfer and consolidation loan which saved my CIBIL score.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -238,7 +208,6 @@ export default function SmallDebtAlternativesPage() {
                 { id: "common-mistakes", title: "What NOT to Do" },
                 { id: "psychological-win", title: "The Psychological Win" },
                 { id: "long-term-planning", title: "Beyond the Debt" },
-                { id: "success-stories", title: "Real Borrower Outcomes" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -445,58 +414,7 @@ export default function SmallDebtAlternativesPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest">Real Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Ankit Mehra",
-                    loc: "Bangalore",
-                    debt: "₹1.4 Lakhs (3 Cards)",
-                    method: "Consolidation Loan",
-                    story: "I was paying 6,000 just in monthly interest. SettleLoans helped me get a consolidation loan at 13%. My monthly outgo dropped by half, and I cleared everything in 18 months."
-                  },
-                  {
-                    name: "Sandeep R.",
-                    loc: "Chennai",
-                    debt: "₹65,000",
-                    method: "Debt Snowball",
-                    story: "I had 3 small loans. I listed them smallest to largest and cleared them one by one. The feeling of seeing an account close for good gave me the power to finish the whole journey."
-                  },
-                  {
-                    name: "Meera Nair",
-                    loc: "Kochi",
-                    debt: "₹1.8 Lakhs",
-                    method: "Balance Transfer",
-                    story: "I moved my credit card balance to a 0% interest card for 6 months. I worked extra shifts and paid off 70,000 of the principal during that zero-interest window. Life-changing."
-                  },
-                  {
-                    name: "Deepak S.",
-                    loc: "Delhi",
-                    debt: "₹90,000",
-                    method: "Self-Negotiation",
-                    story: "I attended a Lok Adalat on advice from this guide. I offered 50,000 to close a 90,000 old debt. The bank agreed on the spot, and I received my NOC within 15 days."
-                  }
-                ].map((story, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {story.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{story.name}</h3>
-                        <p className="text-xs text-gray-400">{story.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">Solution: {story.method}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{story.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

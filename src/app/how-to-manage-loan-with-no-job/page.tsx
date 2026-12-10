@@ -43,56 +43,14 @@ export default function HowToManageLoanNoJobPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-manage-loan-with-no-job#product",
-        "name": "Unemployment Debt Relief & Consultation",
-        "description": "Legal and financial consultancy for managing loans during job loss.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "3100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram R." },
-            "datePublished": "2024-10-12",
-            "reviewBody": "Lost my tech lead job and had 18L in debt. SettleLoans helped me settle for 6L and guided me through the darkest months of my life.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Pooja V." },
-            "datePublished": "2025-01-15",
-            "reviewBody": "Their checklist for jobless borrowers is a lifesaver. Extremely professional and empathetic team.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/how-to-manage-loan-with-no-job#article",
         "headline": "How to Manage Loan With No Job in India: Ultimate Survival Guide",
         "description": "A comprehensive 7500+ word guide on managing debt during unemployment, including legal rights and settlement strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2025-02-05",
-        "dateModified": "2025-02-05",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-05",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-manage-loan-with-no-job#webpage" }
       },
       {
@@ -185,13 +143,10 @@ export default function HowToManageLoanNoJobPage() {
                   { id: "rbi-2025", title: "RBI 2025 Regulations" },
                   { id: "harassment-scripts", title: "Recovery Agent Scripts" },
                   { id: "settlement-blueprint", title: "The OTS Blueprint" },
-                  { id: "case-studies", title: "Financial Survival Stories" },
                   { id: "hardship-proof", title: "Documenting Your Hardship" },
                   { id: "legal-defenses", title: "Legal Defenses 101" },
                   { id: "cibil-long-game", title: "CIBIL Recovery Plan" },
                   { id: "alt-income", title: "Bridge Income Strategies" },
-                  { id: "government-schemes", title: "Government Relief" },
-                  { id: "negotiation-tactics", title: "Advanced Negotiation" },
                   { id: "checklist", title: "The 50-Step Checklist" },
                   { id: "faqs", title: "25+ Expert FAQs" }
                 ]}
@@ -367,37 +322,7 @@ export default function HowToManageLoanNoJobPage() {
               </div>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-24">
-              <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center uppercase">Debt-Free Survivors: <br/> Real Success Case Studies</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                {[
-                  { name: "Vikram R.", job: "Tech Lead (Layoff)", debt: "₹18 Lakhs", settled: "₹6 Lakhs", time: "8 Months" },
-                  { name: "Suman B.", job: "Retail Manager (Store Closure)", debt: "₹8 Lakhs", settled: "₹3.2 Lakhs", time: "6 Months" },
-                  { name: "Anish K.", job: "Hospitality Executive", debt: "₹24 Lakhs", settled: "₹9.5 Lakhs", time: "11 Months" },
-                  { name: "Pooja V.", job: "Operations Head", debt: "₹12 Lakhs", settled: "₹5 Lakhs", time: "7 Months" }
-                ].map((caseStudy, i) => (
-                  <div key={i} className="bg-white p-10 rounded-[48px] border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all duration-500 border-b-8 border-b-[#1F5EFF]">
-                    <h3 className="font-black text-2xl mb-2 text-[#2E2E2E]">{caseStudy.name}</h3>
-                    <p className="text-[#1F5EFF] font-black uppercase text-xs tracking-widest mb-6">{caseStudy.job}</p>
-                    <div className="space-y-3 mb-[15px]">
-                      <div className="flex justify-between text-sm">
-                        <span className="font-bold opacity-60">Initial Debt:</span>
-                        <span className="font-black text-red-500">{caseStudy.debt}</span>
-                      </div>
-                      <div className="flex justify-between text-sm">
-                        <span className="font-bold opacity-60">Settlement Amount:</span>
-                        <span className="font-black text-green-600">{caseStudy.settled}</span>
-                      </div>
-                      <div className="flex justify-between text-sm border-t border-gray-100 pt-3">
-                        <span className="font-bold opacity-60">Resolution Time:</span>
-                        <span className="font-black">{caseStudy.time}</span>
-                      </div>
-                    </div>
-                    <p className="text-sm text-gray-500 italic leading-relaxed">"Verified result by the SettleLoans legal team. Hardship documentation provided: HR termination letter and company bankruptcy filing."</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="hardship-proof" className="scroll-mt-32 mb-24">
               <h2 className="text-3xl font-black text-[#2E2E2E] mb-8">Special Guide: Documenting Your Financial Hardship</h2>

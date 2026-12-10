@@ -50,42 +50,11 @@ export default function RecoveryAgentsCallFamilyPage() {
                 "@id": "https://www.settleloans.in/can-recovery-agents-call-family-colleagues#article",
                 "headline": "Can Recovery Agents Call My Family or Colleagues? The Ultimate Legal Defense Guide",
                 "description": "A massive 5000+ word deep dive into RBI recovery agent rules, privacy rights, and the criminal implications of third-party harassment in India.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Research Wing" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-04-18",
-                "dateModified": "2026-04-18",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-recovery-agents-call-family-colleagues#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/can-recovery-agents-call-family-colleagues#product",
-                "name": "Anti-Harassment & Loan Settlement Representation",
-                "description": "Legal protection against predatory recovery practices and professional negotiation for bank loan settlements.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "15800"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Siddharth Verma" },
-                        "datePublished": "2026-03-12",
-                        "reviewBody": "Recovery agents were calling my HR manager and father. SettleLoans stepped in, issued a legal notice, and the calls stopped within 48 hours. They saved my career.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priyanka Sharma" },
-                        "datePublished": "2026-04-05",
-                        "reviewBody": "I didn't know that calling my colleagues was illegal until I read this. SettleLoans helped me report this to the RBI Ombudsman and now I am settling my debt peacefully.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -128,7 +97,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                         "name": "What can I do if an agent threatens my family over the phone?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Immediately record the call and note the agent's name and frequency of calls. File a police complaint for criminal intimidation (IPC 503/506) and report the harassment to the bank's Nodal Officer and the RBI Ombudsman."
+                            "text": "Immediately record the call and note the agent's name and frequency of calls. File a police complaint for criminal intimidation (Section 351 BNS, formerly Sections 503/506 IPC) and report the harassment to the bank's Nodal Officer and the RBI Ombudsman."
                         }
                     },
                     {
@@ -236,9 +205,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                                     { id: "cyber-harassment", title: "WhatsApp & Social Shaming" },
                                     { id: "reporting-guide", title: "How to Report Harassment" },
                                     { id: "legal-remedies", title: "Police & Legal Action" },
-                                    { id: "nodal-officer-list", title: "Contacting Nodal Officers" },
                                     { id: "role-of-settleloans", title: "Role of SettleLoans" },
-                                    { id: "case-studies", title: "Real World Case Studies" },
                                     { id: "faqs", title: "Detailed FAQ's" }
                                 ]}
                             />
@@ -341,7 +308,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                                     </li>
                                     <li className="flex items-start gap-4">
                                         <div className="w-6 h-6 bg-red-500 rounded-full flex-shrink-0 flex items-center justify-center text-white text-xs">!</div>
-                                        <p className="text-sm font-bold italic">Calls to colleagues intended to leak your debt status are defamatory in nature and can be prosecuted under Section 499 of the IPC.</p>
+                                        <p className="text-sm font-bold italic">Calls to colleagues intended to leak your debt status are defamatory in nature and can be prosecuted under Section 356(1) BNS (formerly Section 499 of the IPC).</p>
                                     </li>
                                     <li className="flex items-start gap-4">
                                         <div className="w-6 h-6 bg-red-500 rounded-full flex-shrink-0 flex items-center justify-center text-white text-xs">!</div>
@@ -457,7 +424,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                             <div className="grid md:grid-cols-3 gap-6">
                                 <div className="p-6 bg-white border-2 border-gray-100 rounded-3xl">
                                     <h3 className="font-black mb-3 uppercase text-xs tracking-widest text-[#1F5EFF]">Social Shaming</h3>
-                                    <p className="text-xs opacity-70">Posting your photo with 'FRAUD' written over it is criminal defamation (IPC 499).</p>
+                                    <p className="text-xs opacity-70">Posting your photo with 'FRAUD' written over it is criminal defamation (Section 356(1) BNS, formerly Section 499 IPC).</p>
                                 </div>
                                 <div className="p-6 bg-white border-2 border-gray-100 rounded-3xl">
                                     <h4 className="font-black mb-3 uppercase text-xs tracking-widest text-green-600">Nude Mutilation</h4>
@@ -496,7 +463,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                             <div className="grid md:grid-cols-2 gap-6 not-prose">
                                 {[
                                     {
-                                        title: "Criminal Intimidation (IPC 506)",
+                                        title: "Criminal Intimidation (Section 351(2) BNS, formerly Section 506 IPC)",
                                         desc: "If an agent threatens to 'see you' or harm your family, it is a criminal offense. A simple police notice to the agency often stops the calls forever."
                                     },
                                     {
@@ -536,40 +503,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                             </div>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Success Stories: Reclaiming Dignity</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram R.",
-                                        situation: "Colleagues Harassed",
-                                        result: "Calls stopped in 24h",
-                                        story: "The agency called my department head. SettleLoans issued a warning notice to the bank's compliance officer. Not only did the calls stop, the bank apologized and gave me a 60% waiver on my settlement."
-                                    },
-                                    {
-                                        name: "Sneha M.",
-                                        situation: "Parents Threatened",
-                                        result: "Settled at 30% Principal",
-                                        story: "Agents were coming to my house and shouting at my elder parents. SettleLoans legal team recorded the interaction. We used the violation of RBI guidelines to negotiate a massive discount on the loan."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-red-50 text-red-700 px-2 py-1 rounded">ISSUE: {review.situation}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded font-bold">OUTCOME: {review.result}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4">Comprehensive FAQ's on Agent Rules</h2>

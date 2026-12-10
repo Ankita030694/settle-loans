@@ -47,48 +47,11 @@ export default function RecoveryFreezeDefensePage() {
                 "@id": "https://www.settleloans.in/loan-default-recovery-freeze-defense#article",
                 "headline": "Loan Recovery Freeze Defense: The Ultimate Masterclass in Debt Litigation",
                 "description": "Strategic guide to using stay orders, injunctions, and technical loopholes to freeze predatory loan recovery.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-default-recovery-freeze-defense#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-default-recovery-freeze-defense#product",
-                "name": "Recovery Freeze Litigation Advisory",
-                "description": "Professional assistance in filing DRT stay applications and challenging SARFAESI notices to freeze recovery.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "980"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh M." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans helped me get a stay order against my home auction in just 48 hours. Totally saved my family.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepalakshmi T." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Their understanding of SARFAESI loopholes is unmatched. They froze my car recovery and negotiated a fair settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -243,7 +206,6 @@ export default function RecoveryFreezeDefensePage() {
                                 { id: "twenty-percent-debt-rule", title: "The 20% Debt Rule" },
                                 { id: "stay-vs-injunction", title: "Stay vs Injunction" },
                                 { id: "settleloans-litigation-shield", title: "Our Litigation Shield" },
-                                { id: "victory-case-studies", title: "Defense Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -460,58 +422,7 @@ export default function RecoveryFreezeDefensePage() {
                             </div>
                         </section>
 
-                        <section id="victory-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest">Defense Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh M.",
-                                        loc: "Bengaluru",
-                                        type: "Housing Loan Recovery",
-                                        outcome: "Auction Stayed 24hrs before event",
-                                        story: "The bank gave an auction notice without considering my reply. SettleLoans identified the Rule 8(6) violation and got an immediate stay from DRT. The property was saved and eventually settled for 60%."
-                                    },
-                                    {
-                                        name: "Meenakshi S.",
-                                        loc: "Pune",
-                                        type: "Business Loan",
-                                        outcome: "SARFAESI Action Quashed",
-                                        story: "The bank targeted my godown which was on converted farmland. SettleLoans proved the agricultural status of the primary plot. The entire SARFAESI proceeding was quashed by the tribunal."
-                                    },
-                                    {
-                                        name: "Vikram K.",
-                                        loc: "Lucknow",
-                                        type: "Vehicle Loan Recovery",
-                                        outcome: "Recovery Frozen for 6 months",
-                                        story: "The bank was trying to seize my fleet using musclemen. SettleLoans moved the High Court and got a writ of protection. This freeze allowed me to restructure my debt and resume business."
-                                    },
-                                    {
-                                        name: "Zafar H.",
-                                        loc: "Hyderabad",
-                                        type: "LAP Default",
-                                        outcome: "NPA classification challenged successfully",
-                                        story: "The bank declared me NPA incorrectly. We proved that my payment was stuck in their clearing. The stay order forced the bank to correct my account and waive all penalty charges."
-                                    }
-                                ].map((s, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs mr-4">
-                                                {s.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E] leading-tight">{s.name}</h3>
-                                                <p className="text-xs text-gray-500 font-bold">{s.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase tracking-tighter shadow-inner">
-                                            <span className="block text-blue-700 font-black">{s.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-700 font-medium italic leading-relaxed">"{s.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -546,7 +457,7 @@ export default function RecoveryFreezeDefensePage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic font-bold">Disclaimer: SettleLoans works with a panel of senior advocates to facilitate litigation defense. We are an advisory platform and not a law firm. Stay orders and injunctions are subject to the discretion of the court and the legal merits of each individual case.</p>
+                            <p className="text-gray-400 text-sm italic font-bold">Disclaimer: Litigation defense is handled by SettleLoans&apos; in-house advocates. Stay orders and injunctions are subject to the discretion of the court and the legal merits of each individual case.</p>
                         </div>
 
                         {/* Mobile CTA */}

@@ -41,11 +41,11 @@ export default function JointLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/joint-loan-settlement-co-borrower-implications#article",
                 "headline": "Is it possible to settle a joint loan and what are the implications for co-borrowers?",
                 "description": "A comprehensive guide to resolving shared debt. Understand how joint and several liability impacts cross-guaranteed settlements.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Team" },
-                "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" } },
-                "datePublished": "2024-02-22",
-                "dateModified": "2024-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -55,18 +55,6 @@ export default function JointLoanSettlementPage() {
                     { "@type": "Question", "name": "Does a joint loan settlement affect both CIBIL scores?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Since both borrowers are 100% liable, the 'Settled' status will appear on both individuals' credit reports." } },
                     { "@type": "Question", "name": "What is 'Joint and Several' liability?", "acceptedAnswer": { "@type": "Answer", "text": "It means the bank can recover the full amount from either borrower. They are not limited to 50% from each person." } }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/joint-loan-settlement-co-borrower-implications#service",
-                "name": "Joint Debt Resolution Service",
-                "description": "Specialized legal negotiation for shared debts, ensuring both co-borrowers are protected in the final settlement.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "540"
-                }
             }
         ]
     };
@@ -127,7 +115,6 @@ export default function JointLoanSettlementPage() {
                                 { id: "divorce-separation", title: "Divorce & Debt" },
                                 { id: "guarantor-trap", title: "The Guarantor Legal Trap" },
                                 { id: "property-auction", title: "Joint Property Auctions" },
-                                { id: "legal-recourse", title: "Co-borrower Legal Rights" },
                                 { id: "composite-negotiation", title: "Composite Negotiation" },
                                 { id: "conflict-resolution", title: "Co-borrower Conflicts" },
                                 { id: "tax-sharing", title: "Tax & Shared Benefits" },
@@ -142,8 +129,7 @@ export default function JointLoanSettlementPage() {
                                 { id: "internal-memory", title: "Bank Internal Memory" },
                                 { id: "final-checklist", title: "Final Checklist" },
                                 { id: "final-checklist", title: "Final Checklist" },
-                                { id: "faqs", title: "Technical FAQs" },
-                                { id: "reviews", title: "Shared Success Stories" }
+                                { id: "faqs", title: "Technical FAQs" }
                             ]}
                         />
                     </aside>
@@ -456,7 +442,7 @@ export default function JointLoanSettlementPage() {
                                 <h3 className="font-bold mb-4 uppercase text-[#2E2E2E] tracking-tight">The Guarantor's Post-Settlement Rights:</h3>
                                 <ul className="space-y-4 text-sm text-gray-800">
                                     <li>1. **Subrogation:** You technically step into the bank's shoes. If you pay the settlement, the borrower now owes *you* that money legally.</li>
-                                    <li>2. **Release of Securities:** If you provided a property guarantee, the bank must return your title deeds immediately upon account closure.</li>
+                                    <li>2. **Release of Securities:** If you provided property as security, the bank must return your original title deeds within 30 days of full repayment or settlement under RBI Circular RBI/2023-24/60 (13 Sep 2023), with ₹5,000 per day for lender-caused delay.</li>
                                     <li>3. **CIBIL Sanitization:** Ensure the 'Guarantor' field in your credit report is marked as 'Closed' or 'Satisfied' rather than 'Invoked'.</li>
                                 </ul>
                             </div>
@@ -580,13 +566,7 @@ export default function JointLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                { name: "Suresh & Meena Iyer", loc: "Chennai", loan: "Joint Home Loan top-up: ₹12L", res: "Settled: ₹5.5L", story: "Settling a joint loan was a nightmare because of the co-borrower implications. SettleLoans handled the legal aspects for both of us and got a combined settlement that saved our family from financial ruin." },
-                                { name: "Karan Johar", loc: "Gurgaon", loan: "Education Loan (Joint): ₹15L", res: "Settled: ₹6.5L", story: "My father was the co-applicant and his CIBIL was being hit. SettleLoans negotiated with the bank to ensure both our names were cleared in a single settlement deal." }
-                            ]}
-                            title="Joint Debt Success Stories"
-                        />
+                        
 
                         <section className="bg-[#2E2E2E] rounded-[40px] p-10 md:p-16 text-center text-[#DEDEDE] relative overflow-hidden shadow-2xl">
                             <div className="absolute top-0 left-0 w-full h-full bg-[#1F5EFF]/5 pointer-events-none"></div>

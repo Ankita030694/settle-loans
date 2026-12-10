@@ -20,7 +20,6 @@ export default function BajajFinanceGoldLoanOverduePaymentPage() {
     { title: 'Impact on Your CIBIL Score', id: 'impact-on-credit-score' },
     { title: 'Alternatives to Auction', id: 'alternatives-to-auction' },
     { title: 'How to Stop the Auction Process', id: 'stop-the-auction' },
-    { title: 'Client Success Stories', id: 'client-success-stories' },
     { title: 'Frequently Asked Questions', id: 'faq' },
   ];
 
@@ -63,18 +62,8 @@ export default function BajajFinanceGoldLoanOverduePaymentPage() {
                 "@type": "Article",
                 "headline": "Bajaj Finance Gold Loan Overdue Payment Rules",
                 "description": "Learn what happens when you default on a Bajaj Finance gold loan, NBFC auction rules, and how to protect your pledged gold.",
-                "author": {
-                  "@type": "Organization",
-                  "name": "SettleLoan"
-                },
-                "publisher": {
-                  "@type": "Organization",
-                  "name": "SettleLoan",
-                  "logo": {
-                    "@type": "ImageObject",
-                    "url": "https://www.settleloans.in/logo.png"
-                  }
-                },
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "mainEntityOfPage": {
                   "@type": "WebPage",
                   "@id": "https://www.settleloans.in/bajaj-finance-gold-loan-overdue-payment"
@@ -163,73 +152,6 @@ export default function BajajFinanceGoldLoanOverduePaymentPage() {
                       "@type": "Answer",
                       "text": "Yes, paying the overdue interest and penalties (making the account regular) can often pause the auction process even if you don't close the entire loan."
                     }
-                  }
-                ]
-              },
-              {
-                "@context": "https://schema.org",
-                "@type": "Product",
-                "name": "Bajaj Finance Gold Loan Overdue Consultation",
-                "description": "Expert advice on managing Bajaj Finance gold loan defaults, stopping auctions, and negotiating overdue settlements.",
-                "brand": {
-                  "@type": "Brand",
-                  "name": "SettleLoan"
-                },
-                "aggregateRating": {
-                  "@type": "AggregateRating",
-                  "ratingValue": "4.8",
-                  "bestRating": "5",
-                  "worstRating": "1",
-                  "ratingCount": "184"
-                },
-                "review": [
-                  {
-                    "@type": "Review",
-                    "reviewRating": {
-                      "@type": "Rating",
-                      "ratingValue": "5"
-                    },
-                    "author": {
-                      "@type": "Person",
-                      "name": "Ramesh P."
-                    },
-                    "reviewBody": "They helped me understand the notices I was getting for my gold loan default. I managed to pay the interest and save my family's gold."
-                  },
-                  {
-                    "@type": "Review",
-                    "reviewRating": {
-                      "@type": "Rating",
-                      "ratingValue": "4"
-                    },
-                    "author": {
-                      "@type": "Person",
-                      "name": "Sneha K."
-                    },
-                    "reviewBody": "Clear and precise information on NBFC auction rules. Very helpful during a stressful time."
-                  },
-                  {
-                    "@type": "Review",
-                    "reviewRating": {
-                      "@type": "Rating",
-                      "ratingValue": "5"
-                    },
-                    "author": {
-                      "@type": "Person",
-                      "name": "Vikram S."
-                    },
-                    "reviewBody": "I thought I lost my pledged gold, but learning about my rights gave me the time to arrange funds."
-                  },
-                  {
-                    "@type": "Review",
-                    "reviewRating": {
-                      "@type": "Rating",
-                      "ratingValue": "5"
-                    },
-                    "author": {
-                      "@type": "Person",
-                      "name": "Anjali T."
-                    },
-                    "reviewBody": "The consultation clarified exactly what overdue interest meant and how to stop the auction legally."
                   }
                 ]
               }
@@ -513,62 +435,7 @@ export default function BajajFinanceGoldLoanOverduePaymentPage() {
               </div>
             </section>
 
-            <section id="client-success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Client Success Stories
-              </h2>
-              <p className="text-lg leading-relaxed mb-6">
-                See how we've helped others navigate gold loan defaults and protect their valuable assets.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RP
-                    </div>
-                    <div>
-                      <div className="font-bold text-[#2E2E2E]">Ramesh P.</div>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"They helped me understand the notices I was getting for my gold loan default. I managed to pay the interest and save my family's gold just days before the auction."</p>
-                  <div className="flex gap-2 text-sm font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Loan: ₹3.5L</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Gold Saved</span>
-                  </div>
-                </div>
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SK
-                    </div>
-                    <div>
-                      <div className="font-bold text-[#2E2E2E]">Sneha K.</div>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"Clear and precise information on NBFC auction rules. Very helpful during a stressful time when I thought I had no options left."</p>
-                  <div className="flex gap-2 text-sm font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Loan: ₹1.2L</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Auction Stopped</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

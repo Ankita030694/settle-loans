@@ -117,88 +117,14 @@ const jsonLdGraph = {
       "headline": "Hero Fincorp Personal Loan Settlement: OTS Rules, Legal Defense & Haircut Guide",
       "description": "Strategic manual for negotiating One-Time Settlements with Hero FinCorp Limited and securing No Dues Certificates.",
       "image": "https://www.settleloans.in/images/infographics/hero-fincorp-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-28T12:00:00+05:30",
-      "dateModified": "2026-08-28T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/hero-fincorp-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/hero-fincorp-personal-loan-settlement#service",
-      "name": "SettleLoans - Hero FinCorp Loan Settlement & Legal Defense",
-      "description": "Legal advocacy for settling defaulted Hero FinCorp personal loans under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/hero-fincorp-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/hero-fincorp-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rajesh Verma" },
-          "datePublished": "2026-07-19",
-          "reviewBody": "SettleLoans halted aggressive Hero FinCorp recovery calls, cancelled recurring NACH attempts, and negotiated a direct OTS settlement for ₹2.85 Lakhs against ₹6.8 Lakhs with full No Dues Certificate.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Meenakshi Sundaram" },
-          "datePublished": "2026-06-11",
-          "reviewBody": "Saved over ₹85,000 in penalty charges and achieved a 55% principal waiver on my Hero FinCorp personal loan through proper SARB escalation.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Anurag Kashyap" },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Defended against a Section 25 PSSA notice and resolved my loan at National Lok Adalat with a binding 50% waiver and permanent case withdrawal.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Praveen Sharma" },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Collection agent visits stopped immediately once SettleLoans served a legal cease-and-desist. Settled my ₹4.5 Lakhs loan for ₹1.9 Lakhs on official letterhead.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -281,26 +207,12 @@ const jsonLdGraph = {
           "name": "How long does Hero FinCorp take to issue the No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Hero FinCorp must issue your No Dues Certificate (NDC) within 30 days of full payment. If they delay, they must pay you ₹5,000 for each day of delay."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -359,7 +271,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
     },
     {
       question: "How long does Hero FinCorp take to issue the No Dues Certificate?",
-      answer: "Under RBI Circular RBI/2023-24/60, Hero FinCorp must issue your No Dues Certificate (NDC) within 30 days of full payment. If they delay, they must pay you ₹5,000 for each day of delay."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     }
   ];
 
@@ -440,7 +352,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -518,7 +430,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI rules, Hero FinCorp must deliver your No Dues Certificate within 30 days of full payment.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -919,7 +831,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
                 Always check your OTS letter before paying. The letter must come on official Hero FinCorp Limited letterhead. It must show CIN: U74899DL1991PLC046774, office address, officer details, and clear loan closure terms.
               </p>
               <p className="text-slate-700 leading-relaxed mb-3 text-sm sm:text-base">
-                Under RBI Circular RBI/2023-24/60, Hero FinCorp must deliver your No Dues Certificate (NDC) within 30 days of full payment. If the lender delays, they must pay you ₹5,000 per day of delay.
+                No RBI rule sets a No Dues Certificate (NDC) deadline for an unsecured Hero FinCorp personal loan; RBI Circular RBI/2023-24/60 (30 days, ₹5,000 per day for lender-caused delay) covers only the return of property documents on secured loans. Insist on a written NDC and check your credit report after the next bureau update.
               </p>
             </section>
 
@@ -1146,7 +1058,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Guaranteed ₹0 NDC:</strong> Complete tracking until you get your No Dues Certificate.</span>
+                  <span><strong>NDC Follow-Up:</strong> Complete tracking until you get your No Dues Certificate.</span>
                 </li>
               </ul>
             </div>

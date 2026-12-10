@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Expert legal defense against Asset Reconstruction Companies. Challenge loan assignments, defective deeds, and SARFAESI actions in DRT.',
     url: 'https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute',
     type: "article",
-    images: ['https://www.settleloans.in/images/arc-loan-dispute.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for ARC Loan Assignment Dispute Defense',
     description: 'Expert legal defense against Asset Reconstruction Companies. Challenge loan assignments, defective deeds, and SARFAESI actions in DRT.',
-    images: ['https://www.settleloans.in/images/arc-loan-dispute.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,42 +34,11 @@ export default function ArcLoanAssignmentPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute#article",
                 "headline": "Best Lawyer for ARC Loan Assignment Dispute Legal Defense in India",
                 "description": "Expert legal defense against Asset Reconstruction Companies (ARCs). Challenge loan assignments, defective deeds, and SARFAESI actions in DRT with senior advocates.",
-                "image": "https://www.settleloans.in/images/arc-loan-dispute.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute#product",
-                "name": "ARC Loan Assignment Legal Defense Service",
-                "description": "Specialized legal services to challenge the validity of loan assignments to ARCs under SARFAESI Act and RBI guidelines.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Shah" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans identified a technical error in the ARC assignment deed that saved our factory from auction. Exceptional grasp of SARFAESI Section 5.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunita R." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Professional and transparent. They handled our DRT case against the ARC with great skill. Highly recommended.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -96,8 +65,7 @@ export default function ArcLoanAssignmentPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "ARC Loan Dispute", "item": "https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute" }
+                    { "@type": "ListItem", "position": 2, "name": "ARC Loan Dispute", "item": "https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute" }
                 ]
             }
         ]
@@ -118,7 +86,6 @@ export default function ArcLoanAssignmentPage() {
         { id: "npa-classification", title: "Pre-Assignment NPA Status" },
         { id: "drt-defense-strategies", title: "DRT Defense Strategies" },
         { id: "ots-negotiation", title: "OTS Negotiation with ARCs" },
-        { id: "success-stories", title: "Case Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -421,40 +388,7 @@ export default function ArcLoanAssignmentPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Success Stories in ARC Defense</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Karnataka Steel",
-                                        loc: "Hubli",
-                                        outcome: "₹8 Cr Settlement",
-                                        story: "An ARC demanded ₹15 Cr. We identified that the bank had failed to credit a ₹50 Lakh repayment before assignment. This error forced the ARC to settle for ₹8 Cr."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Pune",
-                                        outcome: "Auction Quashed",
-                                        story: "The ARC failed to register the assignment deed in the local Sub-Registrar's office. The DRT Pune set aside the auction notice on this single technical ground."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.charAt(0)}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">ARC Dispute & Legal Defense FAQs</h2>

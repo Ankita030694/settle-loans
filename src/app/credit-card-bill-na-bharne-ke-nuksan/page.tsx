@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Credit Card Bill Na Bharne Ke Nuksan: 42% APR Trap, Legal Reality & 60-70% Settlement",
       "description": "An exhaustive legal and financial breakdown of what happens when you stop paying credit card bills in India, the mathematical mechanics of 42% APR compounding, recovery agent harassment defense under RBI guidelines, and how to execute a 60%–70% compromise settlement.",
       "image": "https://www.settleloans.in/images/infographics/credit-card-bill-na-bharne-ke-nuksan.jpg",
-      "datePublished": "2026-08-26T11:00:00+05:30",
-      "dateModified": "2026-08-26T11:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/credit-card-bill-na-bharne-ke-nuksan#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/credit-card-bill-na-bharne-ke-nuksan#service",
-      "name": "SettleLoans - Credit Card Debt Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for resolving compounding credit card debts under RBI compromise settlement frameworks with up to 60%-70% waivers and anti-harassment protection.",
-      "url": "https://www.settleloans.in/credit-card-bill-na-bharne-ke-nuksan",
-      "image": "https://www.settleloans.in/images/infographics/credit-card-bill-na-bharne-ke-nuksan.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "I was caught in a vicious credit card debt trap with two major private banks. A ₹3.5 Lakh principal had inflated to over ₹6.8 Lakhs due to 42% APR finance charges and late fees. Recovery agents were calling my relatives daily. SettleLoans stepped in, issued immediate cease-and-desist notices to the banks' nodal officers, and negotiated an official One-Time Settlement of ₹1.85 Lakhs total. All penal charges were completely eliminated, and I received genuine bank NDCs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Neha Srivastava"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "Paying the Minimum Amount Due every month for over a year felt like throwing money into a black hole; my balance never went down. When I stopped paying after losing my job, recovery threats started. SettleLoans advocates represented me directly before the bank's zonal credit committee, secured a 65% haircut, and closed my ₹4 Lakh credit card balance for ₹1.4 Lakhs in two structured installments.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anil K. Bhatia"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I received a formal advocate demand notice threatening civil litigation and criminal fraud for a defaulted ₹5.2 Lakh credit card outstanding. The legal team at SettleLoans drafted a thorough legal reply demonstrating financial insolvency, disproved false criminal claims, and finalized an authentic bank compromise settlement for ₹1.9 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Deshpande"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "The constant recovery agent harassment had severely impacted my mental health. SettleLoans invoked RBI Master Directions, stopped all unauthorized workplace and third-party calling within 48 hours, and settled my three credit card accounts at a 62% average haircut with authentic stamped sanction letters.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,26 +171,12 @@ const jsonLdGraph = {
           "name": "Credit card settlement ke baad No Dues Certificate (NDC) kab milta hai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RBI Circular RBI/2023-24/60 ke anusar, full settlement payment jama hone ke 30 calendar days ke andar bank ko formal No Dues Certificate (NDC) issue karna aur credit bureaus ko update karna anivarya hai. Yadi bank 30 din mein NDC deliver nahi karta, toh borrower ko per day ₹5,000 ka statutory compensation claim karne ka adhikar hai."
+            "text": "Credit card ya kisi unsecured loan ke liye RBI ka koi niyam No Dues Certificate (NDC) ki deadline tay nahi karta. RBI Circular RBI/2023-24/60 (13 September 2023) sirf secured loan repay ya settle hone ke baad original property documents 30 din mein lautane se juda hai, aur lender ki wajah se deri par ₹5,000 per day compensation deta hai. Settlement letter likhit mein lein, bank se closure aur NDC ki likhit confirmation maangein, aur apni credit report check karein."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

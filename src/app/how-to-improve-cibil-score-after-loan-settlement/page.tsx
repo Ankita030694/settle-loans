@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: "Learn the exact steps to rebuild your credit score after a loan settlement. Discover how to convert 'Settled' to 'Closed' and boost your CIBIL rating...",
     url: 'https://www.settleloans.in/how-to-improve-cibil-score-after-loan-settlement',
     type: "article",
-    images: ['https://www.settleloans.in/images/improve-cibil-after-settlement.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Improve CIBIL Score After Loan Settlement Guide',
     description: "Learn the exact steps to rebuild your credit score after a loan settlement. Discover how to convert 'Settled' to 'Closed' and boost your CIBIL rating...",
-    images: ['https://www.settleloans.in/images/improve-cibil-after-settlement.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,78 +34,12 @@ export default function ImproveCibilAfterSettlementPage() {
                 "@id": "https://www.settleloans.in/how-to-improve-cibil-score-after-loan-settlement#article",
                 "headline": "How to Improve CIBIL Score After Loan Settlement: The Complete 2026 Guide",
                 "description": "Learn the exact steps to rebuild your credit score after a loan settlement. Discover how to convert 'Settled' to 'Closed' and boost your CIBIL rating effectively.",
-                "image": "https://www.settleloans.in/images/improve-cibil-after-settlement.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
-                "dateModified": "2026-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/how-to-improve-cibil-score-after-loan-settlement" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/how-to-improve-cibil-score-after-loan-settlement#product",
-                "name": "Credit Rebuilding Consultation",
-                "description": "Professional assistance in converting settled loan status to closed and rebuilding credit history in India.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "offers": {
-                    "@type": "Offer",
-                    "url": "https://www.settleloans.in/how-to-improve-cibil-score-after-loan-settlement",
-                    "priceCurrency": "INR",
-                    "price": "0",
-                    "valueAddedTaxIncluded": "true",
-                    "availability": "https://schema.org/InStock"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1840",
-                    "bestRating": "5",
-                    "worstRating": "1"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun Sharma" },
-                        "datePublished": "2025-11-20",
-                        "reviewBody": "After my credit card settlement, my score dropped to 580. SettleLoans helped me navigate the NOC process and within 14 months, I am back at 745. Their advice on secured cards was a game changer.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepa Nair" },
-                        "datePublished": "2026-01-12",
-                        "reviewBody": "The strategy to convert settled to closed status actually works. It took some time and negotiation, but my CIBIL report is clean now. Highly recommend their expert guide.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rohan Gupta" },
-                        "datePublished": "2026-02-15",
-                        "reviewBody": "Clear, actionable steps. No generic advice. The section on credit utilization helped me understand why my score was stagnant. Now it is rising every month.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sneha Patil" },
-                        "datePublished": "2026-03-30",
-                        "reviewBody": "I was hopeless after a personal loan settlement. Following this 3000-word guide religiously helped me get my first home loan approval recently.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Verma" },
-                        "datePublished": "2026-04-22",
-                        "reviewBody": "The most comprehensive resource for CIBIL improvement in India. The FAQ section answered all my doubts about gold loans and fixed deposits.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -217,7 +151,6 @@ export default function ImproveCibilAfterSettlementPage() {
         { id: "professional-help", title: "Professional Assistance" },
         { id: "future-outlook", title: "Future Outlook 2026" },
         { id: "recovery-timeline", title: "Recovery Timeline" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -530,58 +463,7 @@ export default function ImproveCibilAfterSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16 text-center">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Credit Recovery Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose text-left">
-                                {[
-                                    {
-                                        name: "Arjun Sharma",
-                                        loc: "Delhi",
-                                        outcome: "Score Reached 745",
-                                        story: "After my credit card settlement, my score dropped to 580. SettleLoans helped me navigate the NOC process and within 14 months, I am back at 745. Their advice on secured cards was a game changer."
-                                    },
-                                    {
-                                        name: "Deepa Nair",
-                                        loc: "Bangalore",
-                                        outcome: "Status Changed to Closed",
-                                        story: "The strategy to convert settled to closed status actually works. It took some time and negotiation, but my CIBIL report is clean now. Highly recommend their expert guide."
-                                    },
-                                    {
-                                        name: "Rohan Gupta",
-                                        loc: "Mumbai",
-                                        outcome: "Loan Eligibility Regained",
-                                        story: "Clear, actionable steps. No generic advice. The section on credit utilization helped me understand why my score was stagnant. Now it is rising every month."
-                                    },
-                                    {
-                                        name: "Sneha Patil",
-                                        loc: "Pune",
-                                        outcome: "Home Loan Approved",
-                                        story: "I was hopeless after a personal loan settlement. Following this 3000-word guide religiously helped me get my first home loan approval recently."
-                                    },
-                                    {
-                                        name: "Amit Verma",
-                                        loc: "Chennai",
-                                        outcome: "Gold Loan Strategy Success",
-                                        story: "The most comprehensive resource for CIBIL improvement in India. The FAQ section answered all my doubts about gold loans and fixed deposits."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

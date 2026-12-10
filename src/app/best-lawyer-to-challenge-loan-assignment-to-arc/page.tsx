@@ -53,35 +53,11 @@ export default function ChallengeARCPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-to-challenge-loan-assignment-to-arc#article",
                 "headline": "Best Lawyer to Challenge Loan Assignment to ARC: A Definitive Guide to Invalidating Debt Transfers",
                 "description": "Comprehensive legal framework for contesting loan sales to ARCs. Analysis of Section 5 of SARFAESI Act, registration requirements, and RBI fair practices.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-to-challenge-loan-assignment-to-arc#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-to-challenge-loan-assignment-to-arc#product",
-                "name": "ARC Assignment Challenge Service",
-                "description": "Specialized legal services to investigate and challenge the legality of loan transfers from banks to ARCs in DRT.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "960"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Khanna" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "We successfully challenged the ARC's locus standi because the assignment deed was not registered properly. Saved our property!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -191,7 +167,6 @@ export default function ChallengeARCPage() {
         { id: "drt-procedures", title: "DRT Strategy & SA" },
         { id: "locus-standi", title: "Challenging Locus Standi" },
         { id: "negotiation-arc", title: "Negotiating with ARCs" },
-        { id: "success-stories", title: "Real Victories" },
         { id: "comprehensive-faq", title: "ARC Legal FAQs" }
     ];
 
@@ -477,42 +452,7 @@ export default function ChallengeARCPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh Khanna",
-                                        loc: "Mumbai",
-                                        outcome: "ARC Assignment Declared Invalid",
-                                        story: "An ARC tried to take over my hotel. SettleLoans identified that the assignment deed from the private bank was not registered in Mumbai. The DRT granted a complete stay, and the ARC had to withdraw their notice entirely."
-                                    },
-                                    {
-                                        name: "Sunrise Agro",
-                                        loc: "Hyderabad",
-                                        outcome: "Settle for 50% of the ARC Demand",
-                                        story: "The ARC was demanding ₹12 Cr. After we filed an SA challenging the bidding process and the valuation gaps, they agreed to settle for ₹6.5 Cr in a one-time payment. We saved our business and our dignity."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">

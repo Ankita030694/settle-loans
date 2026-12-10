@@ -43,15 +43,11 @@ export default function GovernmentApprovedFAQ() {
                 "@id": "https://www.settleloans.in/faqs/government-approved-loan-settlement-services-online#article",
                 "headline": "Government-Approved Loan Settlement Services in India: The Definitive Guide",
                 "description": "Learn about the legal framework governing loan settlements in India, including RBI June 2023 circulars and Lok Adalat sessions.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Research" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2025-02-22",
-                "dateModified": "2025-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -61,18 +57,6 @@ export default function GovernmentApprovedFAQ() {
                     { "@type": "Question", "name": "Do I need a lawyer for a Lok Adalat settlement?", "acceptedAnswer": { "@type": "Answer", "text": "While not mandatory, having a legal firm represent you significantly improves your chances of getting a higher waiver and ensures the legal wording of the 'Award' protects you." } },
                     { "@type": "Question", "name": "Can a bank refuse a settlement offer?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, a bank has the right to refuse. However, if you prove genuine hardship, RBI guidelines encourage banks to accept a reasonable compromise to minimize their recovery costs." } }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/government-approved-loan-settlement-services-online#service",
-                "name": "Legal Debt Resolution Consultation",
-                "description": "Professional legal guidance on participating in Lok Adalats and leveraging RBI compromise settlement guidelines.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "2100"
-                }
             }
         ]
     };
@@ -128,18 +112,11 @@ export default function GovernmentApprovedFAQ() {
                                 { id: "rbi-guidelines", title: "RBI Framework 2025" },
                                 { id: "lok-adalat", title: "Lok Adalat System" },
                                 { id: "case-law", title: "Landmark Case Law" },
-                                { id: " constitutional-rights", title: "Constitutional Rights" },
                                 { id: "historical-context", title: "History of Debt Laws" },
                                 { id: "ombudsman-role", title: "Ombudsman Framework" },
                                 { id: "sarfaesi-act", title: "The SARFAESI Act" },
                                 { id: "ibc-individual", title: "IBC & Individual Debt" },
                                 { id: "fair-practices", title: "Fair Practice Code" },
-                                { id: "judicial-precedents", title: "Judicial Precedents" },
-                                { id: "consumer-protection", title: "Consumer Rights" },
-                                { id: "ots-schemes", title: "One-Time Settlements" },
-                                { id: "legal-aid", title: "National Legal Aid" },
-                                { id: "myth-busting", title: "Legal Myth Busting" },
-                                { id: "path-forward", title: "The Legal Path Forward" },
                                 { id: "faqs", title: "Legal Expert FAQs" }
                             ]}
                         />
@@ -298,7 +275,7 @@ export default function GovernmentApprovedFAQ() {
                                 The Integrated Ombudsman Scheme: Your Direct Path to Justice
                             </h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                If you are a victim of "unfair banking practices," the RBI's Integrated Ombudsman Scheme, 2021, is your most powerful government-approved tool. This scheme consolidated the existing ombudsman for Banks, NBFCs, and Digital Transactions into one single platform.
+                                If you are a victim of "unfair banking practices," the RBI's Integrated Ombudsman Scheme (now the Reserve Bank - Integrated Ombudsman Scheme, 2026, in force since 1 July 2026) is your most powerful government-approved tool. Its 2021 predecessor consolidated the existing ombudsman schemes for Banks, NBFCs, and Digital Transactions into one single platform, and complaints are filed at cms.rbi.org.in.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 What qualifies as a grievance? If a bank refuses to issue your NOC after you've paid the settlement amount, if they continue to report you as a 'Defaulter' instead of 'Settled', or if they fail to stop their third-party agents from bothering your family, the Ombudsman can intervene. The process is completely free for the borrower, and the Ombudsman has the power to award compensation of up to ₹20 Lakh for the loss suffered and up to ₹1 Lakh for mental agony.
@@ -316,7 +293,7 @@ export default function GovernmentApprovedFAQ() {
                                 For those with home loans or vehicle loans, the legal terrain is heavily influenced by the SARFAESI (Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest) Act, 2002. This act provides banks with the power to take possession of a secured asset if the borrower defaults for 90 days.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                However, SARFAESI also provides the borrower with "Right to Object." Under Section 13(3A), a borrower has the right to send a representation or objection to the bank's demand notice. The bank is legally bound to reply within 15 days, explaining why they have accepted or rejected the objection. Professional firms like AMA Legal Solutions leverage these technicalities to force banks into a settlement discussion rather than an auction.
+                                However, SARFAESI also provides the borrower with "Right to Object." Under Section 13(3A), a borrower has the right to send a representation or objection to the bank's demand notice. The bank is legally bound to reply within 15 days, explaining why they have accepted or rejected the objection. Professional firms like AMA Legal Solutions leverage these technicalities to force banks into a settlement discussion rather than an auction. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                             </p>
                         </section>
 
@@ -353,31 +330,7 @@ export default function GovernmentApprovedFAQ() {
 
                         <CompanyComparison />
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Rajesh Khanna",
-                                    loc: "New Delhi",
-                                    loan: "Bank OD: ₹22L",
-                                    res: "Lok Adalat Victory",
-                                    story: "The bank was threatening to auction my shop. SettleLoans' legal team guided me to the National Lok Adalat. Under the supervision of a judge, we settled for 12L in 3 installments. The official Lok Adalat stamp gave me the closure I needed."
-                                },
-                                {
-                                    name: "Meera Nair",
-                                    loc: "Chennai",
-                                    loan: "Personal Loan: ₹4L",
-                                    res: "RBI Policy Benefit",
-                                    story: "I lost my IT job and couldn't pay EMIs. I sent an official email citing the June 2023 RBI circular. The bank initially ignored me, but once my legal advisor followed up, they offered a 50% waiver. Knowing the official rules is power."
-                                },
-                                {
-                                    name: "Sanjay Gupta",
-                                    loc: "Ahmedabad",
-                                    loan: "Credit Card Debt: ₹8L",
-                                    res: "Fair Practice Shield",
-                                    story: "Recovery agents were calling my office. I used the RBI Fair Practice Code templates provided by my resolution partner. The calls stopped within 48 hours. Legal protection is real and it works."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="otsu-schemes" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -425,24 +378,7 @@ export default function GovernmentApprovedFAQ() {
                             <p>Disclaimer: This guide provides general legal information and does not constitute formal legal advice. Laws and RBI guidelines are subject to change. Always consult with a registered legal professional before making financial decisions. Loan settlement results in a 'Settled' status on credit reports.</p>
                         </div>
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Suresh Menon",
-                                    loc: "Kochi",
-                                    loan: "Bank Loan - ₹12 Lakhs",
-                                    res: "Lok Adalat Settlement",
-                                    story: "I was confused about the legalities. SettleLoans helped me navigate the Lok Adalat session in Kochi. We settled my 12L loan for 4.5L with a government-recognized award letter."
-                                },
-                                {
-                                    name: "Meenakshi Iyer",
-                                    loc: "Chennai",
-                                    loan: "Credit Card Debt - ₹4 Lakhs",
-                                    res: "RBI Guideline Settlement",
-                                    story: "The bank was refusing my request. My legal advisor used the latest RBI circular to force a compromise discussion. Finally settled for 1.4L."
-                                }
-                            ]}
-                        />
+                        
 
                         {/* Bottom CTA */}
 

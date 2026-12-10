@@ -89,7 +89,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
     { id: 'mslsa-lok-adalat-mechanics', title: '4. MSLSA Lok Adalat Mechanics' },
     { id: 'compact-infographic-banner', title: '5. Legal Defense Blueprint' },
     { id: 'step-by-step-defense-protocol', title: '6. 5-Stage Settlement Protocol' },
-    { id: 'npv-accounting-and-waivers', title: '7. NPV Formulas & 40-70% Waivers' },
+    { id: 'npv-accounting-and-waivers', title: '7. NPV Formulas & How Waivers Are Decided' },
     { id: 'anti-harassment-bombay-hc', title: '8. Anti-Harassment & Bombay HC Rules' },
     { id: 'sanction-letter-verification', title: '9. Sanction Letter vs ₹0 NDC' },
     { id: 'mumbai-court-directory-matrix', title: '10. Mumbai Court Matrix & Channels' },
@@ -135,7 +135,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
       question: "Can Mumbai, Thane, or Navi Mumbai Police arrest me for defaulting on an unsecured personal loan?",
       answer: (
         <p>
-          <strong>No. Defaulting on an unsecured personal loan is strictly a civil breach of contract</strong> under the Indian Contract Act, 1872. The Mumbai Police, Thane Police Commissionerate, and Navi Mumbai Police have zero statutory authority to arrest, detain, or summon borrowers over pure financial defaults. If collection agencies file frivolous Section 420 IPC complaints, your advocate can cite Supreme Court mandates in <em>Arnesh Kumar v. State of Bihar</em> to dismiss them immediately.
+          <strong>No. Defaulting on an unsecured personal loan is strictly a civil breach of contract</strong> under the Indian Contract Act, 1872. The Mumbai Police, Thane Police Commissionerate, and Navi Mumbai Police have zero statutory authority to arrest, detain, or summon borrowers over pure financial defaults. If collection agencies file frivolous Section 318(4) BNS (formerly Section 420 IPC) complaints, your advocate can cite Supreme Court mandates in <em>Arnesh Kumar v. State of Bihar</em> to dismiss them immediately.
         </p>
       )
     },
@@ -159,7 +159,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
       question: "How do legal advocates protect Mumbai professionals from recovery agent visits at corporate offices?",
       answer: (
         <p>
-          Advocates issue formal Cease-and-Desist legal notices citing RBI Master Directions on Recovery Agents, Section 35A of the Banking Regulation Act, and landmark Bombay High Court rulings. The notice explicitly warns the bank and its agency against visiting corporate workplaces in BKC, Nariman Point, or Mindspace Malad. If unauthorized visits occur, advocates initiate criminal complaints for criminal intimidation and lodge formal grievances with the RBI Banking Ombudsman.
+          Advocates issue formal Cease-and-Desist legal notices citing RBI Master Directions on Recovery Agents, Section 35A of the Banking Regulation Act, and landmark Bombay High Court rulings. The notice explicitly warns the bank and its agency against visiting corporate workplaces in BKC, Nariman Point, or Mindspace Malad. If unauthorized visits occur, advocates initiate criminal complaints for criminal intimidation and lodge formal grievances with the RBI Ombudsman.
         </p>
       )
     },
@@ -241,7 +241,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Facing legal notices, Section 138/25 summons, or aggressive recovery agents across Mumbai, Thane, or Navi Mumbai? Retain experienced debt settlement advocates to secure binding compromise decrees and 40% to 70% debt waivers under RBI guidelines.
+            Facing legal notices, Section 138/25 summons, or aggressive recovery agents across Mumbai, Thane, or Navi Mumbai? Our debt settlement advocates negotiate compromise settlements and represent you before Lok Adalat; settlement amounts depend on the lender and your case, and nothing is guaranteed.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -317,7 +317,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
                 <span>Mumbai MMR Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Facing loan litigation across Fort, Esplanade, Bandra, Borivali, or Thane? Experienced Mumbai debt advocates provide court defense, halt workplace harassment in BKC/Lower Parel, and secure 40%–70% OTS waivers backed by unappealable MSLSA Lok Adalat decrees.
+                Facing loan litigation across Fort, Esplanade, Bandra, Borivali, or Thane? Experienced Mumbai debt advocates provide court defense, act against workplace harassment in BKC/Lower Parel, and negotiate OTS settlements, including before MSLSA Lok Adalats. Outcomes depend on the lender and your case.
               </p>
             </div>
           </aside>
@@ -341,19 +341,19 @@ export default function PersonalLoanSettlementMumbaiClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Court Summons &amp; Bail Defense:</strong> Section 138 NI Act or Section 25 PSSA summons issued by Ballard Pier, Esplanade, Bandra, or Borivali courts are bailable matters where your advocate secures bail on day one, halting coercive warrants.
+                    <strong>Court Summons &amp; Bail Defense:</strong> Section 138 NI Act or Section 25 PSSA summons issued by Ballard Pier, Esplanade, Bandra, or Borivali courts are bailable matters where your advocate can apply for bail at the first appearance, avoiding coercive warrants.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>40%–70% OTS Debt Waivers:</strong> High-ticket salaried corporate borrowers facing financial hardship qualify for 40% to 70% principal waivers and 100% penal interest relief based on RBI IRACP provisioning and Net Present Value (NPV) formulas.
+                    <strong>OTS Debt Waivers:</strong> High-ticket salaried corporate borrowers facing financial hardship may be offered principal waivers and penal interest relief, which lenders assess against RBI IRACP provisioning and Net Present Value (NPV) formulas. The amount varies by lender and case.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Unappealable MSLSA Lok Adalat Decrees:</strong> Compromise settlements executed at Maharashtra State Legal Services Authority Lok Adalats function as final Civil Court decrees under Section 21 of the LSA Act, 1987, securing permanent ₹0 NDC closure.
+                    <strong>Unappealable MSLSA Lok Adalat Decrees:</strong> Compromise settlements executed at Maharashtra State Legal Services Authority Lok Adalats function as final Civil Court decrees under Section 21 of the LSA Act, 1987, with no appeal. Get the ₹0 NDC in writing once you pay.
                   </span>
                 </li>
               </ul>
@@ -497,7 +497,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Takeaway:</strong> Professional Mumbai advocate representation eliminates recovery harassment, dismisses Section 138/25 summons, and delivers 40%–70% OTS waivers backed by unappealable MSLSA Lok Adalat decrees.</span>
+                    <span><strong>Key Takeaway:</strong> Professional Mumbai advocate representation acts against recovery harassment, defends Section 138/25 summons, and negotiates OTS settlements, including MSLSA Lok Adalat awards that cannot be appealed. Outcomes depend on the lender and your case.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -542,7 +542,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
                 <span>6. Banking Accounting &amp; NPV Mechanics</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Banking NPA Accounting Rules, NPV Calculations &amp; Securing 40%–70% Waivers
+                Banking NPA Accounting Rules, NPV Calculations &amp; How Waivers Are Decided
               </h2>
               <p className="text-base text-slate-700 leading-relaxed mb-4">
                 To negotiate maximum debt waivers with public and private sector banks in Mumbai, one must understand how Indian banking institutions account for non-performing assets (NPAs). Under Reserve Bank of India Master Directions on Prudential Norms on Income Recognition, Asset Classification and Provisioning, a loan account where EMI payments remain overdue for more than 90 days is classified as a Non-Performing Asset (Substandard). As default delinquency crosses 12 months, the account transitions into Doubtful and ultimately Loss asset categories.
@@ -816,7 +816,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/personal-loan-settlement-delhi-ncr"
+                  href="/loan-settlement/delhi"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Delhi NCR
@@ -870,7 +870,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
                   Can Bank Seize Property for Personal Loan
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Bank Personal Loan Settlement
@@ -902,7 +902,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish is a seasoned banking law strategist who has advised on over 1,400+ debt settlement cases across Ballard Pier, Esplanade, Bandra, Borivali, and Thane courts. He specializes in MSLSA Lok Adalat conciliation, Section 138/25 defense, and RBI Fair Practices enforcement.
+                Ashish is a seasoned banking law strategist who has advised on debt settlement cases across Ballard Pier, Esplanade, Bandra, Borivali, and Thane courts. He specializes in MSLSA Lok Adalat conciliation, Section 138/25 defense, and RBI Fair Practices enforcement.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -970,7 +970,7 @@ export default function PersonalLoanSettlementMumbaiClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete tracking until official No Dues Certificates are delivered and pending criminal/civil proceedings are formally withdrawn.
+                    <strong>NDC follow-up:</strong> Tracking of No Dues Certificate requests and of the formal withdrawal of pending criminal/civil proceedings after payment.
                   </span>
                 </li>
               </ul>

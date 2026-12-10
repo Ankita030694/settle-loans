@@ -124,120 +124,14 @@ const jsonLdGraph = {
       "headline": "Medical Emergency Loan Default Settlement Guide: Settle Bank Debt on Compassionate Grounds",
       "description": "A comprehensive strategic and legal blueprint on resolving defaulted personal loans and credit cards caused by critical illness or emergency hospitalization, compiling an evidentiary medical hardship portfolio, halting recovery harassment, and securing a formal bank OTS sanction letter.",
       "image": "https://www.settleloans.in/images/infographics/medical-emergency-loan-default-settlement.jpg",
-      "datePublished": "2026-08-25T10:00:00+05:30",
-      "dateModified": "2026-08-25T10:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/medical-emergency-loan-default-settlement#webpage",
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra",
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg",
-        },
-      },
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/medical-emergency-loan-default-settlement#service",
-      "name": "SettleLoans - Medical Emergency & Compassionate Hardship Loan Settlement Advisory",
-      "description": "Specialized legal and financial talks advisory for settling defaulted unsecured personal loans and credit cards caused by catastrophic medical expenses, critical illness, or severe accidents under RBI compromise settlement frameworks.",
-      "url": "https://www.settleloans.in/medical-emergency-loan-default-settlement",
-      "image": "https://www.settleloans.in/images/infographics/medical-emergency-loan-default-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN",
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1",
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Nambiar",
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Following an emergency triple bypass cardiac surgery in Chennai, my family exhausted all life savings and retirement fixed deposits on ICU hospital bills totaling over ₹14 Lakhs. I had ₹16 Lakhs in unsecured personal loans with ongoing monthly EMIs of ₹58,000 that became impossible to service while I was medically incapacitated. Third-party collection agents began harassing my wife while I was still recuperating. SettleLoans intervened immediately, served formal legal cease-and-desist notices to stop harassment, and compiled an irrefutable medical hardship portfolio with my surgical discharge summaries and hospital invoices. They represented me before the bank's Zonal Stressed Assets Committee, securing a 64% principal haircut and complete 100% waiver of penal interest. Stamped OTS sanction letters and ₹0 NDCs were delivered smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1",
-          },
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh",
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "My father's stage-3 cancer treatments in Mumbai drained ₹22 Lakhs in out-of-pocket medical expenditures after health insurance rejected key chemotherapy riders. I defaulted on two credit cards and an ₹8.5 Lakh personal loan. When NACH debits bounced, the bank issued aggressive Section 25 PSSA legal notices threatening court prosecution. SettleLoans replied to the statutory notices within the 15-day window, showing absolute bona fide medical hardship with oncological treatment records. They negotiated directly with the head office credit committee, achieving a 70% debt waiver across my entire portfolio. An absolute lifesaver for families struck by severe illness.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1",
-          },
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sengupta",
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "A severe multi-trauma road accident left me bedridden for 9 months in Kolkata, destroying my consultancy income and leaving me with ₹11.2 Lakhs in unserviceable bank debt. The bank's recovery agents threatened to visit my home daily. SettleLoans stepped in, took complete control of creditor notices, and invoked RBI Master Directions on Compassionate Compromise Settlements. The bank authorized an OTS of ₹3.9 Lakhs in two structured installments. Their advocate team ensured I received the stamped No Dues Certificate within 20 days of payment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1",
-          },
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Agarwal",
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My husband suffered a sudden cerebral stroke resulting in long-term neurological paralysis and loss of primary household income. With ₹9.4 Lakhs in personal loan debt, we were terrified of bank legal actions. SettleLoans prepared a compassionate grounds hardship petition backed by medical superintendent certificates and zero-income IT returns. The bank waived ₹6.1 Lakhs, allowing us to close the entire obligation cleanly. Ethical, compassionate, and legally brilliant advisory.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1",
-          },
-        },
-      ],
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
     {
       "@type": "FAQPage",
@@ -312,7 +206,7 @@ const jsonLdGraph = {
           "name": "What key clauses must be verified in the bank's medical OTS sanction letter before paying?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Before disbursing any payment, verify that the sanction letter: (1) Is issued on authentic bank letterhead with an authorized officer's signature and branch seal; (2) Accurately lists your loan account number and borrower name; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Affirms that full payment completely extinguishes all residual claims and penal charges; and (5) Guarantees issuance of a ₹0 No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60.",
+            "text": "Before disbursing any payment, verify that the sanction letter: (1) Is issued on authentic bank letterhead with an authorized officer's signature and branch seal; (2) Accurately lists your loan account number and borrower name; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Affirms that full payment completely extinguishes all residual claims and penal charges; and (5) Commits in writing to issuing a No Dues Certificate or closure letter after payment (no RBI rule sets an NDC timeline for unsecured loans, so get this in writing and check your credit report afterwards).",
           },
         },
         {
@@ -325,21 +219,7 @@ const jsonLdGraph = {
         },
       ],
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg",
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans",
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
   ],
 };
 
@@ -355,7 +235,6 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
     { id: "step-by-step-medical-settlement-protocol", title: "8. Step-by-Step Settlement Protocol" },
     { id: "sanction-letter-audit-ndc-mandate", title: "9. Sanction Letter Forensics & ₹0 NDC" },
     { id: "comparative-matrix-credit-recovery", title: "10. Comparative Matrix & CIBIL Rebuilding" },
-    { id: "company-resolution-section", title: "11. SettleLoans Legal Defense & Advisory" },
     { id: "faqs", title: "12. Frequently Asked Questions" },
   ];
 
@@ -394,7 +273,7 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
     },
     {
       question: "What key clauses must be verified in the bank's medical OTS sanction letter before paying?",
-      answer: "Before disbursing any payment, verify that the sanction letter: (1) Is issued on authentic bank letterhead with an authorized officer's signature and branch seal; (2) Accurately lists your loan account number and borrower name; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Affirms that full payment completely extinguishes all residual claims and penal charges; and (5) Guarantees issuance of a ₹0 No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60.",
+      answer: "Before disbursing any payment, verify that the sanction letter: (1) Is issued on authentic bank letterhead with an authorized officer's signature and branch seal; (2) Accurately lists your loan account number and borrower name; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Affirms that full payment completely extinguishes all residual claims and penal charges; and (5) Commits in writing to issuing a No Dues Certificate or closure letter after payment (no RBI rule sets an NDC timeline for unsecured loans, so get this in writing and check your credit report afterwards).",
     },
     {
       question: "How does settling a loan due to medical emergency affect your CIBIL score and how can you rebuild it?",
@@ -481,7 +360,7 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -559,7 +438,7 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 No Dues Certificate:</strong> Under RBI Circular RBI/2023-24/60, lenders must issue an authentic stamped No Dues Certificate (NDC) within 30 days of settlement payment under a statutory delay penalty of ₹5,000 per day.</span>
+                  <span><strong>Written Closure Confirmation:</strong> For unsecured loans there is no RBI-mandated No Dues Certificate timeline, so insist on a written settlement letter and a closure/NDC confirmation, then check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires original property documents to be returned within 30 days of full repayment or settlement.</span>
                 </li>
               </ul>
             </div>
@@ -930,33 +809,33 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Commitment */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Forensics &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Forensics &amp; ₹0 NDC Commitment</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                OTS Sanction Letters: 5 Key Clauses & ₹0 NDC Mandate
+                OTS Sanction Letters: 5 Key Clauses & ₹0 NDC Commitment
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A dangerous trap facing medically distressed borrowers is relying on verbal settlement promises or WhatsApp messages. Tele-callers trick borrowers into depositing token payments of ₹25,000 to ₹50,000, promising account closure. The bank then credits this token against penal interest, leaving the principal balance active and compounding.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee absolute legal closure, borrowers must ensure that their <strong>OTS Sanction Letter</strong> satisfies five mandatory forensic parameters before paying any settlement consideration:
+                To protect your legal closure, borrowers must ensure that their <strong>OTS Sanction Letter</strong> satisfies five mandatory forensic parameters before paying any settlement consideration:
               </p>
               <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-4 text-base">
                 <li><strong>Authentic Corporate Stationery &amp; Signatures:</strong> The sanction letter must be issued on official bank letterhead, bearing the physical signature, employee identification number, designation, and official seal of an authorized Credit Manager, Assistant General Manager (AGM), or Zonal Recovery Head.</li>
                 <li><strong>Accurate Borrower &amp; Loan Details:</strong> The letter must correctly state the borrower&apos;s full legal name, registered PAN card number, and exact loan account number.</li>
                 <li><strong>Clear Settlement Figures &amp; Payment Schedule:</strong> The approved compromise sum must be specified in clear numbers and words, along with exact due dates. Any installment schedule must be clearly defined without ambiguous penal clawback clauses.</li>
                 <li><strong>Complete Extinguishment of Residual Liabilities:</strong> The letter must contain a definitive legal clause confirming that upon receipt of the agreed settlement sum, all residual principal balances, accumulated interest, and legal expenses stand fully and irrevocably waived, with zero further claims enforceable.</li>
-                <li><strong>Guaranteed Delivery of Zero-Balance No Dues Certificate:</strong> The sanction letter must stipulate that a formal, stamped No Dues Certificate (NDC) and closure statement will be delivered within 30 calendar days of payment.</li>
+                <li><strong>Written Commitment to Issue a No Dues Certificate:</strong> The sanction letter should state that a formal, stamped No Dues Certificate (NDC) and closure statement will be issued after payment, ideally with a date. No RBI rule fixes this timeline for unsecured loans, so get it in writing.</li>
               </ul>
               <div className="bg-emerald-50 border-l-4 border-emerald-500 p-5 rounded-r-xl my-6">
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <div className="text-xs sm:text-sm text-emerald-900 leading-relaxed">
-                    <strong>RBI Statutory Penalty for Delayed NDC:</strong> Under Reserve Bank of India Circular <em>RBI/2023-24/60 (Responsible Lending Conduct - Release of Movable / Immovable Property Documents / NDC on Repayment)</em>, regulated entities are legally mandated to issue the No Dues Certificate and update all credit information companies (CIBIL, Experian, Equifax, CRIF) within <strong>30 calendar days</strong> of settlement payment. If the bank fails to deliver the NDC within 30 days without lawful justification, it is statutorily liable to pay relief of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                    <strong>What RBI Circular RBI/2023-24/60 Actually Covers:</strong> Reserve Bank of India Circular <em>RBI/2023-24/60 (Responsible Lending Conduct - Release of Movable / Immovable Property Documents on Repayment/Settlement of Personal Loans, 13 September 2023)</em> requires lenders to return original property documents within <strong>30 days</strong> of full repayment or settlement, and to pay <strong>₹5,000 per day</strong> for any delay caused by the lender. It does not cover No Dues Certificates for unsecured loans: for those, insist on a written settlement letter and a closure/NDC confirmation, and check your credit report after payment.
                   </div>
                 </div>
               </div>
@@ -1097,7 +976,7 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>RBI Master Circular:</strong> Responsible Lending Conduct – Release of Movable / Immovable Property Documents / NDC on Repayment (RBI/2023-24/60)
+                    <strong>RBI Circular:</strong> Responsible Lending Conduct – Release of Movable / Immovable Property Documents on Repayment/Settlement of Personal Loans (RBI/2023-24/60, 13 September 2023)
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1119,7 +998,7 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Grievance Redressal for Coercive Recovery &amp; Hardship Disputes
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Grievance Redressal for Coercive Recovery &amp; Hardship Disputes
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1300,7 +1179,7 @@ export default function MedicalEmergencyLoanDefaultSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> Continuous tracking until your stamped No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> Continuous tracking until your stamped No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

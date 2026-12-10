@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "How to Stop Bajaj Finance Recovery Harassment: ₹3 Lakh Workplace Visit Case Study & Legal Cease-and-Desist",
       "description": "A comprehensive proof-of-concept case study detailing how SettleLoans defended a corporate employee against unauthorized recovery agent office visits by Bajaj Finance and negotiated an official 55% OTS debt waiver.",
       "image": "https://www.settleloans.in/images/infographics/case-study-bajaj-finance-harassment-stopped.jpg",
-      "datePublished": "2026-08-22T12:50:00+05:30",
-      "dateModified": "2026-08-22T12:50:00+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-bajaj-finance-harassment-stopped#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-bajaj-finance-harassment-stopped#service",
-      "name": "SettleLoans - Bajaj Finance Harassment Defense & Debt Settlement",
-      "description": "Specialized legal representation to stop NBFC recovery agent harassment, serve statutory RBI cease-and-desist notices, and negotiate One-Time Settlement (OTS) waivers.",
-      "url": "https://www.settleloans.in/case-study-bajaj-finance-harassment-stopped",
-      "image": "https://www.settleloans.in/images/infographics/case-study-bajaj-finance-harassment-stopped.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikram Malhotra"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "Recovery agents from a third-party agency representing Bajaj Finance showed up at my Hinjawadi office reception, threatening my career and humiliating me before coworkers for an overdue ₹3 Lakh loan. SettleLoans stepped in within 2 hours, issued a stinging legal cease-and-desist notice to Bajaj's Principal Nodal Officer, and stopped all physical visits instantly. They subsequently settled my entire loan for ₹1.35 Lakhs with official NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Kulkarni"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "I was receiving 30+ threatening phone calls a day and unscheduled house visits from Bajaj recovery personnel. SettleLoans invoked RBI Master Directions on outsourcing and redirected all creditor communication to their legal desk. They got my ₹4.5 Lakh personal loan settled for ₹2 Lakhs with complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "When Bajaj Finance outsourced my account to aggressive collection agents who started contacting my relatives, SettleLoans drafted an Ombudsman complaint and statutory legal notice. The harassment stopped within 24 hours, and we finalized an OTS at a 58% principal discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Vardhan"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "The fear of recovery agents landing at my workplace was causing severe panic attacks. SettleLoans took over legal representation immediately, served formal notices under the Indian Penal Code and RBI guidelines, and secured an authentic Bajaj Finance settlement letter within 40 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -221,7 +115,7 @@ const jsonLdGraph = {
           "name": "How does a legal cease-and-desist notice stop Bajaj Finance recovery harassment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A formal legal cease-and-desist notice drafted by a debt defense advocate formally places Bajaj Finance and its third-party recovery agencies on statutory record for violations of the RBI Master Directions, the IT Act, and the Indian Penal Code (criminal intimidation, extortion, and defamation). It directs the lender to halt all unannounced physical visits, cease contacting third parties, and route all future communication exclusively through the borrower's appointed legal counsel."
+            "text": "A formal legal cease-and-desist notice drafted by a debt defense advocate formally places Bajaj Finance and its third-party recovery agencies on statutory record for violations of the RBI Master Directions, the IT Act, and the Bharatiya Nyaya Sanhita, which replaced the Indian Penal Code (criminal intimidation, extortion, and defamation). It directs the lender to halt all unannounced physical visits, cease contacting third parties, and route all future communication exclusively through the borrower's appointed legal counsel."
           }
         },
         {
@@ -245,7 +139,7 @@ const jsonLdGraph = {
           "name": "Where can a borrower file a formal complaint against Bajaj Finance recovery harassment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Borrowers can file complaints through four escalating channels: (1) Bajaj Finance Principal Nodal Officer (PNO) and Chief Grievance Redressal Officer; (2) The Reserve Bank of India (RBI) Integrated Ombudsman Portal (cms.rbi.org.in); (3) The local police station or Cyber Crime Cell for criminal intimidation (Section 503/506 IPC); and (4) The National Consumer Disputes Redressal Commission (NCDRC) for deficiency of service and harassment damages."
+            "text": "Borrowers can file complaints through four escalating channels: (1) Bajaj Finance Principal Nodal Officer (PNO) and Chief Grievance Redressal Officer; (2) The Reserve Bank of India (RBI) Integrated Ombudsman Portal (cms.rbi.org.in); (3) The local police station or Cyber Crime Cell for criminal intimidation (Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC)); and (4) The National Consumer Disputes Redressal Commission (NCDRC) for deficiency of service and harassment damages."
           }
         },
         {
@@ -261,7 +155,7 @@ const jsonLdGraph = {
           "name": "What should be verified in a Bajaj Finance OTS Sanction Letter before paying settlement funds?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Borrowers must verify that: (1) The settlement letter is generated on official Bajaj Finance Limited letterhead bearing authorized digital signatures and employee codes; (2) The letter explicitly states the exact settlement amount (e.g., ₹1,35,000) as full and final discharge; (3) It confirms complete waiver of remaining principal, overdue interest, and bounce charges; (4) It guarantees issuance of a No Dues Certificate (NDC) and closure of legal notices; and (5) Payment is remitted directly to the official loan account, never to agent personal accounts."
+            "text": "Borrowers must verify that: (1) The settlement letter is generated on official Bajaj Finance Limited letterhead bearing authorized digital signatures and employee codes; (2) The letter explicitly states the exact settlement amount (e.g., ₹1,35,000) as full and final discharge; (3) It confirms complete waiver of remaining principal, overdue interest, and bounce charges; (4) It commits to issuing a No Dues Certificate (NDC) and closure of legal notices; and (5) Payment is remitted directly to the official loan account, never to agent personal accounts."
           }
         },
         {
@@ -282,21 +176,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

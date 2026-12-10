@@ -111,12 +111,6 @@ const jsonLdGraph = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Services',
-          item: 'https://www.settleloans.in/services',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
           name: 'Loan Settlement Company in Salem',
           item: 'https://www.settleloans.in/personal-loan-settlement-salem',
         },
@@ -129,41 +123,16 @@ const jsonLdGraph = {
       description:
         'Strategic debt defense and loan settlement roadmap for sago merchants, steel plant ancillary vendors, and textile traders in Salem, Namakkal, and Erode.',
       image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-salem.jpg',
-      datePublished: '2026-09-05T10:00:00+05:30',
-      dateModified: '2026-09-05T10:00:00+05:30',
+      datePublished: "2026-09-05",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/personal-loan-settlement-salem#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'SettleLoans',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       '@type': 'FAQPage',
       '@id': 'https://www.settleloans.in/personal-loan-settlement-salem#faq',
@@ -234,10 +203,10 @@ const jsonLdGraph = {
         },
         {
           '@type': 'Question',
-          name: 'What is the mandatory timeline for banks to issue a No Dues Certificate under RBI directives?',
+          name: 'Is there a mandatory timeline for banks to issue a No Dues Certificate under RBI directives?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Under RBI Circular RBI/2023-24/60, all regulated lenders must issue an official stamped No Dues Certificate (NDC) and release original records within 30 calendar days of final settlement payment. Any unjustified delay obligates the lender to pay the borrower statutory compensation of ₹5,000 per day of delay.',
+            text: 'No RBI rule sets a fixed No Dues Certificate timeline for unsecured personal loans. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment.',
           },
         },
         {
@@ -246,104 +215,6 @@ const jsonLdGraph = {
           acceptedAnswer: {
             '@type': 'Answer',
             text: "Upon clearance of the agreed settlement sum, lenders report the loan status as 'Settled' with a zero balance to CIBIL and other bureaus. This ends compounding delinquency marks. Borrowers experience an initial score adjustment of 75 to 150 points, but can rebuild their score to 750+ within 18 to 24 months through disciplined secured credit usage.",
-          },
-        },
-      ],
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/personal-loan-settlement-salem#service',
-      name: 'SettleLoans - Loan Settlement Company in Salem & Legal Debt Relief',
-      description:
-        'Professional legal advocacy, Salem District Court notice defense, salary account protection, and bank OTS settlement negotiations for sago merchants, steel plant vendors, and textile traders in Western Tamil Nadu.',
-      url: 'https://www.settleloans.in/personal-loan-settlement-salem',
-      image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-salem.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Cherry Road, Hasthampatti',
-        addressLocality: 'Salem',
-        addressRegion: 'Tamil Nadu',
-        postalCode: '636007',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1940',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'S. Shanmugam',
-          },
-          datePublished: '2026-07-14',
-          reviewBody:
-            'As a wholesale sago merchant in Shevapet, uncollected vendor receivables caused me to default on ₹18.5 Lakhs in unsecured business and personal loans. Third-party recovery agents visited my godown and threatened public humiliation. SettleLoans stepped in, issued immediate cease-and-desist legal notices under RBI guidelines, and negotiated directly with the regional asset desk. They secured a 60% principal waiver with complete removal of penal interest. Outstanding professional support for Salem traders.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'V. Murugesan',
-          },
-          datePublished: '2026-06-20',
-          reviewBody:
-            'I manage an engineering fabrication unit in Omalur supplying structural steel components. A prolonged payment delay from upstream clients led to multiple loan defaults totaling ₹24 Lakhs, followed by Section 138 court notices from Hasthampatti District Court. SettleLoans advocates filed formal hardship replies, defended me before the Judicial Magistrate, and concluded an OTS sanction letter with a 62% haircut. My factory operations remained completely protected throughout.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'K. Dhanalakshmi',
-          },
-          datePublished: '2026-08-08',
-          reviewBody:
-            'Our powerloom textile enterprise in Gugai suffered heavy working capital disruption following yarn price volatility. A private bank froze our operating funds under an alleged Section 171 banker lien. SettleLoans advocates demonstrated the illegality of the lien under Section 60(1) CPC, safeguarded our commercial account, and arranged a Lok Adalat compromise decree at the Salem Combined Court Complex, resolving ₹12.8 Lakhs of debt for ₹4.9 Lakhs.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'R. Senthil Kumar',
-          },
-          datePublished: '2026-07-29',
-          reviewBody:
-            'Operating a commercial truck transport fleet across the Namakkal-Salem freight corridor, I faced immense financial strain when operating overheads surged. I had unsecured personal loans totaling ₹16 Lakhs across NBFCs that escalated to Section 25 PSSA summons. SettleLoans took over communications, stopped harassing calls to my family in Swarnapuri, and closed all loans through a transparent 55% OTS settlement.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
           },
         },
       ],
@@ -454,7 +325,7 @@ export default function Page() {
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-3.5 h-3.5 text-blue-400" />
-                <span>Updated: September 2026</span>
+                <span>Updated: 10 December 2026</span>
               </span>
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
@@ -532,7 +403,7 @@ export default function Page() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                    <span><strong>Enforceable 30-Day NDC Delivery:</strong> Lenders must issue stamped No Dues Certificates within 30 days under RBI Circular RBI/2023-24/60 or incur a daily penalty of ₹5,000.</span>
+                    <span><strong>Written NDC Confirmation:</strong> No RBI rule sets an NDC timeline for unsecured loans, so insist on a stamped No Dues Certificate in writing and check your credit report.</span>
                   </li>
                 </ul>
               </div>
@@ -710,7 +581,7 @@ export default function Page() {
                   A debt settlement must be supported by authentic documentation. Borrowers must never rely on verbal promises or informal messages from collection agents. An authentic OTS sanction letter must appear on official bank letterhead with branch seals, reference numbers, explicit debt extinguishment clauses, and written commitments to withdraw court cases.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                  Under RBI Circular RBI/2023-24/60, lenders are legally mandated to issue a No Dues Certificate (NDC) within 30 calendar days of final payment. Failure to do so incurs statutory compensation of ₹5,000 per day of delay. Credit bureaus update the record to &apos;Settled&apos; with ₹0 balance, stopping overdue compounding. Borrowers can restore credit scores to 750+ within 18 to 24 months through disciplined secured credit management.
+                  Insist on a written No Dues Certificate (NDC) after final payment. No RBI rule fixes an NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans, within 30 days). Credit bureaus update the record to &apos;Settled&apos; with ₹0 balance, stopping overdue compounding. Borrowers can restore credit scores to 750+ within 18 to 24 months through disciplined secured credit management.
                 </p>
               </section>
 
@@ -909,7 +780,7 @@ export default function Page() {
                     Salary Account Lien Shield
                   </Link>
                   <Link
-                    href="/rbi-guidelines-calling-after-7pm-complaint"
+                    href="/rbi-guidelines-calling-after-7pm"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     RBI Recovery Harassment Rules
@@ -921,7 +792,7 @@ export default function Page() {
                     Cheque Bounce Warrant Defense
                   </Link>
                   <Link
-                    href="/case-study-sbi-lok-adalat-settlement"
+                    href="/loan-settlement/sbi"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     National Lok Adalat Settlement

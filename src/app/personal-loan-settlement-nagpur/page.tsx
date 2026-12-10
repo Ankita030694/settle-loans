@@ -88,7 +88,7 @@ const jsonLdGraph = {
       url: 'https://www.settleloans.in/personal-loan-settlement-nagpur',
       name: 'Personal Loan Settlement Lawyer in Nagpur: Legal Defense & Lok Adalat OTS (2026)',
       description:
-        'Consult an expert personal loan settlement lawyer in Nagpur. Defend against recovery harassment, JMFC Nyay Mandir court notices, and negotiate 40%–70% OTS debt waivers under RBI rules.',
+        'Consult an expert personal loan settlement lawyer in Nagpur. Defend against recovery harassment, JMFC Nyay Mandir court notices, and negotiate OTS debt waivers under RBI rules.',
       breadcrumb: {
         '@id': 'https://www.settleloans.in/personal-loan-settlement-nagpur#breadcrumb',
       },
@@ -113,12 +113,6 @@ const jsonLdGraph = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Services & Legal Guides',
-          item: 'https://www.settleloans.in/services',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
           name: 'Personal Loan Settlement Lawyer in Nagpur',
           item: 'https://www.settleloans.in/personal-loan-settlement-nagpur',
         },
@@ -132,141 +126,16 @@ const jsonLdGraph = {
       description:
         'An exhaustive legal and financial manual for salaried professionals, MSME traders, and logistics entrepreneurs in Nagpur and Vidarbha. Learn Nyay Mandir court defense, Section 138/25 PSSA procedures, DLSA Nagpur Lok Adalat settlement, and RBI compromise settlement frameworks.',
       image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-nagpur.jpg',
-      datePublished: '2026-09-01T10:00:00+05:30',
-      dateModified: '2026-09-01T10:00:00+05:30',
+      datePublished: "2026-08-31",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/personal-loan-settlement-nagpur#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/personal-loan-settlement-nagpur#service',
-      name: 'SettleLoans - Personal Loan Settlement Lawyer in Nagpur & Legal Defense',
-      description:
-        'Specialized debt resolution, advocate-led bank negotiations, and District Lok Adalat representation for salaried employees, MSME traders, and commercial borrowers across Nagpur and the Vidarbha region.',
-      url: 'https://www.settleloans.in/personal-loan-settlement-nagpur',
-      image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-nagpur.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Civil Lines, Near High Court Bench',
-        addressLocality: 'Nagpur',
-        addressRegion: 'Maharashtra',
-        postalCode: '440001',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1340',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Pravin Deshmukh',
-          },
-          datePublished: '2026-06-18',
-          reviewBody:
-            'I work in MIHAN as an IT lead. Pay cuts made it hard to pay my ₹14.5 Lakhs loan. Collection agents called often. They threatened to visit my office. SettleLoans assigned an advocate right away. They sent cease-and-desist notices. They stopped all office visits. Finally, they secured a 58% OTS waiver with an official bank letter.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Rajesh Agrawal',
-          },
-          datePublished: '2026-07-12',
-          reviewBody:
-            'I run a textile shop in Gandhibagh and Sitabuldi. Delayed buyer payments led to ₹22 Lakhs in debt. The bank sent a Section 25 notice. SettleLoans defended me at Nyay Mandir Court. They represented me at Nagpur Lok Adalat. They settled the debt for ₹9.8 Lakhs with an authentic ₹0 NDC.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Sunil Wankhede',
-          },
-          datePublished: '2026-05-24',
-          reviewBody:
-            'Our workshop in Butibori MIDC faced high raw material costs. We defaulted on an ₹18 Lakhs NBFC loan. The lender made aggressive calls. SettleLoans represented us before the Zonal SARB branch. They proved genuine hardship under RBI rules. They negotiated an OTS for ₹8 Lakhs.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Anjali Kulkarni',
-          },
-          datePublished: '2026-08-08',
-          reviewBody:
-            'Medical emergencies in Ramdaspeth caused severe credit card debt. SettleLoans protected my rights. They stopped repeated NACH bounce fees. They negotiated a 62% debt waiver. I received my zero balance certificates on time.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       '@type': 'FAQPage',
       '@id': 'https://www.settleloans.in/personal-loan-settlement-nagpur#faq',
@@ -276,7 +145,7 @@ const jsonLdGraph = {
           name: 'Why do salaried professionals and business owners in Nagpur need a dedicated personal loan settlement lawyer?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nagpur is a major trade and logistics center. Tech cuts in MIHAN and shop slowdowns in Sitabuldi cause financial stress. A settlement lawyer knows RBI rules and Nyay Mandir court steps. Advocates negotiate 40% to 70% debt waivers. They protect you from recovery harassment.',
+            text: 'Nagpur is a major trade and logistics center. Tech cuts in MIHAN and shop slowdowns in Sitabuldi cause financial stress. A settlement lawyer knows RBI rules and Nyay Mandir court steps. Advocates negotiate debt waivers; the amount depends on your case. They protect you from recovery harassment.',
           },
         },
         {
@@ -308,7 +177,7 @@ const jsonLdGraph = {
           name: 'What percentage of debt waiver can borrowers in Nagpur realistically achieve through an OTS?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Banks in Nagpur assess loan age and financial distress. For unsecured personal loans and credit cards past 90 days, lenders offer 40% to 70% principal waivers. They also waive 100% of penal fees and late charges.',
+            text: 'Banks in Nagpur assess loan age and financial distress. For unsecured personal loans and credit cards past 90 days, lenders may offer principal waivers that often fall between 40% and 70%, and often waive penal fees and late charges. Nothing is guaranteed.',
           },
         },
         {
@@ -332,7 +201,7 @@ const jsonLdGraph = {
           name: 'What essential forensic checks must be conducted on a bank OTS sanction letter in Nagpur?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Before paying, verify five key items. The letter must be on official bank letterhead with a corporate seal. It must state your exact account number and loan balance. It must list the agreed settlement sum and payment dates. It must confirm withdrawal of court cases. It must promise a ₹0 NDC in 30 days.',
+            text: 'Before paying, verify five key items. The letter must be on official bank letterhead with a corporate seal. It must state your exact account number and loan balance. It must list the agreed settlement sum and payment dates. It must confirm withdrawal of court cases. It must confirm that a ₹0 NDC will be issued.',
           },
         },
         {
@@ -340,7 +209,7 @@ const jsonLdGraph = {
           name: 'How long does a bank take to deliver the No Dues Certificate (NDC) after loan settlement in Maharashtra?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Under RBI Circular RBI/2023-24/60, banks must deliver an NDC within 30 days. They must also update credit bureau files. If the lender delays without cause, it must pay ₹5,000 per day to the borrower.',
+            text: 'No RBI rule sets a fixed NDC timeline for unsecured loans. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check your credit report.',
           },
         },
       ],
@@ -370,7 +239,7 @@ export default function PersonalLoanSettlementNagpurPage() {
       question:
         'Why do salaried professionals and business owners in Nagpur need a dedicated personal loan settlement lawyer?',
       answer:
-        'Nagpur is a major trade and logistics center. Tech cuts in MIHAN and shop slowdowns in Sitabuldi cause financial stress. A settlement lawyer knows RBI rules and Nyay Mandir court steps. Advocates negotiate 40% to 70% debt waivers. They protect you from recovery harassment.',
+        'Nagpur is a major trade and logistics center. Tech cuts in MIHAN and shop slowdowns in Sitabuldi cause financial stress. A settlement lawyer knows RBI rules and Nyay Mandir court steps. Advocates negotiate debt waivers; the amount depends on your case. They protect you from recovery harassment.',
     },
     {
       question:
@@ -394,7 +263,7 @@ export default function PersonalLoanSettlementNagpurPage() {
       question:
         'What percentage of debt waiver can borrowers in Nagpur realistically achieve through an OTS?',
       answer:
-        'Banks in Nagpur assess loan age and financial distress. For unsecured personal loans and credit cards past 90 days, lenders offer 40% to 70% principal waivers. They also waive 100% of penal fees and late charges.',
+        'Banks in Nagpur assess loan age and financial distress. For unsecured personal loans and credit cards past 90 days, lenders may offer principal waivers that often fall between 40% and 70%, and often waive penal fees and late charges. Nothing is guaranteed.',
     },
     {
       question:
@@ -412,13 +281,13 @@ export default function PersonalLoanSettlementNagpurPage() {
       question:
         'What essential forensic checks must be conducted on a bank OTS sanction letter in Nagpur?',
       answer:
-        'Before paying, verify five key items. The letter must be on official bank letterhead with a corporate seal. It must state your exact account number and loan balance. It must list the agreed settlement sum and payment dates. It must confirm withdrawal of court cases. It must promise a ₹0 NDC in 30 days.',
+        'Before paying, verify five key items. The letter must be on official bank letterhead with a corporate seal. It must state your exact account number and loan balance. It must list the agreed settlement sum and payment dates. It must confirm withdrawal of court cases. It must confirm that a ₹0 NDC will be issued.',
     },
     {
       question:
         'How long does a bank take to deliver the No Dues Certificate (NDC) after loan settlement in Maharashtra?',
       answer:
-        'Under RBI Circular RBI/2023-24/60, banks must deliver an NDC within 30 days. They must also update credit bureau files. If the lender delays without cause, it must pay ₹5,000 per day to the borrower.',
+        'No RBI rule sets a fixed NDC timeline for unsecured loans. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check your credit report.',
     },
   ];
 
@@ -499,7 +368,7 @@ export default function PersonalLoanSettlementNagpurPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -544,7 +413,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 <span>Nagpur Case Crux</span>
               </div>
               <p className="leading-relaxed text-slate-700">
-                Borrowers in Nagpur can resolve heavy bank debt. Settle personal loans and credit cards legally. Our advocates secure 40% to 70% OTS waivers. We represent you at Nyay Mandir Lok Adalat. You receive an official ₹0 No Dues Certificate.
+                Borrowers in Nagpur can resolve heavy bank debt. Settle personal loans and credit cards legally. Our advocates negotiate OTS waivers. We represent you at Nyay Mandir Lok Adalat and push for an official ₹0 No Dues Certificate. Outcomes depend on your case.
               </p>
             </div>
           </aside>
@@ -565,7 +434,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Substantial OTS Debt Waivers.</strong> Unsecured loans qualify for 40% to 70% principal waivers. Banks also waive 100% of penal fees and late charges.</span>
+                  <span><strong>OTS Debt Waivers.</strong> Unsecured loans may be considered for principal waivers, and banks often waive penal fees and late charges. The amount depends on your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -577,7 +446,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Forensic Zero-Balance NDC Guarantee.</strong> Direct talks with bank SARB wings ensure genuine sanction letters. You receive a ₹0 NDC within 30 days under RBI rules.</span>
+                  <span><strong>Forensic Zero-Balance NDC Check.</strong> Direct talks with bank SARB wings help ensure genuine sanction letters. Insist on a written ₹0 NDC; no RBI rule sets a fixed timeline for it on unsecured loans.</span>
                 </li>
               </ul>
             </div>
@@ -709,7 +578,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 Unsecured personal loans have no attached property or collateral. Winning a civil decree in court takes four to seven years. It costs banks heavy legal fees.
               </p>
               <p>
-                When we submit hardship proof, the bank sees clear financial logic. Getting 30% to 60% cash today gives high value. It beats waiting years in court. This enables 40% to 70% debt waivers.
+                When we submit hardship proof, the bank sees clear financial logic. Getting cash today gives high value. It beats waiting years in court. This can enable large debt waivers, though nothing is guaranteed.
               </p>
             </section>
 
@@ -838,7 +707,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                   <div className="w-8 h-8 rounded-full bg-[#1F5EFF] text-white font-bold flex items-center justify-center text-sm flex-shrink-0 mt-0.5">3</div>
                   <div>
                     <h4 className="font-bold text-slate-900 text-base">Stage 3: Direct SARB &amp; Credit Committee Negotiations</h4>
-                    <p className="text-sm text-slate-600 mt-1">Our advocates negotiate directly with bank SARB wings in Nagpur. We use hardship evidence to secure 40% to 70% principal waivers.</p>
+                    <p className="text-sm text-slate-600 mt-1">Our advocates negotiate directly with bank SARB wings in Nagpur. We use hardship evidence to push for principal waivers.</p>
                   </div>
                 </div>
                 <div className="flex gap-4 items-start">
@@ -852,7 +721,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                   <div className="w-8 h-8 rounded-full bg-[#1F5EFF] text-white font-bold flex items-center justify-center text-sm flex-shrink-0 mt-0.5">5</div>
                   <div>
                     <h4 className="font-bold text-slate-900 text-base">Stage 5: ₹0 No Dues Certificate &amp; Credit Bureau Updation</h4>
-                    <p className="text-sm text-slate-600 mt-1">We secure your ₹0 NDC in 30 days. This follows RBI rules. We verify credit bureau zero-balance updates.</p>
+                    <p className="text-sm text-slate-600 mt-1">We follow up for your written ₹0 NDC and verify credit bureau zero-balance updates.</p>
                   </div>
                 </div>
               </div>
@@ -894,7 +763,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 </div>
               </div>
               <div className="bg-blue-50/60 border border-blue-200 p-4 rounded-xl text-xs text-blue-950">
-                <strong>RBI 30-Day NDC Mandate.</strong> Lenders must issue an NDC within 30 days under RBI rules. Delays cost the bank ₹5,000 per day in borrower compensation.
+                <strong>NDC and Property Documents.</strong> No RBI rule sets a fixed NDC timeline for unsecured loans. RBI Circular RBI/2023-24/60 (13 Sep 2023) requires pledged property documents to be returned within 30 days, with ₹5,000 per day for lender-caused delay.
               </div>
             </section>
 
@@ -988,6 +857,9 @@ export default function PersonalLoanSettlementNagpurPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm text-slate-600">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 12: Company Resolution Section */}
@@ -997,7 +869,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 <span>12. SettleLoans Legal Defense in Nagpur</span>
               </h2>
               <p>
-                SettleLoans is India's premier debt defense advisory. Our Nagpur team brings deep SARB and Nyay Mandir court defense experience. We helped 1,200+ borrowers stop harassment. We secured major OTS savings.
+                SettleLoans is a debt defense firm with in-house advocates. Our Nagpur team brings SARB and Nyay Mandir court defense experience and helps borrowers respond to harassment and negotiate OTS settlements.
               </p>
               <CompanySection />
             </section>
@@ -1263,7 +1135,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 Facing Recovery Harassment or Court Summons in Nagpur?
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Contact senior banking advocates today. Get legal protection, Nyay Mandir defense, and 40% to 70% OTS waivers.
+                Contact senior banking advocates today. Get legal protection, Nyay Mandir defense, and help negotiating an OTS.
               </p>
               <div className="pt-2">
                 <Link
@@ -1279,7 +1151,7 @@ export default function PersonalLoanSettlementNagpurPage() {
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3.5">
               <div className="font-bold text-xs uppercase tracking-wider text-slate-600 flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>SettleLoans Legal Guarantees</span>
+                <span>How SettleLoans Helps</span>
               </div>
               <ul className="space-y-2.5 text-xs text-slate-600">
                 <li className="flex items-start gap-2">
@@ -1292,7 +1164,7 @@ export default function PersonalLoanSettlementNagpurPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Official ₹0 NDC.</strong> Stamped No Dues Certificates delivered within 30 days.</span>
+                  <span><strong>Official ₹0 NDC.</strong> Follow-up until you hold a stamped No Dues Certificate.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />

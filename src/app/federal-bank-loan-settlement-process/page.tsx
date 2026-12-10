@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Federal Bank Loan Settlement: OTS Rules, Legal Defense & Haircut Guide",
       "description": "An exhaustive strategic guide on negotiating One-Time Settlements (OTS) with Federal Bank, navigating SAMD Stressed Assets desks, halting NACH bounce fees, defending Section 138/25 notices, and resolving gold loan shortfall claims.",
       "image": "https://www.settleloans.in/images/infographics/federal-bank-loan-settlement-process.jpg",
-      "datePublished": "2026-08-29T10:00:00+05:30",
-      "dateModified": "2026-08-29T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/federal-bank-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/federal-bank-loan-settlement-process#service",
-      "name": "SettleLoans - Federal Bank Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Federal Bank personal loans, business credit facilities, and gold loan shortfalls under RBI compromise settlement frameworks.",
-      "url": "https://www.settleloans.in/federal-bank-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/federal-bank-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1540",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "K. R. Venugopal"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I had a Federal Bank loan of ₹11.8 Lakhs. My Kochi export business hit a major slump. SettleLoans stopped recovery calls to my home. They took my case to the SAMD desk. I got a 54% OTS waiver with an authentic ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Mehta"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "Federal Bank auctioned my gold jewelry after crop loss. Then they claimed a ₹2.4 Lakh shortfall. SettleLoans audited the auction accounts. They settled the full debt for ₹75,000. All court threats stopped completely.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Radhika Nair"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "I lost my IT job in Bengaluru. My ₹8.5 Lakhs loan got hit with ₹1.2 Lakhs in late fees. SettleLoans sent a hardship letter to the Aluva Head Office. They got all late penalties waived. I settled at 48% of the core principal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Jignesh Patel"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "I received a Section 138 notice from Federal Bank lawyers. SettleLoans filed our financial distress reply. They represented us in Lok Adalat. We settled for ₹4.8 Lakhs on a ₹10.2 Lakhs claim. The case was withdrawn.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for Federal Bank to deliver the No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI rules, Federal Bank must issue your No Dues Certificate within 30 days of payment. They must also return all pledged papers. If the bank delays past 30 days, they must pay ₹5,000 per day to you."
+            "text": "For unsecured loans there is no RBI-mandated timeline for a No Dues Certificate, so ask Federal Bank for it in writing after payment and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires pledged property papers to be returned within 30 days, with ₹5,000 per day payable to you for delay the bank causes."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -348,7 +228,7 @@ export default function FederalBankLoanSettlementPage() {
     { id: 'rbi-anti-harassment-recovery-rules', title: '6. Recovery Practices & Anti-Harassment' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step Bank Settlement Roadmap' },
     { id: 'legal-notice-defense-138-gold-loan', title: '8. Section 138, PSSA & Gold Loan Deficit' },
-    { id: 'sanction-letter-audit-ndc-guarantee', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-guarantee', title: '9. Sanction Letter Audit & ₹0 NDC Checks' },
     { id: 'cibil-score-trajectory-rehabilitation', title: '10. CIBIL Score Recovery & 18-Month Plan' },
     { id: 'settleloans-legal-defense', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -393,7 +273,7 @@ export default function FederalBankLoanSettlementPage() {
     },
     {
       question: "What is the mandatory timeline for Federal Bank to deliver the No Dues Certificate (NDC) post-settlement?",
-      answer: "Under RBI rules, Federal Bank must issue your No Dues Certificate within 30 days of payment. They must also return all pledged papers. If the bank delays past 30 days, they must pay ₹5,000 per day to you."
+      answer: "For unsecured loans there is no RBI-mandated timeline for a No Dues Certificate, so ask Federal Bank for it in writing after payment and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires pledged property papers to be returned within 30 days, with ₹5,000 per day payable to you for delay the bank causes."
     }
   ];
 
@@ -482,7 +362,7 @@ export default function FederalBankLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -560,7 +440,7 @@ export default function FederalBankLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Getting Your ₹0 NDC.</strong> Under RBI rules, Federal Bank must issue your NDC. Delivery must happen within 30 days. Delays carry a ₹5,000 daily fine.</span>
+                  <span><strong>Getting Your ₹0 NDC.</strong> For unsecured loans there is no RBI-mandated NDC timeline. Ask Federal Bank for the NDC in writing and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -867,7 +747,7 @@ export default function FederalBankLoanSettlementPage() {
                 <div className="border-l-4 border-[#1F5EFF] pl-5 py-1">
                   <h3 className="font-bold text-slate-900 text-lg mb-1">Stage 5: Settlement Payment &amp; ₹0 NDC Delivery</h3>
                   <p className="text-slate-600 text-sm leading-relaxed">
-                    You pay the agreed sum into the bank loan account. Federal Bank closes the account. They return pledged papers. They deliver the No Dues Certificate within 30 days.
+                    You pay the agreed sum into the bank loan account. Federal Bank closes the account. They return pledged papers (within 30 days for secured loans under RBI Circular RBI/2023-24/60). Ask for the No Dues Certificate in writing.
                   </p>
                 </div>
               </div>
@@ -947,7 +827,7 @@ export default function FederalBankLoanSettlementPage() {
             <section id="sanction-letter-audit-ndc-guarantee" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Audit &amp; ₹0 NDC Checks</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Checking Federal Bank Settlement Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
@@ -971,7 +851,7 @@ export default function FederalBankLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day NDC Delivery.</strong> Under RBI rules, Federal Bank must issue the No Dues Certificate. Delivery must take under 30 days. Delays carry a ₹5,000 daily fine.</span>
+                  <span><strong>Written NDC Commitment.</strong> The letter should commit Federal Bank to issue the No Dues Certificate after payment. There is no RBI-mandated NDC timeline for unsecured loans, so get this in writing.</span>
                 </li>
               </ul>
             </section>
@@ -1091,7 +971,7 @@ export default function FederalBankLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021.</strong> Online Portal for Banking Grievances.
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026.</strong> Online Portal for Banking Grievances.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1272,7 +1152,7 @@ export default function FederalBankLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery.</strong> We track your case until NDC delivery. We also ensure CIBIL records are updated.
+                    <strong>₹0 NDC Follow-Up.</strong> We track your case until NDC delivery. We also check that CIBIL records are updated.
                   </span>
                 </li>
               </ul>

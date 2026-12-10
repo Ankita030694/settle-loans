@@ -48,76 +48,11 @@ export default function DelayedPropertyDocumentsPage() {
         "@id": "https://www.settleloans.in/bank-delaying-original-property-documents-after-home-loan-settlement-rbi-rules#article",
         "headline": "Bank Delaying Original Property Documents After Home Loan Settlement: RBI Rules",
         "description": "Learn the legal steps to force your bank to return your property documents and claim the ₹5,000 per day RBI penalty.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-07-10",
-        "dateModified": "2024-07-10",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-delaying-original-property-documents-after-home-loan-settlement-rbi-rules#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/bank-delaying-original-property-documents-after-home-loan-settlement-rbi-rules#product",
-        "name": "Property Document Recovery Legal Notice",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert legal services to compel banks to return original property documents and claim RBI-mandated compensation.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "890",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Manoj K." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "My bank made me run around for 3 months after closing my loan. SettleLoans sent a legal notice citing the RBI rule, and I got my papers in 7 days plus compensation.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita D." },
-            "datePublished": "2024-02-14",
-            "reviewBody": "They lost my original sale deed and tried to hide it. The legal team helped me file a complaint, forcing them to recreate it and pay the ₹5,000/day penalty.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arvind R." },
-            "datePublished": "2024-03-30",
-            "reviewBody": "I settled my loan, but the branch manager kept saying the documents were at the central hub. One legal notice changed their tune immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Geeta P." },
-            "datePublished": "2024-04-18",
-            "reviewBody": "I didn't know about the ₹5,000 per day RBI rule. SettleLoans not only got my papers back but helped me claim a significant penalty amount.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-             "@type": "Review",
-             "author": { "@type": "Person", "name": "Rahul V." },
-             "datePublished": "2024-05-22",
-             "reviewBody": "Very effective service. The bank was holding my papers hostage to force me to buy their insurance product. The legal intervention shut that down.",
-             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -131,7 +66,7 @@ export default function DelayedPropertyDocumentsPage() {
           {
             "@type": "Question",
             "name": "What is the penalty if the bank delays returning my property papers?",
-            "acceptedAnswer": { "@type": "Answer", "text": "If the delay exceeds 30 days, the lender must compensate the borrower at the rate of ₹5,000 for each day of delay." }
+            "acceptedAnswer": { "@type": "Answer", "text": "If the delay beyond 30 days is attributable to the lender, it must compensate the borrower at the rate of ₹5,000 for each day of delay." }
           },
           {
             "@type": "Question",
@@ -185,7 +120,6 @@ export default function DelayedPropertyDocumentsPage() {
     { id: "lost-documents", title: "What if the Bank Lost Your Papers?" },
     { id: "general-lien-myth", title: "The 'General Lien' Myth" },
     { id: "actionable-steps", title: "Steps to Recover Your Documents" },
-    { id: "success-stories", title: "Success Stories" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -243,6 +177,10 @@ export default function DelayedPropertyDocumentsPage() {
           {/* Middle Column: Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
 
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Under RBI circular RBI/2023-24/60 (13 September 2023), banks, NBFCs and HFCs must return original property documents within 30 days of full repayment or settlement. If the lender causes a longer delay, it must pay you ₹5,000 for each day. Complain to the bank in writing first; if unresolved after 30 days, file with the RBI Ombudsman at cms.rbi.org.in.</p>
+            </div>
+
             <section id="the-post-settlement-trap" className="scroll-mt-32 mb-16">
               <div className="bg-white rounded-2xl p-8 border border-[#DEDEDE] shadow-sm relative overflow-hidden">
                 <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-6">
@@ -252,7 +190,7 @@ export default function DelayedPropertyDocumentsPage() {
                   Negotiating a One Time Settlement (OTS) for a home loan or Loan Against Property (LAP) is incredibly stressful. You finally arrange the funds, pay the settlement amount, and receive the No Dues Certificate (NDC). You expect to walk into the bank and walk out with your original Sale Deed.
                 </p>
                 <p className="text-lg leading-relaxed mb-6">
-                  However, thousands of borrowers face a sudden wall of excuses. Branch managers claim the documents are "stuck in the central hub," "pending final audit," or simply missing. Sometimes, they hold the papers hostage, trying to force you to clear a separate, unrelated unsecured loan like a credit card debt.
+                  However, many borrowers face a sudden wall of excuses. Branch managers claim the documents are "stuck in the central hub," "pending final audit," or simply missing. Sometimes, they hold the papers hostage, trying to force you to clear a separate, unrelated unsecured loan like a credit card debt.
                 </p>
                 <p className="text-lg leading-relaxed mb-6">
                   Without the original title documents, your property is effectively paralyzed. You cannot sell it, transfer it, or mortgage it again. Recognizing this widespread harassment, the Reserve Bank of India (RBI) introduced strict, heavily punitive guidelines to protect borrowers.
@@ -397,62 +335,7 @@ export default function DelayedPropertyDocumentsPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Client Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      MK
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-gray-900">Manoj K.</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "My bank made me run around for 3 months after closing my loan. SettleLoans sent a legal notice citing the RBI rule, and I got my papers in 7 days plus compensation."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Delay: 90 Days</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Result: Papers + Penalty Recovered</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SD
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Sunita D.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "They lost my original sale deed and tried to hide it. The legal team helped me file a complaint, forcing them to recreate it and pay the ₹5,000/day penalty."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Issue: Lost Documents</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Result: Bank Recreated & Paid</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">

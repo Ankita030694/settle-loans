@@ -75,120 +75,14 @@ const jsonLdGraph = {
       "headline": "Section 138 Cheque Bounce Case for Personal Loan Default: Complete Legal Defense & Settlement Guide",
       "description": "An exhaustive, authoritative legal analysis on handling Section 138 NI Act criminal proceedings for personal loan default in India. Explains statutory notice timelines, security cheque defense, Supreme Court precedents, bailable court procedures, and compounding through One-Time Settlement (OTS).",
       "image": "https://www.settleloans.in/images/infographics/section-138-cheque-bounce-loan-default.jpg",
-      "datePublished": "2026-08-20T13:10:56+05:30",
-      "dateModified": "2026-08-20T13:10:56+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/section-138-cheque-bounce-loan-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/section-138-cheque-bounce-loan-default#service",
-      "name": "SettleLoans - Section 138 Legal Defense & Cheque Bounce Loan Settlement",
-      "description": "Expert advocate legal defense, statutory notice response, bailable warrant defense, and compounding of Section 138 cheque bounce criminal cases through structured One-Time Settlement (OTS) in India.",
-      "url": "https://www.settleloans.in/section-138-cheque-bounce-loan-default",
-      "image": "https://www.settleloans.in/images/infographics/section-138-cheque-bounce-loan-default.jpg",
-      "telephone": "+91-98212-19819",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground Floor, Platina Tower, MG Road, Sector 28",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "After losing my employment, my private bank deposited a blank security cheque of ₹8.5 Lakhs which bounced, followed by a threatening Section 138 legal notice demanding immediate payment within 15 days or face jail. SettleLoans advocates drafted a point-by-point reply challenging the un-crystallized debt under the Dashrathbhai Patel Supreme Court judgment. The bank dropped criminal proceedings and settled the entire loan at ₹3.8 Lakhs with a complete NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Neha Sundaram"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "I received court summons from a metropolitan magistrate court under Section 138 for a personal loan default. I was terrified of going to jail. SettleLoans assigned an empaneled defense advocate who represented me on the first date, secured instant bail, and moved the case to Lok Adalat for compounding. We settled the debt with a 50% waiver in 3 easy installments.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Kulshrestha"
-          },
-          "datePublished": "2026-05-09",
-          "reviewBody": "Recovery agents kept calling my family claiming the police were coming with a non-bailable warrant for cheque bounce. SettleLoans clarified that Section 138 is a bailable, compoundable offense and that recovery agents cannot issue arrest warrants. Their team issued a counter-notice for harassment and resolved the underlying loan through a formal OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "Top-tier legal expertise! The bank had filled an excessive amount on an undated security cheque without deducting the 18 EMIs I had already paid. SettleLoans highlighted Section 56 of the NI Act in our legal response, dismantling the bank's criminal complaint. The case was amicably compounded under Section 147.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -276,21 +170,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

@@ -171,7 +171,7 @@ export default function HowToAvoidLoanSettlementScamsClient() {
       question: 'How does SettleLoans ensure 100% scam-proof and legal debt settlement?',
       answer: (
         <p>
-          SettleLoans eliminates fraud risks through a 4-pillar trust model. First, <strong>Zero third-party fund handling:</strong> 100% of your settlement funds are paid directly to your lending bank. Second, <strong>Advocate-led representation:</strong> Empaneled Bar Council advocates represent your case directly before bank SARB executives. Third, <strong>Forensic letter audit:</strong> Every OTS letter undergoes legal authentication before any payment is authorized. Fourth, <strong>Guaranteed NDC delivery:</strong> We follow through until you receive a verified ₹0 No Dues Certificate and credit bureau closure.
+          SettleLoans eliminates fraud risks through a 4-pillar trust model. First, <strong>Zero third-party fund handling:</strong> 100% of your settlement funds are paid directly to your lending bank. Second, <strong>Advocate-led representation:</strong> Empaneled Bar Council advocates represent your case directly before bank SARB executives. Third, <strong>Forensic letter audit:</strong> Every OTS letter undergoes legal authentication before any payment is authorized. Fourth, <strong>NDC follow-up:</strong> We follow up with the lender for a written ₹0 No Dues Certificate and check the credit bureau closure.
         </p>
       ),
     },
@@ -808,7 +808,7 @@ export default function HowToAvoidLoanSettlementScamsClient() {
                 5. The 5-Step Scam-Proof Settlement Protocol
               </h2>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
-                To guarantee that your debt settlement is 100% legally binding, mathematically sound, and protected against fraud, follow this systematic 5-step operational protocol:
+                To help make sure your debt settlement is legally binding and protected against fraud, follow this systematic 5-step operational protocol:
               </p>
 
               {/* Step Cards */}
@@ -994,9 +994,9 @@ export default function HowToAvoidLoanSettlementScamsClient() {
                   <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-3">
                     <Lock className="w-5 h-5" />
                   </div>
-                  <h3 className="font-bold text-slate-900 text-base mb-2">Guaranteed ₹0 NDC Delivery</h3>
+                  <h3 className="font-bold text-slate-900 text-base mb-2">₹0 NDC Follow-up</h3>
                   <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-                    We track your resolution to completion, ensuring the delivery of a physical No Dues Certificate and monitoring bureau records until your credit score rebuild journey begins.
+                    We track your resolution to completion, following up for a physical No Dues Certificate and monitoring bureau records after closure.
                   </p>
                 </div>
               </div>
@@ -1253,7 +1253,7 @@ export default function HowToAvoidLoanSettlementScamsClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete legal immunity and verified credit bureau closure.
+                    <strong>NDC follow-up:</strong> Tracking of your No Dues Certificate request and credit bureau closure after the final payment.
                   </span>
                 </li>
               </ul>

@@ -176,7 +176,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
       question: "What must I check in the OTS Sanction Letter before paying settlement money?",
       answer: (
         <p>
-          Borrowers must verify five non-negotiable elements: (1) The letter must be printed on official bank letterhead with an authorized officer&apos;s signature and branch seal; (2) Your exact loan account number and full name must be accurately stated; (3) The negotiated settlement sum and payment schedule must match precisely; (4) The letter must contain a clear clause stating that upon payment, all residual claims stand fully extinguished; and (5) The letter must guarantee the issuance of a <strong>₹0 No Dues Certificate within 30 days</strong>. Never pay based on WhatsApp messages or oral promises.
+          Borrowers must verify five non-negotiable elements: (1) The letter must be printed on official bank letterhead with an authorized officer&apos;s signature and branch seal; (2) Your exact loan account number and full name must be accurately stated; (3) The negotiated settlement sum and payment schedule must match precisely; (4) The letter must contain a clear clause stating that upon payment, all residual claims stand fully extinguished; and (5) The letter should commit to issuing a <strong>₹0 No Dues Certificate</strong> within a stated period after the final payment. Never pay based on WhatsApp messages or oral promises.
         </p>
       )
     },
@@ -261,7 +261,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on a ₹5,00,000 unsecured personal loan across SBI, HDFC, ICICI, Axis, or an NBFC? Discover the mathematical OTS formula to settle for ₹1.5L–₹2.5L, halt aggressive recovery harassment under RBI laws, and obtain a stamped ₹0 No Dues Certificate.
+            Defaulted on a ₹5,00,000 unsecured personal loan across SBI, HDFC, ICICI, Axis, or an NBFC? Discover how lenders calculate an OTS figure (amounts depend on the lender and your case), halt aggressive recovery harassment under RBI laws, and obtain a stamped ₹0 No Dues Certificate.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -272,7 +272,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -570,7 +570,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Takeaway:</strong> A ₹5 Lakh unsecured default qualifies for a 50%–70% OTS waiver under RBI IRACP provisioning rules.</span>
+                    <span><strong>Key Takeaway:</strong> A ₹5 Lakh unsecured default may be eligible for an OTS waiver, which lenders assess against RBI IRACP provisioning rules; the amount depends on the lender and your case.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -687,7 +687,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
                 To guarantee legal finality, the borrower must insist on an authentic <strong>OTS Sanction Letter</strong> issued on official bank letterhead bearing the physical or digital signature of an authorized signatory (Manager, AVP, or SARB Head) along with the branch stamp. The letter must unambiguously state the negotiated settlement figure, specify the exact payment due dates, and confirm that all remaining dues stand waived upon receipt.
               </p>
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                Furthermore, under <strong>RBI Circular RBI/2023-24/60</strong>, the lending institution is legally mandated to issue a formal <strong>₹0 No Dues Certificate (NDC) / Loan Closure Certificate</strong> within <strong>30 calendar days</strong> of receiving the final settlement tranche. Any failure or delay by the bank incurs statutory compensation of ₹5,000 per day payable directly to the borrower.
+                For an unsecured personal loan, there is <strong>no RBI-mandated timeline</strong> for issuing a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final tranche, and check your credit report to confirm the account is updated. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
               </p>
             </section>
 
@@ -790,7 +790,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Official Portal for Coercive Recovery &amp; Settlement Non-Compliance Grievances
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Official Portal for Coercive Recovery &amp; Settlement Non-Compliance Grievances
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -844,25 +844,25 @@ export default function FiveLakhPersonalLoanSettlementClient() {
                   Personal Loan Settlement Letter Format
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   ICICI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Bajaj Finance Loan Settlement
@@ -912,7 +912,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,850+ successful bank compromise negotiations across SBI, HDFC Bank, ICICI, Axis Bank, and leading NBFCs. He specializes in retail banking NPA haircuts, SARB conciliation, and borrower legal defense under RBI Master Directions.
+                Ashish has led bank compromise negotiations across SBI, HDFC Bank, ICICI, Axis Bank, and leading NBFCs. He specializes in retail banking NPA haircuts, SARB conciliation, and borrower legal defense under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -980,7 +980,7 @@ export default function FiveLakhPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete end-to-end tracking until your formal No Dues Certificate is delivered and CIBIL status is updated.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your No Dues Certificate request and CIBIL status update after the final payment.
                   </span>
                 </li>
               </ul>

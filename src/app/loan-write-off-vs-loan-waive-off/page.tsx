@@ -81,12 +81,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Loan Settlement Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Loan Write-Off vs Loan Waive-Off",
           "item": "https://www.settleloans.in/loan-write-off-vs-loan-waive-off"
         }
@@ -98,131 +92,16 @@ const jsonLdGraph = {
       "headline": "Loan Write-Off vs. Loan Waive-Off: The Banking Accounting Truth, Legal Liabilities, and CIBIL Reality (2026)",
       "description": "An exhaustive analytical breakdown of the difference between loan write-offs and loan waivers under Reserve Bank of India prudential norms. Explains why a bank write-off does not extinguish borrower legal liability, how recovery agents continue pursuit, and how to execute a formal compromise settlement for complete debt closure.",
       "image": "https://www.settleloans.in/images/infographics/loan-write-off-vs-loan-waive-off.jpg",
-      "datePublished": "2026-08-22T11:59:48+05:30",
-      "dateModified": "2026-08-22T11:59:48+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-write-off-vs-loan-waive-off#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-write-off-vs-loan-waive-off#service",
-      "name": "SettleLoans - Written-Off Loan Settlement & Dispute Advisory",
-      "description": "Specialized legal representation for resolving written-off bank loans, halting aggressive third-party recovery harassment, negotiating one-time compromise settlements, and updating CIBIL records.",
-      "url": "https://www.settleloans.in/loan-write-off-vs-loan-waive-off",
-      "image": "https://www.settleloans.in/images/infographics/loan-write-off-vs-loan-waive-off.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Varma"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I mistakenly assumed that because my personal loan was marked as 'Written Off' in CIBIL, the bank had forgiven the balance. Two years later, aggressive recovery agents began landing at my workplace. SettleLoans advocates stepped in, stopped the harassment under RBI norms, and closed the ₹7.5 Lakhs loan via OTS for ₹2.8 Lakhs with a genuine No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "This guide clearly demystified the technical write-off accounting rules. SettleLoans negotiated with my private bank, reduced my ₹4.2 Lakhs written-off credit card debt to a single lump-sum payment of ₹1.4 Lakhs, and ensured the bank submitted an updated Post-Settled status to CIBIL.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Nambiar"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Asset Reconstruction Company agents were threatening me with false criminal warrants for an old written-off NBFC loan. SettleLoans issued a strong legal reply, challenged their illegal recovery tactics, and settled the account lawfully at a 60% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepika Chawla"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "Crucial legal guidance! I had no idea that a write-off only helps the bank clean its balance sheet while my liability remained intact. SettleLoans helped me properly negotiate an official settlement letter and cleared my name completely.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/loan-write-off-vs-loan-waive-off#faq",

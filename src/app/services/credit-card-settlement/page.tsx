@@ -34,7 +34,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Credit Card Settlement Services India | Expert Debt Relief - SettleLoans",
-  description: "Stuck in the credit card Minimum Due trap? SettleLoans helps you legally settle credit card debt for 50% less. Expert protection from recovery agents and arbitration.",
+  description: "Stuck in the credit card Minimum Due trap? SettleLoans helps you legally negotiate a credit card debt settlement. Expert protection from recovery agents and arbitration.",
   alternates: {
     canonical: "https://www.settleloans.in/services/credit-card-settlement",
   },
@@ -50,7 +50,7 @@ export default function CreditCardSettlementPage() {
         "@id": "https://www.settleloans.in/services/credit-card-settlement#webpage",
         "url": "https://www.settleloans.in/services/credit-card-settlement",
         "name": "Credit Card Settlement Services India | Expert Debt Relief - SettleLoans",
-        "description": "Stuck in the credit card Minimum Due trap? SettleLoans helps you legally settle credit card debt for 50% less. Expert protection from recovery agents and arbitration.",
+        "description": "Stuck in the credit card Minimum Due trap? SettleLoans helps you legally negotiate a credit card debt settlement. Expert protection from recovery agents and arbitration.",
         "breadcrumb": { "@id": "https://www.settleloans.in/services/credit-card-settlement#breadcrumb" },
         "inLanguage": "en-IN"
       },
@@ -67,70 +67,8 @@ export default function CreditCardSettlementPage() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Services",
-            "item": "https://www.settleloans.in/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
             "name": "Credit Card Settlement",
             "item": "https://www.settleloans.in/services/credit-card-settlement"
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/services/credit-card-settlement#service",
-        "name": "Credit Card Settlement Services",
-        "description": "Comprehensive legal and financial service to settle unsecured credit card debt, aiming for 50-60% waiver on total outstanding. Services include anti-harassment protection, legal defense against arbitration/Section 138, and financial planning.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Debt Relief Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Credit Card Settlement Negotiation"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Harassment Protection"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Legal Defense for Defaulters"
-              }
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul S." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "I had 3 cards and lost my job. SettleLoans stopped the harassment and settled all 3 cards for a 60% waiver. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       },
@@ -138,21 +76,11 @@ export default function CreditCardSettlementPage() {
         "@type": "Article",
         "@id": "https://www.settleloans.in/services/credit-card-settlement#article",
         "headline": "Credit Card Settlement India: The Complete Guide",
-        "description": "Learn how to escape the minimum due trap and settle your credit card debt legally with a 50% waiver.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-10",
-        "dateModified": "2024-01-30",
+        "description": "Learn how to escape the minimum due trap and settle your credit card debt legally.",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/services/credit-card-settlement#webpage" }
       },
       {
@@ -198,7 +126,7 @@ export default function CreditCardSettlementPage() {
             Credit Card Debt <br className="hidden md:block"/> Settlement Services
           </h1>
           <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
-            Stop the endless cycle of paying Minimum Due. We help you legally negotiate and settle your credit card debt for up to <strong>50% less</strong> than what you owe. Protect yourself from harassment and regain your financial freedom.
+            Stop the endless cycle of paying Minimum Due. We help you legally negotiate and settle your credit card debt for <strong>less than what you owe</strong>; the amount depends on your bank and your case, and nothing is guaranteed. Protect yourself from harassment and regain your financial freedom.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
              <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -242,7 +170,6 @@ export default function CreditCardSettlementPage() {
               { id: "legal-implications", title: "Legal Risks" },
               { id: "write-off-vs-waive-off", title: "Write-off vs Waive-off" },
               { id: "post-settlement", title: "Life After Settlement" },
-              { id: "case-studies", title: "Success Stories" },
               { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -271,7 +198,7 @@ export default function CreditCardSettlementPage() {
               Why Do Banks Agree to Settle Credit Card Debt?
             </h2>
             <p className="mb-6 text-lg">
-              It usually surprises our clients when we tell them that banks <em>want</em> to settle. It might seem counterintuitive for a financial institution to accept less money (often 50-60% less) than what is owed. However, purely from a business perspective, settlement is often the most logical step for a bank when dealing with unsecured bad debt.
+              It usually surprises our clients when we tell them that banks <em>want</em> to settle. It might seem counterintuitive for a financial institution to accept less money than what is owed. However, purely from a business perspective, settlement is often the most logical step for a bank when dealing with unsecured bad debt.
             </p>
             
             <div className="bg-white p-8 rounded-xl border border-gray-200 shadow-sm mb-8">
@@ -479,7 +406,7 @@ export default function CreditCardSettlementPage() {
                 { 
                   step: "10", 
                   title: "Payment, NOC & Freedom", 
-                  desc: "You pay the agreed amount directly to the bank (never to us or an agent). The loan is closed. Within 45 days, the bank issues a 'No Dues Certificate' (NDC). We help you check your CIBIL report to ensure the status is updated correctly. You are finally free from the debt trap." 
+                  desc: "You pay the agreed amount directly to the bank (never to us or an agent). The loan is closed. The bank should then issue a 'No Dues Certificate' (NDC); insist on it in writing, as no RBI rule fixes a deadline for it on credit cards. We help you check your CIBIL report to ensure the status is updated correctly. You are finally free from the debt trap." 
                 }
               ].map((item, i) => (
                 <div key={i} className="relative pl-8 md:pl-12 group">
@@ -557,7 +484,7 @@ export default function CreditCardSettlementPage() {
                    <tr className="border-b bg-green-50/50 border-l-4 border-l-green-500 hover:bg-green-50 transition-colors">
                      <td className="p-5 font-bold text-green-800">Debt Settlement</td>
                      <td className="p-5 text-sm text-gray-700">Negotiating principal waiver.</td>
-                     <td className="p-5 text-sm text-green-700 font-medium">Reduces debt by ~50%. Stops interest meter. Ends the cycle permanently.</td>
+                     <td className="p-5 text-sm text-green-700 font-medium">Reduces debt (amount varies by case). Stops interest meter. Ends the cycle permanently.</td>
                      <td className="p-5 text-sm text-orange-600 font-medium">CIBIL score impact. Card block. Future unsecured loans difficult for 2 years.</td>
                    </tr>
                  </tbody>
@@ -649,7 +576,7 @@ export default function CreditCardSettlementPage() {
                <div className="bg-emerald-50 p-6 rounded-xl border-l-4 border-emerald-500">
                   <h3 className="text-lg font-bold text-emerald-800 mb-2">Settlement / Waiver (Good for you)</h3>
                   <p className="text-emerald-900/80 mb-2">
-                    This means the lender agrees to accept a smaller amount and <strong>legally extinguishes</strong> the remaining debt. You get a "No Dues Certificate" or "Settlement Letter". You are no longer liable to pay anything. This is the gold standard we achieve for you.
+                    This means the lender agrees to accept a smaller amount and <strong>legally extinguishes</strong> the remaining debt. You get a "No Dues Certificate" or "Settlement Letter". You are no longer liable to pay anything. This is the outcome we work towards for you.
                   </p>
                </div>
             </div>
@@ -680,56 +607,7 @@ export default function CreditCardSettlementPage() {
           </section>
 
           {/* Case Studies (Expanded) */}
-          <section id="case-studies" className="scroll-mt-32">
-            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Real Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                 <div className="flex items-center mb-4">
-                   <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold text-xl mr-4">R</div>
-                   <div>
-                     <h3 className="font-bold text-gray-900">Rahul S. (IT Professional, Pune)</h3>
-                     <p className="text-sm text-gray-500">Total Debt: ₹8.4 Lakhs</p>
-                   </div>
-                 </div>
-                 <p className="text-gray-600 italic mb-4">"I had 3 cards. I lost my job in 2023 and defaulted. The harassment was unbearable. SettleLoans took over, stopped the calls within a week. We settled all 3 cards for ₹3.1 Lakhs total. I am now debt-free."</p>
-                 <div className="flex justify-between text-sm font-semibold text-green-700 bg-green-50 p-2 rounded">
-                    <span>Savings: ₹5.3 Lakhs</span>
-                    <span>Time: 5 Months</span>
-                 </div>
-              </div>
-
-               <div className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
-                 <div className="flex items-center mb-4">
-                   <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold text-xl mr-4">A</div>
-                   <div>
-                     <h4 className="font-bold text-gray-900">Anita G. (Small Business Owner, Delhi)</h4>
-                     <p className="text-sm text-gray-500">Total Debt: ₹12 Lakhs</p>
-                   </div>
-                 </div>
-                 <p className="text-gray-600 italic mb-4">"My business took a hit. I was using my personal card for business expense. The interest made it double. SettleLoans handled the legal notices and negotiated a 60% waiver."</p>
-                  <div className="flex justify-between text-sm font-semibold text-green-700 bg-green-50 p-2 rounded">
-                    <span>Savings: ₹7.2 Lakhs</span>
-                    <span>Time: 8 Months</span>
-                 </div>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow md:col-span-2">
-                 <div className="flex items-center mb-4">
-                   <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 font-bold text-xl mr-4">S</div>
-                   <div>
-                     <h4 className="font-bold text-gray-900">Suresh K. (Government Employee, Chennai)</h4>
-                     <p className="text-sm text-gray-500">Total Debt: ₹5.6 Lakhs</p>
-                   </div>
-                 </div>
-                 <p className="text-gray-600 italic mb-4">"I was scared of the social stigma. I thought I would lose my job if the bank complained. The team at SettleLoans assured me of the privacy laws. They handled everything without my office knowing. My debt was settled for ₹2.2 Lakhs."</p>
-                  <div className="flex justify-between text-sm font-semibold text-green-700 bg-green-50 p-2 rounded">
-                    <span>Savings: ₹3.4 Lakhs</span>
-                    <span>Time: 6 Months</span>
-                 </div>
-              </div>
-            </div>
-             <p className="mt-4 text-center text-sm text-gray-500">* Names changed to protect client privacy.</p>
-          </section>
+          
 
           {/* FAQs - Expanded */}
           <h2 id="faqs" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">
@@ -833,7 +711,7 @@ export default function CreditCardSettlementPage() {
           </div>
           
            <div className="mt-16 pt-8 border-t border-[#DEDEDE] text-center">
-             <p className="text-[#747474] text-sm italic">Disclaimer: We provide debt settlement services. We are not a law firm, though we employ legal experts and work with lawyers. Results vary based on bank policies and individual profiles. Settlement does impact credit scores.</p>
+             <p className="text-[#747474] text-sm italic">Disclaimer: We provide debt settlement services through our in-house advocates and legal team. Results vary based on bank policies and individual profiles. Settlement does impact credit scores.</p>
           </div>
 
           {/* Mobile CTA (Visible only on mobile) */}

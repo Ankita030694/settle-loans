@@ -47,48 +47,11 @@ export default function SeniorCitizenLoanSettlementPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-senior-citizens#article",
         "headline": "Loan Settlement for Senior Citizens: A Guide to Financial Freedom in Retirement",
         "description": "Discover the legal rights and strategies for senior citizens facing loan default and harassment in India. Learn about RBI guidelines and OTS processes.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-02",
-        "dateModified": "2024-03-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-senior-citizens#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-senior-citizens#product",
-        "name": "Senior Citizen Debt Settlement Advisory",
-        "description": "Specialized legal and financial advisory for senior citizens looking to settle their bank loans and credit card debts.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rameshwar Prasad" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "After my retirement, my medical bills were more than my pension. SettleLoans helped me settle my credit card debt with dignity. They stopped the calls immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kamla Devi" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "I was terrified of recovery agents. The team at SettleLoans explained my rights and handled the bank professionally. I am finally stress-free.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -195,7 +158,6 @@ export default function SeniorCitizenLoanSettlementPage() {
                 { id: "scam-awareness", title: "Avoiding Scams and Fraud" },
                 { id: "family-inheritance", title: "Family Participation" },
                 { id: "dignity", title: "Reclaiming Your Financial Dignity" },
-                { id: "success-stories", title: "Inspiring Success Stories" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -568,58 +530,7 @@ export default function SeniorCitizenLoanSettlementPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Inspiring Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Prabhash K.",
-                    loc: "Kolkata",
-                    type: "Medical Credit Debt",
-                    outcome: "Settled for 45% of Total",
-                    story: "I had taken loans for my wife's cancer treatment. The interest was killing me. SettleLoans took over my case, stopped the harassment, and got me a final settlement I could afford with my pension."
-                  },
-                  {
-                    name: "Meera B.",
-                    loc: "Mumbai",
-                    type: "Personal Loan",
-                    outcome: "Debt Free in 6 Months",
-                    story: "The bank agents were calling me every day. I was so scared. SettleLoans treated me like their own mother. They talked to the bank and closed everything professionally. I can finally sleep."
-                  },
-                  {
-                    name: "Suresh G.",
-                    loc: "Ahmadabad",
-                    type: "Multiple Credit Cards",
-                    outcome: "70% Waiver on Interest",
-                    story: "I was trapped in a cycle of minimum dues. SettleLoans helped me consolidate and settle everything. They are angels in human form for seniors like us."
-                  },
-                  {
-                    name: "Anjali S.",
-                    loc: "Gurgaon",
-                    type: "Loan Against Property",
-                    outcome: "Property Saved, Debt Settled",
-                    story: "I was about to lose my house. SettleLoans legal team found the right way to negotiate. They saved my home. I am forever grateful."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

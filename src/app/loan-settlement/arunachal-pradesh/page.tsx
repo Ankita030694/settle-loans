@@ -98,20 +98,10 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Loan Settlement in Arunachal Pradesh: A Comprehensive Guide",
       "description": "Complete guide to loan settlement in Arunachal Pradesh. Learn about the Money Lending Regulation Act 2018, RBI guidelines, and how to settle personal and business loans legally.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-01-15",
-      "dateModified": "2024-01-15"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-02-03",
+      "dateModified": "2026-12-10"
     },
     {
       "@type": "FAQPage",
@@ -123,31 +113,6 @@ const jsonLd = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "Product",
-      "name": "Loan Settlement Services Arunachal Pradesh",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "185"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Tashi Dorjee" },
-          "datePublished": "2023-11-12",
-          "reviewBody": "I was stuck with 3 credit cards and a personal loan. SettleLoans helped me close everything for just 35% of the total value. Very professional team.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Pema Khandu" },
-          "datePublished": "2023-10-05",
-          "reviewBody": "Recovery agents were visiting my office in Pasighat daily. The legal team stopped the harassment immediately and settled my loan in 4 months.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ]
 };
@@ -171,7 +136,7 @@ const Page = () => {
                         Mastering Loan Settlement <br className="hidden md:block"/> in Arunachal Pradesh
                     </h1>
                     <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
-                        Empowering Itanagar, Pasighat, and Tawang with strategic debt resolution. Leverage the AP Money Lending Act 2018 and Lok Adalats to achieve up to 60% waivers tailored for the North East.
+                        Empowering Itanagar, Pasighat, and Tawang with strategic debt resolution. Leverage the AP Money Lending Act 2018 and Lok Adalats to pursue waivers tailored for the North East (outcomes depend on the lender and your case).
                     </p>
                     <div className="flex justify-center items-center">
                         <a href="#contact-form" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -222,7 +187,6 @@ const Page = () => {
                                 { id: "regional-debt-patterns", title: "Regional Debt Patterns" },
                                 { id: "settlement-roadmap", title: "The Settlement Roadmap" },
                                 { id: "stopping-harassment", title: "Stopping Recovery Harassment" },
-                                { id: "success-stories", title: "Arunachal Success Stories" },
                                 { id: "credit-score-rebuilding", title: "Rebuilding Credit in the Hills" },
                                 { id: "faqs-arunachal", title: "Arunachal Pradesh Loan FAQs" }
                             ]}
@@ -301,37 +265,11 @@ const Page = () => {
                     <section id="stopping-harassment" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-6">Stopping Recovery Harassment in Arunachal Pradesh</h2>
                         <p>Harassment is the ugliest face of debt, and in Arunachal Pradesh, we have zero tolerance for it. Whether it is incessant calling, visiting your workplace, or contacting your relatives, these actions are illegal. The Supreme Court and the RBI have laid down that "Right to Privacy" is fundamental. A defaulter does not lose their civil rights.</p>
-                        <p>If you are being harassed, we help you take immediate action. We draft complaints to the **Superintendent of Police (SP)** of your district, citing provisions of the IPC and the AP Money Lending Act. We also escalate the matter to the bank's Nodal Officer and the RBI Ombudsman. In severe cases, we are prepared to take legal action to protect your dignity.</p>
+                        <p>If you are being harassed, we help you take immediate action. We draft complaints to the **Superintendent of Police (SP)** of your district, citing provisions of the Bharatiya Nyaya Sanhita (BNS, formerly IPC) and the AP Money Lending Act. We also escalate the matter to the bank's Nodal Officer and the RBI Ombudsman. In severe cases, we are prepared to take legal action to protect your dignity.</p>
                         <p>Our clients in AP often tell us that the relief from harassment is the biggest value we provide. The silence from recovery agents allows them to think clearly, work productively, and save money for the eventual settlement. We act as a blast wall, absorbing the pressure so you can focus on rebuilding your life.</p>
                     </section>
 
-                    <section id="success-stories" className="scroll-mt-32 mb-16">
-                        <h2 className="text-3xl font-black mb-8 text-center">Success Stories from Arunachal Pradesh</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose">
-                            <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                <div className="flex items-center mb-4">
-                                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">T</div>
-                                    <div>
-                                        <h3 className="font-bold">Tashi D.</h3>
-                                        <p className="text-xs text-gray-500">Tawang</p>
-                                    </div>
-                                </div>
-                                <p className="text-sm italic mb-4">"My hotel business suffered due to lack of tourists. I had 3 credit cards and a personal loan. SettleLoans helped me consolidate and settle everything for just 35%. They understood the local issues perfectly."</p>
-                                <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹5.2 LAKHS</div>
-                            </div>
-                            <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                <div className="flex items-center mb-4">
-                                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">P</div>
-                                    <div>
-                                        <h4 className="font-bold">Pema K.</h4>
-                                        <p className="text-xs text-gray-500">Itanagar</p>
-                                    </div>
-                                </div>
-                                <p className="text-sm italic mb-4">"Recovery agents were calling my department office. It was humiliating. SettleLoans issued a legal notice and the calls stopped in 24 hours. We settled the loan smoothly after that."</p>
-                                <div className="text-xs font-mono text-green-600 font-bold">HARASSMENT STOPPED</div>
-                            </div>
-                        </div>
-                    </section>
+                    
 
                     <section id="credit-score-rebuilding" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-6">Rebuilding Credit in the Hills</h2>

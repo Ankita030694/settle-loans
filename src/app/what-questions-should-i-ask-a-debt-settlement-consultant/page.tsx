@@ -80,42 +80,11 @@ export default function ConsultantQuestionsPage() {
         "@id": "https://www.settleloans.in/what-questions-should-i-ask-a-debt-settlement-consultant#article",
         "headline": "What Questions Should I Ask a Debt Settlement Consultant? A Complete Guide",
         "description": "Ensure your financial future is in safe hands by asking these 25+ critical questions to any potential debt relief partner in India.",
-        "author": { "@type": "Organization", "name": "SettleLoans Content Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-16",
-        "dateModified": "2024-03-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-questions-should-i-ask-a-debt-settlement-consultant#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-questions-should-i-ask-a-debt-settlement-consultant#product",
-        "name": "Debt Settlement Consultation Evaluation",
-        "description": "A structured framework for evaluating and choosing the right debt settlement partner.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1580"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sandeep T." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "This list of questions gave me the clarity I needed to distinguish between a marketing gimmick and a real legal firm.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kavita R." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I asked my consultant about RBI compliance as suggested here, and their response gave me so much peace of mind.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -187,7 +156,6 @@ export default function ConsultantQuestionsPage() {
                   { id: "rbi-compliance", title: "5. RBI Norms & Harassment" },
                   { id: "credit-score", title: "6. Credit Score Impact" },
                   { id: "negotiation", title: "7. Negotiation Strategies" },
-                  { id: "documentation", title: "8. Post-Settlement Documents" },
                   { id: "risks", title: "9. Risks & Contingencies" },
                   { id: "comparison", title: "Comparing Consultants" },
                   { id: "scams", title: "Spotting Modern Scams" },
@@ -195,8 +163,6 @@ export default function ConsultantQuestionsPage() {
                   { id: "psychology", title: "Psychological Support" },
                   { id: "role-of-lawyer", title: "Why Legal Experts Change the Game" },
                    { id: "checklist", title: "The Master Interview Checklist" },
-                   { id: "lessons-learned", title: "Lessons from Others" },
-                   { id: "success-stories", title: "Success Stories" },
                    { id: "future", title: "Building a Stable Future" },
                    { id: "faqs", title: "Frequently Asked Questions" }
                  ]}
@@ -420,21 +386,7 @@ export default function ConsultantQuestionsPage() {
               </div>
             </section>
 
-            <section id="documentation" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                8. Post-Settlement Documents: The Final Victory
-              </h2>
-              <p className="text-lg leading-relaxed mb-6">
-                Walking away with a paid deal but no paperwork is a disaster waiting to happen.
-              </p>
-              <div className="bg-emerald-50 p-8 rounded-2xl border border-emerald-100 mb-8">
-                <h3 className="text-xl font-bold text-emerald-800 mb-4">The Question: "Will you verify the authenticity of the Settlement Letter and the NDC?"</h3>
-                <p className="text-emerald-900 leading-relaxed mb-4 font-medium uppercase tracking-tighter text-sm">Why this is critical:</p>
-                <p className="text-emerald-800 text-sm leading-relaxed text-[var(--color-text-body)]">
-                  Scammers often provide fake settlement letters. A professional consultant like <strong>SettleLoans</strong> reviews the letter for: (1) Bank Logo accuracy, (2) Signed authority from the correct department, (3) Mention of 'One-Time Settlement', and (4) Clear mention of the waiver amount. After payment, they must follow up for the <strong>No Dues Certificate (NDC)</strong>. Without an NDC, the bank can technically restart recovery after 2 years claiming the payment was just a "partial payment."
-                </p>
-              </div>
-            </section>
+            
 
             <section id="risks" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -446,7 +398,7 @@ export default function ConsultantQuestionsPage() {
               <div className="p-8 bg-white border border-gray-200 rounded-2xl shadow-sm">
                 <h3 className="font-bold text-[#1F5EFF] mb-4 text-xl">"What happens if I receive a court summons or a Lok Adalat notice while we are in negotiations?"</h3>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  A fake consultant will tell you to ignore it. <strong>NEVER IGNORE A COURT SUMMONS.</strong> A real legal-backed firm like <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> will send a representative or guide you on how to present your case at the Lok Adalat. In fact, Lok Adalats are excellent places to finalize settlements, as the resulting decree is legally binding and equivalent to a civil court order.
+                  A fake consultant will tell you to ignore it. <strong>NEVER IGNORE A COURT SUMMONS.</strong> A real legal-backed firm like <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> will send a representative or guide you on how to present your case at the Lok Adalat. (Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.) In fact, Lok Adalats are excellent places to finalize settlements, as the resulting decree is legally binding and equivalent to a civil court order.
                 </p>
               </div>
             </section>
@@ -572,31 +524,7 @@ export default function ConsultantQuestionsPage() {
               </div>
             </section>
 
-            <section id="lessons-learned" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                Lessons from Others: Real-Life Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-8 my-10">
-                <div className="p-8 bg-blue-50/30 rounded-2xl border border-blue-100 flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-black mb-4 text-blue-800">The "Wait and Win" Story</h3>
-                    <p className="text-sm text-gray-700 leading-relaxed mb-4">
-                      Anil from Bangalore was being harassed for a 12 lakh personal loan. He asked his consultant about the 'timing' of the settlement. The consultant advised him to wait until the fiscal year-end (March). By asking this question, Anil learned about 'Bank Targets.' He eventually settled for 5 lakhs in late March because the bank needed to clear its NPA books.
-                    </p>
-                  </div>
-                  <span className="text-xs font-bold text-blue-500 uppercase tracking-widest">Case: Timing Sensitivity</span>
-                </div>
-                <div className="p-8 bg-purple-50/30 rounded-2xl border border-purple-100 flex flex-col justify-between">
-                  <div>
-                    <h4 className="font-black mb-4 text-purple-800">The "Paper Trail" Victory</h4>
-                    <p className="text-sm text-gray-700 leading-relaxed mb-4">
-                      Sunita from Mumbai insisted on asking about the "Verification Process." When the bank sent a settlement letter via email, her consultant noticed it was from a third-party agent's Gmail, not the bank's official domain. By questioning the authenticity, she avoided a 2 lakh scam and eventually got a legitimate letter via the bank's portal.
-                    </p>
-                  </div>
-                  <span className="text-xs font-bold text-purple-500 uppercase tracking-widest">Case: Authentication</span>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="future" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -610,58 +538,7 @@ export default function ConsultantQuestionsPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-wider">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-wider">Frequently Asked Questions</h2>
@@ -715,7 +592,7 @@ export default function ConsultantQuestionsPage() {
                 <ul className="space-y-4 text-sm font-bold">
                   <li><Link href="/how-to-choose-a-trustworthy-debt-settlement-provider" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Choosing a Provider</Link></li>
                   <li><Link href="/is-loan-settlement-a-good-option-for-borrowers" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Is it for You?</Link></li>
-                  <li><Link href="/can-i-go-to-jail-for-loan-default-in-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Legal Consequences</Link></li>
+                  <li><Link href="/can-i-go-to-jail-for-loan-default" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Legal Consequences</Link></li>
                   <li><Link href="/what-percentage-do-banks-accept-in-loan-settlement" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Settlement % Guide</Link></li>
                 </ul>
               </div>

@@ -48,76 +48,11 @@ export default function PrepayingLoanImpactOnCreditScorePage() {
         "@id": "https://www.settleloans.in/prepaying-loan-impact-on-credit-score#article",
         "headline": "Does Closing a Loan Early Hurt Your Credit Score? | CIBIL Impact",
         "description": "Will paying off your loan years early actually HURT your CIBIL score? The answer will shock you. Learn about the prepaying loan CIBIL impact.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-07-24",
-        "dateModified": "2024-07-24",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-24",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/prepaying-loan-impact-on-credit-score#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/prepaying-loan-impact-on-credit-score#product",
-        "name": "Credit Score Restoration & Loan Consultation",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert financial consulting on prepaying loans, managing CIBIL score impact, and planning early closure effectively.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1205",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh M." },
-            "datePublished": "2024-01-12",
-            "reviewBody": "I was afraid of closing my loan early because of credit score myths. SettleLoans guided me on how to prepay without hurting my CIBIL.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya S." },
-            "datePublished": "2024-02-05",
-            "reviewBody": "I didn't know prepaying would temporarily dip my score. The consultation helped me plan the closure of my 3 concurrent loans properly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit V." },
-            "datePublished": "2024-03-22",
-            "reviewBody": "My credit history took a hit when I closed my oldest loan early. SettleLoans helped me strategize to rebuild it fast.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kavita N." },
-            "datePublished": "2024-04-10",
-            "reviewBody": "Highly recommend their advice on prepaying loan CIBIL impact. Worth every penny to protect my credit profile.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Suresh P." },
-            "datePublished": "2024-05-30",
-            "reviewBody": "Great clarity on how early closure affects credit history. I saved on interest and maintained an 800+ score thanks to their tips.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -189,7 +124,6 @@ export default function PrepayingLoanImpactOnCreditScorePage() {
     { id: "steps-to-minimize-damage", title: "Steps to Minimize Score Drop" },
     { id: "interest-vs-cibil", title: "Interest Savings vs. CIBIL Dip" },
     { id: "hidden-foreclosure-charges", title: "Beware of Foreclosure Charges" },
-    { id: "client-experiences", title: "Client Experiences" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -469,62 +403,7 @@ export default function PrepayingLoanImpactOnCreditScorePage() {
               </div>
             </section>
 
-            <section id="client-experiences" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Client Experiences with Early Closure
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RM
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-gray-900">Rajesh M.</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "I was afraid of closing my loan early because of credit score myths. SettleLoans guided me on how to do a 90% prepayment instead. I saved lakhs in interest and my score actually went up!"
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Loan Amount: 15L</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Saved: 3.5L Interest</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      PS
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Priya S.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "My score dipped by 15 points after closing my oldest car loan. Thanks to the advice from the experts, I used my credit cards correctly and my score bounced back higher than before in 3 months."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Score Dip: -15</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Recovery: +35 in 3 Months</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">

@@ -125,121 +125,14 @@ const jsonLdGraph = {
       "description":
         "A technical and legal roadmap for settling defaulted LazyPay revolving credit lines and PayU Finance personal loans up to ₹5 Lakhs under RBI compromise frameworks.",
       "image": "https://www.settleloans.in/images/infographics/payu-lazypay-credit-line-settlement.jpg",
-      "datePublished": "2026-09-05T10:00:00+05:30",
-      "dateModified": "2026-09-05T10:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/payu-lazypay-credit-line-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/payu-lazypay-credit-line-settlement#service",
-      "name": "SettleLoans - PayU LazyPay Credit Line & Loan Settlement Advisory",
-      "description":
-        "Professional legal advocacy and financial negotiation advisory for settling defaulted LazyPay revolving credit lines and PayU Finance personal loans up to ₹5 Lakhs. Secures substantial principal haircuts, stops automated e-NACH debits, defends Section 25 PSSA legal notices, and guarantees ₹0 No Dues Certificates.",
-      "url": "https://www.settleloans.in/payu-lazypay-credit-line-settlement",
-      "image": "https://www.settleloans.in/images/infographics/payu-lazypay-credit-line-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ankit Sharma"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "My LazyPay revolving credit line and personal loan totaled ₹2.1 Lakhs after sudden salary reductions. Automated collection tele-callers were calling relentlessly and debiting e-NACH mandates twice a week. SettleLoans revoked the auto-debits, issued an RBI anti-harassment notice to PayU Finance, and finalized an authentic OTS sanction letter for ₹85,000. My account was closed with a verified ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Divya Nair"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "I had an unsecured LazyPay personal loan of ₹3.4 Lakhs disbursed through PayU Finance. Compounding late payment charges and 36% APR interest added over ₹70,000 to the ledger in four months. SettleLoans audited the financial ledger, eliminated 100% of the penalty interest under RBI fair practice norms, and negotiated an authorized 55% principal waiver directly with the NBFC Stressed Assets division.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Mehra"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Received a statutory Section 25 PSSA demand notice and an online arbitration link from PayU's legal advocates in Gurugram. SettleLoans stepped in immediately, drafted a strong legal reply detailing bona fide business hardship, challenged the unilateral digital arbitration under Supreme Court precedents, and resolved the matter at the National Lok Adalat with a binding decree.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sandeep Kulkarni"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Outstanding debt settlement assistance for fintech app credit lines. SettleLoans shielded my family from collection agency harassment, handled all official communications with PayU Finance India Private Limited, and secured a clean compromise settlement saving me over ₹1.8 Lakhs on my combined LazyPay dues.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -314,26 +207,12 @@ const jsonLdGraph = {
           "name": "How long does PayU Finance take to issue the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, PayU Finance must deliver the official No Dues Certificate and update credit bureau records within 30 calendar days of payment, failing which the lender is liable to pay statutory compensation of ₹5,000 per day of delay."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured credit line. RBI Circular RBI/2023-24/60 only covers the return of original property documents on secured loans (within 30 days, with ₹5,000 per day compensation for lender-caused delay). Insist on a written settlement letter and a written closure/NDC confirmation from PayU Finance, and check your credit report after payment."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -347,7 +226,7 @@ export default function PayULazyPayLoanSettlementPage() {
     { id: 'recovery-agent-defense-rbi-rules', title: '6. Recovery Defense & RBI Directives' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step Settlement Roadmap' },
     { id: 'section-25-pssa-digital-arbitration', title: '8. Legal Notices, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-guarantee', title: '9. Sanction Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-guarantee', title: '9. Sanction Audit & ₹0 NDC Commitment' },
     { id: 'cibil-score-rehabilitation', title: '10. CIBIL Trajectory & Score Recovery' },
     { id: 'company-resolution-section', title: '11. SettleLoans Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -388,7 +267,7 @@ export default function PayULazyPayLoanSettlementPage() {
     },
     {
       question: "How long does PayU Finance take to issue the No Dues Certificate (NDC)?",
-      answer: "Under RBI Circular RBI/2023-24/60, PayU Finance must deliver the official No Dues Certificate and update credit bureau records within 30 calendar days of payment, failing which the lender is liable to pay statutory compensation of ₹5,000 per day of delay."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured credit line. RBI Circular RBI/2023-24/60 only covers the return of original property documents on secured loans (within 30 days, with ₹5,000 per day compensation for lender-caused delay). Insist on a written settlement letter and a written closure/NDC confirmation from PayU Finance, and check your credit report after payment."
     }
   ];
 
@@ -479,7 +358,7 @@ export default function PayULazyPayLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -557,7 +436,7 @@ export default function PayULazyPayLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, PayU Finance must issue a formal No Dues Certificate and update credit bureaus within 30 days of settlement payment.</span>
+                  <span><strong>Written Closure Confirmation:</strong> No RBI rule sets an NDC timeline for unsecured credit lines, so insist on a written settlement letter and a closure/NDC confirmation from PayU Finance, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -898,7 +777,7 @@ export default function PayULazyPayLoanSettlementPage() {
                     Direct Remittance &amp; NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit settlement funds directly into your verified PayU Finance loan account via RTGS/NEFT. Enforce delivery of the ₹0 No Dues Certificate within 30 days.
+                    Remit settlement funds directly into your verified PayU Finance loan account via RTGS/NEFT. Follow up in writing until the ₹0 No Dues Certificate is issued.
                   </p>
                 </div>
               </div>
@@ -970,16 +849,16 @@ export default function PayULazyPayLoanSettlementPage() {
             <section id="sanction-letter-audit-ndc-guarantee" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Audit &amp; ₹0 NDC Commitment</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Sanction Letter Verification &amp; Enforcing the ₹0 NDC Mandate
+                Sanction Letter Verification &amp; Securing the ₹0 NDC Commitment
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A major risk in fintech debt recovery is fraudulent settlement documents issued by third-party agency callers. Unverified payments made without an authentic letter are credited toward penal fees, leaving the default active.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Borrowers must confirm that the OTS sanction letter is printed on official PayU Finance India Private Limited letterhead displaying the Corporate Identification Number (CIN: U65993MH2011PTC218698), registered address, and authorized corporate signatures. Under RBI Circular RBI/2023-24/60, PayU Finance must deliver an official ₹0 No Dues Certificate within 30 days, or pay statutory compensation of ₹5,000 per day of delay.
+                Borrowers must confirm that the OTS sanction letter is printed on official PayU Finance India Private Limited letterhead displaying the Corporate Identification Number (CIN: U65993MH2011PTC218698), registered address, and authorized corporate signatures. The letter should also commit to issuing a ₹0 No Dues Certificate after payment. No RBI rule fixes that timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so get the commitment in writing.
               </p>
             </section>
 
@@ -1100,7 +979,7 @@ export default function PayULazyPayLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Redressal Portal for Lending App &amp; NBFC Recovery Violations
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Redressal Portal for Lending App &amp; NBFC Recovery Violations
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1272,7 +1151,7 @@ export default function PayULazyPayLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Guaranteed ₹0 NDC:</strong> Full tracking until formal No Dues Certificates are delivered.</span>
+                  <span><strong>NDC Follow-up:</strong> Full tracking until formal No Dues Certificates are delivered.</span>
                 </li>
               </ul>
             </div>

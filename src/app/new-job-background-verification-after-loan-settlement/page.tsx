@@ -98,23 +98,11 @@ const jsonLdGraph = {
       "headline": "New Job Background Verification (BGV) After Loan Settlement",
       "description": "Comprehensive Indian employment compliance guide explaining how corporate background verification (BGV) agencies screen candidates across IT services, product startups, non-financial MNCs, and BFSI/investment banking GCCs after a personal loan One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg",
-      "datePublished": "2026-11-11T11:30:00+05:30",
-      "dateModified": "2026-11-11T11:30:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
       "mainEntityOfPage": "https://www.settleloans.in/new-job-background-verification-after-loan-settlement",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

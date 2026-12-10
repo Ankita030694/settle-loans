@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "How to Escalate Bank Loan Harassment to the Principal Nodal Officer: RBI Grievance Escalation & Recovery Freeze Blueprint",
       "description": "A comprehensive regulatory and legal blueprint detailing how aggrieved borrowers can bypass unhelpful branch staff, file formal statutory representations directly with the bank's Principal Nodal Officer (PNO) under RBI Master Directions, trigger mandatory Internal Ombudsman scrutiny, legally freeze third-party recovery operations, and convert institutional exposure into a structured One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/how-to-escalate-loan-harassment-to-principal-nodal-officer.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-escalate-loan-harassment-to-principal-nodal-officer#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/how-to-escalate-loan-harassment-to-principal-nodal-officer#service",
-      "name": "SettleLoans - Principal Nodal Officer Legal Escalation & Debt Resolution Advisory",
-      "description": "Executive legal representation and statutory banking dispute advisory for borrowers subjected to unlawful loan recovery harassment, predatory debt collection calls, and regulatory non-compliance across commercial banks and NBFCs in India.",
-      "url": "https://www.settleloans.in/how-to-escalate-loan-harassment-to-principal-nodal-officer",
-      "image": "https://www.settleloans.in/images/infographics/how-to-escalate-loan-harassment-to-principal-nodal-officer.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2490",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeev Malhotra"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "A private bank sent aggressive agents for my overdue credit card. They called my home phone at 6:30 AM and sent threats on WhatsApp. Branch staff did nothing. SettleLoans sent a petition under RBI Circular DOR.ORG.REC.65 to the Principal Nodal Officer. Within 48 hours, the PNO stopped the agency calls and approved a 55% OTS settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Venkatesh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "An NBFC sent recovery agents to my office after I missed loan EMIs due to medical costs. SettleLoans escalated the case to the Principal Nodal Officer with CCTV logs and call audio files. The PNO stopped all field visits under RBI rules and helped us agree on an easy loan closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arunachalam Pillai"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "I faced constant automated calls and abuse from third-party agents for a foreign bank. SettleLoans filed a Level-3 PNO complaint with call records. The bank admitted the breach, sent a written apology. And sanctioned an OTS with a No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "Ashish Jhangra and the SettleLoans team gave great legal support when branch staff ignored abusive agents. Their complaint to the PNO created real accountability. The bank stopped all harassment within 72 hours and offered an affordable debt settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -328,21 +222,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -1050,7 +930,7 @@ export default function PNOEscalationHarassmentPage() {
                   Consumer Court Bank Harassment
                 </Link>
                 <Link
-                  href="/can-recovery-agents-visit-home-on-sunday-or-holidays"
+                  href="/recovery-agent-home-visit-rules"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Recovery Agent Sunday Visit Rules

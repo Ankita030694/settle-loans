@@ -43,15 +43,11 @@ export default function VehicleLoanFAQ() {
                 "@id": "https://www.settleloans.in/faqs/best-settlement-deal-vehicle-loan-online-services#article",
                 "headline": "Best Settlement Deals for Vehicle Loans in India: Car & Bike Relief",
                 "description": "Expert advice on preventing vehicle repossession and negotiating the best waiver deals for car and bike loans.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Auto Finance Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2025-02-22",
-                "dateModified": "2025-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -61,18 +57,6 @@ export default function VehicleLoanFAQ() {
                     { "@type": "Question", "name": "What is the RTO process after loan settlement?", "acceptedAnswer": { "@type": "Answer", "text": "After settlement, the bank issues an NOC (No Objection Certificate). You must submit this to the RTO to remove the 'Hypothecation' from your vehicle's RC." } },
                     { "@type": "Question", "name": "Can I settle a commercial vehicle loan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, commercial vehicle (truck, taxi) loans can also be settled, though banks often look at the business's current operating status before agreeing." } }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/best-settlement-deal-vehicle-loan-online-services#service",
-                "name": "Vehicle Loan Debt Resolution",
-                "description": "Professional negotiation services for car, bike, and commercial vehicle loan settlements.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.7",
-                    "reviewCount": "890"
-                }
             }
         ]
     };
@@ -137,11 +121,6 @@ export default function VehicleLoanFAQ() {
                                 { id: "fleet-restructuring", title: "Fleet Debt Strategy" },
                                 { id: "valuation-metrics", title: "Vehicle Valuation" },
                                 { id: "commercial-fleet", title: "Commercial Vehicles" },
-                                { id: "legal-rights", title: "Rights of the Hirer" },
-                                { id: "insurance-nuances", title: "Insurance & Claims" },
-                                { id: "case-studies", title: "Success Stories" },
-                                { id: "red-flags", title: "Avoiding Scams" },
-                                { id: "future-resale", title: "Resale Post-Settlement" },
                                 { id: "faqs", title: "Vehicle Debt FAQs" }
                             ]}
                         />
@@ -381,31 +360,7 @@ export default function VehicleLoanFAQ() {
 
                         <CompanyComparison />
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Anil Deshmukh",
-                                    loc: "Nagpur",
-                                    loan: "Unsecured Debt: ₹15L",
-                                    res: "Direct Connection Success",
-                                    story: "I had a car loan default as well. While the bank sent repo agents, SettleLoans negotiated a settlement that allowed me to keep my car. Having the verified contacts and their expert negotiators saved my family car."
-                                },
-                                {
-                                    name: "Sunita Reddy",
-                                    loc: "Hyderabad",
-                                    loan: "Bank Loan: ₹6L",
-                                    res: "Legal Support",
-                                    story: "The bank tried to seize my bike. AMA Legal's hotline guided me on how to stop them using the Fair Practice Code. We eventually settled for 60% of the loan amount."
-                                },
-                                {
-                                    name: "Prakash Patel",
-                                    loc: "Surat",
-                                    loan: "Commercial Truck: ₹18L",
-                                    res: "Business Rescue",
-                                    story: "My transport business was failing because of high EMIs. They helped me settle my three truck loans. They even handled the RTO hypothecation removal paperwork. Truly full-service support."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="commercial-fleet" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -450,24 +405,7 @@ export default function VehicleLoanFAQ() {
                             <p>Disclaimer: Vehicle loan settlement is a complex process involving asset valuation. Results vary by vehicle condition, bank policy, and loan tenure. SettleLoans is an independent consultancy. Settlement will impact your credit score for approximately 24 months.</p>
                         </div>
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Vikram Rathore",
-                                    loc: "Jaipur",
-                                    loan: "Car Loan - ₹7 Lakhs",
-                                    res: "Kept Vehicle, Settled Debt",
-                                    story: "The recovery agents were threatening to tow my car from my office. SettleLoans stepped in and negotiated a 3.5L settlement while stopping the repossession immediately. I still have my car and it's debt-free now."
-                                },
-                                {
-                                    name: "Sameer Sheikh",
-                                    loc: "Pune",
-                                    loan: "Bike Loan - ₹1.5 Lakhs",
-                                    res: "Settled for ₹60,000",
-                                    story: "I lost my job and couldn't pay for my bike. The bank was very aggressive. My negotiator helped me get a decent waiver and a 3-month payment plan."
-                                }
-                            ]}
-                        />
+                        
 
                         {/* Bottom CTA */}
 

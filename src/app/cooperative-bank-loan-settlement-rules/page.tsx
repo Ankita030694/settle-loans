@@ -121,140 +121,16 @@ const jsonLdGraph = {
       "headline": "Cooperative Bank Loan Settlement Rules: How One-Time Settlement Works in UCBs and DCCBs",
       "description": "An exhaustive statutory and financial analysis of loan settlement procedures in Indian Urban Co-operative Banks and District Central Co-operative Banks. Explains the dual regulatory jurisdiction of RBI and the Registrar of Co-operative Societies, Section 101 recovery certificates, Board of Directors compromise resolutions, and Net Present Value debt haircut calculations.",
       "image": "https://www.settleloans.in/images/infographics/cooperative-bank-loan-settlement-rules.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cooperative-bank-loan-settlement-rules#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.facebook.com/settleloans",
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer support",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Hindi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/cooperative-bank-loan-settlement-rules#service",
-      "name": "SettleLoans - Cooperative Bank Loan Settlement & Dispute Advisory",
-      "description": "Specialized legal representation and debt resolution advisory for borrowers managing delinquent loans, Section 101 recovery certificates, and Board OTS negotiations across Urban Co-operative Banks and District Central Co-operative Banks in India.",
-      "url": "https://www.settleloans.in/cooperative-bank-loan-settlement-rules",
-      "image": "https://www.settleloans.in/images/infographics/cooperative-bank-loan-settlement-rules.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pramod Deshmukh"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Our family business had a commercial term loan of ₹38 Lakhs with a prominent Maharashtra Urban Co-operative Bank. After local market disruptions, the bank obtained a Section 101 recovery certificate and the Special Recovery Officer threatened to attach our workshop. SettleLoans advocates filed a revision before the Divisional Joint Registrar, challenged the compounded penal interest, and secured a formal Board OTS for ₹19.5 Lakhs with complete release of our title deeds.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Sundararajan"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I faced intense pressure and public notices from a District Central Co-operative Bank regarding a ₹14 Lakh business cash credit facility. The recovery agents were visiting my relatives. SettleLoans issued a statutory representation under the RBI Fair Practices Code, engaged the bank's Board of Directors directly, and structured an OTS at a 50% waiver with a clear ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Patel"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "A multi-state cooperative bank initiated arbitration against my firm claiming ₹28 Lakhs, including arbitrary inspection charges and compounding interest. SettleLoans conducted a forensic audit of the loan ledger, established that the true principal was only ₹15 Lakhs, and negotiated a consent decree in the Co-operative Court for ₹11.2 Lakhs payable over three installments.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Bhanu Pratap Singh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Our dairy unit had a secured loan with an urban co-operative bank in Uttar Pradesh. SettleLoans navigated the dual jurisdiction between the Registrar and RBI guidelines flawlessly. They stopped the auction notice and helped us close the entire liability through an official Board-approved OTS sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/cooperative-bank-loan-settlement-rules#faq",
@@ -320,7 +196,7 @@ const jsonLdGraph = {
           "name": "What is the timeline for receiving a No Dues Certificate (NDC) and property title deeds from a co-operative bank?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all Primary Urban Co-operative Banks and regulated financial institutions are legally obligated to issue an official No Dues Certificate, release all original movable/immovable property documents, and remove registered mortgage charges within 30 calendar days of receiving full settlement payment. Any unjustified delay makes the co-operative bank liable to pay statutory compensation of ₹5,000 per day to the borrower."
+            "text": "Under RBI Circular RBI/2023-24/60, regulated lenders including Primary Urban Co-operative Banks must release all original movable/immovable property documents and remove registered charges within 30 calendar days of receiving full settlement payment, with ₹5,000 per day of compensation for lender-caused delay. The circular does not cover No Dues Certificates, so for an unsecured loan insist on a written NDC from the bank and check your credit report."
           }
         },
         {
@@ -426,7 +302,7 @@ export default function CooperativeBankLoanSettlementRulesPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -504,7 +380,7 @@ export default function CooperativeBankLoanSettlementRulesPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory Share Capital Recovery &amp; NDC:</strong> Borrowers are entitled to adjust or refund their mandatory member share capital (2.5%–5%) and receive an official ₹0 No Dues Certificate within 30 days under RBI mandates.</span>
+                  <span><strong>Mandatory Share Capital Recovery &amp; NDC:</strong> Borrowers are entitled to adjust or refund their mandatory member share capital (2.5%–5%) and should insist on a written ₹0 No Dues Certificate (no RBI rule sets an NDC deadline for unsecured loans).</span>
                 </li>
               </ul>
             </div>
@@ -876,22 +752,22 @@ export default function CooperativeBankLoanSettlementRulesPage() {
             {/* Section 8: Remittance, RBI NDC Mandate, Share Capital Refund & CIBIL */}
             <section id="remittance-rbi-ndc-share-capital-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Settlement Remittance, Share Capital Adjustment, RBI 30-Day NDC Mandate &amp; CIBIL Bureau Restoration
+                8. Settlement Remittance, Share Capital Adjustment, Document Release, NDC &amp; CIBIL Bureau Restoration
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Remitting the agreed compromise amount is the penultimate step in loan resolution. The process is concluded only when the co-operative bank fulfills its statutory obligations regarding document release, share capital accounting, and credit bureau updating.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all regulated lending entities, including Primary Urban Co-operative Banks, are bound by strict statutory timelines:
+                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans), all regulated lending entities, including Primary Urban Co-operative Banks, must meet a fixed timeline for returning property documents. It does not cover No Dues Certificates:
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Statutory Mandate on 30-Day NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>Property Documents: 30-Day Release &amp; ₹5,000/Day Compensation</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  The co-operative bank is statutorily required to issue an official <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>, return all original property title deeds, share certificates, and security cheques, and execute a formal Deed of Reconveyance or satisfaction of mortgage within <strong>30 calendar days</strong> of receiving full settlement payment. Any unjustified delay makes the bank liable to pay compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  For a secured loan, the co-operative bank must return all original property title deeds and remove registered mortgage charges within <strong>30 calendar days</strong> of receiving full settlement payment; delay caused by the bank makes it liable to pay compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower. The circular sets no deadline for the <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>, share certificates or security cheques, so ask for these in writing at the time of payment.
                 </p>
               </div>
 
@@ -1128,7 +1004,7 @@ export default function CooperativeBankLoanSettlementRulesPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

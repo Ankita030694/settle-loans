@@ -172,7 +172,7 @@ export default function PersonalLoanSettlementCibilImpactClient() {
       question: "What if the bank continues to show an overdue balance after settlement?",
       answer: (
         <p>
-          If a lender mistakenly reports an active outstanding balance or delinquent DPD after issuing an OTS letter, this constitutes an actionable reporting violation. You should immediately file an online <strong>CIBIL Dispute</strong> providing your OTS Sanction Letter, payment transaction UTR receipts, and No Dues Certificate. If the bank fails to rectify the error within 30 days, you can lodge a formal grievance with the <strong>RBI Banking Ombudsman</strong> under the Reserve Bank - Integrated Ombudsman Scheme, 2021 for financial deficiency and mental harassment.
+          If a lender mistakenly reports an active outstanding balance or delinquent DPD after issuing an OTS letter, this constitutes an actionable reporting violation. You should immediately file an online <strong>CIBIL Dispute</strong> providing your OTS Sanction Letter, payment transaction UTR receipts, and No Dues Certificate. If the bank fails to rectify the error within 30 days, you can lodge a complaint with the <strong>RBI Ombudsman</strong> on cms.rbi.org.in under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026).
         </p>
       )
     },
@@ -271,7 +271,7 @@ export default function PersonalLoanSettlementCibilImpactClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 19, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -606,7 +606,7 @@ export default function PersonalLoanSettlementCibilImpactClient() {
               </div>
 
               <p className="text-base leading-relaxed text-slate-700">
-                Credit evaluation algorithms place over <strong>70% of their scoring weight on the most recent 24 to 36 months of repayment history</strong>. If your recent track record reflects 100% on-time payments, the historical 5-year-old &quot;Settled&quot; remark loses its prohibitive power during manual credit underwriting.
+                Credit evaluation algorithms give <strong>heavy weight to the most recent 24 to 36 months of repayment history</strong>. If your recent track record reflects 100% on-time payments, the historical 5-year-old &quot;Settled&quot; remark loses its prohibitive power during manual credit underwriting.
               </p>
             </section>
 
@@ -782,7 +782,7 @@ export default function PersonalLoanSettlementCibilImpactClient() {
                 As mandated by RBI guidelines, once the NDC is issued, the bank must transmit the updated status to all four Credit Information Companies (CIBIL, Experian, CRIF, Equifax) in their next monthly reporting cycle (within 30 to 45 days).
               </p>
               <p className="text-base leading-relaxed text-slate-700">
-                If the bank fails to report the settlement or erroneously reports an overdue balance, you have the statutory right to raise a dispute on the TransUnion CIBIL portal, followed by an immediate escalation to the <strong>Banking Ombudsman</strong> under Clause 11 of the Integrated Ombudsman Scheme, 2021.
+                If the bank fails to report the settlement or erroneously reports an overdue balance, you have the statutory right to raise a dispute on the TransUnion CIBIL portal, followed by an escalation to the <strong>RBI Ombudsman</strong> under the Reserve Bank - Integrated Ombudsman Scheme, 2026 if the bank does not resolve your complaint within 30 days.
               </p>
             </section>
 
@@ -1133,7 +1133,7 @@ export default function PersonalLoanSettlementCibilImpactClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal legal representations served to banks under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal legal representations served to banks under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1145,7 +1145,7 @@ export default function PersonalLoanSettlementCibilImpactClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

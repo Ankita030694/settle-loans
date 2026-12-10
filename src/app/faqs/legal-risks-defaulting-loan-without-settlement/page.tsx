@@ -55,21 +55,11 @@ export default function LegalRisksLoanDefaultPage() {
                 "@id": "https://www.settleloans.in/faqs/legal-risks-defaulting-loan-without-settlement#article",
                 "headline": "What are the legal risks of defaulting on a loan without settlement in India",
                 "description": "A deep-dive into the legal framework of debt recovery in India, highlighting civil suits, criminal charges, and how to protect yourself legally.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Analysis Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-10",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -236,51 +226,6 @@ export default function LegalRisksLoanDefaultPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/legal-risks-defaulting-loan-without-settlement#service",
-                "name": "Legal Protection during Loan Settlement",
-                "description": "Professional legal defense and negotiation services to protect borrowers from aggressive recovery and court cases during the debt settlement process.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-11-15",
-                        "reviewBody": "I was terrifed of the legal notices I received. SettleLoans handled the bank's lawyers and got a great settlement for my personal loan.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priyanka Verma" },
-                        "datePublished": "2024-12-05",
-                        "reviewBody": "They saved my home from SARFAESI action by pointing out procedural errors. Forever grateful for their legal expertise.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2025-01-10",
-                        "reviewBody": "Stopped the criminal case under Section 138 NI Act within weeks. Their understanding of the law is incredible.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sonia Malhotra" },
-                        "datePublished": "2025-02-14",
-                        "reviewBody": "The best decision I made was to call SettleLoans. They stopped the recovery agents and closed my personal loan for 35% of the total dues.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -363,13 +308,11 @@ export default function LegalRisksLoanDefaultPage() {
                                 { id: "borrower-rights", title: "Your Fundamental Rights" },
                                 { id: "bank-wise-recovery", title: "Bank-wise Strategies" },
                                 { id: "defense-strategy", title: "Legal Defense Protocol" },
-                                { id: "case-study", title: "Real Success Story" },
                                 { id: "specialized-types", title: "Home/Car/Edu Loans" },
                                 { id: "limitation-act", title: "Limitation Act Shield" },
                                 { id: "court-summons", title: "Handing Summons" },
                                 { id: "future-impact", title: "Cost of Legal Battles" },
-                                { id: "faqs", title: "Comprehensive FAQs" },
-                                { id: "conclusion", title: "Final Conclusion" }
+                                { id: "faqs", title: "Comprehensive FAQs" }
                             ]}
                         />
                     </aside>
@@ -440,7 +383,7 @@ export default function LegalRisksLoanDefaultPage() {
                                 <strong>Warning:</strong> Cheque bounce (Section 138 NI Act) and digital mandate failure (Sec 25 PSSA) are criminal offenses punishable by up to 2 years in prison.
                             </div>
                             <p className="text-lg leading-relaxed mb-6">
-                                If the lender can prove that you had 'fraudulent intent' at the time of taking the loan (using forged documents), they can file a First Information Report (FIR) under Section 420 (Cheating) and Section 406 (Criminal Breach of Trust) of the IPC.
+                                If the lender can prove that you had 'fraudulent intent' at the time of taking the loan (using forged documents), they can file a First Information Report (FIR) under Section 318(4) BNS (formerly Section 420 IPC, cheating) and Section 316(2) BNS (formerly Section 406 IPC, criminal breach of trust).
                             </p>
                         </section>
 
@@ -595,14 +538,7 @@ export default function LegalRisksLoanDefaultPage() {
                             </p>
                         </section>
 
-                        <section id="case-study" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                                Case Study: The Power of a Strong Legal Reply
-                            </h2>
-                            <p className="text-lg leading-relaxed mb-6 p-8 bg-blue-50 rounded-2xl border-l-8 border-[#1F5EFF] italic">
-                                In 2023, a borrower with a 12 lakh default received a possession notice. Their lawyer filed an objection under Section 13(3A) of the SARFAESI Act, pointing out the genuine medical hardship and procedural flaws in the bank's action. The bank, seeing a long legal battle ahead, accepted a settlement of 7.5 lakhs, allowing the family to keep their home.
-                            </p>
-                        </section>
+                        
 
                         <section id="specialized-types" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -680,64 +616,8 @@ export default function LegalRisksLoanDefaultPage() {
                             </div>
                         </section>
 
-                        <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Client Success Stories</h2>
-                        <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-                            {[
-                                {
-                                    name: "Amit Sharma",
-                                    loc: "Delhi",
-                                    loan: "SBI Personal Loan: ₹8.5L",
-                                    res: "Settled: ₹3.2L",
-                                    story: "I was terrified of the legal notices I received. SettleLoans handled the bank's lawyers and got a great settlement for my personal loan. The harassment stopped within days."
-                                },
-                                {
-                                    name: "Priyanka Verma",
-                                    loc: "Mumbai",
-                                    loan: "Bank of Baroda Home Loan: ₹45L",
-                                    res: "SARFAESI Action Stopped",
-                                    story: "They saved my home from SARFAESI action by pointing out procedural errors. Forever grateful for their legal expertise and timely intervention."
-                                },
-                                {
-                                    name: "Vikram Singh",
-                                    loc: "Bangalore",
-                                    loan: "ICICI Credit Card: ₹12L",
-                                    res: "Settled: ₹3.8L",
-                                    story: "Stopped the criminal case under Section 138 NI Act within weeks. Their understanding of the law and negotiation power is incredible. Highly recommended."
-                                },
-                                {
-                                    name: "Sonia Malhotra",
-                                    loc: "Pune",
-                                    loan: "Axis Bank Personal Loan: ₹6.5L",
-                                    res: "Settled: ₹2.4L",
-                                    story: "The best decision I made was to call SettleLoans. They stopped the recovery agents and closed my personal loan for 35% of the total dues."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Disclaimer: Loan settlement is a negotiation process and outcomes are not guaranteed. Information provided for educational purposes. Settling a loan has a negative impact on your CIBIL score. Use professional firms for legal and financial protection.</p>

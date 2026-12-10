@@ -6,22 +6,22 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'RBI Recovery Guidelines: Borrower Rights Guide',
-  description: 'Analysis of RBI July 2026 recovery guidelines. Learn about restricted calling hours (8 AM-7 PM), harassment bans, and borrower privacy rights.',
+  description: 'RBI recovery rules explained: the 8 AM-7 PM calling window, the final 2026 directions effective 1 January 2027, harassment bans and borrower privacy rights.',
   alternates: {
     canonical: 'https://www.settleloans.in/rbi-july-2026-recovery-guidelines',
   },
   openGraph: {
     title: 'RBI Recovery Guidelines: Borrower Rights Guide',
-    description: 'Analysis of RBI July 2026 recovery guidelines. Learn about restricted calling hours (8 AM-7 PM), harassment bans, and borrower privacy rights.',
+    description: 'RBI recovery rules explained: the 8 AM-7 PM calling window, the final 2026 directions effective 1 January 2027, harassment bans and borrower privacy rights.',
     url: 'https://www.settleloans.in/rbi-july-2026-recovery-guidelines',
     type: "article",
-    images: ['https://www.settleloans.in/images/rbi-guidelines-2026.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'RBI Recovery Guidelines: Borrower Rights Guide',
-    description: 'Analysis of RBI July 2026 recovery guidelines. Learn about restricted calling hours (8 AM-7 PM), harassment bans, and borrower privacy rights.',
-    images: ['https://www.settleloans.in/images/rbi-guidelines-2026.jpg'],
+    description: 'RBI recovery rules explained: the 8 AM-7 PM calling window, the final 2026 directions effective 1 January 2027, harassment bans and borrower privacy rights.',
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -32,16 +32,13 @@ export default function RbiJuly2026GuidelinesPage() {
             {
                 "@type": "Article",
                 "@id": "https://www.settleloans.in/rbi-july-2026-recovery-guidelines#article",
-                "headline": "RBI July 2026 Recovery Guidelines: A Complete Guide to Your Rights",
-                "description": "Comprehensive analysis of the RBI July 2026 recovery guidelines. Learn about restricted contact hours, prohibition of harassment, and privacy protections for borrowers.",
-                "image": "https://www.settleloans.in/images/rbi-guidelines-2026.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
+                "headline": "RBI 2026 Recovery Directions (Effective 1 January 2027): A Complete Guide to Your Rights",
+                "description": "Comprehensive analysis of the RBI 2026 recovery directions (final rules effective 1 January 2027). Learn about restricted contact hours, prohibition of harassment, and privacy protections for borrowers.",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-05-07",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/rbi-july-2026-recovery-guidelines" }
             },
             {
@@ -49,10 +46,10 @@ export default function RbiJuly2026GuidelinesPage() {
                 "mainEntity": [
                     {
                         "@type": "Question",
-                        "name": "What are the new RBI recovery agent calling hours starting July 2026?",
+                        "name": "What are the RBI recovery agent calling hours?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Starting July 1, 2026, recovery agents and bank employees are strictly prohibited from calling or visiting borrowers between 7:01 PM and 7:59 AM. They are only permitted to make contact between 8:00 AM and 7:00 PM."
+                            "text": "Under RBI circular RBI/2022-23/108 (12 August 2022), recovery agents must not call borrowers before 8:00 AM or after 7:00 PM. The final 2026 RBI directions, issued on 6 August 2026 and effective from 1 January 2027, keep contact to between 8:00 AM and 7:00 PM unless the borrower authorises otherwise."
                         }
                     },
                     {
@@ -60,30 +57,10 @@ export default function RbiJuly2026GuidelinesPage() {
                         "name": "Can recovery agents call my friends or family under the new 2026 guidelines?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "No. The July 2026 guidelines explicitly prohibit recovery agents from contacting a borrower's friends, relatives, colleagues, or any other third parties. They must only interact with the borrower or the official guarantor."
+                            "text": "No. RBI's recovery-agent rules (circular RBI/2022-23/108) bar harassment of any kind, including acts meant to humiliate the borrower publicly or intrude on the privacy of the borrower's family members, referees and friends."
                         }
                     }
                     // More FAQs will be added in the component
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/rbi-july-2026-recovery-guidelines#product",
-                "name": "RBI Compliance Legal Advisory",
-                "description": "Expert legal help for borrowers facing harassment from recovery agents in violation of RBI July 2026 guidelines.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2026-04-10",
-                        "reviewBody": "SettleLoans helped me stop the constant harassment from a digital loan app. Their understanding of the upcoming RBI 2026 norms is second to none.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
                 ]
             },
             {
@@ -113,7 +90,6 @@ export default function RbiJuly2026GuidelinesPage() {
         { id: "calamity-relief", title: "Calamity Relief Measures" },
         { id: "msme-protections", title: "Specific Protections for MSMEs" },
         { id: "how-to-file-complaint", title: "How to File a Complaint" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Frequently Asked Questions" }
     ];
 
@@ -132,10 +108,10 @@ export default function RbiJuly2026GuidelinesPage() {
                             RBI Compliance 2026
                         </span>
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
-                            RBI <span className="text-[#1F5EFF]">July 2026 Recovery</span> Guidelines: Borrower Rights
+                            RBI <span className="text-[#1F5EFF]">2026 Recovery</span> Directions: Borrower Rights
                         </h1>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-                            Complete guide to the new Reserve Bank of India directions for loan recovery agents. Learn about the 8 AM to 7 PM rule, privacy laws, and how to stop harassment.
+                            Complete guide to the new Reserve Bank of India directions for loan recovery agents (final rules issued 6 August 2026, effective 1 January 2027). Learn about the 8 AM to 7 PM rule, privacy laws, and how to stop harassment.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -152,7 +128,7 @@ export default function RbiJuly2026GuidelinesPage() {
                             <ol className="flex items-center space-x-2 text-xs md:text-sm text-[#747474]">
                                 <li><Link href="/" className="hover:text-[#1F5EFF] transition-colors">Home</Link></li>
                                 <li><span className="text-gray-300">/</span></li>
-                                <li className="font-bold text-[#2E2E2E]" aria-current="page">RBI July 2026 Recovery Guidelines</li>
+                                <li className="font-bold text-[#2E2E2E]" aria-current="page">RBI 2026 Recovery Directions</li>
                             </ol>
                         </nav>
                     </div>
@@ -171,11 +147,11 @@ export default function RbiJuly2026GuidelinesPage() {
 
                         <section id="introduction" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                                Understanding the <span className="text-[#1F5EFF]">RBI July 2026</span> Recovery Framework
+                                Understanding the <span className="text-[#1F5EFF]">RBI 2026</span> Recovery Framework
                             </h2>
                             <div className="bg-white rounded-2xl p-8 border border-[var(--color-border)] shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
                                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6 font-bold">
-                                    The Reserve Bank of India has taken a monumental step towards protecting consumer dignity by introducing the "Master Direction on Recovery of Loans and Conduct of Recovery Agents," set to be fully enforceable from July 1, 2026.
+                                    The Reserve Bank of India has taken a monumental step towards protecting consumer dignity by issuing final amendment directions on the conduct of lenders in recovery of loans and engagement of recovery agents (for example RBI/2026-27/223 for commercial banks and RBI/2026-27/230 for NBFCs). They were issued on 6 August 2026 and take effect on 1 January 2027. The 1 July 2026 date seen in some reports was only the start date proposed in the February 2026 draft.
                                 </p>
                                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6">
                                     This framework is not just a set of suggestions; it is a legally binding directive that applies to every regulated entity in India, including commercial banks, NBFCs, and fintech lenders. For years, the Indian debt recovery landscape was marred by reports of high-handedness, nocturnal calls, and psychological intimidation. The 2026 guidelines aim to eradicate these archaic practices by establishing a clear "code of conduct" that prioritizes the borrower's fundamental rights to privacy and dignity.
@@ -192,7 +168,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="evolution-of-recovery" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">The Evolution of Recovery Practices in India</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                To understand the significance of the July 2026 guidelines, one must look at the history of debt recovery in India. In the early 2000s, recovery was often synonymous with "recovery agents" who used muscle power to secure payments. Following several high-profile legal cases and public outcry, the RBI began tightening the screws.
+                                To understand the significance of the 2026 RBI recovery directions, one must look at the history of debt recovery in India. In the early 2000s, recovery was often synonymous with "recovery agents" who used muscle power to secure payments. Following several high-profile legal cases and public outcry, the RBI began tightening the screws.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 However, as the world moved online, harassment also went digital. The rise of instant loan apps brought about a new era of "e-harassment," where lenders would gain access to a borrower's phone contacts and photos, using them for social shaming and blackmail. The 2026 guidelines are a direct response to this digital transformation of debt recovery.
@@ -201,7 +177,7 @@ export default function RbiJuly2026GuidelinesPage() {
                                 The new rules bridge the gap between traditional banking and modern fintech, ensuring that whether a loan is taken from a brick-and-mortar bank or a mobile app, the borrower's rights remain consistent. The RBI has recognized that while recovery of legitimate dues is essential for the health of the banking system, it cannot come at the cost of human rights.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                The transition period leading up to July 2026 has been provided to allow banks to overhaul their internal systems, train their agents, and establish the required grievance redressal channels. As we approach the implementation date, it is crucial for every Indian citizen to understand the specific pillars of this new framework.
+                                The period between the final directions (6 August 2026) and their start date (1 January 2027) allows banks to overhaul their internal systems, train their agents, and establish the required grievance redressal channels. Until then, the existing rules (including the 8 AM to 7 PM calling window in circular RBI/2022-23/108) continue to apply, and it is crucial for every Indian citizen to understand the specific pillars of this new framework.
                             </p>
                         </section>
 
@@ -225,14 +201,14 @@ export default function RbiJuly2026GuidelinesPage() {
                                 Furthermore, the frequency of calls is also under scrutiny. Under the new norms, repeated calling that amounts to stalking or harassment is illegal. Even if calls are made within the permitted hours, they must be spaced out and reasonable. An agent cannot call ten times in an hour just because it is 10:00 AM.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                If you receive a call at 7:30 PM, you should record the call and note the time. This is a clear violation of the July 2026 guidelines. Under the new framework, the burden of proof lies with the bank to show that their agents followed the timing protocols. Banks are required to maintain logs of all recovery-related communications, which can be summoned by the RBI or the Ombudsman during an investigation.
+                                If you receive a call at 7:30 PM, you should record the call and note the time. This breaches RBI's 8 AM to 7 PM calling window, which already applies under circular RBI/2022-23/108 and continues under the 2026 directions from 1 January 2027. Under the new framework, the burden of proof lies with the bank to show that their agents followed the timing protocols. Banks are required to maintain logs of all recovery-related communications, which can be summoned by the RBI or the Ombudsman during an investigation.
                             </p>
                         </section>
 
                         <section id="harassment-prohibition" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Zero Tolerance for Harassment and Intimidation</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                The July 2026 guidelines provide a comprehensive definition of what constitutes "harassment." This is a major win for borrowers, as it leaves little room for ambiguity. Harassment is no longer just physical; it includes psychological and social pressure.
+                                The 2026 RBI recovery directions provide a comprehensive definition of what constitutes "harassment." This is a major win for borrowers, as it leaves little room for ambiguity. Harassment is no longer just physical; it includes psychological and social pressure.
                             </p>
                             <div className="grid md:grid-cols-2 gap-8 mb-10">
                                 <div className="p-6 bg-white border border-[#DEDEDE] rounded-xl">
@@ -260,7 +236,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="privacy-protections" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Strict Privacy Protections: No Third-Party Contact</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                Perhaps the most abused tactic in modern recovery was the "contact spamming" method. Recovery agents would call a borrower's boss, their children's school, or their distant relatives to "shame" them into paying. The July 2026 guidelines put a permanent end to this.
+                                Perhaps the most abused tactic in modern recovery was the "contact spamming" method. Recovery agents would call a borrower's boss, their children's school, or their distant relatives to "shame" them into paying. The 2026 RBI recovery directions put a permanent end to this.
                             </p>
                             <div className="bg-blue-50 p-8 rounded-xl border border-blue-200 my-8">
                                 <h3 className="font-bold text-blue-900 mb-4 text-xl">The "Borrower-Only" Interaction Rule</h3>
@@ -279,7 +255,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="digital-lending-norms" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Norms for Digital Lending and Fintech Apps</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                The "Wild West" of digital lending is being tamed. The July 2026 guidelines have specific provisions for Fintechs and Digital Lending Apps (DLAs). These entities often outsourced recovery to aggressive call centers that operated outside the traditional banking norms.
+                                The "Wild West" of digital lending is being tamed. The 2026 RBI recovery directions have specific provisions for Fintechs and Digital Lending Apps (DLAs). These entities often outsourced recovery to aggressive call centers that operated outside the traditional banking norms.
                             </p>
                             <p className="text-lg leading-relaxed mb-6 font-bold">
                                 Under the new rules, all digital lenders must display the list of their empanelled recovery agents on their website. If an agent calls you and their name is not on that list, they are illegal.
@@ -295,7 +271,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="vicarious-liability" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">The Doctrine of Vicarious Liability in Recovery</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                One of the most powerful legal concepts reinforced by the July 2026 guidelines is "Vicarious Liability." This doctrine ensures that Regulated Entities (REs) cannot outsource their responsibility along with their recovery tasks. If a third-party agent violates any RBI norm, the bank is legally deemed to have committed the violation itself.
+                                One of the most powerful legal concepts reinforced by the 2026 RBI recovery directions is "Vicarious Liability." This doctrine ensures that Regulated Entities (REs) cannot outsource their responsibility along with their recovery tasks. If a third-party agent violates any RBI norm, the bank is legally deemed to have committed the violation itself.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 In the past, banks often escaped regulatory heat by claiming that the "collection agency" acted independently or against the bank's instructions. The 2026 framework shuts this loophole permanently. Banks are now required to conduct rigorous due diligence before empanelling any agency. This includes checking the agency's track record, the training level of its staff, and its compliance history.
@@ -304,14 +280,14 @@ export default function RbiJuly2026GuidelinesPage() {
                                 Furthermore, the RBI has mandated that banks must have a "Board-Approved Policy" for recovery. This policy must detail the "Consequence Management" process for agents who go rogue. If an agent is found to have harassed a borrower, the bank must not only fire the agency but also report the incident to the RBI. Failure to do so makes the bank's senior management directly liable for "regulatory negligence."
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                For the borrower, this means you don't need to chase the agent. You hold the bank's neck. A well-drafted legal notice to the bank's chairman, citing the vicarious liability clause of the July 2026 guidelines, is often enough to stop harassment within hours. The bank knows that a single verified complaint to the RBI can cost them millions in fines and reputational damage.
+                                For the borrower, this means you don't need to chase the agent. You hold the bank's neck. A well-drafted legal notice to the bank's chairman, citing the vicarious liability clause of the 2026 RBI recovery directions, is often enough to stop harassment within hours. The bank knows that a single verified complaint to the RBI can cost them millions in fines and reputational damage.
                             </p>
                         </section>
 
                         <section id="global-comparison" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Global Comparison: How India's 2026 Norms Compare</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                The July 2026 guidelines bring India in line with global best practices in consumer protection. In the United Kingdom, the Financial Conduct Authority (FCA) has long enforced the "Treating Customers Fairly" (TCF) principle. Similarly, in the United States, the Fair Debt Collection Practices Act (FDCPA) provides stringent protections against harassment and third-party disclosures.
+                                The 2026 RBI recovery directions bring India in line with global best practices in consumer protection. In the United Kingdom, the Financial Conduct Authority (FCA) has long enforced the "Treating Customers Fairly" (TCF) principle. Similarly, in the United States, the Fair Debt Collection Practices Act (FDCPA) provides stringent protections against harassment and third-party disclosures.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 India's new norms are actually more stringent in some areas. For instance, the absolute ban on contacting third parties (friends/relatives) is more explicitly defined in the RBI 2026 guidelines than in many Western frameworks. The RBI has recognized the unique "social shame" culture in India and has tailored the laws to address it directly.
@@ -325,7 +301,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         </section>
 
                         <section id="legal-precedents" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Legal Precedents: The Road to July 2026</h2>
+                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Legal Precedents: The Road to the 2026 Directions</h2>
                             <p className="text-lg leading-relaxed mb-6">
                                 The 2026 guidelines did not appear in a vacuum. They are the result of decades of judicial activism by the Supreme Court of India and various High Courts. In the landmark case of <i>ICICI Bank vs. Shanti Devi Sharma (2008)</i>, the Supreme Court famously observed that "recovery of loans should be through process of law and not through muscle power."
                             </p>
@@ -333,10 +309,10 @@ export default function RbiJuly2026GuidelinesPage() {
                                 Another critical precedent was the Bombay High Court's ruling in the <i>Ketan V. Parekh</i> matter, where the court emphasized that "the right to live with dignity, as enshrined in Article 21 of the Constitution, extends to borrowers who have defaulted on their loans." The court made it clear that being a defaulter does not strip a person of their fundamental human rights.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                These judicial observations have been codified into the July 2026 Master Direction. The RBI has essentially taken the "spirit of the law" from these judgments and turned them into "technical requirements" for banks. For example, the requirement for agents to carry ID cards and authorization letters is a direct outcome of court observations regarding "unidentified goons" masquerading as bank officials.
+                                These judicial observations have been reflected in the 2026 RBI recovery directions. The RBI has essentially taken the "spirit of the law" from these judgments and turned them into "technical requirements" for banks. For example, the requirement for agents to carry ID cards and authorization letters is a direct outcome of court observations regarding "unidentified goons" masquerading as bank officials.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                Understanding these precedents is important for any borrower looking to challenge a bank in court. When you cite the July 2026 guidelines alongside these Supreme Court judgments, you create a formidable legal argument that most bank lawyers will find impossible to defeat. It shows that your case is backed by both regulatory directives and constitutional principles.
+                                Understanding these precedents is important for any borrower looking to challenge a bank in court. When you cite the 2026 RBI recovery directions alongside these Supreme Court judgments, you create a formidable legal argument that most bank lawyers will find impossible to defeat. It shows that your case is backed by both regulatory directives and constitutional principles.
                             </p>
                         </section>
 
@@ -374,7 +350,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="forensic-audit" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Forensic Audit: The Borrower's Counter-Weapon</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                While the July 2026 guidelines protect you from harassment, you also need a strategy to address the underlying debt. This is where a "Forensic Loan Audit" comes in. Many banks, in their rush to recover, make significant errors in interest calculation, penal charges, and compound interest application.
+                                While the 2026 RBI recovery directions protect you from harassment, you also need a strategy to address the underlying debt. This is where a "Forensic Loan Audit" comes in. Many banks, in their rush to recover, make significant errors in interest calculation, penal charges, and compound interest application.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 A forensic audit involves a line-by-line review of your loan statement by a financial expert. We often find that "hidden charges" account for 10% to 15% of the total claimed amount. Under the RBI's "Fair Practices Code," banks are only allowed to charge interest as agreed upon in the loan document. Charging "interest on interest" or "penal interest on penal interest" is often illegal.
@@ -390,7 +366,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="grievance-redressal" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Grievance Redressal: Your Path to Justice</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                A rule without an enforcement mechanism is useless. The RBI July 2026 guidelines mandate a robust, three-tier grievance redressal system.
+                                A rule without an enforcement mechanism is useless. The RBI 2026 recovery directions mandate a robust, three-tier grievance redressal system.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 First, every lender must have a dedicated cell for recovery-related complaints. These complaints must be acknowledged within 24 hours and resolved within 30 days. During the pendency of a complaint, the lender is expected to suspend recovery efforts through agents for that specific account.
@@ -433,7 +409,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="calamity-relief" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Calamity Relief Measures: A Humanitarian Approach</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                Alongside recovery conduct, the July 2026 guidelines also introduce a "Calamity Relief" framework. The RBI has recognized that borrowers often default due to circumstances beyond their control, such as floods, earthquakes, or health pandemics.
+                                Alongside recovery conduct, the 2026 RBI recovery directions also introduce a "Calamity Relief" framework. The RBI has recognized that borrowers often default due to circumstances beyond their control, such as floods, earthquakes, or health pandemics.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 Under the new norms, in areas declared "calamity-affected" by the government, banks are mandated to offer relief measures (like moratoriums or loan restructuring) without waiting for individual requests. Most importantly, all recovery actions through agents must be suspended immediately in such areas until the situation stabilizes.
@@ -453,7 +429,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <section id="how-to-file-complaint" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">How to File a Complaint: Step-by-Step Guide</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                If you are a victim of recovery harassment, do not stay silent. Follow this step-by-step process to secure your rights under the July 2026 guidelines:
+                                If you are a victim of recovery harassment, do not stay silent. Follow this step-by-step process to secure your rights under the 2026 RBI recovery directions:
                             </p>
                             <div className="overflow-hidden rounded-2xl border border-[#DEDEDE] mb-8">
                                 <table className="w-full text-left border-collapse">
@@ -485,66 +461,15 @@ export default function RbiJuly2026GuidelinesPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">RBI Guideline Victory History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Amit Sharma",
-                                        loc: "Delhi",
-                                        outcome: "Harassment Stopped",
-                                        story: "An agent was calling me at 9 PM. We used the upcoming 2026 norms to file a complaint with the bank's nodal officer. The bank apologized and waived the penal interest as compensation."
-                                    },
-                                    {
-                                        name: "Sunita Deshmukh",
-                                        loc: "Mumbai",
-                                        outcome: "Privacy Restored",
-                                        story: "A digital loan app messaged my WhatsApp contacts. SettleLoans helped me file an RBI Ombudsman complaint. The app was forced to delete my data and pay a fine."
-                                    },
-                                    {
-                                        name: "Karan Johar (Business Owner)",
-                                        loc: "Bangalore",
-                                        outcome: "Restructuring Secured",
-                                        story: "My MSME unit was facing closure due to aggressive recovery. We invoked the calamity relief and 2026 MSME guidelines to get a 6-month moratorium."
-                                    },
-                                    {
-                                        name: "Meera Nair",
-                                        loc: "Chennai",
-                                        outcome: "Fake Notice Quashed",
-                                        story: "I received a fake police threat on WhatsApp. Using the identification norms of the 2026 guidelines, we proved the agent was unauthorized, leading to a total debt waiver."
-                                    },
-                                    {
-                                        name: "Rahul V.",
-                                        loc: "Pune",
-                                        outcome: "Midnight Calls Halted",
-                                        story: "A private bank's agents were calling my elderly parents at midnight. We filed an injunction in the civil court based on the RBI's dignity clause, stopping all recovery calls."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">RBI July 2026 Guidelines FAQs</h2>
+                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">RBI 2026 Recovery Directions FAQs</h2>
                             <div className="space-y-6 not-prose">
                                 {[
-                                    { q: "When exactly do the new RBI recovery guidelines come into effect?", a: "The guidelines are fully enforceable starting July 1, 2026. However, many banks have already started aligning their internal policies with these norms in anticipation of the deadline." },
+                                    { q: "When exactly do the new RBI recovery guidelines come into effect?", a: "RBI issued the final directions on 6 August 2026 (for example RBI/2026-27/223 for commercial banks and RBI/2026-27/230 for NBFCs), and they take effect on 1 January 2027. The 1 July 2026 date was only proposed in the February 2026 draft. Until January 2027, the existing rules apply, including the 8 AM to 7 PM calling window in circular RBI/2022-23/108." },
                                     { q: "What is the 8 AM to 7 PM rule?", a: "This rule restricts recovery agents from calling or visiting borrowers outside of this time window. Any contact made between 7:01 PM and 7:59 AM is a direct violation of the RBI directive." },
-                                    { q: "Can an agent call my neighbors if I don't pick up the phone?", a: "Absolutely not. The July 2026 guidelines strictly prohibit agents from contacting third parties, including neighbors, relatives, or colleagues. They must only interact with the borrower." },
+                                    { q: "Can an agent call my neighbors if I don't pick up the phone?", a: "Absolutely not. RBI's recovery-agent rules bar harassment, including acts meant to humiliate the borrower publicly or intrude on the privacy of family members, referees and friends." },
                                     { q: "What should I do if an agent uses abusive language?", a: "Record the conversation and file a complaint with the bank's Nodal Officer immediately. Abusive language is a major violation that can lead to heavy fines for the bank." },
                                     { q: "Is it mandatory for an agent to show an ID card?", a: "Yes. An agent must carry and show an official ID card and an authorization letter from the bank. If they refuse, you are not legally required to talk to them." },
                                     { q: "Do these rules apply to digital lending apps?", a: "Yes, these rules apply to all regulated entities, including digital lending platforms and fintech NBFCs. They are also prohibited from accessing your contacts or photos for recovery." },

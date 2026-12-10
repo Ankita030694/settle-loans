@@ -264,7 +264,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
 
           {/* Subtitle / Direct Answer Snippet */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Stuck with a credit card balance above ₹1 Lakh that rapidly ballooned to ₹1.65 Lakhs or more? Learn why revolving credit cards yield massive 60%–70% settlement discounts, how bank NPA write-offs work, and how legal OTS representation quashes collection harassment.
+            Stuck with a credit card balance above ₹1 Lakh that rapidly ballooned to ₹1.65 Lakhs or more? Learn why revolving credit cards often see larger settlement discounts, how bank NPA write-offs work, and how legal OTS representation addresses collection harassment.
           </p>
 
           {/* Author & Review Metadata Bar */}
@@ -351,7 +351,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                     <span>Quick Crux</span>
                   </div>
                   <p className="text-[11px] text-slate-600 leading-tight">
-                    Balances over ₹1L carry up to 50% phantom interest. Legal OTS unlocks 60%–70% discounts on total statement dues.
+                    Balances over ₹1L carry up to 50% phantom interest. A legal OTS can reduce total statement dues; the discount depends on the lender and your case.
                   </p>
                 </div>
               </div>
@@ -562,7 +562,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
                   <span>
-                    <strong>Key Takeaway:</strong> Credit cards above ₹1L qualify for 60%–70% OTS waivers once charged-off, resolving debt without civil litigation.
+                    <strong>Key Takeaway:</strong> Credit cards above ₹1L may be eligible for OTS waivers once charged-off, resolving debt without civil litigation; the amount depends on the lender and your case.
                   </span>
                 </div>
                 <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
@@ -750,7 +750,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                     Direct NPA Committee Negotiation &amp; OTS Sanction Letter Verification
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Negotiate directly with the bank&apos;s internal credit settlement desk to secure a 60%–70% haircut. Ensure the formal compromise sanction letter is generated on the bank&apos;s official letterhead with clear terms, card number, settlement amount, and payment deadline.
+                    Negotiate directly with the bank&apos;s internal credit settlement desk for the best haircut your case allows; the amount depends on the lender and your case. Ensure the formal compromise sanction letter is generated on the bank&apos;s official letterhead with clear terms, card number, settlement amount, and payment deadline.
                   </p>
                 </div>
 
@@ -788,7 +788,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                 Navigating aggressive recovery departments and complex NPA settlement committees alone often leads to anxiety, unfavorable settlement terms, or payment traps. SettleLoans provides a comprehensive, ethical legal defense and debt settlement platform designed to protect borrower dignity and secure the deepest permissible statutory discounts.
               </p>
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                Our empaneled banking advocates step between you and the lenders, serving formal legal notices that instantly halt unauthorized phone calls and third-party visits. We audit your card statements to eliminate phantom interest, present an unassailable financial hardship dossier directly to senior credit risk officers, and secure genuine bank-issued OTS letters guaranteeing ₹0 No Dues Certificates with complete legal finality.
+                Our empaneled banking advocates step between you and the lenders, serving formal legal notices against unauthorized phone calls and third-party visits. We audit your card statements for wrongly charged interest, present a documented financial hardship case to senior credit risk officers, and insist on genuine bank-issued OTS letters that commit to a ₹0 No Dues Certificate.
               </p>
             </section>
 
@@ -987,7 +987,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                 Credit Card Dues Above ₹1 Lakh Spiraling?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-4">
-                Halt violent 42% compounding interest and aggressive recovery calls. Speak with a SettleLoans empaneled advocate to secure 60%–70% OTS waivers directly with bank decision-makers.
+                Halt violent 42% compounding interest and aggressive recovery calls. Speak with a SettleLoans empaneled advocate about negotiating an OTS directly with bank decision-makers.
               </p>
               <Link
                 href="/contact"
@@ -1007,7 +1007,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1019,7 +1019,7 @@ export default function CreditCardSettlementAbove1LakhClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

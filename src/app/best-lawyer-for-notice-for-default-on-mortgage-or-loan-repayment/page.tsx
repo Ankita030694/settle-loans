@@ -49,48 +49,11 @@ export default function MortgageDefaultNoticePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-default-on-mortgage-or-loan-repayment#article",
                 "headline": "Received a Mortgage Default Notice? Here is Your Comprehensive Legal Defense Guide",
                 "description": "Expert insights on how to legally respond to bank default notices, challenge NPA classification, and prevent property foreclosure in India.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Expert Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-default-on-mortgage-or-loan-repayment#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-default-on-mortgage-or-loan-repayment#product",
-                "name": "Mortgage Foreclosure Legal Defence",
-                "description": "Defense services for borrowers facing SARFAESI proceedings and mortgage loan default notices.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "A 13(2) notice was the scariest thing for my family. The lawyers here drafted a response that forced the bank to correct my interest rates and give me time.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya Reddy" },
-                        "datePublished": "2024-01-05",
-                        "reviewBody": "Professional mortgage defense. They know exactly how the banks operate and where they make technical mistakes in notices.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -248,7 +211,6 @@ export default function MortgageDefaultNoticePage() {
                                 { id: "legal-harassment-redress", title: "Harassment Redressal" },
                                 { id: "credit-score-impact", title: "Credit Score & Legal Status" },
                                 { id: "delay-condonation", title: "Condonation of Delay" },
-                                { id: "success-case-studies", title: "Success Stories" },
                                 { id: "expert-defense", title: "Why Expert Defense?" },
                                 { id: "final-steps", title: "Next Defensive Steps" },
                                 { id: "faqs-mortgage", title: "Property Defense (FAQs)" }
@@ -432,58 +394,7 @@ export default function MortgageDefaultNoticePage() {
                             </p>
                         </section>
 
-                        <section id="success-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mt-16 mb-12 text-center">Mortgage Defense Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-8 not-prose">
-                                {[
-                                    {
-                                        name: "Mohit G.",
-                                        loc: "Noida",
-                                        type: "Residential Flat",
-                                        outcome: "13(2) Notice Quashed",
-                                        story: "Received a notice for 85 Lakhs. I consulted the SettleLoans panel. They found that the bank had included penal interest from the last 2 years in the total principal. The High Court set aside the notice, saving my home from an immediate auction."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Bangalore",
-                                        type: "Commercial Shop",
-                                        outcome: "Stay on Possession",
-                                        story: "The bank agents arrived for possession. My lawyer filed an urgent SA in the DRT within 2 hours. We proved that the notice was never served to my co-borrower. The judge granted a stay on the spot."
-                                    },
-                                    {
-                                        name: "Deepa J.",
-                                        loc: "Ahmedabad",
-                                        type: "Industrial Shed",
-                                        outcome: "OTS with 40% Waiver",
-                                        story: "The bank was adamant on recovery. My lawyer challenged the valuation of the property which was done by the bank at half price. Faced with a long legal battle, the bank agreed to a 40% waiver and let me sell the property at market rate myself."
-                                    },
-                                    {
-                                        name: "Arjun K.",
-                                        loc: "Hyderabad",
-                                        type: "Education Loan Mortgage",
-                                        outcome: "Account Regularized",
-                                        story: "They marked my daughter's education loan mortgage as NPA during the moratorium period. It was a clear violation. We sued the bank for harassment. Not only was the NPA status removed, but the bank also had to pay us a settlement for the error."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="expert-defense" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mt-16 mb-8">Why Hire a Specialized Mortgage Defense Lawyer?</h2>

@@ -124,18 +124,8 @@ export default function IciciPersonalLoanEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/icici-personal-loan-emi-bounce-charges#article",
         "headline": "ICICI Bank Personal Loan EMI & Auto-Debit Bounce Charges (Official Schedule)",
         "description": "Complete guide to ICICI Bank personal loan EMI bounce fees (Rs. 500 + GST), Rs. 800 NMMP mandate fees, 5% p.a. penal charges, iMobile sweeps, and salaried settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

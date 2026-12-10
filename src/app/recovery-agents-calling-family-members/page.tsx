@@ -47,55 +47,11 @@ export default function RecoveryAgentsCallingFamilyPage() {
         "@id": "https://www.settleloans.in/recovery-agents-calling-family-members#article",
         "headline": "Is a Recovery Agent Calling Your Family Members? Know Your Rights and RBI Rules",
         "description": "Understand the legal framework and RBI guidelines that protect you and your family from recovery agent harassment in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agents-calling-family-members#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/recovery-agents-calling-family-members#product",
-        "name": "Legal Protection Against Recovery Harassment",
-        "description": "Expert guidance and legal support to stop recovery agent harassment and settle debts fairly.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Sharma" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me when recovery agents were calling my father every day. They stopped the calls within 24 hours.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha Gupta" },
-            "datePublished": "2024-03-01",
-            "reviewBody": "A very professional team. They know the RBI rules inside out and saved my family from a lot of stress.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh V." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "I didn't know it was illegal for them to call my neighbors. SettleLoans explained my rights and handled the bank.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -122,7 +78,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
             "name": "Can I file a police complaint against a recovery agent for calling my mother?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, you can file an FIR for criminal intimidation, harassment, or defamation under relevant sections of the Indian Penal Code if an agent targets your family members."
+              "text": "Yes, you can file an FIR for criminal intimidation, harassment, or defamation under relevant sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024, if an agent targets your family members."
             }
           },
           {
@@ -205,7 +161,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
               Recovery Agent Calling <br className="hidden md:block" /> Your Family Members?
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              It is strictly illegal for recovery agents to contact your parents, siblings, or friends. Learn the RBI rules and legal steps to stop the harassment now.
+              Recovery agents are not allowed to harass, shame or threaten your parents, siblings, or friends. Learn the RBI rules and legal steps to stop the harassment now.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -259,7 +215,6 @@ export default function RecoveryAgentsCallingFamilyPage() {
                 { id: "mental-health-impact", title: "Protecting Mental Health" },
                 { id: "glossary-terms", title: "Glossary of Terms" },
                 { id: "settleloans-support", title: "How We Can Help" },
-                { id: "success-stories", title: "Real Life Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -267,6 +222,10 @@ export default function RecoveryAgentsCallingFamilyPage() {
 
           {/* Middle Column: Main Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> RBI&apos;s recovery rules (circular RBI/2022-23/108) bar lenders and their agents from harassing anyone, including humiliating or intruding on the privacy of a borrower&apos;s family, referees and friends, and from calling before 8 am or after 7 pm. Complain to the lender in writing first; if unresolved after 30 days, file with the RBI Ombudsman at cms.rbi.org.in.</p>
+            </div>
 
             <section id="empathetic-opening" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -418,7 +377,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
                 </p>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                Many agents will try to 'shame' you by speaking loudly in front of neighbors. This is a clear case of Defamation under Section 499 of the Indian Penal Code. You have the right to a dignified life, regardless of your debt status. Defaulting on a loan is a civil matter; it is not a crime. You cannot be treated like a criminal for being unable to pay an EMI.
+                Many agents will try to 'shame' you by speaking loudly in front of neighbors. This is a clear case of Defamation under Section 356(1) of the Bharatiya Nyaya Sanhita (formerly Section 499 of the Indian Penal Code). You have the right to a dignified life, regardless of your debt status. Defaulting on a loan is a civil matter; it is not a crime. You cannot be treated like a criminal for being unable to pay an EMI.
               </p>
             </section>
 
@@ -512,7 +471,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
                 <div className="p-8 bg-blue-50 rounded-3xl border border-blue-100">
                   <h3 className="font-black text-blue-900 mb-3">Protection for Women</h3>
                   <p className="text-blue-800/80 leading-relaxed text-sm">
-                    Female family members cannot be harassed or threatened. If a male agent visits the house and a woman is alone, she has the right to refuse entry. Any use of indecent or suggestive language falls under Section 509 of the IPC (Insulting the Modesty of a Woman).
+                    Female family members cannot be harassed or threatened. If a male agent visits the house and a woman is alone, she has the right to refuse entry. Any use of indecent or suggestive language falls under Section 79 BNS (formerly Section 509 of the IPC) (Insulting the Modesty of a Woman).
                   </p>
                 </div>
                 <div className="p-8 bg-amber-50 rounded-3xl border border-amber-100">
@@ -525,42 +484,42 @@ export default function RecoveryAgentsCallingFamilyPage() {
             </section>
 
             <section id="ipc-sections" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Criminal Liability: Sections of the IPC</h2>
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Criminal Liability: Sections of the BNS (formerly IPC)</h2>
               <p className="mb-6 text-lg">
-                While debt is civil, harassment is criminal. If a recovery agent crosses the line, they can be prosecuted under several sections of the Indian Penal Code (IPC). Knowing these sections will help you when filing a police complaint.
+                While debt is civil, harassment is criminal. If a recovery agent crosses the line, they can be prosecuted under several sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024. Incidents that happened before that date are still dealt with under the IPC. Knowing these sections will help you when filing a police complaint.
               </p>
               <div className="overflow-x-auto mb-8 border border-[#DEDEDE] rounded-2xl">
                 <table className="w-full text-left">
                   <thead className="bg-gray-50 border-b border-[#DEDEDE]">
                     <tr>
-                      <th className="p-4 font-bold text-[#2E2E2E]">IPC Section</th>
+                      <th className="p-4 font-bold text-[#2E2E2E]">BNS Section (formerly IPC)</th>
                       <th className="p-4 font-bold text-[#2E2E2E]">Application</th>
                       <th className="p-4 font-bold text-[#2E2E2E]">What it Covers</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#DEDEDE]">
                     <tr>
-                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">503 & 506</td>
+                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">351(1) & 351(2) (formerly 503 & 506)</td>
                       <td className="p-4">Criminal Intimidation</td>
                       <td className="p-4 text-sm text-gray-600">Threatening to harm you or your family's reputation or property.</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">441 & 447</td>
+                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">329(1) & 329(3) (formerly 441 & 447)</td>
                       <td className="p-4">Criminal Trespass</td>
                       <td className="p-4 text-sm text-gray-600">Entering your house without permission or refusing to leave.</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">499 & 500</td>
+                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">356(1) & 356(2) (formerly 499 & 500)</td>
                       <td className="p-4">Defamation</td>
                       <td className="p-4 text-sm text-gray-600">Shaming you in front of family, friends, or the public.</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">509</td>
+                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">79 (formerly 509)</td>
                       <td className="p-4">Insulting Modesty</td>
                       <td className="p-4 text-sm text-gray-600">Using inappropriate language or behavior towards women in the family.</td>
                     </tr>
                     <tr>
-                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">383 & 384</td>
+                      <td className="p-4 font-mono text-sm text-[#1F5EFF]">308(1) & 308(2) (formerly 383 & 384)</td>
                       <td className="p-4">Extortion</td>
                       <td className="p-4 text-sm text-gray-600">Using fear to force you to sign documents or pay money illegally.</td>
                     </tr>
@@ -568,7 +527,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
                 </table>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                When you tell a recovery agent, "Your actions fall under Section 506 of the IPC for criminal intimidation," their attitude often changes. They are used to dealing with people who are scared; they are not used to dealing with people who are legally armed.
+                When you tell a recovery agent, "Your actions fall under Section 351(2) BNS (formerly Section 506 of the IPC) for criminal intimidation," their attitude often changes. They are used to dealing with people who are scared; they are not used to dealing with people who are legally armed.
               </p>
             </section>
 
@@ -779,7 +738,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
                   </div>
                   <div className="space-y-4">
                     <h4 className="text-[#1F5EFF] font-bold">Debt Settlement Success</h4>
-                    <p className="text-sm opacity-80 leading-relaxed">Our ultimate goal is to settle your debt for 40-70% less, closing the account permanently and ensuring your family never hears from them again.</p>
+                    <p className="text-sm opacity-80 leading-relaxed">Our goal is to negotiate a settlement you can afford and close the account with written proof. Settlement amounts depend on the lender and your case, and nothing is guaranteed.</p>
                   </div>
                 </div>
               </div>
@@ -788,47 +747,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Restored Peace</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram R.",
-                    loc: "Mumbai",
-                    story: "The agents were calling my sister's office. She was terrified for her job. SettleLoans stepped in, sent a notice, and the calls stopped by that afternoon. I can't thank them enough for saving her reputation."
-                  },
-                  {
-                    name: "Anjali S.",
-                    loc: "Delhi",
-                    story: "They called my mother and told her I was in police custody. She almost had a panic attack. SettleLoans handled the bank very aggressively and got me a settlement that cleared my name."
-                  },
-                  {
-                    name: "Suresh P.",
-                    loc: "Bangalore",
-                    story: "I didn't know the rules. I thought I had to take the abuse. SettleLoans empowered me. They stopped the harassment and settled my three credit cards for 50% of the principal."
-                  },
-                  {
-                    name: "Manish K.",
-                    loc: "Pune",
-                    story: "My neighbor was told about my debt. It was so humiliating. SettleLoans filed a formal defamation complaint with the bank and the calls stopped instantly. They are true professionals."
-                  }
-                ].map((testimonial, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-lg transition-all border-l-4 border-l-[#1F5EFF]">
-                    <div className="flex items-center mb-6">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-4">
-                        {testimonial.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E] text-lg">{testimonial.name}</h3>
-                        <p className="text-sm text-gray-400">{testimonial.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400">★★★★★</div>
-                    </div>
-                    <p className="text-gray-600 italic leading-relaxed">"{testimonial.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="future-protection" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">How to Protect Your Contacts in the Future</h2>
@@ -871,14 +790,14 @@ export default function RecoveryAgentsCallingFamilyPage() {
                   { q: "Can I get compensation for the harassment?", a: "Yes, you can approach Consumer Courts to seek compensation for mental suffering and breach of privacy if the harassment is proven." },
                   { q: "What is an 'Authorization Letter' and why should I ask for it?", a: "It is a document issued by the bank authorizing a specific agency to recover debt from you. If an agent doesn't have it, they are legally unauthorized to speak with you." },
                   { q: "Can a recovery agent threaten to block my PAN card?", a: "No. Recovery agents have no power over your government IDs. They can only impact your credit score via the bank's reporting to bureaus." },
-                  { q: "Do agents have the right to follow me to a social event?", a: "Absolutely not. This is considered stalking and is a criminal offense under the IPC. You should call the police immediately if this occurs." },
+                  { q: "Do agents have the right to follow me to a social event?", a: "Absolutely not. This is considered stalking and is a criminal offense under the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC. You should call the police immediately if this occurs." },
                   { q: "What should I do if they use my photo on a 'Wanted' poster?", a: "This is severe defamation and a violation of privacy. Take a photo of the poster and file a direct FIR against the agency and the bank." },
                   { q: "Can a recovery agent force me to sell my furniture?", a: "No. Only a court officer, following a specific legal process, can seize assets. Recovery agents have no such power." },
                   { q: "Is it okay to record the agent without their permission?", a: "In India, recording a conversation you are a part of is generally legal for evidence purposes in cases of harassment or crime." },
                   { q: "Does reporting them to RBI affect my debt?", a: "Reporting harassment doesn't cancel the debt, but it gives you leverage in negotiations and can lead to interest waivers or better settlement terms." },
                   { q: "How can I find the contact of a bank's Nodal Officer?", a: "Every bank is required to list this on their website under the 'Grievance Redressal' section. It's usually a senior official who handles escalated complaints." },
                   { q: "Can agents enter my bedroom or kitchen during a visit?", a: "No. While they can visit your home, they should remain in the living area. Entering private chambers like bedrooms without invitation is a breach of decorum and privacy." },
-                  { q: "What if the agent claims to be a 'Police Officer'?", a: "This is 'Impersonation of a Public Servant', a serious crime under the IPC. Ask for their badge number and office address. If they hesitate, they are lying. Record this as it is a major leverage point." }
+                  { q: "What if the agent claims to be a 'Police Officer'?", a: "This is 'Impersonation of a Public Servant', a serious crime under Section 204 BNS (formerly Section 170 IPC). Ask for their badge number and office address. If they hesitate, they are lying. Record this as it is a major leverage point." }
                 ].map((faq, i) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">
                     <summary className="flex justify-between items-center p-5 cursor-pointer font-black text-[#2E2E2E] list-none bg-gray-50 group-open:bg-white transition-colors">
@@ -897,7 +816,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
 
             {/* Bottom Disclaimer */}
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a professional debt consultancy. While we provide legal guidance and representative services, we are not a law firm. This information is based on RBI guidelines and current Indian laws. Always consult with a qualified legal professional for specific criminal matters. Our goal is to empower borrowers with knowledge and provide a platform for fair debt resolution.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a professional debt consultancy. Our in-house advocates provide legal guidance and representation. This information is based on RBI guidelines and current Indian laws. Always consult with a qualified legal professional for specific criminal matters. Our goal is to empower borrowers with knowledge and provide a platform for fair debt resolution.</p>
               <div className="mt-8 p-10 bg-gray-50 rounded-3xl text-left border border-gray-100">
                 <h3 className="text-2xl font-black mb-4">Final Word: Your Future is Not Your Debt</h3>
                 <p className="text-lg text-gray-600 leading-relaxed mb-6">

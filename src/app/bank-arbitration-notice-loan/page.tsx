@@ -48,32 +48,11 @@ export default function BankArbitrationPage() {
                 "@id": "https://www.settleloans.in/bank-arbitration-notice-loan#article",
                 "headline": "How to Handle a Bank Arbitration Notice: A Legal Framework",
                 "description": "Detailed analysis of Section 21 and Section 34 of the Arbitration Act in the context of Indian bank loan recovery.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Audit Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-arbitration-notice-loan#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-arbitration-notice-loan#product",
-                "name": "Arbitration Notice Mediation",
-                "description": "Professional assistance in reviewing arbitration notices and negotiating settlements with banks and NBFCs.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.98",
-                    "reviewCount": "2850"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -440,39 +419,7 @@ export default function BankArbitrationPage() {
                         </section>
 
                         <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Arbitration Defense Wins"
-                                reviews={[
-                                    {
-                                        name: "Sundeep Nair",
-                                        loc: "KOCHI",
-                                        loan: "Business Loan: 45L",
-                                        res: "Award Set Aside",
-                                        story: "An NBFC got an ex-parte award against me without service of notice. We filed under Section 34. The District Court set aside the award, noting the lack of procedural compliance."
-                                    },
-                                    {
-                                        name: "Manish Verma",
-                                        loc: "LUCKNOW",
-                                        loan: "Personal Loan: 8L",
-                                        res: "Unilateral Challenge",
-                                        story: "The bank appointed their own panel advocate as arbitrator. We sent a strong legal reply challenging the bias based on SC judgments. The bank withdrew the notice and offered an OTS."
-                                    },
-                                    {
-                                        name: "Kiran Mazumdar",
-                                        loc: "CHENNAI",
-                                        loan: "Auto Loan Dispute",
-                                        res: "Settled in 3 Months",
-                                        story: "Instead of fighting the whole case, we used the arbitration hearings to mediate. SettleLoans helped reach an 18-installment repayment plan with 0% further interest."
-                                    },
-                                    {
-                                        name: "Farhan Qureshi",
-                                        loc: "HYDERABAD",
-                                        loan: "Credit Card Debt: 14L",
-                                        res: "Consent Award Created",
-                                        story: "The bank tried to proceed during my medical emergency. We presented the hardship evidence. The tribunal forced the bank to settle for 3L under a legally binding 'Consent Award'."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -544,7 +491,7 @@ export default function BankArbitrationPage() {
                                     <Link href="/legal-action-for-credit-card-default" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Credit Card Defaults</Link>
                                     <Link href="/bank-sent-legal-notice-for-loan-what-to-do" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Bank Legal Notices</Link>
                                     <Link href="/can-bank-file-case-for-personal-loan" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Personal Loan Litigation</Link>
-                                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">RBI Recovery Codes</Link>
+                                    <Link href="/rbi-rules-for-recovery-agents" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">RBI Recovery Codes</Link>
                                     <Link href="/best-nbfc-loan-settlement-lawyer" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">NBFC Defense Expert</Link>
                                 </nav>
                             </div>

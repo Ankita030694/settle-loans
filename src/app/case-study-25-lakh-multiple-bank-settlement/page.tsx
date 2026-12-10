@@ -79,7 +79,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "Resources",
-          "item": "https://www.settleloans.in/resources"
+          "item": "https://www.settleloans.in/all-queries"
         },
         {
           "@type": "ListItem",
@@ -95,155 +95,14 @@ const jsonLdGraph = {
       "headline": "How to Settle Multiple Personal Loans: ₹25 Lakh Multi-Bank Settlement Case Study",
       "description": "A comprehensive case study detailing how a borrower trapped in ₹25 Lakhs of multi-bank unsecured debt across 3 personal loans and 4 credit cards settled for ₹10.5 Lakhs (58% waiver) through strategic bank prioritization, legal shields, and OTS negotiations.",
       "image": "https://www.settleloans.in/images/infographics/case-study-25-lakh-multiple-bank-settlement-settleloans.jpg",
-      "datePublished": "2026-08-24T10:50:00+05:30",
-      "dateModified": "2026-08-24T10:50:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-25-lakh-multiple-bank-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/#service",
-      "name": "SettleLoans - Multi-Bank Debt Settlement & Legal Protection Services",
-      "description": "Specialized legal defense, debt prioritization, and One-Time Settlement (OTS) advisory for borrowers dealing with multiple defaulted personal loans and credit cards across Indian banks.",
-      "url": "https://www.settleloans.in/case-study-25-lakh-multiple-bank-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-25-lakh-multiple-bank-settlement-settleloans.jpg",
-      "telephone": "+91-8800226635",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "5120",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "itemReviewed": {
-            "@type": "FinancialService",
-            "@id": "https://www.settleloans.in/#service"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I was drowning under 3 personal loans and 4 credit cards with ₹25 Lakhs total dues after my startup failed. Recovery agents from multiple agencies were calling non-stop. SettleLoans stepped in immediately, took over all creditor communications, prioritized the aggressive lenders, and negotiated settlements with all 7 banks for ₹10.5 Lakhs total. I received all No Dues Certificates within 6 months.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": {
-            "@type": "FinancialService",
-            "@id": "https://www.settleloans.in/#service"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Deepika Sundaram"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Managing multiple loan defaults simultaneously felt impossible until I engaged SettleLoans. Their legal team responded to Section 25 PSSA and Section 138 notices promptly, stopped home visits, and structured a phased OTS roadmap that matched my available funds. Outstanding professional support throughout.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": {
-            "@type": "FinancialService",
-            "@id": "https://www.settleloans.in/#service"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Rao"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "SettleLoans audited my multi-lender debt portfolio and proved that over 40% of the claimed balance was unearned compound interest and penal charges. They negotiated directly with the Stressed Assets Resolution branches across three major private banks, securing an average 58% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": {
-            "@type": "FinancialService",
-            "@id": "https://www.settleloans.in/#service"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Kulkarni"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "The emotional relief of having SettleLoans handle multiple aggressive bank recovery desks cannot be overstated. They verified every single OTS sanction letter for complete legal discharge clauses before I paid a single rupee. Highly recommended for complex multi-bank debt.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": {
-            "@type": "FinancialService",
-            "@id": "https://www.settleloans.in/#service"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Arunav Chatterjee"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "SettleLoans guided me through settling 2 personal loans and 3 credit cards with systematic precision. They prevented premature legal actions, secured authentic stamped settlement letters, and tracked bureau updates until all 5 accounts showed zero balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -326,26 +185,12 @@ const jsonLdGraph = {
           "name": "What is the statutory timeline for lenders to issue No Dues Certificates after settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all banks and NBFCs must issue the formal No Dues Certificate and update credit bureaus within 30 calendar days. Delays beyond 30 days attract statutory compensation of ₹5,000 per day."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

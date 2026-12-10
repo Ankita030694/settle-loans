@@ -55,21 +55,11 @@ export default function TaxImplicationsPage() {
                 "@id": "https://www.settleloans.in/faqs/income-tax-implications-of-loan-settlement-india#article",
                 "headline": "What are the income tax implications of a settled debt amount?",
                 "description": "Detailed analysis of how the Indian Income Tax Act treats loan settlements. Learn about taxable waivers, Section 194R, and the difference between personal and business loan settlements.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Taxation Cell"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-19",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -156,30 +146,6 @@ export default function TaxImplicationsPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/income-tax-implications-of-loan-settlement-india#service",
-                "name": "Tax Efficient Debt Settlement Consultation",
-                "description": "Specialized advisory services to ensure your loan settlement is structured in a tax-efficient manner, complying with Section 28(iv) and 41(1).",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.98",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Khanna" },
-                        "datePublished": "2024-11-12",
-                        "reviewBody": "SettleLoans saved me from a major tax headache on my business loan settlement. They knew exactly how Section 41(1) would apply and guided me perfectly.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -260,7 +226,6 @@ export default function TaxImplicationsPage() {
                                 { id: "documentation", title: "Crucial Record Keeping" },
                                 { id: "expert-tips", title: "Compliance Strategies" },
                                 { id: "faqs", title: "Taxation FAQs" },
-                                { id: "reviews", title: "Client Experiences" }
                             ]}
                         />
                     </aside>
@@ -487,60 +452,8 @@ export default function TaxImplicationsPage() {
                             </div>
                         </section>
 
-                        <h2 id="reviews" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter text-pretty">Strategic Impact Cases</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose mb-16 font-sans">
-                            {[
-                                {
-                                    name: "Rajesh Khanna",
-                                    loc: "Mumbai",
-                                    loan: "MSME Business Loan",
-                                    res: "Handled Section 41(1)",
-                                    story: "I had a ₹20 Lakh business loan waiver. My local consultant didn't know about the Finance Act 2023 change. SettleLoans coordinated with my CA to ensure we adjusted the asset value correctly, saving me from a sudden ₹6 Lakh tax bill."
-                                },
-                                {
-                                    name: "Sunita Deshmukh",
-                                    loc: "Bangalore",
-                                    loan: "Personal Credit Cards",
-                                    res: "No Tax Liability",
-                                    story: "The bank tried to tell me I would have to pay TDS under 194R for my credit card settlement. SettleLoans proved to the bank that as a salaried person with no business income, 194R didn't apply to my case. They saved me ₹45,000 upfront."
-                                },
-                                {
-                                    name: "Amitav Sanyal",
-                                    loc: "Kolkata",
-                                    loan: "Professional Loan",
-                                    res: "TDS Compliance Resolved",
-                                    story: "As a doctor, my loan was tied to my clinic. The settlement was complex because of the 'Profession' clause in Section 28(iv). The experts here ensured the paperwork reflected a capital hardship rather than a professional perquisite."
-                                },
-                                {
-                                    name: "Pradeep Reddy",
-                                    loc: "Hyderabad",
-                                    loan: "Unsecured Business Term",
-                                    res: "ITR Alignment",
-                                    story: "I settled in June and was worried about my next ITR. The advice I got on how to report the remission correctly in my audit report was invaluable. No surprises from the taxman so far!"
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E] text-base">{review.name}</h3><p className="text-[10px] text-gray-400 font-sans tracking-wide">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-[10px] flex gap-0.5">
-                                            {[...Array(5)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-2.5 h-2.5" />)}
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-[10px] font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-blue-600 mb-1 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faChartLine} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-amber-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faFileInvoiceDollar} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Disclaimer: This guide is for informational purposes only. Income tax laws are subject to amendment and judicial interpretation. Please consult with a Qualified Chartered Accountant (CA) or Tax Advocate before making any decisions related to debt settlement and taxation.</p>

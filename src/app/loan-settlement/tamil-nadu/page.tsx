@@ -50,64 +50,14 @@ export default function TamilNaduLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/tamil-nadu#service",
-        "name": "Tamil Nadu Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Chennai, Coimbatore, and across Tamil Nadu.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Chennai" },
-          { "@type": "City", "name": "Coimbatore" },
-          { "@type": "City", "name": "Madurai" },
-          { "@type": "City", "name": "Salem" },
-          { "@type": "City", "name": "Tiruchirappalli" },
-          { "@type": "State", "name": "Tamil Nadu" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1580"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karthik Subramanian" },
-            "datePublished": "2024-02-01",
-            "reviewBody": "SettleLoans helped me settle my personal loan from a major bank in Chennai. The process was smooth and they handled all the legal documentation. I got a 65% waiver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meenakshi R." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Highly recommend for anyone facing harassment from recovery agents in Coimbatore. Their legal team is very knowledgeable about Tamil Nadu specific laws.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/tamil-nadu#article",
         "headline": "Strategic Loan Settlement Guide for Tamil Nadu Borrowers",
         "description": "A comprehensive analysis of loan settlement laws, procedures, and legal help available in Tamil Nadu, including the Tamil Nadu Money-Lenders Act and Lok Adalats.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/tamil-nadu#webpage" }
       },
       {
@@ -264,7 +214,6 @@ export default function TamilNaduLoanSettlementPage() {
                   { id: "lok-adalat-tnslsa", title: "Role of TNSLSA Lok Adalats" },
                   { id: "drt-chennai", title: "DRT Chennai Procedures" },
                   { id: "settlement-roadmap", title: "Your Path to Freedom" },
-                  { id: "success-stories", title: "Local Success Stories" },
                   { id: "cibil-recovery", title: "Rebuilding Your Score" },
                   { id: "expert-negotiation", title: "Bank Level Strategies" },
                   { id: "why-settleloans", title: "The SettleLoans Advantage" },
@@ -342,34 +291,7 @@ export default function TamilNaduLoanSettlementPage() {
               <p>The fourth step is the **Authentication of the Settlement Letter**. We emphasize that you should never make a settlement payment based on a verbal promise or a WhatsApp message. We insist on a formal settlement letter on the bank's official letterhead, and our legal team verifies its authenticity to ensure it is legally binding. The fifth and final step is **Account Closure and No Dues Certificate (NDC)**. After the payment is made, we follow up with the bank to ensure that the account is marked as closed in their records and that you receive your NDC. This marks the official end of your journey to being debt-free.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Local Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We take pride in having helped thousands of families across Tamil Nadu overcome their debt challenges. Here are a few stories of residents who reclaimed their lives with our support.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">K</div>
-                    <div>
-                      <h3 className="font-bold">Karthik S.</h3>
-                      <p className="text-xs text-gray-500">Chennai, Tamil Nadu</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I had a personal loan of 8 lakhs and was struggling with the EMIs after my business hit a rough patch. SettleLoans handled the negotiation flawlessly. They got the bank to agree to a settlement of 2.8 lakhs. The legal team was very professional and kept me updated at every stage. I am finally debt-free now!"</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹5.2 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">M</div>
-                    <div>
-                      <h4 className="font-bold">Meenakshi R.</h4>
-                      <p className="text-xs text-gray-500">Coimbatore, Tamil Nadu</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I was being harassed relentlessly by credit card recovery agents. It was affecting my health and my work. SettleLoans' Anti-Harassment Shield was a lifesaver. Once they sent the notices, the calls stopped completely. They then negotiated a 60% waiver on my total outstanding. I can't thank them enough."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">CIBIL Score Recovery in Tamil Nadu: Rebuilding Your Financial Future</h2>

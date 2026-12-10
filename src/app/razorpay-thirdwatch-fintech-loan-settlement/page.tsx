@@ -126,121 +126,14 @@ const jsonLdGraph = {
       "description":
         "An authoritative manual for D2C founders and digital retail merchants navigating defaulted revenue-based financing, halting gateway payout freezes, and negotiating compromise settlements under RBI norms.",
       "image": "https://www.settleloans.in/images/infographics/razorpay-thirdwatch-fintech-loan-settlement.jpg",
-      "datePublished": "2026-09-05T11:00:00+05:30",
-      "dateModified": "2026-09-05T11:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/razorpay-thirdwatch-fintech-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/razorpay-thirdwatch-fintech-loan-settlement#service",
-      "name": "SettleLoans - Fintech Merchant Cash Advance Settlement & Legal Defense",
-      "description":
-        "Professional legal advocacy and debt negotiation services for online sellers and D2C brands defaulting on revenue-based credit lines, Razorpay Capital advances, and fintech loans under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/razorpay-thirdwatch-fintech-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/razorpay-thirdwatch-fintech-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Singhal"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "My D2C apparel brand took a ₹24 Lakhs revenue-based cash advance through Razorpay Capital. When consumer demand slowed post-Diwali, automated daily deductions ate all our working capital and the lender threatened to freeze our payment gateway settlements. SettleLoans stepped in, severed the gateway payout hold, halted daily NACH presentations, and negotiated an official 52% debt haircut with the partner NBFC. The ₹0 NDC was delivered in 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Nambiar"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Our Shopify beauty store faced over ₹3.4 Lakhs in cumulative NACH return fees when our fintech credit line bounced daily. SettleLoans revoked the mandates at our bank under NPCI rules, got 100% of the penalty fees wiped off, and settled the ₹14.5 Lakhs loan for ₹6.8 Lakhs on official corporate stamp.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-06-21",
-          "reviewBody": "Received a unilateral online arbitration notice from a fintech NBFC on a digital ADR platform demanding immediate seizure of my store accounts. The legal team at SettleLoans filed formal objections under Section 12 and 14 citing Supreme Court precedents, moved the case to Lok Adalat conciliation, and secured a clean settlement with zero litigation exposure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Aditya Sharma"
-          },
-          "datePublished": "2026-08-28",
-          "reviewBody": "Aggressive third-party collection callers were harassing my logistics vendors and angel investors over an unsecured merchant advance. SettleLoans issued a statutory cease-and-desist notice to the lender's Principal Nodal Officer, ending all harassment within 48 hours, and finalized a 60% write-off on our book dues.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -323,26 +216,12 @@ const jsonLdGraph = {
           "name": "How long does a fintech NBFC take to issue the No Dues Certificate (NDC) following settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under Reserve Bank of India Circular RBI/2023-24/60, regulated financial entities are statutorily mandated to deliver a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement remittance. Any unjustified delay beyond 30 days entitles the borrower to mandatory statutory compensation of ₹5,000 per calendar day of delay directly from the lender."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -401,7 +280,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
     },
     {
       question: "How long does a fintech NBFC take to issue the No Dues Certificate (NDC) following settlement payment?",
-      answer: "Under Reserve Bank of India Circular RBI/2023-24/60, regulated financial entities are statutorily mandated to deliver a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement remittance. Any unjustified delay beyond 30 days entitles the borrower to mandatory statutory compensation of ₹5,000 per calendar day of delay directly from the lender."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     }
   ];
 
@@ -492,7 +371,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -570,7 +449,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory ₹0 NDC Protection:</strong> Under RBI Circular RBI/2023-24/60, lenders must deliver a final No Dues Certificate and clear bureau default tags within 30 days under a ₹5,000 daily penalty rule.</span>
+                  <span><strong>No Dues Certificate in writing:</strong> For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and closure confirmation, then check your credit report. (RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans.)</span>
                 </li>
               </ul>
             </div>
@@ -951,7 +830,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
                 An authentic OTS letter must be issued on official NBFC letterhead, stating the Corporate Identification Number (CIN), specific loan accounts, sanctioned settlement amount, payment deadlines, and unambiguous covenants of full debt discharge.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, lenders must deliver a formal No Dues Certificate (NDC) and update credit bureaus within 30 days of payment, subject to statutory compensation of ₹5,000 per day of delay payable to the borrower.
+                There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 applies to secured loans: lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report once the lender updates it.
               </p>
             </section>
 
@@ -1072,7 +951,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online CMS Portal for Harassment, Unauthorized Freezes &amp; Penalty Disputes
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online CMS Portal for Harassment, Unauthorized Freezes &amp; Penalty Disputes
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1185,7 +1064,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has advised over 1,200+ founders and retail merchants across fintech loan disputes, Razorpay Capital debt settlements, Section 25 PSSA defense, and compromise settlements under Reserve Bank of India directives.
+                Ashish has advised founders and retail merchants across fintech loan disputes, Razorpay Capital debt settlements, Section 25 PSSA defense, and compromise settlements under Reserve Bank of India directives.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1253,7 +1132,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> Continuous legal tracking until your final closure certificate is issued and credit bureaus are updated.
+                    <strong>NDC follow-up:</strong> Continuous legal tracking until your final closure certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

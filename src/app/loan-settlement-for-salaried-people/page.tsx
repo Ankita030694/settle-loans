@@ -47,48 +47,11 @@ export default function LoanSettlementSalariedPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-salaried-people#article",
         "headline": "Loan Settlement for Salaried People: A Comprehensive Guide to Financial Freedom",
         "description": "Discover how salaried individuals in India can navigate the complexities of loan settlement, protect their legal rights, and rebuild their financial futures.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-11-11",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-salaried-people#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-salaried-people#product",
-        "name": "Salaried Debt Settlement Services",
-        "description": "Professional debt negotiation and settlement services for salaried individuals across India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me settle my personal loan from a major bank when I lost my job. Their negotiation saved me over 60% of the total dues.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha K." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "The team was very supportive during my medical emergency. They handled the recovery calls and got me a fair OTS deal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -192,7 +155,6 @@ export default function LoanSettlementSalariedPage() {
     { id: "settleloans-role", title: "The SettleLoans Shield" },
     { id: "life-after-debt", title: "Rebuilding Your Future" },
     { id: "faqs", title: "Frequently Asked Questions" },
-    { id: "reviews", title: "What Our Clients Say" }
   ];
 
   return (
@@ -545,7 +507,7 @@ export default function LoanSettlementSalariedPage() {
                     </li>
                     <li className="flex items-center gap-3">
                       <div className="w-6 h-6 bg-[#1F5EFF] rounded-full flex items-center justify-center shrink-0">✓</div>
-                      <span>Saving up to 70% of your total outstanding debt.</span>
+                      <span>Negotiating a settlement amount that fits your lender and case (no amount is guaranteed).</span>
                     </li>
                     <li className="flex items-center gap-3">
                       <div className="w-6 h-6 bg-[#1F5EFF] rounded-full flex items-center justify-center shrink-0">✓</div>
@@ -631,62 +593,13 @@ export default function LoanSettlementSalariedPage() {
 
             {/* Review Snippets Section */}
             <section id="reviews" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center bg-gray-50 py-4 rounded-xl">What Our Clients Say</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  {
-                    name: "Rahul Verma",
-                    role: "Software Engineer",
-                    location: "Bengaluru",
-                    text: "The financial pressure was affecting my performance at work. SettleLoans stepped in and negotiated a 65% reduction on my personal loan. The relief is immense.",
-                    rating: 5
-                  },
-                  {
-                    name: "Priya Sharma",
-                    role: "Bank Employee",
-                    location: "Mumbai",
-                    text: "Even as a banker, I found the debt recovery process intimidating. The SettleLoans team was professional and handled every legal notice for me.",
-                    rating: 5
-                  },
-                  {
-                    name: "Amit Gupta",
-                    role: "Marketing Manager",
-                    location: "Delhi",
-                    text: "I was drowning in credit card debt. They managed to get me a one-time settlement deal that I could actually afford. Highly recommend their service.",
-                    rating: 5
-                  },
-                  {
-                    name: "Sneha Reddy",
-                    role: "IT Professional",
-                    location: "Hyderabad",
-                    text: "The recovery agents were calling my family. SettleLoans stopped the harassment on day one. They are a true lifesaver for salaried people.",
-                    rating: 5
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all flex flex-col">
-                    <div className="flex items-center gap-1 text-yellow-400 mb-4 text-sm">
-                      {Array.from({ length: review.rating }).map((_, i) => <span key={i}>★</span>)}
-                    </div>
-                    <p className="text-base text-gray-700 italic mb-6 flex-grow leading-relaxed">
-                      "{review.text}"
-                    </p>
-                    <div className="flex items-center gap-4 mt-auto pt-4 border-t border-gray-100">
-                      <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-sm">
-                        {review.name.split(' ').map(n => n[0]).join('')}
-                      </div>
-                      <div>
-                        <span className="block text-sm font-black text-[#2E2E2E]">{review.name}</span>
-                        <span className="block text-xs text-gray-400">{review.role}, {review.location}</span>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
+              
+              
               
               <div className="mt-12 bg-[#1F5EFF] rounded-3xl p-8 text-center text-white shadow-xl">
-                <h3 className="text-2xl font-black mb-4">Be Our Next Success Story</h3>
+                <h3 className="text-2xl font-black mb-4">Ready to Talk to Our Advocates?</h3>
                 <p className="text-white/80 mb-8 max-w-xl mx-auto">
-                  Don't let debt dictate your life. Join the thousands of professionals who have found their way back to financial dignity with us.
+                  Don't let debt dictate your life. Share your loan details and our in-house advocates will review your options.
                 </p>
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-10 rounded-xl hover:scale-105 transition-all text-lg shadow-lg">
                   Get Your Free Debt Analysis
@@ -708,7 +621,7 @@ export default function LoanSettlementSalariedPage() {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110"></div>
                 <div className="text-2xl font-black mb-4 relative z-10">Stop the Calls Today!</div>
                 <p className="text-sm opacity-90 mb-8 relative z-10 leading-relaxed font-medium">
-                  Join 10,000+ Indians who have trusted SettleLoans to handle their recovery agents and settle their debts for less.
+                  Let SettleLoans handle recovery agents and negotiate with your lender on your behalf.
                 </p>
                 <Link href="/contact" className="block w-full bg-white text-[#1F5EFF] font-black py-4 px-6 rounded-xl text-center hover:bg-[#DEDEDE] transition-all shadow-lg relative z-10 text-lg">
                   Free Consultation
@@ -759,22 +672,7 @@ export default function LoanSettlementSalariedPage() {
                 </div>
               </div>
 
-              {/* Review Snippet Container */}
-              <div className="bg-gray-50 rounded-3xl p-6 border border-[#DEDEDE]">
-                <div className="flex items-center gap-1 text-yellow-400 mb-2">
-                  {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
-                </div>
-                <p className="text-xs text-gray-500 italic mb-4 leading-relaxed">
-                  "I was terrified of the recovery calls. SettleLoans took over my case and settled my 5 lakh debt for just 2 lakhs. I can breathe again."
-                </p>
-                <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-[10px] font-bold text-blue-600">RP</div>
-                  <div>
-                    <span className="block text-xs font-bold text-[#2E2E2E]">Rahul P.</span>
-                    <span className="block text-[10px] text-gray-400">Software Engineer, Bengaluru</span>
-                  </div>
-                </div>
-              </div>
+              
 
             </div>
           </aside>

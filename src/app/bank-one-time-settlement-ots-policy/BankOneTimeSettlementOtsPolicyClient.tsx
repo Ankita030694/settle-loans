@@ -248,7 +248,7 @@ a) Complete waiver and permanent extinguishment of all residual principal, unapp
 b) Issuance of a formal OTS Sanction Letter on official bank letterhead signed by an authorized designated signatory, specifying the agreed sum and account closure timeline.
 c) Remittance of the settlement amount strictly into the designated loan account via direct banking channels (NEFT/RTGS/Account Payee Cheque).
 d) Immediate cessation of all third-party collection agent notice, unannounced home visits, and unconditional withdrawal of any pending civil, arbitration, or Section 138/Section 25 cases.
-e) Issuance of a comprehensive No Dues Certificate (NDC) and closure certificate within 30 days of payment under RBI Circular RBI/2023-24/60, and updating credit information companies (CIBIL, Experian, Equifax, CRIF) to status 'Settled' with INR 0 balance.
+e) Issuance of a comprehensive No Dues Certificate (NDC) and closure certificate within 30 days of payment, return of any original property documents as required by RBI Circular RBI/2023-24/60 (secured loans), and updating credit information companies (CIBIL, Experian, Equifax, CRIF) to status 'Settled' with INR 0 balance.
 
 7. ENCLOSURES OF VERIFIABLE HARDSHIP EVIDENCE:
 1. Copy of PAN Card & Aadhaar Card.
@@ -342,7 +342,7 @@ Residential Address: [Your Full Postal Address]`;
       question: "How long does a bank have to issue the No Dues Certificate and return property papers post-settlement?",
       answer: (
         <p>
-          under <strong>RBI Circular RBI/2023-24/60</strong>, regulated entities must release property documents and issue a comprehensive No Dues Certificate. This must occur within <strong>30 calendar days</strong> of receiving full settlement remittance. If the bank delays beyond 30 days for reasons attributable to the lender, it is legally mandated to pay relief to the borrower at the rate of <strong>₹5,000 for each day of delay</strong>.
+          Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated entities must return original movable/immovable property documents within <strong>30 calendar days</strong> of full repayment or settlement. If the bank delays beyond 30 days for reasons attributable to the lender, it must pay the borrower <strong>₹5,000 for each day of delay</strong>. The circular sets no timeline for a No Dues Certificate on an unsecured loan, so insist on a written settlement letter and a written closure confirmation or NDC, and check your credit report.
         </p>
       )
     }
@@ -441,7 +441,7 @@ Residential Address: [Your Full Postal Address]`;
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span className="text-slate-300">Updated: August 20, 2026</span>
+              <span className="text-slate-300">Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -528,7 +528,7 @@ Residential Address: [Your Full Postal Address]`;
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Binding Safeguards:</strong> Never pay any settlement sum until you possess an authentic <strong>OTS Sanction Letter on official bank letterhead</strong> and a guaranteed timeline for a <strong>₹0 No Dues Certificate</strong>.
+                    <strong>Binding Safeguards:</strong> Never pay any settlement sum until you possess an authentic <strong>OTS Sanction Letter on official bank letterhead</strong> and a written timeline for a <strong>₹0 No Dues Certificate</strong>.
                   </span>
                 </li>
               </ul>
@@ -892,7 +892,7 @@ Residential Address: [Your Full Postal Address]`;
                       While your proposal is pending before the Credit Committee, third-party recovery agencies may continue aggressive calls. Immediately serve a written notice invoking the <strong>RBI Master Circular on Recovery Agents (RBI/2022-23/108)</strong>:
                     </p>
                     <p className="text-xs text-slate-600 italic bg-slate-50 p-3 rounded-xl border border-slate-200">
-                      &quot;A formal compromise settlement proposal is currently pending adjudication before the Bank&apos;s Stressed Assets Recovery Branch under RBI Master Direction 2023. Any unauthorized home visits, intimidation, or contact with third-party references will be immediately escalated to the RBI Banking Ombudsman and local Police Cyber Cell.&quot;
+                      &quot;A formal compromise settlement proposal is currently pending adjudication before the Bank&apos;s Stressed Assets Recovery Branch under RBI Master Direction 2023. Any unauthorized home visits, intimidation, or contact with third-party references will be immediately escalated to the RBI Ombudsman and local Police Cyber Cell.&quot;
                     </p>
                   </div>
                 </div>
@@ -1064,7 +1064,7 @@ Residential Address: [Your Full Postal Address]`;
                 9. Sanction Letter Audit & RBI 30-Day NDC Mandate
               </h2>
               <p className="text-base md:text-lg leading-relaxed mb-5 text-slate-700">
-                Over 40% of borrowers who attempt settlement independently fall victim to payment traps. Many transfer funds based on phone calls or WhatsApp messages from recovery agents, only to discover the bank credited the money as part-payment without closing the loan account.</p>
+                Many borrowers who attempt settlement independently fall victim to payment traps. Many transfer funds based on phone calls or WhatsApp messages from recovery agents, only to discover the bank credited the money as part-payment without closing the loan account.</p>
 
               {/* Sanction Letter Audit Table */}
               <div className="my-8 overflow-x-auto">
@@ -1104,7 +1104,7 @@ Residential Address: [Your Full Postal Address]`;
                     </tr>
                     <tr>
                       <td className="p-3 text-xs md:text-sm font-bold text-slate-900">NDC Timeline Commitment</td>
-                      <td className="p-3 text-xs md:text-sm text-emerald-800 font-semibold">Guaranteed No Dues Certificate within 30 days</td>
+                      <td className="p-3 text-xs md:text-sm text-emerald-800 font-semibold">Written commitment to issue the No Dues Certificate within a stated period</td>
                       <td className="p-3 text-xs md:text-sm text-red-600">No written commitment regarding NDC or CIBIL update</td>
                     </tr>
                   </tbody>
@@ -1118,7 +1118,7 @@ Residential Address: [Your Full Postal Address]`;
                   <span>The RBI ₹5,000/Day Penalty for Delayed Property Documents &amp; NDC</span>
                 </div>
                 <p className="text-xs sm:text-sm text-blue-950 leading-relaxed">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated lenders are mandated to release all original movable/immovable property documents and issue full closure certificates within <strong>30 calendar days</strong> of receiving full settlement payment. If the bank fails to release documents within 30 days, it must pay the borrower <strong>₹5,000 for each day of delay</strong> as statutory relief.
+                  Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated lenders must release all original movable/immovable property documents within <strong>30 calendar days</strong> of full repayment or settlement. If the delay is attributable to the lender, it must pay the borrower <strong>₹5,000 for each day of delay</strong>. The circular does not cover No Dues Certificates for unsecured loans.
                 </p>
               </div>
             </section>
@@ -1250,7 +1250,7 @@ Residential Address: [Your Full Postal Address]`;
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Dispute Redressal Portal for OTS Non-Compliance, Coercive Recovery &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Dispute Redressal Portal for OTS Non-Compliance, Coercive Recovery &amp; NDC Delays
                   </a>
                 </li>
               </ul>
@@ -1400,7 +1400,7 @@ Residential Address: [Your Full Postal Address]`;
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal representations served directly to Bank Nodal Officers and SARB Committees under RBI Master Directions.
+                    <strong>Legal Protection:</strong> Formal representations served directly to Bank Nodal Officers and SARB Committees under RBI Master Directions.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1418,7 +1418,7 @@ Residential Address: [Your Full Postal Address]`;
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete closure tracking until the formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC follow-up:</strong> Closure tracking of your No Dues Certificate request and credit bureau update after the final payment.
                   </span>
                 </li>
               </ul>

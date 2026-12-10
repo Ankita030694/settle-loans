@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "DMI Finance Loan Settlement Process: OTS Rules, Fintech Legal Defense & Haircut Guide",
       "description": "A detailed strategic manual on negotiating One-Time Settlements (OTS) with DMI Finance Private Limited across Samsung Finance+, Google Pay, and Airtel credit lines, halting digital harassment, and securing ₹0 No Dues Certificates.",
       "image": "https://www.settleloans.in/images/infographics/dmi-finance-loan-settlement-process.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/dmi-finance-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/dmi-finance-loan-settlement-process#service",
-      "name": "SettleLoans - DMI Finance Loan Settlement & Fintech Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted DMI Finance personal loans, Samsung Finance+ device financing, Google Pay personal loans, and Airtel credit facilities under RBI compromise frameworks with maximum debt waivers.",
-      "url": "https://www.settleloans.in/dmi-finance-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/dmi-finance-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Kulkarni"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I availed a ₹4.5 Lakh personal loan through Google Pay powered by DMI Finance. After a medical emergency drained my savings, automated WhatsApp bots and aggressive recovery agencies began bombarding my phone. SettleLoans took charge immediately, served a formal legal representation to DMI Finance's Principal Nodal Officer, eliminated ₹62,000 in accumulated bounce charges, and secured an official OTS sanction letter with a 55% waiver. The ₹0 NDC was delivered directly to my email.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My Samsung Finance+ device installment along with an unsecured top-up loan from DMI Finance defaulted when my consulting firm shut down. Third-party collection callers threatened phone locking and police action. SettleLoans stepped in, stopped the unlawful tele-calling harassment under RBI Digital Lending Guidelines, and settled both facilities for 48% of the principal balance with authentic stamped paperwork.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Tewari"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Received a Section 25 PSSA notice from DMI Finance advocates in New Delhi demanding ₹3.2 Lakhs on an Airtel personal loan facility. SettleLoans drafted an authoritative legal reply detailing my genuine commercial hardship and negotiated directly with DMI Finance's Stressed Assets Desk. Settled the entire matter for ₹1.4 Lakhs in two installments, and all legal notices were formally withdrawn.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-08-15",
-          "reviewBody": "DMI Finance presented NACH auto-debit mandates 4 times in a single month, exhausting my bank balance in return penalty fees. SettleLoans instructed my bank to revoke the mandate, conducted an audit of unlawful penal levies, and negotiated a structured compromise settlement with full waiver of all bounce charges. Exceptional legal guidance!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does DMI Finance take to issue the No Dues Certificate (NDC) and update CIBIL after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60 on the release of movable/immovable assets and loan closure documents, DMI Finance is statutorily mandated to issue a formal No Dues Certificate (NDC) and update credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement payment. If DMI Finance fails to deliver the NDC within 30 days without lawful justification, it is liable to pay statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. For a DMI Finance settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report (CIBIL, Experian, Equifax, CRIF High Mark) after payment to confirm the account is updated."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -348,7 +228,7 @@ export default function DMIFinanceLoanSettlementPage() {
     { id: 'digital-recovery-harassment-defense', title: '6. Digital Recovery Rules & Harassment Defense' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step NBFC Settlement Roadmap' },
     { id: 'legal-notices-pssa-arbitration', title: '8. Section 25 Notices & Online Arbitration' },
-    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Commitment' },
     { id: 'cibil-score-trajectory-recovery', title: '10. CIBIL Trajectory & Credit Restoration' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -393,7 +273,7 @@ export default function DMIFinanceLoanSettlementPage() {
     },
     {
       question: "How long does DMI Finance take to issue the No Dues Certificate (NDC) and update CIBIL after settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60 on the release of movable/immovable assets and loan closure documents, DMI Finance is statutorily mandated to issue a formal No Dues Certificate (NDC) and update credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement payment. If DMI Finance fails to deliver the NDC within 30 days without lawful justification, it is liable to pay statutory compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. For a DMI Finance settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report (CIBIL, Experian, Equifax, CRIF High Mark) after payment to confirm the account is updated."
     }
   ];
 
@@ -476,7 +356,7 @@ export default function DMIFinanceLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -554,7 +434,7 @@ export default function DMIFinanceLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI Circular RBI/2023-24/60, DMI Finance must deliver an official No Dues Certificate and update credit information companies (CIBIL) within 30 days of settlement payment, backed by a ₹5,000 daily delay compensation mandate.</span>
+                  <span><strong>Written Closure Confirmation:</strong> No RBI rule sets an NDC timeline for unsecured loans, so insist on a written settlement letter and a closure/NDC confirmation from DMI Finance, then check your CIBIL report. (RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans within 30 days.)</span>
                 </li>
               </ul>
             </div>
@@ -938,7 +818,7 @@ export default function DMIFinanceLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement funds directly into your designated DMI Finance loan account via NEFT/RTGS or official DMI payment portal. Under RBI Circular RBI/2023-24/60, DMI Finance must deliver the formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Remit the agreed settlement funds directly into your designated DMI Finance loan account via NEFT/RTGS or official DMI payment portal. Then follow up in writing for the formal No Dues Certificate or closure letter and check your credit report to confirm the account is updated (no RBI rule fixes an NDC timeline for unsecured loans).
                   </p>
                 </div>
               </div>
@@ -1016,10 +896,10 @@ export default function DMIFinanceLoanSettlementPage() {
             <section id="sanction-letter-forensics-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; ₹0 NDC Commitment</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Authenticating DMI Finance Settlement Letters &amp; Enforcing the ₹0 NDC Mandate
+                Authenticating DMI Finance Settlement Letters &amp; Securing the ₹0 NDC Commitment
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A grave hazard in digital lending recovery involves unauthorized tele-callers or third-party collection agents issuing fraudulent or verbal settlement promises to secure partial collections. If a borrower deposits money without an authentic stamped sanction letter, DMI Finance&apos;s core banking system automatically applies the funds toward outstanding penal interest and overdue bounce charges, leaving the principal balance active, compounding, and in default.
@@ -1042,7 +922,7 @@ export default function DMIFinanceLoanSettlementPage() {
                 </li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under Reserve Bank of India Circular RBI/2023-24/60, DMI Finance is statutorily required to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of settlement receipt. Any failure to deliver the closure certificate within this statutory window entitles the borrower to mandatory compensation of ₹5,000 per day of delay directly from the lender.
+                Reserve Bank of India Circular RBI/2023-24/60 (13 September 2023) applies to the return of original property documents on secured loans: lenders must return them within 30 days of full repayment or settlement and pay ₹5,000 per day for delay they cause. It does not set a No Dues Certificate timeline for unsecured loans, so insist on a written closure/NDC confirmation from DMI Finance and check your credit report after payment.
               </p>
             </section>
 
@@ -1194,7 +1074,7 @@ export default function DMIFinanceLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme (2021):</strong> Official CMS Portal for Online Complaints Against NBFC Harassment &amp; Excessive Penalties
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Official CMS Portal for Online Complaints Against NBFC Harassment &amp; Excessive Penalties
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1377,7 +1257,7 @@ export default function DMIFinanceLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> Continuous legal follow-up until your formal No Dues Certificate is issued and CIBIL records are updated.
+                    <strong>NDC Follow-up:</strong> Continuous legal follow-up until your formal No Dues Certificate is issued and CIBIL records are updated.
                   </span>
                 </li>
               </ul>

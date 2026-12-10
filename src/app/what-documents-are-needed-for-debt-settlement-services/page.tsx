@@ -47,62 +47,11 @@ export default function DocumentRequirementsPage() {
         "@id": "https://www.settleloans.in/what-documents-are-needed-for-debt-settlement-services#article",
         "headline": "What Documents Are Needed for Debt Settlement Services? The 2025 Indian Guide",
         "description": "Identify and organize all necessary paperwork for a successful loan settlement. From income proof to hardship letters, we cover every detail.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-18",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-documents-are-needed-for-debt-settlement-services#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-documents-are-needed-for-debt-settlement-services#product",
-        "name": "Debt Settlement Document Assistance",
-        "description": "Expert guidance on preparing and organizing documents for the loan settlement process in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ankit R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Their document checklist saved me. I didn't know a hardship letter was so important. The settlement went through smoothly once we had the right papers.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meena L." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "Professional and thorough. They helped me gather my bank notices and income proof, making the bank take my case seriously.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sanjay V." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "The documentation support is out of this world. I was organized for the first time in my financial life. Settlement was done in 4 months.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepika G." },
-            "datePublished": "2024-03-15",
-            "reviewBody": "Finally understood what the bank wanted. The hardship proof section was key. Great help from the SettleLoans team.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -340,7 +289,6 @@ export default function DocumentRequirementsPage() {
                 { id: "post-settlement-security", title: "Post-Settlement Security" },
                 { id: "cibil-restoration-path", title: "CIBIL Restoration Path" },
                 { id: "dealing-with-lost-papers", title: "Handling Lost Documents" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -794,63 +742,7 @@ export default function DocumentRequirementsPage() {
               </div>
             </section>
 
-             <section id="success-stories" className="scroll-mt-32 mb-12">
-               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest bg-gray-50 py-10 rounded-3xl border border-gray-100 font-satoshi">Real Stories of Freedom</h2>
-               <div className="grid md:grid-cols-2 gap-8 not-prose">
-                 {[
-                   {
-                     name: "Ankit R.",
-                     loc: "Mumbai",
-                     type: "Consolidation Triumph",
-                     desc: "Their document checklist saved me. I didn't know a hardship letter was so important. I had lost my sanction letter, but they helped me retrieve it from the bank's portal. The settlement went through smoothly once we had the right papers. My debt of 12 lakhs was settled for 4.2 lakhs.",
-                     tag: "Documentation Success",
-                     outcome: "Settled for 65% Less"
-                   },
-                   {
-                     name: "Meena L.",
-                     loc: "Delhi",
-                     type: "Medical Crisis Relief",
-                     desc: "Professional and thorough. They helped me gather my hospital bills and income proof, making the bank take my case seriously. I was being harassed by six different apps. With the right documentation of their harassment, SettleLoans stopped everything in a week. I am finally at peace.",
-                     tag: "Harassment Stopped",
-                     outcome: "100% Peace Restored"
-                   },
-                   {
-                     name: "Sanjay V.",
-                     loc: "Bangalore",
-                     type: "Strategy Success",
-                     desc: "The documentation support is out of this world. I was organized for the first time in my financial life. We built a file that showed my business loss so clearly that the bank manager had no choice but to approve the OTS. Settlement was done in 4 months and I have my NDC now.",
-                     tag: "Strategic Planning",
-                     outcome: "Clear NDC Received"
-                   },
-                   {
-                     name: "Deepika G.",
-                     loc: "Hyderabad",
-                     type: "Credit Card Kill",
-                     desc: "Finally understood what the bank wanted. The hardship proof section was key. I was paying 40% interest on my credit cards. SettleLoans showed me how to document my salary cut. We settled the total card outstanding for just 30% of the total amount. Best decision ever.",
-                     tag: "Interest Waiver",
-                     outcome: "70% Principal Saved"
-                   }
-                 ].map((item, i) => (
-                   <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all relative overflow-hidden group">
-                      <div className="absolute top-0 left-0 w-1 h-full bg-[#1F5EFF] transform scale-y-0 group-hover:scale-y-100 transition-transform duration-500"></div>
-                     <div className="flex items-center mb-4">
-                       <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                         {item.name.charAt(0)}
-                       </div>
-                       <div>
-                         <h3 className="font-bold text-[#2E2E2E]">{item.name}</h3>
-                         <p className="text-xs text-gray-400">{item.loc}</p>
-                       </div>
-                       <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                     </div>
-                     <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                       <span className="block text-green-700 font-bold">{item.type}: {item.outcome}</span>
-                     </div>
-                     <p className="text-sm text-gray-600 italic leading-relaxed">"{item.desc}"</p>
-                   </div>
-                 ))}
-               </div>
-             </section>
+             
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-widest text-[#1F5EFF]">Document Requirements FAQ</h2>

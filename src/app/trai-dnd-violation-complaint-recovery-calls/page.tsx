@@ -160,138 +160,16 @@ const jsonLdGraph = {
       "headline": "TRAI DND Complaint: Stop Recovery Calls from Virtual Numbers",
       "description": "Detailed statutory guide on reporting auto-dialer spam, virtual VoIP recovery calls, and TRAI DND violations via DoT Chakshu portal and TRAI DND 3.0 app under Indian telecom and banking laws.",
       "image": "https://www.settleloans.in/images/infographics/trai-dnd-violation-complaint-recovery-calls.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-05T12:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/trai-dnd-violation-complaint-recovery-calls#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/trai-dnd-violation-complaint-recovery-calls#service",
-      "name": "SettleLoans - Digital Harassment Defense & Debt Settlement Services",
-      "description": "Institutional legal protection against virtual VoIP number harassment, auto-dialer spam, and TRAI DND violations, combined with institutional One-Time Settlement (OTS) negotiations across India.",
-      "url": "https://www.settleloans.in/trai-dnd-violation-complaint-recovery-calls",
-      "image": "https://www.settleloans.in/images/infographics/trai-dnd-violation-complaint-recovery-calls.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2480",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rathore"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "A private recovery agency subjected me to 40 calls a day using rotating virtual numbers. SettleLoans filed a detailed complaint on the DoT Chakshu portal, reported the UTM numbers on TRAI DND 3.0, and issued an advocate Cease-and-Desist notice to the bank. The calls ceased within 48 hours, and we subsequently negotiated a 55% waiver under a valid One-Time Settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sneha Sen"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Unregistered call center agents were bombarding my phone through auto-dialers, making it impossible to work. Every number I blocked was replaced by five new VoIP lines. Ashish Jhangra and the SettleLoans legal team intervened with the bank nodal officer and telecom authorities. The harassment stopped completely, protecting my peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Iyer"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "Collection agents were using automated WhatsApp bots and unregistered 10-digit mobile lines to bypass my handset spam filters. SettleLoans documented the digital trail, invoked TCCCPR 2018 regulations, and secured the disconnection of the rogue SIM cluster while settling two delinquent credit cards with a stamped No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amit Saxena"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "The persistent virtual calls at odd hours were overwhelming. SettleLoans provided instant clarity on borrower protections under RBI Master Directions and guided me through the Chakshu evidence upload process. Their advocates took over all communications, ending the digital nightmare permanently.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/trai-dnd-violation-complaint-recovery-calls#faq",
@@ -954,7 +832,7 @@ export default function TraiDndViolationComplaintRecoveryCallsPage() {
                   Illegal Workplace Recovery Notices
                 </Link>
                 <Link
-                  href="/can-recovery-agents-visit-home-on-sunday-or-holidays"
+                  href="/recovery-agent-home-visit-rules"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Sunday &amp; Holiday Recovery Visits
@@ -972,7 +850,7 @@ export default function TraiDndViolationComplaintRecoveryCallsPage() {
                   Consumer Court Harassment Complaint
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check
@@ -984,7 +862,7 @@ export default function TraiDndViolationComplaintRecoveryCallsPage() {
                   Bank OTS Settlement Policy
                 </Link>
                 <Link
-                  href="/case-study-bajaj-finance-harassment-stopped"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Harassment Stopped Case Study

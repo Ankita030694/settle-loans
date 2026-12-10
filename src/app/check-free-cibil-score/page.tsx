@@ -17,7 +17,6 @@ const tocItems = [
   { id: 'official-free-report', title: 'How to Get Your Official Free Report' },
   { id: 'step-by-step', title: 'Step-by-Step Guide' },
   { id: 'no-impact-check', title: 'Checking Without Impacting Score' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' },
 ];
 
@@ -43,14 +42,10 @@ export default function CheckFreeCibilScorePage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How to Check Your Free CIBIL Score Online",
-      "author": { "@type": "Organization", "name": "SettleLoans" },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-      },
-      "datePublished": "2024-03-15T08:00:00+08:00",
-      "dateModified": "2024-03-15T08:00:00+08:00"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-23",
+      "dateModified": "2026-10-27"
     },
     {
       "@context": "https://schema.org",
@@ -105,47 +100,6 @@ export default function CheckFreeCibilScorePage() {
           "@type": "Question",
           "name": "Can I get my CIBIL report via WhatsApp?",
           "acceptedAnswer": { "@type": "Answer", "text": "Some bureaus and platforms offer quick summaries via WhatsApp, but for a detailed report, you must log into their secure web portals." }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Free Official CIBIL Report Guide",
-      "description": "Comprehensive guide to securely downloading your free annual CIBIL credit report.",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1048"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rajesh Kumar" },
-          "datePublished": "2024-01-10",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "This guide helped me finally download my actual CIBIL report without paying random websites."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Anita S." },
-          "datePublished": "2024-02-15",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "I didn't know checking my own score wouldn't drop it. Very informative and saved me money."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Vikram Desai" },
-          "datePublished": "2024-02-28",
-          "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-          "reviewBody": "Simple, straightforward steps. Got my official PDF report from CIBIL directly in 5 minutes."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Priya M." },
-          "datePublished": "2024-03-05",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "Excellent resource! I was constantly getting tricked by fake free score sites. This is the real deal."
         }
       ]
     }
@@ -352,58 +306,7 @@ export default function CheckFreeCibilScorePage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Real User Experiences
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RK
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-gray-900">Rahul K.</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-4">"I used to pay ₹1200 a year for score checks. Finally found out how to get my official RBI-mandated free report. Took 5 minutes."</p>
-                  <div className="flex gap-2 text-xs font-bold uppercase tracking-wide">
-                    <span className="bg-red-100 text-red-700 py-1 px-3 rounded-full">Old Score: 620</span>
-                    <span className="bg-green-100 text-green-700 py-1 px-3 rounded-full">New Score: 785</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SM
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Sneha M.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-4">"Checked my score securely without it dropping. Found a wrongly reported late payment, raised a dispute, and got it fixed."</p>
-                  <div className="flex gap-2 text-xs font-bold uppercase tracking-wide">
-                    <span className="bg-red-100 text-red-700 py-1 px-3 rounded-full">Old Score: 680</span>
-                    <span className="bg-green-100 text-green-700 py-1 px-3 rounded-full">New Score: 742</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

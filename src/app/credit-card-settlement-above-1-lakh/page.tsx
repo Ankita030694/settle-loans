@@ -81,12 +81,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Credit Card Settlement Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Credit Card Settlement Above 1 Lakh",
           "item": "https://www.settleloans.in/credit-card-settlement-above-1-lakh"
         }
@@ -98,131 +92,16 @@ const jsonLdGraph = {
       "headline": "Credit Card Settlement Above ₹1 Lakh: Compounding Traps, 60%–70% Haircuts, and Legal Resolution Blueprint (2026)",
       "description": "An exhaustive analysis of credit card settlement for balances exceeding ₹1 Lakh under Indian banking law. Covers violent interest compounding from 42%–48% APR, phantom balance deconstruction, bank provisioning rules, 60%–70% settlement discounts, and formal No Dues Certificate procedures.",
       "image": "https://www.settleloans.in/images/infographics/credit-card-settlement-above-1-lakh.jpg",
-      "datePublished": "2026-08-22T11:25:04+05:30",
-      "dateModified": "2026-08-22T11:25:04+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/credit-card-settlement-above-1-lakh#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/credit-card-settlement-above-1-lakh#service",
-      "name": "SettleLoans - Credit Card Debt Settlement & Dispute Resolution",
-      "description": "Specialized legal representation for resolving high-value credit card defaults above ₹1 Lakh, negotiating 60%–70% phantom interest waivers, stopping recovery harassment, and obtaining authentic bank No Dues Certificates.",
-      "url": "https://www.settleloans.in/credit-card-settlement-above-1-lakh",
-      "image": "https://www.settleloans.in/images/infographics/credit-card-settlement-above-1-lakh.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Malhotra"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "My credit card bill was ₹1.15 Lakhs, which rapidly ballooned to ₹1.78 Lakhs in 7 months due to late fees and 42% interest. SettleLoans stepped in, proved genuine financial hardship, and settled the entire account for ₹48,000 on official bank letterhead. Incredible relief!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Rao"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Recovery agents were continuously harassing me and my family over an unpaid ₹1.4 Lakh credit card balance. SettleLoans advocates issued an immediate legal notice under RBI guidelines and negotiated a 65% settlement haircut. Got my ₹0 No Dues Certificate in 40 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sharma"
-          },
-          "datePublished": "2026-06-30",
-          "reviewBody": "I did not realize how much of my credit card balance was phantom interest until SettleLoans audited my statement. They stripped away all late charges and negotiated directly with the bank's NPA team. Settled my ₹2.2 Lakhs debt for just ₹75,000.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepika Nair"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "Outstanding legal support. SettleLoans handled both my HDFC and SBI cards exceeding ₹1 Lakh each. They eliminated collection harassment and secured official settlement sanction letters with complete transparency.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/credit-card-settlement-above-1-lakh#faq",

@@ -166,142 +166,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Lawyer in Ahmedabad: Legal Defense, Gujarat Court Jurisdictions & Commercial Debt Resolution",
       "description": "An exhaustive analysis of unsecured business and personal loan settlements across Ahmedabad, Surat, and Gujarat commercial hubs. Explains Mirzapur Metropolitan Court procedures, Bhadra City Civil Court litigation defense, GSLSA Lok Adalat settlement mechanisms, and RBI-mandated NPV haircuts.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ahmedabad.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-ahmedabad#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ],
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi", "gu"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-ahmedabad#service",
-      "name": "SettleLoans - Loan Settlement Lawyer in Ahmedabad & Commercial Debt Resolution",
-      "description": "Specialized legal representation, court litigation defense, and One-Time Settlement (OTS) negotiation for business owners, textile traders, and individuals across Ahmedabad, Surat, and Gujarat.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-ahmedabad",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ahmedabad.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ashram Road, Near Income Tax Circle",
-        "addressLocality": "Ahmedabad",
-        "addressRegion": "Gujarat",
-        "postalCode": "380009",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Bhavin Patel"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Operating a textile trading firm in Naroda, I was overwhelmed by sudden cash flow disruptions and ₹24 Lakhs in unsecured business loans. Private recovery agencies sent aggressive legal notices and threatened Section 138 filings in Mirzapur Court. SettleLoans advocates filed formal legal replies, represented me before the zonal asset recovery branch on CG Road, and negotiated a structured 54% OTS waiver with zero court harassment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Chirag Shah"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "Received three Section 25 PSSA summons from the Ahmedabad Metropolitan Magistrate Court for digital lending apps and a private bank personal loan. SettleLoans advocates secured bail on my very first appearance at Mirzapur, challenged the compounding of penal charges, and referred our case to GSLSA Lok Adalat for an official consent decree of ₹4.8 Lakhs against a ₹11.2 Lakh demand.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dipti Mehta"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "As an IT professional in Prahlad Nagar who faced sudden corporate downsizing, I defaulted on two personal loans totaling ₹9 Lakhs. The bank recovery agents illegally called my relatives and threatened home visits. SettleLoans issued a Cease-and-Desist notice under RBI Fair Practices Code, ending harassment instantly. They closed both accounts with official No Dues Certificates at a 60% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Hitesh Prajapati"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Our Surat-based diamond processing unit faced severe global export contraction, leaving us with unserviceable working capital and personal guarantees. SettleLoans handled the multi-bank coordination across Ahmedabad zonal credit committees, prepared an airtight financial hardship dossier, and saved our enterprise from prolonged insolvency litigation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-ahmedabad#faq",
@@ -726,7 +600,7 @@ export default function PersonalLoanSettlementAhmedabadPage() {
                 One of the most dangerous hazards in debt settlement is falling victim to unauthorized verbal promises made by third-party recovery agents. Borrowers frequently pay token amounts under the impression that their loan is settled, only to discover that the bank credited the funds as routine overdue interest while keeping the principal fully active.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                To guarantee absolute legal finality, every One-Time Settlement must be backed by a formal <strong>OTS Sanction Letter</strong> subjected to rigorous legal verification:
+                For legal finality, every One-Time Settlement must be backed by a formal <strong>OTS Sanction Letter</strong> subjected to rigorous legal verification:
               </p>
 
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 my-4 space-y-3">
@@ -753,7 +627,7 @@ export default function PersonalLoanSettlementAhmedabadPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                    <span><strong>Guaranteed No Dues Certificate Delivery:</strong> Must commit to issuing an unencumbered ₹0 No Dues Certificate (NDC) and updating credit information companies (CIBIL, Experian, CRIF) within statutory timelines.</span>
+                    <span><strong>Written No Dues Certificate Commitment:</strong> Must commit to issuing an unencumbered ₹0 No Dues Certificate (NDC) and updating credit information companies (CIBIL, Experian, CRIF) by a stated date.</span>
                   </li>
                 </ul>
               </div>
@@ -980,25 +854,25 @@ export default function PersonalLoanSettlementAhmedabadPage() {
                   Bank Arbitration Notice Defense
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/kotak-bank-personal-loan-settlement"
+                  href="/loan-settlement/kotak-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Kotak Bank Loan Settlement

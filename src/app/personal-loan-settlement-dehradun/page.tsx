@@ -112,12 +112,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Loan Settlement Services in Dehradun",
           "item": "https://www.settleloans.in/personal-loan-settlement-dehradun"
         }
@@ -129,140 +123,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Services in Dehradun: Legal Debt Relief for Uttarakhand",
       "description": "An authoritative legal and financial roadmap for government employees, hotel and tourism entrepreneurs, and higher education students facing personal loan and credit card defaults in Dehradun, Haridwar, and Rishikesh. Master RBI OTS rules, court defense, and NPA recovery formulas.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-dehradun.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-dehradun#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-dehradun#service",
-      "name": "SettleLoans - Loan Settlement Services in Dehradun",
-      "description": "Specialized advocate-led debt settlement, legal notice defense, and RBI OTS negotiation for personal loans, credit card balances, and unsecured business credit lines across Dehradun, Haridwar, and Rishikesh.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-dehradun",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-dehradun.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Rajpur Road / Astley Hall",
-        "addressLocality": "Dehradun",
-        "addressRegion": "Uttarakhand",
-        "postalCode": "248001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1290",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Rawat"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I work in a state office in Dehradun. Recovery agents called me constantly over an ₹11.5 Lakhs loan. They threatened to visit my workplace. SettleLoans stepped in quickly. Their advocates cited Section 60 CPC protections. They negotiated a 52% OTS reduction. I received my official No Dues Certificate without delay.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nautiyal"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "We run a yoga resort in Rishikesh. Monsoons hurt our seasonal cash flow. We had ₹22 Lakhs in credit card dues. SettleLoans handled our case. They showed our genuine loss to the bank. We got a 58% waiver without any court disputes.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Joshi"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "Hiring delays left me unable to pay my ₹8.5 Lakhs education loan. My father was a co-signer. Bank agents harassed us daily. SettleLoans responded to Section 25 PSSA notices. They resolved the debt at Lok Adalat with a 45% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Negi"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "I received Section 138 NI Act notices from Haridwar courts for bounced cheques. SettleLoans advocates represented me at the Roshnabad complex. They proved my business hardship. The bank agreed to a 50% settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-dehradun#faq",
@@ -487,7 +357,7 @@ export default function PersonalLoanSettlementDehradunPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -627,8 +497,8 @@ export default function PersonalLoanSettlementDehradunPage() {
                     <tr>
                       <td className="font-bold text-slate-900">High Court of Uttarakhand.</td>
                       <td>Nainital Bench.</td>
-                      <td>Writ petitions. Section 482 CrPC.</td>
-                      <td>Constitution of India. CrPC 1973.</td>
+                      <td>Writ petitions. Section 528 BNSS (formerly Section 482 CrPC).</td>
+                      <td>Constitution of India. BNSS 2023 (formerly CrPC 1973).</td>
                       <td>Protect against illegal abuse and police action.</td>
                     </tr>
                   </tbody>
@@ -1041,7 +911,7 @@ export default function PersonalLoanSettlementDehradunPage() {
                   <p className="text-xs text-slate-500 font-medium">Lead Banking Legal & Debt Settlement Strategist.</p>
                 </div>
               </div>
-              <p className="text-xs text-slate-600 leading-relaxed mb-4">Ashish has resolved over 1,200 debt cases across North India. He specializes in bank talks. He enforces Section 60 CPC protections and debtor rights.</p>
+              <p className="text-xs text-slate-600 leading-relaxed mb-4">Ashish has resolved debt cases across North India. He specializes in bank talks. He enforces Section 60 CPC protections and debtor rights.</p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
                   href="/authors/ashish-jhangra"

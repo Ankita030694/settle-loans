@@ -20,7 +20,6 @@ const tocItems = [
   { id: 'steps-to-break-cycle', title: 'Steps to Break the Bounce Cycle' },
   { id: 'mistakes-to-avoid', title: 'Common Mistakes to Avoid' },
   { id: 'restructure-loan', title: 'How to Restructure Personal Loan' },
-  { id: 'success-stories', title: 'Real Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' }
 ];
 
@@ -56,18 +55,8 @@ export default function StopEmiBounceCyclePage() {
       "@type": "Article",
       "headline": "Stop the EMI Bounce Cycle for Good",
       "description": "Are you paying thousands in bounce charges every month but your loan principal isn't going down? Learn how to break the toxic bounce cycle permanently.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/stop-emi-bounce-cycle-for-good"
@@ -156,47 +145,6 @@ export default function StopEmiBounceCyclePage() {
             "@type": "Answer",
             "text": "The timeline depends on your action. By immediately halting automatic deductions, negotiating with the lender, and setting up a structured repayment plan, you can stop the cycle within 30-60 days."
           }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Debt Relief & Restructuring Consultation",
-      "description": "Expert legal and financial consultation to help you break the EMI bounce cycle, stop harassment, and restructure your unsecured loans.",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoan"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "128"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rahul M." },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "I was losing ₹4000 every month just in bounce charges. The team helped me stop the NACH and negotiate a structured payment plan."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Priya S." },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "Finally out of the toxic debt trap. They guided me step-by-step on how to restructure my personal loan without further penalties."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Vikram K." },
-          "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-          "reviewBody": "Highly recommend their legal guidance. The continuous bounce charges were draining my account before I sought their help."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Anita D." },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "A lifesaver! I didn't know I could legally stop the bounce cycle. My principal is actually reducing now."
         }
       ]
     }
@@ -440,54 +388,7 @@ export default function StopEmiBounceCyclePage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Real Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-6">
-                Breaking the cycle is possible. Here are examples of individuals who successfully stopped the bounce trap and regained control of their finances.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-8 my-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RM
-                    </div>
-                    <div className="flex gap-1">
-                      {[1, 2, 3, 4, 5].map((star) => (
-                        <svg key={star} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-lg italic text-[#4A4A4A] mb-6">"I was losing ₹4000 every month just in bounce charges. The team helped me stop the NACH and negotiate a structured payment plan."</p>
-                  <div className="flex flex-wrap gap-3">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Loan: ₹5L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Restructured</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      PS
-                    </div>
-                    <div className="flex gap-1">
-                      {[1, 2, 3, 4, 5].map((star) => (
-                        <svg key={star} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-lg italic text-[#4A4A4A] mb-6">"Finally out of the toxic debt trap. They guided me step-by-step on how to restructure my personal loan without further penalties."</p>
-                  <div className="flex flex-wrap gap-3">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Loan: ₹8L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Restructured</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

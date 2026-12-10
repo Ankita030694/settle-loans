@@ -53,35 +53,11 @@ export default function MSMELoanRecoveryDefencePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-msme-loan-recovery-defence#article",
                 "headline": "Best Lawyer for MSME Loan Recovery Defence: A Comprehensive Legal Guide to Saving Your Business",
                 "description": "Detailed analysis of MSME rights under SARFAESI, MSMED, and RDB Acts. Learn how to defend against bank recovery and manage stressed assets effectively.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-msme-loan-recovery-defence#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-msme-loan-recovery-defence#product",
-                "name": "MSME Legal Defence Services",
-                "description": "Strategic legal representation for MSMEs facing bank recovery, auction notices, and insolvency proceedings.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "The team helped us stop an auction notice within 72 hours. Their knowledge of MSMED Act is incredible.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -190,7 +166,6 @@ export default function MSMELoanRecoveryDefencePage() {
         { id: "delayed-payments", title: "Delayed Payment Recovery" },
         { id: "negotiation-ots", title: "Settlement & OTS" },
         { id: "choosing-lawyer", title: "The Right Legal Counsel" },
-        { id: "success-stories", title: "Real Stories of Freedom" },
         { id: "comprehensive-faq", title: "MSME Legal FAQs" }
     ];
 
@@ -480,42 +455,7 @@ export default function MSMELoanRecoveryDefencePage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram Sethi",
-                                        loc: "Ahmedabad",
-                                        outcome: "Auction Halted & Loan Restructured",
-                                        story: "My plastic molding factory was about to be auctioned. SettleLoans found that the bank hadn't responded to my Section 13(3A) objections. We got a stay from DRT, and eventually, the bank allowed us a 3-year extension to pay back. We are back in business!"
-                                    },
-                                    {
-                                        name: "Meera Textiles",
-                                        loc: "Surat",
-                                        outcome: "40% Debt Haircut",
-                                        story: "Our export orders were cancelled during the pandemic. We owed ₹4 Cr. SettleLoans negotiated an OTS for ₹2.4 Cr and helped us recover ₹1.2 Cr from our buyers through MSEFC. This saved our family legacy."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center uppercase tracking-tight">

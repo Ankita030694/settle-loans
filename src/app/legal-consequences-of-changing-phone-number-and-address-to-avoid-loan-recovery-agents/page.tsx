@@ -6,7 +6,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Absconding from Banks: The Legal Consequences of Changing Your Number and Address",
-  description: "Learn why changing your SIM card to avoid loan recovery agents can turn a civil default into a criminal fraud case (Section 420 IPC) and how skip tracing works in India.",
+  description: "Learn why changing your SIM card to avoid loan recovery agents can turn a civil default into a criminal fraud case (Section 318(4) BNS (formerly Section 420 IPC)) and how skip tracing works in India.",
   alternates: {
     canonical: "https://www.settleloans.in/legal-consequences-of-changing-phone-number-and-address-to-avoid-loan-recovery-agents"
   }
@@ -17,11 +17,10 @@ const tocItems = [
   { id: 'psychological-toll', title: 'The Psychological Toll of Living in Hiding' },
   { id: 'skip-tracing', title: 'How Recovery Agents Find You: Skip Tracing' },
   { id: 'impact-on-co-borrowers', title: 'What Happens to Guarantors and Co-Borrowers?' },
-  { id: 'legal-consequences', title: 'Civil Default vs. Criminal Case: Section 420 IPC' },
+  { id: 'legal-consequences', title: 'Civil Default vs. Criminal Case: Section 318(4) BNS (formerly Section 420 IPC)' },
   { id: 'police-involvement', title: 'Can the Police Actually Arrest You for a Loan?' },
   { id: 'statute-of-limitations', title: 'Is There a Time Limit for Loan Recovery in India?' },
   { id: 'what-to-do', title: 'What to Do Instead of Absconding' },
-  { id: 'success-stories', title: 'Success Stories: Settling Loans Legally' },
   { id: 'faq', title: 'Frequently Asked Questions' }
 ];
 
@@ -34,7 +33,7 @@ export default function LegalConsequencesChangingNumberPage() {
         "@id": "https://www.settleloans.in/legal-consequences-of-changing-phone-number-and-address-to-avoid-loan-recovery-agents/#webpage",
         "url": "https://www.settleloans.in/legal-consequences-of-changing-phone-number-and-address-to-avoid-loan-recovery-agents",
         "name": "Absconding from Banks: The Legal Consequences of Changing Your Number and Address",
-        "description": "Learn why changing your SIM card to avoid loan recovery agents can turn a civil default into a criminal fraud case (Section 420 IPC) and how skip tracing works in India.",
+        "description": "Learn why changing your SIM card to avoid loan recovery agents can turn a civil default into a criminal fraud case (Section 318(4) BNS (formerly Section 420 IPC)) and how skip tracing works in India.",
         "inLanguage": "en-IN"
       },
       {
@@ -60,19 +59,8 @@ export default function LegalConsequencesChangingNumberPage() {
         "@id": "https://www.settleloans.in/legal-consequences-of-changing-phone-number-and-address-to-avoid-loan-recovery-agents/#article",
         "headline": "Absconding from Banks: The Legal Consequences of Changing Your Number and Address",
         "description": "Running away from bank loan default by changing numbers? Understand skip tracing recovery agents India use, and the absconding from personal loan punishment.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "mainEntityOfPage": {
           "@id": "https://www.settleloans.in/legal-consequences-of-changing-phone-number-and-address-to-avoid-loan-recovery-agents/#webpage"
         }
@@ -94,7 +82,7 @@ export default function LegalConsequencesChangingNumberPage() {
             "name": "Can I be arrested for running away from bank loan default?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "While a loan default is a civil matter, deliberately absconding or hiding to avoid repayment can lead banks to file a criminal complaint for cheating and fraud under Section 420 of the IPC, which can result in an arrest warrant."
+              "text": "While a loan default is a civil matter, deliberately absconding or hiding to avoid repayment can lead banks to file a criminal complaint for cheating and fraud under Section 318(4) BNS (formerly Section 420 of the IPC), which can result in an arrest warrant."
             }
           },
           {
@@ -118,7 +106,7 @@ export default function LegalConsequencesChangingNumberPage() {
             "name": "What is the punishment for absconding from a personal loan?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "If charged under Section 420 IPC for cheating, the punishment can include imprisonment for up to 7 years and a fine. Your passport might also be flagged or impounded."
+              "text": "If charged under Section 318(4) BNS (formerly Section 420 IPC) for cheating, the punishment can include imprisonment for up to 7 years and a fine. Your passport might also be flagged or impounded."
             }
           },
           {
@@ -160,51 +148,6 @@ export default function LegalConsequencesChangingNumberPage() {
               "@type": "Answer",
               "text": "You can file a complaint with the RBI or local police if agents violate fair practices. Hiring a loan settlement company can also help route all communications through their legal team, stopping direct harassment."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/legal-consequences-of-changing-phone-number-and-address-to-avoid-loan-recovery-agents/#product",
-        "name": "Loan Settlement & Legal Protection Service",
-        "description": "Expert legal assistance to stop recovery agent harassment, negotiate settlements, and prevent civil cases from turning into criminal charges.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "845"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul S." },
-            "datePublished": "2024-03-12",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I changed my SIM out of fear, but agents still tracked me down. SettleLoan stepped in, stopped the harassment, and helped me settle my loan legally."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram M." },
-            "datePublished": "2024-02-20",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "The bank was threatening a Section 420 case because I couldn't pay. The legal team at SettleLoan protected me and negotiated a 45% settlement."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya D." },
-            "datePublished": "2024-01-15",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "reviewBody": "I thought absconding was my only option. Glad I reached out to SettleLoan instead. They handled the recovery agents professionally."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan V." },
-            "datePublished": "2023-12-05",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Saved me from immense mental stress. The agents were tracking my new job. SettleLoan helped me close the loan peacefully."
           }
         ]
       }
@@ -352,7 +295,7 @@ export default function LegalConsequencesChangingNumberPage() {
 
             {/* Section 5: Legal Consequences */}
             <section id="legal-consequences" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Civil Default vs. Criminal Case: Section 420 IPC</h2>
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Civil Default vs. Criminal Case: Section 318(4) BNS (formerly Section 420 IPC)</h2>
               <p className="text-lg leading-relaxed mb-6">
                 The most dangerous consequence of changing your number and absconding is the shift in legal perspective. In India, a standard failure to repay a loan is a civil offense. You cannot be jailed merely for being unable to pay due to job loss or medical emergencies.
               </p>
@@ -382,9 +325,9 @@ export default function LegalConsequencesChangingNumberPage() {
                     2
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-[#2E2E2E] mb-2">Charges under Section 420 IPC</h3>
+                    <h3 className="text-xl font-bold text-[#2E2E2E] mb-2">Charges under Section 318(4) BNS (formerly Section 420 IPC)</h3>
                     <p className="text-[#747474] text-lg leading-relaxed">
-                      You could be formally charged with "cheating and dishonestly inducing delivery of property" under Section 420 of the Indian Penal Code. This shifts the jurisdiction to criminal courts.
+                      You could be formally charged with "cheating and dishonestly inducing delivery of property" under Section 318(4) of the Bharatiya Nyaya Sanhita (formerly Section 420 of the Indian Penal Code). This shifts the jurisdiction to criminal courts.
                     </p>
                   </div>
                 </div>
@@ -396,7 +339,7 @@ export default function LegalConsequencesChangingNumberPage() {
                   <div>
                     <h3 className="text-xl font-bold text-[#2E2E2E] mb-2">Severe Absconding Punishment</h3>
                     <p className="text-[#747474] text-lg leading-relaxed">
-                      A conviction under Section 420 IPC carries severe penalties, including imprisonment for up to 7 years and substantial fines. Furthermore, your passport might be impounded, preventing any overseas travel.
+                      A conviction under Section 318(4) BNS (formerly Section 420 IPC) carries severe penalties, including imprisonment for up to 7 years and substantial fines. Furthermore, your passport might be impounded, preventing any overseas travel.
                     </p>
                   </div>
                 </div>
@@ -410,7 +353,7 @@ export default function LegalConsequencesChangingNumberPage() {
                 A common threat used by aggressive recovery agents is that the police will arrest you immediately if you don't pay. It is critical to separate fact from intimidation tactics. 
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                Under normal circumstances, where you are simply unable to pay but maintain communication, the police have absolutely no jurisdiction to arrest you. A loan agreement is a civil contract. However, the scenario flips entirely if you abscond. If the bank successfully files an FIR under Section 420 IPC (Cheating) because you vanished, the police are then legally obligated to investigate.
+                Under normal circumstances, where you are simply unable to pay but maintain communication, the police have absolutely no jurisdiction to arrest you. A loan agreement is a civil contract. However, the scenario flips entirely if you abscond. If the bank successfully files an FIR under Section 318(4) BNS (formerly Section 420 IPC) (Cheating) because you vanished, the police are then legally obligated to investigate.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 If the investigation concludes that you intentionally fled to defraud the bank, the police can secure a non-bailable arrest warrant from a magistrate. Additionally, if the bank filed a cheque bounce case (Section 138 of the Negotiable Instruments Act) and you ignored the court summons because you moved without updating your address, the court will issue a non-bailable warrant (NBW) for your arrest. In this case, the police will execute the warrant, locate you via skip tracing, and bring you before the judge.
@@ -455,7 +398,7 @@ export default function LegalConsequencesChangingNumberPage() {
                   </li>
                   <li className="flex items-start">
                     <div className="mt-1.5 w-2 h-2 rounded-full bg-[#1F5EFF] flex-shrink-0 mr-3"></div>
-                    <span className="text-lg text-[#2E2E2E]"><strong>Negotiate a Settlement:</strong> You can legally negotiate with the bank to settle the loan for a reduced amount (often 40-50% less) through a one-time settlement (OTS) if you demonstrate genuine hardship.</span>
+                    <span className="text-lg text-[#2E2E2E]"><strong>Negotiate a Settlement:</strong> You can legally negotiate with the bank to settle the loan for a reduced amount through a one-time settlement (OTS) if you demonstrate genuine hardship; the amount depends on the lender and your case.</span>
                   </li>
                   <li className="flex items-start">
                     <div className="mt-1.5 w-2 h-2 rounded-full bg-[#1F5EFF] flex-shrink-0 mr-3"></div>
@@ -466,67 +409,14 @@ export default function LegalConsequencesChangingNumberPage() {
             </section>
 
             {/* Section 9: Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories: Settling Loans Legally</h2>
-              <p className="text-lg leading-relaxed mb-8">
-                Borrowers who chose to seek legal help instead of absconding found permanent relief. Here is how professional intervention helped them navigate out of deep financial trouble.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-shadow duration-300 group">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors duration-300">
-                      R
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E]">Rahul S.</h3>
-                      <div className="flex text-[#FFD700]">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-[#747474] italic mb-6">"I changed my SIM out of fear, but agents still tracked me down via my PF. SettleLoan stepped in, stopped the harassment legally, and helped me close the loan."</p>
-                  <div className="flex gap-2">
-                    <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Loan: ₹8.5L</span>
-                    <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹3.8L</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-shadow duration-300 group">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors duration-300">
-                      V
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E]">Vikram M.</h4>
-                      <div className="flex text-[#FFD700]">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-[#747474] italic mb-6">"The bank was threatening a Section 420 fraud case because I vanished for 4 months. SettleLoan took over communication and negotiated a fair settlement."</p>
-                  <div className="flex gap-2">
-                    <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Loan: ₹12L</span>
-                    <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹5.5L</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* Section 10: FAQs */}
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Frequently Asked Questions</h2>
               <div className="space-y-4">
                 {[
-                  { q: "Can I be arrested for running away from bank loan default?", a: "While default itself is a civil matter, running away can lead the bank to file a criminal complaint for cheating and fraud under Section 420 IPC, which can result in an arrest." },
+                  { q: "Can I be arrested for running away from bank loan default?", a: "While default itself is a civil matter, running away can lead the bank to file a criminal complaint for cheating and fraud under Section 318(4) BNS (formerly Section 420 IPC), which can result in an arrest." },
                   { q: "How do skip tracing agents find absconding borrowers?", a: "They use CIBIL reports, EPFO portals, social media tracking, bank account KYC updates, and mobile triangulation to locate you." },
                   { q: "Will the bank send agents to my new address?", a: "Yes, once located through skip tracing, the bank will dispatch field agents to your new residence or workplace." },
                   { q: "Is a personal loan default a civil or criminal case?", a: "It starts as a civil case. But evasion, fake documents, or absconding can force the bank to pursue criminal charges for fraud." },

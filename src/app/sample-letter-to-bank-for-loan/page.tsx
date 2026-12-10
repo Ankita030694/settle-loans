@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/sample-letter-to-bank-for-loan.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Sample Letter to Bank for Loan",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sample Letter to Bank for Loan: Format & Guide | SettleLoans",
     description: "Learn how to write a sample letter to bank for loan. Download free templates for personal, business, home, and education loans with expert tips.",
-    images: ["https://www.settleloans.in/images/sample-letter-to-bank-for-loan.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,63 +41,11 @@ export default function SampleLetterToBankForLoanPage() {
                 "@id": "https://www.settleloans.in/sample-letter-to-bank-for-loan#article",
                 "headline": "Sample Letter to Bank for Loan: Complete Guide and Templates",
                 "description": "Learn how to write the perfect sample letter to bank for loan. Explore templates for personal, business, home, and education loans with expert tips.",
-                "image": "https://www.settleloans.in/images/sample-letter-to-bank-for-loan.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/sample-letter-to-bank-for-loan" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/sample-letter-to-bank-for-loan#product",
-                "name": "Expert Loan Application Guidance",
-                "description": "Comprehensive guidance on drafting the perfect letter to bank for loan approval.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "The templates provided here are absolutely fantastic. I used the personal loan template, adjusted my details, and got my loan approved in just a few days. The structured approach to explaining my financial health was the key to my success. I highly recommend this resource to anyone looking to secure a loan without any hassle.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita Desai" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Writing a business loan letter was overwhelming until I found this guide. The step by step instructions helped me organize my thoughts and present a compelling case to my bank manager. The section on supporting documents is incredibly detailed and saved me from making rookie mistakes.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "I have always struggled with formal banking communication. This article on the sample letter to bank for loan breaks down the process so easily. The tips on negotiation and follow up strategies gave me the confidence to secure a lower interest rate on my home loan. Truly a lifesaver.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "4" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Patel" },
-                        "datePublished": "2024-04-18",
-                        "reviewBody": "The education loan template was perfect for my son's college application. We needed a precise format to convince the bank, and the sample provided here was exactly what the branch manager expected. The formatting tips are highly relevant and make the application look very professional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan Malhotra" },
-                        "datePublished": "2024-03-22",
-                        "reviewBody": "What I loved most about this guide is that it does not sound like a machine wrote it. The advice is practical, the templates are easy to customize, and the formatting tips ensure your application stands out. Highly recommended for anyone applying for an auto loan or a personal loan.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -188,7 +136,7 @@ export default function SampleLetterToBankForLoanPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/resources" },
+                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/all-queries" },
                     { "@type": "ListItem", "position": 3, "name": "Sample Letter to Bank for Loan", "item": "https://www.settleloans.in/sample-letter-to-bank-for-loan" }
                 ]
             }
@@ -215,7 +163,6 @@ export default function SampleLetterToBankForLoanPage() {
         { id: "financial-health", title: "Presenting Financial Health" },
         { id: "digital-vs-physical", title: "Digital vs Physical Letters" },
         { id: "psychology-of-request", title: "Psychology of a Request" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Frequently Asked Questions" }
     ];
 
@@ -824,67 +771,7 @@ Yours faithfully,
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Success Stories: How a Great Letter Made the Difference</h2>
-                            <p className="text-lg leading-relaxed mb-10 text-center max-w-3xl mx-auto">
-                                Do not just take our word for it. Review these experiences from individuals who utilized our strategies to draft the perfect sample letter to bank for loan, resulting in fast approvals and highly favorable terms.
-                            </p>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul Sharma",
-                                        loc: "Delhi",
-                                        outcome: "Personal Loan Approved in 48 Hours",
-                                        story: "The templates provided here are absolutely fantastic. I used the personal loan template, adjusted my details, and got my loan approved in just a few days. The structured approach to explaining my financial health was the key to my success. I highly recommend this resource to anyone looking to secure a loan without any hassle."
-                                    },
-                                    {
-                                        name: "Anita Desai",
-                                        loc: "Mumbai",
-                                        outcome: "Business Expansion Funded",
-                                        story: "Writing a business loan letter was overwhelming until I found this guide. The step by step instructions helped me organize my thoughts and present a compelling case to my bank manager. The section on supporting documents is incredibly detailed and saved me from making rookie mistakes."
-                                    },
-                                    {
-                                        name: "Vikram Singh",
-                                        loc: "Bangalore",
-                                        outcome: "Negotiated Lower Interest Rate",
-                                        story: "I have always struggled with formal banking communication. This article on the sample letter to bank for loan breaks down the process so easily. The tips on negotiation and follow up strategies gave me the confidence to secure a lower interest rate on my home loan. Truly a lifesaver."
-                                    },
-                                    {
-                                        name: "Priya Patel",
-                                        loc: "Ahmedabad",
-                                        outcome: "Education Loan Sanctioned",
-                                        story: "The education loan template was perfect for my son's college application. We needed a precise format to convince the bank, and the sample provided here was exactly what the branch manager expected. The formatting tips are highly relevant and make the application look very professional."
-                                    },
-                                    {
-                                        name: "Karan Malhotra",
-                                        loc: "Pune",
-                                        outcome: "Auto Loan Processed Smoothly",
-                                        story: "What I loved most about this guide is that it does not sound like a machine wrote it. The advice is practical, the templates are easy to customize, and the formatting tips ensure your application stands out. Highly recommended for anyone applying for an auto loan or a personal loan."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm flex gap-1">
-                                                <svg className="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                                <svg className="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                                <svg className="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                                <svg className="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                                <svg className="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

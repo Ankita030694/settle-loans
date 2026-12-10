@@ -96,20 +96,10 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Loan Settlement in Himachal Pradesh: A Legal Guide to Financial Freedom",
       "description": "Comprehensive guide to debt resolution in Himachal Pradesh. Understand HP specific laws, Lok Adalat solutions, and how to settle loans legally.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-02-03",
-      "dateModified": "2024-02-03"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-02-03",
+      "dateModified": "2026-10-27"
     },
     {
       "@type": "FAQPage",
@@ -121,31 +111,6 @@ const jsonLd = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "Product",
-      "name": "Loan Settlement Services Himachal Pradesh",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "185"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Vikas Sharma" },
-          "datePublished": "2023-11-15",
-          "reviewBody": "My hotel business in Manali suffered due to the floods. SettleLoans helped me settle my business loan for a fraction of the cost. Highly recommended.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Anjali Thakur" },
-          "datePublished": "2024-01-05",
-          "reviewBody": "I was being harassed by recovery agents in Shimla. SettleLoans stopped the calls and helped me settle my credit card debt professionally.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ]
 };
@@ -222,7 +187,6 @@ const Page = () => {
                                 { id: "personal-loan-settlement", title: "Settling Personal Loans" },
                                 { id: "credit-card-debt-hp", title: "Credit Card Debt Relief" },
                                 { id: "rebuilding-credit-hills", title: "Rebuilding Credit in HP" },
-                                { id: "hp-success-stories", title: "Himachal Success Stories" },
                                 { id: "faqs-hp", title: "Himachal Loan Settlement FAQs" }
                             ]}
                         />
@@ -330,41 +294,7 @@ const Page = () => {
                         <p>Your financial future in Himachal Pradesh is not over because of one bad patch. With the right strategy and discipline, you can rebuild your credit and regain your standing in the financial system. SettleLoans stays with you long after the settlement is done, providing you with the roadmap to a healthy and debt free financial life.</p>
                     </section>
 
-                    <section id="hp-success-stories" className="scroll-mt-32 mb-16 text-center">
-                        <h2 className="text-4xl font-black mb-12">Success Stories from across Himachal Pradesh</h2>
-                        <div className="grid md:grid-cols-2 gap-8 not-prose">
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">V</div>
-                                    <div className="text-left">
-                                        <h3 className="font-black text-xl">Vikas S.</h3>
-                                        <p className="text-sm text-gray-500">Manali, Kullu</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"The 2023 floods destroyed my small cafe's inventory and I couldn't pay my business loan. SettleLoans understood my situation and negotiated a 60% waiver. They saved my livelihood."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-red-600 font-bold uppercase tracking-wider">Debt: ₹8 Lakhs</span>
-                                    <span className="font-mono text-green-600 font-bold uppercase tracking-wider">Saved: ₹4.8 Lakhs</span>
-                                </div>
-                            </div>
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">S</div>
-                                    <div className="text-left">
-                                        <h4 className="font-black text-xl">Sandeep K.</h4>
-                                        <p className="text-sm text-gray-500">Shimla, HP</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"I was trapped in credit card debt for years. SettleLoans helped me close three cards for a fraction of the cost. The harassment stopped immediately after I joined."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-gray-600 font-bold uppercase tracking-wider">Status: Fully Resolved</span>
-                                    <span className="font-mono text-blue-600 font-bold uppercase tracking-wider">Financial Freedom</span>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    
 
                     <section id="faqs-hp" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-8">Frequently Asked Questions: Himachal Pradesh Edition</h2>

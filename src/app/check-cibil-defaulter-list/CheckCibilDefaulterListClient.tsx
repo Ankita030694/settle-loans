@@ -277,7 +277,7 @@ export default function CheckCibilDefaulterListClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </div>
           </div>
 
@@ -670,7 +670,7 @@ export default function CheckCibilDefaulterListClient() {
                     <strong>Data Rectification:</strong> If the bank confirms the error or fails to validate the disputed entry within the statutory timeframe, CIBIL is legally required to expunge or update the record immediately.
                   </li>
                   <li>
-                    <strong>Ombudsman Escalation:</strong> If a bank refuses to rectify a demonstrable reporting mistake, the borrower can escalate the dispute to the <strong>RBI Banking Ombudsman</strong> under the Reserve Bank - Integrated Ombudsman Scheme, 2021, claiming compensation for credit reputation damage.
+                    <strong>Ombudsman Escalation:</strong> If a bank refuses to rectify a demonstrable reporting mistake, the borrower can escalate the dispute to the <strong>RBI Ombudsman</strong> on cms.rbi.org.in under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), once 30 days have passed after complaining to the bank.
                   </li>
                 </ol>
               </div>
@@ -688,7 +688,7 @@ export default function CheckCibilDefaulterListClient() {
                 The most lawful, pragmatic route for distressed borrowers is to execute a structured <strong>One-Time Settlement (OTS)</strong> directly with the lending institution. Under RBI Compromise Settlement guidelines, banks and NBFCs possess board-approved policies allowing them to negotiate discounted lump-sum closures for non-performing loans, waiving accumulated penalties and a substantial portion of accrued interest based on Net Present Value (NPV) recovery assessments.
               </p>
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                A legally sound settlement negotiated with advocate representation guarantees three indispensable protections: it caps total financial liability, permanently stops aggressive recovery agent harassment under RBI Fair Practices Codes, and ensures the issuance of a binding <strong>No Dues Certificate (NDC)</strong> confirming ₹0 outstanding balance across all credit bureaus.
+                A legally sound settlement negotiated with advocate representation aims for three protections: a cap on total financial liability, an end to recovery-agent pressure (which RBI Fair Practices Codes already restrict), and a written <strong>No Dues Certificate (NDC)</strong> confirming ₹0 outstanding. Outcomes depend on the lender and your case; nothing is guaranteed.
               </p>
             </section>
 
@@ -916,13 +916,13 @@ export default function CheckCibilDefaulterListClient() {
                   Instant App Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Bajaj Finance Loan Settlement
@@ -1004,7 +1004,7 @@ export default function CheckCibilDefaulterListClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal legal notices served to banks under RBI Fair Practices Codes.
+                    <strong>Legal Protection:</strong> Formal legal notices served to banks under RBI Fair Practices Codes.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1016,7 +1016,7 @@ export default function CheckCibilDefaulterListClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All OTS sanction letters verified on official bank letterheads with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All OTS sanction letters verified on official bank letterheads, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

@@ -121,120 +121,14 @@ const jsonLdGraph = {
       "headline": "IIFL Finance Loan Settlement: OTS Process, Gold Auction Shortfall & Haircut Guide",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with IIFL Finance Limited, resolving post-gold-auction residual shortfall demand notices, navigating internal provisioning policies, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/iifl-finance-loan-settlement-process.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/iifl-finance-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/iifl-finance-loan-settlement-process#service",
-      "name": "SettleLoans - IIFL Finance Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted IIFL Finance personal loans, business loans, and gold loan auction shortfall claims under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/iifl-finance-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/iifl-finance-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1540",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Iyer"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "After my gold ornaments were auctioned by IIFL Finance during my business crisis, I received a demand notice claiming a residual shortfall of ₹4.8 Lakhs with high penal charges. SettleLoans audited the auction ledger under Section 176 of the Indian Contract Act and negotiated a formal OTS for ₹1.2 Lakhs directly with IIFL Zonal Office. Stamped ₹0 NDC was delivered in 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manoj Kulshrestha"
-          },
-          "datePublished": "2026-07-08",
-          "reviewBody": "Defaulted on an IIFL digital personal loan of ₹6.5 Lakhs after sudden job loss. SettleLoans issued a statutory cease-and-desist notice to stop recovery harassment, revoked NACH mandate presentations, and secured a 55% OTS haircut. Settled the entire debt for ₹2.9 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh Bedi"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I had an IIFL unsecured MSME loan of ₹18 Lakhs. Received Section 25 PSSA and arbitration notices in Mumbai. SettleLoans challenged the unilateral appointment, represented me in conciliation, and secured a Lok Adalat compromise decree for ₹8 Lakhs with all legal claims disposed.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Patil"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "SettleLoans eliminated 100% of accumulated bounce penalties and penal interest on my IIFL loan ledger, ensured the sanction letter came directly from IIFL corporate headquarters, and verified our ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -317,26 +211,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for IIFL Finance to issue the No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, IIFL must issue your NDC within 30 days of full payment. They must also update your credit report. If they delay, they must pay you ₹5,000 for each day of delay."
+            "text": "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires IIFL to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -396,7 +276,7 @@ export default function IIFLFinanceLoanSettlementPage() {
     },
     {
       question: "What is the mandatory timeline for IIFL Finance to issue the No Dues Certificate (NDC) post-settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, IIFL must issue your NDC within 30 days of full payment. They must also update your credit report. If they delay, they must pay you ₹5,000 for each day of delay."
+      answer: "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires IIFL to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     }
   ];
 
@@ -477,7 +357,7 @@ export default function IIFLFinanceLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -555,7 +435,7 @@ export default function IIFLFinanceLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI Circular RBI/2023-24/60, IIFL must give you a No Dues Certificate within 30 days. They must pay ₹5,000 per day if they delay.</span>
+                  <span><strong>No Dues Certificate in writing:</strong> RBI sets no NDC deadline. For property-backed loans, RBI Circular RBI/2023-24/60 requires IIFL to return original property documents within 30 days of settlement, or pay ₹5,000 per day for delay it causes.</span>
                 </li>
               </ul>
             </div>
@@ -979,7 +859,7 @@ export default function IIFLFinanceLoanSettlementPage() {
                 Always check your settlement letter carefully. It must come on official IIFL Finance Limited letterhead. It should show the Corporate Identification Number (CIN: L67100MH1995PLC093797), registered office address, unique reference number, and official seal. Never pay money on verbal promises or unverified links.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, IIFL Finance must issue your No Dues Certificate (NDC) within 30 days of full payment. They must also remove all security liens. If the lender delays, they must pay you ₹5,000 per day of delay.
+                RBI does not set a deadline for a No Dues Certificate (NDC). For secured loans, RBI Circular RBI/2023-24/60 requires IIFL Finance to return original property documents and remove registered charges within 30 days of full repayment or settlement, or pay you ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report.
               </p>
             </section>
 
@@ -1095,7 +975,7 @@ export default function IIFLFinanceLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Recovery Harassment, Gold Auction Irregularities &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on NBFC Recovery Harassment, Gold Auction Irregularities &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1208,7 +1088,7 @@ export default function IIFLFinanceLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ loan settlements across IIFL Finance, Bajaj Finance, and top banks. He focuses on NBFC disputes, Section 25 PSSA defense, gold auction audits, and RBI borrower rights.
+                Ashish has led loan settlements across IIFL Finance, Bajaj Finance, and top banks. He focuses on NBFC disputes, Section 25 PSSA defense, gold auction audits, and RBI borrower rights.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1282,7 +1162,7 @@ export default function IIFLFinanceLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We track your case until IIFL delivers your No Dues Certificate and clears your credit record.
+                    <strong>NDC follow-up:</strong> We track your case until IIFL delivers your No Dues Certificate and updates your credit record.
                   </span>
                 </li>
               </ul>

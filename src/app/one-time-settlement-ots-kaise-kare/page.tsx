@@ -121,137 +121,16 @@ const jsonLdGraph = {
       "headline": "One Time Settlement OTS Kaise Le: Bank NPA Negotiation, Proposal Strategy & ₹0 NDC Guide",
       "description": "An exhaustive analysis of bank NPA compromise settlement dynamics, detailing how to engage Stressed Asset Management Verticals, draft compelling OTS proposals, audit sanction letters, and secure ₹0 No Dues Certificates.",
       "image": "https://www.settleloans.in/images/infographics/one-time-settlement-ots-kaise-kare.jpg",
-      "datePublished": "2026-08-26T09:00:00+05:30",
-      "dateModified": "2026-08-26T09:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/one-time-settlement-ots-kaise-kare#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer support",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/one-time-settlement-ots-kaise-kare#service",
-      "name": "SettleLoans Bank OTS Advisory & Stressed Asset Settlement Desk",
-      "description": "Professional debt resolution and banking negotiation service helping borrowers approach bank NPA departments, draft formal OTS proposals, secure maximum legal waivers, and obtain authentic ₹0 No Dues Certificates.",
-      "url": "https://www.settleloans.in/one-time-settlement-ots-kaise-kare",
-      "image": "https://www.settleloans.in/images/infographics/one-time-settlement-ots-kaise-kare.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.95",
-        "reviewCount": "2840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Singhania"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "Mera SBI personal loan account 14 mahine se NPA tha aur recovery agents mujhe daily pareshan kar rahe the. SettleLoans ki team ne sidhe Stressed Assets Resolution Branch (SARB) ko approach kiya aur formal OTS proposal submit kiya. Mujhe total outstanding par 54% discount mila aur payment ke 25 din mein official ₹0 No Dues Certificate mil gaya.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Ramachandran"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "After a major medical emergency, I had 3 credit cards with ICICI and HDFC accumulating huge compounding interest. SettleLoans audited the ledgers, proved bona fide hardship, and structured an RBI-compliant compromise settlement across all cards with 58% overall waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Vardhan"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "The best guidance on OTS negotiation! They warned me not to pay recovery agents directly and ensured that Axis Bank issued a properly stamped Sanction Letter from the Zonal Office before I deposited even a single rupee.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh Sodhi"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Kotak Mahindra Bank filed an arbitration notice for an unsecured business loan. SettleLoans stepped in, challenged the arbitrary penal surcharges, and redirected the matter into a structured OTS settled at Lok Adalat. Excellent legal clarity.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/one-time-settlement-ots-kaise-kare#faq",
@@ -386,7 +265,7 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -460,7 +339,7 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Forensic Sanction Letter Audit:</strong> Never pay settlement dues without an official, stamped OTS Sanction Letter confirming exact principal write-offs and a guaranteed ₹0 No Dues Certificate.</span>
+                  <span><strong>Forensic Sanction Letter Audit:</strong> Never pay settlement dues without an official, stamped OTS Sanction Letter confirming exact principal write-offs and a written commitment to issue a ₹0 No Dues Certificate.</span>
                 </li>
               </ul>
             </div>
@@ -558,7 +437,7 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
                   <strong>Mandatory Written Board Policy Adherence:</strong> Bank arbitrary tareeqe se kisi ek borrower ko discount dekar doosre ko deny nahi kar sakta. Har sanction decision bank ke delegation of financial powers matrix (Scale IV Chief Managers se lekar Executive Committee of the Board tak) ke transparent norms par aadharit hona anivarya hai.
                 </p>
                 <p>
-                  <strong>Protection Against Coercive Debt Collection:</strong> Banking Regulation Act, 1949 aur RBI Master Directions on Recovery Agents ke anusaar, jab formal settlement talks chal rahi hon ya legal notice ka dispute live ho, bank kisi bhi prakar ki physical intimidation, odd-hours calling (subah 8 baje se pehle ya sham 7 baje ke baad), ya workplace humiliation nahi kar sakta. Aisa hone par Banking Ombudsman aur Indian Penal Code ke Section 503/506 ke tehat bank par kadi kanooni karwayi ki ja sakti hai.
+                  <strong>Protection Against Coercive Debt Collection:</strong> Banking Regulation Act, 1949 aur RBI Master Directions on Recovery Agents ke anusaar, jab formal settlement talks chal rahi hon ya legal notice ka dispute live ho, bank kisi bhi prakar ki physical intimidation, odd-hours calling (subah 8 baje se pehle ya sham 7 baje ke baad), ya workplace humiliation nahi kar sakta. Aisa hone par Banking Ombudsman aur Bharatiya Nyaya Sanhita ke Section 351(1)/351(2) BNS (formerly Section 503/506 IPC) ke tehat bank par kadi kanooni karwayi ki ja sakti hai.
                 </p>
               </div>
             </section>
@@ -1132,7 +1011,7 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
                 Need Help with Bank OTS Negotiation?
               </div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Stop aggressive recovery calls today. SettleLoans banking advocates directly approach the bank Stressed Asset Department to negotiate up to 70% waiver and secure an authentic ₹0 NDC.
+                Stop aggressive recovery calls today. SettleLoans banking advocates directly approach the bank Stressed Asset Department to negotiate a waiver (the amount depends on your case and is never guaranteed) and follow up for an authentic ₹0 NDC.
               </p>
               <Link
                 href="/contact"
@@ -1161,10 +1040,6 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span><strong>Forensic Sanction Letter Verification:</strong> Ensuring zero residual liability and 100% genuine ₹0 NDC.</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Trusted by 12,000+ borrowers across all major Indian banks and NBFCs.</span>
                 </div>
               </div>
             </div>

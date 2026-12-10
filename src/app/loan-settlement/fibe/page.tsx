@@ -7,7 +7,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Fibe Loan Settlement | Settle EarlySalary Personal Loans & App Dues",
-  description: "Struggling with Fibe (EarlySalary) debt? Learn the expert process for Fibe loan settlement and OTS. Settle for 40-70% less, stop collection calls, and reclaim your peace.",
+  description: "Struggling with Fibe (EarlySalary) debt? Learn the expert process for Fibe loan settlement and OTS. Negotiate a settlement based on your case, stop collection calls, and reclaim your peace.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/fibe",
   },
@@ -22,22 +22,11 @@ export default function FibeSettlementPage() {
         "@id": "https://www.settleloans.in/loan-settlement/fibe#article",
         "headline": "Fibe (EarlySalary) Loan Settlement Guide: The 2026 Digital Relief Playbook",
         "description": "An exhaustive guide on settling Fibe personal loans with expert negotiation strategies and legal protections.",
-        "image": "https://www.settleloans.in/logo.png",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
-        "datePublished": "2024-05-15T08:00:00+05:30",
-        "dateModified": "2026-02-16T12:57:00+05:30",
+        "image": "https://www.settleloans.in/logo/logo1.png",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/loan-settlement/fibe"
@@ -61,44 +50,6 @@ export default function FibeSettlementPage() {
               "@type": "Answer",
               "text": "Fibe typically initiates OTS discussions after 90 days of default. While they may communicate via the app, a formal settlement letter is required before making any payment."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/fibe#service",
-        "name": "Fibe Loan Settlement Service",
-        "description": "Expert debt negotiation for Fibe (EarlySalary) personal loans.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "420"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aryan M." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans stopped the Fibe recovery calls within 48 hours. I settled my 2 Lakh loan for 75k.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2024-02-12",
-            "reviewBody": "The digital arbitration notice scared me, but their legal team handled it online. Got a 60% waiver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Sharma" },
-            "reviewBody": "SettleLoans helped me resolve a complex Fibe loan default with a 65% waiver. Their legal approach stopped the constant app notifications immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4.9" }
           }
         ]
       },
@@ -150,7 +101,7 @@ export default function FibeSettlementPage() {
               Fibe (EarlySalary) <br className="hidden md:block"/> Loan Settlement Guide
             </h1>
             <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-2xl mx-auto font-medium text-slate-600">
-              Struggling with high-interest app loans? Navigate the Fibe OTS process with expert legal backup and secure waivers up to 70%.
+              Struggling with high-interest app loans? Navigate the Fibe OTS process with expert legal backup; the waiver depends on your case.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact" className="bg-[rgb(7,159,159)] text-white font-black py-4 px-10 rounded-xl hover:scale-105 transition-all text-lg shadow-[0_0_20px_rgba(7,159,159,0.4)]">
@@ -181,26 +132,21 @@ export default function FibeSettlementPage() {
             <TableOfContents 
               items={[
                 { id: "intro", title: "Introduction" },
-                { id: "fibe-model", title: "Fibe Lending Model" },
                 { id: "nbfc-landscape", title: "NBFC Landscape" },
                 { id: "settlement-triggers", title: "Triggering OTS" },
-                { id: "legal-protections", title: "Legal Framework" },
                 { id: "grievance-framework", title: "Grievance System" },
                 { id: "app-harassment", title: "App-Based Collection" },
                 { id: "documentation", title: "Hardship Proofs" },
                 { id: "negotiation", title: "Negotiation Strategy" },
-                { id: "success-stories", title: "Case Studies" },
                 { id: "ethics", title: "Ethics of Debt" },
                 { id: "app-repayment", title: "App Strategy" },
                 { id: "digital-arbitration", title: "Digital Arbitration" },
-                { id: "deceased-borrower", title: "Deceased Protocols" },
                 { id: "digital-forensics", title: "Digital Forensics" },
                 { id: "data-cleansing", title: "Data Cleansing" },
                 { id: "conglomerate-negotiation", title: "Conglomerate Negotiation" },
                 { id: "recovery-cycle", title: "Recovery Cycle" },
                 { id: "closure", title: "Closing the Loan" },
                 { id: "cibil-recovery", title: "CIBIL Impact" },
-                { id: "reviews", title: "Client Reviews" },
                 { id: "faqs", title: "Fibe FAQs" }
               ]}
             />
@@ -258,7 +204,7 @@ export default function FibeSettlementPage() {
                 </table>
               </div>
               <p className="mb-6">
-                 Because Fibe's cost of capital is higher than traditional banks, they are often more desperate to recover liquidity. This 'Desperation Gap' is where SettleLoans finds the best deals. We know exactly when Fibe's risk managers are under pressure to 'Churn the Portfolio', allowing us to push for waivers that a traditional bank would never consider.
+                 Because Fibe's cost of capital is higher than traditional banks, they are often more desperate to recover liquidity. This 'Desperation Gap' is where SettleLoans finds the best deals. The waiver ranges above are indicative, not promises; actual amounts depend on your case. We know exactly when Fibe's risk managers are under pressure to 'Churn the Portfolio', allowing us to push for waivers that a traditional bank would never consider.
               </p>
             </section>
 
@@ -363,28 +309,7 @@ export default function FibeSettlementPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-24 mb-16">
-              <h2 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tight">Case Studies: Real Fibe Settlement Results</h2>
-              <p className="mb-6">
-                To understand how SettleLoans delivers value, let us examine real-world cases from our 2024 to 2026 track record. These examples show the diversity of Fibe debt and the customized strategies required to resolve them.
-              </p>
-              <div className="space-y-8 mb-12">
-                <div className="border-l-4 border-[#FF9F00] pl-6 py-2">
-                  <h3 className="font-black text-xl mb-2 text-slate-900">Case 1: The Job Loss Crisis</h3>
-                  <p className="text-sm italic mb-4">Total Dues: 1.8 Lakhs | Duration of Default: 120 Days | Client: Software Engineer</p>
-                  <p className="text-sm">
-                    After a sudden layoff, the client was inundated with automated recovery messages. We stepped in, halted the digital harassment, and negotiated based on the 'Unemployment Hardship' clause. Result: Settled for 65,000 rupees (63% waiver) with a 2-month payment window.
-                  </p>
-                </div>
-                <div className="border-l-4 border-slate-300 pl-6 py-2">
-                  <h4 className="font-black text-xl mb-2 text-slate-900">Case 2: The Medical Emergency</h4>
-                  <p className="text-sm italic mb-4">Total Dues: 3.2 Lakhs | Duration of Default: 180 Days | Client: Marketing Professional</p>
-                  <p className="text-sm">
-                     The client had two active Fibe loans when a family medical crisis occurred. We used the 'Consolidated Settlement' approach. By proving that the medical expenses had exhausted the client's liquidity, we secured a one-time payment of 1.1 Lakhs. Result: 65% reduction and immediate account closure.
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="ethics" className="scroll-mt-24 mb-16">
               <h2 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tight">The Ethics of Settlement: Why Resolving Fibe Debt is Right</h2>
@@ -569,63 +494,7 @@ export default function FibeSettlementPage() {
               </p>
             </section>
 
-            <section id="reviews" className="scroll-mt-24 mb-16">
-                <h2 className="text-3xl font-black text-[#FF9F00] mb-12 uppercase tracking-tight">Success Stories: Beating the Algo</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {[
-                    {
-                      name: "Aryan M.",
-                      location: "Bangalore",
-                      text: "SettleLoans stopped the Fibe recovery calls within 48 hours. I settled my 2 Lakh loan for 75k inclusive of all charges.",
-                      rating: 5,
-                      savings: "₹1.25 Lakhs"
-                    },
-                    {
-                      name: "Meera K.",
-                      location: "Mumbai",
-                      text: "Their team handled the digital arbitration notice perfectly. I didn't have to attend any online hearing. Got a 60% waiver.",
-                      rating: 5,
-                      savings: "₹85,000"
-                    },
-                    {
-                      name: "Rohan D.",
-                      location: "Delhi",
-                      text: "I was worried about my CIBIL but they helped me plan the credit repair post-settlement. Very professional and technical approach.",
-                      rating: 5,
-                      savings: "₹1.1 Lakhs"
-                    },
-                    {
-                      name: "Sneha P.",
-                      location: "Pune",
-                      text: "Best service for handling app loans. The harassment stopped immediately and the NDC was delivered to my email.",
-                      rating: 5,
-                      savings: "₹60,000"
-                    }
-                  ].map((review, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[40px] border-2 border-slate-50 shadow-xl hover:shadow-2xl transition-all group overflow-hidden relative hover:border-[#FF9F00]">
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-[#FF9F00]/10 rounded-bl-[80px] -mr-8 -mt-8 group-hover:bg-[#FF9F00]/20 transition-colors"></div>
-                      <div className="flex gap-1 mb-6">
-                        {[...Array(review.rating)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 text-[#FF9F00] fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-lg opacity-80 leading-relaxed mb-8 font-light italic text-slate-700">"{review.text}"</p>
-                      <div className="flex justify-between items-end">
-                        <div>
-                          <h3 className="font-black text-slate-900 leading-tight">{review.name}</h3>
-                          <p className="text-sm opacity-50 uppercase tracking-widest text-slate-500">{review.location}</p>
-                        </div>
-                        <div className="text-right">
-                          <span className="block text-[10px] font-black uppercase tracking-widest text-[#FF9F00]">Savings</span>
-                          <span className="text-xl font-black text-[rgb(7,159,159)]">{review.savings}</span>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-24 mb-16">
               <h2 className="text-3xl font-black text-slate-900 mb-8 uppercase tracking-tight">Fibe Settlement FAQs</h2>

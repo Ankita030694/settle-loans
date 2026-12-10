@@ -120,140 +120,16 @@ const jsonLdGraph = {
       "headline": "Debt Settlement Advocates in Madurai: Personal Loan & Bank SARB OTS Legal Guide",
       "description": "An exhaustive guide on navigating personal loan defaults, private bank Stressed Assets Recovery Branch (SARB) notices, microfinance disputes, and Lok Adalat compromise settlements in Madurai, Dindigul, and Virudhunagar.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-madurai.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-madurai#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.facebook.com/settleloans",
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer support",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Tamil", "Hindi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-madurai#service",
-      "name": "SettleLoans - Debt Settlement Advocates & Legal Defense Madurai",
-      "description": "Specialized legal representation and debt resolution advisory for borrowers managing delinquent personal loans, private bank SARB notices, and microfinance claims across Madurai, Dindigul, and Virudhunagar.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-madurai",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-madurai.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "KK Nagar Commercial Complex, Madurai Main Road",
-        "addressLocality": "Madurai",
-        "addressRegion": "Tamil Nadu",
-        "postalCode": "625020",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1940",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "S. Meenakshisundaram"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "I run a textile shop in South Masi Street, Madurai. Cash flow issues hurt my business. Several private banks sent legal notices. Recovery agents also visited my shop. SettleLoans advocates stepped in with legal notices under RBI rules. They stopped all harassment immediately. Then they got an official SARB One-Time Settlement on ₹18.5 Lakhs of loans for ₹7.4 Lakhs. I got stamped No Dues Certificates within 30 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "K. Soundararajan"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "My agro business in Dindigul had ₹12.8 Lakhs in personal and card debt across two banks. The lenders filed Section 138 cheque bounce cases in Dindigul court. SettleLoans advocates represented me before the National Lok Adalat. They secured a 56% principal waiver and got a court order closing all cases.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "M. Vigneswaran"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "Our printing business in Virudhunagar faced cash flow trouble. Private bank SARB teams sent loan recall notices for ₹21 Lakhs. SettleLoans audited the loan ledger and found unfair penal charges. They spoke with the Zonal Committee in Chennai and closed a settlement for ₹9.2 Lakhs paid in two parts.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Anitha Ramanathan"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "After clinic costs in Madurai rose, my personal loans grew to ₹15 Lakhs. SettleLoans protected my medical practice from aggressive recovery agents. They built my hardship file and secured a bank-stamped OTS at ₹6.5 Lakhs. My credit profile is now clean.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-madurai#faq",
@@ -335,7 +211,7 @@ const jsonLdGraph = {
           "name": "What is the statutory timeline for receiving the No Dues Certificate (NDC) under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate within 30 days of full settlement payment. If the bank delays without cause, it must pay the borrower ₹5,000 for each day of delay."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
@@ -431,7 +307,7 @@ export default function PersonalLoanSettlementMaduraiPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -509,7 +385,7 @@ export default function PersonalLoanSettlementMaduraiPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Official No Dues Certificate.</strong> Enforce RBI rules to get your physical NDC in 30 days and update CIBIL to a zero balance.</span>
+                  <span><strong>Official No Dues Certificate.</strong> No RBI rule sets an NDC deadline for unsecured loans, so insist on a written NDC and check that CIBIL shows a zero balance.</span>
                 </li>
               </ul>
             </div>
@@ -822,7 +698,7 @@ export default function PersonalLoanSettlementMaduraiPage() {
             <section id="remittance-rbi-ndc-cibil-restoration" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Settlement Remittance &amp; NDC in Madurai</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue your official <strong>No Dues Certificate (NDC)</strong>, return security cheques. And update credit records within <strong>30 days</strong> of full payment. If the bank delays without reason, it must pay you a penalty of <strong>₹5,000 per day of delay</strong>.
+                <strong>RBI Circular RBI/2023-24/60</strong> requires lenders to return original property documents within <strong>30 days</strong> of settling a secured loan, with <strong>₹5,000 per day of delay</strong> caused by the lender. It does not cover the <strong>No Dues Certificate (NDC)</strong>: for an unsecured loan there is no RBI-mandated NDC timeline, so insist on a written NDC, collect your security cheques, and check that your credit records are updated.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
@@ -1089,7 +965,7 @@ export default function PersonalLoanSettlementMaduraiPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

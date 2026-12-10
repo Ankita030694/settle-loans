@@ -20,74 +20,12 @@ export default function LoanDefaultPassportVisaPage() {
         "@type": "Article",
         "headline": "Does a Loan Default Affect Passport Renewal and Visa Applications in India?",
         "description": "Addresses the fear among borrowers regarding travel bans, passport renewals, and visa applications due to loan defaults.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/does-loan-default-affect-passport-renewal-and-visa-application"
         }
-      },
-      {
-        "@type": "Product",
-        "name": "Legal Consultation for Loan Defaulters (Travel & Visa Issues)",
-        "description": "Professional legal guidance to help individuals clear their financial record for hassle-free immigration and travel.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "142"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-02-15",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I was terrified that my credit card default would stop my US visa. The team at SettleLoans clarified my legal position and helped me proceed with confidence."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya S." },
-            "datePublished": "2024-03-22",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "My passport renewal was coming up and I had a pending personal loan dispute. The legal experts here gave me the right advice. My passport was renewed without any issues."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit K." },
-            "datePublished": "2024-04-10",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "reviewBody": "Very knowledgeable staff. They clearly explained the difference between a civil default and a criminal case, giving me peace of mind."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Neha V." },
-            "datePublished": "2024-05-05",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I highly recommend their consultation. They provided a detailed plan to settle my debt so I could migrate to Canada without any financial baggage."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sandeep R." },
-            "datePublished": "2024-06-18",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Excellent service. They are experts in RBI guidelines and helped me understand that an LOC is extremely rare for normal personal loan defaults."
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -187,7 +125,7 @@ export default function LoanDefaultPassportVisaPage() {
             "@type": "ListItem",
             "position": 2,
             "name": "Resources",
-            "item": "https://www.settleloans.in/resources"
+            "item": "https://www.settleloans.in/all-queries"
           },
           {
             "@type": "ListItem",
@@ -280,6 +218,9 @@ export default function LoanDefaultPassportVisaPage() {
 
           {/* Middle Column: Main Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Not by itself. Under the Passports Act, 1967, a passport is refused or impounded for pending criminal proceedings or court warrants, not for an unpaid loan. Embassies do not usually check your CIBIL report, and High Courts have held that a Look Out Circular cannot be issued for a mere civil default. Criminal cases, like cheque bounce, differ.</p>
+            </div>
             
             <section id="introduction" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -409,7 +350,7 @@ export default function LoanDefaultPassportVisaPage() {
                <div className="bg-[#2E2E2E] rounded-3xl p-8 text-center text-white border border-white/10 shadow-2xl overflow-hidden relative group">
                   <div className="absolute top-0 right-0 w-24 h-24 bg-[#1F5EFF]/20 rounded-bl-full group-hover:scale-150 transition-transform"></div>
                   <div className="text-2xl font-black mb-4 relative z-10">Struggling with EMI?</div>
-                  <p className="text-white/70 text-sm mb-6 relative z-10">Our experts have settled over 500 Crore Plus in debt for thousands of clients across India.</p>
+                  <p className="text-white/70 text-sm mb-6 relative z-10">Our in-house advocates can review your loans and explain your options.</p>
                   <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white font-black py-4 rounded-xl hover:bg-[#1F5EFF]/90 transition-colors shadow-lg">Get Free Advice</Link>
                </div>
 

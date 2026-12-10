@@ -50,35 +50,11 @@ export default function LoanSettlementCalculatorClient() {
                 "@id": "https://www.settleloans.in/loan-settlement-amount-calculator#article",
                 "headline": "Loan Settlement Amount Calculator: Estimating Your Debt Haircut in 2024-25",
                 "description": "A comprehensive guide on how loan settlement amounts are calculated by Indian banks, including the impact of interest and penalties.",
-                "author": { "@type": "Organization", "name": "SettleLoans Fin-Tech Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2024-03-05",
                 "dateModified": "2024-03-05",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-amount-calculator#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-settlement-amount-calculator#product",
-                "name": "Targeted Settlement Estimator",
-                "description": "Interactive tool for calculating loan settlement ranges for Indian borrowers.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "4250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh T." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "The calculator gave me a realistic range that matched what the bank eventually offered. Highly helpful for planning my finances.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -160,7 +136,6 @@ export default function LoanSettlementCalculatorClient() {
                                     { id: "negotiation-leverage", title: "Math as Leverage" },
                                     { id: "tax-implications", title: "Tax on Waivers" },
                                     { id: "rebuilding-math", title: "Credit Score Math" },
-                                    { id: "success-scenarios", title: "Success Scenarios" },
                                     { id: "faqs", title: "Calculation FAQ's" }
                                 ]}
                             />
@@ -432,56 +407,7 @@ export default function LoanSettlementCalculatorClient() {
                             </div>
                         </section>
 
-                        <section id="success-scenarios" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Real Settlement Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Suresh P.",
-                                        type: "Credit Card",
-                                        amount: "₹4.5 Lakhs",
-                                        settled: "₹1.2 Lakhs",
-                                        story: "The interest was spiraling out of control. SettleLoans used the board-approved policy to secure a massive discount. I used the calculator here to set my target, and we hit it exactly."
-                                    },
-                                    {
-                                        name: "Anita M.",
-                                        type: "Personal Loan",
-                                        amount: "₹8.2 Lakhs",
-                                        settled: "₹3.4 Lakhs",
-                                        story: "I lost my job and the bank wouldn't listen. After seeing the settlement range on this tool, I felt confident to negotiate. We settled for 41% and I got my NDC in 15 days."
-                                    },
-                                    {
-                                        name: "Vinay K.",
-                                        type: "SME Loan",
-                                        amount: "₹25 Lakhs",
-                                        settled: "₹11.5 Lakhs",
-                                        story: "My business was hit hard. We used the MSME guidelines to negotiate. The bank eventually accepted a lump-sum during the Lok Adalat. This calculator was my first step to freedom."
-                                    },
-                                    {
-                                        name: "Laxmi R.",
-                                        type: "Multiple Cards",
-                                        amount: "₹3.8 Lakhs",
-                                        settled: "₹0.9 Lakhs",
-                                        story: "Debt consolidation via settlement was my only choice. They handled four different banks for me. The results matched the 'Aggressive' range predicted by the estimator."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-gray-100 px-2 py-1 rounded">DEBT: {review.amount}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded font-bold">SETTLED: {review.settled}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">Calculation & Logic FAQ's</h2>

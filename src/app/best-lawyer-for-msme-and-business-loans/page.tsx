@@ -38,9 +38,7 @@ const MSMEAndBusinessLoansPage = () => {
         { id: 'sarfaesi-msme', title: 'Fighting SARFAESI' },
         { id: '180-day-rule', title: 'The 180-Day NPA Rule' },
         { id: 'msefc-arbitration', title: 'MSEFC Arbitration' },
-        { id: 'msme-samadhaan', title: 'Samadhaan Portal' },
         { id: 'restructuring-msme', title: 'Restructuring for Business' },
-        { id: 'success-stories', title: 'Case Studies' },
         { id: 'faqs', title: 'Frequently Asked Questions' }
     ];
 
@@ -87,33 +85,6 @@ const MSMEAndBusinessLoansPage = () => {
         }
     ];
 
-    const reviews = [
-        {
-            name: "Anand Precision Tools",
-            loc: "Pune",
-            outcome: "Auction Stayed & Loan Restructured",
-            story: "Our small tool-making unit was hit by the raw material price hike. The bank sent 13(2) and was about to auction our factory. SettleLoans identified that the bank skipped the mandatory MSME restructuring review. The DRT stayed the auction, and we got our EMI reduced by 40%."
-        },
-        {
-            name: "Creative Garments",
-            loc: "Tirupur",
-            outcome: "₹45 Lakhs Recovered via Samadhaan",
-            story: "A big retailer wasn't paying us for 6 months. We were near bankruptcy. Our legal counsel filed a case on the Samadhaan portal. Within two hearings, the retailer paid the full amount with interest to avoid the penalty. It saved our business."
-        },
-        {
-            name: "Sunil Logistics",
-            loc: "Indore",
-            outcome: "Illegal Seizure Reversed",
-            story: "The bank tried to seize our trucks without a proper 13(4) notice. The lawyers moved the High Court via a Writ Petition. The court pulled up the bank and ordered the return of the vehicles within 48 hours. Extremely professional support."
-        },
-        {
-            name: "Dharavi Leather Works",
-            loc: "Mumbai",
-            outcome: "PPIRP Success",
-            story: "We were the first in our cluster to use the Pre-pack Insolvency. We kept running the factory while the debt was settled with a 50% haircut from the bank. The legal team was with us at every step in the NCLT."
-        }
-    ];
-
     return (
         <div className="flex flex-col min-h-screen">
             <main className="flex-grow w-full bg-white selection:bg-[#1F5EFF] selection:text-white" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
@@ -136,22 +107,9 @@ const MSMEAndBusinessLoansPage = () => {
                             "mainEntity": {
                                 "@type": "Article",
                                 "headline": "Protect Your MSME: The Ultimate Legal Guide to Business Loan Default Defense",
-                                "author": { "@type": "Organization", "name": "SettleLoans Legal Panel" },
-                                "publisher": {
-                                    "@type": "Organization",
-                                    "name": "SettleLoans",
-                                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                                },
-                                "datePublished": "2024-03-03"
-                            },
-                            "about": {
-                                "@type": "Product",
-                                "name": "MSME Business Loan Legal Defense",
-                                "aggregateRating": {
-                                    "@type": "AggregateRating",
-                                    "ratingValue": "4.8",
-                                    "reviewCount": "1580"
-                                }
+                                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                                "datePublished": "2026-03-03"
                             }
                         })
                     }}
@@ -366,7 +324,7 @@ const MSMEAndBusinessLoansPage = () => {
                                     <div className="w-10 h-10 bg-[#1F5EFF] text-white rounded-full flex items-center justify-center shrink-0 font-bold">3</div>
                                     <div>
                                         <h5 className="font-bold mb-1">One-Time Settlement (OTS)</h5>
-                                        <p className="text-sm opacity-70 leading-relaxed">For businesses that want a complete exit, we negotiate a final settlement amount, often saving 40-70% of the total outstanding amount. We ensure that the OTS is 'Irrevocable' so the bank cannot restart recovery once you have paid the settled amount.</p>
+                                        <p className="text-sm opacity-70 leading-relaxed">For businesses that want a complete exit, we negotiate a final settlement amount; how much you save depends on the bank and your case, and nothing is guaranteed. We ask for the OTS to be 'Irrevocable' so the bank cannot restart recovery once you have paid the settled amount.</p>
                                     </div>
                                 </div>
                             </div>
@@ -420,29 +378,7 @@ const MSMEAndBusinessLoansPage = () => {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mb-12 text-center underline decoration-[#1F5EFF] underline-offset-8">Stories of Resilience</h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                                {reviews.map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mb-8">MSME Loan Defense: FAQ</h2>
@@ -470,7 +406,7 @@ const MSMEAndBusinessLoansPage = () => {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to our team about finding your way to financial freedom.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

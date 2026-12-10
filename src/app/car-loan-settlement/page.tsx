@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/car-loan-settlement.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Car Loan Settlement India",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Car Loan Settlement Process in India | SettleLoans",
     description: "Unable to pay your car loan EMI? Settle car loans legally with banks, stop recovery threats, clear NPA dues, and obtain RTO NOC with SettleLoans.",
-    images: ["https://www.settleloans.in/images/car-loan-settlement.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,25 +41,10 @@ export default function CarLoanSettlementPage() {
         "@id": "https://www.settleloans.in/car-loan-settlement#article",
         "headline": "Car Loan Settlement Process and Borrower Legal Defense in India",
         "description": "Comprehensive legal and financial guide on car loan settlement in India. Learn about settlement percentages, bank negotiations, and NPA rules.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-09-30",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/car-loan-settlement" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/car-loan-settlement#product",
-        "name": "Car Loan Settlement Legal Services",
-        "description": "Professional debt negotiation and legal defense for borrowers with defaulted car loans from HDFC, SBI, ICICI, Kotak, and major Indian financiers.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1920"
-        }
       },
       {
         "@type": "BreadcrumbList",

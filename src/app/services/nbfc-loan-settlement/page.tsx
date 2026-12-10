@@ -67,76 +67,8 @@ export default function NBFCSettlementPage() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Services",
-            "item": "https://www.settleloans.in/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
             "name": "NBFC Loan Settlement",
             "item": "https://www.settleloans.in/services/nbfc-loan-settlement"
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "NBFC Loan Settlement Services",
-        "description": "Specialized legal and financial negotiation service for settling unsecured personal loans from Non-Banking Financial Companies (NBFCs) like Bajaj, Tata Capital, Aditya Birla, etc.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "NBFC Debt Relief Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "NBFC Loan Negotiation"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Arbitration Defense"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Recovery Agent Harassment Protection"
-              }
-            }
-          ]
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "950"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "I had a Bajaj Finance personal loan of 5 Lakhs. Due to job loss, I defaulted. The agents were very aggressive. SettleLoans stepped in, handled the heavy harassment, and settled the loan for 2.2 Lakhs. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-             "@type": "Review",
-             "author": { "@type": "Person", "name": "Suresh Patel" },
-             "datePublished": "2024-03-10",
-             "reviewBody": "Aditya Birla Finance agents were calling my relatives. SettleLoans legal team sent a notice and the calls stopped. We settled for 45% of the outstanding.",
-             "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       },
@@ -228,21 +160,11 @@ export default function NBFCSettlementPage() {
       {
         "@type": "Article",
         "headline": "NBFC Loan Settlement: The Complete Guide to Clearing Debt from Private Finance Companies",
-        "description": "Detailed guide on how to settle loans with NBFCs in India like Bajaj, Tata Capital, and Aditya Birla. Learn about the process, legal rights, arbitration defense, and how to get up to 50% waiver.",
-        "author": {
-          "@type": "Person",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo1.png"
-          }
-        },
-        "datePublished": "2024-01-24",
-        "dateModified": "2024-01-24"
+        "description": "Detailed guide on how to settle loans with NBFCs in India like Bajaj, Tata Capital, and Aditya Birla. Learn about the process, legal rights, arbitration defense, and how waivers are negotiated.",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-11-09"
       }
     ]
   };
@@ -320,7 +242,6 @@ export default function NBFCSettlementPage() {
               { id: "documents-checklist", title: "Required Documents" },
               { id: "illegal-loan-apps", title: "Illegal Apps vs NBFCs" },
               { id: "provider-details", title: "Major NBFCs We Handle" },
-              { id: "reviews", title: "Success Stories" },
               { id: "faqs", title: "Frequently Asked Questions" }
             ]}
           />
@@ -704,31 +625,7 @@ export default function NBFCSettlementPage() {
           </section>
 
           {/* Testimonials */}
-          <section id="reviews" className="scroll-mt-32 text-center mb-16">
-             <h2 className="text-3xl font-black text-[var(--color-text-hero)] mb-8">Success Stories</h2>
-             <div className="grid md:grid-cols-2 gap-6 text-left">
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">R</div>
-                      <div>
-                         <h3 className="font-bold">Rajesh Verma</h3>
-                         <p className="text-xs text-[var(--color-text-muted)]">Settled Bajaj Finance Loan</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-[var(--color-text-body)] italic">"I had a 5 Lakh loan. Lost my job. The calls were non-stop. SettleLoans stepped in and settled it for 2.1 Lakhs. The relief is indescribable."</p>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center font-bold text-green-600 mr-3">S</div>
-                      <div>
-                         <h4 className="font-bold">Sneha Gupta</h4>
-                         <p className="text-xs text-[var(--color-text-muted)]">Settled Tata Capital Loan</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-[var(--color-text-body)] italic">"They handled the arbitration notice so professionally. I didn't have to go to any court. Highly recommended for any woman facing harassment."</p>
-                </div>
-             </div>
-          </section>
+          
 
           {/* FAQs */}
           <h2 id="faqs" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[var(--color-text-hero)] mt-16 mb-8">
@@ -754,7 +651,7 @@ export default function NBFCSettlementPage() {
               },
               { 
                 q: "Is One Time Settlement (OTS) guaranteed?", 
-                a: "No company can 'guarantee' settlement as it involves a second party (the lender). However, in our experience, 95% of accounts eventually settle because it makes commercial sense for the NBFC. They prefer recovering 50% today over fighting a court case for 5 years." 
+                a: "No company can 'guarantee' settlement as it involves a second party (the lender). However, many accounts eventually settle because it makes commercial sense for the NBFC. They prefer recovering 50% today over fighting a court case for 5 years." 
               },
               { 
                 q: "Can I pay the settlement amount in EMI?", 
@@ -887,20 +784,6 @@ export default function NBFCSettlementPage() {
                 <FontAwesomeIcon icon={faScaleBalanced} className="text-4xl text-blue-600 mb-4 w-12 h-12" />
                 <div className="font-bold text-blue-900 mb-2">Legal Shield</div>
                 <p className="text-sm text-blue-800 opacity-80">We handle Section 138 & Arbitration notices.</p>
-             </div>
-
-             <div className="bg-green-50 p-6 rounded-2xl border border-green-100 shadow-sm text-center">
-                 <div className="flex justify-center mb-4">
-                     <div className="flex text-yellow-500">
-                         <FontAwesomeIcon icon={faStar} />
-                         <FontAwesomeIcon icon={faStar} />
-                         <FontAwesomeIcon icon={faStar} />
-                         <FontAwesomeIcon icon={faStar} />
-                         <FontAwesomeIcon icon={faStar} />
-                     </div>
-                 </div>
-                <div className="font-bold text-green-900 mb-2">4.8/5 Rating</div>
-                <p className="text-sm text-green-800 opacity-80">Trusted by 1200+ clients across India.</p>
              </div>
           </div>
         </aside>

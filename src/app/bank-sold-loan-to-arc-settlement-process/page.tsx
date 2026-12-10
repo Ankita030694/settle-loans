@@ -81,7 +81,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process#webpage",
       "url": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process",
       "name": "Bank Sold Loan to ARC Settlement Process: Settle Debt Assigned to ARCs (2026)",
-      "description": "Has your bank sold your defaulted loan to an Asset Reconstruction Company (ARC)? Learn the debt assignment framework under Section 5 of SARFAESI, why ARCs purchase NPAs at 15%–25% discounts, and how to negotiate a 70%–80% haircut settlement with Phoenix, ARCIL, Edelweiss, or CFM ARC.",
+      "description": "Has your bank sold your defaulted loan to an Asset Reconstruction Company (ARC)? Learn the debt assignment framework under Section 5 of SARFAESI, why ARCs purchase NPAs at 15%–25% discounts, and how to negotiate a haircut settlement with Phoenix, ARCIL, Edelweiss, or CFM ARC.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process#breadcrumb"
       },
@@ -115,122 +115,16 @@ const jsonLdGraph = {
       "@type": "Article",
       "@id": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process#article",
       "headline": "Bank Sold Loan to ARC Settlement Process: How to Settle Debt Assigned to Asset Reconstruction Companies",
-      "description": "A comprehensive regulatory, financial, and legal guide explaining what happens when commercial banks assign bad loans to Asset Reconstruction Companies (ARCs) under Section 5 of the SARFAESI Act. Details discounted portfolio acquisitions, Security Receipts resolution pressure, and advocate-led negotiation strategies to secure 70% to 80% haircut settlements.",
+      "description": "A comprehensive regulatory, financial, and legal guide explaining what happens when commercial banks assign bad loans to Asset Reconstruction Companies (ARCs) under Section 5 of the SARFAESI Act. Details discounted portfolio acquisitions, Security Receipts resolution pressure, and advocate-led negotiation strategies for haircut settlements.",
       "image": "https://www.settleloans.in/images/infographics/bank-sold-loan-to-arc-settlement-process.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process#service",
-      "name": "SettleLoans - ARC Debt Settlement & Distressed Asset Legal Advisory",
-      "description": "Specialized legal representation and debt resolution advisory for borrowers whose non-performing personal loans, business loans, home loans, or credit cards have been assigned or sold to Asset Reconstruction Companies across India.",
-      "url": "https://www.settleloans.in/bank-sold-loan-to-arc-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/bank-sold-loan-to-arc-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2490",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Rao"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "My business loan of ₹48 Lakhs with State Bank of India was classified as NPA and subsequently sold to Phoenix ARC. Phoenix issued aggressive SARFAESI demand notices claiming ₹62 Lakhs with compounded interest. SettleLoans legal advocates took over the defense, audited the assignment deed, established that Phoenix acquired the debt portfolio at 20% valuation, and negotiated a full and final OTS of ₹14 Lakhs. I received an official No Dues Certificate within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Aggarwal"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "After my retail store suffered heavy losses, HDFC Bank assigned my personal loan and business credit card pool of ₹22 Lakhs to ARCIL. Collection agents began calling daily with intimidation. SettleLoans served a formal Notice of Representation, halted all third-party harassment, and structured an advocate-led compromise settlement for ₹5.2 Lakhs directly with ARCIL zonal executives in Mumbai.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Tiwari"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "Edelweiss ARC acquired my defaulted mortgage loan from ICICI Bank and initiated Section 13(4) symbolic possession proceedings. The team at SettleLoans filed a Securitisation Application before DRT-II Delhi, challenged the validity of the assignment notice, and leveraged the legal stay to settle the entire ₹35 Lakh liability for ₹11 Lakhs in a structured two-tranche payment plan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Vats"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Axis Bank sold my unsecured business overdraft of ₹16 Lakhs to CFM ARC. CFM demanded immediate full recovery under threat of civil litigation. SettleLoans conducted a forensic analysis of the ARC's acquisition basis and submitted a verified financial hardship dossier. We closed the account for ₹3.8 Lakhs with complete credit bureau ₹0 balance rectification.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -254,10 +148,10 @@ const jsonLdGraph = {
         },
         {
           "@type": "Question",
-          "name": "Why can borrowers negotiate larger haircuts (70%–80%) with ARCs compared to original banks?",
+          "name": "Why can borrowers often negotiate larger haircuts with ARCs compared to original banks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Original banks face strict internal audit guidelines, vigilance scrutiny, and accounting constraints that make deep principal haircuts difficult to approve. In contrast, an ARC that purchased your ₹10 Lakh bad loan for ₹2 Lakhs can accept a settlement of ₹2.5 Lakhs to ₹3 Lakhs (a 70%–75% haircut on the original balance) and still generate an attractive profit margin. Furthermore, ARCs face strict RBI statutory time limits (usually 5 to 8 years) to resolve Security Receipts (SRs), creating powerful institutional urgency to settle."
+            "text": "Original banks face strict internal audit guidelines, vigilance scrutiny, and accounting constraints that make deep principal haircuts difficult to approve. In contrast, an ARC that purchased your ₹10 Lakh bad loan for ₹2 Lakhs may accept a settlement of ₹2.5 Lakhs to ₹3 Lakhs (a 70%–75% haircut on the original balance) and still generate an attractive profit margin, though every ARC and case is different. Furthermore, ARCs face strict RBI statutory time limits (usually 5 to 8 years) to resolve Security Receipts (SRs), creating powerful institutional urgency to settle."
           }
         },
         {
@@ -310,21 +204,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -334,7 +214,7 @@ const tocItems = [
   { id: 'arc-business-model-discounted-purchases', title: '3. The ARC Business Model: 15%–25% Acquisition Discounts & SRs' },
   { id: 'arc-accounting-valuation-npv-formula', title: '4. ARC Balance Sheet Economics & The NPV Recovery Equation' },
   { id: 'arc-settlement-visual-roadmap', title: '5. Bank Sold Loan to ARC Settlement Visual Roadmap' },
-  { id: 'advocate-led-negotiation-strategy-haircuts', title: '6. Strategic Legal Defense: Leveraging Cost Basis for 70%–80% Haircuts' },
+  { id: 'advocate-led-negotiation-strategy-haircuts', title: '6. Strategic Legal Defense: Leveraging the ARC Cost Basis' },
   { id: 'forensic-verification-arc-sanction-letters', title: '7. Forensic Checklist for Watertight ARC Settlement Letters' },
   { id: 'settlement-remittance-ndc-cibil-recovery', title: '8. Remittance, Debt Extinguishment, RBI ₹0 NDC & CIBIL Clean-Up' },
   { id: 'bank-vs-arc-settlement-comparative-matrix', title: '9. Bank vs. ARC Debt Settlement Comparative Matrix' },
@@ -418,7 +298,7 @@ export default function BankSoldLoanToArcSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -463,7 +343,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                 <span>ARC Settlement Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                When a commercial bank assigns bad debt to an ARC under Section 5 of SARFAESI, the ARC acquires the loan at a steep 15%–25% discount. Because the ARC&apos;s cost basis is extraordinarily low, expert debt defense advocates can routinely negotiate 70% to 80% principal haircut settlements with complete legal closure.
+                When a commercial bank assigns bad debt to an ARC under Section 5 of SARFAESI, the ARC acquires the loan at a steep 15%–25% discount. Because the ARC&apos;s cost basis is extraordinarily low, expert debt defense advocates can often negotiate deep principal haircut settlements with complete legal closure, though nothing is guaranteed.
               </p>
             </div>
           </aside>
@@ -488,7 +368,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>70% to 80% Principal Haircut Opportunity:</strong> Because the ARC only needs to recover slightly above its discounted purchase price to realize strong internal rates of return, borrowers can secure unprecedented 70%–80% compromise settlements.</span>
+                  <span><strong>Principal Haircut Opportunity:</strong> Because the ARC only needs to recover slightly above its discounted purchase price to realize strong internal rates of return, borrowers can often negotiate deep compromise settlements; the outcome depends on the ARC and your case.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -508,7 +388,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                 Discovering that your commercial bank or Non-Banking Financial Company (NBFC) has sold or assigned your delinquent loan to an Asset Reconstruction Company (ARC) often triggers severe anxiety. Borrowers across India—whether managing defaulted personal loans, business credit facilities, home loans, or credit cards with major institutions such as State Bank of India, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, or Punjab National Bank—frequently receive sudden notices from unfamiliar entities like <strong>Phoenix ARC, ARCIL (Asset Reconstruction Company India Ltd), Edelweiss ARC, CFM ARC, Prudent ARC, Omkara ARC, UV ARCL, or Invent ARC</strong>.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                The common initial reaction is panic: borrowers fear they have been transferred to unregulated private recovery syndicates or that their financial liability has multiplied overnight. In reality, a bank selling your loan to an ARC represents a formal institutional transaction known as <strong>Debt Assignment</strong> or <strong>Distressed Asset Acquisition</strong>. Far from being a catastrophic legal trap, the transfer of your debt to an ARC frequently opens the single greatest window of opportunity to settle your outstanding liabilities at an extraordinary 70% to 80% discount.
+                The common initial reaction is panic: borrowers fear they have been transferred to unregulated private recovery syndicates or that their financial liability has multiplied overnight. In reality, a bank selling your loan to an ARC represents a formal institutional transaction known as <strong>Debt Assignment</strong> or <strong>Distressed Asset Acquisition</strong>. Far from being a catastrophic legal trap, the transfer of your debt to an ARC frequently opens a strong window of opportunity to settle your outstanding liabilities at a substantial discount, though nothing is guaranteed.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When a commercial bank classifies an advance as a Non-Performing Asset (NPA) that remains unrecovered past 180 to 365 days, the loan becomes an expensive balance sheet liability. Under Reserve Bank of India (RBI) prudential norms, the originating bank is forced to lock away valuable capital in mandatory 100% loss provisions. To scrub their books clean of gross NPAs, improve regulatory capital adequacy ratios, and recover immediate liquidity, banks package these non-performing advances into distressed debt portfolios and auction them off to specialized Asset Reconstruction Companies.
@@ -607,7 +487,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                 4. ARC Balance Sheet Economics, Recovery Pressures &amp; The Net Present Value (NPV) Equation
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Understanding the mathematical valuation models utilized by ARC resolution committees is the key to unlocking deep 70% to 80% principal haircut settlements. When evaluating a settlement proposal submitted by an advocate on behalf of a distressed borrower, the ARC does not compare the settlement offer to the original loan sanction amount; instead, the ARC benchmarks the offer against its <strong>actual acquisition cost basis</strong> and the <strong>Net Present Value (NPV)</strong> of pursuing coercive recovery.
+                Understanding the mathematical valuation models utilized by ARC resolution committees is the key to unlocking deep principal haircut settlements. When evaluating a settlement proposal submitted by an advocate on behalf of a distressed borrower, the ARC does not compare the settlement offer to the original loan sanction amount; instead, the ARC benchmarks the offer against its <strong>actual acquisition cost basis</strong> and the <strong>Net Present Value (NPV)</strong> of pursuing coercive recovery.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Consider the real-world acquisition and recovery economics governing an assigned distressed asset:
@@ -702,12 +582,12 @@ export default function BankSoldLoanToArcSettlementPage() {
                   <span>Bank classifies loan as NPA and assigns portfolio to ARC under SARFAESI Sec 5 at 15%–25% valuation; ARC issues formal assignment intimation notice.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stages 3–4: Legal Audit &amp; 70%–80% OTS</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stages 3–4: Legal Audit &amp; Negotiated OTS</span>
                   <span>Advocates serve representation notice, audit assignment deed validity, compile verified financial hardship dossier, and negotiate directly with ARC resolution desks.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Remittance &amp; ₹0 NDC Mandate</span>
-                  <span>Direct loan account remittance; secure official ARC No Dues Certificate within 30 days under RBI mandates; restore CIBIL records to ₹0 balance.</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Remittance &amp; ₹0 NDC</span>
+                  <span>Direct loan account remittance; insist on an official ARC No Dues Certificate in writing; restore CIBIL records to ₹0 balance.</span>
                 </div>
               </div>
             </section>
@@ -715,7 +595,7 @@ export default function BankSoldLoanToArcSettlementPage() {
             {/* Section 6: Advocate-Led Negotiation Strategy */}
             <section id="advocate-led-negotiation-strategy-haircuts" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                6. Strategic Legal Defense: How Advocates Leverage the ARC Cost Basis to Secure 70%–80% Haircuts
+                6. Strategic Legal Defense: How Advocates Leverage the ARC Cost Basis in Haircut Negotiations
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Attempting to negotiate directly with an Asset Reconstruction Company without specialized legal counsel is fraught with peril. While ARCs possess enormous pricing flexibility, their front-line recovery executives and contracted recovery agencies are incentivized through aggressive recovery targets. They frequently employ intimidation tactics, threaten immediate property attachment, and quote inflated figures to extract maximum capital from unrepresented borrowers.
@@ -744,7 +624,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border-l-4 border-amber-600 bg-slate-50 space-y-1">
-                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Phase 4: Structuring the 70%–80% Haircut Settlement &amp; Lok Adalat Consent</h4>
+                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Phase 4: Structuring the Haircut Settlement &amp; Lok Adalat Consent</h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Armed with the ARC&apos;s low acquisition cost benchmark, advocates structure a formal compromise settlement offering 20% to 30% of the ledger balance (a 70% to 80% haircut). Where pending litigation exists before DRTs or Civil Courts, we execute a formal <strong>Joint Memorandum of Compromise</strong> and obtain a consent decree before the <strong>National Lok Adalat</strong>, ensuring ironclad judicial finality with zero future legal recourse.
                   </p>
@@ -827,16 +707,16 @@ export default function BankSoldLoanToArcSettlementPage() {
                 Remitting the agreed settlement amount to the Asset Reconstruction Company marks the financial fulfillment of the compromise. However, the legal resolution process is truly complete only when the ARC delivers a formal No Dues Certificate (NDC) and updates credit bureau registries to reflect zero outstanding liability.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Master Directions and Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all regulated entities, including ARCs, are statutorily bound by mandatory post-settlement timelines:
+                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct: Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans, 13 Sep 2023), regulated entities must follow this timeline for pledged property documents:
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Statutory 30-Day NDC Delivery Mandate &amp; ₹5,000/Day Penalty</span>
+                  <span>30-Day Return of Property Documents &amp; ₹5,000/Day Compensation</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  The ARC is legally required to deliver an official <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>, return all original registered title deeds or security instruments, and update credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving full settlement funds. Any failure or unjustified delay renders the entity liable to pay statutory compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  Original movable or immovable property documents must be returned within <strong>30 days</strong> of full repayment or settlement, with compensation of <strong>₹5,000 per day of delay</strong> caused by the lender. The circular does not set a timeline for an official <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> on an unsecured loan, so insist on one in writing from the ARC and check that CIBIL, Experian, Equifax and CRIF High Mark update.
                 </p>
               </div>
 
@@ -893,7 +773,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                     <tr>
                       <td className="font-semibold text-slate-900">Achievable Principal Haircut</td>
                       <td>35% – 55% Principal Waiver (strict internal limits)</td>
-                      <td>70% – 80% Principal Haircut (massive commercial headroom)</td>
+                      <td>Deeper principal haircuts possible (more commercial headroom)</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Decision-Making Hierarchy</td>
@@ -927,7 +807,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                   10. SettleLoans Legal Defense &amp; ARC Resolution Advisory
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Resolving a bad loan that has been assigned to an Asset Reconstruction Company requires seasoned debt defense advocates who understand SARFAESI jurisprudence, distressed debt valuation models, and ARC credit committee operations. SettleLoans represents business owners and individual borrowers across India: issuing formal representation notices, halting third-party recovery agency harassment, conducting forensic audits of assignment deeds, and negotiating directly with ARC senior executives in Mumbai and regional headquarters to secure the deepest lawful 70% to 80% principal haircut settlements backed by official, legally binding No Dues Certificates.
+                  Resolving a bad loan that has been assigned to an Asset Reconstruction Company requires seasoned debt defense advocates who understand SARFAESI jurisprudence, distressed debt valuation models, and ARC credit committee operations. SettleLoans represents business owners and individual borrowers across India: issuing formal representation notices, halting third-party recovery agency harassment, conducting forensic audits of assignment deeds, and negotiating directly with ARC senior executives in Mumbai and regional headquarters to seek the deepest lawful principal haircut settlements your case supports, backed by official, legally binding No Dues Certificates.
                 </p>
               </div>
 
@@ -1064,7 +944,7 @@ export default function BankSoldLoanToArcSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery
@@ -1127,7 +1007,7 @@ export default function BankSoldLoanToArcSettlementPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Loan Assigned to Phoenix, ARCIL, or Edelweiss?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not let the ARC demand inflated compound claims. Hire experienced debt defense advocates to leverage their low 15%–25% acquisition basis and negotiate a 70%–80% OTS.
+                Do not let the ARC demand inflated compound claims. Hire experienced debt defense advocates to leverage their low 15%–25% acquisition basis and negotiate an OTS.
               </p>
               <Link
                 href="/contact"

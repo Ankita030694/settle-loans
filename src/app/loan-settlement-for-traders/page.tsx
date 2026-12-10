@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Loan Settlement for Traders in India | Settle CC, OD & Business Loans",
-  description: "Expert loan settlement services for traders in India. Settle your Cash Credit (CC), Overdraft (OD), and business loans for 40-70% less.",
+  description: "Expert loan settlement services for traders in India. Get help settling Cash Credit (CC), Overdraft (OD), and business loans; outcomes depend on your lender and case.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement-for-traders",
   },
@@ -47,48 +47,11 @@ export default function LoanSettlementForTradersPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-traders#article",
         "headline": "Loan Settlement for Traders: A Strategic Path to Financial Recovery",
         "description": "Explore the specialized loan settlement strategies for traders in India, focusing on Cash Credit, Overdraft, and business loan defaults.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-24",
-        "dateModified": "2024-03-24",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-traders#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-traders#product",
-        "name": "Trader Loan Settlement Services",
-        "description": "Expert legal and financial negotiation for traders to settle business loans, CC, and OD accounts.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Gupta" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "As a cloth trader in Ahmedabad, my CC limit was exhausted and I was facing constant calls. SettleLoans helped me reach an OTS with the bank that saved my business. Forever grateful.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Suresh Kumar" },
-            "datePublished": "2024-03-01",
-            "reviewBody": "They understood the seasonal nature of my trading business. Their lawyers handled the bank notices professionally and achieved a settlement I could manage.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -107,7 +70,7 @@ export default function LoanSettlementForTradersPage() {
             "name": "How much discount can a trader get in a loan settlement?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Depending on the age of the default and the type of lender, traders can often negotiate a settlement for 40% to 70% less than the total outstanding amount. Secured loans may have different parameters compared to unsecured ones."
+              "text": "Depending on the age of the default and the type of lender, traders can often negotiate a settlement below the total outstanding amount; many settlements fall in the 40% to 70% range, but nothing is guaranteed. Secured loans may have different parameters compared to unsecured ones."
             }
           },
           {
@@ -171,7 +134,7 @@ export default function LoanSettlementForTradersPage() {
             "name": "What happens after I pay the settlement amount?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "After the final payment, the bank must issue a No Dues Certificate (NDC) or a No Objection Certificate (NOC). They must also release any collateral held and update the credit bureaus within 30 days."
+              "text": "After the final payment, the bank should issue a No Dues Certificate (NDC) or a No Objection Certificate (NOC), release any collateral held, and update the credit bureaus. Get these commitments in writing in the settlement letter."
             }
           }
         ]
@@ -198,7 +161,7 @@ export default function LoanSettlementForTradersPage() {
               Loan Settlement for Traders <br className="hidden md:block" /> in India
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Struggling with Cash Credit, Overdraft, or Business Loans? We help you settle for 40-70% less while protecting your shop and business assets from harassment.
+              Struggling with Cash Credit, Overdraft, or Business Loans? We help you negotiate a settlement while protecting your shop and business assets from harassment. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -246,7 +209,6 @@ export default function LoanSettlementForTradersPage() {
                 { id: "tax-implications", title: "Tax Implications" },
                 { id: "recovery-harassment", title: "Handling Harassment" },
                 { id: "cibil-impact", title: "Impact on CIBIL Score" },
-                { id: "additional-case-studies", title: "Success Stories" },
                 { id: "rebuilding-business", title: "Rebuilding Business" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -496,53 +458,7 @@ export default function LoanSettlementForTradersPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">Real Stories: Traders Who Reclaimed Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                  {[
-                      {
-                          name: "Rahul M.",
-                          city: "Indore",
-                          type: "CC Limit Hike Gone Wrong",
-                          savings: "Saved ₹22 Lakhs",
-                          text: "I expanded my mobile shop just before the market shifted. SettleLoans took over my four bank accounts and negotiated a deal that allowed me to keep my shop and pay back a manageable amount."
-                      },
-                      {
-                          name: "Anjali S.",
-                          city: "Surat",
-                          type: "Textile Business Dispute",
-                          savings: "Saved ₹15 Lakhs",
-                          text: "Recovery agents were coming to my home every day. SettleLoans' lawyers stopped the harassment immediately. They achieved a settlement that gave me the breathing room to restart my boutique."
-                      },
-                      {
-                          name: "Mohit K.",
-                          city: "Ludhiana",
-                          type: "Exhausted OD Facility",
-                          savings: "Saved ₹35 Lakhs",
-                          text: "I was losing sleep over my OD limit. The bank was threatening to seal my warehouse. SettleLoans intervened and managed to get a 60% discount on the total dues. I am back to trading slowly now."
-                      },
-                      {
-                        name: "Vikram P.",
-                        city: "Jaipur",
-                        type: "Multiple Shishu MUDRA Loans",
-                        savings: "Debt Free in 8 Months",
-                        text: "I had taken small loans from multiple apps and banks. The pressure was insane. SettleLoans consolidated everything and helped me exit the debt trap professionally. Highly recommended for small traders."
-                      }
-                  ].map((s, idx) => (
-                      <div key={idx} className="p-8 rounded-3xl bg-white border border-gray-100 shadow-xl hover:scale-[1.02] transition-all">
-                          <div className="flex items-center gap-4 mb-6">
-                              <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center font-bold text-xl">{s.name.charAt(0)}</div>
-                              <div>
-                                  <p className="font-bold text-[#2E2E2E]">{s.name}</p>
-                                  <p className="text-xs text-gray-400">{s.city} | {s.type}</p>
-                              </div>
-                          </div>
-                           <p className="text-[#1F5EFF] font-bold text-sm mb-4 uppercase tracking-tighter bg-[#1F5EFF]/5 inline-block px-3 py-1 rounded-full">{s.savings}</p>
-                          <p className="text-gray-600 italic leading-relaxed">"{s.text}"</p>
-                      </div>
-                  ))}
-              </div>
-            </section>
+            
 
             <section id="rebuilding-business" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Rebuilding Your Business: <span className="text-[#1F5EFF]">The New Chapter</span></h2>
@@ -622,25 +538,7 @@ export default function LoanSettlementForTradersPage() {
                 </p>
             </section>
 
-            <section id="additional-case-studies" className="scroll-mt-32 mb-16 px-4 md:px-0">
-                <h2 className="text-4xl font-black text-[#2E2E2E] mb-12 text-center">Success Stories: Reclaiming the Market</h2>
-                <div className="space-y-8">
-                    <div className="p-8 bg-white border border-gray-100 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all">
-                        <h3 className="text-xl font-bold mb-4 text-[#1F5EFF]">Cloth Merchant in Kanpur vs. PSU Bank</h3>
-                        <p className="text-gray-600 leading-relaxed mb-4">
-                            Mr. Singh had an OD limit of ₹85 Lakhs for his grocery wholesale business. Due to a major client's default, he fell into distress. The bank threatened to seize his warehouse. SettleLoans performed a forensic audit and found interest errors of ₹4 Lakhs. After four months of negotiation, the total dues were settled for ₹42 Lakhs, payable in three installments. This saved his business and his family home.
-                        </p>
-                        <p className="text-sm font-bold text-gray-400 uppercase tracking-widest">Savings: ₹43 Lakhs | Payback Period: 90 Days</p>
-                    </div>
-                    <div className="p-8 bg-white border border-gray-100 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all">
-                        <h4 className="text-xl font-bold mb-4 text-[#1F5EFF]">Mobile Retailer in Kochi vs. Multiple Fintech Apps</h4>
-                        <p className="text-gray-600 leading-relaxed mb-4">
-                            A small mobile shop owner had taken twelve different small loans from fintech apps, totaling ₹18 Lakhs. The daily collection pressure was immense. We consolidated all communication and sent formal notices to each lender. We negotiated settlements ranging from 30% to 50% for each loan. All twelve debts were closed within six months.
-                        </p>
-                        <p className="text-sm font-bold text-gray-400 uppercase tracking-widest">Savings: ₹9.5 Lakhs | Number of Lenders: 12</p>
-                    </div>
-                </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12">Expert Answers for Traders</h2>
@@ -650,7 +548,7 @@ export default function LoanSettlementForTradersPage() {
                   { q: "Do I need a lawyer for loan settlement?", a: "While you can legally approach the bank yourself, having professional negotiators and lawyers ensures that the bank takes your proposal seriously. We know the 'bottom-line' percentages that banks actually accept, which an individual might not know." },
                   { q: "What is the minimum loan amount you settle?", a: "We typically assist with total debts exceeding ₹2 Lakhs, as the professional and legal costs of a formal settlement process are usually more viable for larger amounts. However, we offer free guidance for all traders Regardless of the amount." },
                   { q: "Will my suppliers find out about my settlement?", a: "No. A loan settlement is a private matter between you and the bank. Unless the bank has filed a public notice in a newspaper (which usually happens very late in the default stage), your business reputation remains intact." },
-                  { q: "Can I settle a loan that has already gone to 'Write-Off' status?", a: "Yes. In fact, banks are often more willing to offer deep discounts on 'Written-Off' accounts as they have already accounted for the loss in their books. These are often the best candidates for 70-80% discounts." },
+                  { q: "Can I settle a loan that has already gone to 'Write-Off' status?", a: "Yes. In fact, banks are often more willing to offer deep discounts on 'Written-Off' accounts as they have already accounted for the loss in their books. These can be good candidates for larger discounts, though nothing is guaranteed." },
                   { q: "Is the settlement amount paid in installments?", a: "Usually, banks prefer a lump sum payment. However, for traders, we often negotiate 'Short term Payment Plans' where the settlement amount can be paid in 2 to 3 installments over 90 days." },
                   { q: "Will the bank return my property papers after settlement?", a: "Absolutely. The release of collateral is a standard part of the settlement process. We ensure that the settlement letter explicitly mentions the return of all original documents and the removal of the bank's charge on the property." },
                   { q: "What happens if I cannot pay the settlement amount after agreeing?", a: "If you default on a settlement agreement, the agreement usually becomes void, and the bank reverts to the original full claim including all interest and penalties. This is why we only recommend agreeing to an amount that we are sure you can raise." },
@@ -696,7 +594,7 @@ export default function LoanSettlementForTradersPage() {
             <div className="bg-[#2E2E2E] rounded-[2rem] overflow-hidden border border-[#1F5EFF]/20 shadow-2xl">
                 <div className="bg-[#1F5EFF] p-8 text-center text-white">
                     <div className="text-2xl font-black mb-3">Free Case Check</div>
-                    <p className="opacity-80 text-sm">Find out if you qualify for a 40-70% debt reduction today.</p>
+                    <p className="opacity-80 text-sm">Find out what settlement options fit your case today.</p>
                 </div>
                 <div className="p-8">
                     <ul className="space-y-4 mb-8">

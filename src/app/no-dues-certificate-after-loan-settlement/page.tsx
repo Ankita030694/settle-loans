@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "How to Get No Dues Certificate After Loan Settlement: Verification, RBI Rules & Legal Guide",
       "description": "An exhaustive technical and legal manual detailing the statutory procedures to obtain, verify, and enforce a genuine No Dues Certificate (NDC) or No Objection Certificate (NOC) following a compromise loan settlement in India.",
       "image": "https://www.settleloans.in/images/infographics/no-dues-certificate-after-loan-settlement.jpg",
-      "datePublished": "2026-08-20T14:57:59+05:30",
-      "dateModified": "2026-08-20T14:57:59+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/no-dues-certificate-after-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/no-dues-certificate-after-loan-settlement#service",
-      "name": "SettleLoans - Post-Settlement Verification & No Dues Certificate (NDC) Legal Assistance",
-      "description": "Expert post-settlement verification, debt extinguishment validation, and legal enforcement for obtaining authentic No Dues Certificates from Indian banks and NBFCs.",
-      "url": "https://www.settleloans.in/no-dues-certificate-after-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/no-dues-certificate-after-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Venkataraman"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "After paying my OTS settlement amount of ₹4.2 Lakh, the recovery agency stopped answering calls and the branch delayed my No Dues Certificate for over 45 days. SettleLoans served a formal legal notice referencing RBI Circular RBI/2023-24/60. The bank immediately issued my stamped NDC and credited ₹75,000 as delayed compensation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Chauhan"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "A collection agency sent me a settlement letter on WhatsApp asking me to pay ₹2 Lakh to an unknown account. SettleLoans audited the document and caught that it was a fake scam letter. They negotiated directly with the bank's Zonal Stressed Assets Recovery Branch, got an authentic stamped sanction letter, and secured my valid NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Gopinath"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "The forensic audit checklist provided by SettleLoans for checking bank NDC details saved me from future litigation. They verified that the core loan ledger was adjusted to zero and ensured CIBIL showed 'Settled' with ₹0 current balance instead of remaining delinquent.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Agarwal"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Incredible post-settlement legal guidance. SettleLoans helped me navigate the entire process of getting my original property documents back from the bank along with the formal NOC within the mandatory 30-day window under RBI regulations.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -221,7 +115,7 @@ const jsonLdGraph = {
           "name": "How long does a bank take to issue a No Dues Certificate after settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under the Reserve Bank of India (RBI) Circular RBI/2023-24/60 on 'Release of Movable / Immovable Property Documents on Repayment / Settlement of Personal Loans', regulated lenders are legally mandated to issue the No Dues Certificate and return all original security/property documents within a maximum of 30 calendar days from the date of receiving full settlement remittance."
+            "text": "Reserve Bank of India (RBI) Circular RBI/2023-24/60 on 'Release of Movable / Immovable Property Documents on Repayment / Settlement of Personal Loans' requires regulated lenders to return all original property documents within 30 days of full repayment or settlement. It does not set a timeline for the No Dues Certificate itself, so for unsecured loans insist on a written settlement letter, ask for the NDC in writing, and check your credit report."
           }
         },
         {
@@ -229,7 +123,7 @@ const jsonLdGraph = {
           "name": "What is the penalty if a bank fails to provide the NDC within 30 days?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If a bank or NBFC fails to issue the No Dues Certificate or release original documents within 30 calendar days of full settlement payment due to reasons attributable to the lender, the RBI mandates that the institution must pay statutory compensation to the borrower at the rate of ₹5,000 for each calendar day of delay beyond 30 days."
+            "text": "Under RBI Circular RBI/2023-24/60, if a bank or NBFC fails to release original property documents within 30 days of full repayment or settlement for reasons attributable to the lender, it must pay the borrower ₹5,000 for each day of delay. There is no RBI-mandated penalty for a delayed No Dues Certificate on an unsecured loan; escalate through the lender's grievance process and then the RBI Ombudsman."
           }
         },
         {
@@ -285,26 +179,12 @@ const jsonLdGraph = {
           "name": "What legal action can I take if a bank refuses to issue an NDC after accepting settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If a bank fails or refuses to issue an NDC post-settlement: (1) Send a formal Grievance Letter to the Branch Manager and Principal Nodal Officer enclosing payment proof and OTS sanction letter, (2) If unresolved after 30 days, file an online complaint on the RBI Integrated Ombudsman portal (cms.rbi.org.in) claiming the mandatory ₹5,000/day delay penalty, and (3) Issue an Advocate Legal Notice and approach the District Consumer Disputes Redressal Commission for deficiency in service and mental harassment compensation."
+            "text": "If a bank fails or refuses to issue an NDC post-settlement: (1) Send a formal Grievance Letter to the Branch Manager and Principal Nodal Officer enclosing payment proof and OTS sanction letter, (2) If unresolved after 30 days, file an online complaint on the RBI Integrated Ombudsman portal (cms.rbi.org.in) claiming the ₹5,000/day compensation where property documents on a secured loan are delayed, and (3) Issue an Advocate Legal Notice and approach the District Consumer Disputes Redressal Commission for deficiency in service and mental harassment compensation."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

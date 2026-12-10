@@ -96,7 +96,7 @@ const faqsData = [
   },
   {
     name: "What is the statutory timeline for Navi Finserv to issue a No Dues Certificate under RBI rules?",
-    text: "Under Reserve Bank of India Circular RBI/2023-24/60, Navi Finserv Limited is legally obligated to release all loan closure documents, issue an official stamped No Dues Certificate (NDC), and update credit bureau records across CIBIL, Experian, Equifax, and CRIF High Mark within 30 calendar days of receiving full settlement payment. If the lender delays issuing the NDC beyond 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+    text: "For an unsecured app loan there is no RBI-mandated timeline for Navi Finserv Limited to issue a No Dues Certificate (NDC). Insist on a written settlement letter before paying, ask for a written closure confirmation or stamped NDC after the final payment, and check your records with CIBIL, Experian, Equifax, and CRIF High Mark. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans."
   },
   {
     name: "How does a Navi app loan settlement impact your CIBIL score and how can you rebuild it?",
@@ -192,7 +192,7 @@ export default function NaviAppLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on an instant unsecured personal loan from the Navi app up to ₹20 Lakhs? Learn how digital NBFC recovery algorithms operate, how to halt relentless tele-calling bots and repetitive NACH bounce penalties, handle Section 25 PSSA legal notices, and secure a formal 50%–65% OTS haircut with an authentic ₹0 No Dues Certificate.
+            Defaulted on an instant unsecured personal loan from the Navi app up to ₹20 Lakhs? Learn how digital NBFC recovery algorithms operate, how to halt relentless tele-calling bots and repetitive NACH bounce penalties, handle Section 25 PSSA legal notices, and negotiate a formal OTS with an authentic ₹0 No Dues Certificate.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -203,7 +203,7 @@ export default function NaviAppLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -268,7 +268,7 @@ export default function NaviAppLoanSettlementClient() {
                 <span>Navi Settlement Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Navi operates 100% digital unsecured lending up to ₹20 Lakhs via Navi Finserv Limited. Automated recovery bots and aggressive NACH bounce cycles can be halted legally under RBI Digital Lending rules, unlocking 50%–65% principal haircuts through advocate-led OTS negotiations.
+                Navi operates 100% digital unsecured lending up to ₹20 Lakhs via Navi Finserv Limited. Automated recovery bots and aggressive NACH bounce cycles can be halted legally under RBI Digital Lending rules, and advocate-led OTS negotiations can then seek a principal haircut, depending on your case.
               </p>
             </div>
           </aside>
@@ -301,7 +301,7 @@ export default function NaviAppLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Substantial OTS Haircuts:</strong> Escalating stressed files to Navi Finserv&apos;s Credit Committee unlocks 50% to 65% principal write-downs, complete penalty waivers, and a statutory ₹0 No Dues Certificate under RBI Circular RBI/2023-24/60.</span>
+                  <span><strong>OTS Haircuts:</strong> Escalating stressed files to Navi Finserv&apos;s Credit Committee can lead to principal write-downs and penalty waivers; the amount depends on the lender and your case, and nothing is guaranteed. Insist on a written ₹0 No Dues Certificate after payment.</span>
                 </li>
               </ul>
             </div>
@@ -486,7 +486,7 @@ export default function NaviAppLoanSettlementClient() {
                 6. Step-by-Step Strategic Roadmap: How Advocates Negotiate Navi Loan Settlements
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Securing a 50% to 65% principal haircut from Navi Finserv requires a disciplined, legally rigorous methodology. SettleLoans executes a proven 5-phase strategic framework designed to disarm automated recovery systems and engage directly with authorized decision-makers:
+                Negotiating a principal haircut from Navi Finserv requires a disciplined, legally rigorous methodology. SettleLoans executes a proven 5-phase strategic framework designed to disarm automated recovery systems and engage directly with authorized decision-makers:
               </p>
 
               <div className="space-y-4 my-4">
@@ -526,7 +526,7 @@ export default function NaviAppLoanSettlementClient() {
                     <span>Phase 4: Credit Committee Valuation &amp; Haircut Bargaining</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-8">
-                    Using the NPV recovery equation, advocates negotiate aggressively with Navi&apos;s Credit Committee, eliminating 100% of accumulated late fines, penal interest, and NACH bounce fees, while securing a 50% to 65% principal haircut structured in 1 to 3 manageable tranches.
+                    Using the NPV recovery equation, advocates negotiate aggressively with Navi&apos;s Credit Committee, seeking a waiver of accumulated late fines, penal interest, and NACH bounce fees and a principal haircut structured in 1 to 3 manageable tranches.
                   </p>
                 </div>
 
@@ -594,10 +594,10 @@ export default function NaviAppLoanSettlementClient() {
                 8. Loan Remittance, RBI ₹0 No Dues Certificate Mandate &amp; CIBIL Credit Score Repair
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Once the agreed compromise sum is transferred directly into your Navi loan account, the final legal phase begins: securing your <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and managing your credit bureau profile. Under <strong>Reserve Bank of India Circular RBI/2023-24/60</strong> (<em>Release of Movable/Immovable Property Documents &amp; Loan Account Closure</em>), regulated NBFCs like Navi Finserv Limited are statutorily mandated to issue the formal closure letter and update all four Credit Information Companies (TransUnion CIBIL, Experian, Equifax, and CRIF High Mark) within <strong>30 calendar days</strong>.
+                Once the agreed compromise sum is transferred directly into your Navi loan account, the final legal phase begins: securing your <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and managing your credit bureau profile. For an unsecured app loan there is no RBI-mandated timeline for the closure letter, so ask Navi Finserv Limited for it in writing and check all four Credit Information Companies (TransUnion CIBIL, Experian, Equifax, and CRIF High Mark) after closure. <strong>Reserve Bank of India Circular RBI/2023-24/60</strong> (<em>Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans</em>) applies to original property documents on secured loans.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                If Navi Finserv fails to deliver the NDC within 30 days without valid statutory justification, the RBI framework entitles the borrower to mandatory compensation of <strong>₹5,000 per day of delay</strong>, directly payable by the lender.
+                The <strong>₹5,000 per day</strong> compensation under that circular applies only when a lender delays returning property documents beyond 30 days; it does not apply to a delayed NDC on an unsecured app loan.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Following loan settlement, Navi reports the account to CIBIL with the remark <strong>&quot;Settled&quot;</strong> or <strong>&quot;Post-Write-off Settled&quot;</strong> with an Outstanding Balance of <strong>₹0</strong>. While this entry reflects an agreed compromise and triggers a temporary credit score drop of 75 to 130 points, it halts negative compounding overdue reporting and eliminates active legal liability. Distressed borrowers can systematically rebuild their CIBIL score above 750 within 18 to 24 months through a disciplined 4-step credit rehabilitation protocol:
@@ -793,7 +793,7 @@ export default function NaviAppLoanSettlementClient() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm sm:col-span-2"
                 >
-                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60: 30-Day Mandatory No Dues Certificate Delivery</span>
+                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60: Release of Property Documents within 30 Days (Secured Loans)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
               </div>
@@ -812,31 +812,31 @@ export default function NaviAppLoanSettlementClient() {
                   Instant App Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Loan Settlement
                 </Link>
                 <Link
-                  href="/idfc-first-bank-loan-settlement"
+                  href="/loan-settlement/idfc-first-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   IDFC First Bank Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   10 Lakh Personal Loan Settlement

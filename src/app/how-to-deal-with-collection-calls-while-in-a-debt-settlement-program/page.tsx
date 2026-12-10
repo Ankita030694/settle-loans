@@ -47,48 +47,11 @@ export default function CollectionCallsPage() {
         "@id": "https://www.settleloans.in/how-to-deal-with-collection-calls-while-in-a-debt-settlement-program#article",
         "headline": "Managing Collection Calls: A Survival Guide for Debt Settlement Candidates in India",
         "description": "Deep dive into the legal rights of borrowers regarding recovery agents, including the 8 AM to 7 PM rule and privacy laws.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-18",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-deal-with-collection-calls-while-in-a-debt-settlement-program#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-deal-with-collection-calls-while-in-a-debt-settlement-program#product",
-        "name": "Legal Harassment Protection & Negotiation",
-        "description": "We provide a legal shield against aggressive recovery agents while negotiating your debt for a significantly reduced amount.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1800"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans stopped the constant harassment from recovery agents immediately. They handled all the calls while my settlement was being negotiated.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priyanka G." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "I was terrified of the phone ringing. Their legal team sent a notice to the bank, and the calls stopped. Highly recommend.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -244,7 +207,6 @@ export default function CollectionCallsPage() {
                 { id: "ombudsman-escalation", title: "Ombudsman Escalation" },
                 { id: "legal-notices", title: "Handling Legal Notices" },
                 { id: "professional-shield", title: "Professional Protection" },
-                { id: "success-stories", title: "Verified Relief Stories" },
                 { id: "common-pitfalls", title: "Pitfalls to Avoid" },
                 { id: "future-of-recovery", title: "Future of Debt Recovery" },
                 { id: "final-advice", title: "Final Words of Advice" },
@@ -447,58 +409,7 @@ export default function CollectionCallsPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Verified Relief Stories: From Harassment to Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram Singh",
-                    loc: "Delhi",
-                    problem: "100+ calls per day",
-                    outcome: "Harassment stopped in 48 hours",
-                    story: "I was losing my mind. They were calling my boss at 9 PM. SettleLoans sent a formal 'Cease and Desist' notice to the bank's Nodal Officer along with my call logs. The calls stopped almost instantly, and we settled for 45% of the principal three months later."
-                  },
-                  {
-                    name: "Priyanka G.",
-                    loc: "Pune",
-                    problem: "Agent came to my home",
-                    outcome: "Bank issued formal apology",
-                    story: "An agent was screaming outside my door. I followed SettleLoans' advice: recorded it on video and called the police. We then used that video file to file an Ombudsman complaint. The bank settled my card debt for 'Principal Only' and apologized in writing."
-                  },
-                  {
-                    name: "Rahul M.",
-                    loc: "Hyderabad",
-                    problem: "Social media shaming",
-                    outcome: "NBFC fined by RBI",
-                    story: "A digital lending app was tagging my friends on Facebook. Their team helped me file a complaint under the DPDP Act and RBI cyber rules. Not only did the debt get settled, but the NBFC also had to pay me ₹25,000 in compensation."
-                  },
-                  {
-                    name: "Sunita K.",
-                    loc: "Mumbai",
-                    problem: "Threatened with jail",
-                    outcome: "Legal reply stopped the lies",
-                    story: "I didn't know that you can't go to jail for an unsecured loan default. The recovery agent was lying to me. The legal team here explained my rights and sent a strong reply to the bank. Now I am debt-free and sleeping peacefully."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="common-pitfalls" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Common Pitfalls to Avoid: Don't Sink Your Settlement</h2>
@@ -556,7 +467,7 @@ export default function CollectionCallsPage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides professional debt relief advocacy. We are not a law firm, but we work with legal experts to ensure that borrower rights under the RBI's Fair Practice Code are upheld. Information provided is for educational purposes regarding current Indian regulations.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides professional debt relief advocacy. Our in-house advocates work to ensure that borrower rights under the RBI's Fair Practice Code are upheld. Information provided is for educational purposes regarding current Indian regulations.</p>
             </div>
 
             {/* Mobile CTA */}
@@ -603,7 +514,7 @@ export default function CollectionCallsPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/rbi-rules-for-recovery-agents" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       RBI 2026 Rules
                     </Link>

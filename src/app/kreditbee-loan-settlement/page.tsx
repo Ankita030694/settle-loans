@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "KreditBee Loan Settlement Process: OTS Rules, Anti-Harassment Legal Shield & 50-65% Haircut",
       "description": "An exhaustive technical and legal manual on resolving defaulted KreditBee personal loans, curbing aggressive tele-calling bots and WhatsApp intimidation, countering Section 25 PSSA notices, and executing a formal RBI-compliant One-Time Settlement with Krazybee Services Private Limited.",
       "image": "https://www.settleloans.in/images/infographics/kreditbee-loan-settlement.jpg",
-      "datePublished": "2026-08-24T13:00:00+05:30",
-      "dateModified": "2026-08-24T13:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/kreditbee-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/kreditbee-loan-settlement#service",
-      "name": "SettleLoans - KreditBee Loan Settlement & Legal Defense",
-      "description": "Specialized legal debt advisory and negotiation services for borrowers facing default on KreditBee app personal loans and digital credit lines. Representation before Krazybee Services NBFC Stressed Asset Desks, anti-harassment defense, and structured One-Time Settlement execution.",
-      "url": "https://www.settleloans.in/kreditbee-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/kreditbee-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1820",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "I had taken a ₹2.4 Lakh personal loan on the KreditBee app. After losing my sales job, I defaulted for over 4 months. Recovery callers were inundating my phone with 50+ robotic calls a day and sending abusive threats on WhatsApp. SettleLoans stepped in immediately, issued a legal cease-and-desist to Krazybee Services NBFC, stopped the harassment within 48 hours, and negotiated a formal 58% OTS discount with an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "KreditBee automated systems kept triggering NACH auto-debits three times a week, accumulating over ₹35,000 in bank bounce charges. SettleLoans showed me how to legally cancel the e-mandate, compiled my medical hardship dossier, and secured a stamped OTS approval from Krazybee reducing my ₹1.8 Lakh dues to ₹75,000.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tanmay Ghosh"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Received a Section 25 PSSA legal notice from a collection advocate representing KreditBee's co-lending partner. SettleLoans drafted a rock-solid reply citing genuine commercial distress and RBI Fair Practices violations. The litigation was dropped and settled amicably through a one-time payment with zero legal residual risk.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Nair"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Superb legal representation against fintech recovery pressure. SettleLoans audited my loan ledger, eliminated 100% of the illegal late penalty markups, and secured my official stamped KreditBee / Krazybee No Dues Certificate within 20 days of payment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,7 +171,7 @@ const jsonLdGraph = {
           "name": "What is the statutory deadline for KreditBee to deliver the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Krazybee Services and its co-lending partners are legally mandated to deliver a stamped No Dues Certificate (NDC) and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving the full settlement remittance. If the lender fails to deliver the closure certificate within 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -290,21 +184,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

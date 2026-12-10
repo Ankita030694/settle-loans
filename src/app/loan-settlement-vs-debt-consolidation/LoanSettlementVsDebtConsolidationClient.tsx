@@ -273,7 +273,7 @@ export default function LoanSettlementVsDebtConsolidationClient() {
 
           {/* Subtitle / Direct Answer Snippet */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Struggling with multiple EMIs and credit card bills? Compare taking one large consolidation loan (100% repayment, 750+ CIBIL needed) versus hiring legal advocates to negotiate 40%–70% One-Time Settlement haircuts.
+            Struggling with multiple EMIs and credit card bills? Compare taking one large consolidation loan (100% repayment, 750+ CIBIL needed) versus hiring legal advocates to negotiate a One-Time Settlement haircut.
           </p>
 
           {/* Author & Review Metadata Bar */}
@@ -1292,7 +1292,7 @@ export default function LoanSettlementVsDebtConsolidationClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1304,7 +1304,7 @@ export default function LoanSettlementVsDebtConsolidationClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

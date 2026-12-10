@@ -106,7 +106,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "Personal Loan Settlement",
-          "item": "https://www.settleloans.in/personal-loan-settlement"
+          "item": "https://www.settleloans.in/services/personal-loan-settlement"
         },
         {
           "@type": "ListItem",
@@ -122,122 +122,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Services in Rajkot: MSME, Foundry & Individual Debt Resolution Guide",
       "description": "An exhaustive statutory, procedural, and financial guide for foundry owners, auto-component precision job-workers, machine-tool manufacturers, and individual borrowers in Rajkot, Jamnagar, and Bhavnagar facing personal loan and unsecured debt stress. Explains banking regulations, RBI Master Directions, civil law protections under Section 60 CPC, local court defense in Rajkot, and structured One-Time Settlement (OTS) negotiations.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-rajkot.jpg",
-      "datePublished": "2026-09-02T10:00:00+05:30",
-      "dateModified": "2026-09-02T10:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-rajkot#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-rajkot#service",
-      "name": "SettleLoans - Loan Settlement Services in Rajkot & MSME Debt Defense",
-      "description": "Specialized legal debt settlement, Section 138 NI Act court defense, anti-harassment protection, and advocate-led One-Time Settlement (OTS) negotiations for personal loans and unsecured business debts across Rajkot, Jamnagar, Bhavnagar, and the Saurashtra industrial corridor.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-rajkot",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-rajkot.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Dr. Yagnik Road / Race Course Ring Road",
-        "addressLocality": "Rajkot",
-        "addressRegion": "Gujarat",
-        "postalCode": "360001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshbhai Patel"
-        },
-        "datePublished": "2026-06-14",
-        "reviewBody": "I run an iron foundry in Aji GIDC Rajkot. High material costs and delayed OEM dues caused severe cash flow drops. I had ₹28 Lakhs in loans across two personal accounts and one credit line. SettleLoans stepped in and spoke to the bank's Zonal Stressed Asset Committee. They agreed on a One-Time Settlement of ₹11.2 Lakhs. All collection harassment stopped, and I got my stamped No Dues Certificate in 30 days.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
-      },
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "Mansukhbhai Vaghani"
-        },
-        "datePublished": "2026-07-08",
-        "reviewBody": "I faced cancelled orders in my auto parts workshop at Shapar-Veraval GIDC. I defaulted on ₹14.5 Lakhs of personal loans with three NBFCs. Recovery agents began visiting my home. SettleLoans issued cease-and-desist notices under RBI rules. They handled Section 138 notices in Rajkot courts and secured a 58% principal waiver through OTS.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
-      },
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "Bhavik Dalsania"
-        },
-        "datePublished": "2026-05-22",
-        "reviewBody": "Our brass export unit in Jamnagar faced shipping delays. We defaulted on personal credit lines used to run the factory. SettleLoans advocates defended us at the Chief Judicial Magistrate court in Rajkot. They showed our genuine commercial hardship. They closed the debt out of court with full case withdrawal and a clean CIBIL update.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
-      },
-      {
-        "@type": "Review",
-        "author": {
-          "@type": "Person",
-          "name": "Dharmendrasinh Jadeja"
-        },
-        "datePublished": "2026-08-11",
-        "reviewBody": "I am a hardware trader on Dhebar Road. Tight cash flow led to defaults on my HDFC and Bajaj personal loans. SettleLoans gave clear legal help. They waived all penal interest and merged my dues. They settled the debt at a 52% discount directly with the bank's SARB branch.",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
-      }
-    ]
-  },
-  {
     "@type": "FAQPage",
     "@id": "https://www.settleloans.in/personal-loan-settlement-rajkot#faq",
     "mainEntity": [
@@ -318,26 +212,12 @@ const jsonLdGraph = {
         "name": "What is the timeline for receiving the No Dues Certificate and CIBIL score restoration?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Under RBI Circular RBI/2023-24/60, lenders must deliver your No Dues Certificate within 30 days. If they delay, they must pay ₹5,000 per day. Credit bureaus then mark the account as 'Settled' with ₹0 balance. You can rebuild your score to 750+ within 18 to 24 months."
+          "text": "There is no RBI-mandated NDC timeline for an unsecured personal loan, so ask for your No Dues Certificate in writing after payment (RBI Circular RBI/2023-24/60 covers property documents on secured loans). Credit bureaus then mark the account as 'Settled' with ₹0 balance. You can rebuild your score to 750+ within 18 to 24 months."
         }
       }
     ]
   },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -429,7 +309,7 @@ export default function PersonalLoanSettlementRajkotPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -671,7 +551,7 @@ export default function PersonalLoanSettlementRajkotPage() {
                 Your settlement letter must come on official bank letterhead. It must show reference numbers, bank seals, and officer signatures. It must include your loan numbers and PAN details. It should list the agreed amount clearly. A specific clause must promise to withdraw all court cases in Rajkot.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under RBI Circular RBI/2023-24/60, banks must issue your No Dues Certificate within 30 days. They must pay ₹5,000 per day for any delay. Credit bureaus then mark the loan as &apos;Settled&apos; with ₹0 balance. You can rebuild your CIBIL score to 750+ over 18 to 24 months.
+                There is no RBI-mandated NDC timeline for an unsecured personal loan, so ask your bank for the No Dues Certificate in writing after payment (RBI Circular RBI/2023-24/60 covers property documents on secured loans). Credit bureaus then mark the loan as &apos;Settled&apos; with ₹0 balance. You can rebuild your CIBIL score to 750+ over 18 to 24 months.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">

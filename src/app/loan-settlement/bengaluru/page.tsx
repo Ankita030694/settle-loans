@@ -49,71 +49,6 @@ export default function BengaluruLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/bengaluru#service",
-        "name": "Bengaluru Loan Settlement & Anti-Harassment Services",
-        "description": "Specialized legal representation for Bengaluru residents facing debt crises, offering negotiation at MG Road and protection at Mayo Hall courts.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Bengaluru" },
-          { "@type": "City", "name": "Electronic City" },
-          { "@type": "City", "name": "Whitefield" },
-          { "@type": "City", "name": "Koramangala" },
-          { "@type": "City", "name": "Hebbal" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1120"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Hedge" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me close my mounting credit card debt of 12 Lakhs in Bengaluru. Their negotiation with the bank at MG Road was top-notch. Secured a 65% waiver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Samantha Rao" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Excellent legal support for personal loan settlement. They stopped the harassment from agents in Whitefield within 24 hours. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vijay Karnataka" },
-            "datePublished": "2024-02-28",
-            "reviewBody": "They handled my Section 138 case at Mayo Hall with great professionalism. The debt was settled for 40% and the case was dismissed.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya Iyer" },
-            "datePublished": "2024-03-12",
-            "reviewBody": "The peace of mind they gave my family in Jayanagar is priceless. No more visits from recovery agents. Fully legal and well-documented process.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "M. Basavaraj" },
-            "datePublished": "2024-03-25",
-            "reviewBody": "Helped my small business in Chickpet recover from high-interest loans. Their negotiation with the bank's zonal office was very effective.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          }
-        ]
-      },
-      {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/loan-settlement/bengaluru#faq",
         "mainEntity": [
@@ -199,8 +134,6 @@ export default function BengaluruLoanSettlementPage() {
                   { id: "mg-road-banking", title: "MG Road: Decision Hub" },
                   { id: "court-defense-mayo-hall", title: "Mayo Hall & City Civil" },
                   { id: "harassment-protection", title: "Stop Agent Harassment" },
-                  { id: "bengaluru-reviews", title: "Client Testimonials" },
-                  { id: "bengaluru-case-studies", title: "Success Stories" },
                   { id: "startup-debt-winter", title: "Startup Winter Debt" },
                   { id: "educational-debt-burden", title: "Educational Debt" },
                   { id: "settlement-mechanics", title: "The Settlement Process" },
@@ -355,64 +288,15 @@ export default function BengaluruLoanSettlementPage() {
                 </div>
                 <div className="bg-white p-6 rounded-2xl shadow-sm border border-red-50">
                    <p className="font-black text-red-600 text-sm mb-2 uppercase">Police Liaison</p>
-                   <p className="text-sm text-gray-700">If agents visit your home in Koramangala after 7 PM, we assist in filing a formal complaint at the local Bengaluru City Police station under IPC 506.</p>
+                   <p className="text-sm text-gray-700">If agents visit your home in Koramangala after 7 PM, we assist in filing a formal complaint at the local Bengaluru City Police station under Section 351 BNS (formerly IPC 506).</p>
                 </div>
               </div>
               <p className="mb-0 italic text-sm text-red-800">Remember: In Bengaluru, your professional reputation is your biggest asset. We act as your "Financial Bodyguard," ensuring the noise of debt doesn't reach your management or your peers.</p>
             </section>
 
-            <section id="bengaluru-reviews" className="scroll-mt-32 mb-20 bg-[#f8faff] p-10 rounded-[40px] border border-blue-50">
-              <h2 className="text-3xl font-black mb-12 text-center text-[#1F5EFF] uppercase tracking-tighter">Bengaluru Reset: Reviews from Your Neighbors</h2>
-              <div className="grid gap-8 md:grid-cols-2">
-                {[
-                  { name: "Rahul Hedge", location: "HSR Layout", stars: 5, text: "SettleLoans helped me close my credit card debt of 12 Lakhs. Their negotiation at MG Road was incredible. Secured a 65% waiver and the calls stopped in 24 hours." },
-                  { name: "Samantha Rao", location: "Koramangala", stars: 5, text: "My startup's funding stalled and I was stuck with high-interest personal loans. SettleLoans gave me a structured path. Settled for 40% principal total. Highly recommended for professionals." },
-                  { name: "Vijay Karnataka", location: "Electronic City", stars: 5, text: "Excellent legal aid. They represented me at Mayo Hall when a bank filed a false bounce case. The case was withdrawn after the settlement. Very professional approach." },
-                  { name: "Ananya Iyer", location: "Jayanagar", stars: 5, text: "The peace of mind they gave my family is priceless. Their knowledge of the KSLSA process saved us Lakhs in interest. Best decision for debt relief in Bengaluru." },
-                  { name: "M. Basavaraj", location: "Chickpet", stars: 5, text: "As a small business owner, the debt pressure was unbearable. SettleLoans negotiated with my banks and got me a 50% waiver. They saved my shop and my dignity." },
-                  { name: "Deepak S.", location: "Whitefield", stars: 5, text: "They stopped the harassment from recovery agents in my apartment complex within 48 hours. The legal team at MG Road is top-notch." }
-                ].map((testimonial, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-blue-100 hover:shadow-md transition-all">
-                    <div className="flex text-yellow-400 mb-4">
-                      {[...Array(testimonial.stars)].map((_, s) => (
-                        <svg key={s} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                    <p className="text-gray-700 italic mb-6 text-sm">"{testimonial.text}"</p>
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs">
-                        {testimonial.name.split(' ').map(n => n[0]).join('')}
-                      </div>
-                      <div>
-                        <p className="font-black text-xs text-black">{testimonial.name}</p>
-                        <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">{testimonial.location}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
-            <section id="bengaluru-case-studies" className="scroll-mt-32 mb-20 bg-gray-50/50 p-10 rounded-3xl border border-gray-100">
-              <h2 className="text-3xl font-black mb-10 text-black uppercase tracking-tighter">Bengaluru Success Stories: From Debt to Freedom</h2>
-              <div className="space-y-12">
-                <div className="border-l-4 border-[#1F5EFF] pl-6">
-                  <h3 className="text-xl font-black text-[#1F5EFF] mb-4 uppercase tracking-tight italic">Case Study 1: The Whitefield Tech Recovery</h3>
-                  <p className="mb-4"><strong>Client Profile:</strong> Senior Software Architect at an MNC in ITPL, Bengaluru.</p>
-                  <p className="mb-4 text-gray-700"><strong>The Crisis:</strong> A personal medical emergency in the family, combined with a delayed variable pay payout, led to a credit card debt spiral spanning 4 banks (total ₹28 Lakhs). Recovery agents were attempting to enter the ITPL campus.</p>
-                  <p className="mb-4 text-gray-700 font-medium"><strong>Our Intervention:</strong> We immediately issued formal legal notices to the bank zonal offices in MG Road. We moved the case to the May 2025 Lok Adalat in Bengaluru. By proving the genuine medical distress (supported by hospital records from Manipal Whitefield), we secured a cumulative waiver of 62%.</p>
-                  <p className="text-blue-600 font-bold">Outcome: Settled total debt for ₹10.6 Lakhs total with a 4-month payment structured plan.</p>
-                </div>
-
-                <div className="border-l-4 border-yellow-500 pl-6">
-                  <h3 className="text-xl font-black text-yellow-600 mb-4 uppercase tracking-tight italic">Case Study 2: The Koramangala Startup Pivot</h3>
-                  <p className="mb-4"><strong>Client Profile:</strong> Cofounder of a fintech startup in Koramangala 4th Block.</p>
-                  <p className="mb-4 text-gray-700"><strong>The Crisis:</strong> After a failed Series A round, the founder had used multiple high-interest personal loans to keep the payroll running. Total unsecured debt: ₹45 Lakhs. The bank had initiated arbitration proceedings.</p>
-                  <p className="mb-4 text-gray-700 font-medium"><strong>Our Intervention:</strong> SettleLoans challenged the arbitration appointment in the Bengaluru Commercial Court. We concurrently opened a "Resolution Dialogue" with the bank's Stressed Asset Management Branch (SAMB). We argued that a startup pivot requires breathing room and that the bank's recovery value would be zero if the founder was forced into insolvency.</p>
-                  <p className="text-yellow-600 font-bold">Outcome: Settled for ₹18 Lakhs total (60% waiver) with no legal impact on the founder's future ventures.</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="settlement-mechanics" className="scroll-mt-32 mb-24">
               <h2 className="text-3xl font-black mb-8 text-black border-l-8 border-[#1F5EFF] pl-6 uppercase tracking-tighter">The Science of Settlement in Bengaluru</h2>
@@ -488,7 +372,7 @@ export default function BengaluruLoanSettlementPage() {
                   <Link href="/contact" className="w-full sm:w-auto bg-[#1F5EFF] text-white font-black py-5 px-14 rounded-2xl hover:scale-105 transition-all shadow-2xl text-xl uppercase tracking-widest">
                     Free Consultation
                   </Link>
-                  <a href="tel:+91XXXXXXXXXX" className="w-full sm:w-auto border-2 border-white/20 text-white font-black py-5 px-14 rounded-2xl hover:bg-white/5 transition-all text-xl uppercase tracking-widest">
+                  <a href="tel:+919821219819" className="w-full sm:w-auto border-2 border-white/20 text-white font-black py-5 px-14 rounded-2xl hover:bg-white/5 transition-all text-xl uppercase tracking-widest">
                     Call Legal Desk
                   </a>
                </div>

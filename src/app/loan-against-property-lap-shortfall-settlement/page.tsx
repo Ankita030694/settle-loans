@@ -125,120 +125,14 @@ const jsonLdGraph = {
       "headline": "Loan Against Property (LAP) Shortfall Settlement: Settle Post-Auction Residual Debt & Unsecured Shortfall under SARFAESI & DRT Rules",
       "description": "An exhaustive analysis of post-mortgage recovery law in India. Explains statutory conversion of secured debt to unsecured monetary claims, 3-year limitation periods in DRT under Article 55/113, SARFAESI distress auction fraud, and strategies for extinguishing post-auction shortfall claims through advocate representation.",
       "image": "https://www.settleloans.in/images/infographics/loan-against-property-lap-shortfall-settlement.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-against-property-lap-shortfall-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-against-property-lap-shortfall-settlement#service",
-      "name": "SettleLoans - LAP Shortfall Debt Settlement & DRT Defense Advisory",
-      "description": "Specialized legal representation and banking conciliation services for borrowers facing post-auction Loan Against Property (LAP) shortfall claims, SARFAESI deficit recovery notices, and DRT recovery suits across Indian commercial banks and housing finance companies.",
-      "url": "https://www.settleloans.in/loan-against-property-lap-shortfall-settlement",
-      "image": "https://www.settleloans.in/images/infographics/loan-against-property-lap-shortfall-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1940",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Chawla"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "State Bank of India auctioned our shop under SARFAESI for ₹62 Lakhs against our ₹95 Lakhs LAP loan. The bank then sent a DRT notice for the ₹33 Lakhs shortfall. SettleLoans proved SBI broke Rule 8(6) notice rules and undervalued our shop. The bank agreed to settle the entire remaining debt for just ₹4 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep R. Nair"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "HDFC Bank sold our home at a distress price and demanded ₹18 Lakhs more. SettleLoans showed that over 3 years had passed since the sale without a court filing. The shortfall was barred by the Limitation Act. The bank closed the loan at ₹0 and gave us an NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Bajaj Housing Finance sold our plot and claimed a ₹48 Lakhs deficit with penal interest. SettleLoans challenged the private arbitrator appointment under RBI rules. The lender dropped the case and accepted an easy settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Kothari"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Kotak Mahindra Bank auctioned my warehouse and demanded ₹27 Lakhs extra. SettleLoans advocates stepped in and stopped agent calls. They talked to the bank's settlement committee and waived our entire balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -326,21 +220,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -432,7 +312,7 @@ export default function LoanAgainstPropertyShortfallSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -763,7 +643,7 @@ export default function LoanAgainstPropertyShortfallSettlementPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must return all property papers and issue an NDC within 30 days. Any delay beyond 30 days requires the bank to pay ₹5,000 per day in payout.
+                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must return all original property papers within 30 days of full repayment or settlement, and a delay caused by the lender beyond 30 days requires it to pay ₹5,000 per day. The circular sets no timeline for the NDC itself, so get that commitment in writing.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The bank will also update credit bureaus to show a ₹0 balance. This stops default flags. This allows you to rebuild your CIBIL score back to 750+ over 18 to 24 months.

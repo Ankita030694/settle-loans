@@ -19,7 +19,6 @@ const tocItems = [
   { id: 'document-checklist', title: 'Document Checklist for a Waiver' },
   { id: 'negotiation-tactics', title: 'How to Negotiate a Waiver' },
   { id: 'escalation-matrix', title: 'Banking Ombudsman Escalation Matrix' },
-  { id: 'success-stories', title: 'Successful Waiver Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' },
 ];
 
@@ -47,7 +46,7 @@ export default function LoanForeclosureWaiverPage() {
         "@id": "https://www.settleloans.in/loan-foreclosure-prepayment-charges-waiver/#article",
         "headline": "Loan Foreclosure and Prepayment Charges Waiver: Negotiation Guide",
         "description": "Learn how to waive foreclosure charges and negotiate your loan pre-closure penalty using RBI guidelines and proven tactics.",
-        "author": { "@type": "Organization", "name": "SettleLoans" }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -62,43 +61,6 @@ export default function LoanForeclosureWaiverPage() {
           { "@type": "Question", "name": "Can I get a waiver if I pay off my loan from my own savings?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Banks are much more likely to waive charges if they know the foreclosure is funded from your own savings rather than by borrowing from a competitor." } },
           { "@type": "Question", "name": "How long does a bank take to process a foreclosure request?", "acceptedAnswer": { "@type": "Answer", "text": "A foreclosure request typically takes 7 to 15 working days to process, after which you should receive your No Objection Certificate (NOC) and any original collateral documents." } },
           { "@type": "Question", "name": "What should I do if the bank refuses to waive illegal foreclosure charges?", "acceptedAnswer": { "@type": "Answer", "text": "If a bank applies charges against RBI guidelines (e.g., on a floating rate individual loan), escalate the matter to the Banking Ombudsman or hire legal help to send a formal notice." } }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Loan Foreclosure Negotiation Services",
-        "description": "Expert assistance to help you waive foreclosure charges and negotiate loan pre-closure penalties.",
-        "brand": { "@type": "Brand", "name": "SettleLoan" },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "194"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Amit K." },
-            "reviewBody": "They helped me waive the 4% penalty on my business loan. Fantastic service!"
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Sneha R." },
-            "reviewBody": "My bank was illegally charging me on a floating rate loan. One legal notice from SettleLoan and the charges vanished."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "reviewBody": "Saved thousands on my personal loan pre-closure penalty. Highly recommend their negotiation tactics."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Neha P." },
-            "reviewBody": "The branch manager refused to listen to me, but the lawyers got the penalty reduced to zero within a week."
-          }
         ]
       }
     ]
@@ -325,56 +287,7 @@ export default function LoanForeclosureWaiverPage() {
             </div>
 
             {/* Review / Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Successful Waiver Stories</h2>
-              <p className="text-lg leading-relaxed mb-6 text-gray-700">Here is how we helped borrowers beat the banks at their own game and secure massive fee waivers.</p>
-
-              <div className="grid md:grid-cols-2 gap-8 my-8">
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      AM
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E]">Amit K., Business Owner</h3>
-                      <div className="flex gap-1 text-yellow-400 mt-1">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 text-lg mb-6">"The bank refused to waive the 4% penalty on my business loan. After SettleLoan sent a legally drafted escalation to the regional head, the entire penalty was dropped."</p>
-                  <div className="flex gap-4">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-sm font-bold">Penalty Asked: ₹1.2L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-sm font-bold">Paid: ₹0</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SR
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E]">Sneha R., IT Professional</h4>
-                      <div className="flex gap-1 text-yellow-400 mt-1">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 text-lg mb-6">"My NBFC tried to charge me a 3% pre-closure fee on a floating personal loan. SettleLoan pointed out the RBI circular violation, and the NBFC backed down immediately."</p>
-                  <div className="flex gap-4">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-sm font-bold">Penalty Asked: ₹45k</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-sm font-bold">Paid: ₹0</span>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

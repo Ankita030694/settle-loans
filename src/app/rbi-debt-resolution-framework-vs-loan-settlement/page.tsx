@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "RBI Debt Resolution Framework vs Loan Settlement: Strategic Restructuring vs OTS Haircut Analysis",
       "description": "A comprehensive regulatory, financial, and legal comparison between loan restructuring under RBI Master Directions on Resolution of Stressed Assets and One-Time Settlement (OTS) debt compromise. Details eligibility criteria, tenure modifications, moratoriums, CIBIL credit score impact, bank provisioning economics, and Net Present Value recovery formulas.",
       "image": "https://www.settleloans.in/images/infographics/rbi-debt-resolution-framework-vs-loan-settlement.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/rbi-debt-resolution-framework-vs-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/rbi-debt-resolution-framework-vs-loan-settlement#service",
-      "name": "SettleLoans - RBI Debt Resolution & Loan Settlement Legal Advisory",
-      "description": "Specialized legal representation and financial debt defense advisory helping retail, SME, and corporate borrowers navigate the RBI Prudential Resolution Framework, loan restructuring, and high-haircut One-Time Settlements across India.",
-      "url": "https://www.settleloans.in/rbi-debt-resolution-framework-vs-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/rbi-debt-resolution-framework-vs-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2580",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Virendra Singhania"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Our firm had ₹65 Lakhs in working capital loans with State Bank of India. Supply chain delays hit our cash flow. The bank threatened NPA classification. SettleLoans reviewed our books. They proved our revenue drop was short term. They set up an RBI Resolution Framework restructuring. We got an 18-month tenure extension and a 6-month interest pause. Our account stayed standard. Our business survived.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Kulkarni"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "Severe illness caused permanent income loss. I could not pay my ₹18 Lakh personal loan and cards across HDFC and ICICI. SettleLoans advised against restructuring. They showed that loan extension adds heavy interest on lost income. Their legal team negotiated an OTS settlement. I got a 68% principal waiver and total debt freedom.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "I was unsure between loan restructuring and an OTS settlement on my Axis Bank business loan of ₹32 Lakhs. SettleLoans calculated the Net Present Value recovery numbers. They audited the loan terms. They spoke to the bank zonal committee. We got an official OTS sanction letter for ₹9.5 Lakhs. The bank dropped all legal notices in 30 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh Gill"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Punjab National Bank sent a SARFAESI demand notice on my commercial loan of ₹80 Lakhs. SettleLoans halted recovery action. They ran a business viability study. They set up an RBI restructuring plan. This converted overdue interest into a funded loan (FITL). It fully saved my property from auction.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -312,21 +206,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -418,7 +298,7 @@ export default function RbiDebtResolutionFrameworkVsLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -851,7 +731,7 @@ export default function RbiDebtResolutionFrameworkVsLoanSettlementPage() {
                     <span>Collateral Release and 30-Day NDC Delivery</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under RBI Circular RBI/2023-24/60, the bank must return all original property title deeds and guarantee discharges. It must deliver your No Dues Certificate within 30 days of final payment.
+                    Under RBI Circular RBI/2023-24/60, the bank must return all original property title deeds within 30 days of full repayment or settlement, with ₹5,000 per day compensation for delay it causes. The circular sets no No Dues Certificate timeline, so ask for your NDC and any guarantee discharges in writing.
                   </p>
                 </div>
               </div>
@@ -1132,7 +1012,7 @@ export default function RbiDebtResolutionFrameworkVsLoanSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

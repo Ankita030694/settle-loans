@@ -53,42 +53,11 @@ export default function LoanMortgageAgreementsPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-loan-and-mortgage-agreements#article",
                 "headline": "Best Lawyer for Loan and Mortgage Agreements: Drafting, Reviewing, and Enforcing Secure Lending in India",
                 "description": "Comprehensive legal guide on drafting loan agreements, types of mortgages in India, registration requirements, and protecting lender and borrower rights.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Documentation Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-and-mortgage-agreements#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-and-mortgage-agreements#product",
-                "name": "Legal Documentation & Mortgage Advisory Service",
-                "description": "Specialized legal services for drafting, vetting, and registering complex loan and mortgage instruments.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh V." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Excellent drafting service. They identified several loopholes in the mortgage deed that could have cost us dearly. Highly recommended.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera T." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Professional and thorough. They handled the registration and stamping process seamlessly for our commercial property loan.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -125,7 +94,6 @@ export default function LoanMortgageAgreementsPage() {
         { id: "commercial-loans", title: "Commercial Instruments" },
         { id: "dispute-resolution", title: "Litigation Risk" },
         { id: "why-lawyer", title: "The Legal Edge" },
-        { id: "success-stories", title: "Review Snippets" },
         { id: "faq-section", title: "Agreement FAQs" }
     ];
 
@@ -371,60 +339,7 @@ export default function LoanMortgageAgreementsPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Proof of Precision: Successful Documentation Cases
-                            </h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh V.",
-                                        loc: "Pune",
-                                        type: "Commercial Mortgage",
-                                        outcome: "Prior Interest Secured",
-                                        story: "We were lending to a tech firm. SettleLoans drafted an English Mortgage that gave us priority over subsequent bank claims when the firm defaulted. Their registration process was flawless."
-                                    },
-                                    {
-                                        name: "Meera T.",
-                                        loc: "Delhi NCR",
-                                        type: "Private Finance Debt",
-                                        outcome: "Arbitration Win",
-                                        story: "The borrower contested the interest rate. Because the arbitration clause was perfectly drafted, we got an interim order to freeze their accounts within 15 days, forcing a quick settlement."
-                                    },
-                                    {
-                                        name: "Karan S.",
-                                        loc: "Mumbai",
-                                        type: "Redrafting of NPA",
-                                        outcome: "Restructuring Success",
-                                        story: "Our previous lawyer used a generic template. SettleLoans redrafted the agreement to include personal guarantees, which gave us the leverage we needed for a successful restructuring."
-                                    },
-                                    {
-                                        name: "Anjali P.",
-                                        loc: "Hyderabad",
-                                        type: "RERA Compliance",
-                                        outcome: "Compliant Drafting",
-                                        story: "As a builder, I needed a loan agreement that satisfied both the HNI lender and RERA authorities. SettleLoans balanced both needs with a complex escrow-based mortgage deed."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase tracking-tighter">
-                                            <span className="block text-blue-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                        <div className="mt-4 text-yellow-400 text-sm">★★★★★</div>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faq-section" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

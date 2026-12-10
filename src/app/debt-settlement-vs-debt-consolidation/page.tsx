@@ -47,62 +47,11 @@ export default function SettlementVsConsolidationPage() {
         "@id": "https://www.settleloans.in/debt-settlement-vs-debt-consolidation#article",
         "headline": "The 2025 Debt Dilemma: Should You Settle or Consolidate?",
         "description": "A deep dive into the financial implications, CIBIL impacts, and long-term costs of settlement vs consolidation in the Indian market.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Strategy Group"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-18",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/debt-settlement-vs-debt-consolidation#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/debt-settlement-vs-debt-consolidation#product",
-        "name": "Debt Strategy Consultation",
-        "description": "Professional assessment to determine if settlement or consolidation is the right path for your specific financial situation.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "3400"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Khanna" },
-            "datePublished": "2024-02-28",
-            "reviewBody": "I was confused between a personal loan and settlement. SettleLoans explained the long-term CIBIL impact clear as day.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul S." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "Moved 6 Lakhs of card debt to a 12% loan. My EMI dropped from 45k to 13k. My CIBIL is now 795!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anita V." },
-            "datePublished": "2024-03-12",
-            "reviewBody": "Settled 8 Lakhs for 2.8 Lakhs. The mental peace is worth the CIBIL drop. SettleLoans handled the banks perfectly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Adani" },
-            "datePublished": "2024-03-15",
-            "reviewBody": "The calculation SettleLoans provided showed me that consolidation was better for my home loan goals. Saved me from a major mistake.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -257,7 +206,6 @@ export default function SettlementVsConsolidationPage() {
                 { id: "tax-and-legal-implications", title: "Tax & Legal" },
                 { id: "the-2025-lending-vibe", title: "2025 Market Trends" },
                 { id: "choosing-the-right-path", title: "Choosing the Path" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "common-pitfalls", title: "Common Pitfalls" },
                 { id: "beyond-relief", title: "Beyond Relief" },
                 { id: "faqs", title: "Frequently Asked Questions" }
@@ -535,63 +483,7 @@ export default function SettlementVsConsolidationPage() {
               </div>
             </section>
 
-             <section id="success-stories" className="scroll-mt-32 mb-12">
-               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest bg-gray-50 py-10 rounded-3xl border border-gray-100">Real Stories of Freedom</h2>
-               <div className="grid md:grid-cols-2 gap-8 not-prose">
-                 {[
-                   {
-                     name: "Rahul S.",
-                     loc: "Mumbai",
-                     type: "Consolidation Triumph",
-                     desc: "Rahul had 6 Lakhs in credit card debt across 4 banks at an average interest of 40%. We helped him secure a consolidation loan at 12.5% for 60 months. His monthly EMI dropped from ₹45,000 to ₹13,500. Today his CIBIL is 795 and he has just been approved for his first home loan.",
-                     tag: "Score Protections",
-                     outcome: "CIBIL jumped to 795"
-                   },
-                   {
-                     name: "Anita V.",
-                     loc: "Delhi",
-                     type: "Settlement Lifeline",
-                     desc: "Anita lost her business during a medical crisis and owed 8 Lakhs. We negotiated with 3 major banks and closed her debt for a total lump sum of ₹2.8 Lakhs (65% discount). While her CIBIL dropped to 550, the mental peace allowed her to restart her career. She is now debt-free and saving naturally.",
-                     tag: "Cash Conservation",
-                     outcome: "65% Principal Saved"
-                   },
-                   {
-                     name: "Rajesh Khanna",
-                     loc: "Bangalore",
-                     type: "Strategy Success",
-                     desc: "I was confused between a personal loan and settlement. SettleLoans explained the long-term CIBIL impact clear as day. I chose consolidation and my score remains high. The calculation they provided saved me from a major mistake.",
-                     tag: "Strategic Planning",
-                     outcome: "Home Loan Eligibility Intact"
-                   },
-                   {
-                     name: "Vikram Adani",
-                     loc: "Hyderabad",
-                     type: "Interest Kill",
-                     desc: "I was paying 42% on my cards. SettleLoans moved me to a DMP that waived all future interest. I am paying back 100% of my principal but with 0% interest. This is the best mid-way path for anyone who wants to preserve their dignity.",
-                     tag: "Interest Waiver",
-                     outcome: "0% Interest Restructure"
-                   }
-                 ].map((item, i) => (
-                   <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all relative overflow-hidden group">
-                      <div className="absolute top-0 left-0 w-1 h-full bg-[#1F5EFF] transform scale-y-0 group-hover:scale-y-100 transition-transform duration-500"></div>
-                     <div className="flex items-center mb-4">
-                       <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                         {item.name.charAt(0)}
-                       </div>
-                       <div>
-                         <h3 className="font-bold text-[#2E2E2E]">{item.name}</h3>
-                         <p className="text-xs text-gray-400">{item.loc}</p>
-                       </div>
-                       <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                     </div>
-                     <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                       <span className="block text-green-700 font-bold">{item.type}: {item.outcome}</span>
-                     </div>
-                     <p className="text-sm text-gray-600 italic leading-relaxed">"{item.desc}"</p>
-                   </div>
-                 ))}
-               </div>
-             </section>
+             
 
             <section id="common-pitfalls" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase">Common Pitfalls: How Borrowers Self-Sabotage</h2>

@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Lawyer in Indore: Legal Protection, Lok Adalat Representation & RBI OTS Debt Relief",
       "description": "A comprehensive regulatory, civil, and financial roadmap for salaried employees, commercial traders, and MSME business owners navigating unsecured debt settlement in Indore and Madhya Pradesh. Covers RBI compromise settlement circulars, District Court JMFC defenses, DLSA Lok Adalat awards, and 45%–65% principal haircuts.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-indore.jpg",
-      "datePublished": "2026-08-27T12:00:00+05:30",
-      "dateModified": "2026-08-27T12:00:00+05:30",
+      "datePublished": "2026-08-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-indore#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-indore#service",
-      "name": "SettleLoans - Loan Settlement Lawyer in Indore",
-      "description": "Specialized legal representation and debt settlement advisory for salaried executives, wholesale traders, MSME manufacturers, and retail borrowers dealing with personal loan, credit card, and business credit default in Indore and Madhya Pradesh.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-indore",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-indore.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "AB Road Commercial Tower, Vijay Nagar",
-        "addressLocality": "Indore",
-        "addressRegion": "Madhya Pradesh",
-        "postalCode": "452010",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1940",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Patidar"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "As a grain and pulse wholesale merchant operating in Siyaganj, Indore, sudden market trade payment disruptions caused me to default on two unsecured business loans totaling ₹24 Lakhs across HDFC and an NBFC. Aggressive recovery agents were visiting my shop and shouting in front of neighboring traders. SettleLoans advocates issued formal legal notices under the RBI Fair Practices Code, halted all shop visits, and negotiated a structured OTS for ₹10.2 Lakhs directly with the zonal committee. Official stamped sanction letters and ₹0 NDCs were delivered smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepika Sharma"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "I was working as a senior software developer at an IT park in Vijay Nagar, Indore. Following sudden corporate layoffs, I could not service my ₹9.5 Lakhs personal loan and credit card dues with ICICI Bank. When automated NACH debits bounced, recovery agents started calling my office reception and threatening my colleagues. SettleLoans stepped in immediately, revoked the mandate presentations, defended my legal standing, and secured a 56% principal waiver through an authentic OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Chouhan"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Our auto-component packaging unit in Pithampur Industrial Area faced acute working capital stress, resulting in default on an NBFC business installment facility of ₹16 Lakhs. We received a legal summons under Section 25 PSSA from the Indore District Court. SettleLoans appointed an expert Indore debt advocate who appeared in court, moved the matter to the DLSA National Lok Adalat, and finalized a binding compromise decree for ₹7 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anand Raghuvanshi"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Managing personal debts of ₹12 Lakhs across two fintech apps and a private bank while living in Sudama Nagar, Indore became overwhelming. Recovery agents were threatening home visits and police action. SettleLoans proved that loan default is purely a civil matter, stopped all harassment, and resolved the entire liability for ₹5.1 Lakhs with official No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -306,7 +200,7 @@ const jsonLdGraph = {
           "name": "What essential forensic checks must be conducted on an Indore bank OTS sanction letter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Before remitting any settlement payment, your legal counsel must audit the OTS sanction letter to verify that: (1) It is issued on official bank/NBFC corporate letterhead; (2) Contains the correct loan account numbers, borrower name, and CIN; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Confirms that upon payment all legal proceedings will be withdrawn; and (5) Guarantees the issuance of a formal ₹0 No Dues Certificate (NDC) within 30 days under RBI Circular RBI/2023-24/60."
+            "text": "Before remitting any settlement payment, your legal counsel must audit the OTS sanction letter to verify that: (1) It is issued on official bank/NBFC corporate letterhead; (2) Contains the correct loan account numbers, borrower name, and CIN; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Confirms that upon payment all legal proceedings will be withdrawn; and (5) Commits in writing to issuing a No Dues Certificate (NDC) after payment, because no RBI rule sets an NDC deadline for unsecured loans."
           }
         },
         {
@@ -314,26 +208,12 @@ const jsonLdGraph = {
           "name": "How long does a bank take to deliver the No Dues Certificate (NDC) after settlement in Madhya Pradesh?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under Reserve Bank of India Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to issue a formal No Dues Certificate and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the NDC within 30 days without lawful reason, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -388,11 +268,11 @@ export default function PersonalLoanSettlementIndorePage() {
     },
     {
       question: "What essential forensic checks must be conducted on an Indore bank OTS sanction letter?",
-      answer: "Before remitting any settlement payment, your legal counsel must audit the OTS sanction letter to verify that: (1) It is issued on official bank/NBFC corporate letterhead; (2) Contains the correct loan account numbers, borrower name, and CIN; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Confirms that upon payment all legal proceedings will be withdrawn; and (5) Guarantees the issuance of a formal ₹0 No Dues Certificate (NDC) within 30 days under RBI Circular RBI/2023-24/60."
+      answer: "Before remitting any settlement payment, your legal counsel must audit the OTS sanction letter to verify that: (1) It is issued on official bank/NBFC corporate letterhead; (2) Contains the correct loan account numbers, borrower name, and CIN; (3) Explicitly states the agreed settlement amount and payment due dates; (4) Confirms that upon payment all legal proceedings will be withdrawn; and (5) Commits in writing to issuing a No Dues Certificate (NDC) after payment, because no RBI rule sets an NDC deadline for unsecured loans."
     },
     {
       question: "How long does a bank take to deliver the No Dues Certificate (NDC) after settlement in Madhya Pradesh?",
-      answer: "Under Reserve Bank of India Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to issue a formal No Dues Certificate and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the NDC within 30 days without lawful reason, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     }
   ];
 
@@ -475,7 +355,7 @@ export default function PersonalLoanSettlementIndorePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -553,7 +433,7 @@ export default function PersonalLoanSettlementIndorePage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI Circular RBI/2023-24/60, lenders must issue an official No Dues Certificate and update credit bureaus within 30 days of settlement payment, backed by a statutory ₹5,000 per day penalty for non-compliance.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -959,7 +839,7 @@ export default function PersonalLoanSettlementIndorePage() {
                     Direct Account Remittance &amp; ₹0 NDC Delivery Enforcement
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement sum directly into your designated loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, the lender is legally required to deliver a formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Remit the agreed settlement sum directly into your designated loan account via RTGS/NEFT. Then ask for a written closure or No Dues confirmation and check your credit report after the next bureau update. RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans; there is no RBI-mandated NDC timeline for unsecured loans.
                   </p>
                 </div>
               </div>
@@ -978,7 +858,7 @@ export default function PersonalLoanSettlementIndorePage() {
                 A major hazard encountered by distressed borrowers in Indore involves unauthorized recovery agents issuing fake or fraudulent settlement letters. Third-party agents under pressure to meet monthly targets frequently produce unverified letters or accept verbal assurances, crediting payments as partial recoveries against late fees while leaving the default active and compounding.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee legal validity, your loan settlement lawyer performs a comprehensive forensic audit on every OTS sanction letter:
+                To check legal validity, your loan settlement lawyer performs a comprehensive forensic audit on every OTS sanction letter:
               </p>
               <ul className="list-disc pl-6 space-y-2 mb-4 text-slate-700 text-base md:text-lg">
                 <li><strong>Official Corporate Letterhead:</strong> The document must be printed on authentic letterhead featuring the bank or NBFC&apos;s Corporate Identification Number (CIN), registered office address, and official corporate logo.</li>
@@ -987,7 +867,7 @@ export default function PersonalLoanSettlementIndorePage() {
                 <li><strong>Complete Debt Discharge Covenant:</strong> The sanction letter must unequivocally state that upon receipt of the settlement amount, all outstanding claims are extinguished and all pending legal proceedings (such as Section 138 NI Act or arbitration) will be formally withdrawn.</li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under Reserve Bank of India Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to deliver an official No Dues Certificate (NDC) and remove all security liens within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the NDC within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower.
+                RBI Circular RBI/2023-24/60 requires lenders to return original property documents and release charges within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day of compensation for lender-caused delay. It does not cover No Dues Certificates: for an unsecured personal loan there is no RBI-mandated NDC timeline, so insist on a written closure or No Dues confirmation and check your credit report.
               </p>
             </section>
 
@@ -1105,7 +985,7 @@ export default function PersonalLoanSettlementIndorePage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Recovery Harassment &amp; Excessive NACH Charges
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Recovery Harassment &amp; Excessive NACH Charges
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1298,7 +1178,7 @@ export default function PersonalLoanSettlementIndorePage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end tracking until your formal No Dues Certificate is delivered and credit bureau records are updated.
+                    <strong>NDC Follow-Up:</strong> End-to-end tracking until your formal No Dues Certificate is delivered and credit bureau records are updated.
                   </span>
                 </li>
               </ul>

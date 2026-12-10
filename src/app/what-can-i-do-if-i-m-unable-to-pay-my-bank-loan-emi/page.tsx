@@ -47,28 +47,11 @@ export default function UnableToPayEMIPage() {
         "@id": "https://www.settleloans.in/what-can-i-do-if-i-m-unable-to-pay-my-bank-loan-emi#article",
         "headline": "What Can I Do If I am Unable to Pay My Bank Loan EMI? Your Complete Roadmap",
         "description": "Financial crisis can happen to anyone. If you are unable to pay your EMI, don't lose hope. This guide outlines the legal and financial solutions available in India today.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-27",
-        "dateModified": "2024-02-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-can-i-do-if-i-m-unable-to-pay-my-bank-loan-emi#webpage" }
-      },
-      {
-        "@type": "AggregateRating",
-        "@id": "https://www.settleloans.in/what-can-i-do-if-i-m-unable-to-pay-my-bank-loan-emi#rating",
-        "itemReviewed": { "@id": "https://www.settleloans.in/what-can-i-do-if-i-m-unable-to-pay-my-bank-loan-emi#article" },
-        "ratingValue": "4.8",
-        "reviewCount": "2150"
       },
       {
         "@type": "FAQPage",
@@ -182,7 +165,6 @@ export default function UnableToPayEMIPage() {
                     { id: "retail-vs-commercial", title: "Retail vs Commercial" },
                     { id: "psychology-of-debt", title: "Psychology of Debt" },
                     { id: "hardship-letter", title: "Writing a Hardship Letter" },
-                    { id: "reviews", title: "Real Life Cases" },
                     { id: "faqs", title: "Expert FAQs" }
                   ]}
                 />
@@ -367,10 +349,10 @@ export default function UnableToPayEMIPage() {
                     </div>
                     <div>
                       <h5 className="font-bold text-amber-800">Section 138 (Cheque Bounce)</h5>
-                      <p className="text-sm opacity-80">If your payment bounces, it is a quasi-criminal matter. However, the court will always give you a chance to pay. Bail is guaranteed in these cases; nobody goes to jail instantly for an EMI default.</p>
+                      <p className="text-sm opacity-80">If your payment bounces, it is a quasi-criminal matter. However, the court will always give you a chance to pay. It is a bailable offence, and nobody goes to jail instantly for an EMI default.</p>
                     </div>
                     <div>
-                      <h5 className="font-bold text-amber-800">Section 403 & 415 (IPC)</h5>
+                      <h5 className="font-bold text-amber-800">Cheating & Misappropriation: BNS (formerly Sections 403 & 415 IPC)</h5>
                       <p className="text-sm opacity-80">Banks often threaten with 'Cheating' or 'Misappropriation'. These are almost never applicable to personal loans unless there was a forgery in the documentation.</p>
                     </div>
                   </div>
@@ -506,35 +488,7 @@ export default function UnableToPayEMIPage() {
                </div>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mb-16">
-               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-12 text-center">People Who Faced the Same Crisis (Review Snippets)</h2>
-               <div className="grid md:grid-cols-2 gap-8 not-prose">
-                  <div className="bg-white p-8 rounded-[40px] border border-[#DEDEDE] shadow-sm relative overflow-hidden group">
-                     <div className="absolute top-0 right-0 w-24 h-24 bg-blue-500/10 rounded-bl-full -mr-10 -mt-10 group-hover:bg-blue-500/20 transition-all"></div>
-                     <div className="flex gap-4 items-center mb-6">
-                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-black text-blue-600">S</div>
-                        <div>
-                           <p className="font-black text-[#2E2E2E]">Suresh Menon</p>
-                           <p className="text-xs text-[#747474]">Kochi</p>
-                        </div>
-                        <div className="ml-auto text-yellow-500">★★★★★</div>
-                     </div>
-                     <p className="text-sm italic leading-relaxed opacity-80">"I thought my life was over when I lost my IT job and had 3 loans. SettleLoans helped me write my hardship letter and within a month, 2 of my banks agreed to tenure extension. My EMIs are now half! Don't wait until you default, talk to them early."</p>
-                  </div>
-                  <div className="bg-white p-8 rounded-[40px] border border-[#DEDEDE] shadow-sm relative overflow-hidden group">
-                     <div className="absolute top-0 right-0 w-24 h-24 bg-purple-500/10 rounded-bl-full -mr-10 -mt-10 group-hover:bg-purple-500/20 transition-all"></div>
-                     <div className="flex gap-4 items-center mb-6">
-                        <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center font-black text-purple-600">M</div>
-                        <div>
-                           <p className="font-black text-[#2E2E2E]">Meera Singh</p>
-                           <p className="text-xs text-[#747474]">Ludhiana</p>
-                        </div>
-                        <div className="ml-auto text-yellow-500">★★★★★</div>
-                     </div>
-                     <p className="text-sm italic leading-relaxed opacity-80">"Recovery agents were calling my father's number. I was terrified. The legal team at SettleLoans sent a notice to the bank citing RBI's privacy guidelines. The calls stopped the NEXT day. We finally settled the personal loan at 50% waiver."</p>
-                  </div>
-               </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
                <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-12 lowercase">Expert FAQs on loan inability.</h2>
@@ -574,7 +528,7 @@ export default function UnableToPayEMIPage() {
             <div className="mt-24 pt-12 border-t border-[#DEDEDE] text-center mb-24 bg-[#2E2E2E] p-12 rounded-[50px] shadow-2xl relative overflow-hidden group">
               <div className="absolute inset-0 bg-blue-600 opacity-0 group-hover:opacity-10 transition-opacity duration-700"></div>
               <h2 className="text-4xl md:text-5xl font-black mb-8 text-white relative z-10">Stop the Silence. Start the Recovery.</h2>
-              <p className="mb-12 text-xl text-white/70 max-w-3xl mx-auto relative z-10 leading-relaxed font-bold">Don't wait for the legal notice to arrive. Our 100% legal roadmap has helped over 10,000+ borrowers exit the debt cycle with dignity.</p>
+              <p className="mb-12 text-xl text-white/70 max-w-3xl mx-auto relative z-10 leading-relaxed font-bold">Don't wait for the legal notice to arrive. Our legal roadmap is built to help borrowers exit the debt cycle with dignity.</p>
               <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-6 px-16 rounded-[25px] text-2xl hover:scale-105 transition-all shadow-2xl relative z-10 ring-4 ring-blue-500/30">
                  Call an Expert for a Free Audit
               </Link>

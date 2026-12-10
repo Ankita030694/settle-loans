@@ -83,7 +83,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/ujjivan-small-finance-bank-loan-settlement#webpage",
       "url": "https://www.settleloans.in/ujjivan-small-finance-bank-loan-settlement",
       "name": "Ujjivan Small Finance Bank Loan Settlement: Process, OTS Rules & Haircut (2026)",
-      "description": "Legal guide to Ujjivan Small Finance Bank loan settlement. Settle unsecured personal loans and micro loans. Stop recovery harassment under RBI rules. Defend Section 25 PSSA notices. Negotiate up to 60% OTS haircut.",
+      "description": "Legal guide to Ujjivan Small Finance Bank loan settlement. Settle unsecured personal loans and micro loans. Stop recovery harassment under RBI rules. Defend Section 25 PSSA notices. Negotiate an OTS that fits your case.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/ujjivan-small-finance-bank-loan-settlement#breadcrumb"
       },
@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Ujjivan Small Finance Bank Loan Settlement: Process, OTS Rules & Haircut Guide",
       "description": "Learn how to negotiate One-Time Settlements (OTS) with Ujjivan Small Finance Bank. Understand NPA rules and remove bounce charges. Stop harsh microfinance collection. Defend court notices and get an official ₹0 No Dues Certificate.",
       "image": "https://www.settleloans.in/images/infographics/ujjivan-small-finance-bank-loan-settlement.jpg",
-      "datePublished": "2026-09-03T10:00:00+05:30",
-      "dateModified": "2026-09-03T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/ujjivan-small-finance-bank-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/ujjivan-small-finance-bank-loan-settlement#service",
-      "name": "SettleLoans - Ujjivan Small Finance Bank Loan Settlement & Legal Defense",
-      "description": "Expert legal advisory for settling defaulted Ujjivan Small Finance Bank loans. Settle personal loans, micro loans, and business loans under RBI rules. Get debt waivers and full legal protection.",
-      "url": "https://www.settleloans.in/ujjivan-small-finance-bank-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/ujjivan-small-finance-bank-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1680",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Babu V."
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I took an individual business loan of ₹7.2 Lakhs from Ujjivan SFB for my shop in Hubli. Business slowed down. My account turned into an NPA after 90 days. Bank agents visited my shop during peak hours and created scenes. SettleLoans stepped in fast. They sent a legal notice under RBI Fair Practice Codes. They spoke directly to the Stressed Assets Desk in Bengaluru. My loan was settled at a 52% waiver for ₹3.45 Lakhs. All penal fees were waived. I received an official ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "We had an Ujjivan SFB personal loan of ₹5 Lakhs. Medical bills drained our savings. We missed three EMIs. The bank tried NACH debits three times a month. This added ₹24,000 in bounce fees. Callers also harassed our relatives. SettleLoans stopped the auto-debits right away. They stopped the abusive calls within 48 hours via the Nodal Officer. They settled the loan for ₹2.2 Lakhs. We got the stamped sanction letter. And our CIBIL was cleared to ₹0.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ramesh Chandra Paul"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "We faced heavy pressure from Ujjivan staff over a group microfinance loan in West Bengal. Two members left and stopped paying. Field staff threatened to hold protests at my home. SettleLoans stepped in under the RBI Microfinance Directions 2022. They stopped the group harassment. They split the individual shares and settled my part at a 55% discount through an official OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dharmendra Sisodia"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I got a Section 25 PSSA notice and an arbitration notice from Ujjivan SFB for a ₹9.8 Lakhs business loan. SettleLoans drafted a strong 15-day reply. They challenged the arbitrator under Supreme Court rulings. They represented me at the National Lok Adalat. We settled the whole matter for ₹4.2 Lakhs with a binding court award.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -267,7 +161,7 @@ const jsonLdGraph = {
           "name": "What percentage of debt waiver or haircut can you realistically negotiate with Ujjivan SFB?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can get a 40% to 60% waiver on total loan dues. The discount depends on default age and income loss. When a loan is overdue past 180 to 365 days, the bank sets aside high provisions. This allows the bank to give deep principal waivers and waive 100% of all extra fees."
+            "text": "Many settlements fall in the 40% to 60% waiver range, but nothing is guaranteed. The discount depends on default age and income loss. When a loan is overdue past 180 to 365 days, the bank sets aside high provisions. This allows the bank to give deeper principal waivers and to waive extra fees."
           }
         },
         {
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does Ujjivan Small Finance Bank take to issue the No Dues Certificate post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Ujjivan SFB must issue your No Dues Certificate (NDC) within 30 days of full payment. If the bank delays without a valid reason, it must pay you ₹5,000 per day of delay."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation from Ujjivan SFB, then check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -348,7 +228,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
     { id: 'infographic-resolution-blueprint', title: '6. Visual Resolution Blueprint' },
     { id: 'step-by-step-ujjivan-settlement', title: '7. Step-by-Step SFB Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 Notices, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-rehabilitation', title: '10. CIBIL Score Trajectory & Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -369,7 +249,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
     },
     {
       question: "What percentage of debt waiver or haircut can you realistically negotiate with Ujjivan SFB?",
-      answer: "You can get a 40% to 60% waiver on total loan dues. The discount depends on default age and income loss. When a loan is overdue past 180 to 365 days, the bank sets aside high provisions. This allows the bank to give deep principal waivers and waive 100% of all extra fees."
+      answer: "Many settlements fall in the 40% to 60% waiver range, but nothing is guaranteed. The discount depends on default age and income loss. When a loan is overdue past 180 to 365 days, the bank sets aside high provisions. This allows the bank to give deeper principal waivers and to waive extra fees."
     },
     {
       question: "How can borrowers halt repeated Ujjivan SFB NACH bounce charges and debit sweeps?",
@@ -393,7 +273,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
     },
     {
       question: "How long does Ujjivan Small Finance Bank take to issue the No Dues Certificate post-settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, Ujjivan SFB must issue your No Dues Certificate (NDC) within 30 days of full payment. If the bank delays without a valid reason, it must pay you ₹5,000 per day of delay."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation from Ujjivan SFB, then check your credit report."
     }
   ];
 
@@ -474,7 +354,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -519,7 +399,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 <span>Ujjivan SFB Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Ujjivan SFB personal loans and group micro-loans turn into NPAs after 90 days. Legal defense stops harsh field visits. It also halts repeated NACH bounce fees. Borrowers can secure 40% to 60% principal waivers with a clear ₹0 No Dues Certificate.
+                Ujjivan SFB personal loans and group micro-loans turn into NPAs after 90 days. Legal defense stops harsh field visits. It also halts repeated NACH bounce fees. Borrowers can negotiate principal waivers backed by a written ₹0 No Dues Certificate; the amount depends on the case.
               </p>
             </div>
           </aside>
@@ -548,11 +428,11 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>40%–60% Principal Haircuts:</strong> Overdue NPA accounts qualify for large debt waivers under Ujjivan SFB board-approved settlement rules.</span>
+                  <span><strong>Principal Haircuts:</strong> Overdue NPA accounts may be considered for debt waivers under Ujjivan SFB board-approved settlement rules; the size depends on your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>30-Day ₹0 NDC Mandate:</strong> Under RBI Circular RBI/2023-24/60, the bank must issue an authentic No Dues Certificate within 30 days.</span>
+                  <span><strong>Written No Dues Certificate:</strong> No RBI rule sets an NDC timeline for unsecured loans. Insist on an authentic No Dues Certificate and settlement letter, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -760,6 +640,9 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 6: High-Impact Resolution Blueprint (Infographic Banner) */}
@@ -808,7 +691,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Strategy:</strong> Stop harsh field visits. Cancel NACH debits. Negotiate with Ujjivan SFB Stressed Assets teams for 40% to 60% debt waivers.</span>
+                    <span><strong>Key Strategy:</strong> Stop harsh field visits. Cancel NACH debits. Negotiate with Ujjivan SFB Stressed Assets teams for a fair debt waiver.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Hardship Evaluation &rarr;
@@ -869,7 +752,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                     Credit Committee Negotiation
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Our legal team negotiates firmly with the bank. We show funds come from family help. We push for 40% to 60% principal waivers.
+                    Our legal team negotiates firmly with the bank. We show funds come from family help. We push for a larger principal waiver, though no outcome is guaranteed.
                   </p>
                 </div>
 
@@ -888,10 +771,10 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
                   <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1F5EFF] font-black text-sm flex items-center justify-center border border-blue-200">6</span>
-                    Remittance &amp; ₹0 NDC Enforcement
+                    Remittance &amp; Securing Your NDC
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the settled sum straight to your Ujjivan SFB loan account. Under RBI rules (RBI/2023-24/60), the bank must issue your No Dues Certificate in 30 days.
+                    Pay the settled sum straight to your Ujjivan SFB loan account. Insist on a written No Dues Certificate; no RBI rule sets a fixed timeline for it on unsecured loans.
                   </p>
                 </div>
               </div>
@@ -908,7 +791,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 Ujjivan SFB may send Section 25 PSSA notices for failed NACH debits. They may also send Section 138 NI Act notices for bounced cheques. These are not arrest warrants. A timely legal reply within 15 days helps start settlement talks.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                If the bank names a private arbitrator on its own, your lawyer can object. Section 12 and 14 of the Arbitration Act and Supreme Court rulings (<em>Perkins Eastman</em> and <em>TRF Ltd.</em>) protect you. Settle at a National Lok Adalat to get a final court order with 40% to 60% debt relief.
+                If the bank names a private arbitrator on its own, your lawyer can object. Section 12 and 14 of the Arbitration Act and Supreme Court rulings (<em>Perkins Eastman</em> and <em>TRF Ltd.</em>) protect you. Settle at a National Lok Adalat to get a final order with the force of a civil court decree, on terms both sides agree.
               </p>
 
               <div className="overflow-x-auto my-6">
@@ -954,20 +837,23 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Authenticating Ujjivan SFB Settlement Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Never pay money based on oral promises or phone chats. Always demand an official OTS letter. Check the Ujjivan SFB letterhead, CIN number, reference code. And branch seal.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The letter must confirm full debt closure. Under RBI Circular RBI/2023-24/60, the bank must give your No Dues Certificate in 30 days. Any delay costs the bank ₹5,000 per day paid to you.
+                The letter must confirm full debt closure. No RBI rule sets a fixed No Dues Certificate timeline for an unsecured loan; RBI Circular RBI/2023-24/60 (13 Sep 2023) only covers the return of pledged property documents within 30 days. Insist on a written closure letter and check your credit report.
               </p>
             </section>
 
@@ -996,7 +882,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 Why Distressed Ujjivan SFB Borrowers Trust SettleLoans
               </h2>
               <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg">
-                Settling loan debt needs skilled legal help. SettleLoans stops agent calls and home visits with legal notices. We handle Section 25 PSSA court notices. We block illegal arbitration. We talk with Ujjivan SFB Stressed Assets teams to win up to 60% waivers and valid ₹0 No Dues Certificates.
+                Settling loan debt needs skilled legal help. SettleLoans stops agent calls and home visits with legal notices. We handle Section 25 PSSA court notices. We block illegal arbitration. We talk with Ujjivan SFB Stressed Assets teams to seek fair waivers and valid ₹0 No Dues Certificates. Outcomes depend on your case.
               </p>
 
               {/* Placement of Reusable CompanySection */}
@@ -1084,7 +970,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Bank Harassment, Excessive Bounce Fees &amp. NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Bank Harassment, Excessive Bounce Fees &amp. NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1265,7 +1151,7 @@ export default function UjjivanSmallFinanceBankLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Tracking:</strong> We track your case until your No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Tracking:</strong> We follow up on your No Dues Certificate request and credit bureau updates.
                   </span>
                 </li>
               </ul>

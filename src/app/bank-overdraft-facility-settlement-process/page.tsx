@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Bank Overdraft Facility Settlement Process: How to Settle Unsecured & Dropline OD Loans",
       "description": "A comprehensive regulatory and financial guide to settling bank overdraft accounts, dropline lines of credit, and irregular working capital limits in India. Covers RBI IRACP prudential guidelines, banker lien protections under Section 171 of the Contract Act, Net Present Value recovery formulations, and debt compromise procedures.",
       "image": "https://www.settleloans.in/images/infographics/bank-overdraft-facility-settlement-process.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-overdraft-facility-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-overdraft-facility-settlement-process#service",
-      "name": "SettleLoans - Bank Overdraft Settlement & Stressed Working Capital Advisory",
-      "description": "Specialized legal representation and debt resolution advisory for business owners and salaried individuals managing delinquent bank overdraft facilities, dropline credit lines, and irregular business accounts across Indian commercial banks.",
-      "url": "https://www.settleloans.in/bank-overdraft-facility-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/bank-overdraft-facility-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2380",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Singhal"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "My manufacturing firm had an unsecured business overdraft facility of ₹24 Lakhs with HDFC Bank. When cash flows stalled, the bank froze our linked current account and compounding penal interest drove the claim to ₹31 Lakhs. SettleLoans advocates intervened, challenged the arbitrary penal compounding under RBI guidelines, and negotiated a direct OTS of ₹13.5 Lakhs with an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "I had a personal dropline overdraft limit of ₹8.5 Lakhs with ICICI Bank. After a medical emergency, the drawing power dropped faster than my repayments, making the account out-of-order. SettleLoans represented me before the zonal stressed asset branch, halted recovery agent harassment at my clinic, and structured an OTS for ₹3.8 Lakhs payable over two installments.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh Bhasin"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "Axis Bank issued a legal recovery demand for our commercial OD limit claiming ₹18 Lakhs. The legal team at SettleLoans conducted a forensic audit of the OD ledger, discovered excessive penal charges, and submitted a comprehensive hardship dossier. We closed the entire OD liability for ₹8 Lakhs and secured our CIBIL ₹0 balance update within 30 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Naveen Chawla"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Kotak Mahindra Bank placed a banker lien on my savings account due to an irregular business line of credit. SettleLoans served a formal statutory representation challenging the improper exercise of lien under Section 171 of the Contract Act. The bank released the frozen operational funds and agreed to an OTS waiver of 54% on the OD principal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -299,7 +193,7 @@ const jsonLdGraph = {
           "name": "What is the timeline for receiving a No Dues Certificate (NDC) after paying the OD settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, commercial banks and NBFCs are legally mandated to deliver a formal No Dues Certificate / Loan Closure Letter and update credit bureau records within 30 calendar days of receiving the full settlement remittance. Failure to comply makes the lender liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "RBI Circular RBI/2023-24/60 requires lenders to return original property documents and remove registered charges within 30 days of full settlement of a secured facility (for example an overdraft against property), with ₹5,000 per day of compensation for lender-caused delay. It does not cover No Dues Certificates: for an unsecured overdraft there is no RBI-mandated NDC timeline, so insist on a written closure letter or NDC and check your credit report after the next bureau update."
           }
         },
         {
@@ -312,21 +206,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -420,7 +300,7 @@ export default function BankOverdraftFacilitySettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -498,7 +378,7 @@ export default function BankOverdraftFacilitySettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory RBI ₹0 NDC Delivery:</strong> Lenders must issue an official No Dues Certificate within 30 days of settlement remittance under penalty of ₹5,000 per day of delay.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured facilities (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -856,16 +736,16 @@ export default function BankOverdraftFacilitySettlementPage() {
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Executing the financial settlement by remitting the agreed compromised amount represents a major victory. However, the debt resolution process is complete only when the account is legally closed and credit bureau records reflect zero outstanding liability.</p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all commercial banks, urban cooperative banks, and NBFCs are statutorily bound by strict timelines:
+                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans), lenders must meet a fixed timeline for returning property documents on secured facilities. It does not cover No Dues Certificates:
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Statutory Mandate on 30-Day NDC Delivery &amp; Penalty</span>
+                  <span>What the Circular Covers, and What It Does Not</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  The lending bank is statutorily required to deliver an official <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> within <strong>30 calendar days</strong>. It must return unencumbered documents or security cheques and update credit bureaus. Any unjustified delay makes the bank liable to pay statutory compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  For a secured overdraft, the bank must return original property documents and remove registered charges within <strong>30 calendar days</strong> of full settlement, with ₹5,000 per day of compensation for lender-caused delay. For an unsecured overdraft there is no RBI-mandated timeline for the <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, so insist on it in writing and check that your credit report is updated.
                 </p>
               </div>
 
@@ -1057,7 +937,7 @@ export default function BankOverdraftFacilitySettlementPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/case-study-axis-bank-business-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Business Loan Case Study
@@ -1099,7 +979,7 @@ export default function BankOverdraftFacilitySettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

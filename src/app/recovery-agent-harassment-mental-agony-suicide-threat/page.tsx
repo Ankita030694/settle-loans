@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     'recovery agent harassment causing depression and mental agony',
     'bank recovery agent suicide threat india',
     'section 108 BNS abetment of suicide recovery agent',
-    'section 306 IPC recovery harassment police complaint',
+    'section 108 BNS section 306 IPC recovery harassment police complaint',
     'loan agent mental harassment panic attacks',
     'tele manas crisis helpline loan default depression',
     'how to stop recovery agent mental torture within 24 hours',
@@ -164,140 +164,16 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Harassment Causing Depression & Mental Agony: Section 108 BNS, Crisis Helplines & 24-Hour Legal Defense",
       "description": "An exhaustive statutory, constitutional, and life-protection guide detailing civil remedies, criminal abetment deterrence under Section 108 BNS / Section 306 IPC, Tele-MANAS crisis resources, and 24-hour advocate intervention against illegal bank collection harassment in India.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agent-harassment-mental-agony-suicide-threat.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agent-harassment-mental-agony-suicide-threat#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["English", "Hindi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agent-harassment-mental-agony-suicide-threat#service",
-      "name": "SettleLoans - Anti-Harassment Legal Defense & Debt Resolution Services",
-      "description": "Emergency legal intervention, criminal harassment injunctions, RBI Ombudsman filings, and structured One-Time Settlement (OTS) negotiations to protect borrowers against unlawful collection agent intimidation across India.",
-      "url": "https://www.settleloans.in/recovery-agent-harassment-mental-agony-suicide-threat",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agent-harassment-mental-agony-suicide-threat.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.95",
-        "reviewCount": "3410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Verma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I faced over 50 abusive recovery calls every single day. The mental stress was terrible. SettleLoans stepped in and served a Cease-and-Desist notice under Section 108 BNS and RBI rules. Within 24 hours, all harassment stopped. They also settled my ₹14 Lakh personal loan with a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Recovery agents showed up at my home and threatened my family. SettleLoans advocates quickly sent criminal intimidation notices to the bank. They also filed an RBI Ombudsman complaint. The bank withdrew the agency at once and offered an affordable OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Nair"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "SettleLoans saved my life. I had severe depression from multiple credit card defaults and non-stop agent calls. The legal team protected my rights under Article 21. They handled every bank call. I can finally sleep peacefully again.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitava Roy"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "Having senior banking lawyers handle my case gave me total peace of mind. SettleLoans stopped agents from calling my elderly parents. They arranged an official OTS with a clean No Dues Certificate. I highly recommend their legal team.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/recovery-agent-harassment-mental-agony-suicide-threat#faq",
@@ -401,7 +277,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -628,7 +504,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Banks hold strict vicarious liability for agent misconduct. Under the <em>RBI Integrated Ombudsman Scheme (2021)</em>, you can win up to ₹20 Lakhs for losses and up to ₹1 Lakh for mental agony.
+                Banks hold strict vicarious liability for agent misconduct. Under the <em>Reserve Bank – Integrated Ombudsman Scheme, 2026</em> (in force since 1 July 2026), the Ombudsman can award compensation for losses and for mental agony, within the limits set by the scheme.
               </p>
             </section>
 
@@ -753,7 +629,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Bank-Stamped No Dues Certificate</p>
-                    <p className="text-slate-600">Get a No Dues Certificate under RBI Circular RBI/2023-24/60. This closes the loan forever.</p>
+                    <p className="text-slate-600">Get a written No Dues Certificate or closure letter. RBI sets no NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so follow up in writing and check your credit report.</p>
                   </div>
                 </div>
               </div>
@@ -807,7 +683,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Fabricated Arrest Warrants &amp. Fake Court Summons.</td>
-                      <td>Section 336 &amp. 338 BNS / Section 465 &amp. 468 IPC (Forgery &amp. Fraud).</td>
+                      <td>Section 337 BNS / Section 466 IPC (Forging Court Records) and Section 340(2) BNS / Section 471 IPC (Using Forged Documents).</td>
                       <td>Ban on Deceptive Debt Collection Practices.</td>
                       <td>File Bar Council Complaint &amp. Cyber Crime FIR.</td>
                     </tr>
@@ -961,7 +837,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
                   Can Recovery Agents Take Furniture or Gold?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check
@@ -1049,7 +925,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
             {/* Trust Signals Card */}
             <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-3">
               <div className="font-bold text-xs text-slate-900 uppercase tracking-wider border-b border-slate-100 pb-2">
-                Institutional Legal Guarantees
+                Legal Safeguards
               </div>
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">

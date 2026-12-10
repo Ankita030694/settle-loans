@@ -126,120 +126,14 @@ const jsonLdGraph = {
       "headline": "Loan Default Rules for Government Employees: Salary Attachment Protections, CCS Conduct Rules & Service Shield Blueprint",
       "description": "An exhaustive legal treatise examining debt default implications for Central Government, State Civil Services, Indian Railways, Defense, and PSU personnel. Analyzes CCS Conduct Rule 16, Section 60 CPC wage attachment exemptions, DDO jurisdictional constraints, CAT rulings, and confidential debt settlement procedures.",
       "image": "https://www.settleloans.in/images/infographics/government-employee-loan-default-salary-attachment.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/government-employee-loan-default-salary-attachment#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/government-employee-loan-default-salary-attachment#service",
-      "name": "SettleLoans - Government & PSU Employee Debt Resolution Advisory",
-      "description": "Specialized legal defense and confidential debt settlement advisory for Central Government, State Civil Services, Railways, Defense, and Public Sector undertaking personnel facing aggressive recovery and salary attachment threats.",
-      "url": "https://www.settleloans.in/government-employee-loan-default-salary-attachment",
-      "image": "https://www.settleloans.in/images/infographics/government-employee-loan-default-salary-attachment.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Kumar Sharma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "As an Assistant Section Officer in Central Secretariat, recovery agents threatened to send copies of loan default summons to my Joint Secretary and DDO. I was terrified of losing my promotion. SettleLoans advocates served an immediate anti-harassment injunction notice citing CCS Conduct Rules and RBI directives. The bank stopped contacting my ministry and settled my ₹12 Lakh personal loan at a 55% waiver with zero service impact.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Rajendran"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "I am a Senior Section Engineer in Indian Railways. A private bank served an Order 37 summary suit threat and claimed they would directly garnish my monthly pay from DRM Accounts. SettleLoans stepped in, demonstrated Section 60 CPC statutory salary exemptions, and negotiated a structured compromise settlement. My service book and ACR remained completely clean.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Major Vikramjit Singh (Retd.)"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "A private NBFC harassed my unit address and claimed they would initiate summary court martial actions for an unsecured credit card default. SettleLoans advocates dismissed these absurd claims under the Army Act, exposed the illegal third-party disclosure under RBI Fair Practices Code, and concluded a clean OTS closure with full No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manjula Iyer"
-          },
-          "datePublished": "2026-08-18",
-          "reviewBody": "As a Manager in ONGC, I defaulted on two unsecured personal loans following catastrophic medical expenses. SettleLoans advocates handled all lender communication, cited CAT jurisprudence on bona fide civil indebtedness, and secured a 60% principal waiver without any employer intimation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -322,26 +216,12 @@ const jsonLdGraph = {
           "name": "What is the timeline mandated by RBI for issuing a No Dues Certificate after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all scheduled commercial banks and NBFCs must release an official No Dues Certificate (NDC) and update credit bureau records to reflect a zero outstanding balance within 30 calendar days of settlement receipt. Failure to adhere to this timeline subjects the lender to a mandatory statutory penalty of ₹5,000 per day payable to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return pledged property documents within 30 days of full repayment or settlement, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check that credit bureau records show a zero balance."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -352,8 +232,8 @@ const tocItems = [
   { id: 'bank-accounting-npv-recovery-formula', title: '4. Bank NPA Accounting & NPV Settlement Formula' },
   { id: 'govt-employee-settlement-roadmap', title: '5. Visual Defense & Settlement Roadmap' },
   { id: 'four-stage-advocate-defense-protocol', title: '6. 4-Stage Advocate Defense Protocol' },
-  { id: 'confidential-ots-shielding-service', title: '7. Confidential 45%–65% OTS Structuring' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'confidential-ots-shielding-service', title: '7. Confidential OTS Structuring' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-legal-matrix', title: '9. Comparative Matrix: Threats vs. Court Decree vs. OTS' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -435,7 +315,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -719,6 +599,9 @@ export default function GovernmentEmployeeLoanDefaultPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because initiating a civil recovery suit against a government servant involves paying heavy court fees, hiring trial advocates, enduring 3 to 5 years of procedural delays, and confronting Section 60 CPC wage attachment caps, bank recovery committees evaluate delinquent loans using the <strong>Net Present Value (NPV) of Recovery</strong> formula:
@@ -739,7 +622,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                When a bank compares the discounted present value of years of litigation against an immediate upfront lump-sum recovery of 35% to 55% via a formal One-Time Settlement (OTS), the financial committee will almost always approve the settlement to release locked capital and purge bad debts from its balance sheet.
+                When a bank compares the discounted present value of years of litigation against an immediate upfront lump-sum recovery via a formal One-Time Settlement (OTS), the financial committee will often approve the settlement to release locked capital and purge bad debts from its balance sheet.
               </p>
             </section>
 
@@ -774,8 +657,8 @@ export default function GovernmentEmployeeLoanDefaultPage() {
                   <span>Deploy CAT precedents establishing civil nature of debt; serve statutory legal notice on bank Principal Nodal Desk.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Confidential 55% OTS &amp; NDC</span>
-                  <span>Negotiate 45%–65% principal haircut; obtain official bank-stamped zero-balance No Dues Certificate shielding service record.</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Confidential OTS &amp; NDC</span>
+                  <span>Negotiate a principal haircut; obtain official bank-stamped zero-balance No Dues Certificate shielding service record.</span>
                 </div>
               </div>
             </section>
@@ -824,7 +707,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
             {/* Section 7: Confidential 45%-65% OTS Structuring */}
             <section id="confidential-ots-shielding-service" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                7. Negotiating a Discretionary 45%–65% One-Time Settlement (OTS) Without Service Record Impact
+                7. Negotiating a Discretionary One-Time Settlement (OTS) Without Service Record Impact
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The ultimate objective of debt defense is not merely halting harassment, but permanently extinguishing the underlying debt through an institutional <strong>One-Time Settlement (OTS)</strong>. An OTS is a consensual, legally binding compromise agreement wherein the lender accepts a discounted lump sum or multi-tranche payment to close the loan account in full and final satisfaction of all claims.
@@ -840,7 +723,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
                     <span>Aggressive Principal Haircuts</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    We secure 100% waivers on all accumulated penal interest, compounding late fees, and legal expenses, while negotiating a <strong>45% to 65% reduction on the principal ledger balance</strong> based on the loan&apos;s NPA vintage.
+                    We negotiate for waivers of accumulated penal interest, compounding late fees, and legal expenses, and for a <strong>reduction on the principal ledger balance</strong> based on the loan&apos;s NPA vintage. Outcomes depend on the lender and your case, and nothing is guaranteed.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -876,7 +759,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
             {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Sanction Letter Forensics, Direct Remittance, RBI ₹0 NDC Mandate &amp; Bureau Trajectory
+                8. Sanction Letter Forensics, Direct Remittance, No Dues Certificate &amp; Bureau Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A critical hazard during loan settlement is falling prey to fraudulent settlement promises issued by rogue recovery agents. Tele-callers routinely generate unauthorized discount slips on fake letterheads to collect partial payments that are subsequently misapplied toward accrued penal interest rather than settling the loan. Government employees must never disburse settlement funds until the approval letter passes rigorous forensic verification.
@@ -898,10 +781,10 @@ export default function GovernmentEmployeeLoanDefaultPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: Property Documents and Your NDC</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, all commercial banks and NBFCs are legally mandated to deliver a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and update credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving the agreed settlement amount. If a bank fails to issue the NDC within 30 days, the lender is legally required to pay a mandatory statutory penalty of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                  For a secured loan, <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) requires the lender to return original movable or immovable property documents within <strong>30 days</strong> of full repayment or settlement, and to pay <strong>₹5,000 for each day of delay</strong> caused by the lender. For an unsecured loan there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, so insist on a written settlement letter and closure or NDC confirmation, and check that CIBIL, Experian, Equifax and CRIF High Mark show the account as closed.
                 </p>
               </div>
 
@@ -974,7 +857,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
                   10. SettleLoans Legal Defense &amp; Advisory for Government &amp; PSU Personnel
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Defending public service personnel against predatory debt recovery requires specialized advocates who master the intersections of banking regulations, Section 60 CPC wage attachment laws, Central Civil Services Conduct Rules, and Central Administrative Tribunal jurisprudence. SettleLoans provides complete, confidential legal protection for government servants across India: serving formal cease-and-desist notices to halt workplace harassment, safeguarding DDO payroll accounts, filing urgent escalations with the RBI Banking Ombudsman, and negotiating directly with bank zonal committees to secure 45% to 65% principal haircuts backed by official, bank-stamped No Dues Certificates.
+                  Defending public service personnel against predatory debt recovery requires specialized advocates who master the intersections of banking regulations, Section 60 CPC wage attachment laws, Central Civil Services Conduct Rules, and Central Administrative Tribunal jurisprudence. SettleLoans provides complete, confidential legal protection for government servants across India: serving formal cease-and-desist notices to halt workplace harassment, safeguarding DDO payroll accounts, filing urgent escalations with the RBI Ombudsman, and negotiating directly with bank zonal committees for principal haircuts backed by official, bank-stamped No Dues Certificates.
                 </p>
               </div>
 
@@ -1105,7 +988,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
                   Bank OTS Policy Guide
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Loan Settlement
@@ -1177,7 +1060,7 @@ export default function GovernmentEmployeeLoanDefaultPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Are Bank Notices Threatening Your Job?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not let recovery agents intimidate your department or compromise your promotion. Retain senior banking advocates to protect your service record under Section 60 CPC and negotiate a 45%–65% OTS.
+                Do not let recovery agents intimidate your department or compromise your promotion. Retain senior banking advocates to protect your service record under Section 60 CPC and negotiate an OTS.
               </p>
               <Link
                 href="/contact"

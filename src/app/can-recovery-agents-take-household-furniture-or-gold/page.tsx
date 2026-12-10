@@ -125,120 +125,14 @@ const jsonLdGraph = {
       "headline": "Can Recovery Agents Seize Household Furniture or Gold? Legal Rights & RBI Rules",
       "description": "An exhaustive analytical examination of Indian civil and banking jurisprudence regarding movable property seizure for unsecured personal loan and credit card defaults. Details Section 60 of the Code of Civil Procedure, SARFAESI Act boundaries, RBI Fair Practices Code, and advocate-led debt resolution protocols.",
       "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-take-household-furniture-or-gold.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-recovery-agents-take-household-furniture-or-gold#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-recovery-agents-take-household-furniture-or-gold#service",
-      "name": "SettleLoans - Borrower Protection & Debt Resolution Services",
-      "description": "Comprehensive legal defense against unlawful recovery agent harassment, illegal asset seizure threats, and extortion, combined with structured One-Time Settlement (OTS) negotiation across India.",
-      "url": "https://www.settleloans.in/can-recovery-agents-take-household-furniture-or-gold",
-      "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-take-household-furniture-or-gold.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2460",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Nambiar"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "Recovery agents visited my home. They shouted and threatened to bring a truck. They said they would take my sofa, fridge, and gold for an unpaid loan. SettleLoans advocates sent an urgent legal notice. The bank withdrew the agency. We settled the debt at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "An NBFC agent threatened to enter my flat and take appliances. SettleLoans explained Section 60 CPC exemptions. They filed complaints with the Banking Ombudsman. Within three days, threatening calls stopped. The bank issued a formal settlement letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Vardhan"
-          },
-          "datePublished": "2026-06-11",
-          "reviewBody": "I feared agents barging in and humiliating my family. Ashish Jhangra and the SettleLoans legal team provided strong defense. They stopped illegal home visits. They helped us negotiate an official bank settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-08-15",
-          "reviewBody": "The legal guidance was very clear. They showed us how third-party agencies make fake seizure notices. Their legal representation restored our peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -401,7 +295,7 @@ export default function CanRecoveryAgentsTakeHouseholdFurnitureOrGoldPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -891,7 +785,7 @@ export default function CanRecoveryAgentsTakeHouseholdFurnitureOrGoldPage() {
                   <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (Grievance Portal)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
-                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Indian Penal Code (Sections 441 Trespass &amp; 383 Extortion)</span></span>
+                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Bharatiya Nyaya Sanhita (Sections 329(1) Trespass &amp; 308(1) Extortion; formerly IPC Sections 441 &amp; 383)</span></span>
               </div>
             </section>
 
@@ -926,7 +820,7 @@ export default function CanRecoveryAgentsTakeHouseholdFurnitureOrGoldPage() {
                   Can I Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

@@ -1,5 +1,8 @@
 import Link from "next/link";
 import banksData from "./banks.json";
+import redirectedSlugs from "./redirectedSlugs.json";
+
+const lenderHref = (slug: string) => (redirectedSlugs as Record<string, string>)[slug] ?? `/loan-settlement-by-bank/${slug}`;
 import { Metadata } from "next";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
@@ -17,7 +20,10 @@ function slugify(text: string) {
 
 export const metadata: Metadata = {
   title: "Loan Settlement for Banks in India | SettleLoans",
-  description: "Comprehensive list of banks and NBFCs for loan settlement in India. Professional help to settle your credit card and personal loans for 40-70% less.",
+  description: "Banks and NBFCs in India with links to their loan settlement guides, official contact details and how the settlement process works.",
+  alternates: {
+    canonical: "https://www.settleloans.in/loan-settlement-by-bank",
+  },
 };
 
 export default function LoanSettlementByBank() {
@@ -29,32 +35,6 @@ export default function LoanSettlementByBank() {
         "url": "https://www.settleloans.in/loan-settlement-by-bank",
         "name": "Loan Settlement for Banks in India | SettleLoans",
         "description": "Find loan settlement procedures for all major banks and NBFCs in India."
-      },
-      {
-        "@type": "Product",
-        "name": "Bank Loan Settlement Assistance",
-        "description": "Professional debt negotiation services for borrowers of all Indian banks.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas Tiwari" },
-            "datePublished": "2024-03-12",
-            "reviewBody": "Excellent guidance for my ICICI bank settlement. Saved more than 50%.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Sharma" },
-            "datePublished": "2024-02-28",
-            "reviewBody": "SettleLoans staff is very professional. They helped me with my SBI credit card settlement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -115,7 +95,7 @@ export default function LoanSettlementByBank() {
             </div>
             <div className="flex items-center gap-2 mt-4 md:mt-0 px-4 py-2 bg-slate-50 rounded-full text-xs font-bold text-[#004c94] border border-slate-100">
                <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-               {banksData.length} ACTIVE PARTNER ROUTES
+               {banksData.length} LENDERS LISTED
             </div>
           </div>
 
@@ -125,7 +105,7 @@ export default function LoanSettlementByBank() {
               return (
                 <Link
                   key={index}
-                  href={`/loan-settlement-by-bank/${slug}`}
+                  href={lenderHref(slug)}
                   className="group bg-white p-6 rounded-3xl border border-slate-100 shadow-[0_4px_20px_-10px_rgba(0,0,0,0.1)] hover:shadow-[0_20px_40px_-15px_rgba(0,76,148,0.2)] hover:border-[#004c94]/20 transition-all duration-500 flex flex-col items-center justify-center text-center h-full min-h-[160px] relative overflow-hidden"
                 >
                   <div className="absolute inset-0 bg-gradient-to-br from-[#004c94]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -149,38 +129,7 @@ export default function LoanSettlementByBank() {
       <LoanSettlementAssessmentFunnel variant="full" />
 
       {/* Review Snippets Section */}
-      <section className="py-24 bg-slate-50 border-y border-slate-100 px-4 md:px-8 lg:px-16 overflow-hidden">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-black text-[#1a202c] mb-4">Customer Success Stories</h2>
-            <div className="flex items-center justify-center gap-1 text-yellow-500 mb-2">
-              {[...Array(5)].map((_, i) => (
-                <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-              ))}
-            </div>
-            <p className="text-[#004c94] font-black text-sm uppercase tracking-widest">Rated 4.9/5 based on 10,000+ settlements</p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {reviews.map((review, i) => (
-              <div key={i} className="bg-white p-8 rounded-3xl shadow-sm border border-white hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
-                <div className="flex items-center gap-2 mb-4">
-                  {[...Array(review.rating)].map((_, i) => (
-                    <svg key={i} className="w-4 h-4 fill-current text-yellow-500" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                  ))}
-                </div>
-                <p className="text-[#4a5568] mb-8 font-medium italic leading-relaxed">
-                  "{review.text}"
-                </p>
-                <div className="flex flex-col">
-                  <span className="font-black text-[#1a202c]">{review.name}</span>
-                  <span className="text-xs font-bold text-[#1F5EFF] uppercase tracking-wider">Settle for {review.bank}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      
 
       {/* Bottom CTA */}
       <section className="py-24 px-4 bg-white">

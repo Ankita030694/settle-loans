@@ -132,121 +132,14 @@ const jsonLdGraph = {
       "description":
         "A definitive strategic guide for IT professionals in Infocity, mining contractors across Odisha, and government personnel in Bhubaneswar to resolve defaulted personal loans, stop recovery harassment, and secure 40%–60% debt haircuts.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bhubaneswar.jpg",
-      "datePublished": "2026-09-03T10:00:00+05:30",
-      "dateModified": "2026-09-03T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-bhubaneswar#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-bhubaneswar#service",
-      "name": "SettleLoans - Loan Settlement Lawyers Bhubaneswar",
-      "description":
-        "Specialized legal defense and compromise loan settlement advisory for unsecured personal loans, credit cards, and stressed business credit across Bhubaneswar, Cuttack, and Odisha under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-bhubaneswar",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bhubaneswar.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Janpath, Saheed Nagar",
-        "addressLocality": "Bhubaneswar",
-        "addressRegion": "Odisha",
-        "postalCode": "751007",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1680",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Subrat Kumar Mohanty"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "I worked as a software architect in Infocity Patia. Client project cuts caused severe cash problems on three personal loans of ₹21 Lakhs across HDFC Bank and ICICI Bank. When collection agents started calling my office team, SettleLoans stepped in immediately. Their lawyers sent cease-and-desist notices under RBI Fair Practices rules. They stopped workplace visits and negotiated a 54% OTS waiver directly with the Zonal Credit Committee. I received my ₹0 No Dues Certificate within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Bikash Ranjan Rout"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "I run a mineral transport business serving the Keonjhar mining belt. Delayed client payments left me unable to pay a ₹16.8 Lakhs unsecured credit line. I received a demand notice from the bank SARB in Ashok Nagar Bhubaneswar and Section 25 PSSA threats. SettleLoans filed formal legal replies. They represented me at the DLSA Khordha Lok Adalat bench in Bhubaneswar Court. They secured a binding settlement award at 48% of the principal with full penal interest waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pravat Kumar Jena"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I work in a State PSU near Master Canteen Bhubaneswar. Medical emergency costs forced me to take high-interest credit card loans of ₹8.4 Lakhs. Recovery agents threatened to visit my office. SettleLoans stopped all illegal calls within 48 hours. They submitted my medical hardship records and finalized an approved OTS for ₹3.6 Lakhs with complete legal discharge.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Debasis Tripathy"
-          },
-          "datePublished": "2026-05-11",
-          "reviewBody": "I run a fabrication workshop in Mancheswar Industrial Estate. An unpaid NBFC business loan led to Section 138 cheque bounce summons in the SDJM Court Bhubaneswar. SettleLoans provided strong courtroom defense. They stayed coercive steps and converted the litigation into a mutual OTS settlement with full case dismissal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -329,26 +222,12 @@ const jsonLdGraph = {
           "name": "What is the statutory deadline for banks to issue the No Dues Certificate (NDC) post-settlement in Odisha?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must deliver an NDC within 30 days of payment. Any delay requires the bank to pay ₹5,000 per day in statutory fines."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -407,7 +286,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
     },
     {
       question: 'What is the statutory deadline for banks to issue the No Dues Certificate (NDC) post-settlement in Odisha?',
-      answer: 'Under RBI Circular RBI/2023-24/60, banks must deliver an NDC within 30 days of payment. Any delay requires the bank to pay ₹5,000 per day in statutory penalties.',
+      answer: 'There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report.',
     },
   ];
 
@@ -488,7 +367,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -566,7 +445,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Guaranteed ₹0 NDC:</strong> Under RBI Circular RBI/2023-24/60, banks must deliver your NDC in 30 days. Daily fines of ₹5,000 apply for delays.</span>
+                  <span><strong>No Dues Certificate in writing:</strong> For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and closure confirmation, then check your credit report. (RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans.)</span>
                 </li>
               </ul>
             </div>
@@ -912,7 +791,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
                     Direct Account Remittance &amp; Enforcing Statutory ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    You pay the settlement amount directly into your loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, the bank must issue your NDC within 30 days.
+                    You pay the settlement amount directly into your loan account via RTGS/NEFT. Then follow up in writing for the NDC; RBI sets no NDC deadline for unsecured personal loans, so keep the settlement letter and payment proof.
                   </p>
                 </div>
               </div>
@@ -1086,7 +965,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online CMS Portal for Bhubaneswar Regional Office &amp. Recovery Agent Harassment Redressal
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online CMS Portal for Bhubaneswar Regional Office &amp. Recovery Agent Harassment Redressal
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1199,7 +1078,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ debt compromise talks. He resolves IT loan disputes and mining credit cases. He handles Section 138 NI Act and Section 25 PSSA notices in court. He also secures Lok Adalat settlements under RBI Master Directions.
+                Ashish has led debt compromise talks. He resolves IT loan disputes and mining credit cases. He handles Section 138 NI Act and Section 25 PSSA notices in court. He also secures Lok Adalat settlements under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1273,7 +1152,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed Zero-Balance NDC:</strong> We track your case until you receive your No Dues Certificate and credit reports update.
+                    <strong>NDC follow-up:</strong> We track your case until you receive your No Dues Certificate and credit reports update.
                   </span>
                 </li>
               </ul>

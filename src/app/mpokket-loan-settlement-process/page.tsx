@@ -117,120 +117,14 @@ const jsonLdGraph = {
       "headline": "mPokket Loan Settlement Process: OTS Rules, Anti-Harassment Defense & Haircut Guide (2026)",
       "description": "An in-depth legal and practical manual on settling defaulted mPokket micro-loans, neutralizing automated tele-caller intimidation and family contact threats, revoking e-mandates, and executing a formal RBI-compliant One-Time Settlement with Maybright Ventures NBFC.",
       "image": "https://www.settleloans.in/images/infographics/mpokket-loan-settlement-process.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/mpokket-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/mpokket-loan-settlement-process#service",
-      "name": "SettleLoans - mPokket Loan Settlement & Legal Debt Advisory",
-      "description": "Dedicated legal advocacy and debt settlement representation for college students, fresh graduates, and young professionals facing defaulted mPokket loans. Anti-harassment defense, penalty waiver negotiation, and structured One-Time Settlement execution with Maybright Ventures Private Limited.",
-      "url": "https://www.settleloans.in/mpokket-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/mpokket-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "As a final-year engineering student, I borrowed ₹18,000 on mPokket for exam fees and laptop repairs. After my campus placement got delayed, I defaulted for 3 months. Recovery agents began calling my college friends and threatened to contact my parents on WhatsApp. SettleLoans stepped in, issued a strict legal cease-and-desist citing RBI Digital Lending Guidelines, stopped the calls within 24 hours, and negotiated a 55% OTS settlement with Maybright Ventures. Received my official No Dues Certificate smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "mPokket automated systems kept triggering UPI auto-debits that failed and racked up over ₹14,000 in bank bounce charges on my tiny ₹25,000 credit line. SettleLoans guided me through revoking the e-mandate under NPCI rules, submitted my medical hardship documents, and secured a 50% discount with 100% penalty waiver on Maybright corporate letterhead.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Verma"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Received a fake police notice and court summons draft on WhatsApp from an mPokket recovery agent claiming an FIR was registered under IPC 420. SettleLoans examined the notice, proved it was fabricated, and served a formal grievance to Maybright's Principal Nodal Officer. The recovery agency was pulled off my case, and we settled the principal balance at an affordable one-time figure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Hegde"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Outstanding support for young borrowers. SettleLoans resolved my mPokket overdue balance, stopped all automated robotic dialer calls, verified the authentic settlement letter from Maybright Ventures NBFC, and ensured my CIBIL report reflected a zero outstanding balance within 30 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -313,26 +207,12 @@ const jsonLdGraph = {
           "name": "What is the statutory deadline for mPokket to issue the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Maybright Ventures is legally obligated to issue a stamped No Dues Certificate (NDC) and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving the full settlement remittance. Unjustified delays beyond 30 days entitle the borrower to statutory compensation of ₹5,000 per day of delay payable directly by the NBFC."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -391,7 +271,7 @@ export default function MPokketLoanSettlementPage() {
     },
     {
       question: "What is the statutory deadline for mPokket to issue the No Dues Certificate (NDC)?",
-      answer: "Under RBI Circular RBI/2023-24/60, Maybright Ventures is legally obligated to issue a stamped No Dues Certificate (NDC) and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving the full settlement remittance. Unjustified delays beyond 30 days entitle the borrower to statutory compensation of ₹5,000 per day of delay payable directly by the NBFC."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     }
   ];
 
@@ -474,7 +354,7 @@ export default function MPokketLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">&bull;</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">&bull;</span>
             <span className="flex items-center gap-1.5">
@@ -552,7 +432,7 @@ export default function MPokketLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, Maybright Ventures must deliver a stamped No Dues Certificate (NDC) and update CIBIL records within 30 days of settlement payment, backed by a ₹5,000 daily delay penalty.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -848,7 +728,7 @@ export default function MPokketLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing the ₹0 NDC Mandate
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement funds directly into your designated Maybright loan account via authorized banking channels (NEFT/IMPS or the official mPokket app). Under RBI Circular RBI/2023-24/60, Maybright must deliver your formal No Dues Certificate and update credit bureau records within 30 calendar days.
+                    Remit the agreed settlement funds directly into your designated Maybright loan account via authorized banking channels (NEFT/IMPS or the official mPokket app). Then ask for a written closure or No Dues confirmation and check your credit report after the next bureau update. RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans; there is no RBI-mandated NDC timeline for unsecured loans.
                   </p>
                 </div>
               </div>
@@ -912,7 +792,7 @@ export default function MPokketLoanSettlementPage() {
                     </tr>
                     <tr>
                       <td className="font-bold text-slate-900">Cease-and-Desist &amp; Ombudsman</td>
-                      <td>RBI Integrated Ombudsman Scheme (2021)</td>
+                      <td>RBI Integrated Ombudsman Scheme (2026)</td>
                       <td>Harassment Halted</td>
                       <td>48 to 72 Hours</td>
                       <td>Halts rogue calling &amp; enforces fair OTS.</td>
@@ -952,7 +832,7 @@ export default function MPokketLoanSettlementPage() {
                 </li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under Reserve Bank of India Circular RBI/2023-24/60, Maybright Ventures is statutorily mandated to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of settlement receipt. Any failure to deliver the closure certificate within this statutory window entitles the borrower to mandatory compensation of ₹5,000 per day of delay directly from the lender.
+                RBI Circular RBI/2023-24/60 (30 days, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. It sets no No Dues Certificate deadline for an unsecured mPokket loan, so insist on a written closure or No Dues confirmation and check your credit report after the next bureau update.
               </p>
             </section>
 
@@ -1101,7 +981,7 @@ export default function MPokketLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme (2021):</strong> Official CMS Portal for Online Complaints Against NBFC Harassment &amp; Excessive Penalties
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Official CMS Portal for Online Complaints Against NBFC Harassment &amp; Excessive Penalties
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1284,7 +1164,7 @@ export default function MPokketLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> Continuous legal follow-up until your formal No Dues Certificate is issued and CIBIL records reflect ₹0 balance.
+                    <strong>NDC Follow-Up:</strong> Continuous legal follow-up until your written No Dues confirmation is issued and your credit report reflects the settlement.
                   </span>
                 </li>
               </ul>

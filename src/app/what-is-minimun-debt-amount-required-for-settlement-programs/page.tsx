@@ -80,35 +80,11 @@ export default function MinimumDebtPage() {
         "@id": "https://www.settleloans.in/what-is-minimun-debt-amount-required-for-settlement-programs#article",
         "headline": "Minimum Debt Amount for Settlement: Decoding the Requirements in India",
         "description": "How much debt do you need to qualify for a settlement program? We analyze bank policies, NBFC thresholds, and MSME schemes.",
-        "author": { "@type": "Organization", "name": "SettleLoans Content Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-16",
-        "dateModified": "2024-03-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-is-minimun-debt-amount-required-for-settlement-programs#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-is-minimun-debt-amount-required-for-settlement-programs#product",
-        "name": "Debt Amount Analysis Service",
-        "description": "Professional evaluation of debt eligibility for settlement programs.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.7",
-          "reviewCount": "1850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Verified that even with ₹1.5L debt, settlement is possible. This guide cleared all my doubts.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -186,7 +162,6 @@ export default function MinimumDebtPage() {
                   { id: "consolidating-to-qualify", title: "Consolidating to Qualify" },
                   { id: "strategic-default-risks", title: "Strategic Default Risks" },
                   { id: "long-term-implications", title: "Long-Term Implications" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -402,58 +377,7 @@ export default function MinimumDebtPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-wider">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Raj राजेश K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-wider">Frequently Asked Questions</h2>

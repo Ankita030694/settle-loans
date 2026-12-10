@@ -288,7 +288,7 @@ export default function EducationLoanSettlementIndiaClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span className="text-slate-300">Updated: August 22, 2026</span>
+              <span className="text-slate-300">Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -648,7 +648,7 @@ export default function EducationLoanSettlementIndiaClient() {
                 Before transferring a single rupee toward an agreed settlement amount, borrowers must execute a stringent verification protocol. Never make payments based on verbal representations, WhatsApp messages, or scanned letters sent by third-party agencies. Insist upon receiving an authentic, physical <strong>OTS Sanction Letter</strong> issued on official bank letterhead, bearing the signature, employee designation, and official stamp of an authorized Credit Committee officer (such as the Assistant General Manager or Chief Manager).
               </p>
               <p className="text-base text-slate-700 leading-relaxed mb-4">
-                The sanction letter must explicitly enumerate: (a) the exact negotiated compromise amount, (b) the tranche payment schedule, (c) a clear clause affirming the permanent waiver and write-off of all remaining principal, penal interest, and legal costs, and (d) an unconditional commitment to issue a No Dues Certificate (NDC) and withdraw all pending legal notices. Payments must strictly be deposited directly into the specific loan account number via NEFT/RTGS or account payee draft. Pursuant to <strong>RBI Circular RBI/2023-24/60</strong>, banks are legally mandated to release all original educational documents, certificates, or property titles and issue the final closure NDC within 30 days of receiving settlement remittance, subject to a statutory penalty of ₹5,000 per day payable to the borrower for any unexcused delay.
+                The sanction letter must explicitly enumerate: (a) the exact negotiated compromise amount, (b) the tranche payment schedule, (c) a clear clause affirming the permanent waiver and write-off of all remaining principal, penal interest, and legal costs, and (d) an unconditional commitment to issue a No Dues Certificate (NDC) and withdraw all pending legal notices. Payments must strictly be deposited directly into the specific loan account number via NEFT/RTGS or account payee draft. Where property documents were pledged (for example, on a collateral-backed loan above ₹7.5 Lakh), <strong>RBI Circular RBI/2023-24/60</strong> requires the bank to return the original movable/immovable property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay attributable to the bank. For an unsecured education loan there is no RBI-mandated NDC timeline, so insist on a written closure confirmation or NDC and check your credit report.
               </p>
             </section>
 
@@ -758,7 +758,7 @@ export default function EducationLoanSettlementIndiaClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Grievance Redressal Portal for Coercive Recovery &amp; Unlawful Harassment
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Grievance Redressal Portal for Coercive Recovery &amp; Unlawful Harassment
                   </a>
                 </li>
               </ul>
@@ -908,7 +908,7 @@ export default function EducationLoanSettlementIndiaClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal legal representations served directly to Bank Nodal Officers and SARB Committees under RBI Master Directions.
+                    <strong>Legal Protection:</strong> Formal legal representations served directly to Bank Nodal Officers and SARB Committees under RBI Master Directions.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -926,7 +926,7 @@ export default function EducationLoanSettlementIndiaClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete closure tracking until the formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC follow-up:</strong> Closure tracking of your No Dues Certificate request and credit bureau update after the final payment.
                   </span>
                 </li>
               </ul>

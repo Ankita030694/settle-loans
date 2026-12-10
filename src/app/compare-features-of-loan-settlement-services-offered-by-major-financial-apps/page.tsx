@@ -47,55 +47,11 @@ export default function CompareLoanAppsPage() {
         "@id": "https://www.settleloans.in/compare-features-of-loan-settlement-services-offered-by-major-financial-apps#article",
         "headline": "Comparing Loan Settlement Apps in India: Features, Performance, and Legal Protection",
         "description": "An exhaustive analysis of India's top loan settlement applications, comparing their negotiation strength, transparency, and RBI compliance.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/compare-features-of-loan-settlement-services-offered-by-major-financial-apps#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/compare-features-of-loan-settlement-services-offered-by-major-financial-apps#product",
-        "name": "Loan Settlement App Comparison Advisory",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert guidance on comparing and choosing the best digital loan settlement platform in India, from AMA Connect to FREED.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1300",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya A." },
-            "datePublished": "2024-01-18",
-            "reviewBody": "I downloaded AMA Connect when five apps were calling all my contacts. Within 24 hours of legal notice, the calls stopped completely. They settled all my app loans within 2 months.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Neha K." },
-            "datePublished": "2024-02-22",
-            "reviewBody": "SettleLoans used my credit card harassment recordings as legal leverage. The bank offered a 70% waiver almost immediately after the legal notice. The app comparison guide helped me understand my options first.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -181,8 +137,7 @@ export default function CompareLoanAppsPage() {
                   { id: "pros-cons", title: "Pros and Cons Comparison" },
                   { id: "rbi-compliance", title: "RBI 2025 Compliance" },
                   { id: "choosing-right-app", title: "How to Choose Your App" },
-                  { id: "success-stories", title: "Real Stories of Freedom" },
-                { id: "faqs", title: "Frequently Asked Questions" }
+                  { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
             </div>
@@ -214,7 +169,7 @@ export default function CompareLoanAppsPage() {
                 <div className="bg-blue-50 p-8 rounded-2xl border border-blue-100 my-10">
                   <h3 className="text-xl font-bold text-blue-900 mb-4 italic">The 2025 Landscape of Digital Debt Relief</h3>
                   <p className="text-blue-800 text-sm leading-6">
-                    As we navigate 2025, the role of these apps has been further solidified by the RBI Digital Lending Directions. These regulations mandate that all digital lending and resolution activities must be transparent, unauthorized data access must be eliminated, and the rights of the borrower must be protected at every touchpoint. Modern platforms like **AMA App** and **CredSettle** are at the forefront of this regulatory compliance, ensuring that your financial recovery is not just effective but also legally bulletproof.
+                    As we navigate 2025, the role of these apps has been further solidified by the RBI Digital Lending Directions. These regulations mandate that all digital lending and resolution activities must be transparent, unauthorized data access must be eliminated, and the rights of the borrower must be protected at every touchpoint. Modern platforms like **AMA App** and **CredSettle** are at the forefront of this regulatory compliance, ensuring that your financial recovery is not just effective but also legally bulletproof. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                   </p>
                 </div>
               </div>
@@ -548,58 +503,7 @@ export default function CompareLoanAppsPage() {
                 </p>
               </div>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Priya A.",
-                    loc: "Bengaluru",
-                    type: "AMA Connect User",
-                    outcome: "Harassment Stopped in 24 Hours",
-                    story: "I downloaded AMA Connect when five apps were calling all my contacts. Within 24 hours of legal notice, the calls stopped completely. They settled all my app loans within 2 months."
-                  },
-                  {
-                    name: "Kiran P.",
-                    loc: "Pune",
-                    type: "FREED App User",
-                    outcome: "Saved 45% via Savings Model",
-                    story: "I used FREED's structured savings model. After 6 months of disciplined saving, they triggered a settlement that wiped 45% of my three credit card balances. The process was completely transparent."
-                  },
-                  {
-                    name: "Ramesh D.",
-                    loc: "Chennai",
-                    type: "CredSettle User",
-                    outcome: "Business Loan Settled Quickly",
-                    story: "CredSettle's team negotiated my business loan default within 45 days. They had insider knowledge of my bank's settlement windows. I paid 50% of the outstanding and received a clean NDC."
-                  },
-                  {
-                    name: "Neha K.",
-                    loc: "Jaipur",
-                    type: "SettleLoans User",
-                    outcome: "70% Credit Card Waiver",
-                    story: "SettleLoans used my credit card harassment recordings as legal leverage. The bank offered a 70% waiver almost immediately after the legal notice. The app comparison guide helped me understand my options first."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center underline italic">Frequently Asked Questions</h2>
@@ -661,7 +565,7 @@ export default function CompareLoanAppsPage() {
                 </div>
                 <ul className="space-y-4">
                   <li>
-                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="group flex items-center text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/rbi-rules-for-recovery-agents" className="group flex items-center text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-4 transition-colors"></span>
                       RBI Guidelines Explained
                     </Link>

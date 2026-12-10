@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "Court Stay Order Against Coercive Loan Recovery: Legal Procedure, Civil Injunctions & Protection",
       "description": "A comprehensive legal guide detailing how distressed borrowers can secure civil court injunctions under Order 39 CPC to restrain banks and recovery agents from physical intimidation, workplace harassment, and unannounced home visits.",
       "image": "https://www.settleloans.in/images/infographics/stay-order-against-bank-loan-recovery.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/stay-order-against-bank-loan-recovery#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/stay-order-against-bank-loan-recovery#service",
-      "name": "SettleLoans - Civil Injunction & Coercive Recovery Defense Advisory",
-      "description": "Specialized legal representation for borrowers facing unlawful recovery agent harassment, providing civil court stay order help, Order 39 CPC applications, and institutional debt settlement.",
-      "url": "https://www.settleloans.in/stay-order-against-bank-loan-recovery",
-      "image": "https://www.settleloans.in/images/infographics/stay-order-against-bank-loan-recovery.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2450",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Mehra"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Recovery agents from a major private bank were continuously gathering outside my apartment building, shouting abuses and disturbing my neighbors over a business loan default. SettleLoans advocates filed an urgent civil suit under Order 39 CPC. Within 72 hours, the City Civil Court granted an interim restraining injunction. The harassment stopped immediately, and we concluded an affordable 50% settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "Third-party collection goons entered my workplace and threatened my receptionist over personal loan arrears. SettleLoans drafted a powerful stay application citing the Supreme Court Shanti Devi judgment. The High Court issued an ad-interim protection order prohibiting any agent from entering within 500 meters of my office. This gave us the breathing room to settle peacefully.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Patel"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I was facing constant intimidation and abusive midnight phone calls from multiple lending apps. SettleLoans helped me serve statutory legal notices and petition the civil court for an anti-harassment injunction. Once the court stay was served on the bank's zonal office and the local police station, all threats vanished. Highly professional debt legal counsel.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Chawla"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "When an NBFC attempted to seize my commercial equipment illegally without following due process of law, SettleLoans moved the court under Order 39 Rules 1 and 2 CPC. The judge passed an unconditional status quo order preventing forceful asset possession. We then negotiated a 55% principal waiver One-Time Settlement with full closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -307,7 +201,7 @@ const jsonLdGraph = {
           "name": "How does obtaining a stay order help in negotiating a One-Time Settlement (OTS)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Securing a civil court stay order strips the bank of its primary coercive weapon—harassment. Facing active court litigation, advocate fees, potential contempt cases, and mandatory NPA provisioning requirements, the bank's credit committee becomes highly motivated to conclude an amicable One-Time Settlement (OTS) with 45% to 65% principal waivers rather than fighting a protracted 3-to-5 year legal battle."
+            "text": "Securing a civil court stay order strips the bank of its primary coercive weapon—harassment. Facing active court litigation, advocate fees, potential contempt cases, and mandatory NPA provisioning requirements, the bank's credit committee becomes highly motivated to conclude an amicable One-Time Settlement (OTS) with principal waivers rather than fighting a protracted 3-to-5 year legal battle."
           }
         },
         {
@@ -328,21 +222,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -353,8 +233,8 @@ const tocItems = [
   { id: 'bank-npa-accounting-npv-recovery-formula', title: '4. Bank NPA Accounting & NPV Settlement Formula' },
   { id: 'stay-order-visual-roadmap-infographic', title: '5. 5-Stage Legal Injunction Visual Roadmap' },
   { id: 'step-by-step-legal-procedure-stay-order', title: '6. Step-by-Step Court Stay Order Blueprint' },
-  { id: 'converting-stay-order-into-45-65-ots', title: '7. Converting Injunction Leverage into 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-cibil-trajectory', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'converting-stay-order-into-45-65-ots', title: '7. Converting Injunction Leverage into an OTS' },
+  { id: 'sanction-forensics-rbi-ndc-cibil-trajectory', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-legal-matrix-injunction-vs-remedies', title: '9. Comparative Legal Matrix: Order 39 vs. Remedies' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Injunction Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -436,7 +316,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -481,7 +361,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                 <span>Executive Case Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Physical intimidation, unauthorized home trespassing, and workplace shaming by bank recovery agents are actionable civil torts and constitutional violations under Article 21. An urgent civil suit under Order 39 Rules 1 and 2 CPC restrains lenders and forces immediate 45%–65% OTS dialogue.
+                Physical intimidation, unauthorized home trespassing, and workplace shaming by bank recovery agents are actionable civil torts and constitutional violations under Article 21. An urgent civil suit under Order 39 Rules 1 and 2 CPC can restrain lenders and open the way to OTS dialogue.
               </p>
             </div>
           </aside>
@@ -514,7 +394,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Transition to 45%–65% OTS:</strong> Securing a judicial stay neutralizes collection intimidation, creating compelling leverage to negotiate an institutional One-Time Settlement with large principal waivers.</span>
+                  <span><strong>Transition to OTS:</strong> Securing a judicial stay neutralizes collection intimidation, creating compelling leverage to negotiate an institutional One-Time Settlement with large principal waivers.</span>
                 </li>
               </ul>
             </div>
@@ -661,7 +541,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                     <tr>
                       <td className="font-semibold text-slate-900">Workplace Defamation</td>
                       <td>Confronting HR/colleagues, creating office scene</td>
-                      <td>Section 499/500 IPC (Defamation) &amp; RBI Fair Practices Code</td>
+                      <td>Sections 356(1)/356(2) BNS (formerly Section 499/500 IPC) (Defamation) &amp; RBI Fair Practices Code</td>
                       <td>Office security logs, HR email records, colleague affidavits</td>
                     </tr>
                     <tr>
@@ -758,7 +638,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Defending a civil injunction suit and litigating recovery costs banks lakhs in legal expenses. In addition, it locks large balance sheet capital in NPA reserves. so, bank credit committees overwhelmingly prefer an upfront 35% to 55% lump-sum settlement rather than fighting a borrower protected by a court stay order.
+                Defending a civil injunction suit and litigating recovery costs banks lakhs in legal expenses. In addition, it locks large balance sheet capital in NPA reserves. so, bank credit committees often prefer an upfront lump-sum settlement rather than fighting a borrower protected by a court stay order.
               </p>
             </section>
 
@@ -793,7 +673,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                   <span>Secure ex-parte interim stay order; serve certified copy on local police station and bank Zonal Nodal Officer.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: 45%–65% OTS</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Negotiated OTS</span>
                   <span>Leverage active judicial stay to negotiate structured One-Time Settlement; receive bank-stamped zero-balance No Dues Certificate.</span>
                 </div>
               </div>
@@ -853,7 +733,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
             {/* Section 7: Converting Stay Order into 55% OTS */}
             <section id="converting-stay-order-into-45-65-ots" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                7. Injunction Leverage for 45%–65% One-Time Settlement
+                7. Injunction Leverage for a One-Time Settlement
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A civil stay order is not meant to foster endless court litigation; rather, it provides the safe, protected environment required to negotiate a comprehensive financial resolution. Once the threat of recovery harassment is eliminated by court order, borrowers can negotiate directly with senior bank authorities on equitable terms.
@@ -878,7 +758,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                     <span>Principal Haircut Benchmarking</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Demand 100% complete waiver of accumulated penal interest, bounce charges, legal fees, and recovery expenses, while securing a <strong>45% to 65% reduction on the core principal outstanding balance</strong> based on NPA aging.
+                    Ask for a waiver of accumulated penal interest, bounce charges, legal fees, and recovery expenses, and negotiate a <strong>reduction on the core principal outstanding balance</strong> based on NPA aging. Outcomes depend on the lender and your case, and nothing is guaranteed.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -927,10 +807,10 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: Property Documents and Your NDC</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must adhere to strict post-settlement timelines. They are legally mandated to issue an official <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> within <strong>30 calendar days</strong>. They must also update credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark). Any unjustified delay beyond 30 days makes the bank liable to pay relief of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                  For a secured loan, <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) requires the lender to return original property documents within <strong>30 days</strong> of full repayment or settlement, with <strong>₹5,000 for each day of delay</strong> caused by the lender. For an unsecured loan there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, so insist on a written settlement letter and closure or NDC confirmation, and check that CIBIL, Experian, Equifax and CRIF High Mark update.
                 </p>
               </div>
 
@@ -968,7 +848,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                       <td>Code of Civil Procedure, 1908 &amp; Specific Relief Act</td>
                       <td>24 to 72 Hours (Ad-interim ex-parte stay)</td>
                       <td>High: Order 39 Rule 2A civil jail &amp; contempt cases</td>
-                      <td>Immediate physical shield; forces 45%–65% OTS dialogue</td>
+                      <td>Immediate physical shield; opens OTS dialogue</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Police FIR / Complaint</td>
@@ -979,7 +859,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman</td>
-                      <td>RBI Integrated Ombudsman Scheme, 2021</td>
+                      <td>RBI Integrated Ombudsman Scheme, 2026</td>
                       <td>30 to 45 Days</td>
                       <td>Regulatory: Fines bank for deficiency in service</td>
                       <td>Compels bank compliance; does not grant instant stay</td>
@@ -996,11 +876,14 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                       <td>Institutional Bank Policy &amp; Contract Law</td>
                       <td>15 to 30 Days</td>
                       <td>Binding Contractual Closure with ₹0 NDC</td>
-                      <td>Permanent debt extinguishment with 45%–65% principal haircut</td>
+                      <td>Permanent debt extinguishment with negotiated principal haircut</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 10: SettleLoans Legal Defense & Advisory + CompanySection */}
@@ -1010,7 +893,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                   10. SettleLoans Legal Defense &amp; Civil Injunction Advisory
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Confronting coercive bank recovery requires seasoned debt litigation advocates. Counsel must understand how to navigate civil courts, invoke Order 39 CPC, and stop agent intimidation. SettleLoans provides end-to-end representation across India. We compile electronic evidence, serve statutory notices, and secure urgent stay orders. also, we negotiate directly with zonal authorities to achieve 45% to 65% principal haircuts backed by bank-stamped No Dues Certificates.
+                  Confronting coercive bank recovery requires seasoned debt litigation advocates. Counsel must understand how to navigate civil courts, invoke Order 39 CPC, and stop agent intimidation. SettleLoans provides end-to-end representation across India. We compile electronic evidence, serve statutory notices, and seek urgent stay orders. also, we negotiate directly with zonal authorities for principal haircuts backed by bank-stamped No Dues Certificates.
                 </p>
               </div>
 
@@ -1133,7 +1016,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                   Bank Freeze Salary Account Guide
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Reality Check
@@ -1205,7 +1088,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Are Recovery Agents Harassing You?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not endure intimidation, abusive calls, or trespassing. Retain seasoned debt defense advocates to secure an urgent civil court stay order under Order 39 CPC and negotiate a 45%–65% OTS.
+                Do not endure intimidation, abusive calls, or trespassing. Retain seasoned debt defense advocates to seek an urgent civil court stay order under Order 39 CPC and negotiate an OTS.
               </p>
               <Link
                 href="/contact"

@@ -74,87 +74,14 @@ export default function CreditScoreImprovementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/credit-score-improvement#service",
-        "name": "Credit Score Repair Services",
-        "description": "Comprehensive credit repair and score improvement services. We help removing 'Settled' tags, disputing wrong entries, and planning debt consolidation to boost CIBIL.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "CIBIL Repair Solutions",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Settled Status Removal"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "CIBIL Dispute Filing"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Credit Builder Planning"
-              }
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Deshmukh" },
-            "datePublished": "2024-03-01",
-            "reviewBody": "My CIBIL was stuck at 620 because of an old 'Settled' credit card. SettleLoans helped me negotiate with the bank to pay the difference and get an NOC. Within 3 months of submitting the NOC to CIBIL, my status changed to 'Closed' and score jumped to 740.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Sethi" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "I had 3 wrong entries in my report belonging to someone else! I tried mailing CIBIL but got no response. SettleLoans filed a formal dispute and followed up. The entries were removed in 45 days.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/credit-score-improvement#article",
         "headline": "How to Improve CIBIL Score in India: The Ultimate Guide",
         "description": "A comprehensive 2024 guide on repairing your CIBIL score. Learn how to remove negative flags, manage credit utilization, and use credit builder tools effectively.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Credit Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-24",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/credit-score-improvement#webpage" }
       },
       {
@@ -318,13 +245,9 @@ export default function CreditScoreImprovementPage() {
               { id: "dispute-process", title: "Dispute Errors" },
               { id: "rejection-reasons", title: "Why Loans Reject" },
               { id: "golden-rules", title: "Golden Rules (800+)" },
-              { id: "credit-building", title: "Building from Scratch" },
               { id: "secured-cards", title: "Secured Credit Cards" },
               { id: "commercial-cibil", title: "Business CIBIL" },
-              { id: "dos-and-donts", title: "Dos and Don'ts" },
               { id: "templates", title: "Dispute Templates" },
-              { id: "contact-bureaus", title: "Contact Bureaus" },
-              { id: "reviews", title: "Success Stories" },
               { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -949,31 +872,7 @@ Regards,<br/>
           </section>
  
           {/* Testimonials */}
-          <section id="reviews" className="scroll-mt-32 text-center mb-16">
-             <h2 className="text-3xl font-black text-[#2E2E2E] mb-8">Success Stories</h2>
-             <div className="grid md:grid-cols-2 gap-6 text-left">
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">A</div>
-                      <div>
-                         <h3 className="font-bold">Amit Deshmukh</h3>
-                         <p className="text-xs text-gray-500">IT Professional, Pune</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"My CIBIL was stuck at 620 because of an old 'Settled' credit card. SettleLoans helped me negotiate with the bank to pay the difference and get an NOC. Within 3 months, my status changed to 'Closed' and score jumped to 740. Got my home loan approved last week!"</p>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center font-bold text-purple-600 mr-3">P</div>
-                      <div>
-                         <h4 className="font-bold">Priya Sethi</h4>
-                         <p className="text-xs text-gray-500">Teacher, Mumbai</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"I had 3 wrong entries in my report belonging to someone else! I tried mailing CIBIL but got no response. SettleLoans filed a formal dispute and followed up. The entries were removed in 45 days. Very professional service."</p>
-                </div>
-             </div>
-          </section>
+          
 
           {/* FAQs */}
           <h2 id="faqs" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">

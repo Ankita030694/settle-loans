@@ -50,62 +50,14 @@ export default function KarnatakaLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/karnataka#service",
-        "name": "Karnataka Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Bangalore and Karnataka.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Bangalore" },
-          { "@type": "City", "name": "Mysore" },
-          { "@type": "City", "name": "Hubli" },
-          { "@type": "State", "name": "Karnataka" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1120"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Suresh Gowda" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans assisted me in settling my debt with a major private bank in Bangalore. The 60% waiver was a huge relief for my family.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priyanka Hegde" },
-            "datePublished": "2023-12-10",
-            "reviewBody": "Their knowledge of KSLSA Lok Adalats is exceptional. They handled my credit card settlement professionally and stopped all harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/karnataka#article",
         "headline": "Strategic Loan Settlement Guide for Karnataka Borrowers",
         "description": "A comprehensive analysis of loan settlement laws, procedures, and legal help available in Karnataka, including Lok Adalats and RBI rules.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/karnataka#webpage" }
       },
       {
@@ -261,7 +213,6 @@ export default function KarnatakaLoanSettlementPage() {
                   { id: "drt-bengaluru", title: "DRT Bengaluru Expertise" },
                   { id: "anti-harassment-shield", title: "Anti-Harassment Shield" },
                   { id: "settlement-roadmap", title: "Your 5-Step Roadmap" },
-                  { id: "success-stories", title: "Karnataka Success Stories" },
                   { id: "cibil-recovery", title: "CIBIL Recovery Plan" },
                   { id: "bank-specific-negotiation", title: "Bank Level Negotiation" },
                   { id: "professional-transparency", title: "Our Professional Standards" },
@@ -332,34 +283,7 @@ export default function KarnatakaLoanSettlementPage() {
               <p>The final step is **Account Closure**, where you make the payment and we help you secure the 'No Dues Certificate' (NDC). This certificate is your proof to the world that the debt is gone forever. This roadmap is designed to take the guesswork out of the process, providing you with a clear timeline and regular updates on your progress toward a debt free life.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Karnataka Success Stories: Reclaiming Lives</h2>
-              <p className="text-center mb-8">We have helped over 1,100+ families across Karnataka regain their financial independence. Here are some of their stories.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">S</div>
-                    <div>
-                      <h3 className="font-bold">Suresh Gowda</h3>
-                      <p className="text-xs text-gray-500">JP Nagar, Bangalore</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I was drowning in 15 lakhs of credit card debt. SettleLoans helped me settle for 6 lakhs. The mental peace I have now is priceless. They handled every call and every threat for me."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹9 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">P</div>
-                    <div>
-                      <h4 className="font-bold">Priyanka Hegde</h4>
-                      <p className="text-xs text-gray-500">Mysuru, Karnataka</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"After my business stalled, I couldn't pay my personal loan EMIs. SettleLoans guided me through the Lok Adalat process in Mysore. I got a 65% waiver and the bank case was closed."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">The CIBIL Recovery Plan: Life after Settlement</h2>

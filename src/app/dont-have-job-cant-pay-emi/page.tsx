@@ -43,60 +43,14 @@ export default function JobLossLoanPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/dont-have-job-cant-pay-emi#product",
-        "name": "Job Loss Debt Relief & Settlement",
-        "description": "Professional legal and financial assistance for settling loans after job loss.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Sharma" },
-            "datePublished": "2024-05-12",
-            "reviewBody": "After losing my IT job, I was drowning in credit card debt. SettleLoans helped me settle for 35% and stopped the constant harassment from agents.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Varma" },
-            "datePublished": "2024-08-20",
-            "reviewBody": "Very professional. They understood my financial crisis and communicated with the bank on my behalf. Highly recommended for anyone in distress.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/dont-have-job-cant-pay-emi#article",
         "headline": "What to Do if You Don't Have a Job and Can't Pay EMI in India?",
         "description": "A survival guide for borrowers facing job loss, covering legal rights, RBI guidelines, and loan settlement options.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2025-02-05",
-        "dateModified": "2025-02-05",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-05",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/dont-have-job-cant-pay-emi#webpage" }
       },
       {
@@ -164,7 +118,7 @@ export default function JobLossLoanPage() {
             "name": "Can I settle my loan myself or do I need help?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can try, but banks often use high-pressure tactics. Professional settlement firms have legal expertise and negotiation experience to get you a much better deal, often saving 50% or more."
+              "text": "You can try, but banks often use high-pressure tactics. Professional settlement firms have legal expertise and negotiation experience to get you a better deal, though the outcome depends on your case."
             }
           },
           {
@@ -260,7 +214,6 @@ export default function JobLossLoanPage() {
                   { id: "alternatives", title: "Better Alternatives" },
                   { id: "why-settle", title: "Why Choose Settlement" },
                   { id: "rebuilding", title: "Rebuilding After Debt" },
-                  { id: "reviews", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -570,61 +523,7 @@ export default function JobLossLoanPage() {
             </section>
 
             {/* Reviews Section */}
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">Real Stories from Borrowers Who Lost Their Jobs</h2>
-              <div className="grid md:grid-cols-2 gap-8 not-prose">
-                {[
-                  { 
-                    name: "Rahul Sharma", 
-                    loc: "Mumbai", 
-                    loan: "Credit Card Debt: ₹8.5 Lakhs", 
-                    res: "Settled for: ₹3.2 Lakhs",
-                    story: "I lost my hospitality job during the pandemic. My 3 credit cards maxed out. SettleLoans took over. It took 8 months, but they closed everything for just 3 lakhs. The calls stopped within 2 weeks of hiring them."
-                  },
-                  { 
-                    name: "Priya Varma", 
-                    loc: "Bangalore", 
-                    loan: "Personal Loan: ₹12 Lakhs", 
-                    res: "Settled for: ₹5.5 Lakhs",
-                    story: "I was laid off from an EdTech startup. The stress was killing me. SettleLoans fought for me. Their legal team stopped the harassment. They even helped me respond to a legal notice. Highly recommended."
-                  },
-                  { 
-                    name: "Vikram Singh", 
-                    loc: "Delhi", 
-                    loan: "Multiple Loans: ₹22 Lakhs", 
-                    res: "Settled for: ₹9 Lakhs",
-                    story: "I had four different loans and lost my business. SettleLoans consolidated the communication. Today I am debt free after a year-long process. Don't believe the threats, get professional help."
-                  },
-                  { 
-                    name: "Anjali P.", 
-                    loc: "Pune", 
-                    loan: "Credit Card: ₹4 Lakhs", 
-                    res: "Settled for: ₹1.8 Lakhs",
-                    story: "The interest was higher than my small freelance income. The team held my hand through the worst months. They are genuine people who understand the middle-class struggle."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-8 rounded-[24px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                    <div className="flex items-center mb-6">
-                      <div className="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center font-bold text-[#1F5EFF] mr-4">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-extrabold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-500 font-bold uppercase tracking-widest">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto flex text-yellow-400">
-                        {"★★★★★".split("").map((s, i) => <span key={i}>{s}</span>)}
-                      </div>
-                    </div>
-                    <div className="mb-6 py-3 px-4 bg-gray-50 rounded-xl border border-gray-100 italic">
-                      <p className="text-xs font-bold text-red-600 mb-1">Debt: {review.loan}</p>
-                      <p className="text-xs font-bold text-green-600">Savings: {review.res}</p>
-                    </div>
-                    <p className="text-sm text-gray-600 leading-relaxed font-medium">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* FAQs Section */}
             <section id="faqs" className="scroll-mt-32 mb-16">

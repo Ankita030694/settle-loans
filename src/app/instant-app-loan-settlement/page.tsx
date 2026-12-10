@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "How to Settle Instant App Loan: RBI Rules, Cyber Fraud Defense & Harassment Protection",
       "description": "An exhaustive guide on navigating unauthorized 7-day instant loan apps, resolving cyber blackmail and morphed photo threats, reporting to Cyber Police (1930), and executing lawful compromise settlements with RBI-regulated digital lending platforms.",
       "image": "https://www.settleloans.in/images/infographics/instant-app-loan-settlement.jpg",
-      "datePublished": "2026-08-21T15:28:00+05:30",
-      "dateModified": "2026-08-21T15:28:00+05:30",
+      "datePublished": "2026-08-21",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/instant-app-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/instant-app-loan-settlement#service",
-      "name": "SettleLoans - Instant App Loan Settlement & Cyber Harassment Defense",
-      "description": "Specialized legal defense and debt settlement advisory for victims of predatory instant loan apps, unauthorized 7-day lending platforms, and regulated digital lenders. Comprehensive cyber crime reporting, anti-harassment injunctions, and RBI-compliant dispute resolution.",
-      "url": "https://www.settleloans.in/instant-app-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/instant-app-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Verma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I downloaded a 7-day instant loan app during a cash emergency. After disbursing only ₹3,500 against a ₹6,000 loan, recovery agents began threatening to send morphed obscene pictures to my WhatsApp contacts. SettleLoans acted within hours, guided me through the 1930 National Cyber Crime filing, prepared a formal family broadcast alert, and shut down the extortion syndicate permanently without paying a single rupee of fraudulent interest.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Hegde"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "I had accumulated multiple instant digital loans across four different fintech apps totaling ₹2.4 Lakhs. Recovery agents were making 60+ abusive calls a day to my parents and office colleagues. SettleLoans distinguished between the illegal APK scams and the legitimate RBI NBFC apps, filed complaints with the RBI Ombudsman, and negotiated formal 60% compromise settlements with authentic No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Nair"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Extremely knowledgeable team regarding RBI Digital Lending Guidelines and cyber crime law. SettleLoans stopped persistent recovery agent harassment, helped me scrub unauthorized CIBIL inquiries triggered by fraudulent digital loan applications, and provided ironclad legal backing against aggressive collection threats.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "When an unregistered Chinese loan app threatened legal FIRs and public defamation, SettleLoans explained my statutory rights under Section 66E of the IT Act. Their immediate legal intervention gave my family immense peace of mind and completely neutralized the blackmailers.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -290,21 +184,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

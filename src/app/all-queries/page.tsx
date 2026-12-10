@@ -223,7 +223,7 @@ export default function SitemapPage() {
               { name: "Debt Consolidation Loan Eligibility", href: "/debt-consolidation-loan-eligibility" },
               { name: "Bank Loan Settlement Rules", href: "/bank-loan-settlement-rules" },
               { name: "Bank Loan Settlement Guidelines", href: "/bank-loan-settlement-guidelines" },
-              { name: "RBI July 2026 Recovery Guidelines", href: "/rbi-july-2026-recovery-guidelines" },
+              { name: "RBI Recovery Guidelines 2026 (Effective 1 January 2027)", href: "/rbi-july-2026-recovery-guidelines" },
               { name: "LOC for Loan Default Law", href: "/loc-cant-be-issues-for-mere-bank-loan-default-delhi-high-court" },
               { name: "Unsecured Personal Loan Definition", href: "/unsecured-personal-loan-definition" },
               { name: "Sample Letter to Bank for Loan", href: "/sample-letter-to-bank-for-loan" },

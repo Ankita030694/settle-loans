@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Navi App Personal Loan Settlement: OTS Process, NACH Bounce Defense & 50-65% Haircut",
       "description": "An exhaustive technical and legal manual on resolving defaulted Navi personal loans up to ₹20 Lakhs, curbing aggressive tele-calling bots, countering Section 25 PSSA notices, and executing a formal RBI-compliant One-Time Settlement with Navi Finserv Limited.",
       "image": "https://www.settleloans.in/images/infographics/navi-app-loan-settlement.jpg",
-      "datePublished": "2026-08-24T13:00:00+05:30",
-      "dateModified": "2026-08-24T13:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/navi-app-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/navi-app-loan-settlement#service",
-      "name": "SettleLoans - Navi App Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal debt advisory and negotiation services for borrowers facing default on Navi app personal loans and digital credit lines. Representation before Navi Finserv Stressed Asset Desks, anti-harassment defense, and structured One-Time Settlement execution.",
-      "url": "https://www.settleloans.in/navi-app-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/navi-app-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1940",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anil Kumar Rathi"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I had availed an ₹8 Lakh personal loan through the Navi app. After experiencing sudden business losses, I defaulted for 4 months. My phone was inundated with 40+ automated calls daily, and NACH bounce fees were compounding uncontrollably. SettleLoans stepped in, issued a legal cease-and-desist to stop the harassment, replied to a Section 25 PSSA notice, and negotiated a formal 55% settlement with Navi Finserv with a zero balance NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Divya Swaminathan"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Navi app automated systems kept attempting NACH presentations every 4 days, exhausting my bank balance in penalty charges. SettleLoans showed me how to legally revoke the electronic mandate, compiled my medical hardship dossier, and secured an authentic OTS approval letter reducing my ₹4.5 Lakh liability to ₹1.9 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Prateek Deshmukh"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Superb legal backing against fintech recovery pressure. When Navi third-party collection agencies started calling my references, SettleLoans escalated the Fair Practices Code violation to Navi Finserv's Principal Nodal Officer. The calling ceased in 24 hours, followed by an amicable one-time settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Chadha"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "I had a ₹12 Lakh digital loan from Navi. SettleLoans handled the entire negotiation with senior credit managers, ensured 100% waiver of accrued interest and penal fees, and obtained the official Navi Finserv No Dues Certificate within 25 days of payment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,7 +171,7 @@ const jsonLdGraph = {
           "name": "What is the statutory timeline for Navi Finserv to deliver the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under Reserve Bank of India Circular RBI/2023-24/60, Navi Finserv Limited is legally obligated to release all loan closure documents, issue an official stamped No Dues Certificate (NDC), and update all four credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement remittance. If Navi fails to issue the NDC within 30 days without valid justification, it must pay compensation of ₹5,000 per day of delay to the borrower."
+            "text": "No RBI rule sets a statutory timeline for a No Dues Certificate on an unsecured personal loan such as a Navi app loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask Navi to confirm closure in writing with a No Dues Certificate, and check your credit report to confirm the account has been updated."
           }
         },
         {
@@ -290,21 +184,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

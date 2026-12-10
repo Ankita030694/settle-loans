@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Axis Bank Business Loan Settlement Case Study: How a ₹15 Lakh SME Debt Was Settled for ₹5.5 Lakhs",
       "description": "A comprehensive proof-of-concept case study detailing how a distressed small business owner settled an ₹15,00,000 Axis Bank unsecured commercial loan for ₹5,50,000 (a 63.3% haircut) after commercial venture failure, ensuring full protection against personal asset attachment.",
       "image": "https://www.settleloans.in/images/infographics/case-study-axis-bank-business-loan-settlement.jpg",
-      "datePublished": "2026-08-22T13:16:37+05:30",
-      "dateModified": "2026-08-22T13:16:37+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-axis-bank-business-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-axis-bank-business-loan-settlement#service",
-      "name": "SettleLoans - Axis Bank Business Loan Settlement & Commercial Dispute Resolution",
-      "description": "Specialized legal representation and commercial debt negotiation advisory for distressed MSME founders seeking One-Time Settlement (OTS), asset protection, and debt waivers with Axis Bank under RBI guidelines.",
-      "url": "https://www.settleloans.in/case-study-axis-bank-business-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-axis-bank-business-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Singhal"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "When my garment trading firm collapsed due to supply chain defaults, my ₹15 Lakh unsecured business loan with Axis Bank turned into a nightmare with threats of residential attachment. SettleLoans stepped in, proved that personal assets could not be summarily seized under SARFAESI for unsecured debt, submitted my business closure audit directly to Axis Bank SARB, and settled the entire debt for ₹5.5 Lakhs. Received the formal stamped sanction letter in 45 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Varma"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Axis Bank recovery agents were harassing my elderly parents over an overdue ₹18 Lakhs MSME unsecured loan after my manufacturing unit shut down. SettleLoans issued a prompt legal cease-and-desist notice, represented me before the Zonal Stressed Assets Committee, and negotiated an official OTS for ₹6.8 Lakhs with full waiver of late fees and penal interest.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Patel"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "I was terrified that signing a personal guarantee meant Axis Bank would immediately auction my residential flat. SettleLoans explained the crucial distinction between mortgage security and unsecured guarantees under Order 38 Rule 5 CPC. They audited our NPA classification and closed my ₹12.5 Lakh business loan for ₹4.6 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Our digital marketing agency lost its primary international client, leaving us unable to service a ₹20 Lakh Axis Bank collateral-free loan. SettleLoans compiled a comprehensive hardship dossier, attended SARB conciliation rounds, and obtained an authentic stamped OTS letter for ₹7.2 Lakhs payable in two tranches with ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -282,21 +176,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

@@ -125,120 +125,14 @@ const jsonLdGraph = {
       "headline": "MoneyView Loan Settlement Process: OTS Rules, Anti-Harassment Legal Shield & 50-60% Haircut",
       "description": "An exhaustive technical and legal manual on resolving defaulted MoneyView personal loans, curbing aggressive tele-calling bots and WhatsApp intimidation, countering Section 25 PSSA notices, and executing a formal RBI-compliant One-Time Settlement with Whizdm Finance and partner NBFCs.",
       "image": "https://www.settleloans.in/images/infographics/moneyview-loan-settlement.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/moneyview-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/moneyview-loan-settlement#service",
-      "name": "SettleLoans - MoneyView Loan Settlement & Legal Defense",
-      "description": "Specialized legal debt advisory and negotiation services for borrowers facing default on MoneyView digital personal loans. Direct representation before Whizdm Finance and partner NBFC Stressed Asset Desks, anti-harassment defense, and structured One-Time Settlement execution.",
-      "url": "https://www.settleloans.in/moneyview-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/moneyview-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I had a ₹3.8 Lakh personal loan through MoneyView financed by Whizdm Finance. After losing my tech consultancy contract, I fell into 4 months of default. Outsourced recovery callers bombarded my phone with automated bots and sent abusive messages to my relatives. SettleLoans stepped in immediately, served a cease-and-desist notice to Whizdm Finance's Nodal Officer, completely stopped the harassment within 48 hours, and negotiated an official 55% OTS haircut. I received my authentic stamped No Dues Certificate within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "MoneyView's automated NACH debit triggers were hitting my savings account 4 times a month, racking up over ₹28,000 in bank bounce penalties alone. SettleLoans guided me through legal e-mandate cancellation, compiled my medical insolvency documents, and secured an authorized OTS sanction letter from DMI Finance reducing my ₹2.2 Lakh outstanding to ₹95,000 with 100% bounce fee waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Sundaram"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Received a threatening Section 25 PSSA notice from an advocate representing MoneyView's partner NBFC Clix Capital. SettleLoans drafted a powerful legal reply detailing genuine financial distress and challenging illegal compounding late fees. The matter was redirected to an amicable Lok Adalat settlement without any court litigation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Outstanding legal representation against digital lending recovery pressure. SettleLoans audited my MoneyView loan statement, stripped away ₹45,000 in illegal penalty markups, and secured my official stamped Whizdm Finance No Dues Certificate with complete ₹0 balance reporting across all credit bureaus.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -313,7 +207,7 @@ const jsonLdGraph = {
           "name": "What is the statutory deadline for MoneyView and its partner NBFC to deliver the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under Reserve Bank of India Circular RBI/2023-24/60, Whizdm Finance and its co-lending partners are legally mandated to deliver a stamped No Dues Certificate (NDC) and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the closure certificate within 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -326,21 +220,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -394,7 +274,7 @@ export default function MoneyViewLoanSettlementPage() {
     },
     {
       question: "What is the statutory deadline for MoneyView and its partner NBFC to deliver the No Dues Certificate (NDC)?",
-      answer: "Under Reserve Bank of India Circular RBI/2023-24/60, Whizdm Finance and its co-lending partners are legally mandated to deliver a stamped No Dues Certificate (NDC) and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the closure certificate within 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     },
     {
       question: "How does settling a MoneyView loan impact your CIBIL score and how can you rebuild it?",
@@ -481,7 +361,7 @@ export default function MoneyViewLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -559,7 +439,7 @@ export default function MoneyViewLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day ₹0 NDC:</strong> Under RBI Circular RBI/2023-24/60, the lending NBFC must issue a stamped No Dues Certificate and update credit bureaus within 30 days of full settlement payment, backed by a ₹5,000/day delay penalty.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -707,7 +587,7 @@ export default function MoneyViewLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Because an immediate, lump-sum OTS payment yields a significantly higher guaranteed cash-in-hand Net Present Value compared to prolonged, uncertain recovery litigation against an insolvent individual, NBFCs are financially incentivized under RBI Master Direction DOR.STR.REC.20/21.04.048/2023-24 to approve substantive debt write-downs of 50% to 60%.
+                Because an immediate, lump-sum OTS payment yields a significantly higher and more certain cash-in-hand Net Present Value compared to prolonged, uncertain recovery litigation against an insolvent individual, NBFCs are financially incentivized under RBI Master Direction DOR.STR.REC.20/21.04.048/2023-24 to consider substantive debt write-downs. The final amount depends on your case and is not guaranteed.
               </p>
             </section>
 
@@ -799,7 +679,7 @@ export default function MoneyViewLoanSettlementPage() {
                     Sanction Verification, Remittance &amp; ₹0 NDC Delivery
                   </h4>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    Before any funds are released, we conduct a forensic audit of the formal OTS Sanction Letter. Once verified, remittance is made directly to the NBFC&apos;s official virtual loan account. We then enforce statutory delivery of the stamped No Dues Certificate within the mandatory 30-day RBI window.
+                    Before any funds are released, we conduct a forensic audit of the formal OTS Sanction Letter. Once verified, remittance is made directly to the NBFC&apos;s official virtual loan account. We then follow up for the stamped No Dues Certificate in writing (no RBI rule sets an NDC deadline for unsecured loans) and check your credit report.
                   </p>
                 </div>
               </div>
@@ -818,7 +698,7 @@ export default function MoneyViewLoanSettlementPage() {
                 The fintech debt ecosystem is rife with collection scams where unscrupulous recovery agents issue fraudulent settlement letters on manipulated PDFs or WhatsApp templates. Once a desperate borrower transfers money to a third-party UPI ID or generic account, the agent pockets the funds, and the NBFC&apos;s core banking ledger continues to show the loan as fully active and defaulting.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee that a settlement is legally irrevocable and binding upon Whizdm Finance or its co-lenders, every sanction letter must satisfy the following forensic checklist:
+                To make sure that a settlement is legally irrevocable and binding upon Whizdm Finance or its co-lenders, every sanction letter must satisfy the following forensic checklist:
               </p>
 
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 my-6">
@@ -868,7 +748,7 @@ export default function MoneyViewLoanSettlementPage() {
                 Once the authentic OTS sanction letter is secured, the agreed compromised sum must be remitted strictly within the validity timeline specified in the sanction letter. Payment should be executed via direct Real Time Gross Settlement (RTGS), National Electronic Funds Transfer (NEFT), or through the official MoneyView payment portal directly credited to the lending NBFC&apos;s virtual account. Never hand over cash or transfer funds into individual UPI IDs.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Following full remittance, Reserve Bank of India Circular RBI/2023-24/60 (Responsible Lending Conduct – Release of Movable / Immovable Property Documents on Repayment / Settlement of Personal Loans) establishes strict statutory obligations for all Regulated Entities. Whizdm Finance and its co-lenders must issue an official stamped No Dues Certificate (NDC) / Closure Letter within 30 calendar days of receiving the settlement remittance. If the lender fails to deliver the NDC within 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower.
+                Following full remittance, Reserve Bank of India Circular RBI/2023-24/60 (Responsible Lending Conduct – Release of Movable / Immovable Property Documents on Repayment / Settlement of Personal Loans) only requires lenders to return original property documents within 30 days of settling a secured loan, with ₹5,000 per day for lender-caused delay. It sets no No Dues Certificate deadline for an unsecured MoneyView loan, so insist on a stamped NDC or Closure Letter in writing and check your credit report after the next bureau update.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Simultaneously, the NBFC is required to report the loan account to all four statutory Credit Information Companies (CIBIL, Experian, Equifax, and CRIF High Mark) with the status updated to &quot;Settled&quot; or &quot;Post-Write-off Settled&quot; and the outstanding ledger balance reflected as ₹0. While a &quot;Settled&quot; status causes an initial credit score drop of 70 to 120 points and triggers an institutional cooling-off window of 12 to 24 months, it permanently extinguishes the toxic monthly default reporting. Borrowers can systematically rebuild their CIBIL score back above 750 within 18 to 24 months by maintaining disciplined repayment on secured fixed-deposit credit cards and keeping overall credit utilization below 30%.
@@ -1027,7 +907,7 @@ export default function MoneyViewLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Complaint Filing Portal for Fintech Harassment &amp; Excessive NACH Penalties
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Complaint Filing Portal for Fintech Harassment &amp; Excessive NACH Penalties
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1208,7 +1088,7 @@ export default function MoneyViewLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and all four credit bureaus are updated.
+                    <strong>NDC Follow-Up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and all four credit bureaus are updated.
                   </span>
                 </li>
               </ul>

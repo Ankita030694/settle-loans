@@ -47,41 +47,11 @@ export default function CreditScore800Page() {
         "@id": "https://www.settleloans.in/how-to-get-800-credit-score-in-india#article",
         "headline": "How to Get 800 Credit Score in India: The Ultimate Playbook",
         "description": "Unlock the benefits of an 800+ CIBIL score. This guide provides a detailed roadmap to building an excellent credit profile in the Indian financial market.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Advisory Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-get-800-credit-score-in-india#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-get-800-credit-score-in-india#product",
-        "name": "Credit Score Rebuilding Program",
-        "description": "Expert-led program to help Indian borrowers improve their CIBIL score to 800 and above through strategic credit management.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "Following the steps in this guide helped me move from 680 to 810 in just 14 months. The utilization tips were a game changer.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -329,7 +299,7 @@ export default function CreditScore800Page() {
               <section id="utilization-secrets" className="scroll-mt-32 mb-16">
                 <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Credit Utilization: The 10% Secret</h2>
                 <p className="text-lg leading-relaxed mb-6">
-                  Most experts will tell you to keep your credit utilization ratio (CUR) below 30%. While this is good for a 750 score, it is not enough for an 800 score. Data shows that individuals with the highest credit scores in India typically maintain a utilization of 10% or less.
+                  Most experts will tell you to keep your credit utilization ratio (CUR) below 30%. While this is good for a 750 score, it is not enough for an 800 score. Many people with very high credit scores keep their utilization at 10% or less.
                 </p>
                 <p className="text-lg leading-relaxed mb-8">
                   If you have a credit card with a ₹1 lakh limit, and you spend ₹30,000 every month, your CUR is 30%. To CIBIL, this looks like you are 'credit-hungry'. If you reduce that spending to ₹10,000, your score will likely jump up by 15-20 points within two billing cycles. The trick is to have a high limit but use a very small portion of it.
@@ -461,58 +431,7 @@ export default function CreditScore800Page() {
                 </div>
               </section>
 
-              <section id="success-stories-credit" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Success</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+              
 
             <section id="faqs-credit" className="scroll-mt-32 mb-16">
                 <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

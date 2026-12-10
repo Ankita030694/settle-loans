@@ -87,107 +87,14 @@ const jsonLdGraph = {
       "headline": "I Cannot Pay My Personal Loan EMI: Immediate Emergency Steps, Legal Rights & Relief Options",
       "description": "An exhaustive, legally validated guide for Indian borrowers who cannot pay their personal loan EMI due to job loss, medical crisis, or financial distress. Covers RBI borrower protections, moratorium requests, restructuring, recovery defense, and one-time debt settlement.",
       "image": "https://www.settleloans.in/images/infographics/cannot-pay-personal-loan-emi.jpg",
-      "datePublished": "2026-08-19T09:00:00+05:30",
-      "dateModified": "2026-08-19T09:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cannot-pay-personal-loan-emi#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/cannot-pay-personal-loan-emi#product",
-      "name": "Emergency Personal Loan Dispute, Restructuring & Debt Settlement Advisory",
-      "description": "Comprehensive legal advisory, harassment protection, RBI ombudsman escalations, loan restructuring, and One-Time Settlement (OTS) negotiations for distressed personal loan borrowers across India.",
-      "image": "https://www.settleloans.in/images/infographics/cannot-pay-personal-loan-emi.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit V. Kulkarni"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "When I lost my IT job, my ₹6.2 Lakh personal loan EMI was impossible to pay. SettleLoans stepped in within 24 hours, issued a legal hardship notice to the bank, stopped non-stop collection calls, and negotiated a structured OTS at ₹2.65 Lakhs with official No Dues Certificate. Life saver!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Recovery agents were threatening to visit my workplace. SettleLoans advocates filed an immediate RBI Fair Practices Code complaint and represented my case. The harassment stopped immediately, and they helped me get a 6-month restructuring plan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "I was overwhelmed with panic after missing 3 consecutive EMIs. SettleLoans provided clear legal clarity that personal loan default is a civil matter. They represented me in National Lok Adalat and settled two personal loans with 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Highly professional and empathetic team. They explained the exact differences between restructuring and OTS, helped me avoid fake instant loan apps, and safeguarded my legal rights throughout the dispute resolution.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -222,7 +129,7 @@ const jsonLdGraph = {
           "name": "What are my legal rights against aggressive recovery agents?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under the RBI Master Circular on Recovery Agents and Supreme Court rulings, recovery agents are strictly prohibited from: calling before 8:00 AM or after 7:00 PM, visiting without bank authorization ID, contacting family members or employers, using abusive or threatening language, and visiting workplaces unannounced. You can file a formal complaint with the Bank's Principal Nodal Officer, escalate to the RBI Integrated Ombudsman on cms.rbi.org.in, and file a police complaint under IPC Sections 503/506 for criminal intimidation."
+            "text": "Under the RBI Master Circular on Recovery Agents and Supreme Court rulings, recovery agents are strictly prohibited from: calling before 8:00 AM or after 7:00 PM, visiting without bank authorization ID, contacting family members or employers, using abusive or threatening language, and visiting workplaces unannounced. You can file a formal complaint with the Bank's Principal Nodal Officer, escalate to the RBI Integrated Ombudsman on cms.rbi.org.in, and file a police complaint under Sections 351(1)/351(2) BNS (formerly IPC Sections 503/506) for criminal intimidation."
           }
         },
         {
@@ -275,21 +182,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

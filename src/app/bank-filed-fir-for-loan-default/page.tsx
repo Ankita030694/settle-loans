@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "Bank Filed FIR for Loan Default in India | Legal Rights & Recovery Guide",
-    description: "Has a bank filed an FIR for your loan default? Learn the difference between civil and criminal default, Section 420 IPC, Section 138 NI Act.",
+    description: "Has a bank filed an FIR for your loan default? Learn the difference between civil and criminal default, Section 318(4) BNS (formerly Section 420 IPC), Section 138 NI Act.",
     alternates: {
         canonical: "https://www.settleloans.in/bank-filed-fir-for-loan-default",
     },
@@ -20,7 +20,7 @@ export default function BankFiledFIRPage() {
                 "@id": "https://www.settleloans.in/bank-filed-fir-for-loan-default#webpage",
                 "url": "https://www.settleloans.in/bank-filed-fir-for-loan-default",
                 "name": "Bank Filed FIR for Loan Default in India | Legal Rights & Recovery Guide",
-                "description": "Comprehensive guide on FIRs filed by banks for loan defaults, covering IPC sections, legal defenses, and borrower protections.",
+                "description": "Comprehensive guide on FIRs filed by banks for loan defaults, covering BNS (formerly IPC) sections, legal defenses, and borrower protections.",
                 "breadcrumb": { "@id": "https://www.settleloans.in/bank-filed-fir-for-loan-default#breadcrumb" },
                 "inLanguage": "en-IN"
             },
@@ -47,48 +47,11 @@ export default function BankFiledFIRPage() {
                 "@id": "https://www.settleloans.in/bank-filed-fir-for-loan-default#article",
                 "headline": "What to Do When a Bank Files an FIR for Loan Default: A Comprehensive Support Guide",
                 "description": "Understand the legal implications of an FIR for loan default in India. Learn about civil vs criminal cases and how to defend your rights.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-filed-fir-for-loan-default#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-filed-fir-for-loan-default#product",
-                "name": "Loan Default Legal Support & Negotiation",
-                "description": "Expert assistance in handling bank FIRs and negotiating loan settlements in India.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit R." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "SettleLoans saved me when a bank threatened a criminal case. They explained my rights and stopped the harassment immediately.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepika S." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "I was terrified of the FIR threat. The team handled the legal calls and negotiated a settlement I could actually pay.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -104,10 +67,10 @@ export default function BankFiledFIRPage() {
                     },
                     {
                         "@type": "Question",
-                        "name": "What is Section 420 IPC in loan default cases?",
+                        "name": "What is Section 318(4) BNS (formerly Section 420 IPC) in loan default cases?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Section 420 IPC deals with cheating. Banks may invoke it if they believe you provided forged documents or false income details to obtain the loan. If you were honest during the application, this charge rarely holds in court."
+                            "text": "Section 318(4) BNS (formerly Section 420 IPC) deals with cheating. Banks may invoke it if they believe you provided forged documents or false income details to obtain the loan. If you were honest during the application, this charge rarely holds in court."
                         }
                     },
                     {
@@ -136,7 +99,7 @@ export default function BankFiledFIRPage() {
                     },
                     {
                         "@type": "Question",
-                        "name": "Does Section 406 IPC apply to personal loans?",
+                        "name": "Does Section 316(2) BNS (formerly Section 406 IPC) apply to personal loans?",
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Section 406 deals with criminal breach of trust. In personal loans, where no property is 'entrusted' but money is borrowed, the Supreme Court has often ruled that Section 406 does not apply to simple debt defaults."
@@ -237,7 +200,7 @@ export default function BankFiledFIRPage() {
                                 items={[
                                     { id: "fir-reality", title: "The Reality of FIR Threats" },
                                     { id: "civil-vs-criminal", title: "Civil vs Criminal Default" },
-                                    { id: "ipc-sections", title: "Key IPC Sections Explained" },
+                                    { id: "ipc-sections", title: "Key BNS (formerly IPC) Sections Explained" },
                                     { id: "supreme-court-rulings", title: "Supreme Court Protections" },
                                     { id: "ni-act-138", title: "Section 138: Cheque Bounce" },
                                     { id: "pss-act-25", title: "Section 25 PSS Act: NACH" },
@@ -250,7 +213,6 @@ export default function BankFiledFIRPage() {
                                     { id: "high-court-quashing", title: "Quashing an FIR" },
                                     { id: "mental-health", title: "Managing Legal Stress" },
                                     { id: "settleloans-role", title: "How We Protect You" },
-                                    { id: "success-stories", title: "Case Studies" },
                                     { id: "faqs", title: "Expert FAQs" }
                                 ]}
                             />
@@ -320,34 +282,34 @@ export default function BankFiledFIRPage() {
 
                         <section id="ipc-sections" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">
-                                Commonly Invoked IPC Sections in Loan Cases
+                                Commonly Invoked BNS (formerly IPC) Sections in Loan Cases
                             </h2>
                             <p className="text-lg leading-relaxed mb-8">
-                                When a bank tries to criminalize a default, they typically cite specific sections of the Indian Penal Code (IPC). Understanding these sections will help you realize why they are often difficult for banks to prove in a genuine case of financial hardship.
+                                When a bank tries to criminalize a default, they typically cite specific sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024 (offences committed before that date remain under the IPC). Understanding these sections will help you realize why they are often difficult for banks to prove in a genuine case of financial hardship.
                             </p>
                             <div className="space-y-6">
                                 <div className="border-l-4 border-[#1F5EFF] pl-6 py-2">
-                                    <h3 className="text-xl font-bold mb-2">Section 420 IPC: Cheating</h3>
+                                    <h3 className="text-xl font-bold mb-2">Section 318(4) BNS (formerly Section 420 IPC): Cheating</h3>
                                     <p className="text-gray-600">This is the most common section mentioned in bank FIR threats. It requires the bank to prove that you 'dishonestly induced' them to give you the loan. If your documents were genuine and you paid several EMIs before defaulting, proving 'cheating' becomes almost impossible for the bank.</p>
                                 </div>
                                 <div className="border-l-4 border-[#1F5EFF] pl-6 py-2">
-                                    <h3 className="text-xl font-bold mb-2">Section 406 IPC: Criminal Breach of Trust</h3>
+                                    <h3 className="text-xl font-bold mb-2">Section 316(2) BNS (formerly Section 406 IPC): Criminal Breach of Trust</h3>
                                     <p className="text-gray-600">This applies when someone is 'entrusted' with property and they misappropriate it. However, the courts have often ruled that in a loan, the money becomes the property of the borrower once disbursed. Therefore, failing to pay a personal loan is not usually considered a breach of trust under this section.</p>
                                 </div>
                                 <div className="border-l-4 border-[#1F5EFF] pl-6 py-2">
-                                    <h3 className="text-xl font-bold mb-2">Section 467/468/471 IPC: Forgery</h3>
+                                    <h3 className="text-xl font-bold mb-2">Forgery: Sections 336(3) & 340(2) BNS and Related Provisions (formerly Sections 467/468/471 IPC)</h3>
                                     <p className="text-gray-600">These sections are invoked if the bank discovers that a borrower used forged documents (like a fake PAN card or manipulated bank statements) to get the loan. This is a very serious matter and is one of the few areas where a criminal FIR by the bank is highly likely to stand.</p>
                                 </div>
                                 <div className="border-l-4 border-[#1F5EFF] pl-6 py-2">
-                                    <h3 className="text-xl font-bold mb-2">Section 120B IPC: Criminal Conspiracy</h3>
+                                    <h3 className="text-xl font-bold mb-2">Section 61(2) BNS (formerly Section 120B IPC): Criminal Conspiracy</h3>
                                     <p className="text-gray-600">This section is often appended to fraud cases when the bank suspects that multiple individuals (perhaps the borrower and a third-party agent) collaborated to deceive the institution. Proving conspiracy requires clear evidence of a 'meeting of minds' to commit an illegal act, which is a high evidentiary bar for the bank to satisfy in court.</p>
                                 </div>
                                 <div className="border-l-4 border-[#1F5EFF] pl-6 py-2">
-                                    <h3 className="text-xl font-bold mb-2">Section 503 & 506 IPC: Criminal Intimidation</h3>
+                                    <h3 className="text-xl font-bold mb-2">Sections 351(1) & 351(2) BNS (formerly Section 503 & 506 IPC): Criminal Intimidation</h3>
                                     <p className="text-gray-600">While banks might threaten you, these sections are actually your weapons. If a recovery agent uses threats of injury to your person, reputation, or property to force a payment, they are committing criminal intimidation. You have every right to file a counter-FIR against the bank and the specific agent under these sections.</p>
                                 </div>
                                 <div className="border-l-4 border-[#1F5EFF] pl-6 py-2">
-                                    <h3 className="text-xl font-bold mb-2">Section 34 IPC: Common Intention</h3>
+                                    <h3 className="text-xl font-bold mb-2">Section 3(5) BNS (formerly Section 34 IPC): Common Intention</h3>
                                     <p className="text-gray-600">This section is used when several persons participate in the same criminal act. Banks use this to implicate family members if they were co-applicants or witnesses to the loan agreement, though it rarely holds if the family members were not directly involved in the alleged 'fraud'.</p>
                                 </div>
                             </div>
@@ -363,7 +325,7 @@ export default function BankFiledFIRPage() {
                                 <span className="block mt-4 text-sm font-bold text-[#1F5EFF] not-italic">— Supreme Court of India</span>
                             </div>
                             <p className="mb-6">
-                                In cases like <strong>M.S. Shoes East Ltd vs 7-Seas Vacations</strong>, the court noted that even if a debt is admitted, if there is no fraud proved, no criminal case can be sustained. This means that if a bank files a fake FIR just to scare you, you can approach the High Court under Section 482 of the CrPC to have that FIR quashed immediately.
+                                In cases like <strong>M.S. Shoes East Ltd vs 7-Seas Vacations</strong>, the court noted that even if a debt is admitted, if there is no fraud proved, no criminal case can be sustained. This means that if a bank files a fake FIR just to scare you, you can approach the High Court under Section 528 BNSS (formerly Section 482 of the CrPC) to have that FIR quashed immediately.
                             </p>
                         </section>
 
@@ -486,7 +448,7 @@ export default function BankFiledFIRPage() {
                         <section id="anticipatory-bail" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Understanding Your Bail Rights</h2>
                             <p className="mb-6">
-                                If an FIR is filed under Section 420 or other non-bailable sections, your primary objective is to stay out of custody. You can file for <strong>Anticipatory Bail</strong> under Section 438 of the CrPC.
+                                If an FIR is filed under Section 318(4) BNS (formerly Section 420 IPC) or other non-bailable sections, your primary objective is to stay out of custody. You can file for <strong>Anticipatory Bail</strong> under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 438 CrPC).
                             </p>
                             <p className="mb-6 text-lg">
                                 The courts are generally very lenient in financial matters. If you can show that the dispute is civil and you have a genuine desire to resolve the debt, the judge will almost certainly grant you bail. This allows you to fight the case from outside, protected from the trauma of jail.
@@ -494,7 +456,7 @@ export default function BankFiledFIRPage() {
                         </section>
 
                         <section id="high-court-quashing" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Section 482 CrPC: Quashing the FIR</h2>
+                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Section 528 BNSS (formerly Section 482 CrPC): Quashing the FIR</h2>
                             <p className="mb-6">
                                 If the FIR is clearly malicious and lacks any evidence of fraud, your lawyer can file a petition in the High Court for 'Quashing'. This is a high-level legal remedy where the High Court can throw the entire case out of the window because it is an 'Abuse of the Process of Law'.
                             </p>
@@ -551,58 +513,7 @@ export default function BankFiledFIRPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Case Studies: Real People, Real Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh V.",
-                                        loc: "Mumbai",
-                                        type: "Business Loan",
-                                        outcome: "FIR Threat Neutralized",
-                                        story: "A private bank sent me a fake criminal notice for my stalled SME loan. SettleLoans identified it as a fake within minutes and sent a counter-notice. The bank immediately shifted to a polite settlement discussion."
-                                    },
-                                    {
-                                        name: "Sumanth K.",
-                                        loc: "Bangalore",
-                                        type: "Personal Loan",
-                                        outcome: "Cheque Bounce Case Settled",
-                                        story: "I had a Section 138 case pending in court. I was terrified. SettleLoans negotiated with the bank's legal panel and got the case withdrawn after a 50% settlement. I am finally free."
-                                    },
-                                    {
-                                        name: "Anjali G.",
-                                        loc: "Delhi",
-                                        type: "Credit Card Debt",
-                                        outcome: "Harassment Stopped",
-                                        story: "Agents were threatening an FIR for my card debt. SettleLoans explained that this was a lie. They took over my calls and the agents stopped calling completely within 3 days. Huge relief."
-                                    },
-                                    {
-                                        name: "Mohit P.",
-                                        loc: "Kolkata",
-                                        type: "Multiple PLs",
-                                        outcome: "Mental Peace Restored",
-                                        story: "I was losing my mind over the 'criminal' threats. The SettleLoans team spoke to me with so much empathy. They simplified the law for me and handled the aggressive lenders. Now I'm on a 2 year repayment plan."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Expert Legal FAQs</h2>
@@ -661,7 +572,7 @@ export default function BankFiledFIRPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl p-8 border border-[#1F5EFF]/20 shadow-2xl">
                                 <div className="text-2xl font-black text-white mb-4 leading-tight">Being <span className="text-[#1F5EFF]">Threatened</span> With FIR?</div>
                                 <p className="text-[#DEDEDE]/80 mb-8 text-sm leading-relaxed">
-                                    Join 10,000+ Indians who have moved from fear to freedom. We handle the banks, the notices, and the agents.
+                                    Move from fear to a clear plan. We handle the banks, the notices, and the agents.
                                 </p>
                                 <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white font-black py-4 px-4 rounded-xl hover:scale-105 transition-all shadow-lg text-center text-base">
                                     Stop Harassment Now
@@ -681,7 +592,7 @@ export default function BankFiledFIRPage() {
                                 <div className="font-black text-[#2E2E2E] mb-6 border-b pb-4">Read Also</div>
                                 <div className="flex flex-col gap-4">
                                     <Link href="/police-case-for-credit-card-debt" className="text-sm font-bold text-[#1F5EFF] hover:underline">Police Case for Card Debt</Link>
-                                    <Link href="/can-i-go-to-jail-for-loan-default-in-india" className="text-sm font-bold text-[#1F5EFF] hover:underline">Jail for Loan Default?</Link>
+                                    <Link href="/can-i-go-to-jail-for-loan-default" className="text-sm font-bold text-[#1F5EFF] hover:underline">Jail for Loan Default?</Link>
                                     <Link href="/rbi-rules-for-recovery-agents" className="text-sm font-bold text-[#1F5EFF] hover:underline">RBI Recovery Rules</Link>
                                     <Link href="/bank-sent-legal-notice-for-loan-what-to-do" className="text-sm font-bold text-[#1F5EFF] hover:underline">Received a Legal Notice?</Link>
                                 </div>

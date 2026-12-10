@@ -118,7 +118,7 @@ function CopyableTemplateBox({
           <Info className="w-3.5 h-3.5 text-[#1F5EFF]" />
           <span>Fill in all bracketed fields (e.g. <strong>[Loan Account Number]</strong>) before dispatching to the bank.</span>
         </span>
-        <span className="font-semibold text-slate-700">RBI Circular RBI/2023-24/60 Compliant</span>
+        <span className="font-semibold text-slate-700">Cites RBI/2023-24/60 for property documents only</span>
       </div>
     </div>
   );
@@ -174,7 +174,7 @@ export default function NoDuesCertificateAfterLoanSettlementClient() {
   const tocItems = [
     { id: 'understanding-ndc-legal-sanctity', title: '1. Legal Sanctity of a No Dues Certificate' },
     { id: 'noc-vs-ndc-vs-closure-certificate', title: '2. NOC vs NDC vs Loan Closure Differences' },
-    { id: 'rbi-30-day-statutory-mandate', title: '3. RBI 30-Day Rule & ₹5,000/Day Penalty' },
+    { id: 'rbi-30-day-statutory-mandate', title: '3. RBI 30-Day Rule for Property Documents' },
     { id: 'forensic-verification-authentic-vs-fake', title: '4. Forensic Audit: Authentic vs Fake NDC' },
     { id: 'infographic-resolution-blueprint', title: '5. Visual NDC Verification Blueprint' },
     { id: 'step-by-step-how-to-get-ndc', title: '6. Step-by-Step Guide: How to Get Your NDC' },
@@ -217,7 +217,7 @@ To,
    [Name of Bank / NBFC],
    [Corporate Office Address / PNO Email Address]
 
-Subject: URGENT STATUTORY NOTICE: Non-Issuance of No Dues Certificate (NDC) & Non-Release of Documents Post-Settlement under RBI Circular RBI/2023-24/60 — Loan Account No: [Your Complete Loan Account Number]
+Subject: URGENT NOTICE: Non-Issuance of No Dues Certificate (NDC) & Non-Release of Documents Post-Settlement (RBI Circular RBI/2023-24/60 for property documents) - Loan Account No: [Your Complete Loan Account Number]
 
 Dear Sir / Madam,
 
@@ -236,19 +236,17 @@ Pursuant to the formal OTS Sanction Letter issued by your authorized credit auth
 - Bank UTR / Reference Transaction Number: [UTR / Cheque Number]
 - Credited Directly To: Loan Account No. [Loan Account Number]
 
-3. VIOLATION OF RBI MANDATED 30-DAY STATUTORY TIMELINE:
+3. NON-ISSUANCE OF NDC AND RBI 30-DAY TIMELINE FOR PROPERTY DOCUMENTS:
 I invite your urgent attention to Reserve Bank of India Directive Circular RBI/2023-24/60 (Ref: DoR.MCS.REC.38/01.01.001/2023-24) dated September 13, 2023, titled "Responsible Lending Conduct – Release of Movable / Immovable Property Documents on Repayment / Settlement of Personal Loans".
 
-Under Paragraph 3(i) and 3(ii) of the aforementioned circular, Regulated Entities (REs) are legally obligated to:
-a) Release all original movable/immovable property documents, and
-b) Issue a comprehensive No Dues Certificate / Loan Closure Certificate,
-within a maximum statutory window of thirty (30) calendar days from the date of full settlement remittance.
+[Secured loans only] Under the aforementioned circular, Regulated Entities (REs) must release all original movable/immovable property documents within thirty (30) days after full repayment/settlement of the loan account.
 
-As on today, [Number of Days Elapsed, e.g., 42 days] have elapsed since full payment was acknowledged in your core banking system, representing a direct statutory non-compliance and severe deficiency of banking service.
+Although the circular does not prescribe a timeline for a No Dues Certificate, the settlement sum has been paid in full and I am entitled to a written No Dues Certificate / Loan Closure Certificate confirming closure.
 
-4. STATUTORY COMPENSATION CLAIMABLE UNDER RBI GUIDELINES:
-Under Paragraph 3(v) of RBI Circular RBI/2023-24/60:
-"In case of delay in releasing of original movable / immovable property documents or failing to file charge satisfaction form with registry beyond 30 days after full repayment/settlement of loan, the RE shall pay compensation to the borrower at the rate of INR 5,000 for each day of delay."
+As on today, [Number of Days Elapsed, e.g., 42 days] have elapsed since full payment was acknowledged in your core banking system, and no No Dues Certificate [or original property documents] has been issued to me, which is a deficiency of banking service.
+
+4. COMPENSATION FOR DELAYED PROPERTY DOCUMENTS (SECURED LOANS ONLY; DELETE THIS SECTION FOR UNSECURED LOANS):
+Under Paragraph 3(v) of RBI Circular RBI/2023-24/60, where the release of original movable / immovable property documents is delayed beyond 30 days after full repayment/settlement and the delay is attributable to the RE, the RE must compensate the borrower at the rate of INR 5,000 for each day of delay.
 
 As the delay stands at [Number of Overdue Days beyond 30, e.g., 12 days] as of today, the institution is liable to pay statutory compensation amounting to:
 INR 5,000 × [Overdue Days, e.g., 12] = INR [Total Compensation Due, e.g., 60,000]/- to my designated bank savings account.
@@ -258,9 +256,9 @@ I hereby formally demand that within seven (7) banking days of receipt of this n
 1. Issue and deliver a physical, stamped No Dues Certificate (NDC) confirming full and final extinguishment of Loan A/C [Loan Account Number] with ZERO remaining liability.
 2. Update the loan account records across all Credit Information Companies (CIBIL, Experian, Equifax, CRIF High Mark) to reflect the status as "Settled" with INR 0 Current Balance.
 3. Release all underlying title deeds, security cheques, and remove charge satisfaction on CERSAI / Vahan portal (if applicable).
-4. Credit the accrued delay compensation of INR [Total Compensation Amount]/- to my Savings Account [Your Savings A/C No, Bank Name, IFSC].
+4. [Secured loans only] Credit the accrued delay compensation of INR [Total Compensation Amount]/- to my Savings Account [Your Savings A/C No, Bank Name, IFSC].
 
-In the event of failure to comply within the stipulated 7-day period, I shall immediately file a formal statutory complaint before the Reserve Bank of India - Integrated Ombudsman Scheme, 2021 (CMS Portal) and initiate proceedings before the Hon'ble Consumer Disputes Redressal Commission claiming damages for mental agony, loss of credit reputation, and punitive compensation.
+In the event of failure to comply within the stipulated 7-day period, I shall pursue all available remedies, including a complaint under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (CMS Portal) if this complaint remains unresolved for 30 days, and proceedings before the Hon'ble Consumer Disputes Redressal Commission claiming damages for mental agony, loss of credit reputation, and punitive compensation.
 
 Yours faithfully,
 
@@ -289,7 +287,7 @@ ENCLOSURES:
       question: "How long does a bank legally have to issue a No Dues Certificate after settlement payment?",
       answer: (
         <p>
-          Under <strong>RBI Circular RBI/2023-24/60</strong> (<em>Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans</em>), all commercial banks, cooperative lenders, and NBFCs are legally mandated to issue the No Dues Certificate and return all original security documents within a maximum of <strong>30 calendar days</strong> from the date of receiving full settlement payment.
+          Under <strong>RBI Circular RBI/2023-24/60</strong> (<em>Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans</em>), all commercial banks, cooperative lenders, and NBFCs must return all original movable/immovable property documents within <strong>30 calendar days</strong> of full repayment or settlement. The circular does not set a timeline for the No Dues Certificate itself: for an unsecured loan there is no RBI-mandated NDC deadline, so insist on a written settlement letter and a written closure confirmation or NDC, and check your credit report.
         </p>
       )
     },
@@ -297,7 +295,7 @@ ENCLOSURES:
       question: "What is the penalty if a bank fails to provide the NDC within 30 days?",
       answer: (
         <p>
-          If the lender delays issuing the NDC or returning original property documents beyond the statutory 30-day window due to reasons attributable to the bank, the Reserve Bank of India mandates that the bank must pay compensation to the borrower at the fixed rate of <strong>₹5,000 for each calendar day of delay</strong> until the documents and certificate are formally delivered.
+          For an unsecured loan, RBI does not prescribe a timeline or a daily penalty for a delayed NDC; your remedies are a grievance to the lender, then the RBI Ombudsman and the consumer commission. If the lender delays returning original property documents on a secured loan beyond 30 days for reasons attributable to it, RBI Circular RBI/2023-24/60 requires compensation of <strong>₹5,000 for each calendar day of delay</strong>.
         </p>
       )
     },
@@ -313,7 +311,7 @@ ENCLOSURES:
       question: "What should I do if recovery agents contact me after paying the settlement amount?",
       answer: (
         <p>
-          If recovery agents harass you post-settlement: (1) Never pay any additional money; (2) Immediately present a copy of your <strong>OTS Sanction Letter</strong> and <strong>bank remittance receipt/UTR</strong>; (3) Warn the agent that post-settlement harassment violates the <em>RBI Fair Practices Code</em> and constitutes criminal intimidation under Section 503/506 of the Indian Penal Code; (4) If calls continue, lodge an immediate formal complaint with the Bank&apos;s Principal Nodal Officer and escalate to the <strong>RBI Integrated Ombudsman Portal (cms.rbi.org.in)</strong>.
+          If recovery agents harass you post-settlement: (1) Never pay any additional money; (2) Immediately present a copy of your <strong>OTS Sanction Letter</strong> and <strong>bank remittance receipt/UTR</strong>; (3) Warn the agent that post-settlement harassment violates the <em>RBI Fair Practices Code</em> and constitutes criminal intimidation under Sections 351(1)/351(2) of the Bharatiya Nyaya Sanhita (formerly Section 503/506 of the Indian Penal Code); (4) If calls continue, lodge an immediate formal complaint with the Bank&apos;s Principal Nodal Officer and escalate to the <strong>RBI Integrated Ombudsman Portal (cms.rbi.org.in)</strong>.
         </p>
       )
     },
@@ -353,7 +351,7 @@ ENCLOSURES:
       question: "What legal action can I take if a bank refuses to issue an NDC after accepting settlement payment?",
       answer: (
         <p>
-          If a lender refuses or unreasonably delays your NDC: (1) Serve our <strong>Grievance Escalation Notice</strong> to the Branch Manager and Principal Nodal Officer; (2) If unresolved after 30 days, register a dispute on the <strong>RBI Integrated Ombudsman Portal (cms.rbi.org.in)</strong> claiming the ₹5,000/day statutory compensation; (3) File a formal consumer complaint before the District Consumer Disputes Redressal Commission for deficiency in banking service and harassment.
+          If a lender refuses or unreasonably delays your NDC: (1) Serve our <strong>Grievance Escalation Notice</strong> to the Branch Manager and Principal Nodal Officer; (2) If unresolved after 30 days, register a complaint on the <strong>RBI Integrated Ombudsman Portal (cms.rbi.org.in)</strong> (the ₹5,000/day compensation applies only to delayed property documents on secured loans); (3) File a formal consumer complaint before the District Consumer Disputes Redressal Commission for deficiency in banking service and harassment.
         </p>
       )
     }
@@ -425,7 +423,7 @@ ENCLOSURES:
 
           {/* Subtitle */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Paid your settlement amount? Learn how to obtain an authentic No Dues Certificate (NDC/NOC), verify core banking zero-balance ledgers, enforce the RBI 30-day rule with ₹5,000/day penalties, and avoid fraudulent recovery scams.
+            Paid your settlement amount? Learn how to obtain an authentic No Dues Certificate (NDC/NOC), verify core banking zero-balance ledgers, understand what the RBI 30-day rule for property documents does and does not cover, and avoid fraudulent recovery scams.
           </p>
 
           {/* Author & Review Meta Bar */}
@@ -452,7 +450,7 @@ ENCLOSURES:
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span className="text-slate-300">Updated: August 20, 2026</span>
+              <span className="text-slate-300">Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -527,13 +525,13 @@ ENCLOSURES:
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Statutory 30-Day RBI Deadline:</strong> Under <strong>RBI Circular RBI/2023-24/60</strong>, banks and NBFCs must issue the NDC and release all original security documents within <strong>30 calendar days</strong> of receiving full settlement remittance.
+                    <strong>30-Day RBI Deadline for Property Documents:</strong> Under <strong>RBI Circular RBI/2023-24/60</strong>, banks and NBFCs must release all original movable/immovable property documents within <strong>30 calendar days</strong> of full repayment or settlement. There is no RBI-mandated NDC timeline for unsecured loans.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>₹5,000/Day Delay Compensation:</strong> If the lender delays beyond 30 days for reasons attributable to the bank, it is statutorily liable to pay you <strong>₹5,000 for each day of delay</strong>.
+                    <strong>₹5,000/Day Delay Compensation:</strong> If the lender delays returning property documents beyond 30 days for reasons attributable to it, it must pay you <strong>₹5,000 for each day of delay</strong>.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -669,7 +667,7 @@ ENCLOSURES:
             {/* Section 3 */}
             <section id="rbi-30-day-statutory-mandate" className="scroll-mt-28 mb-14">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">
-                3. RBI 30-Day Mandate & ₹5,000/Day Delay Penalty Rule
+                3. RBI 30-Day Rule for Property Documents & ₹5,000/Day Compensation
               </h2>
               <p className="text-base md:text-lg leading-relaxed mb-5 text-slate-700">
                 Historically, borrowers faced harrowing delays after paying settlement amounts. Branch managers frequently took months to process internal system entries, during which recovery agents continued calling and original property deeds remained hostage in bank vaults.
@@ -683,20 +681,20 @@ ENCLOSURES:
                 <div className="p-5 bg-slate-50 border border-slate-200 rounded-2xl">
                   <div className="flex items-center gap-3 mb-2">
                     <span className="w-7 h-7 rounded-lg bg-[#1F5EFF] text-white flex items-center justify-center text-xs font-bold">1</span>
-                    <h3 className="font-bold text-slate-900 text-sm md:text-base">Strict 30-Day Clock from Date of Payment</h3>
+                    <h3 className="font-bold text-slate-900 text-sm md:text-base">30-Day Clock for Property Documents</h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed ml-10">
-                    Regulated Entities (Scheduled Commercial Banks, Small Finance Banks, RRBs, Urban Co-operative Banks, and NBFCs) must issue the No Dues Certificate and release all original property documents within <strong>30 calendar days</strong> of receiving full repayment or settlement.
+                    Regulated Entities (Scheduled Commercial Banks, Small Finance Banks, RRBs, Urban Co-operative Banks, and NBFCs) must release all original movable/immovable property documents within <strong>30 calendar days</strong> of full repayment or settlement. The circular does not set a deadline for issuing a No Dues Certificate, so on an unsecured loan there is no RBI-mandated NDC timeline.
                   </p>
                 </div>
 
                 <div className="p-5 bg-slate-50 border border-slate-200 rounded-2xl">
                   <div className="flex items-center gap-3 mb-2">
                     <span className="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs font-bold">2</span>
-                    <h3 className="font-bold text-slate-900 text-sm md:text-base">Mandatory ₹5,000 Per Day Compensation Penalty</h3>
+                    <h3 className="font-bold text-slate-900 text-sm md:text-base">₹5,000 Per Day Compensation for Delayed Documents</h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed ml-10">
-                    If the bank delays issuing the NDC, releasing documents, or removing charge satisfaction beyond 30 days for reasons attributable to the lender, the bank <strong>must pay compensation of ₹5,000 for each day of delay</strong> directly to the borrower.
+                    If the bank delays releasing documents or removing charge satisfaction beyond 30 days for reasons attributable to the lender, the bank <strong>must pay compensation of ₹5,000 for each day of delay</strong> directly to the borrower.
                   </p>
                 </div>
 
@@ -731,7 +729,7 @@ ENCLOSURES:
                 In India&apos;s debt recovery ecosystem, unscrupulous third-party collection agencies sometimes generate fraudulent settlement letters or fake No Dues Certificates on duplicate letterheads, enticing borrowers to deposit funds into third-party accounts or temporary collection pools without updating the bank&apos;s core system.
               </p>
               <p className="text-base leading-relaxed mb-5 text-slate-700">
-                To guarantee your settlement is 100% legitimate, conduct a rigorous forensic audit using SettleLoans&apos; 6-point verification standard:
+                To check that your settlement is legitimate, conduct a rigorous forensic audit using SettleLoans&apos; 6-point verification standard:
               </p>
 
               {/* Forensic Audit Table */}
@@ -825,7 +823,7 @@ ENCLOSURES:
               <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span><strong>Key Takeaway:</strong> Secure your stamped NDC within 30 days under RBI rules and enforce ₹5,000/day delay compensation if delayed.</span>
+                  <span><strong>Key Takeaway:</strong> Get your stamped NDC in writing and check your credit report; the ₹5,000/day RBI compensation applies only to delayed property documents on secured loans.</span>
                 </div>
                 <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                   Get Free Case Evaluation &rarr;
@@ -908,7 +906,7 @@ ENCLOSURES:
                         Stage 4: Collect Stamped Physical &amp; Digital No Dues Certificate (Within 30 Days)
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
-                        Under RBI regulations, the bank must provide your official No Dues Certificate within 30 calendar days. Collect the original physical certificate bearing the branch seal and authorized signatory from your home branch, and simultaneously download the digital PDF from the bank&apos;s self-service portal.
+                        There is no RBI-mandated NDC timeline for unsecured loans, so follow up in writing until the bank issues your official No Dues Certificate. Collect the original physical certificate bearing the branch seal and authorized signatory from your home branch, and simultaneously download the digital PDF from the bank&apos;s self-service portal.
                       </p>
                     </div>
                   </div>
@@ -1007,12 +1005,12 @@ ENCLOSURES:
                 8. Legal Grievance Template for Delayed No Dues Certificate
               </h2>
               <p className="text-base md:text-lg leading-relaxed mb-5 text-slate-700">
-                If your bank or NBFC has exceeded the mandatory 30-day statutory window after accepting your settlement remittance, use this formal legal escalation notice. Formulated under <strong>RBI Circular RBI/2023-24/60</strong>, this template demands the immediate issuance of your NDC and initiates a formal statutory claim for <strong>₹5,000 per day in delay compensation</strong>:
+                If your bank or NBFC has not issued your NDC within a reasonable time after accepting your settlement remittance, use this formal legal escalation notice. It demands the issuance of your NDC and, for secured loans only, claims <strong>₹5,000 per day in delay compensation</strong> for property documents under <strong>RBI Circular RBI/2023-24/60</strong>:
               </p>
 
               <CopyableTemplateBox
                 title="Statutory Legal Notice for Delayed No Dues Certificate & Delay Penalty Claim"
-                subtitle="Formulated under RBI Circular RBI/2023-24/60 and the Banking Regulation Act, 1949"
+                subtitle="Cites RBI Circular RBI/2023-24/60 for property documents on secured loans"
                 templateText={ndcEscalationNoticeTemplate}
                 badgeText="Ready to Copy & Customize"
               />
@@ -1046,16 +1044,16 @@ ENCLOSURES:
                 </div>
 
                 <div className="p-5 bg-slate-50 border border-slate-200 rounded-2xl">
-                  <h3 className="font-bold text-slate-900 text-base mb-1">3. File an Immediate Complaint on the RBI Integrated Ombudsman CMS Portal</h3>
+                  <h3 className="font-bold text-slate-900 text-base mb-1">3. File a Complaint on the RBI Integrated Ombudsman CMS Portal</h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Log on to <strong>cms.rbi.org.in</strong>, select your bank, upload your OTS Sanction Letter and payment UTR, and lodge a complaint under the category &apos;Non-compliance with Compromise Settlement Terms / Recovery Harassment&apos;. The RBI Ombudsman has statutory powers to penalize the bank and award compensation for harassment.
+                    If the bank has not resolved your written complaint within 30 days, log on to <strong>cms.rbi.org.in</strong>, select your bank, upload your OTS Sanction Letter and payment UTR, and lodge a complaint under the category &apos;Non-compliance with Compromise Settlement Terms / Recovery Harassment&apos;. Complaints are handled under the Reserve Bank - Integrated Ombudsman Scheme, 2026, in force since 1 July 2026.
                   </p>
                 </div>
 
                 <div className="p-5 bg-slate-50 border border-slate-200 rounded-2xl">
-                  <h3 className="font-bold text-slate-900 text-base mb-1">4. Initiate Police Action under Section 503 &amp; 506 IPC</h3>
+                  <h3 className="font-bold text-slate-900 text-base mb-1">4. Initiate Police Action under Sections 351(1) &amp; 351(2) BNS (formerly Sections 503 &amp; 506 IPC)</h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    If agents visit your residence or workplace and issue verbal threats after you have produced your settlement documents, you have the full legal right to lodge a Police Complaint / First Information Report (FIR) for criminal intimidation, wrongful restraint, and extortion under the Indian Penal Code.
+                    If agents visit your residence or workplace and issue verbal threats after you have produced your settlement documents, you have the full legal right to lodge a Police Complaint / First Information Report (FIR) under the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024: Sections 351(1)/351(2) BNS for criminal intimidation (formerly Sections 503/506 IPC), Section 126(2) BNS for wrongful restraint (formerly Section 341 IPC) and Section 308(2) BNS for extortion (formerly Section 384 IPC).
                   </p>
                 </div>
               </div>
@@ -1379,7 +1377,7 @@ ENCLOSURES:
                 Bank Delaying Your No Dues Certificate?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Don&apos;t let banks delay your debt discharge. Let our senior banking advocates audit your payment proof, serve statutory notices under RBI rules, and claim your ₹5,000/day compensation.
+                Don&apos;t let banks delay your debt discharge. Let our senior banking advocates audit your payment proof, serve formal notices, and claim ₹5,000/day compensation where property documents on a secured loan are delayed.
               </p>
               <Link
                 href="/contact"
@@ -1399,7 +1397,7 @@ ENCLOSURES:
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Immunity:</strong> Complete forensic verification of bank sanction letters and official ₹0 No Dues Certificates.
+                    <strong>Closure Verification:</strong> Complete forensic verification of bank sanction letters and official ₹0 No Dues Certificates.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1411,7 +1409,7 @@ ENCLOSURES:
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Statutory Delay Penalties:</strong> Direct escalation to Bank Principal Nodal Officers and RBI Ombudsman for ₹5,000/day compensation.
+                    <strong>Delay Escalation:</strong> Escalation to Bank Principal Nodal Officers and the RBI Ombudsman for delayed NDCs, and ₹5,000/day claims where property documents on secured loans are delayed.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

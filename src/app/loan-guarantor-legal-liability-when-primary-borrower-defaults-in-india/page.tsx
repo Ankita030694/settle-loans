@@ -33,21 +33,9 @@ export default function LoanGuarantorLiabilityPage() {
         "@type": "Article",
         "headline": "Loan Guarantor Legal Liability: What Happens When the Primary Borrower Defaults?",
         "description": "A critical guide for individuals who signed as a guarantor for a friend or relative's loan in India, covering co-extensive liability and CIBIL impact.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans" },
-        "datePublished": "2024-03-20"
-      },
-      {
-        "@type": "Product",
-        "name": "Guarantor Legal Protection & Settlement Negotiation",
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "134" },
-        "review": [
-          { "@type": "Review", "author": { "@type": "Person", "name": "Rahul S." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "My friend defaulted and the bank came after me. SettleLoans helped detach my liability legally." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Anjali K." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Excellent service. Stopped the harassment calls immediately." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Vikram M." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Highly professional legal team. Saved my CIBIL score from being completely ruined." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Priya D." }, "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "reviewBody": "Very knowledgeable about guarantor rights in India. Helped me navigate a tough situation." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Amit R." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Got my guarantor name removed through a negotiated settlement. Couldn't have done it without them." }
-        ]
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-21"
       },
       {
         "@type": "FAQPage",
@@ -66,8 +54,7 @@ export default function LoanGuarantorLiabilityPage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in/" },
-          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-          { "@type": "ListItem", "position": 3, "name": "Loan Guarantor Legal Liability" }
+          { "@type": "ListItem", "position": 2, "name": "Loan Guarantor Legal Liability" }
         ]
       }
     ]
@@ -129,7 +116,6 @@ export default function LoanGuarantorLiabilityPage() {
                   { id: "steps-to-take", title: "Steps to Take" },
                   { id: "detaching-liability", title: "Detaching Liability" },
                   { id: "preventing-harassment", title: "Preventing Harassment" },
-                  { id: "reviews", title: "Success Stories" },
                   { id: "faqs", title: "Common FAQs" }
                 ]}
               />
@@ -278,71 +264,7 @@ export default function LoanGuarantorLiabilityPage() {
             </section>
 
             {/* Reviews Section matching the requested styling */}
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center">
-                Success Stories from <span className="text-[#1F5EFF]">Guarantors</span>
-              </h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                {[
-                  { 
-                    name: "Rahul S.", 
-                    loc: "Mumbai", 
-                    loan: "Guaranteed Loan: ₹15 Lakhs", 
-                    res: "Detached Liability",
-                    story: "My friend defaulted and the bank came after me. SettleLoans helped negotiate a fractional settlement and detached my liability legally."
-                  },
-                  { 
-                    name: "Anjali K.", 
-                    loc: "Delhi", 
-                    loan: "Guaranteed Loan: ₹8 Lakhs", 
-                    res: "Harassment Stopped",
-                    story: "Recovery agents were visiting my office. The legal team stopped the harassment calls immediately and helped me navigate the situation."
-                  },
-                  { 
-                    name: "Vikram M.", 
-                    loc: "Bangalore", 
-                    loan: "Guaranteed Loan: ₹20 Lakhs", 
-                    res: "CIBIL Protected",
-                    story: "Highly professional legal team. Saved my CIBIL score from being completely ruined when my relative refused to pay."
-                  },
-                  { 
-                    name: "Amit R.", 
-                    loc: "Pune", 
-                    loan: "Guaranteed Loan: ₹12 Lakhs", 
-                    res: "Name Removed",
-                    story: "Got my guarantor name removed through a negotiated settlement without paying the full amount. Couldn't have done it without them."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300 group">
-                    <div className="flex items-center mb-6">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-xl mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-[#747474] font-bold uppercase tracking-wider">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto flex text-yellow-400">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
-                        ))}
-                      </div>
-                    </div>
-                    <div className="mb-6 flex flex-col gap-2">
-                      <div className="px-4 py-2 bg-red-50 text-red-700 rounded-lg text-xs font-black border border-red-100 flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
-                        {review.loan}
-                      </div>
-                      <div className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-xs font-black border border-green-100 flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>
-                        {review.res}
-                      </div>
-                    </div>
-                    <p className="text-[#2E2E2E] italic leading-relaxed text-sm opacity-80 group-hover:opacity-100 transition-opacity">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* FAQs Section matching requested styling */}
             <section id="faqs" className="scroll-mt-32 mb-16">

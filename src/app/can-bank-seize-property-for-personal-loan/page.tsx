@@ -85,120 +85,14 @@ const jsonLdGraph = {
       "headline": "Can Bank Attach Property for Personal Loan in India? Legal Reality & Asset Protection",
       "description": "An exhaustive legal analysis of unsecured debt defaults in India. Explains why SARFAESI Act does not apply to personal loans, how Section 60 CPC protects residential houses and essential belongings, and how structured debt settlement eliminates legal risks.",
       "image": "https://www.settleloans.in/images/infographics/can-bank-seize-property-for-personal-loan.jpg",
-      "datePublished": "2026-08-22T11:51:02+05:30",
-      "dateModified": "2026-08-22T11:51:02+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-bank-seize-property-for-personal-loan#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-bank-seize-property-for-personal-loan#service",
-      "name": "SettleLoans - Personal Loan Asset Protection & Debt Settlement",
-      "description": "Empaneled advocate legal defense, protection against unlawful property seizure threats, civil court notice representation, and structured One-Time Settlement (OTS) talks across India.",
-      "url": "https://www.settleloans.in/can-bank-seize-property-for-personal-loan",
-      "image": "https://www.settleloans.in/images/infographics/can-bank-seize-property-for-personal-loan.jpg",
-      "telephone": "+91-98212-19819",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground Floor, Platina Tower, MG Road, Sector 28",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Mehra"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Recovery agents visited my parents' home and claimed they had a court warrant to auction our ancestral house for an unpaid ₹7.5 Lakh personal loan. I was in absolute panic. SettleLoans stepped in immediately, assigned an empaneled advocate who issued a strict Cease & Desist notice, and proved that SARFAESI Act cannot touch unmortgaged assets. The threats stopped instantly, and SettleLoans negotiated an official 58% settlement with the bank.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Venkatesh"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I defaulted on two personal loans after losing my corporate job. Third-party collection agents threatened to bring towing trucks to seize my car and lock my apartment. SettleLoans educated me on Section 60 of the CPC and proved that unsecured lenders have no legal right to touch movable or immovable assets without a civil decree. They handled all notices and secured formal No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "A private bank sent a threatening letter mentioning 'SARFAESI auction' for an unsecured personal loan. SettleLoans reviewed the notice, identified it as illegal intimidation, and filed a formal complaint with the Banking Ombudsman. Within six weeks, we settled the ₹11 Lakh debt for ₹4.2 Lakhs in easy tranches.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Nair"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "The peace of mind SettleLoans delivered is unmatched. When agents threatened to attach my salary and freeze my family bank accounts, SettleLoans advocates clarified the legal reality, protected my rights under RBI guidelines, and successfully resolved all pending claims through a clean One-Time Settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -278,21 +172,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

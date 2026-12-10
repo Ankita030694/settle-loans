@@ -117,120 +117,14 @@ const jsonLdGraph = {
       "headline": "Limitation Act 3 Years for Bank Loan Recovery in India: Complete Legal Defense & Time-Barred Debt Guide",
       "description": "A comprehensive legal, statutory, and practical guide explaining the 3-year limitation bar on bank loan recovery under the Limitation Act 1963. Details Articles 19 and 55, Section 3 mandatory dismissal of belated suits, debt revival traps under Section 18 and Section 19, Order 37 CPC summary suit defense, and advocate-led resolution protocols for 4-5 year old debts.",
       "image": "https://www.settleloans.in/images/infographics/limitation-act-3-years-time-barred-loan-recovery.jpg",
-      "datePublished": "2026-09-03T10:00:00+05:30",
-      "dateModified": "2026-09-03T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/limitation-act-3-years-time-barred-loan-recovery#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/limitation-act-3-years-time-barred-loan-recovery#service",
-      "name": "SettleLoans - Time-Barred Debt Defense & Stressed Asset Legal Advisory",
-      "description": "Specialized legal representation and debt resolution advisory for borrowers facing collection harassment, civil court summons, or recovery notices on defaulted loans past the 3-year statutory limitation period across India.",
-      "url": "https://www.settleloans.in/limitation-act-3-years-time-barred-loan-recovery",
-      "image": "https://www.settleloans.in/images/infographics/limitation-act-3-years-time-barred-loan-recovery.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sen"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "My personal loan with ICICI Bank defaulted four years ago after my business shut down. An agency called my family with fake police threats and fake warrants. SettleLoans advocates sent a notice under Section 3 of the Limitation Act 1963. They stopped the harassment at once. They then negotiated an 82% waiver One-Time Settlement with the bank and got my No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "I had an unpaid credit card bill from 2021 with HDFC Bank. In 2026, agents asked me to sign a balance sheet and pay ₹1,000 on UPI. SettleLoans warned me that this resets the 3-year clock under Sections 18 and 19. They took over my case, protected my rights under RBI rules. And settled the ₹8.5 Lakh balance for ₹1.2 Lakh.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Kulkarni"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Axis Bank threatened an Order 37 CPC suit for an unpaid overdraft inactive for 42 months. SettleLoans lawyers checked my statements and filed a Leave to Defend under Article 55 of the Limitation Act. The bank saw that Section 3 barred the suit. They agreed to a Lok Adalat settlement with a 78% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Chatterjee"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "A 5-year-old NBFC personal loan from Bajaj Finance led to nonstop calls to my office and family. SettleLoans stepped in and proved the loan was time-barred. They prevented debt revival under Section 25(3) of the Indian Contract Act. They negotiated an easy closure and updated my CIBIL to ₹0 balance in 45 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -318,21 +212,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -876,7 +756,7 @@ export default function LimitationActThreeYearsLoanRecoveryPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

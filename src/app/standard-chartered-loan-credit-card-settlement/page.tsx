@@ -32,7 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: 'Standard Chartered Loan & Credit Card Settlement: Central Hub Process & 40–65% Haircut (2026)',
+  title: 'Standard Chartered Loan & Credit Card Settlement: Central Hub Process & OTS Rules (2026)',
   description: 'Exhaustive guide to Standard Chartered Bank credit card and personal loan settlement in India. Learn how to negotiate with the Central Collections Hub.',
   keywords: [
     'standard chartered credit card settlement',
@@ -83,8 +83,8 @@ const jsonLdGraph = {
       "@type": "WebPage",
       "@id": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement#webpage",
       "url": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement",
-      "name": "Standard Chartered Loan & Credit Card Settlement: Central Hub Process & 40–65% Haircut (2026)",
-      "description": "Exhaustive guide to Standard Chartered Bank credit card and personal loan settlement in India. Learn how to negotiate with the Central Collections Hub, eliminate finance charges, halt recovery harassment, defend Section 25 PSSA notices, and secure up to 65% OTS debt haircut under RBI rules.",
+      "name": "Standard Chartered Loan & Credit Card Settlement: Central Hub Process & OTS Rules (2026)",
+      "description": "Exhaustive guide to Standard Chartered Bank credit card and personal loan settlement in India. Learn how to negotiate with the Central Collections Hub, eliminate finance charges, halt recovery harassment, defend Section 25 PSSA notices, and negotiate a One-Time Settlement (OTS).",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement#breadcrumb"
       },
@@ -117,123 +117,17 @@ const jsonLdGraph = {
     {
       "@type": "Article",
       "@id": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement#article",
-      "headline": "Standard Chartered Loan & Credit Card Settlement: Central Hub Process & 40–65% Haircut",
+      "headline": "Standard Chartered Loan & Credit Card Settlement: Central Hub Process & OTS Rules",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Standard Chartered Bank for credit cards and personal loans, navigating central collections hub protocols, eliminating finance charges, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/standard-chartered-loan-credit-card-settlement.jpg",
-      "datePublished": "2026-08-25T11:30:00+05:30",
-      "dateModified": "2026-08-25T11:30:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement#service",
-      "name": "SettleLoans - Standard Chartered Bank Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Standard Chartered Bank credit cards, Ultimate and Smart credit lines, and personal loans under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/standard-chartered-loan-credit-card-settlement",
-      "image": "https://www.settleloans.in/images/infographics/standard-chartered-loan-credit-card-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Mathur"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I accumulated ₹12.8 Lakhs in outstanding dues on my Standard Chartered Ultimate Credit Card and personal loan following an unexpected startup closure. Outsourced collection agencies were calling my colleagues and family members at odd hours. SettleLoans issued a strict legal cease-and-desist, routed all communications away from recovery agents, and negotiated directly with the Standard Chartered Central Collections Hub in Chennai. They eliminated 100% of the compounding finance charges and secured an official OTS sanction letter of ₹4.9 Lakhs. The stamped NDC arrived within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Standard Chartered Bank placed an internal lien on my savings account and threatened civil recovery under Order 37 CPC after my personal loan EMIs bounced. The banking advocates at SettleLoans protected my remaining operational funds, challenged the compounding interest calculations, and secured a 56% principal haircut directly through the bank's Zonal Stressed Assets Committee. Truly exceptional legal expertise.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anil Kulkarni"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "Defaulted on a Standard Chartered DigiSmart card and an unsecured personal loan totaling ₹8.4 Lakhs after severe medical expenses. Collection callers were relentlessly threatening police action. SettleLoans took over the entire matter, served a notice citing RBI recovery directions, and finalized a formal One-Time Settlement of ₹3.5 Lakhs paid in two manageable monthly tranches. Complete peace of mind and zero harassment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Sharma"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Received a Section 25 PSSA legal notice from Standard Chartered's empanelled law firm for bounced NACH mandates. SettleLoans drafted a rock-solid legal reply detailing bona fide hardship, avoided court escalation, and negotiated a 52% debt waiver directly with the central settlement authority. Received the authentic stamped bank closure letter and zero-balance confirmation seamlessly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -308,26 +202,12 @@ const jsonLdGraph = {
           "name": "What is the timeline for Standard Chartered Bank to deliver the No Dues Certificate (NDC) under RBI directives?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated lenders including Standard Chartered Bank are mandated to issue a formal No Dues Certificate (NDC) / Loan Closure Letter and update credit bureau records within 30 calendar days of receiving full settlement payment. If the bank fails to issue the closure document within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan or credit card. RBI Circular RBI/2023-24/60 (13 Sep 2023) only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -341,7 +221,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
     { id: 'ots-haircut-policy-npv-formula', title: '6. OTS Haircut Policies & NPV Valuation Formula' },
     { id: 'recovery-agent-defense-rbi-mandates', title: '7. Third-Party Recovery Defense & RBI Mandates' },
     { id: 'step-by-step-settlement-roadmap', title: '8. Step-by-Step Central Hub Settlement Roadmap' },
-    { id: 'sanction-letter-audit-ndc-mandate', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-mandate', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-recovery-comparative-matrix', title: '10. CIBIL Trajectory & Comparative Matrix' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -382,7 +262,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
     },
     {
       question: "What is the timeline for Standard Chartered Bank to deliver the No Dues Certificate (NDC) under RBI directives?",
-      answer: "Under RBI Circular RBI/2023-24/60, all regulated lenders including Standard Chartered Bank are mandated to issue a formal No Dues Certificate (NDC) / Loan Closure Letter and update credit bureau records within 30 calendar days of receiving full settlement payment. If the bank fails to issue the closure document within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan or credit card. RBI Circular RBI/2023-24/60 (13 Sep 2023) only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report."
     }
   ];
 
@@ -454,7 +334,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-black leading-tight tracking-tight text-white mb-5">
-            Standard Chartered Loan &amp; Credit Card Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">Central Hub Process, OTS Rules &amp; 40–65% Haircut (2026)</span>
+            Standard Chartered Loan &amp; Credit Card Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">Central Hub Process &amp; OTS Rules (2026)</span>
           </h1>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -465,7 +345,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -510,10 +390,10 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 <span>Executive Crux</span>
               </div>
               <p className="leading-relaxed mb-2">
-                Standard Chartered credit cards and personal loans carry compounding finance charges reaching 45%–52.8% APR. Third-party recovery agencies lack waiver authority. Direct negotiation with the Central Collections Hub unlocks 40%–65% debt haircuts and 100% penalty waivers.
+                Standard Chartered credit cards and personal loans carry compounding finance charges reaching 45%–52.8% APR. Third-party recovery agencies lack waiver authority. Direct negotiation with the Central Collections Hub can unlock debt haircuts and penalty waivers; the amount depends on your case and is not guaranteed.
               </p>
               <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-[11px]">
-                <span className="font-semibold text-slate-500">Haircut Range:</span>
+                <span className="font-semibold text-slate-500">Indicative Range:</span>
                 <span className="font-bold text-emerald-700">40% to 65%</span>
               </div>
               <div className="mt-1 flex items-center justify-between text-[11px]">
@@ -535,7 +415,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
               <ul className="space-y-2.5 text-sm text-slate-700">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Central Hub Escalation:</strong> Bypassing third-party tele-calling agencies to negotiate directly with Standard Chartered Bank&apos;s Central Collections and Stressed Asset Hub in Chennai guarantees authentic One-Time Settlement (OTS) authority.</span>
+                  <span><strong>Central Hub Escalation:</strong> Bypassing third-party tele-calling agencies to negotiate directly with Standard Chartered Bank&apos;s Central Collections and Stressed Asset Hub in Chennai helps you reach officials with authentic One-Time Settlement (OTS) authority.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -543,7 +423,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>40% to 65% Principal Haircut:</strong> Once an unsecured loan or card debt crosses 90 to 180 days past due and enters Substandard or Doubtful NPA classifications, the bank&apos;s internal provisioning model supports substantial principal concessions.</span>
+                  <span><strong>Principal Haircut:</strong> Once an unsecured loan or card debt crosses 90 to 180 days past due and enters Substandard or Doubtful NPA classifications, the bank&apos;s internal provisioning model supports substantial principal concessions. The size depends on the lender and your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -551,7 +431,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 No Dues Certificate:</strong> Under RBI Circular RBI/2023-24/60, Standard Chartered must deliver a formal No Dues Certificate (NDC) and update credit bureau records within 30 days of receiving the compromised settlement sum.</span>
+                  <span><strong>Written No Dues Certificate:</strong> No RBI rule sets an NDC timeline for unsecured loans and cards. Insist on a formal No Dues Certificate (NDC) and settlement letter, then check that credit bureau records update.</span>
                 </li>
               </ul>
             </div>
@@ -685,7 +565,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Strategic Imperative:</strong> Disregard unauthorized agency threats, serve statutory legal replies, and negotiate directly with Standard Chartered Central Collections Hub for 40%–65% debt waivers.</span>
+                    <span><strong>Strategic Imperative:</strong> Disregard unauthorized agency threats, serve statutory legal replies, and negotiate directly with Standard Chartered Central Collections Hub for a fair debt waiver.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -824,7 +704,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                     Structured Counter-Negotiation with Credit Committees
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    The bank&apos;s recovery team will initially propose modest concessions (10%–20%). Experienced legal counsel counters by demonstrating that settlement funds are being pooled from third-party family loans or non-operational asset liquidation, steering the Credit Committee toward the optimal 40% to 65% principal haircut band.
+                    The bank&apos;s recovery team will initially propose modest concessions (10%–20%). Experienced legal counsel counters by demonstrating that settlement funds are being pooled from third-party family loans or non-operational asset liquidation, steering the Credit Committee toward a larger principal haircut, though no outcome is guaranteed.
                   </p>
                 </div>
 
@@ -843,10 +723,10 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
                   <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1F5EFF] font-black text-sm flex items-center justify-center border border-blue-200">6</span>
-                    Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
+                    Direct Account Remittance &amp; Securing Your NDC
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement amount strictly into your designated Standard Chartered loan/card account via NEFT/RTGS or account payee cheque. Under RBI Circular RBI/2023-24/60, the bank must issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days.
+                    Remit the agreed settlement amount strictly into your designated Standard Chartered loan/card account via NEFT/RTGS or account payee cheque. Insist on a formal No Dues Certificate (NDC); no RBI rule sets a fixed timeline for it on unsecured loans, so check that credit bureau records update.
                   </p>
                 </div>
               </div>
@@ -856,16 +736,16 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Sanction Letter Forensics: Verifying Authentic Letters and Enforcing the ₹0 NDC Mandate
+                Sanction Letter Forensics: Verifying Authentic Letters and Securing Your No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 The single most perilous hazard in credit card and personal loan settlement is the prevalence of fake or unauthorized settlement letters generated by rogue third-party collection agents. Under high monthly collection targets, unscrupulous agency callers fabricate PDF settlement letters or send informal WhatsApp approvals promising account closure upon partial payment. If a borrower deposits money against an unverified letter, Standard Chartered treats the deposit as a routine partial recovery against accrued finance charges, leaving the default active and compounding.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee complete legal validity, every settlement letter must undergo a strict forensic verification checklist:
+                To protect yourself legally, every settlement letter must undergo a strict forensic verification checklist:
               </p>
               <ul className="space-y-3 mb-6 text-slate-700 text-base">
                 <li className="flex items-start gap-2.5">
@@ -886,7 +766,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 </li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Following full remittance, the borrower is legally entitled to receive a formal <strong>No Dues Certificate (NDC)</strong> or <strong>Loan Closure Certificate</strong>. Under Reserve Bank of India Directive RBI/2023-24/60, all scheduled commercial banks are mandated to deliver the NDC and release all encumbrances within <strong>30 calendar days</strong> of settlement receipt. Failure to comply without valid justification makes the bank statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower.
+                Following full remittance, the borrower is legally entitled to receive a formal <strong>No Dues Certificate (NDC)</strong> or <strong>Loan Closure Certificate</strong>. No RBI rule sets a fixed NDC timeline for unsecured loans and cards. RBI Circular RBI/2023-24/60 (13 Sep 2023) applies only where property documents were pledged: they must be returned within <strong>30 days</strong> of settlement, with ₹5,000 per day for lender-caused delay. Insist on a written closure letter and check your credit report.
               </p>
             </section>
 
@@ -953,6 +833,9 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 11: SettleLoans Legal Defense & Representation */}
@@ -965,7 +848,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 Why Distressed Standard Chartered Borrowers Choose SettleLoans
               </h2>
               <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg">
-                Navigating a high-ticket debt settlement with an international foreign bank requires sophisticated financial acumen, deep understanding of banking regulations, and robust legal advocacy. SettleLoans provides complete end-to-end protection for Standard Chartered credit cardholders and personal loan borrowers: we halt third-party recovery harassment through immediate cease-and-desist notices, draft statutory replies to Section 25 PSSA and Section 138 notices, and negotiate directly with Standard Chartered Bank&apos;s Central Collections and Stressed Asset Hub to secure maximum lawful debt haircuts and authentic ₹0 No Dues Certificates.
+                Navigating a high-ticket debt settlement with an international foreign bank requires sophisticated financial acumen, deep understanding of banking regulations, and robust legal advocacy. SettleLoans provides complete end-to-end protection for Standard Chartered credit cardholders and personal loan borrowers: we halt third-party recovery harassment through immediate cease-and-desist notices, draft statutory replies to Section 25 PSSA and Section 138 notices, and negotiate directly with Standard Chartered Bank&apos;s Central Collections and Stressed Asset Hub to seek lawful debt haircuts and authentic No Dues Certificates.
               </p>
 
               {/* Placement of Reusable CompanySection */}
@@ -1054,7 +937,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Recovery Harassment, Excessive Charges &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Recovery Harassment, Excessive Charges &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1236,7 +1119,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end tracking of your request for a formal No Dues Certificate and credit bureau updates.
                   </span>
                 </li>
               </ul>

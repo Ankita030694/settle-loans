@@ -29,7 +29,7 @@ export default function SundayRecoveryRulesPage() {
         "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#breadcrumb",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://www.settleloans.in" },
-          { "@type": "ListItem", position: 2, name: "Legal Rights", item: "https://www.settleloans.in/legal-rights" },
+          { "@type": "ListItem", position: 2, name: "Legal Rights", item: "https://www.settleloans.in/how-to-stop-loan-recovery-harassment" },
           { "@type": "ListItem", position: 3, name: "Recovery Agents on Sundays", item: "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays" },
         ],
       },
@@ -38,60 +38,11 @@ export default function SundayRecoveryRulesPage() {
         "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#article",
         headline: "Is it Legal for Bank Recovery Agents to Visit Your Home on Sundays or Public Holidays in India?",
         description: "Understanding RBI guidelines on recovery agent timings, Sunday visit rules, and how to stop bank harassment at your home.",
-        author: { "@type": "Organization", name: "SettleLoans Legal Desk" },
-        publisher: {
-          "@type": "Organization",
-          name: "SettleLoans",
-          logo: { "@type": "ImageObject", url: "https://www.settleloans.in/logo/logo.svg" },
-        },
-        datePublished: "2024-04-15",
-        dateModified: "2024-04-15",
+        author: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        datePublished: "2026-07-22",
+        dateModified: "2026-12-10",
         mainEntityOfPage: { "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#webpage" },
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#product",
-        name: "Harassment Protection & Loan Settlement Services",
-        brand: { "@type": "Brand", name: "SettleLoans" },
-        image: "https://www.settleloans.in/logo/logo.svg",
-        description: "Professional legal defense and settlement negotiation against unauthorized recovery agent visits and bank harassment.",
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "4.9",
-          reviewCount: "2150",
-          bestRating: "5",
-          worstRating: "1",
-        },
-        review: [
-          {
-            "@type": "Review",
-            author: { "@type": "Person", name: "Rahul V." },
-            datePublished: "2024-03-10",
-            reviewBody: "Agents kept showing up on Sundays. SettleLoans stepped in, sent a legal notice to the bank citing RBI rules, and the weekend visits stopped instantly.",
-            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5", worstRating: "1" },
-          },
-          {
-            "@type": "Review",
-            author: { "@type": "Person", name: "Meera S." },
-            datePublished: "2024-02-14",
-            reviewBody: "I didn't know 7 AM to 7 PM was the rule until I read their guide. Hired them and they settled my personal loan without any more harassment at my home.",
-            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5", worstRating: "1" },
-          },
-          {
-            "@type": "Review",
-            author: { "@type": "Person", name: "Vikram K." },
-            datePublished: "2024-01-22",
-            reviewBody: "The mental peace of knowing recovery agents can't ruin your public holidays is priceless. Great legal support from the team.",
-            reviewRating: { "@type": "Rating", ratingValue: "4", bestRating: "5", worstRating: "1" },
-          },
-          {
-            "@type": "Review",
-            author: { "@type": "Person", name: "Anita D." },
-            datePublished: "2024-04-02",
-            reviewBody: "Highly professional. They taught me how to record the interaction on a Sunday and used it to file a Banking Ombudsman grievance. Bank settled fast after that.",
-            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5", worstRating: "1" },
-          },
-        ],
       },
       {
         "@type": "FAQPage",
@@ -159,7 +110,6 @@ export default function SundayRecoveryRulesPage() {
     { id: "what-to-do", title: "Step-by-Step: What to Do If They Show Up" },
     { id: "your-rights", title: "Understanding Your Core Rights" },
     { id: "ombudsman", title: "Filing a Grievance with Banking Ombudsman" },
-    { id: "success-stories", title: "Real Success Stories" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
 
@@ -350,7 +300,7 @@ export default function SundayRecoveryRulesPage() {
                 </div>
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
                   <h3 className="font-black text-[#1F5EFF] text-lg mb-3">Right Against Intimidation</h3>
-                  <p className="text-gray-700 leading-relaxed">Use of foul language, physical threats, or aggressive posturing is a criminal offense under the IPC.</p>
+                  <p className="text-gray-700 leading-relaxed">Use of foul language, physical threats, or aggressive posturing is a criminal offense under the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC.</p>
                 </div>
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
                   <h3 className="font-black text-[#1F5EFF] text-lg mb-3">Right to Fair Notice</h3>
@@ -384,60 +334,7 @@ export default function SundayRecoveryRulesPage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Real Success Stories of Stopping Harassment
-              </h2>
-              <p className="text-lg leading-relaxed mb-8">
-                You are not alone in this fight. Here is how professional intervention has helped others reclaim their peace.
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                {/* Card 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      RV
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                    </div>
-                  </div>
-                  <h3 className="font-bold text-[#2E2E2E] text-lg mb-2">Rahul V.</h3>
-                  <p className="text-gray-600 text-sm italic mb-6">"Agents kept showing up on Sundays. SettleLoans stepped in, sent a legal notice to the bank citing RBI rules, and the weekend visits stopped instantly."</p>
-                  <div className="flex gap-2">
-                    <span className="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-bold">Loan: ₹8L</span>
-                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">Settled: ₹3L</span>
-                  </div>
-                </div>
-                
-                {/* Card 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      MS
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                    </div>
-                  </div>
-                  <h4 className="font-bold text-[#2E2E2E] text-lg mb-2">Meera S.</h4>
-                  <p className="text-gray-600 text-sm italic mb-6">"I didn't know 7 AM to 7 PM was the rule until I read their guide. Hired them and they settled my personal loan without any more harassment at my home."</p>
-                  <div className="flex gap-2">
-                    <span className="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-bold">Loan: ₹12L</span>
-                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">Settled: ₹4.5L</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs Section */}
             <section id="faqs" className="scroll-mt-32 mb-16">

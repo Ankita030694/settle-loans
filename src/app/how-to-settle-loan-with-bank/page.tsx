@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "How to Settle Loan with Bank legally in India | Step-by-Step Guide",
-    description: "Learn how to settle loan with bank legally in India. Access expert negotiation tips, latest RBI guidelines 2026, and a step-by-step process to resolve debt.",
+    description: "Learn how to settle loan with bank legally in India. Access expert negotiation tips, current RBI guidelines, and a step-by-step process to resolve debt.",
     alternates: {
         canonical: "https://www.settleloans.in/how-to-settle-loan-with-bank",
     },
@@ -37,42 +37,11 @@ export default function HowToSettleLoanWithBankPage() {
                 "@id": "https://www.settleloans.in/how-to-settle-loan-with-bank#article",
                 "headline": "How to Settle Loan with Bank in India: The Ultimate 2024-25 Guide",
                 "description": "A detailed walkthrough of the loan settlement process, legal rights, and negotiation strategies for Indian borrowers.",
-                "author": { "@type": "Organization", "name": "SettleLoans Research Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-settle-loan-with-bank#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/how-to-settle-loan-with-bank#product",
-                "name": "Loan Settlement Consultation",
-                "description": "Professional assistance for negotiating loan settlements with Indian banks and NBFCs.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "3120"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "I followed the negotiation scripts provided here and managed to settle my 8 Lakh loan for just 3.5 Lakhs. The No-Dues Certificate came in 15 days!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Lata M." },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "The explanation of RBI guidelines helped me stand my ground against aggressive recovery agents. Settled my credit card debt legally and peacefully.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -153,7 +122,6 @@ export default function HowToSettleLoanWithBankPage() {
                                     { id: "harassment-legal", title: "Stop Harassment" },
                                     { id: "settlement-letter", title: "The Settlement Letter" },
                                     { id: "cibil-recovery", title: "Rebuilding Credit" },
-                                    { id: "success-stories", title: "Real Success Stories" },
                                     { id: "checklist", title: "Mandatory Checklist" },
                                     { id: "faqs", title: "Common FAQ's" }
                                 ]}
@@ -350,56 +318,7 @@ export default function HowToSettleLoanWithBankPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Real Settlement Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Sandeep K.",
-                                        type: "Personal Loan",
-                                        amount: "15 Lakhs",
-                                        settled: "6.5 Lakhs",
-                                        story: "I lost my job during the layoff season. The bank refused to listen until I presented a professional hardship folder. We settled for 43% and I got my NDC in 20 days."
-                                    },
-                                    {
-                                        name: "Priya V.",
-                                        type: "Credit Card",
-                                        amount: "4.5 Lakhs",
-                                        settled: "1.2 Lakhs",
-                                        story: "The interest was spiraling out of control. SettleLoans stepped in and used the board-approved policy to secure a massive discount. I'm debt-free for the first time in 3 years."
-                                    },
-                                    {
-                                        name: "Manish R.",
-                                        type: "Business Loan",
-                                        amount: "25 Lakhs",
-                                        settled: "11 Lakhs",
-                                        story: "My retail store was hit hard. We used the MSME guidelines to negotiate. The bank eventually accepted a lump-sum during the Lok Adalat. A huge weight has been lifted."
-                                    },
-                                    {
-                                        name: "Ananya D.",
-                                        type: "Multiple Loans",
-                                        amount: "12 Lakhs",
-                                        settled: "5.5 Lakhs",
-                                        story: "Debt consolidation via settlement was my only choice. They handled four different banks for me. The harassment stopped immediately after the first legal notice."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-gray-100 px-2 py-1 rounded">DEBT: {review.amount}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded font-bold">SETTLED: {review.settled}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="checklist" className="scroll-mt-32 mb-16 mt-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Mandatory Checklist Before You Pay</h2>

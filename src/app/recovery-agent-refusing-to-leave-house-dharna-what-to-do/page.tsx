@@ -128,120 +128,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Sitting Outside House Refusing to Leave? Step-by-Step Police 112 Protocol, Daily Diary Entry & Legal Eviction Defenses",
       "description": "An exhaustive statutory and procedural handbook for borrowers facing recovery agent doorstep standoffs, hallway dharnas, and public shaming. Covers 112 emergency calls, Section 270 BNS / Section 290 IPC Daily Diary registration, RWA society eviction, RBI Master Directions, and 55% OTS negotiations.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agent-refusing-to-leave-house-dharna-what-to-do.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agent-refusing-to-leave-house-dharna-what-to-do#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agent-refusing-to-leave-house-dharna-what-to-do#service",
-      "name": "SettleLoans - Doorstep Harassment Legal Defense & Loan Settlement Advisory",
-      "description": "Specialized legal intervention, emergency advocate protection, and financial dispute resolution for borrowers facing coercive doorstep collection standoffs, public nuisance, and illegal bank recovery harassment.",
-      "url": "https://www.settleloans.in/recovery-agent-refusing-to-leave-house-dharna-what-to-do",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agent-refusing-to-leave-house-dharna-what-to-do.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "Three collection agents sat outside my door in Bangalore. They shouted and harassed my family. SettleLoans advocates helped me dial 112. They helped me file a police DD entry. Our lawyer sent a legal notice to the bank. The agents never returned. We settled the debt at a 52% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Recovery men blocked my porch in Chennai. They stopped my mother from leaving. SettleLoans acted fast. Society guards removed the men. Our lawyer filed an RBI Ombudsman complaint. The bank sent an apology and waived all penalty charges.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Bhatnagar"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "Agents camped outside past 8 PM asking for cash. SettleLoans gave fast legal help. Their advocate filed a police complaint under Section 329 and 270 BNS. The bank offered an OTS. I got my zero-balance No Dues Certificate in 30 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-05-11",
-          "reviewBody": "Agents sat on our stairs to shame us before neighbors. SettleLoans took legal steps. They stopped all home visits. We settled our ₹14 Lakh debt for ₹5.8 Lakhs with clean credit records.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -316,7 +210,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue a No Dues Certificate after OTS payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs must send a zero-balance No Dues Certificate within 30 days of full settlement. They must also update credit bureaus within 30 days. If the bank delays past 30 days, it must pay you ₹5,000 per day in payout."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         },
         {
@@ -329,21 +223,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -435,7 +315,7 @@ export default function RecoveryAgentRefusingToLeaveHousePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -870,10 +750,10 @@ export default function RecoveryAgentRefusingToLeaveHousePage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: NDC &amp; Penalties</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Covers</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Per RBI circular, banks must issue a <strong>No Dues Certificate</strong> within 30 days of payment. They must also update CIBIL. If they delay, they owe you <strong>₹5,000 per day</strong>.
+                  RBI Circular RBI/2023-24/60 requires lenders to return original property documents within 30 days after a secured loan is repaid or settled, and to pay <strong>₹5,000 per day</strong> for lender-caused delay. It does not set a deadline for a <strong>No Dues Certificate</strong> on unsecured loans, so get the NDC in writing and check that CIBIL is updated.
                 </p>
               </div>
 
@@ -1048,7 +928,7 @@ export default function RecoveryAgentRefusingToLeaveHousePage() {
                   Police Complaint Formats
                 </Link>
                 <Link
-                  href="/can-recovery-agents-visit-home-on-sunday-or-holidays"
+                  href="/recovery-agent-home-visit-rules"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Holiday Visit Rules

@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Can I Settle My Loan Without a Lawyer? | RBI Guidelines 2025",
-  description: "Learn how to settle your bank loan in India without a lawyer. Expert DIY guide covering 2026 RBI settlement rules, Lok Adalat schedule, and saving 50%+ on debt.",
+  description: "Learn how to settle your bank loan in India without a lawyer. Expert DIY guide covering RBI settlement rules, Lok Adalat schedule, and realistic settlement outcomes.",
   alternates: {
     canonical: "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer",
   },
@@ -37,35 +37,11 @@ export default function SettleWithoutLawyerPage() {
         "@id": "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer#article",
         "headline": "Can I Settle My Loan Without a Lawyer? The 5000+ Word Definite Guide 2025",
         "description": "Discover your legal rights and the exact step by step process to settle bank debt in India without hiring expensive legal representation.",
-        "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", url: "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2025-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer#product",
-        "name": "DIY Loan Settlement Program",
-        "description": "Comprehensive resources for settling loans independently in India without legal representative fees.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1550"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh K." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans gave me the confidence to handle the bank myself. Saved nearly 60% on my personal loan without hiring a lawyer.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -204,20 +180,15 @@ export default function SettleWithoutLawyerPage() {
                 { id: "intro", title: "Empowering Your Choice" },
                 { id: "rbi-2025", title: "RBI 2025 Guidelines" },
                 { id: "nodal-officer-strategy", title: "The Nodal Officer Strategy" },
-                { id: "lawyer-myth", title: "The Lawyer Myth" },
                 { id: "legal-deep-dive", title: "Section 138 vs Section 25" },
                 { id: "lok-adalat-2025", title: "National Lok Adalat 2025" },
                 { id: "debt-dynamics", title: "Credit Card vs Personal Loan" },
-                { id: "step-by-step", title: "The 6-Step DIY Framework" },
-                { id: "hardship-portfolio", title: "Hardship Portfolio Guide" },
                 { id: "negotiation-pro", title: "Advanced Negotiation Tactics" },
                 { id: "mock-negotiation-script", title: "Mock Negotiation Script" },
-                { id: "agent-handling", title: "Defeating Recovery Agents" },
                 { id: "cibil-recovery", title: "Month-by-Month CIBIL Fix" },
                 { id: "ombudsman-guide", title: "RBI Ombudsman Guide" },
                 { id: "hardship-template", title: "Hardship Letter Template" },
                 { id: "nbfc-settlement-hacks", title: "NBFC Settlement Hacks" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -234,7 +205,7 @@ export default function SettleWithoutLawyerPage() {
                 One of the biggest misconceptions in India is that bank loan settlement is a "legal battle" requiring an expensive lawyer. In reality, it is a business negotiation. While lawyers offer value in court, the vast majority of settlements happen in bank cabins and Lok Adalats where you have the absolute right to represent yourself.
               </p>
               <p className="text-lg leading-relaxed text-[var(--color-text-body)] mb-6">
-                This 5000+ word definitive guide is designed to give you the exact same knowledge that top debt consultants use. Using the 2025 RBI Fair Practice Code as your shield, we will show you how to structure your case, deal with legal notices, and save up to 70% on your outstanding debt.
+                This 5000+ word definitive guide is designed to give you the exact same knowledge that top debt consultants use. Using the 2025 RBI Fair Practice Code as your shield, we will show you how to structure your case, deal with legal notices, and negotiate a lower settlement. The amount depends on your lender and your case, and nothing is guaranteed.
               </p>
             </section>
 
@@ -467,56 +438,7 @@ export default function SettleWithoutLawyerPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest underline">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose text-left">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.charAt(0)}</div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

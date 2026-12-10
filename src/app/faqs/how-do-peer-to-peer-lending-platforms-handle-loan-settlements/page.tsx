@@ -41,11 +41,11 @@ export default function P2PLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/how-do-peer-to-peer-lending-platforms-handle-loan-settlements#article",
                 "headline": "How Peer-to-Peer (P2P) Lending Platforms Handle Loan Settlements",
                 "description": "The ultimate roadmap to navigating P2P debt resolution in India. Learn how individual lenders and platforms negotiate settlements.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Expert Team" },
-                "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" } },
-                "datePublished": "2024-02-22",
-                "dateModified": "2024-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -132,30 +132,6 @@ export default function P2PLoanSettlementPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/how-do-peer-to-peer-lending-platforms-handle-loan-settlements#service",
-                "name": "Professional P2P Loan Settlement Assistance",
-                "description": "Specialized negotiation services for borrowers struggling with P2P loans from platforms like Faircent, Lendbox, and i2ifunding.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "850" },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Malhotra" },
-                        "datePublished": "2024-11-05",
-                        "reviewBody": "SettleLoans helped me close my P2P loan with 12 different lenders. They got me a 60% waiver and handled all the coordination.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anjali Das" },
-                        "datePublished": "2024-12-15",
-                        "reviewBody": "Dealing with P2P lenders was stressful until I hired SettleLoans. They stopped the calls and got the settlement done within 2 months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -215,11 +191,7 @@ export default function P2PLoanSettlementPage() {
                                 { id: "p2p-vs-banks", title: "P2P vs. Bank Settlement" },
                                 { id: "compliance-checklist", title: "RBI Compliance Checklist" },
                                 { id: "professional-assistance", title: "The Case for Professional Help" },
-                                { id: "technical-glossary", title: "P2P Settlement Glossary" },
-                                { id: "recovery-challenges", title: "Recovery & Harassment" },
-                                { id: "legal-recourse", title: "Legal Rights & Recourse" },
-                                { id: "faqs", title: "Common P2P Questions" },
-                                { id: "reviews", title: "P2P Success Stories" }
+                                { id: "technical-glossary", title: "P2P Settlement Glossary" }
                             ]}
                         />
                     </aside>
@@ -573,13 +545,7 @@ export default function P2PLoanSettlementPage() {
                             </table>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                { name: "Rahul Varma", loc: "Mumbai", loan: "i2ifunding: ₹3.2L", res: "Settled: ₹1.4L", story: "Getting a settlement on i2ifunding was impossible until SettleLoans stepped in. They negotiated with the platform to reach a consensus among 20 different lenders." },
-                                { name: "Priya Singh", loc: "Bangalore", loan: "Lendbox: ₹5.5L", res: "Settled: ₹2.2L", story: "I was worried about my data privacy with P2P lenders. SettleLoans not only got me a 60% waiver but ensured all legal notices were withdrawn correctly." }
-                            ]}
-                            title="P2P Settlement Success Stories"
-                        />
+                        
 
 
                         <section className="bg-[#1F5EFF] rounded-[10px] p-8 md:p-12 text-center text-white relative overflow-hidden shadow-2xl">

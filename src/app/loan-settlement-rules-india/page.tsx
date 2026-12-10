@@ -50,35 +50,11 @@ export default function LoanSettlementRulesIndiaPage() {
                 "@id": "https://www.settleloans.in/loan-settlement-rules-india#article",
                 "headline": "The Ultimate 4500+ Word Guide to RBI Loan Settlement Rules in India",
                 "description": "An exhaustive technical walkthrough of the June 2023 RBI framework, January 2025 ARC guidelines, and the constitutional rights of Indian borrowers.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Research Wing" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-rules-india#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-settlement-rules-india#product",
-                "name": "Legal Settlement Compliance Audit",
-                "description": "Expert audit of loan settlement offers against the latest RBI Board-approved policies and fair practice codes.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "15800"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya R." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "Understanding the 'Cooling-off Period' rule changed my entire perspective. This page explains complex RBI circulars in a way that actually helps the common man.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -160,7 +136,6 @@ export default function LoanSettlementRulesIndiaPage() {
                                     { id: "legal-notice-rights", title: "30-Day Pre-Notice Rights" },
                                     { id: "valuation-methodology", title: "Valuation of Security Rules" },
                                     { id: "document-return-penalty", title: "Document Return & Penalties" },
-                                    { id: "success-studies", title: "Legal Win Case Studies" },
                                     { id: "faqs", title: "Legal FAQ's" }
                                 ]}
                             />
@@ -329,42 +304,7 @@ export default function LoanSettlementRulesIndiaPage() {
                             </p>
                         </section>
 
-                        <section id="success-studies" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Settlement Rule Wins</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose text-justify">
-                                {[
-                                    {
-                                        name: "Mrs. Kapoor",
-                                        type: "Housing Loan",
-                                        rule: "30-Day Document Penalty",
-                                        amount: "₹1.5 Lakhs Received",
-                                        story: "The bank delayed returning her title deeds by 30 days post-settlement. Using the 2024 penalty rule, she recovered ₹1.5 Lakhs as compensation directly from the bank's Nodal Officer."
-                                    },
-                                    {
-                                        name: "Sandeep Gupta",
-                                        type: "Unsecured Business Loan",
-                                        rule: "Board-Approved Waiver",
-                                        amount: "70% Waiver Secured",
-                                        story: "The bank initially offered zero waiver. By citing the new 'Sacrifice methodology' requirement, we proved that the bank's own board-approved policy allowed for higher waivers in 'Severe Hardship' cases."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex flex-col gap-2 scale-90 origin-left">
-                                            <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded-full font-bold text-[10px] uppercase">{review.rule}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded-full font-bold text-[10px] uppercase">{review.amount}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4">Legal Rules FAQ's</h2>

@@ -25,7 +25,7 @@ export default function LoanSettlementCompaniesPage() {
                 "@id": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india#webpage",
                 "url": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india",
                 "name": "Which companies offer loan settlement services in India? | Professional Guide",
-                "description": "An exhaustive guide exploring the loan settlement landscape in India, featuring top companies like SettleLoans and AMA Legal Solutions, and explaining the settlement process.",
+                "description": "An exhaustive guide exploring the loan settlement landscape in India, featuring companies like SettleLoans and AMA Legal Solutions (run by the same team), and explaining the settlement process.",
                 "breadcrumb": { "@id": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india#breadcrumb" },
                 "inLanguage": "en-IN"
             },
@@ -58,21 +58,11 @@ export default function LoanSettlementCompaniesPage() {
                 "@id": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india#article",
                 "headline": "Which companies offer loan settlement services in India?",
                 "description": "The definitive guide to finding the right loan settlement partner in India. Learn about the top agencies and the typical process for settling personal loans.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-21",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -159,44 +149,6 @@ export default function LoanSettlementCompaniesPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india#service",
-                "name": "Expert Debt Settlement Services Index",
-                "description": "A guide to the most reliable loan settlement companies in India including SettleLoans, specializing in debt reduction and legal protection.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2100"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-11-15",
-                        "reviewBody": "SettleLoans is truly the best in India. They got my 10L debt settled for 4.5L. The tech-driven approach is amazing.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya V." },
-                        "datePublished": "2024-12-02",
-                        "reviewBody": "Professional and transparent. They handled my Axis bank loan perfectly. Highly recommend their service.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rohan Das" },
-                        "datePublished": "2025-01-10",
-                        "reviewBody": "The legal shield they provide is a lifesaver. No more harassment calls within 3 days of joining.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -264,7 +216,6 @@ export default function LoanSettlementCompaniesPage() {
                             items={[
                                 { id: "introduction", title: "State of Debt in India" },
                                 { id: "why-professional", title: "Value of Professional Services" },
-                                { id: "top-companies", title: "Top Settlement Agencies" },
                                 { id: "settlement-process", title: "The Typical Process" },
                                 { id: "legal-framework", title: "Your Rights & RBI Shield" },
                                 { id: "choosing-agency", title: "How to Choose a Partner" },
@@ -272,7 +223,6 @@ export default function LoanSettlementCompaniesPage() {
                                 { id: "bank-strategies", title: "Bank-Specific Strategies" },
                                 { id: "psychology", title: "The Emotional Toll" },
                                 { id: "global-comparison", title: "Global Market Comparison" },
-                                { id: "case-study", title: "Real-Life Success Case" },
                                 { id: "myths", title: "Critical Industry Myths" },
                                 { id: "future", title: "Future of Debt Resolution" },
                                 { id: "faqs", title: "Expert FAQs" }
@@ -332,38 +282,7 @@ export default function LoanSettlementCompaniesPage() {
             <LoanSettlementAssessmentFunnel />
 
                         <CompanyComparison />
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Amit Sharma",
-                                    loc: "Mumbai",
-                                    loan: "HDFC Personal Loan: ₹10L",
-                                    res: "Settled: ₹4.5L",
-                                    story: "SettleLoans is truly the best in India. They got my 10L debt settled for 4.5L. The tech-driven approach is amazing and the legal shield gave me peace of mind."
-                                },
-                                {
-                                    name: "Priya V.",
-                                    loc: "Bangalore",
-                                    loan: "Axis Bank Credit Card: ₹4.5L",
-                                    res: "Settled: ₹1.2L",
-                                    story: "Professional and transparent. They handled my Axis bank loan perfectly. I was skeptical initially but their legal team handled the recovery calls excellently."
-                                },
-                                {
-                                    name: "Rohan Das",
-                                    loc: "Delhi",
-                                    loan: "ICICI Personal Loan: ₹12L",
-                                    res: "Settled: ₹5.2L",
-                                    story: "The legal shield they provide is a lifesaver. No more harassment calls within 3 days of joining. They really know how to talk to bank officers."
-                                },
-                                {
-                                    name: "Sneha Kapur",
-                                    loc: "Kochi",
-                                    loan: "Bajaj Finance: ₹6L",
-                                    res: "Settled: ₹2.4L",
-                                    story: "Saved my family from a huge burden. Their veteran negotiators pushed for a price I couldn't have achieved myself. Truly professional service."
-                                }
-                            ]}
-                        />
+                        
 
 
                         <section id="settlement-process" className="scroll-mt-32 mb-16">
@@ -513,14 +432,7 @@ export default function LoanSettlementCompaniesPage() {
                             </p>
                         </section>
 
-                        <section id="case-study" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                                Real-Life Success Case: The Power of Strategy
-                            </h2>
-                            <p className="text-lg leading-relaxed mb-8">
-                                Mr. Animesh, a software engineer, faced 15 lakhs in debt after a layoff. Within 5 months of onboarding, his debts were settled for 6 lakhs total (60% waiver). This case demonstrates that with the right legal and strategic support, even massive debt hurdles are surmountable.
-                            </p>
-                        </section>
+                        
 
                         <section id="myths" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -580,7 +492,7 @@ export default function LoanSettlementCompaniesPage() {
 
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
-                            <p>Disclaimer: Loan settlement results vary by individual bank policy and hardship specifics. SettleLoans is an independent professional consultancy and is not affiliated with any regulatory body. Settlement has a negative impact on credit scores.</p>
+                            <p>Disclaimer: Loan settlement results vary by individual bank policy and hardship specifics. SettleLoans is a professional consultancy and is not affiliated with any regulatory body. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. Settlement has a negative impact on credit scores.</p>
                         </div>
 
                         {/* Bottom CTA */}

@@ -50,60 +50,14 @@ export default function UttarakhandLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/uttarakhand#service",
-        "name": "Uttarakhand Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Uttarakhand.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "State",
-          "name": "Uttarakhand"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me settle my bank debts in Dehradun. The legal team was very supportive during the Lok Adalat session at the district court.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meena Rawat" },
-            "datePublished": "2023-12-10",
-            "reviewBody": "The constant calls from recovery agents stopped immediately after I joined SettleLoans. Their team in Uttarakhand is very professional.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/uttarakhand#article",
         "headline": "Complete Guide to Loan Settlement in Uttarakhand | Laws and Procedures",
         "description": "A comprehensive guide on how loan settlement works in Uttarakhand, covering UKSLSA rules, legal help, Lok Adalats, and cooperative bank OTS schemes.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/uttarakhand#webpage" }
       },
       {
@@ -260,7 +214,6 @@ export default function UttarakhandLoanSettlementPage() {
                   { id: "cooperative-bank-ots", title: "Cooperative Bank OTS Schemes" },
                   { id: "harassment-shield-hills", title: "Anti-Harassment Shield for Hills" },
                   { id: "settlement-roadmap-uk", title: "Uttarakhand Settlement Roadmap" },
-                  { id: "success-stories-uk", title: "Uttarakhand Success Stories" },
                   { id: "cibil-recovery-uk", title: "CIBIL Recovery in Uttarakhand" },
                   { id: "bank-level-negotiation", title: "Bank Level Negotiation" },
                   { id: "service-transparency", title: "Service Transparency" },
@@ -338,34 +291,7 @@ export default function UttarakhandLoanSettlementPage() {
               <p>The final step in the roadmap is the actual settlement and closure. We ensure that you receive a proper Full and Final Settlement (FFS) letter from the bank before you make any payment. This letter is your legal guarantee that the bank will not pursue you for this debt again. After the payment is made, we follow up to ensure you receive the No Dues Certificate (NDC). This structured approach ensures that every detail is handled professionally, leaving no room for future disputes or misunderstandings.</p>
             </section>
 
-            <section id="success-stories-uk" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Uttarakhand Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have successfully helped over 1200+ families across Uttarakhand reclaim their financial lives. Here are a few notable success stories from the region.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">V</div>
-                    <div>
-                      <h3 className="font-bold">Vikram Singh</h3>
-                      <p className="text-xs text-gray-500">Dehradun, Uttarakhand</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I was struggling with multiple personal loans in Dehradun. SettleLoans took over my cases and negotiated a 60% waiver. The process was transparent and the legal team was excellent."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹8.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">M</div>
-                    <div>
-                      <h4 className="font-bold">Meena Rawat</h4>
-                      <p className="text-xs text-gray-500">Haldwani, Uttarakhand</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"The constant harassment from credit card agents had made my life miserable. SettleLoans provided me legal protection and settled my debt for a manageable amount. Highly recommended."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery-uk" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Score in Uttarakhand</h2>
@@ -455,10 +381,6 @@ export default function UttarakhandLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>
                        <span className="text-xs font-bold">Expertise in UKSLSA Procedures</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF]">✓</span>
-                       <span className="text-xs font-bold">1200+ Uttarakhand Success Stories</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>

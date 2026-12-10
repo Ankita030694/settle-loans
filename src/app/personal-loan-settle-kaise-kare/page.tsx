@@ -103,7 +103,7 @@ const faqsList = [
   },
   {
     question: "Recovery agents agar ghar aakar dhamki de ya badtameezi kare to kya karein?",
-    answer: "RBI Master Circular (August 2022) ke mutabiq recovery agents subah 8 baje se pehle aur shaam 7 baje ke baad call ya visit nahi kar sakte. Unhe gali-galoch, dhamki, privacy violation ya relatives ko inform karne ki sakht manaahi hai. Aise mamle me turant incident record karein, bank ke Principal Nodal Officer ko complaint bhejein, legal cease-and-desist notice serve karein aur RBI Ombudsman (RB-IOS 2021) portal par complaint register karein."
+    answer: "RBI circular RBI/2022-23/108 (12 August 2022) ke mutabiq recovery agents subah 8 baje se pehle aur shaam 7 baje ke baad call ya visit nahi kar sakte. Unhe gali-galoch, dhamki, privacy violation ya relatives ko inform karne ki sakht manaahi hai. Aise mamle me turant incident record karein, bank ke Principal Nodal Officer ko complaint bhejein, legal cease-and-desist notice serve karein aur RBI Integrated Ombudsman Scheme, 2026 ke tehat cms.rbi.org.in portal par complaint register karein."
   },
   {
     question: "Kya bank mere kisi dusre bank ke salary account se paise kaat sakta hai?",
@@ -175,138 +175,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settle Kaise Kare: Bank Se Baat Karne Ka Tarika, Haircut Formula & Legal Rules",
       "description": "Detailed strategic analysis of the personal loan settlement process in India, including NPA provisioning timelines, RBI circulars on compromise settlements, legal notice defense, and credit score rehabilitation.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settle-kaise-kare.jpg",
-      "datePublished": "2026-08-26T10:30:00+05:30",
-      "dateModified": "2026-08-26T10:30:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settle-kaise-kare#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "Customer Support",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settle-kaise-kare#service",
-      "name": "SettleLoans - Personal Loan Settlement & Legal Advisory Desk",
-      "description": "Professional debt negotiation, legal notice defense, and RBI-compliant compromise settlement advisory for unsecured personal loan defaults in India.",
-      "url": "https://www.settleloans.in/personal-loan-settle-kaise-kare",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settle-kaise-kare.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2480",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "After losing my IT job, my ₹8 Lakh personal loan default led to extreme stress with continuous recovery calls and a Section 25 PSSA notice. SettleLoans stepped in immediately, halted third-party recovery harassment by sending a formal legal notice, and negotiated directly with the bank's zonal credit committee. We closed the entire loan at a 55% haircut with an official bank sanction letter and a verified ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Hegde"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "My personal loan balance had ballooned from ₹4.5 Lakhs to nearly ₹6.8 Lakhs due to compounding penal interest and bounce charges. SettleLoans conducted a forensic loan statement audit, got 100% of penal charges waived under RBI guidelines, and settled the account for ₹2.1 Lakhs. Excellent legal protection throughout.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sen"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "I did not know how to approach the bank for settlement without getting tricked by collection agents who gave fake verbal promises. SettleLoans advocates drafted our financial hardship petition, represented us in Lok Adalat, and secured a genuine settlement sanction letter. Transparent, professional, and completely stress-free.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gaurav Malhotra"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Settling my defaulted NBFC personal loan seemed impossible with threats of police complaints. SettleLoans explained my civil legal rights, stopped unauthorized home visits, and secured an approved OTS of 48% of the principal balance. Highly recommend their legal debt advisory team.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settle-kaise-kare#faq",
@@ -416,7 +294,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -490,7 +368,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
                 </div>
                 <div className="flex items-start gap-2.5 bg-white/80 rounded-xl p-3 border border-blue-100">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory Official Sanction Letter:</strong> Never make payments based on verbal agent promises; verify bank letterhead, account number, and ₹0 NDC guarantee.</span>
+                  <span><strong>Mandatory Official Sanction Letter:</strong> Never make payments based on verbal agent promises; verify bank letterhead, account number, and the written commitment to issue a ₹0 NDC.</span>
                 </div>
               </div>
             </div>
@@ -663,7 +541,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
               </h2>
               <div className="space-y-4 text-slate-700 leading-relaxed text-base">
                 <p>
-                  Personal loan default ke dauran sabse zyada takleef recovery agents ke aggressive behavior se hoti hai. Lekin Reserve Bank of India ne <strong>Master Circular on Recovery Agents and Fair Practices Code (August 2022)</strong> ke tehat borrowers ke fundamental rights ko protect karne ke liye sakht guidelines banayi hain:
+                  Personal loan default ke dauran sabse zyada takleef recovery agents ke aggressive behavior se hoti hai. Lekin Reserve Bank of India ne <strong>circular RBI/2022-23/108 on Recovery Agents (12 August 2022)</strong> ke tehat borrowers ke fundamental rights ko protect karne ke liye sakht guidelines banayi hain:
                 </p>
                 <p>
                   <strong>1. Permitted Calling Hours:</strong> Recovery agents sirf subah <strong>8:00 AM se shaam 7:00 PM</strong> ke beech hi call ya physical visit kar sakte hain. Raat ko call karna ya continuous repetitive calling karna illegal hai.
@@ -678,7 +556,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
                   <strong>4. Prohibition of Abusive Language &amp; Intimidation:</strong> Physical threats, abusive language, ya mental harassment resort karne par bank aur agency ke khilaaf Indian Penal Code (Section 503/506) / Bharatiya Nyaya Sanhita ke under criminal complaint darj karwayi ja sakti hai.
                 </p>
                 <p>
-                  Jab aap SettleLoans jaise professional legal advocates ko appoint karte hain, to hum bank ko ek formal <strong>Letter of Representation and Cease-and-Desist Notice</strong> serve karte hain. Iske baad bank aur uske collection agencies ko sabhi communications legal counsel ke through karne ka mandate mil jata hai, jisse daily unauthorized calls aur home visits turant band ho jaate hain. Yadi bank compliance follow nahi karta, to RBI Integrated Ombudsman Scheme (RB-IOS 2021) portal par complaint register karke bank par heavy regulatory penalty lagwayi ja sakti hai.
+                  Jab aap SettleLoans jaise professional legal advocates ko appoint karte hain, to hum bank ko ek formal <strong>Letter of Representation and Cease-and-Desist Notice</strong> serve karte hain. Iske baad bank aur uske collection agencies ko sabhi communications legal counsel ke through karne ka mandate mil jata hai, jisse daily unauthorized calls aur home visits turant band ho jaate hain. Yadi bank compliance follow nahi karta, to RBI Integrated Ombudsman Scheme (RB-IOS 2026) portal par complaint register karke bank par heavy regulatory penalty lagwayi ja sakti hai.
                 </p>
               </div>
             </section>
@@ -861,7 +739,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
                   6. <strong>Authorized Signatory Seal:</strong> Letter par Branch Manager ya Authorized Settlement Officer ka name, employee code aur bank round stamp hona zaroori hai.
                 </p>
                 <p>
-                  7. <strong>No Dues Certificate (NDC) Guarantee:</strong> Letter me likha hona chahiye ki payment ke 21 se 30 dino ke andar bank official <strong>Zero-Balance No Dues Certificate (NDC/NOC)</strong> issue karega.
+                  7. <strong>No Dues Certificate (NDC) Commitment:</strong> Letter me likha hona chahiye ki payment ke 21 se 30 dino ke andar bank official <strong>Zero-Balance No Dues Certificate (NDC/NOC)</strong> issue karega.
                 </p>
               </div>
 
@@ -1066,13 +944,13 @@ export default function PersonalLoanSettleKaiseKarePage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/5-lakh-personal-loan-settlement"
+                  href="/5-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹5 Lakh Loan Settlement
                 </Link>
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹10 Lakh Loan Settlement
@@ -1108,19 +986,19 @@ export default function PersonalLoanSettleKaiseKarePage() {
                   Credit Card vs Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Bajaj Finance Settlement
@@ -1201,11 +1079,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Stamped ₹0 NDC:</strong> Guaranteed audit and delivery of official bank No Dues Certificate.</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Trusted by 12,000+ borrowers across India.</span>
+                  <span><strong>Stamped ₹0 NDC:</strong> We follow up with the bank for your No Dues Certificate and check it before closure.</span>
                 </div>
               </div>
             </div>

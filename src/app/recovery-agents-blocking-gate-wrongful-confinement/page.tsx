@@ -161,120 +161,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Blocking Door or Car From Leaving? Sec 127 BNS, Wrongful Confinement & Police Action",
       "description": "Comprehensive analysis of penal statutes prohibiting physical confinement, vehicle obstruction, and key snatching by debt collection personnel. Covers Sections 126 & 127 BNS, Article 21 constitutional liberty, RBI outsourcing rules, and FIR registration.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-blocking-gate-wrongful-confinement.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-blocking-gate-wrongful-confinement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-blocking-gate-wrongful-confinement#service",
-      "name": "SettleLoans - Borrower Anti-Harassment & Legal Debt Resolution Services",
-      "description": "Nationwide legal defense against recovery agent muscle tactics, physical obstruction, wrongful confinement, and illegal vehicle seizure, combined with institutional One-Time Settlement (OTS) negotiations.",
-      "url": "https://www.settleloans.in/recovery-agents-blocking-gate-wrongful-confinement",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-blocking-gate-wrongful-confinement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "Three agents parked bikes behind my car in my basement. They stopped me from driving to work. SettleLoans advocates helped me file a police complaint under Section 127 BNS for wrongful confinement. They sent a Cease-and-Desist notice to the bank. The bank recalled the agents and settled my ₹8.5 Lakh loan with a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Deshmukh"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "A recovery agent blocked my house door. He stopped my mother from stepping outside. SettleLoans acted fast. They cited Supreme Court rulings on Article 21 and Section 126 BNS. The bank issued an apology letter, stopped all home visits. And gave a great OTS plan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "Two agents grabbed my motorcycle keys outside my office. SettleLoans guided me to file a criminal complaint for extortion under Section 308 BNS. Their legal help stopped the agency immediately. I got total relief and my official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Venkatraman"
-          },
-          "datePublished": "2026-08-18",
-          "reviewBody": "Ashish Jhangra and his legal team gave clear advice on wrongful restraint laws. They showed that loan default is purely a civil matter. Physical force is a crime. Their team protected my family and settled my debts with dignity.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -917,7 +811,7 @@ export default function RecoveryAgentsBlockingGateWrongfulConfinementPage() {
                   Can I Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

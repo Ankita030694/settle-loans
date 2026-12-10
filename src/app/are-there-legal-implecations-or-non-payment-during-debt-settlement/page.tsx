@@ -80,35 +80,11 @@ export default function LegalImplicationsPage() {
         "@id": "https://www.settleloans.in/are-there-legal-implecations-or-non-payment-during-debt-settlement#article",
         "headline": "Are There Legal Implications for Non-Payment During Debt Settlement?",
         "description": "Examine the risks: from Section 138 NI Act to the SARFAESI process, and how RBI guidelines protect you from harassment.",
-        "author": { "@type": "Organization", "name": "SettleLoans Legal Research Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-16",
-        "dateModified": "2024-03-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/are-there-legal-implecations-or-non-payment-during-debt-settlement#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/are-there-legal-implecations-or-non-payment-during-debt-settlement#product",
-        "name": "Legal Risk Assessment Service",
-        "description": "Professional evaluation of legal exposure during the settlement period.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "2100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh K." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "This guide helped me understand my rights when dealing with bank notices. I felt much more confident during my negotiations.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -186,7 +162,6 @@ export default function LegalImplicationsPage() {
                   { id: "settlement-as-a-remedy", title: "Settlement as a Remedy" },
                   { id: "withdrawing-cases", title: "Withdrawing Pending Cases" },
                   { id: "the-future-of-debt-laws", title: "The Future of Debt Laws" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -269,7 +244,7 @@ export default function LegalImplicationsPage() {
               <ul className="list-disc pl-8 space-y-3 mb-8 text-lg italic">
                 <li>Cheque Bounce or ECS failure (as discussed above).</li>
                 <li>Willful default where you have the money but refuse to pay.</li>
-                <li>Fraud or "Cheating" (Section 420 IPC) if you gave fake documents to get the loan.</li>
+                <li>Fraud or "Cheating" (Section 318(4) BNS (formerly Section 420 IPC)) if you gave fake documents to get the loan.</li>
               </ul>
             </section>
 
@@ -349,7 +324,7 @@ export default function LegalImplicationsPage() {
                 Recovery agents often threaten to bring a "Havaldar" or "Police Officer" to your door. In 99% of cases, this is a lie. The police are not allowed to interfere in civil recovery matters. A police officer can only visit your house if there is a criminal FIR filed against you (under Section 420 for fraud) or if a court has issued a warrant. If an agent arrives with someone in uniform, you have the right to ask for their ID, their station name, and the specific FIR number. If they cannot provide these, you are likely being intimidated by a hired bouncer in a fake uniform, which is a serious crime in itself.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                Furthermore, the Supreme Court has restricted the power of police to arrest in cases where the punishment is less than 7 years (which includes Section 420 and 138). Under the *Arnesh Kumar* guidelines, the police must first issue a notice under Section 41A CrPC before making any arrest.
+                Furthermore, the Supreme Court has restricted the power of police to arrest in cases where the punishment is less than 7 years (which includes Section 420 and 138). Under the *Arnesh Kumar* guidelines, the police must first issue a notice under Section 35(3) BNSS (formerly Section 41A CrPC) before making any arrest.
               </p>
 
               <h3 className="text-2xl font-bold mt-12 mb-6 text-[#2E2E2E]">Data Privacy and Harassment</h3>
@@ -408,7 +383,7 @@ export default function LegalImplicationsPage() {
                 Debt settlement is the only bridge between financial distress and legal safety. By negotiating a One-Time Settlement, you create a new, final contract with the bank. This new contract supersedes the old loan agreement. Once you pay the settled amount and receive the 'No Dues Certificate', the bank is legally barred from ever taking action against you for that debt again.
               </p>
               <h3 className="text-2xl font-bold mt-12 mb-6 text-[#2E2E2E]">The Role of a Professional Debt Consultant</h3>
-              <p className="text-lg leading-relaxed mb-6">                Navigating the legal minefield of the Indian banking system is not something you should do alone. A professional debt consultant, like those at <strong>AMA Legal Solutions</strong>, <strong>CredSettle</strong>, or <strong>SettleLoans</strong>, acts as a buffer between you and the lender. They understand the "Internal Policy" of the bank, which is often different from the "Public Policy."
+              <p className="text-lg leading-relaxed mb-6">                Navigating the legal minefield of the Indian banking system is not something you should do alone. A professional debt consultant, like those at <strong>AMA Legal Solutions</strong>, <strong>CredSettle</strong>, or <strong>SettleLoans</strong>, acts as a buffer between you and the lender. (Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.) They understand the "Internal Policy" of the bank, which is often different from the "Public Policy."
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 A consultant helps in:
@@ -478,58 +453,7 @@ export default function LegalImplicationsPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-wider">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Raj राजेश K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-wider">Frequently Asked Questions</h2>

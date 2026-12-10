@@ -121,105 +121,14 @@ const jsonLdGraph = {
       "headline": "Indifi Business Loan Settlement Process: MSME Debt Relief Guide",
       "description": "A strategic manual on resolving defaulted Indifi business loans. E-commerce sellers and cloud kitchens can halt recovery intimidation and secure official One-Time Settlements.",
       "image": "https://www.settleloans.in/images/infographics/indifi-business-loan-settlement.jpg",
-      "datePublished": "2026-09-05T10:00:00+05:30",
-      "dateModified": "2026-09-05T10:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/indifi-business-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/indifi-business-loan-settlement-process#service",
-      "name": "SettleLoans - Indifi Loan Settlement Advisory",
-      "description": "Legal representation for settling defaulted Indifi business loans. Protect your MSME, stop harassment, and negotiate major debt waivers.",
-      "url": "https://www.settleloans.in/indifi-business-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/indifi-business-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "1530",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amit Sharma"
-          },
-          "datePublished": "2026-08-10",
-          "reviewBody": "I run a Zomato cloud kitchen. Sales dropped last year. I could not pay my Indifi loan EMIs. Recovery agents called me daily. SettleLoans stepped in. They stopped the threats instantly. We settled the ₹5 Lakh loan for just ₹2.2 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priya Patel"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "My Amazon seller account saw fewer sales. My Indifi working capital loan bounced. NACH fees drained my account. SettleLoans cancelled the auto-debits. They helped me get a formal One-Time Settlement with a 50% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ravi Gupta"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "I am a travel agent. Business was down. Indifi sent a legal notice for my unpaid loan. SettleLoans drafted a solid legal reply. The case went to Lok Adalat. We settled the debt legally with a massive principal waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -302,26 +211,12 @@ const jsonLdGraph = {
           "name": "When will I get my Indifi No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Lenders must issue the No Dues Certificate (NDC) within 30 days of full payment. This is an RBI rule. Delays lead to a penalty of ₹5,000 per day."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured business loan. Insist on a written settlement letter, ask for the NDC in writing after full payment, and check your credit report. RBI Circular RBI/2023-24/60 covers property documents on secured loans."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -380,7 +275,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
     },
     {
       question: "When will I get my Indifi No Dues Certificate?",
-      answer: "Lenders must issue the No Dues Certificate (NDC) within 30 days of full payment. This is an RBI rule. Delays lead to a penalty of ₹5,000 per day."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured business loan. Insist on a written settlement letter, ask for the NDC in writing after full payment, and check your credit report. RBI Circular RBI/2023-24/60 covers property documents on secured loans."
     }
   ];
 
@@ -461,7 +356,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -539,7 +434,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Binding Zero NDC:</strong> Under RBI guidelines, the lender must issue your No Dues Certificate in 30 days.</span>
+                  <span><strong>Written Zero NDC:</strong> There is no RBI-mandated NDC timeline for unsecured loans, so get the lender&apos;s commitment to issue your No Dues Certificate in writing.</span>
                 </li>
               </ul>
             </div>
@@ -874,7 +769,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                     Pay Directly &amp; Get NDC
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the amount into the official bank account. Receive your No Dues Certificate within 30 days.
+                    Pay the amount into the official bank account. Ask in writing for your No Dues Certificate and check your credit report.
                   </p>
                 </div>
               </div>
@@ -1066,7 +961,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online CMS Portal for FinTech harassment, Excessive fines &amp. NDC Redressal
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026:</strong> Online CMS Portal for FinTech harassment, Excessive fines &amp. NDC Redressal
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1179,7 +1074,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,200 borrowers through debt settlements with FinTech lenders, private banks, and NBFCs. He specializes in RBI Digital Lending rules, harassment defense. And partner NBFC compromise settlements.
+                Ashish guides borrowers through debt settlements with FinTech lenders, private banks, and NBFCs. He specializes in RBI Digital Lending rules, harassment defense. And partner NBFC compromise settlements.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1209,7 +1104,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                 Trapped in Indifi Business Debt?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop aggressive recovery calls, WhatsApp threats. And repeated bank bounce fees today. Our legal team audits your account, revokes auto-debits. And secures official lender settlement letters with deep debt waivers.
+                Stop aggressive recovery calls, WhatsApp threats. And repeated bank bounce fees today. Our legal team audits your account, revokes auto-debits. And works to obtain written lender settlement letters. Waiver amounts depend on your case and are never guaranteed.
               </p>
               <Link
                 href="/contact"
@@ -1247,7 +1142,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We monitor your case until your No Dues Certificate arrives and your credit record reflects ₹0.
+                    <strong>₹0 NDC Follow-Up:</strong> We monitor your case until your No Dues Certificate arrives and your credit record reflects ₹0.
                   </span>
                 </li>
               </ul>

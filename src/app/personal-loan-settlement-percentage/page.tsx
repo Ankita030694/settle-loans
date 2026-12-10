@@ -90,107 +90,14 @@ const jsonLdGraph = {
       "headline": "What Percentage is Personal Loan Settlement in India? (2026 Average Discounts, OTS Formulas & Fund Planning)",
       "description": "An exhaustive, authoritative guide explaining what percentage banks and NBFCs accept for personal loan settlement in India. Covers average 30%–50% settlement benchmarks, RBI NPA provisioning formulas, bank-by-bank negotiation flexibility, and fund planning blueprints.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-percentage.jpg",
-      "datePublished": "2026-08-19T10:00:00+05:30",
-      "dateModified": "2026-08-19T10:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-percentage#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-percentage#product",
-      "name": "Personal Loan Settlement & OTS Percentage Advisory Services",
-      "description": "Professional legal evaluation, RBI NPA provisioning analysis, hardship negotiation, and OTS discount optimization for distressed borrowers across India.",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-percentage.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "My personal loan dues had escalated to ₹11.2 Lakhs due to massive penal interest after losing my tech job. SettleLoans advocates represented my case, eliminated all penal charges, and secured an official OTS sanction from HDFC Bank at ₹4.1 Lakhs—less than 37% of total dues. Outstanding transparency!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "I was anxious about whether banks actually accept 40% settlements. SettleLoans explained the exact NPA timeline and bank provisioning math. They negotiated my Axis Bank personal loan down to 34% of the outstanding claim with a verified ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kunal Singhal"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "Bajaj Finserv recovery agents were demanding ₹7.8 Lakhs on an original ₹5 Lakh loan. SettleLoans halted agent harassment within 48 hours and closed the entire dispute at National Lok Adalat for ₹2.4 Lakhs (31% of claimed dues). Life-changing legal support.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Banerjee"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "Their settlement percentage calculator gave me an accurate fund target of ₹3.5 Lakhs on my ₹9 Lakhs ICICI loan. In exactly 4 months, SettleLoans secured an OTS letter for ₹3.45 Lakhs. Highly professional and honest team.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -273,26 +180,12 @@ const jsonLdGraph = {
           "name": "How can SettleLoans help me achieve the lowest possible settlement percentage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SettleLoans empanels experienced financial advocates who analyze your loan agreements, establish verifiable legal hardship dossiers, eliminate unlawful penal charges, and negotiate directly with bank Stressed Asset Resolution Branches (SARB) and Nodal Officers. We secure formal OTS sanction letters on official bank letterheads, ensuring maximum principal discounts (often 50%–70% total savings) with guaranteed No Dues Certificates."
+            "text": "SettleLoans empanels experienced financial advocates who analyze your loan agreements, establish verifiable legal hardship dossiers, eliminate unlawful penal charges, and negotiate directly with bank Stressed Asset Resolution Branches (SARB) and Nodal Officers. We secure formal OTS sanction letters on official bank letterheads, and seek principal discounts and a written No Dues Certificate. Settlement amounts depend on the lender and your case, and nothing is guaranteed."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

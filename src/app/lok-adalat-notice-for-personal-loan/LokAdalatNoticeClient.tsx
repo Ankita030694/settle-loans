@@ -259,7 +259,7 @@ export default function LokAdalatNoticeClient() {
 
           {/* Subtitle */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Received a Lok Adalat summons or pre-litigation notice for unpaid personal loans? Attendance is 100% voluntary with zero arrest risk. Learn how to leverage Lok Adalat to negotiate a 40%–70% binding OTS settlement decree.
+            Received a Lok Adalat summons or pre-litigation notice for unpaid personal loans? Attendance is voluntary and a Lok Adalat cannot order your arrest. Learn how to use Lok Adalat to negotiate a binding OTS settlement award.
           </p>
 
           {/* Metadata Bar */}
@@ -381,6 +381,10 @@ export default function LokAdalatNoticeClient() {
                   </span>
                 </li>
               </ul>
+            </div>
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> A Lok Adalat notice for a personal loan is usually a pre-litigation invitation from the Legal Services Authority to settle with your bank. Attending is voluntary and a Lok Adalat cannot order your arrest. If you and the bank agree, the award is final and binding like a civil court decree under Section 21 of the Legal Services Authorities Act, 1987.</p>
             </div>
 
             {/* Section 1 */}
@@ -1196,7 +1200,7 @@ export default function LokAdalatNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Representation:</strong> Empanelled advocates represent you across Lok Adalat benches and court proceedings.
+                    <strong>Legal Representation:</strong> Empanelled advocates represent you across Lok Adalat benches and court proceedings.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1208,7 +1212,7 @@ export default function LokAdalatNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Official Decree Sanctions:</strong> Every settlement award passed under Section 21 of LSA Act with guaranteed ₹0 NDC.
+                    <strong>Lok Adalat Awards:</strong> Where a settlement award is passed under Section 21 of the LSA Act, we follow up for the ₹0 NDC.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

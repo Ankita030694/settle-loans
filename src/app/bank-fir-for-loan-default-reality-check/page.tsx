@@ -37,8 +37,8 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: 'Can Bank File FIR for Personal Loan Default? Section 420 IPC Myth vs Reality & Legal Protections',
-  description: 'Can a bank file an FIR for loan default? Uncover the truth behind Section 420 & 406 IPC threats by collection agencies, Supreme Court precedents.',
+  title: 'Can Bank File FIR for Personal Loan Default? Section 318(4) BNS (formerly Section 420 IPC) Myth vs Reality & Legal Protections',
+  description: 'Can a bank file an FIR for loan default? Uncover the truth behind Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) threats by collection agencies, Supreme Court precedents.',
   keywords: [
     'can bank file fir for personal loan default',
     'loan default fir section 420 ipc',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Can Bank File FIR for Loan Default? Section 420 Myth',
-    description: 'Can a bank file an FIR for loan default? Uncover the truth behind Section 420 & 406 IPC threats by collection agencies, Supreme Court precedents.',
+    description: 'Can a bank file an FIR for loan default? Uncover the truth behind Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) threats by collection agencies, Supreme Court precedents.',
     url: 'https://www.settleloans.in/bank-fir-for-loan-default-reality-check',
     siteName: 'SettleLoans',
     images: [
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Can Bank File FIR for Loan Default? Section 420 Myth',
-    description: 'Can a bank file an FIR for loan default? Uncover the truth behind Section 420 & 406 IPC threats by collection agencies, Supreme Court precedents.',
+    description: 'Can a bank file an FIR for loan default? Uncover the truth behind Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) threats by collection agencies, Supreme Court precedents.',
     images: ['https://www.settleloans.in/images/infographics/bank-fir-for-loan-default-reality-check.jpg'],
   },
 };
@@ -85,8 +85,8 @@ const jsonLdGraph = {
       "@type": "WebPage",
       "@id": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check#webpage",
       "url": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check",
-      "name": "Can Bank File FIR for Personal Loan Default? Section 420 IPC Myth vs Reality & Legal Protections",
-      "description": "Exhaustive legal reality check on bank FIR threats for personal loan defaults in India. Explains Section 420 & 406 IPC abuse, landmark Supreme Court quashing precedents, RBI Fair Practices Code, and debt settlement strategies.",
+      "name": "Can Bank File FIR for Personal Loan Default? Section 318(4) BNS (formerly Section 420 IPC) Myth vs Reality & Legal Protections",
+      "description": "Exhaustive legal reality check on bank FIR threats for personal loan defaults in India. Explains Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) abuse, landmark Supreme Court quashing precedents, RBI Fair Practices Code, and debt settlement strategies.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check#breadcrumb"
       },
@@ -119,123 +119,17 @@ const jsonLdGraph = {
     {
       "@type": "Article",
       "@id": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check#article",
-      "headline": "Can Bank File FIR for Personal Loan Default? Section 420 IPC Myth vs Reality & Legal Protections",
-      "description": "An in-depth legal analysis examining whether banks can file an FIR for loan default in India. Features comprehensive statutory breakdowns of Section 420 & 406 IPC, Supreme Court quashing rulings, RBI Fair Practices Code against recovery agent intimidation, and advocate-led debt settlement protocols.",
+      "headline": "Can Bank File FIR for Personal Loan Default? Section 318(4) BNS (formerly Section 420 IPC) Myth vs Reality & Legal Protections",
+      "description": "An in-depth legal analysis examining whether banks can file an FIR for loan default in India. Features comprehensive statutory breakdowns of Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC), Supreme Court quashing rulings, RBI Fair Practices Code against recovery agent intimidation, and advocate-led debt settlement protocols.",
       "image": "https://www.settleloans.in/images/infographics/bank-fir-for-loan-default-reality-check.jpg",
-      "datePublished": "2026-08-25T10:00:00+05:30",
-      "dateModified": "2026-08-25T10:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check#service",
-      "name": "SettleLoans - Legal Defense & Loan Default Resolution Advisory",
-      "description": "Expert legal protection against illegal criminal intimidation, fraudulent Section 420 police complaints, and recovery agent harassment, paired with structured One-Time Settlement (OTS) talks across India.",
-      "url": "https://www.settleloans.in/bank-fir-for-loan-default-reality-check",
-      "image": "https://www.settleloans.in/images/infographics/bank-fir-for-loan-default-reality-check.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "A private bank recovery agency sent me a bogus police summons claiming an FIR was registered under Section 420 IPC for an unpaid ₹6.5 Lakhs personal loan. SettleLoans advocates immediately intervened, served a formal legal notice for criminal intimidation under Section 506 IPC against the agency, and forced the bank into an official 55% OTS settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "Recovery agents visited my elderly parents threatening immediate arrest by local police. SettleLoans stepped in, filed complaints with the RBI Ombudsman and local cyber cell, and stopped the harassment overnight. Their legal team negotiated an official closure with a bank-stamped No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Pathak"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I was terrified after receiving a WhatsApp message with a fake FIR copy from an NBFC agent. Ashish Jhangra and his legal team explained the Supreme Court protections against criminalizing civil debts. We settled the total outstanding of ₹9.2 Lakhs for ₹3.8 Lakhs with zero legal exposure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Outstanding legal support. They dismantled the bank false criminal claims by citing the Dalip Kaur Supreme Court judgment. The bank dropped all coercive tactics and sanctioned a structured 3-month installment settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -254,7 +148,7 @@ const jsonLdGraph = {
           "name": "Why do recovery agents send fake police notices and FIR warnings?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Third-party collection agencies rely on psychological intimidation because civil recovery suits take 3 to 5 years in Indian courts and require heavy upfront court fees. By forging police letterheads or invoking Section 420 IPC over WhatsApp and phone calls, agents exploit borrowers fear of social stigma and arrest to force immediate payments, even though doing so constitutes criminal intimidation under Section 503 and 506 of the IPC."
+            "text": "Third-party collection agencies rely on psychological intimidation because civil recovery suits take 3 to 5 years in Indian courts and require heavy upfront court fees. By forging police letterheads or invoking Section 318(4) BNS (formerly Section 420 IPC) over WhatsApp and phone calls, agents exploit borrowers fear of social stigma and arrest to force immediate payments, even though doing so constitutes criminal intimidation under Sections 351(1) and 351(2) BNS (formerly Section 503 and 506 of the IPC)."
           }
         },
         {
@@ -262,7 +156,7 @@ const jsonLdGraph = {
           "name": "What is the difference between Section 420 cheating and genuine financial default?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "To establish an offense under Section 420 IPC, the prosecution must show mens rea (fraudulent and dishonest intention) at the very inception of the loan transaction. If a borrower applied with genuine KYC documents, made several regular EMI payments, and later defaulted due to job loss, illness, or business failure, it is a bona fide commercial default where Section 420 is legally inapplicable."
+            "text": "To establish an offense under Section 318(4) BNS (formerly Section 420 IPC), the prosecution must show mens rea (fraudulent and dishonest intention) at the very inception of the loan transaction. If a borrower applied with genuine KYC documents, made several regular EMI payments, and later defaulted due to job loss, illness, or business failure, it is a bona fide commercial default where Section 420 is legally inapplicable."
           }
         },
         {
@@ -270,7 +164,7 @@ const jsonLdGraph = {
           "name": "What landmark Supreme Court rulings prohibit criminal cases on civil loan defaults?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Landmark Supreme Court judgments including Hridaya Ranjan Prasad Verma v. State of Bihar, Dalip Kaur v. Jagnar Singh, and Prof. R.K. Vijayasarathy v. Sudha Seetharam explicitly establish that every breach of contract does not constitute cheating. The apex court held that converting purely civil disputes into criminal cases is an abuse of judicial process liable to be quashed under Section 482 of the CrPC."
+            "text": "Landmark Supreme Court judgments including Hridaya Ranjan Prasad Verma v. State of Bihar, Dalip Kaur v. Jagnar Singh, and Prof. R.K. Vijayasarathy v. Sudha Seetharam explicitly establish that every breach of contract does not constitute cheating. The apex court held that converting purely civil disputes into criminal cases is an abuse of judicial process liable to be quashed under Section 528 BNSS (formerly Section 482 of the CrPC)."
           }
         },
         {
@@ -315,32 +209,18 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
 const tocItems = [
   { id: 'demystifying-bank-fir-threats', title: '1. Bank FIR Threats & Civil Default Reality' },
-  { id: 'statutory-protections-section-420-406', title: '2. Section 420 & 406 IPC Debunked' },
+  { id: 'statutory-protections-section-420-406', title: '2. Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) Debunked' },
   { id: 'fake-police-notices-recovery-tactics', title: '3. Fake Police Summons & Extortion Tactics' },
   { id: 'bank-accounting-npv-recovery-formula', title: '4. Bank NPA Accounting & NPV Strategy' },
   { id: 'infographic-loan-default-fir-reality', title: '5. Visual Guide: Civil Default vs FIR' },
   { id: 'advocate-intervention-stopping-harassment', title: '6. How Advocates Neutralize Intimidation' },
-  { id: 'section-482-crpc-quashing-precedents', title: '7. Section 482 CrPC Quashing Precedents' },
+  { id: 'section-482-crpc-quashing-precedents', title: '7. Section 528 BNSS (formerly Section 482 CrPC) Quashing Precedents' },
   { id: 'remittance-rbi-ndc-credit-reconstruction', title: '8. Remittance, Stamped NDC & CIBIL Care' },
   { id: 'recovery-mechanism-comparative-matrix', title: '9. Dispute Resolution Comparative Matrix' },
   { id: 'settleloans-legal-defense-framework', title: '10. SettleLoans Legal Defense & Resolution' },
@@ -408,11 +288,11 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 py-1 px-3.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-black mb-4 tracking-wider uppercase">
             <Gavel className="w-3.5 h-3.5" />
-            <span>Criminal Law vs Civil Default • IPC &amp; CrPC Defense</span>
+            <span>Criminal Law vs Civil Default • BNS &amp; BNSS (formerly IPC &amp; CrPC) Defense</span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-black leading-tight tracking-tight text-white mb-5">
-            Can Banks File FIR for Loan Default? <span className="text-[#3b82f6] md:text-[#60a5fa]">Section 420 IPC Reality</span>
+            Can Banks File FIR for Loan Default? <span className="text-[#3b82f6] md:text-[#60a5fa]">Section 318(4) BNS (formerly Section 420 IPC) Reality</span>
           </h1>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-4 mb-6 flex flex-wrap items-center justify-center gap-4">
@@ -423,7 +303,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -467,7 +347,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                   <span>Executive Legal Crux</span>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Defaulting on a personal loan or credit card in India is solely a civil contractual dispute. Supreme Court jurisprudence establishes that invoking Section 420 IPC without initial fraudulent inducement is unlawful and constitutes actionable criminal intimidation under Section 506 IPC.
+                  Defaulting on a personal loan or credit card in India is solely a civil contractual dispute. Supreme Court jurisprudence establishes that invoking Section 318(4) BNS (formerly Section 420 IPC) without initial fraudulent inducement is unlawful and constitutes actionable criminal intimidation under Section 351(2) BNS (formerly Section 506 IPC).
                 </p>
               </div>
 
@@ -491,7 +371,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Section 420 &amp; 406 IPC Debunked:</strong> Cheating requires proven fraudulent intention at the exact time of loan disbursement; post-disbursement default does not satisfy criminal ingredients.</span>
+                  <span><strong>Sections 318(4) &amp; 316(2) BNS (formerly Sections 420 &amp; 406 IPC) Debunked:</strong> Cheating requires proven fraudulent intention at the exact time of loan disbursement; post-disbursement default does not satisfy criminal ingredients.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -499,7 +379,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Actionable Intimidation:</strong> Fake police summons, morphed legal drafts, or threats of imminent arrest by recovery agents violate RBI directives and IPC Sections 383, 503, and 506.</span>
+                  <span><strong>Actionable Intimidation:</strong> Fake police summons, morphed legal drafts, or threats of imminent arrest by recovery agents violate RBI directives and Sections 308(1) , 351(1) BNS (formerly IPC Sections 383, 503), and 506.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -530,16 +410,16 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
               </div>
             </section>
 
-            {/* Section 2: Statutory Protections: Section 420 & 406 IPC Debunked */}
+            {/* Section 2: Statutory Protections: Sections 318(4) & 316(2) BNS (formerly Section 420 & 406 IPC) Debunked */}
             <section id="statutory-protections-section-420-406" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                2. Statutory Legal Protections: Section 420 &amp; 406 IPC Debunked
+                2. Statutory Legal Protections: Sections 318(4) &amp; 316(2) BNS (formerly Sections 420 &amp; 406 IPC) Debunked
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Collection agencies frequently invoke Section 420 (Cheating) and Section 406 (Criminal breach of trust) of the IPC, now under the Bharatiya Nyaya Sanhita (BNS). Understanding why these sections do not apply to genuine loan defaults requires examining their essential legal ingredients.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                For an offense under Section 420 IPC to stand, the complainant must prove dishonest intention (<em>mens rea</em>) at the very inception of the transaction. In a standard personal loan, the borrower provides legitimate KYC records and services the loan faithfully for months before defaulting. Subsequent failure to repay due to adverse situations is a commercial inability, entirely devoid of initial deceit.
+                For an offense under Section 318(4) BNS (formerly Section 420 IPC) to stand, the complainant must prove dishonest intention (<em>mens rea</em>) at the very inception of the transaction. In a standard personal loan, the borrower provides legitimate KYC records and services the loan faithfully for months before defaulting. Subsequent failure to repay due to adverse situations is a commercial inability, entirely devoid of initial deceit.
               </p>
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 my-4 space-y-3">
                 <h3 className="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
@@ -557,12 +437,12 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900">Prof. R.K. Vijayasarathy v. Sudha Seetharam (2019) 16 SCC 739</p>
-                    <p className="text-slate-600 mt-1">The Supreme Court held that filing a criminal complaint for an essentially civil commercial claim is a clear abuse of judicial process liable to be quashed under Section 482 of the CrPC.</p>
+                    <p className="text-slate-600 mt-1">The Supreme Court held that filing a criminal complaint for an essentially civil commercial claim is a clear abuse of judicial process liable to be quashed under Section 528 BNSS (formerly Section 482 of the CrPC).</p>
                   </div>
                 </div>
               </div>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Similarly, Section 406 IPC requires the entrustment of property in a fiduciary capacity. When a bank disburses a personal loan, the legal ownership of the money passes unconditionally to the borrower, creating a creditor-debtor relationship rather than a trustee-beneficiary arrangement. so, criminal breach of trust cannot legally arise from the non-repayment of a personal loan.
+                Similarly, Section 316(2) BNS (formerly Section 406 IPC) requires the entrustment of property in a fiduciary capacity. When a bank disburses a personal loan, the legal ownership of the money passes unconditionally to the borrower, creating a creditor-debtor relationship rather than a trustee-beneficiary arrangement. so, criminal breach of trust cannot legally arise from the non-repayment of a personal loan.
               </p>
             </section>
 
@@ -581,15 +461,15 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-                  <h3 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 383 &amp; 384 IPC (Extortion)</h3>
+                  <h3 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Sections 308(1) &amp; 308(2) BNS (formerly Sections 383 &amp; 384 IPC): Extortion</h3>
                   <p className="text-xs text-slate-600">Intentionally putting any person in fear of injury or social disgrace to dishonestly induce payment of money constitutes criminal extortion.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 503 &amp; 506 IPC (Intimidation)</h4>
+                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Sections 351(1) &amp; 351(2) BNS (formerly Sections 503 &amp; 506 IPC): Intimidation</h4>
                   <p className="text-xs text-slate-600">Threatening bodily harm, reputation destruction, or illegal police detention constitutes criminal intimidation punishable by imprisonment.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 465 &amp; 468 IPC (Forgery)</h4>
+                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Forgery Provisions of the BNS (formerly Sections 465 &amp; 468 IPC)</h4>
                   <p className="text-xs text-slate-600">Fabricating fake court seals, simulated police summons, or counterfeit magistrate notices amounts to non-bailable criminal forgery.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
@@ -675,7 +555,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                 <div className="p-4 bg-white border border-slate-200 rounded-xl shadow-sm flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Criminal Counter-Notices for Coercion (Sections 506 &amp; 383 IPC)</h4>
+                    <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Criminal Counter-Notices for Coercion (Sections 351(2) &amp; 308(1) BNS, formerly Sections 506 &amp; 383 IPC)</h4>
                     <p className="text-xs text-slate-600 mt-1">If agents sent forged summons or issued threats of arrest, our advocates document the electronic evidence and file formal complaints with the State Cyber Crime Police and local District Magistrate.</p>
                   </div>
                 </div>
@@ -683,7 +563,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                   <Landmark className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Escalation to RBI Integrated Ombudsman</h4>
-                    <p className="text-xs text-slate-600 mt-1">Under the Reserve Bank - Integrated Ombudsman Scheme, 2021, banks face severe institutional penalties and relief liabilities up to ₹20 Lakhs for recovery agent violations.</p>
+                    <p className="text-xs text-slate-600 mt-1">Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026), you can escalate recovery agent violations on cms.rbi.org.in if the bank does not resolve your complaint within 30 days.</p>
                   </div>
                 </div>
                 <div className="p-4 bg-white border border-slate-200 rounded-xl shadow-sm flex items-start gap-3">
@@ -696,13 +576,13 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
               </div>
             </section>
 
-            {/* Section 7: Sanction Letter Forensics & Section 482 CrPC Quashing */}
+            {/* Section 7: Sanction Letter Forensics & Section 528 BNSS (formerly Section 482 CrPC) Quashing */}
             <section id="section-482-crpc-quashing-precedents" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                7. Sanction Letter Forensics & Section 482 CrPC Quashing
+                7. Sanction Letter Forensics & Section 528 BNSS (formerly Section 482 CrPC) Quashing
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                In rare cases where a lender attempts a private criminal complaint under Section 156(3) or 200 CrPC alleging cheating, defense advocates act swiftly. They file High Court quashing petitions under Section 482 CrPC (now Section 528 BNSS) to dismiss groundless claims.
+                In rare cases where a lender attempts a private criminal complaint under Sections 175(3) or 223 BNSS (formerly Section 156(3) or 200 CrPC) alleging cheating, defense advocates act swiftly. They file High Court quashing petitions under Section 482 CrPC (now Section 528 BNSS) to dismiss groundless claims.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 High Courts across Indian jurisdictions routinely quash such malicious cases at the admission stage itself by performing forensic examination of the original sanction documents:
@@ -742,7 +622,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Stamped NDC &amp; CIBIL Update</p>
-                    <p className="text-slate-600">Delivery of formal No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60, with updated CIBIL status reflecting settled closure.</p>
+                    <p className="text-slate-600">A written No Dues Certificate (no RBI rule sets a deadline for unsecured loans; RBI Circular RBI/2023-24/60 covers only property documents on secured loans), with CIBIL status updated to reflect the settled closure.</p>
                   </div>
                 </div>
               </div>
@@ -772,7 +652,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                     <tr>
                       <td className="font-semibold text-slate-900">FIR Police Complaint</td>
                       <td>Local Police Station / CCTNS</td>
-                      <td>Section 420 / 406 IPC</td>
+                      <td>Sections 318(4)/316(2) BNS (formerly Section 420 / 406 IPC)</td>
                       <td><strong>Zero</strong> (Rejected for genuine defaults)</td>
                       <td>Quashed or closed as purely civil dispute</td>
                     </tr>
@@ -833,7 +713,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 mb-6">
-                Clear, legally verified answers to common questions regarding bank FIR threats, Section 420 IPC allegations, and borrower protections in India.
+                Clear, legally verified answers to common questions regarding bank FIR threats, Section 318(4) BNS (formerly Section 420 IPC) allegations, and borrower protections in India.
               </p>
 
               <div className="space-y-3">
@@ -882,7 +762,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                   <span className="font-semibold text-slate-800">RBI Master Direction – Fair Practices Code for Lenders &amp; Recovery</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
-                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Indian Penal Code, 1860 (Sections 420, 406, 506 &amp; 383)</span></span>
+                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Bharatiya Nyaya Sanhita, 2023 (Sections 318(4), 316(2), 351(2) &amp; 308(1); formerly IPC Sections 420, 406, 506 &amp; 383)</span></span>
                 <a
                   href="https://cms.rbi.org.in"
                   target="_blank"
@@ -947,19 +827,19 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement

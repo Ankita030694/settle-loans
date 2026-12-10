@@ -85,7 +85,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement#webpage",
       "url": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement",
       "name": "PostPe & BharatPe Credit Line Settlement: OTS Rules & Legal Defense (2026)",
-      "description": "Comprehensive guide to PostPe and BharatPe loan settlement. Learn how to settle retail and merchant credit lines, stop daily QR deductions & NACH bounce fees, halt WhatsApp harassment, defend partner NBFC legal notices, and negotiate 45%–65% OTS debt waivers under RBI rules.",
+      "description": "Comprehensive guide to PostPe and BharatPe loan settlement. Learn how to settle retail and merchant credit lines, stop daily QR deductions & NACH bounce fees, halt WhatsApp harassment, defend partner NBFC legal notices, and negotiate OTS settlements under RBI rules.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement#breadcrumb"
       },
@@ -119,122 +119,16 @@ const jsonLdGraph = {
       "@type": "Article",
       "@id": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement#article",
       "headline": "PostPe & BharatPe Credit Line Settlement: OTS Rules, Legal Defense & Harassment Protection Guide",
-      "description": "A comprehensive strategic manual on resolving defaulted PostPe consumer credit limits and BharatPe merchant daily swipe loans. Learn how to halt unlawful recovery agent intimidation, revoke predatory e-NACH presentations, audit partner NBFC ledgers, and secure official One-Time Settlements (OTS) with up to 65% principal haircuts.",
+      "description": "A comprehensive strategic manual on resolving defaulted PostPe consumer credit limits and BharatPe merchant daily swipe loans. Learn how to halt unlawful recovery agent intimidation, revoke predatory e-NACH presentations, audit partner NBFC ledgers, and negotiate official One-Time Settlements (OTS).",
       "image": "https://www.settleloans.in/images/infographics/postpe-bharatpe-credit-line-settlement.jpg",
-      "datePublished": "2026-09-03T11:20:00+05:30",
-      "dateModified": "2026-09-03T11:20:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement#service",
-      "name": "SettleLoans - PostPe & BharatPe Credit Line Settlement Advisory",
-      "description": "Specialized legal representation and financial negotiation advisory for settling defaulted PostPe consumer credit lines and BharatPe merchant loans under RBI Digital Lending Guidelines with maximum debt waivers and complete anti-harassment protection.",
-      "url": "https://www.settleloans.in/postpe-bharatpe-credit-line-settlement",
-      "image": "https://www.settleloans.in/images/infographics/postpe-bharatpe-credit-line-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1940",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Aggarwal"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I run a retail electronics shop in Delhi. I took a BharatPe merchant loan of ₹6.5 Lakhs. Business slowed down. And daily QR cuts hurt my cash flow. Recovery agents threatened to visit my shop and message my contacts. SettleLoans stepped in right away. They sent legal notices under RBI rules to stop the threats. They also stopped daily auto-debits. Finally, they settled the loan with Unity Small Finance Bank for ₹2.8 Lakhs with a stamped No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My PostPe credit line of ₹1.8 Lakhs rose to ₹2.9 Lakhs after I lost my job. High late fees and daily penal charges caused this jump. Agents sent fake police notices on WhatsApp. SettleLoans checked my loan ledger. They removed ₹1.1 Lakhs in unfair fines. Then they settled the core debt with Liquiloans for ₹95,000. It gave me complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Sundaram"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Trillion Loans sent me a Section 25 PSSA notice and an arbitration notice for my unpaid PostPe line. SettleLoans sent a formal legal reply showing my medical emergency. They also challenged the single-party arbitrator. The matter went to the National Lok Adalat. We settled the debt at a 55% discount with full court protection.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurcharan Singh"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "BharatPe recovery agents called my elderly parents about my merchant balance. SettleLoans sent a Cease and Desist notice to the Nodal Officer. They also complained to the RBI Ombudsman. The calls stopped within 24 hours. They negotiated an official One-Time Settlement with a 60% principal waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -261,7 +155,7 @@ const jsonLdGraph = {
           "name": "What percentage of debt waiver or haircut can be negotiated on defaulted PostPe and BharatPe loans?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "PostPe and BharatPe loans are unsecured with no pledged collateral. Once a loan is unpaid for over 90 days, partner lenders routinely offer 45% to 65% debt waivers. They also cancel 100% of late fees and bounce fines."
+            "text": "PostPe and BharatPe loans are unsecured with no pledged collateral. Once a loan is unpaid for over 90 days, partner lenders often consider settlement offers, which can include waivers of late fees and bounce fines. The amount depends on the lender and your case, and nothing is guaranteed."
           }
         },
         {
@@ -309,7 +203,7 @@ const jsonLdGraph = {
           "name": "How long does it take to receive the official No Dues Certificate (NDC) after settling a BharatPe loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of full payment. If they delay without valid cause, they must pay you ₹5,000 for each day of delay."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         },
         {
@@ -322,21 +216,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -367,7 +247,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
     },
     {
       question: "What percentage of debt waiver or haircut can be negotiated on defaulted PostPe and BharatPe loans?",
-      answer: "PostPe and BharatPe loans are unsecured with no pledged collateral. Once a loan is unpaid for over 90 days, partner lenders routinely offer 45% to 65% debt waivers. They also cancel 100% of late fees and bounce penalties."
+      answer: "PostPe and BharatPe loans are unsecured with no pledged collateral. Once a loan is unpaid for over 90 days, partner lenders often consider settlement offers, which can include waivers of late fees and bounce penalties. The amount depends on the lender and your case, and nothing is guaranteed."
     },
     {
       question: "Can BharatPe or PostPe recovery agents legally message my phone contacts or send WhatsApp threats?",
@@ -391,7 +271,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
     },
     {
       question: "How long does it take to receive the official No Dues Certificate (NDC) after settling a BharatPe loan?",
-      answer: "Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of full payment. If they delay without valid cause, they must pay you ₹5,000 for each day of delay."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     },
     {
       question: "Why is paying an external collection agency or individual agent's UPI ID dangerous?",
@@ -476,7 +356,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -521,7 +401,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                 <span>BharatPe Settlement Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                PostPe and BharatPe digital loans come from licensed lenders like Unity SFB and Liquiloans. Talking directly to partner credit teams stops harassment. It also unlocks 45% to 65% debt waivers and eliminates bounce fees.
+                PostPe and BharatPe digital loans come from licensed lenders like Unity SFB and Liquiloans. Talking directly to partner credit teams stops harassment. It can also open the door to a negotiated settlement, though the amount depends on the lender and your case.
               </p>
             </div>
           </aside>
@@ -743,6 +623,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-xs text-slate-600 leading-relaxed mt-2">These ranges are indicative only. Actual settlement amounts depend on the lender and your case, and nothing is guaranteed.</p>
             </section>
 
             {/* Section 5: High-Impact Resolution Blueprint (Infographic Banner) */}
@@ -791,7 +672,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Strategic Protection:</strong> Stop illegal WhatsApp threats and cancel e-NACH auto-debits. Negotiate directly with partner NBFC credit teams for 45% to 65% debt waivers.</span>
+                    <span><strong>Strategic Protection:</strong> Stop illegal WhatsApp threats and cancel e-NACH auto-debits. Negotiate directly with partner NBFC credit teams for a settlement that fits your situation.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -867,7 +748,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                     Navigating Negotiations &amp; Credit Committee Approval
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Our legal team counters initial small discounts. We show genuine financial distress to secure an authorized 45% to 65% debt waiver.
+                    Our legal team counters initial small discounts. We show genuine financial distress to seek an authorized debt waiver; the final amount depends on the lender.
                   </p>
                 </div>
 
@@ -889,7 +770,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the settlement amount directly into the official partner NBFC loan account. Under RBI rules, the lender must deliver your No Dues Certificate within 30 days.
+                    Pay the settlement amount directly into the official partner NBFC loan account. Then follow up in writing for the No Dues Certificate. RBI sets no NDC deadline for unsecured loans, so keep the settlement letter and payment proof.
                   </p>
                 </div>
               </div>
@@ -966,7 +847,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                 Avoid fake collection letters. Always confirm that your settlement letter is on the corporate letterhead of the licensed partner lender. It must include registered office details, loan numbers. And a clear debt discharge clause.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, lenders must deliver a formal No Dues Certificate within 30 days of full payment. If the lender delays without cause, it must pay you ₹5,000 for each day of delay.
+                There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 applies to secured loans: lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report once the lender updates it.
               </p>
             </section>
 
@@ -1081,7 +962,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online CMS Portal for FinTech harassment, Excessive fines &amp. NDC Redressal
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online CMS Portal for FinTech harassment, Excessive fines &amp. NDC Redressal
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1194,7 +1075,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,200 borrowers through debt settlements with FinTech lenders, private banks, and NBFCs. He specializes in RBI Digital Lending rules, harassment defense. And partner NBFC compromise settlements.
+                Ashish guides borrowers through debt settlements with FinTech lenders, private banks, and NBFCs. He specializes in RBI Digital Lending rules, harassment defense. And partner NBFC compromise settlements.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1224,7 +1105,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                 Trapped in PostPe or BharatPe Debt?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop aggressive recovery calls, WhatsApp threats. And repeated bank bounce fees today. Our legal team audits your account, revokes auto-debits. And secures official partner NBFC settlement letters with deep debt waivers.
+                Stop aggressive recovery calls, WhatsApp threats. And repeated bank bounce fees today. Our legal team audits your account, revokes auto-debits. And seeks official settlement letters from the partner NBFC.
               </p>
               <Link
                 href="/contact"
@@ -1262,7 +1143,7 @@ export default function PostPeBharatPeCreditLineSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We monitor your case until your No Dues Certificate arrives and your credit record reflects ₹0.
+                    <strong>NDC follow-up:</strong> We monitor your case until your No Dues Certificate arrives and your credit record is updated.
                   </span>
                 </li>
               </ul>

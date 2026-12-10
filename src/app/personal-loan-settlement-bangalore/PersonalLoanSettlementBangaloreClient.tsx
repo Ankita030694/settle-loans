@@ -93,7 +93,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
     { id: 'kslsa-lok-adalat-mechanics', title: '4. KSLSA Lok Adalat Compromise Decrees' },
     { id: 'bangalore-infographic-banner', title: '5. Legal Defense Blueprint' },
     { id: 'online-settlement-protocol-tech', title: '6. 5-Stage Remote Settlement Protocol' },
-    { id: 'npv-accounting-and-waivers', title: '7. NPA Accounting & 40-70% Waivers' },
+    { id: 'npv-accounting-and-waivers', title: '7. NPA Accounting & How Waivers Are Decided' },
     { id: 'anti-harassment-bengaluru-police', title: '8. Anti-Harassment & Police Limits' },
     { id: 'sanction-letter-verification', title: '9. Sanction Letter Forensics & ₹0 NDC' },
     { id: 'bangalore-court-directory-matrix', title: '10. Bangalore Courts & SARB Directory' },
@@ -155,7 +155,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
       question: "How does Lok Adalat settlement work under the Karnataka State Legal Services Authority (KSLSA)?",
       answer: (
         <p>
-          The Karnataka State Legal Services Authority (KSLSA), seated at Nyaya Degula, conducts National and State Lok Adalats across the City Civil Court Complex, Mayo Hall, and ACMM Courts. When your advocate places your debt dispute before the Lok Adalat bench, both parties negotiate a discounted one-time lump-sum settlement. An award passed under Section 21 of the Legal Services Authorities Act, 1987, operates as a final, unappealable Civil Court decree, guaranteeing a 100% refund of court fees and permanently terminating all recovery proceedings.
+          The Karnataka State Legal Services Authority (KSLSA), seated at Nyaya Degula, conducts National and State Lok Adalats across the City Civil Court Complex, Mayo Hall, and ACMM Courts. When your advocate places your debt dispute before the Lok Adalat bench, both parties negotiate a discounted one-time lump-sum settlement. An award passed under Section 21 of the Legal Services Authorities Act, 1987, is deemed a Civil Court decree and is final, with no appeal; where a pending court case is settled, the court fee paid is refundable, and the award ends the proceedings it covers.
         </p>
       )
     },
@@ -179,7 +179,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
       question: "How do advocates protect Bangalore tech employees from recovery agents visiting tech parks and gated societies?",
       answer: (
         <p>
-          Advocates issue formal Cease-and-Desist legal notices citing RBI Master Directions on Recovery Agents, Section 35A of the Banking Regulation Act, and Supreme Court rulings. The notice explicitly puts the lender on notice against dispatching third-party recovery agents to corporate campuses (e.g., Manyata, Ecospace, RMZ Ecoworld, Bagmane Tech Park) or residential gated communities. Any unauthorized trespass or harassment triggers immediate complaints to the bank&apos;s Principal Nodal Officer, RBI Banking Ombudsman, and the jurisdictional Police Commissionerate.
+          Advocates issue formal Cease-and-Desist legal notices citing RBI Master Directions on Recovery Agents, Section 35A of the Banking Regulation Act, and Supreme Court rulings. The notice explicitly puts the lender on notice against dispatching third-party recovery agents to corporate campuses (e.g., Manyata, Ecospace, RMZ Ecoworld, Bagmane Tech Park) or residential gated communities. Any unauthorized trespass or harassment triggers immediate complaints to the bank&apos;s Principal Nodal Officer, RBI Ombudsman, and the jurisdictional Police Commissionerate.
         </p>
       )
     },
@@ -253,7 +253,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Struggling with unsecured personal loans, credit card balances, or aggressive fintech apps across Whitefield, Electronic City, ORR, or Manyata? Secure confidential legal shielding, protect your salary account from illegal banker&apos;s liens, and negotiate structured 40% to 70% OTS debt waivers backed by KSLSA Lok Adalat compromise decrees.
+            Struggling with unsecured personal loans, credit card balances, or aggressive fintech apps across Whitefield, Electronic City, ORR, or Manyata? Secure confidential legal shielding, protect your salary account from illegal banker&apos;s liens, and negotiate structured OTS settlements, including before KSLSA Lok Adalats; amounts depend on the lender and your case.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -329,7 +329,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                 <span>Bangalore Tech Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Overburdened by unsecured loans, fintech apps, and high-limit cards in Bengaluru? Empanelled Karnataka advocates defend Section 138/25 notices, shield salary accounts under Section 171 Contract Act, eliminate workplace visits across IT tech parks, and secure 40%–70% OTS waivers via KSLSA Lok Adalat compromise decrees.
+                Overburdened by unsecured loans, fintech apps, and high-limit cards in Bengaluru? Empanelled Karnataka advocates defend Section 138/25 notices, shield salary accounts under Section 171 Contract Act, act against workplace visits across IT tech parks, and negotiate OTS settlements, including via KSLSA Lok Adalat. Outcomes depend on the lender and your case.
               </p>
             </div>
           </aside>
@@ -563,7 +563,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                 <span>6. Banking NPA Accounting &amp; NPV Calculations</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Banking NPA Accounting Rules, NPV Calculations &amp; Securing 40%–70% Waivers
+                Banking NPA Accounting Rules, NPV Calculations &amp; How Waivers Are Decided
               </h2>
               <p className="text-base text-slate-700 leading-relaxed mb-4">
                 Achieving maximum debt waivers with scheduled commercial banks and NBFCs in Bangalore requires understanding institutional balance-sheet mechanics. Under the Reserve Bank of India&apos;s <strong>Prudential Norms on Income Recognition, Asset Classification and Provisioning (IRACP)</strong>, once an unsecured credit facility remains overdue beyond 90 days, it is classified as a Non-Performing Asset (Substandard). As delinquency extends past 12 months, it progresses to Doubtful and eventually Loss asset classifications.
@@ -590,7 +590,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
               </div>
 
               <p className="text-base text-slate-700 leading-relaxed">
-                When an advocate presents a credible OTS proposal backed by verified hardship, an immediate lump-sum cash recovery of 30% to 50% yields a demonstrably higher Net Present Value for the bank than uncertain, prolonged litigation. This financial reality empowers our team to secure 40% to 70% debt waivers for qualifying borrowers.
+                When an advocate presents a credible OTS proposal backed by verified hardship, an immediate lump-sum cash recovery of 30% to 50% yields a demonstrably higher Net Present Value for the bank than uncertain, prolonged litigation. This financial reality gives our team room to negotiate debt waivers for qualifying borrowers; the amount depends on the lender and your case.
               </p>
             </section>
 
@@ -847,19 +847,19 @@ export default function PersonalLoanSettlementBangaloreClient() {
                   Personal Loan Settlement Hyderabad
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-pune"
+                  href="/loan-settlement/pune"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Pune
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-mumbai"
+                  href="/loan-settlement/mumbai"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Mumbai
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-delhi-ncr"
+                  href="/loan-settlement/delhi"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Delhi NCR
@@ -895,7 +895,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                   No Dues Certificate (NDC) Verification
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Bank Personal Loan Settlement
@@ -927,7 +927,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish is a premier banking legal strategist who has advised on over 1,600+ debt settlement cases across Bangalore, Mayo Hall, ACMM Nrupathunga Road, and City Civil Courts. He specializes in KSLSA Lok Adalat conciliation, tech corridor debt restructuring, and RBI Fair Practices enforcement.
+                Ashish is a premier banking legal strategist who has advised on debt settlement cases across Bangalore, Mayo Hall, ACMM Nrupathunga Road, and City Civil Courts. He specializes in KSLSA Lok Adalat conciliation, tech corridor debt restructuring, and RBI Fair Practices enforcement.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -995,7 +995,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete tracking until official No Dues Certificates are delivered and pending criminal/civil proceedings are compounded.
+                    <strong>NDC follow-up:</strong> Tracking of No Dues Certificate requests and of the withdrawal or compounding of pending criminal/civil proceedings after payment.
                   </span>
                 </li>
               </ul>

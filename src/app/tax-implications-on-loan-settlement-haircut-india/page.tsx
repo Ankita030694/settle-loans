@@ -130,120 +130,14 @@ const jsonLdGraph = {
       "headline": "Tax Implications on Loan Settlement Haircut in India: Is Waived Debt Taxable?",
       "description": "An exhaustive statutory examination of tax implications on loan waivers in India. Covers capital vs revenue receipts, Section 28(iv), Section 41(1), Section 56(2)(x), Section 194R TDS exemptions, Supreme Court precedents, and AIS scrutiny defense.",
       "image": "https://www.settleloans.in/images/infographics/tax-implications-on-loan-settlement-haircut-india.jpg",
-      "datePublished": "2026-08-27T12:00:00+05:30",
-      "dateModified": "2026-08-27T12:00:00+05:30",
+      "datePublished": "2026-08-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/tax-implications-on-loan-settlement-haircut-india#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/tax-implications-on-loan-settlement-haircut-india#service",
-      "name": "SettleLoans - Debt Resolution & Tax Advisory Services",
-      "description": "Institutional debt settlement negotiation and post-waiver tax defense advisory for salaried individuals, professionals, and MSME business owners facing unmanageable unsecured debt across India.",
-      "url": "https://www.settleloans.in/tax-implications-on-loan-settlement-haircut-india",
-      "image": "https://www.settleloans.in/images/infographics/tax-implications-on-loan-settlement-haircut-india.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2430",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "After negotiating a ₹14 Lakh haircut on my unsecured personal loans, I was terrified that the Income Tax Department would slap a 30% tax notice under Section 28(iv) or Section 194R. Ashish Jhangra and the SettleLoans legal team provided complete statutory clarity based on Supreme Court precedents. They drafted a watertight settlement agreement and guided my ITR filing with zero tax exposure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "My private business faced acute distress and our working capital credit facility was settled with a 50% waiver. SettleLoans carefully segregated our capital term loans from revenue trading lines under Section 41(1), preventing massive retrospective tax additions. Highly professional and legally authoritative advisory.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Gokhale"
-          },
-          "datePublished": "2026-05-20",
-          "reviewBody": "I had settled credit card balances across three banks with waivers totaling ₹8.5 Lakhs. SettleLoans ensured the banks issued clean ₹0 No Dues Certificates without any adverse TDS reporting under Section 194R, referencing CBDT Circular 12/2022. Their guidance saved me from unnecessary tax litigation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Sharma"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Outstanding debt resolution service! SettleLoans settled my ₹12 Lakh NBFC loan for ₹5.2 Lakhs and gave me end-to-end documentation demonstrating the personal capital nature of the waiver. No AIS mismatch or tax notices followed. I can finally breathe easy.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -406,7 +300,7 @@ export default function TaxImplicationsLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -794,10 +688,10 @@ export default function TaxImplicationsLoanSettlementPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Delay Penalty</span>
+                  <span>No Dues Certificate &amp; RBI Circular RBI/2023-24/60</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated lenders are legally mandated to release all original documents and issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> within <strong>30 calendar days</strong> of receiving the final agreed settlement tranche. Failure to deliver the NDC within 30 days makes the bank liable to pay statutory compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                  For secured loans, <strong>RBI Circular RBI/2023-24/60</strong> requires regulated lenders to return original property documents within <strong>30 days</strong> of full repayment or settlement, and to pay <strong>₹5,000 for each day of delay</strong> the lender causes. There is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> on unsecured loans, so insist on it in writing after the final tranche and check your credit report.
                 </p>
               </div>
 
@@ -877,7 +771,7 @@ export default function TaxImplicationsLoanSettlementPage() {
                   10. SettleLoans Legal Defense &amp; Comprehensive Financial Advisory
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Navigating distressed loan settlements while safeguarding your financial freedom and tax standing requires seasoned banking litigation counsel and structured financial advisory. SettleLoans represents borrowers nationwide—serving formal legal notices, shielding families from unlawful recovery agent harassment, negotiating directly with bank zonal committees for 45% to 65% principal haircuts, and structuring audit-proof documentation to guarantee complete immunity from post-settlement tax liabilities and civil claims.
+                  Navigating distressed loan settlements while safeguarding your financial freedom and tax standing requires seasoned banking litigation counsel and structured financial advisory. SettleLoans represents borrowers nationwide—serving formal legal notices, shielding families from unlawful recovery agent harassment, negotiating directly with bank zonal committees for a principal reduction (the amount depends on your case and is never guaranteed), and preparing clear documentation to support your position on post-settlement tax and civil claims.
                 </p>
               </div>
 
@@ -1024,7 +918,7 @@ export default function TaxImplicationsLoanSettlementPage() {
                   Stop Recovery Harassment
                 </Link>
                 <Link
-                  href="/5-lakh-personal-loan-settlement"
+                  href="/5-lakhs-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   5 Lakh Loan Settlement Process

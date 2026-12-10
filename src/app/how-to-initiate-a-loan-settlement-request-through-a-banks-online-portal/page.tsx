@@ -48,48 +48,11 @@ export default function InitiateSettlementPage() {
         "@id": "https://www.settleloans.in/how-to-initiate-a-loan-settlement-request-through-a-banks-online-portal#article",
         "headline": "How to Initiate a Loan Settlement Request Through a Bank's Online Portal",
         "description": "A complete guide to navigating the digital settlement landscape in Indian banking.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-initiate-a-loan-settlement-request-through-a-banks-online-portal#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-initiate-a-loan-settlement-request-through-a-banks-online-portal#product",
-        "name": "Digital Settlement Assistance",
-        "description": "Support services for initiating and managing loan settlements through online banking channels.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajiv T." },
-            "datePublished": "2024-01-28",
-            "reviewBody": "Initiating the request through the portal was confusing until I read this guide. SettleLoans helped me navigate the HDFC portal and get my request seen by the right manager.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sandeep R." },
-            "datePublished": "2024-02-12",
-            "reviewBody": "I didn't know SBI had an OTS portal. This guide saved me a trip to the branch. Very helpful!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -241,19 +204,14 @@ export default function InitiateSettlementPage() {
                 { id: "hdfc-guide", title: "Guide for HDFC Bank" },
                 { id: "icici-guide", title: "Guide for ICICI Bank" },
                 { id: "axis-guide", title: "Guide for Axis Bank" },
-                { id: "nbfc-guide", title: "Fintech & NBFC Portals" },
                 { id: "document-upload", title: "How to Upload Hardship Proofs" },
                 { id: "status-tracking", title: "Tracking Your Request Ticket" },
-                { id: "reviews", title: "Client Success Stories" },
                 { id: "security", title: "Safe Banking & Scam Prevention" },
                 { id: "drafting-guide", title: "Hardship Drafting Guide" },
                 { id: "email-backup", title: "Email Backup Strategy" },
                 { id: "regional-differences", title: "Regional Variations" },
                 { id: "handling-rejection", title: "Handling Rejection" },
                 { id: "privacy-laws", title: "Digital Privacy Rights" },
-                { id: "payment", title: "Making the Online Payment" },
-                { id: "digital-ndc", title: "Getting Your E-Certificate" },
-                { id: "why-portal", title: "Why Start Online?" },
                 { id: "professional-help", title: "When Digital Steps Aren't Enough" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -415,31 +373,7 @@ export default function InitiateSettlementPage() {
 
 
 
-            <ReviewSnippets 
-              reviews={[
-                {
-                  name: "Vikram S.",
-                  loc: "Noida",
-                  loan: "Private Bank Personal Loan",
-                  res: "Digital Initiation Success",
-                  story: "The HDFC portal was showing 'Error' every time I tried to request a waiver. SettleLoans showed me exactly how to use the 'Service Request' module to get a ticket ID. My settlement was approved 2 weeks later! Their digital guidance is top-notch."
-                },
-                {
-                  name: "Anjali K.",
-                  loc: "Gurgaon",
-                  loan: "NBFC Fintech Loan",
-                  res: "App Tracking Success",
-                  story: "Tracking the settlement through the mobile app was so stressful until I understood what the 'In Review' status meant. This guide cleared all my doubts about the digital process. Highly recommended for anyone confused by bank apps."
-                },
-                {
-                  name: "Rahul D.",
-                  loc: "Kolkata",
-                  loan: "Public Sector Bank Loan",
-                  res: "Online OTS Approved",
-                  story: "I didn't know SBI had an online portal for OTS. I followed the steps here, uploaded my job loss letter, and got a callback from the manager within 48 hours. Doing it online saved me so much embarrassment at the branch."
-                }
-              ]} 
-            />
+            
 
             <section id="security" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Safe Digital Banking: Avoid the Scams</h2>

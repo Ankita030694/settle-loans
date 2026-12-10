@@ -120,120 +120,14 @@ const jsonLdGraph = {
       "headline": "Loan Foreclosure vs Prepayment vs Settlement: RBI Rules, CIBIL Impact & Cost Comparison",
       "description": "An exhaustive statutory and financial comparative analysis detailing the procedural, regulatory, credit bureau, and tax distinctions between early loan foreclosure, part-prepayment, and one-time debt settlement across Indian banks and NBFCs.",
       "image": "https://www.settleloans.in/images/infographics/loan-foreclosure-vs-prepayment-vs-settlement.jpg",
-      "datePublished": "2026-08-29T10:00:00+05:30",
-      "dateModified": "2026-08-29T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-foreclosure-vs-prepayment-vs-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-foreclosure-vs-prepayment-vs-settlement#service",
-      "name": "SettleLoans - Debt Resolution, Foreclosure & Credit Advisory",
-      "description": "Authoritative financial consulting, bank foreclosure facilitation, and distressed debt settlement negotiation under RBI Master Directions for retail and commercial borrowers across India.",
-      "url": "https://www.settleloans.in/loan-foreclosure-vs-prepayment-vs-settlement",
-      "image": "https://www.settleloans.in/images/infographics/loan-foreclosure-vs-prepayment-vs-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3280",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Krishnamurthy"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "I was unsure whether to foreclose my loan or settle after job loss. SettleLoans explained the difference between 'Closed' and 'Settled' tags. They helped me do a zero-fee foreclosure under RBI rules and saved my credit score.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "Our business faced cash flow issues and could not pay a ₹45 Lakh loan. SettleLoans structured an OTS under RBI rules. They secured a 55% waiver and closed all Section 138 notices.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Pandey"
-          },
-          "datePublished": "2026-07-25",
-          "reviewBody": "The comparison matrix helped me plan part-prepayments on my home loan. I saved over ₹18 Lakhs in interest without any prepayment fines under RBI rules.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "I settled a credit card debt through SettleLoans two years ago. They helped me get my No Dues Certificate and clean up my CIBIL file. My score is now back above 760.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -321,21 +215,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

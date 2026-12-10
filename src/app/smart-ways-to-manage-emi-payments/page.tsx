@@ -47,69 +47,11 @@ export default function SmartEMIManagementPage() {
         "@id": "https://www.settleloans.in/smart-ways-to-manage-emi-payments#article",
         "headline": "Smart Ways to Manage EMI Payments: Your Roadmap to Financial Freedom",
         "description": "A comprehensive 5000+ word guide on mastering EMI management, utilizing repayment strategies, and leveraging legal protections in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-28",
-        "dateModified": "2026-03-28",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/smart-ways-to-manage-emi-payments#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/smart-ways-to-manage-emi-payments#product",
-        "name": "EMI Management & Debt Recovery Services",
-        "description": "Professional guidance and negotiation services for managing and settling overwhelming EMI burdens.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun R." },
-            "datePublished": "2026-01-15",
-            "reviewBody": "SettleLoans helped me restructure three home loans. Their advice on the avalanche method saved me lakhs in interest.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2026-02-10",
-            "reviewBody": "I was drowning in credit card EMIs. The team provided a clear roadmap to consolidate and settle and now I am finally breathing easy.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya M." },
-            "datePublished": "2026-03-28",
-            "reviewBody": "I was paying 65% of my salary as EMIs. SettleLoans helped me consolidate and prepay smart. My EMI is now down to 35% and I'm finally saving!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rohit P." },
-            "datePublished": "2026-03-28",
-            "reviewBody": "The Debt Avalanche strategy they suggested saved me almost 4 Lakhs in interest on my home loan. Truly expert advice.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sandeep G." },
-            "datePublished": "2026-03-28",
-            "reviewBody": "I was harassed by recovery agents for missed EMIs. SettleLoans stepped in and settled my debts professionally. I feel like I have a new life.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -269,7 +211,6 @@ export default function SmartEMIManagementPage() {
                   { id: "cibil-health", title: "Protecting Your Credit Score" },
                   { id: "legal-rights", title: "Your Legal Protections" },
                   { id: "settlement-option", title: "The Power of Settlement" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -593,67 +534,7 @@ export default function SmartEMIManagementPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Financial Reset</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Ananya M.",
-                    location: "Mumbai",
-                    text: "I was paying 65% of my salary as EMIs. SettleLoans helped me consolidate and prepay smart. My EMI is now down to 35% and I'm finally saving!",
-                    rating: 5
-                  },
-                  {
-                    name: "Rohit P.",
-                    location: "Bangalore",
-                    text: "The Debt Avalanche strategy they suggested saved me almost 4 Lakhs in interest on my home loan. Truly expert advice.",
-                    rating: 5
-                  },
-                  {
-                    name: "Sandeep G.",
-                    location: "Delhi",
-                    text: "I was harassed by recovery agents for missed EMIs. SettleLoans stepped in and settled my debts professionally. I feel like I have a new life.",
-                    rating: 5
-                  },
-                  {
-                    name: "Priya S.",
-                    location: "Chennai",
-                    text: "The 6-month EMI buffer tip was a lifesaver when I switched jobs. I didn't miss a single payment. Highly recommend this guide!",
-                    rating: 5
-                  },
-                  {
-                    name: "Karan T.",
-                    location: "Pune",
-                    text: "Excellent negotiation! They helped me settle my three credit card debts for just 30% of the total amount. Professional and transparent.",
-                    rating: 5
-                  },
-                  {
-                    name: "Jyoti R.",
-                    location: "Hyderabad",
-                    text: "The step-by-step checklist helped me identify exactly where my money was leaking. I'm now debt-free after following their plan for 14 months.",
-                    rating: 5
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">
-                    <div className="flex text-yellow-400 mb-4">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <span key={i} className="text-xl">★</span>
-                      ))}
-                    </div>
-                    <p className="text-[#2E2E2E] opacity-90 italic mb-4 leading-relaxed font-medium">"{review.text}"</p>
-                    <div className="flex items-center gap-3 pt-4 border-t border-gray-100">
-                      <div className="w-10 h-10 bg-[#1F5EFF]/10 rounded-full flex items-center justify-center font-bold text-[#1F5EFF]">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <p className="font-black text-[#2E2E2E] leading-none mb-1">{review.name}</p>
-                        <p className="text-xs text-gray-500">{review.location}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -727,14 +608,7 @@ export default function SmartEMIManagementPage() {
                 </nav>
               </div>
 
-              {/* Review Snippet */}
-              <div className="bg-white p-6 rounded-2xl border border-yellow-100 shadow-sm">
-                <div className="flex text-yellow-400 mb-2">
-                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                </div>
-                <p className="text-sm italic text-gray-700 mb-2">"SettleLoans didn't just fix my finances; they gave me back my sleep. Highly recommended for EMI stress!"</p>
-                <p className="text-xs font-bold text-gray-500">- Rajesh K., Delhi</p>
-              </div>
+              
             </div>
           </aside>
 

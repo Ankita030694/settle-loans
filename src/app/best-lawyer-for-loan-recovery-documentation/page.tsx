@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Expert legal guidance on loan recovery documentation, SARFAESI notices, DRT procedures, and building a robust paper trail for debt recovery in India.',
     url: 'https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation',
     type: "article",
-    images: ['https://www.settleloans.in/images/loan-recovery-docs.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for Loan Recovery Documentation | Help',
     description: 'Expert legal guidance on loan recovery documentation, SARFAESI notices, DRT procedures, and building a robust paper trail for debt recovery in India.',
-    images: ['https://www.settleloans.in/images/loan-recovery-docs.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,42 +34,11 @@ export default function LoanRecoveryDocumentationPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation#article",
                 "headline": "Best Lawyer for Loan Recovery Documentation and Legal Paper Trail in India",
                 "description": "Expert legal guidance on loan recovery documentation, SARFAESI notices, DRT procedures, and building a robust paper trail for debt recovery in India.",
-                "image": "https://www.settleloans.in/images/loan-recovery-docs.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation#product",
-                "name": "Loan Recovery Documentation Legal Service",
-                "description": "Strategic legal audits and documentation services for complex debt recovery matters, ensuring compliance and enforceability.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans helped us organize the entire paper trail for a 5-crore recovery case. Their understanding of the RDB Act is phenomenal.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Deshmukh" },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "The lawyers identified a crucial missing link in our loan assignment documentation that saved us from a lengthy litigation in DRT.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -96,8 +65,7 @@ export default function LoanRecoveryDocumentationPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "Loan Recovery Documentation", "item": "https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation" }
+                    { "@type": "ListItem", "position": 2, "name": "Loan Recovery Documentation", "item": "https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation" }
                 ]
             }
         ]
@@ -115,7 +83,6 @@ export default function LoanRecoveryDocumentationPage() {
         { id: "settlement-docs", title: "Settlement Paperwork" },
         { id: "limitation-period", title: "The Limitation Trap" },
         { id: "recovery-lawyer", title: "Role of Recovery Lawyer" },
-        { id: "success-stories", title: "Case Success History" },
         { id: "how-we-help", title: "How SettleLoans Helps" },
         { id: "faqs", title: "Common Questions" }
     ];
@@ -411,58 +378,7 @@ export default function LoanRecoveryDocumentationPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Success Stories in Recovery</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "National Bank",
-                                        loc: "Mumbai",
-                                        type: "NPA Recovery",
-                                        outcome: "₹52Cr Recovery",
-                                        story: "A corporate debtor had hidden assets in a dormant sister concern. Our forensic documentation audit of the group's balance sheets provided the 'lifting of the veil' link needed to attach all group properties in the DRT."
-                                    },
-                                    {
-                                        name: "Rahul D.",
-                                        loc: "Hyderabad",
-                                        type: "Borrower Defence",
-                                        outcome: "Auction Halted",
-                                        story: "The bank failed to publish the auction notice in a vernacular newspaper as per mandatory SARFAESI rules. We identified this Documentation Lapse in under 2 hours, halting a ₹3Cr property sale just 3 hours before it began."
-                                    },
-                                    {
-                                        name: "MSME Vendor",
-                                        loc: "Pune",
-                                        type: "Operational Debt",
-                                        outcome: "100% Recovery",
-                                        story: "Negotiated a full settlement within 14 days of serving a professionally drafted IBC Form 3 notice. The airtight 'Proof of Service' left the corporate debtor with no defense at the NCLT filing stage."
-                                    },
-                                    {
-                                        name: "S. K. Finance",
-                                        loc: "Delhi",
-                                        type: "Personal Loan",
-                                        outcome: "Settlement Secured",
-                                        story: "By combining Section 138 (Cheque Bounce) documentation with a civil recovery summary suit, we forced a settlement from a wilful defaulter who had been avoiding payments for over 2.5 years."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="how-we-help" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-10">The SettleLoans Forensic Documentation Audit</h2>

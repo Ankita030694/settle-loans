@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/commercial-vehicle-loan-settlement.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Commercial Vehicle Loan Settlement",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Commercial Vehicle Loan Settlement | SettleLoans",
     description: "Resolve commercial vehicle, truck, bus, and tractor loan defaults legally. Stop highway repossession and negotiate one-time settlement with lenders.",
-    images: ["https://www.settleloans.in/images/commercial-vehicle-loan-settlement.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,25 +41,10 @@ export default function CommercialVehicleLoanSettlementPage() {
         "@id": "https://www.settleloans.in/commercial-vehicle-loan-settlement#article",
         "headline": "Commercial Vehicle Loan Settlement & Legal Defense in India",
         "description": "Comprehensive legal and debt resolution guide for commercial vehicle, truck, bus, and tractor loan defaults in India.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-09-30",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/commercial-vehicle-loan-settlement" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/commercial-vehicle-loan-settlement#product",
-        "name": "Commercial Vehicle Debt Resolution & Legal Protection",
-        "description": "Strategic debt settlement and legal representation for commercial fleet owners, truck transporters, and tractor operators facing NPA recovery.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1180"
-        }
       },
       {
         "@type": "BreadcrumbList",

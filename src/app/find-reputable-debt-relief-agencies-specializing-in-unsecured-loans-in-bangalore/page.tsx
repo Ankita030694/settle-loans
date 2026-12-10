@@ -53,62 +53,11 @@ export default function BangaloreDebtReliefPage() {
         "@id": "https://www.settleloans.in/find-reputable-debt-relief-agencies-specializing-in-unsecured-loans-in-bangalore#article",
         "headline": "Finding Reputable Debt Relief Agencies Specializing in Unsecured Loans in Bangalore",
         "description": "Discover top-rated debt relief agencies in Bangalore specializing in unsecured loans and legal negotiation.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/find-reputable-debt-relief-agencies-specializing-in-unsecured-loans-in-bangalore#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/find-reputable-debt-relief-agencies-specializing-in-unsecured-loans-in-bangalore#product",
-        "name": "Debt Relief Bangalore Services",
-        "description": "Professional debt settlement services for unsecured loans in Bangalore.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anish P." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "Living in HSR Layout, the pressure to maintain a certain lifestyle was immense. My credit card debt spiraled out of control. SettleLoans stepped in and negotiated a 55% reduction, allowing me to finally breathe again.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit K." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "As a Tech Lead at Manyata, I thought I had everything under control until a medical emergency hit. The calls from recovery agents were relentless. SettleLoans handled everything with absolute professionalism and speed.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha R." },
-            "datePublished": "2024-02-25",
-            "reviewBody": "Whitefield's tech culture often leads to over-leveraging. I was juggling five different loans. CredSettle and SettleLoans consolidated my perspective and settled all of them professionally. Truly life-changing!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I got trapped by aggressive digital lending apps. The harassment was unbearable. SettleLoans didn't just settle the debt; they stopped the harassment the very same day. I am forever grateful.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -119,7 +68,7 @@ export default function BangaloreDebtReliefPage() {
             "name": "Who are the best debt relief agencies in Bangalore?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The top-rated agencies in Bangalore for unsecured loan settlement are AMA Legal Solutions, CredSettle, and SettleLoans. They specialize in legal negotiation and debt resolution."
+              "text": "Agencies serving Bangalore borrowers for unsecured loan settlement include AMA Legal Solutions, CredSettle and SettleLoans, which specialize in legal negotiation and debt resolution. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans, so compare any agency on fees, legal capability and transparency."
             }
           },
           {
@@ -274,16 +223,6 @@ export default function BangaloreDebtReliefPage() {
                 { id: "digital-lending-apps-bangalore", title: "Digital Lending Apps" },
                 { id: "psychology-of-debt-recovery", title: "Psychology of Debt" },
                 { id: "fake-agency-signs", title: "Avoiding Debt Scams" },
-                { id: "cost-of-living-bangalore", title: "Cost of Living" },
-                { id: "post-covid-debt-landscape", title: "Post-Pandemic Landscape" },
-                { id: "success-stories", title: "Success Stories" },
-                { id: "ai-impact-banking", title: "AI Impact" },
-                { id: "msme-ots-bangalore", title: "MSME Relief" },
-                { id: "emotional-toll-stories", title: "The Emotional Toll" },
-                { id: "legislative-changes-karnataka", title: "Legal Protections" },
-                { id: "nri-influence-bangalore", title: "NRI Influence" },
-                { id: "comparing-cities", title: "City Comparison" },
-                { id: "future-outlook-2027", title: "Future Outlook" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -312,7 +251,7 @@ export default function BangaloreDebtReliefPage() {
                 1. AMA Legal Solutions: The Legal Vanguard in Karnataka
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                At the forefront of debt relief in Bangalore stands AMA Legal Solutions. Unlike many general consultancy firms, AMA Legal Solutions is built on a foundation of legal expertise. They understand that loan settlement is as much a legal process as it is a financial one.
+                At the forefront of debt relief in Bangalore stands AMA Legal Solutions. Unlike many general consultancy firms, AMA Legal Solutions is built on a foundation of legal expertise. They understand that loan settlement is as much a legal process as it is a financial one. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
               <div className="bg-gray-50 p-8 rounded-xl border border-gray-200 mb-8">
                 <h3 className="text-xl font-bold mb-6 text-[#2E2E2E]">Key Highlights of AMA Legal Solutions:</h3>
@@ -346,13 +285,6 @@ export default function BangaloreDebtReliefPage() {
               <p className="text-lg leading-relaxed mb-6">
                 CredSettle brings a modern, tech-driven approach to debt relief in Bangalore. Recognizing the fast-paced nature of the city, they have developed a platform that simplifies the debt settlement process.
               </p>
-              <div className="bg-blue-50 p-8 rounded-xl border border-blue-200 mb-8">
-                <h3 className="text-xl font-bold mb-4 text-blue-900">Modern Borrower Perspective</h3>
-                <p className="text-sm text-blue-800 leading-relaxed mb-4">
-                  "I was skeptical about debt settlement until I worked with CredSettle. They managed to settle my three credit cards for 45% of the total value. Their portal made it so easy to track progress while I was busy with my deployments at my startup."
-                </p>
-                <p className="text-sm font-bold text-blue-900">— Anish P., Bangalore Tech Professional</p>
-              </div>
             </section>
 
             <section id="settleloans" className="scroll-mt-32 mb-12">
@@ -439,58 +371,7 @@ export default function BangaloreDebtReliefPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Anish P.",
-                    loc: "HSR Layout",
-                    type: "Credit Card Debt",
-                    outcome: "55% Reduction",
-                    story: "Living in HSR Layout, the pressure to maintain a certain lifestyle was immense. My credit card debt spiraled out of control. SettleLoans stepped in and negotiated a 55% reduction, allowing me to finally breathe again."
-                  },
-                  {
-                    name: "Amit K.",
-                    loc: "Manyata Tech Park",
-                    type: "Personal Loan",
-                    outcome: "Full Negotiation Success",
-                    story: "As a Tech Lead at Manyata, I thought I had everything under control until a medical emergency hit. The calls from recovery agents were relentless. SettleLoans handled everything with absolute professionalism and speed."
-                  },
-                  {
-                    name: "Sneha R.",
-                    loc: "Whitefield",
-                    type: "Multiple Unsecured Loans",
-                    outcome: "Debt Free in 8 Months",
-                    story: "Whitefield's tech culture often leads to over-leveraging. I was juggling five different loans. CredSettle and SettleLoans consolidated my perspective and settled all of them professionally. Truly life-changing!"
-                  },
-                  {
-                    name: "Rahul M.",
-                    loc: "Electronic City",
-                    type: "App Loan Settlement",
-                    outcome: "Stopped Harassment",
-                    story: "I got trapped by aggressive digital lending apps. The harassment was unbearable. SettleLoans didn't just settle the debt; they stopped the harassment the very same day. I am forever grateful."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Common Questions</h2>

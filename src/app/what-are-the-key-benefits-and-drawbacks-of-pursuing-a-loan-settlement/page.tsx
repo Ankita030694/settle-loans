@@ -47,48 +47,11 @@ export default function LoanSettlementBenefitsDrawbacksPage() {
         "@id": "https://www.settleloans.in/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement#article",
         "headline": "What are the Key Benefits and Drawbacks of Pursuing a Loan Settlement?",
         "description": "An in-depth look at how loan settlement affects your financial future, including credit score impacts, legal rights, and debt reduction strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2026-03-18",
-        "dateModified": "2026-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement#product",
-        "name": "Loan Settlement Consultation",
-        "description": "Expert legal and financial guidance for settling unsecured loans in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun R." },
-            "datePublished": "2026-02-15",
-            "reviewBody": "SettleLoans helped me understand the trade-offs. I settled my 5 lakh debt for 1.8 lakhs and finally have peace of mind.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera T." },
-            "datePublished": "2026-03-01",
-            "reviewBody": "Highly professional. They managed the bank calls and got me a fair deal. No more harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",

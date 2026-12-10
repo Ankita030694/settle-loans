@@ -17,13 +17,13 @@ export const metadata: Metadata = {
     description: 'Expert legal representation for personal loan disputes, RBI harassment defense, and debt settlement strategies for borrowers in India.',
     url: 'https://www.settleloans.in/best-lawyer-for-personal-loans',
     type: "article",
-    images: ['https://www.settleloans.in/images/personal-loan-dispute.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Best Lawyer for Personal Loan Settlement India',
     description: 'Expert legal representation for personal loan disputes, RBI harassment defense, and debt settlement strategies for borrowers in India.',
-    images: ['https://www.settleloans.in/images/personal-loan-dispute.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -36,43 +36,11 @@ export default function PersonalLoanLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-personal-loans#article",
                 "headline": "Best Lawyer for Personal Loan Settlement & Disputes in India (2025 Guide)",
                 "description": "Expert legal representation for personal loan disputes, RBI harassment defense, and a debt settlement strategies. Rank #1 legal counsel for borrowers in India.",
-                "image": "https://www.settleloans.in/images/personal-loan-dispute.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-personal-loans" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-personal-loans#product",
-                "name": "Personal Loan Legal Defense Service",
-                "description": "Strategic legal representation for personal loan borrowers facing harassment, legal notices, or seeking debt settlement.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya Sharma" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans stopped the recovery agent harassment in just 2 days. Their legal team is extremely professional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Mehra" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Managed to get a 60% waiver on my personal loan outstanding. Highly recommended for debt settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -111,14 +79,10 @@ export default function PersonalLoanLawyerPage() {
         { id: "rbi-guidelines", title: "RBI Guidelines 2025" },
         { id: "harassment-defense", title: "Stopping Harassment" },
         { id: "lok-adalat", title: "Lok Adalats" },
-        { id: "credit-insurance", title: "Credit Life Insurance" },
-        { id: "data-privacy", title: "Data Privacy & Apps" },
-        { id: "psychology-of-debt", title: "Debt Psychology" },
         { id: "settlement-strategies", title: "Settlement Strategies" },
         { id: "cibil-management", title: "Credit Score Impact" },
         { id: "court-remedies", title: "Court Remedies" },
         { id: "section-138-defense", title: "Cheque Bounce (138)" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -252,13 +216,13 @@ export default function PersonalLoanLawyerPage() {
                                 Harassment often takes many forms: constant calls to family members, visits to the workplace, or threatening messages on social media. Each of these is a distinct violation of the 'Right to Privacy' guaranteed under the Indian Constitution. We meticulously document every instance of such overreach. We advise our clients to maintain a 'Harassment Log' including timestamps, recording of calls, and screenshots of messages. This log becomes the primary evidence of our counter-suit.
                             </p>
                             <p className="text-lg leading-relaxed mb-10">
-                                We don't just ask them to stop- we make it legally expensive for them to continue. By filing "Intimidation Complaints" with the Banking Ombudsman and, if necessary, the local Magistrate under Section 506 (Criminal Intimidation) and Section 499 (Defamation) of the IPC, we turn the tables. The fear shifts from you to the recovery agency's supervisor. When a bank receives a notice from the Ombudsman regarding an agent's conduct, they often face internal audits and potential licensing issues, which forces them to sit at the negotiation table with a much more humble attitude.
+                                We don't just ask them to stop- we make it legally expensive for them to continue. By filing "Intimidation Complaints" with the Banking Ombudsman and, if necessary, the local Magistrate under Section 351(2) BNS (formerly Section 506 IPC) for criminal intimidation and Section 356(1) BNS (formerly Section 499 IPC) for defamation, we turn the tables. The fear shifts from you to the recovery agency's supervisor. When a bank receives a notice from the Ombudsman regarding an agent's conduct, they often face internal audits and potential licensing issues, which forces them to sit at the negotiation table with a much more humble attitude.
                             </p>
 
                             <div className="bg-blue-50/50 p-8 rounded-3xl border border-blue-100 mb-12">
                                 <h3 className="text-xl font-black text-blue-900 mb-4 tracking-tight uppercase italic">The Role of the Banking Ombudsman</h3>
                                 <p className="text-base text-blue-800 leading-relaxed">
-                                    The Banking Ombudsman Scheme (Integrated Ombudsman Scheme 2021) is a specialized forum created by the RBI to resolve grievances against banks and NBFCs. If a bank fails to respond to your harassment complaint within 30 days, we escalate the matter here. The Ombudsman has the power to award compensation of up to ₹20 Lakhs for the loss suffered and an additional ₹1 Lakh for mental agony and harassment.
+                                    The RBI Ombudsman, now under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), is a specialized forum created by the RBI to resolve grievances against banks and NBFCs. If a bank fails to respond to your harassment complaint within 30 days, we escalate the matter at cms.rbi.org.in. The Ombudsman can award compensation within the limits set by the scheme.
                                 </p>
                             </div>
 
@@ -381,47 +345,7 @@ export default function PersonalLoanLawyerPage() {
                             </ul>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center uppercase tracking-widest">Client Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-8 not-prose">
-                                {[
-                                    {
-                                        name: "Aman V.",
-                                        loc: "Mumbai",
-                                        loan: "Personal Loan (8 Lakhs)",
-                                        outcome: "Settled for 2.8 Lakhs",
-                                        story: "The bank was calling me 50 times a day. SettleLoans filed an ombudsman complaint and negotiated a settlement that saved me 5.2 lakhs. Their service is truly life-saving."
-                                    },
-                                    {
-                                        name: "Sonal K.",
-                                        loc: "Delhi",
-                                        loan: "Digital App Loan (2 Lakhs)",
-                                        outcome: "Case Withdrawn",
-                                        story: "The loan app agents were threatening to leak my contacts. SettleLoans' lawyers sent a formal legal notice for harassment and the app immediately stopped their illegal tactics. Don't suffer in silence!"
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center font-bold text-[#1F5EFF] text-lg mr-4 uppercase">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400 font-black">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                                {[...Array(5)].map((_, j) => <FontAwesomeIcon key={j} icon={faStar} />)}
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-3 rounded-lg border border-green-100 flex items-center gap-2">
-                                            <FontAwesomeIcon icon={faCheckCircle} className="text-green-600" />
-                                            <span className="text-green-700 font-black">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-20">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12">Essential FAQ: Personal Loan Rights</h2>
@@ -443,7 +367,7 @@ export default function PersonalLoanLawyerPage() {
                                     { q: "Is it better to reply to a notice myself?", a: "No. A legal reply is a piece of evidence. If you admit to the debt or make a promise to pay that you cannot keep, it can be used against you in court. A lawyer knows how to frame the reply to protect your defenses while expressing your willingness to resolve the matter." },
                                     { q: "Is it better to take a legal notice seriously?", a: "Yes. Ignoring a legal notice allows the bank to tell the court that you are a 'Wilful Defaulter.' Always reply to a legal notice through a qualified lawyer to state your hardships and defenses." },
                                     { q: "How much does a personal loan settlement lawyer cost?", a: "Costs vary depending on the loan amount and the complexity of the case. However, our services usually pay for themselves through the massive waivers we negotiate (often saving clients 5-10 times our fee)." },
-                                    { q: "Can digital loan apps leak my photos?", a: "This is a serious criminal offense under the IT Act and IPC. If an app threatens such actions, we can file an immediate complaint with the Cyber Cell and the High Court." },
+                                    { q: "Can digital loan apps leak my photos?", a: "This is a serious criminal offense under the IT Act and the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC. If an app threatens such actions, we can file an immediate complaint with the Cyber Cell and the High Court." },
                                     { q: "What is a 'Settled' status in CIBIL?", a: "It means you paid part of the debt to close the account. It's better than 'Written Off' but worse than 'Closed.' We help you navigate this transition for future financial health." }
                                 ].map((faq, i) => (
                                     <details key={i} className="group bg-white border border-[#DEDEDE] rounded-3xl overflow-hidden hover:shadow-2xl transition-all">
@@ -466,7 +390,7 @@ export default function PersonalLoanLawyerPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to us about realistic options for getting back on track.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

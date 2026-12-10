@@ -51,55 +51,11 @@ export default function SecuredVsUnsecuredSettlementPage() {
         "@id": `${pageUrl}#article`,
         "headline": "Can I Settle a Secured Loan like a Home Loan or Only Unsecured Ones?",
         "description": "A deep dive into the legal and financial aspects of settling secured and unsecured loans in India, including SARFAESI Act and RBI guidelines.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": `${baseUrl}/logo/logo.svg`
-          }
-        },
-        "datePublished": "2024-03-19",
-        "dateModified": "2024-03-19",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": `${pageUrl}#webpage` }
-      },
-      {
-        "@type": "Product",
-        "@id": `${pageUrl}#product`,
-        "name": "Loan Settlement Consultation",
-        "description": "Professional guidance for settling secured and unsecured loans in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": `${baseUrl}/logo/logo.svg`,
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Settled my complex home loan dispute with their help. Highly recommended for secured debt.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya M." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "They handled the bank notices perfectly. Very professional team.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -246,7 +202,6 @@ export default function SecuredVsUnsecuredSettlementPage() {
                 { id: "drt-role", title: "The Role of DRT" },
                 { id: "unsecured-comparison", title: "Unsecured Loan Path" },
                 { id: "comparison-table", title: "Comparison Table" },
-                { id: "case-studies", title: "Real-Life Scenarios" },
                 { id: "cibil-impact", title: "Impact on CIBIL" },
                 { id: "expert-insights", title: "Expert Strategies" },
                 { id: "global-comparison", title: "Global Context" },
@@ -254,8 +209,7 @@ export default function SecuredVsUnsecuredSettlementPage() {
                 { id: "settlement-vs-bankruptcy", title: "Settle vs Bankruptcy" },
                 { id: "right-to-representation", title: "Fair Representation" },
                 { id: "myths-mistakes", title: "Common Myths" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
-      { id: "faqs", title: "Common Questions" }
+                { id: "faqs", title: "Common Questions" }
               ]}
             />
           </aside>
@@ -269,7 +223,7 @@ export default function SecuredVsUnsecuredSettlementPage() {
                 A common misconception among Indian borrowers is that once you take a home loan or a loan against property, you are locked into a binary outcome: either you pay every single rupee plus interest, or you lose the roof over your head. This fear is understandable, given the power of the SARFAESI Act and the physical presence of the property as collateral. However, the reality of the Indian financial landscape is more nuanced. While secured loans are undoubtedly more complex to resolve than credit card debts or personal loans, they are not immune to the process of settlement.
               </p>
               <p className="text-lg mb-6">
-                Settling a debt is essentially a compromise. It is an acknowledgment by the lender that recovering the full amount is either impossible or would take more time and legal expense than the bank is willing to invest. In this guide, we will strip away the myths and look at the hard facts provided by legal experts at **amalegalsolutions.com**, the seasoned negotiators at **credsettle.com**, and the data-driven insights from platforms like **settleloans.in**. Whether you are dealing with a mounting home loan EMI or a car loan that has turned into a nightmare, understanding the difference between secured and unsecured settlement is your first step toward financial recovery.
+                Settling a debt is essentially a compromise. It is an acknowledgment by the lender that recovering the full amount is either impossible or would take more time and legal expense than the bank is willing to invest. In this guide, we will strip away the myths and look at the hard facts provided by legal experts at **amalegalsolutions.com**, the seasoned negotiators at **credsettle.com**, and the data-driven insights from platforms like **settleloans.in**. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. Whether you are dealing with a mounting home loan EMI or a car loan that has turned into a nightmare, understanding the difference between secured and unsecured settlement is your first step toward financial recovery.
               </p>
             </section>
 
@@ -405,21 +359,7 @@ export default function SecuredVsUnsecuredSettlementPage() {
               </div>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-[#1F5EFF]">Real-Life Settlement Case Studies</h2>
-              <div className="space-y-8">
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <h3 className="text-xl font-bold mb-4 uppercase tracking-tighter">Case Study 1: The Ahmedabad MSME</h3>
-                  <p className="text-gray-600 mb-4 italic">"I was about to lose my factory. Settleloans.in helped me audit my property value, and Amalegalsolutions.com stopped the auction in the DRT. The bank eventually agreed to a 40 Lakh interest waiver."</p>
-                  <p className="text-sm">This industrialist had a 2 Crore LAP. By showing errors in the bank's valuation, they negotiated a Consent Settlement that allowed them to restart their business.</p>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
-                  <h3 className="text-xl font-bold mb-4 uppercase tracking-tighter">Case Study 2: The Education Loan Crisis</h3>
-                  <p className="text-gray-600 mb-4 italic">"My father's house was at risk because of my foreign studies loan. Credsettle.com negotiated a restructuring that increased the years but lowered the interest to base rate."</p>
-                  <p className="text-sm">Instead of a CIBIL-killing settlement, the family chose a long-term restructuring that saved both the house and the student's credit future.</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-impact" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Financial Impact: Life After Settlement</h2>
@@ -562,58 +502,7 @@ export default function SecuredVsUnsecuredSettlementPage() {
                 </div>
               </div>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Ramesh G.",
-                    loc: "Ahmedabad",
-                    type: "Home Loan - LAP",
-                    outcome: "40 Lakh Interest Waiver",
-                    story: "My factory was going to auction. SettleLoans sent a legal notice that stopped the DRT proceedings and negotiated a massive interest waiver. I saved my business and my home."
-                  },
-                  {
-                    name: "Deepa T.",
-                    loc: "Pune",
-                    type: "Auto Loan",
-                    outcome: "Asset Saved After DRT Stay",
-                    story: "The bank was trying to repossess my vehicle without following due process. SettleLoans proved the SARFAESI violation and got the case dismissed. I settled for 60% of the outstanding."
-                  },
-                  {
-                    name: "Anil K.",
-                    loc: "Delhi",
-                    type: "Personal + Home Loan Combined",
-                    outcome: "Waterfall Strategy - Both Settled",
-                    story: "I had both a home loan and personal loans. SettleLoans used the waterfall approach to settle my unsecured loans first, then negotiate the home loan. I didn't lose my house."
-                  },
-                  {
-                    name: "Lakshmi P.",
-                    loc: "Chennai",
-                    type: "Education Loan",
-                    outcome: "Restructured to Zero Interest",
-                    story: "My son's education loan was becoming unmanageable. SettleLoans negotiated a restructuring with zero penal interest. No settlement tag, no CIBIL damage. Outstanding support."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

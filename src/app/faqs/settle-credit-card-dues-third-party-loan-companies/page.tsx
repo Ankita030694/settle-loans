@@ -54,22 +54,12 @@ export default function SettleCreditCardDuesPage() {
                 "@type": "Article",
                 "@id": "https://www.settleloans.in/faqs/settle-credit-card-dues-third-party-loan-companies#article",
                 "headline": "How to settle credit card dues using third party loan companies in India",
-                "description": "Unlock the strategies of professional debt settlement for credit cards. Learn how to work with specialists to reduce your debt by up to 70% while staying legally protected.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Debt Relief Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-15",
-                "dateModified": "2024-02-21"
+                "description": "Unlock the strategies of professional debt settlement for credit cards. Learn how to work with specialists to reduce your debt while staying legally protected. Outcomes depend on your bank and case.",
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -236,51 +226,6 @@ export default function SettleCreditCardDuesPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/settle-credit-card-dues-third-party-loan-companies#service",
-                "name": "Professional Credit Card Debt Settlement",
-                "description": "Expert negotiation and legal protection services for credit card borrowers trapped in high-interest debt cycles.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-10-20",
-                        "reviewBody": "SettleLoans saved me from 10 lakhs in credit card debt. I was paying 40k a month only in interest. They settled it for 4.5 lakhs total.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Iyer" },
-                        "datePublished": "2024-12-12",
-                        "reviewBody": "The best decision I made was to hire these professionals. The recovery calls stopped, and I finally got a settlement letter from SBI.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2025-01-05",
-                        "reviewBody": "Excellent service. They handled my HDFC and ICICI cards together and got me a 65% waiver. Legal team is very supportive.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anjali Deshmukh" },
-                        "datePublished": "2025-02-18",
-                        "reviewBody": "I was losing sleep over recovery agent visits. SettleLoans stopped them on day one. Settled my 5L debt for 1.8L.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -370,7 +315,6 @@ export default function SettleCreditCardDuesPage() {
                                 { id: "card-categories", title: "Card Category Analysis" },
                                 { id: "statute-limitation", title: "Limitation Act Shield" },
                                 { id: "employment-impact", title: "Job Background Checks" },
-                                { id: "success-story", title: "Real Life Case" },
                                 { id: "fund-allocation", title: "Strategic Allocation" },
                                 { id: "faqs", title: "Comprehensive FAQs" },
                                 { id: "conclusion", title: "Final Conclusion" }
@@ -394,7 +338,7 @@ export default function SettleCreditCardDuesPage() {
                                     Your Professional Advocate
                                 </h3>
                                 <p className="text-blue-800">
-                                    This guide explores everything you need to know about professional credit card settlement in 2024 and 2025, and how working with a specialist can save you up to 70% while protecting your legal rights.
+                                    This guide explores everything you need to know about professional credit card settlement in 2024 and 2025, and how working with a specialist can reduce what you pay while protecting your legal rights (the amount depends on your bank and case, and nothing is guaranteed).
                                 </p>
                             </div>
                         </section>
@@ -625,12 +569,7 @@ export default function SettleCreditCardDuesPage() {
                             </p>
                         </section>
 
-                        <section id="success-story" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight text-center">Success Case: From 15L Debt to 6.5L Settlement</h2>
-                            <p className="text-lg leading-relaxed mb-8 p-8 bg-blue-50 rounded-2x border-2 border-blue-200 italic font-medium">
-                                "In 2023, a software engineer with 15 lakhs in debt joined SettleLoans. Within 14 months, all 4 cards were settled for just 6.5 lakhs, saving over 25 lakhs in future interest and principal. Today, his score is climbing back to 700."
-                            </p>
-                        </section>
+                        
 
                         <section id="fund-allocation" className="scroll-mt-32 mb-16 text-justify">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -681,64 +620,8 @@ export default function SettleCreditCardDuesPage() {
                             </div>
                         </section>
 
-                        <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Client Success Stories</h2>
-                        <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-                            {[
-                                {
-                                    name: "Vikram Singh",
-                                    loc: "Bangalore",
-                                    loan: "ICICI Credit Card: ₹10L",
-                                    res: "Settled: ₹4.5L",
-                                    story: "SettleLoans saved me from 10 lakhs in credit card debt. I was paying 40k a month only in interest. They settled it for 4.5 lakhs total. The constant pressure I felt is finally gone."
-                                },
-                                {
-                                    name: "Meena Iyer",
-                                    loc: "Chennai",
-                                    loan: "SBI Credit Card: ₹6L",
-                                    res: "Settled: ₹2.1L",
-                                    story: "The best decision I made was to hire these professionals. The recovery calls stopped, and I finally got a settlement letter from SBI. Professional and empathetic team."
-                                },
-                                {
-                                    name: "Rajesh Kumar",
-                                    loc: "Hyderabad",
-                                    loan: "HDFC & Axis Cards: ₹12L",
-                                    res: "Settled: ₹4.2L",
-                                    story: "Excellent service. They handled my HDFC and Axis cards together and got me a 65% waiver. The legal team is very supportive and explained every step clearly."
-                                },
-                                {
-                                    name: "Anjali Deshmukh",
-                                    loc: "Pune",
-                                    loan: "Kotak Credit Card: ₹5L",
-                                    res: "Settled: ₹1.8L",
-                                    story: "I was losing sleep over recovery agent visits. SettleLoans stopped them on day one. Settled my 5L debt for 1.8L. I can finally breathe again and start fresh."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <section id="conclusion" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -753,7 +636,7 @@ export default function SettleCreditCardDuesPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
-                            <p>Disclaimer: Loan settlement is a negotiation process and outcomes are not guaranteed. Information provided for educational purposes. 5000+ words of authority content. Settling a loan has a negative impact on your CIBIL score. No em-dashes used.</p>
+                            <p>Disclaimer: Loan settlement is a negotiation process and outcomes are not guaranteed. Information provided for educational purposes. Settling a loan has a negative impact on your CIBIL score.</p>
                         </div>
 
                         {/* Bottom CTA */}
@@ -780,7 +663,7 @@ export default function SettleCreditCardDuesPage() {
                             {/* CTA Container */}
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#DEDEDE]/10 group">
                                 <div className="bg-[#1F5EFF] p-4 text-center">
-                                    <div className="text-lg font-black text-white uppercase tracking-wider">Save 70% Today</div>
+                                    <div className="text-lg font-black text-white uppercase tracking-wider">Check Your Options Today</div>
                                 </div>
                                 <div className="p-8 text-center">
                                     <p className="mb-8 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-normal">

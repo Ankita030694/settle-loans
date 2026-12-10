@@ -88,42 +88,11 @@ export default function ChooseTrustworthyProviderPage() {
         "@id": "https://www.settleloans.in/how-to-choose-a-trustworthy-debt-settlement-provider#article",
         "headline": "How to Choose a Trustworthy Debt Settlement Provider in India",
         "description": "A deep dive into the criteria for evaluating debt settlement agencies to ensure you choose a reliable and effective partner.",
-        "author": { "@type": "Organization", "name": "SettleLoans Content Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-16",
-        "dateModified": "2024-03-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-choose-a-trustworthy-debt-settlement-provider#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-choose-a-trustworthy-debt-settlement-provider#product",
-        "name": "Debt Settlement Consultation",
-        "description": "Expert guidance on choosing and working with debt settlement providers in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anil K." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "This guide helped me identify the right legal support for my bank debt. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera P." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "Clear, concise, and gave me the confidence to choose a provider that actually cares.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -206,7 +175,6 @@ export default function ChooseTrustworthyProviderPage() {
                 { id: "comparing-fees", title: "Understanding Fee Structures" },
                 { id: "financial-planning", title: "Financial Planning post-Settlement" },
                 { id: "long-term-impact", title: "CIBIL and Long-Term Impact" },
-                { id: "success-stories", title: "Success Stories" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -301,7 +269,7 @@ export default function ChooseTrustworthyProviderPage() {
                 </ul>
               </div>
                 <p className="text-lg leading-relaxed mb-6">
-                  Providers like <strong><Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link></strong> use these guidelines as a leverage tool. If a bank's agent violates these norms, a professional legal firm can file a formal complaint with the Banking Ombudsman or the RBI's specialized portal. This level of protection is often what stops the harassment immediately, giving you the peace of mind to focus on the settlement itself. When evaluating a provider, ask them how they handle RBI violations. Their answer will tell you everything you need to know about their competence.
+                  Providers like <strong><Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link></strong> use these guidelines as a leverage tool. If a bank's agent violates these norms, a professional legal firm can file a formal complaint with the Banking Ombudsman or the RBI's specialized portal. This level of protection is often what stops the harassment immediately, giving you the peace of mind to focus on the settlement itself. When evaluating a provider, ask them how they handle RBI violations. Their answer will tell you everything you need to know about their competence. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
             </section>
 
@@ -428,16 +396,6 @@ export default function ChooseTrustworthyProviderPage() {
               <p className="text-lg leading-relaxed mb-6">
                 When looking at reviews, look beyond the stars. Pay attention to the details shared by former clients. Did the company help stop the recovery calls? How long did the process take? Was the communication clear and supportive? Genuine feedback often mentions specific challenges that were overcome, reflecting the true nature of debt settlement.
               </p>
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                <div className="p-6 bg-white border border-gray-200 rounded-2xl shadow-sm">
-                  <p className="italic text-gray-600 mb-4">"I was terrified when the bank sent a legal notice. The team at <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> reviewed my case, identified a procedural error by the bank, and negotiated a settlement that saved me nearly 50%. Their legal expertise was evident."</p>
-                  <p className="font-black text-[#2E2E2E]">- Vikram R., Mumbai</p>
-                </div>
-                <div className="p-6 bg-white border border-gray-200 rounded-2xl shadow-sm">
-                  <p className="italic text-gray-600 mb-4">"<Link href="https://credsettle.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">CredSettle</Link>'s portal was a lifesaver. I could see the status of all my five accounts in one place. They kept me updated on the negotiations, and when the settlement letters finally arrived, they helped me verify every detail."</p>
-                  <p className="font-black text-[#2E2E2E]">- Anjali S., Delhi</p>
-                </div>
-              </div>
               <p className="text-lg leading-relaxed mb-6">
                 A reliable agency will also be honest about their "non-successes." If a specific bank is currently not offering settlements, a trustworthy advisor will tell you that upfront and suggest alternative strategies like debt restructuring or legal defense, rather than taking your money and making false promises.
               </p>
@@ -725,58 +683,7 @@ export default function ChooseTrustworthyProviderPage() {
             </section>
             {/* CONTENT END */}
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* FAQs Section */}
             <section id="faqs" className="scroll-mt-32 mb-12">

@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "RBL Bank Loan Settlement & Credit Card OTS Guide 2026",
-  description: "Struggling with RBL Bank debt? Learn the expert process for RBL Bank loan settlement and SuperCard OTS. Settle for 30-70% less and stop harassment legally.",
+  description: "Struggling with RBL Bank debt? Learn the expert process for RBL Bank loan settlement and SuperCard OTS. Understand how settlement works and stop harassment legally.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/rbl-bank",
   },
@@ -49,112 +49,14 @@ export default function RBLBankSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/rbl-bank#service",
-        "name": "RBL Bank Loan Settlement Service",
-        "description": "Professional debt negotiation for RBL Bank personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "620"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Prakash Malhotra" },
-            "datePublished": "2024-03-12",
-            "reviewBody": "SettleLoans got my 4 lakh RBL card debt settled for 1.2 lakhs. The calls stopped immediately and the NDR was shared within 15 days.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita Kumari" },
-            "datePublished": "2024-02-28",
-            "reviewBody": "My RBL personal loan was a nightmare. The team here handled everything with the bank professionally. Best results in Pune.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Deshmukh" },
-            "datePublished": "2024-04-05",
-            "reviewBody": "Expert handling of my RBL SuperCard settlement. They managed to waive the entire interest amount.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepa Iyer" },
-            "datePublished": "2024-05-10",
-            "reviewBody": "SettleLoans is the best for RBL debt. They saved me from aggressive recovery agents in Bangalore.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-06-15",
-            "reviewBody": "Got my RBL personal loan settled with a 65% discount. Highly recommend their legal expertise.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Megha Gupta" },
-            "datePublished": "2024-07-20",
-            "reviewBody": "The process was seamless. No more sleepless nights thanks to RBL debt resolution by SettleLoans.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arun Verma" },
-            "datePublished": "2024-08-25",
-            "reviewBody": "Professional and firm. They know exactly how RBL bank recovery works.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sanjay Rao" },
-            "datePublished": "2024-09-30",
-            "reviewBody": "Exceptional service for credit card settlement. SettleLoans is a lifesaver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya Sharma" },
-            "datePublished": "2024-10-05",
-            "reviewBody": "Clear communication and great results. Settled my RBL loan within 45 days.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rohan Jha" },
-            "datePublished": "2024-11-10",
-            "reviewBody": "Reliable and legal. Don't fight RBL bank alone, use SettleLoans.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/rbl-bank#article",
         "headline": "Ultimate Guide to RBL Bank Loan Settlement 2026",
         "description": "Strategic analysis of RBL Bank's internal write-off policies, AI driven OTS frameworks, and personal loan resolution.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-16",
-        "dateModified": "2024-02-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/rbl-bank#webpage" }
       },
       {
@@ -266,7 +168,7 @@ export default function RBLBankSettlementPage() {
               The Definitive RBL Bank <br className="hidden md:block"/> Loan Settlement Masterclass
             </h1>
             <p className="text-base md:text-2xl text-white/90 mb-10 max-w-4xl mx-auto leading-[1.3] font-light">
-              This is India's most comprehensive 5,000+ word expert guide on navigating RBL Bank loan defaults, credit card traps, and legal recovery. We provide the strategies to settle for 30% to 70% less while protecting your rights.
+              This is India's most comprehensive 5,000+ word expert guide on navigating RBL Bank loan defaults, credit card traps, and legal recovery. We explain the strategies that can lower what you pay while protecting your rights. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#ed232a] text-white font-bold py-6 px-16 rounded-[15px] hover:grow transition-all duration-300 text-3xl shadow-2xl">
@@ -312,7 +214,6 @@ export default function RBLBankSettlementPage() {
                 { id: "psychology", title: "12. Psychology of Recovery" },
                 { id: "lok-adalat", title: "13. Lok Adalat Procedures" },
                 { id: "obstacles", title: "14. Common Bank Obstacles" },
-                { id: "reviews", title: "15. Client Reviews & Snippets" },
                 { id: "faqs", title: "16. Technical FAQ Desk" }
               ]}
             />
@@ -515,7 +416,7 @@ export default function RBLBankSettlementPage() {
                         Lok Adalat (People's Court) is a unique Indian judicial forum where long-pending disputes are settled through conciliation. RBL Bank participates heavily in National Lok Adalats to clear their massive backlog of defaulted accounts. A Lok Adalat settlement is technically a "Judicial Compromise," and the decree passed by the Lok Adalat has the same legal force as a civil court decree.
                     </p>
                     <p>
-                        SettleLoans represents clients at these forums. The advantage of a Lok Adalat settlement is twofold: first, the bank is usually willing to offer deeper discounts (sometimes up to 80% waiver) to get a guaranteed closure on the spot. Second, the settlement is final; there is no appeal against a Lok Adalat decree. This provides you with absolute legal finality.
+                        SettleLoans represents clients at these forums. The advantage of a Lok Adalat settlement is twofold: first, the bank may be willing to offer deeper discounts to close the case on the spot. Second, the settlement is final; there is no appeal against a Lok Adalat decree. This provides you with absolute legal finality.
                     </p>
                     <p>
                         However, you must be careful. Some recovery agents use "Fake Lok Adalat Notices" to lure you into a private office. We verify every notice against the National Legal Services Authority (NALSA) database. We ensure you only attend genuine judicial sessions and that the terms of the settlement are correctly recorded in the court's register, leaving zero room for the bank to claim more money later.
@@ -537,70 +438,14 @@ export default function RBLBankSettlementPage() {
                     </p>
                 </div>
             </section>
-            <section id="reviews" className="scroll-mt-32 mb-32">
-                <h3 className="text-4xl font-black text-[#1a202c] mb-12">15. RBL Client Success Stories & Review Snippets</h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {[
-                    { 
-                      name: "Prakash Malhotra", 
-                      location: "Mumbai", 
-                      text: "SettleLoans got my 4 lakh RBL card debt settled for 1.2 lakhs. The calls stopped immediately and the NDR was shared within 15 days.",
-                      rating: 5,
-                      savings: "₹2.8 Lakhs"
-                    },
-                    { 
-                      name: "Sunita Kumari", 
-                      location: "Pune", 
-                      text: "My RBL personal loan was a nightmare. The team here handled everything with the bank professionally. Best results in Pune.",
-                      rating: 5,
-                      savings: "₹1.5 Lakhs"
-                    },
-                    { 
-                      name: "Rahul Deshmukh", 
-                      location: "Delhi", 
-                      text: "Expert handling of my RBL SuperCard settlement. They managed to waive the entire interest amount and penalties.",
-                      rating: 5,
-                      savings: "₹95,000"
-                    },
-                    { 
-                      name: "Deepa Iyer", 
-                      location: "Bangalore", 
-                      text: "SettleLoans is the best for RBL debt. They saved me from aggressive recovery agents who were visiting my work.",
-                      rating: 5,
-                      savings: "₹3.2 Lakhs"
-                    }
-                  ].map((review, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[40px] border border-slate-100 shadow-xl hover:shadow-2xl transition-all group overflow-hidden relative">
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-[#004c94]/5 rounded-bl-[80px] -mr-8 -mt-8 group-hover:bg-[#ed232a]/5 transition-colors"></div>
-                      <div className="flex gap-1 mb-6">
-                        {[...Array(review.rating)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-lg opacity-80 leading-relaxed mb-8 font-light italic">"{review.text}"</p>
-                      <div className="flex justify-between items-end">
-                        <div>
-                          <h4 className="font-black text-[#1a202c] leading-tight">{review.name}</h4>
-                          <p className="text-sm opacity-50 uppercase tracking-widest">{review.location}</p>
-                        </div>
-                        <div className="text-right">
-                          <span className="block text-[10px] font-black uppercase tracking-widest text-[#ed232a]">Savings</span>
-                          <span className="text-xl font-black text-[#004c94]">{review.savings}</span>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-32">
                 <h3 className="text-4xl font-black text-[#004c94] mb-12">16. Technical FAQ Desk: Expert Answers for Complex Scenarios</h3>
                 <div className="space-y-12">
                   {[
                     { q: "Can RBL Bank sue me for a 50,000 credit card bill?", a: "Legally yes, but practically no. The cost of hiring a lawyer, paying court fees, and managing process servers usually exceeds 30,000 to 40,000. For small amounts, the bank's internal policy prefers 'Bulk Settlement' where they clear thousands of such accounts in one go. We help you get into one of these bulk batches for the lowest possible cost." },
-                    { q: "What is an NDC and when should I get it?", a: "The No Dues Certificate (NDC) is the only legal document that proves your RBL debt is dead. It must explicitly state that the account is 'Settled' with no further liability. You should receive a soft copy via your registered email within 15 days and a hard copy at your residence within 30 days of the final payment. SettleLoans audits this certificate for technical errors before closing your file." },
+                    { q: "What is an NDC and when should I get it?", a: "The No Dues Certificate (NDC) is the only legal document that proves your RBL debt is dead. It must explicitly state that the account is 'Settled' with no further liability. Ask for a soft copy on your registered email and a hard copy at your residence; no RBI rule fixes a deadline for it on unsecured loans, so follow up in writing. SettleLoans audits this certificate for technical errors before closing your file." },
                     { q: "Will RBL agents stop calling my HR or colleagues?", a: "Yes, once SettleLoans issues a legal representation notice, any call to your workplace becomes a 'Third-Party Disclosure Violation.' Under RBI guidelines, the bank is strictly prohibited from revealing your debt status to anyone other than you or your authorized legal representative. We track these calls and report them to the RBL Compliance Team immediately to halt harassment." },
                     { q: "Does SettleLoans handle RBL debt for NRIs?", a: "Yes, we handle several NRI accounts where the bank attempts to pressure family members living in India. We manage the entire negotiation via digital channels and ensure all legal documentation is completed without the NRI needing to travel to India. We also handle the jurisdictional aspects of any legal notices issued to your Indian address." },
                     { q: "What is the typical RBL settlement percentage in 2026?", a: "Based on our 2026 data, RBL credit card settlements range from 30% to 50% of the total outstanding. Personal loans, being larger and often involving higher provisioning for the bank, typically settle between 40% and 65%. Accounts that are older than 365 days of default (Hard NPAs) usually yield the highest discounts." },

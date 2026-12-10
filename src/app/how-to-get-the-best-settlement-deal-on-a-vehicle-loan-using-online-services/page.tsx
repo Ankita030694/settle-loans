@@ -47,75 +47,11 @@ export default function VehicleLoanSettlementPage() {
         "@id": "https://www.settleloans.in/how-to-get-the-best-settlement-deal-on-a-vehicle-loan-using-online-services#article",
         "headline": "How to Get the Best Settlement Deal on a Vehicle Loan Using Online Services in India",
         "description": "Discover the step by step process to settle your car or bike loan in India. Minimize debt, avoid repossession, and restore your financial stability.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-19",
-        "dateModified": "2024-03-19",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-get-the-best-settlement-deal-on-a-vehicle-loan-using-online-services#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-get-the-best-settlement-deal-on-a-vehicle-loan-using-online-services#product",
-        "name": "Vehicle Loan Settlement Consultation",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "areaServed": "India",
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Loan Settlement Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Car Loan Settlement Negotiation"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Two Wheeler Loan Settlement Assistance"
-              }
-            }
-          ]
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul T." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans handled my HDFC car loan settlement perfectly. I saved over 60% and got my No Dues Certificate without any hassle.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali S." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "I was terrified of losing my bike. The team stopped the recovery calls and got me a settlement that fit my budget. Highly recommended!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -267,9 +203,7 @@ export default function VehicleLoanSettlementPage() {
                 { id: "negotiation-strategies", title: "Winning Negotiation Tactics" },
                 { id: "key-factors", title: "Factors Affecting Your Deal" },
                 { id: "comparison", title: "Direct vs Online Negotiation" },
-                { id: "practical-scenarios", title: "Real Life Case Studies" },
                 { id: "legal-impact", title: "Legal Rights & CIBIL Impact" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "scam-prevention", title: "Avoiding Fraudulent Services" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -386,7 +320,7 @@ export default function VehicleLoanSettlementPage() {
                 The Role of Professional Online Settlement Services
               </h2>
               <p className="text-lg leading-relaxed text-blue-800 mb-8">
-                Navigating the complex world of bank settlements while dealing with financial stress is almost impossible for an individual. Online platforms have emerged as a specialized sector to handle this burden for you. They provide legal expertise, negotiation skills, and a deep understanding of lender psychology.
+                Navigating the complex world of bank settlements while dealing with financial stress is almost impossible for an individual. Online platforms have emerged as a specialized sector to handle this burden for you. They provide legal expertise, negotiation skills, and a deep understanding of lender psychology. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
               <div className="space-y-6">
                 <div className="bg-white p-8 rounded-2xl shadow-sm border border-blue-200">
@@ -516,24 +450,6 @@ export default function VehicleLoanSettlementPage() {
               </div>
             </section>
 
-            <section id="practical-scenarios" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Real Life Scenarios: Learn from Others</h2>
-              <div className="space-y-8">
-                <div className="bg-gray-50 p-8 rounded-2xl border border-[#DEDEDE]">
-                  <h3 className="font-bold text-xl mb-4">Case 1: The High Value Car Repossession Threat</h3>
-                  <p className="mb-4">
-                    Mr. Sharma from Delhi lost his business and defaulted on his luxury SUV loan for four months. The bank sent a repossession squad to his residence. He immediately contacted SettleLoans. The team sent a legal notice to the bank stating his intent to settle and highlighting the illegal conduct of the recovery agents. Within three weeks, the repo threat was withdrawn and a settlement was reached at 45% of the total outstanding amount, allowing him to keep the car.
-                  </p>
-                </div>
-                <div className="bg-gray-50 p-8 rounded-2xl border border-[#DEDEDE]">
-                  <h4 className="font-bold text-xl mb-4">Case 2: The Two Wheeler Micro Debt Nightmare</h4>
-                  <p className="mb-4">
-                    Sunita, a delivery partner in Bangalore, couldn't pay her bike loan EMIs due to a medical emergency. The remaining balance was small (₹40,000) but the penalties were doubling it. Professional counselors worked with the NBFC to explain her situation. Since the cost of seizing a bike in another city was high for the bank, they accepted a one time settlement of ₹25,000 as a full closure.
-                  </p>
-                </div>
-              </div>
-            </section>
-
             <section id="legal-impact" className="scroll-mt-32 mb-16 px-8 py-12 bg-white border-4 border-[#1F5EFF]/20 rounded-3xl">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">The Legal and Financial Impact of Settlement</h2>
               <p className="text-lg leading-relaxed mb-6 font-bold">
@@ -561,58 +477,7 @@ export default function VehicleLoanSettlementPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rahul T.",
-                    loc: "Mumbai",
-                    type: "Car Loan",
-                    outcome: "Settled for 60% less",
-                    story: "I was struggling with my HDFC car loan after my business slowed down. The recovery agents were relentless. SettleLoans negotiated a great deal and now I have my No Dues Certificate."
-                  },
-                  {
-                    name: "Anjali S.",
-                    loc: "Bengaluru",
-                    type: "Two-Wheeler Loan",
-                    outcome: "Full Legal Protection",
-                    story: "My bike was about to be repossessed because of 3 missed EMIs. SettleLoans stepped in, handled the bank legally, and got me a settlement I could afford. Truly grateful."
-                  },
-                  {
-                    name: "Karthik R.",
-                    loc: "Chennai",
-                    type: "Commercial Vehicle Loan",
-                    outcome: "Business Saved",
-                    story: "My tempo was my only source of income, and the bank was threatening to take it away. SettleLoans explained the SARFAESI rights to me and helped me settle for a manageable amount. Best decision ever."
-                  },
-                  {
-                    name: "Sandeep P.",
-                    loc: "Delhi",
-                    type: "Used Car Loan",
-                    outcome: "Reduced to 45%",
-                    story: "I took a high-interest loan for a used car and got trapped. SettleLoans used the car's depreciation to negotiate a massive discount on the settlement. Highly professional team."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed font-normal">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="scam-prevention" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight text-red-600">
@@ -695,7 +560,6 @@ export default function VehicleLoanSettlementPage() {
                 <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white text-center font-bold py-3 rounded-lg hover:bg-blue-600 transition-colors mb-4">
                   Call Us Today
                 </Link>
-                <p className="text-[10px] text-center text-gray-400">Trusted by over 10,000+ borrowers across India.</p>
               </div>
 
               {/* Related Pages */}

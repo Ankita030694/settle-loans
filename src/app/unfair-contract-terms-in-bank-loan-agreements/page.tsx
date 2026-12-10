@@ -126,120 +126,14 @@ const jsonLdGraph = {
       "headline": "Unfair Contract Terms in Bank Loan Agreements: Statutory Legal Challenge Under Consumer Protection Act Section 2(46)",
       "description": "An exhaustive legal treatise examining standard form adhesion loan agreements, unilateral penal clauses, arbitrary rate adjustments, and statutory remedies under Section 2(46) of the Consumer Protection Act 2019 to invalidate unconscionable covenants and enforce equitable debt settlements.",
       "image": "https://www.settleloans.in/images/infographics/unfair-contract-terms-in-bank-loan-agreements.jpg",
-      "datePublished": "2026-09-01T09:00:00+05:30",
-      "dateModified": "2026-09-01T09:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/unfair-contract-terms-in-bank-loan-agreements#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/unfair-contract-terms-in-bank-loan-agreements#service",
-      "name": "SettleLoans - Unfair Loan Contract Dispute & Statutory Resolution Advisory",
-      "description": "Nationwide legal defense, forensic loan agreement audits, and advocate-led consumer dispute advocacy challenging unconscionable banking clauses, usurious penalties, and one-sided adhesion contracts.",
-      "url": "https://www.settleloans.in/unfair-contract-terms-in-bank-loan-agreements",
-      "image": "https://www.settleloans.in/images/infographics/unfair-contract-terms-in-bank-loan-agreements.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Vardhan"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "A bank raised my personal loan interest rate from 11.5% to 18.2% without clear notice. They also added heavy penalty charges after two missed payments. SettleLoans audited my loan contract. They filed a petition under Section 2(46) of the Consumer Protection Act in the District Consumer Commission. The bank waived all ₹1.8 Lakhs in penalty fees. They also sanctioned a structured One-Time Settlement with a large discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Rajagopalan"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "An NBFC added an unfair arbitration clause to appoint their own panel advocate. This clause barred my right to go to regular courts. SettleLoans cited Supreme Court rulings on one-sided contracts. They served a formal notice under CPA 2019. The lender stopped recovery action immediately. They settled my ₹6.5 Lakh loan balance for ₹2.4 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Nambiar"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "Digital loan apps make borrowers click 'I Agree' to long contracts with hidden penalty fees. SettleLoans showed that these digital click-wrap terms violate Section 2(46) of CPA 2019 and RBI Fair Lending Directives. Their legal team protected my rights. They stopped all harassment calls and closed my account on fair terms.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Singhania"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "Ashish Jhangra and the SettleLoans legal team reviewed my business loan sanction letter. They found three unfair terms. This includes extra tenure and high penal fees. Their consumer court filing led the lender to agree to a compromise settlement under Section 89 CPC. This saved me over ₹8 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -327,21 +221,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -433,7 +313,7 @@ export default function UnfairContractTermsLoanAgreementsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -924,7 +804,7 @@ export default function UnfairContractTermsLoanAgreementsPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Integrated Ombudsman.</td>
-                      <td>Reserve Bank Integrated Ombudsman Scheme, 2021.</td>
+                      <td>Reserve Bank - Integrated Ombudsman Scheme, 2026.</td>
                       <td>Orders refund of illegal fees and charges.</td>
                       <td>3 to 6 Months.</td>
                       <td>High (Direct regulatory pressure on bank officers).</td>

@@ -190,7 +190,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
       question: "How long does Tata Capital take to issue the No Dues Certificate (NDC) after settlement?",
       answer: (
         <p>
-          Under <strong>RBI Circular RBI/2023-24/60</strong>, Tata Capital is legally required to issue a formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau databases within <strong>30 calendar days</strong> of receiving the agreed settlement amount. If the lender fails to deliver the closure certificate within 30 days without lawful justification, it is statutorily liable to pay mandatory compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+          For an unsecured personal loan there is <strong>no RBI-mandated timeline</strong> for Tata Capital to issue a No Dues Certificate (NDC) / Loan Closure Certificate. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final payment, and check your credit report. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
         </p>
       )
     }
@@ -259,7 +259,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Struggling with defaulted Tata Capital personal loan EMIs, repeated NACH bounce penalties, or relentless collection calls? Discover how to halt recovery harassment, invoke RBI compromise settlement frameworks, and negotiate an authorized 40% to 60% debt waiver.
+            Struggling with defaulted Tata Capital personal loan EMIs, repeated NACH bounce penalties, or relentless collection calls? Discover how to halt recovery harassment, invoke RBI compromise settlement frameworks, and negotiate an authorized debt waiver.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -270,7 +270,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -335,7 +335,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                 <span>Tata Capital Quick Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Tata Capital accounts past 90 days default enter NPA status under Ind AS 109. Direct legal escalation to Zonal Stressed Assets Desks eliminates agency markups, unlocking 40%–60% principal waivers with 100% bounce charge cancellation.
+                Tata Capital accounts past 90 days default enter NPA status under Ind AS 109. Direct legal escalation to Zonal Stressed Assets Desks avoids agency markups and can support larger principal waivers and bounce charge cancellation, depending on your case.
               </p>
             </div>
           </aside>
@@ -364,7 +364,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI Circular RBI/2023-24/60, Tata Capital must deliver a No Dues Certificate and update credit bureaus within 30 days of payment, subject to a ₹5,000/day statutory penalty for non-compliance.</span>
+                  <span><strong>Written Closure Proof:</strong> There is no RBI-mandated NDC timeline for unsecured loans, so insist on a written settlement letter and a written closure confirmation or No Dues Certificate from Tata Capital, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -726,7 +726,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Deposit the agreed settlement amount directly into your designated Tata Capital loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, Tata Capital is legally required to deliver a formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Deposit the agreed settlement amount directly into your designated Tata Capital loan account via RTGS/NEFT. There is no RBI-mandated NDC timeline for unsecured loans, so get a written closure confirmation or No Dues Certificate from Tata Capital and check your credit report.
                   </p>
                 </div>
               </div>
@@ -812,7 +812,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                 Borrowers must verify that the OTS sanction letter is printed on official Tata Capital Limited / Tata Capital Financial Services Limited letterhead containing the Corporate Identification Number (CIN), registered office address in Mumbai, unique settlement proposal reference number, authorized signatory name, employee code, and official branch seal.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The sanction letter must explicitly confirm that upon payment of the agreed sum, the account is fully discharged with zero further financial liability. Under RBI Circular RBI/2023-24/60, Tata Capital must deliver the formal No Dues Certificate (NDC) and cancel all security mandates within 30 calendar days, or pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower.
+                The sanction letter must explicitly confirm that upon payment of the agreed sum, the account is fully discharged with zero further financial liability. Ask in writing for the formal No Dues Certificate (NDC) and the cancellation of all NACH and security mandates. For unsecured loans there is no RBI-mandated NDC timeline (RBI Circular RBI/2023-24/60 covers only the return of original property documents on secured loans).
               </p>
             </section>
 
@@ -926,7 +926,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1043,7 +1043,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ successful debt compromise negotiations across Tata Capital, Bajaj Finance, HDFC Bank, and ICICI Bank. He specializes in corporate NBFC dispute resolution, Section 25 PSSA defense, and borrower advocacy under RBI Master Directions.
+                Ashish has led debt compromise negotiations across Tata Capital, Bajaj Finance, HDFC Bank, and ICICI Bank. He specializes in corporate NBFC dispute resolution, Section 25 PSSA defense, and borrower advocacy under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1111,7 +1111,7 @@ export default function TataCapitalPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking of your No Dues Certificate request and credit bureau update after the final payment.
                   </span>
                 </li>
               </ul>

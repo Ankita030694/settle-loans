@@ -47,48 +47,11 @@ export default function LoanSettlementStartupFoundersPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-startup-founders#article",
         "headline": "Loan Settlement for Startup Founders: Protecting Your Vision and Assets",
         "description": "Learn how startup founders can resolve business liabilities and personally guaranteed loans legally after a pivot or shutdown.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Startup Desk"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-startup-founders#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-startup-founders#product",
-        "name": "Founder Debt Settlement Services",
-        "description": "Legal and financial consultancy for startup founders in India for debt resolution and personal guarantee management.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1500"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Founders often forget they have personal guarantees. SettleLoans saved my personal property from being auctioned by the bank after my SaaS startup shutdown. Incredible expertise.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sanya G." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "The best team for venture debt settlement. They understood the nuances of VC-backed companies and bank debt. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -245,14 +208,7 @@ export default function LoanSettlementStartupFoundersPage() {
                 { id: "legal-protections-founders", title: "Legal Protections & IBC" },
                 { id: "rbi-ethics-founders", title: "RBI Guidelines & Ethics" },
                 { id: "negotiation-tactics-founders", title: "Founder-Centric Negotiation" },
-                { id: "venture-debt-nuances", title: "Venture Debt Nuances" },
-                { id: "alternatives-for-founders", title: "Strategic Alternatives" },
-                { id: "mental-health-founders", title: "Founder Mental Health" },
-                { id: "msme-benefits-founders", title: "Leveraging MSME Benefits" },
-                { id: "founder-success-stories", title: "Case Studies of Refounding" },
-                { id: "next-startup-roadmap", title: "Roadmap to Next Startup" },
                 { id: "why-settleloans-founders", title: "How We Support Founders" },
-                { id: "conclusion-founders", title: "A New Vision for You" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -530,44 +486,7 @@ export default function LoanSettlementStartupFoundersPage() {
               </div>
             </section>
 
-            <section id="founder-success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Case Studies: The Refounded Founders</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rahul M.",
-                    loc: "Bangalore",
-                    type: "Venture Debt + Guarantees",
-                    outcome: "Settled for 60% Principal waiver",
-                    story: "My ed-tech startup failed during the funding winter. I had 2 crores of guaranteed debt. SettleLoans showed the bank my true asset picture and got me a settlement for 80 lakhs. I am now a product lead at a unicorn, debt-free."
-                  },
-                  {
-                    name: "Sanya G.",
-                    loc: "Delhi",
-                    type: "MSME Bank Loan",
-                    outcome: "100% Interest & Penalty Waiver",
-                    story: "I signed a personal guarantee for our D2C brand's inventory loan. When the brand hit a wall, the bank sent recovery agents to my parents' home. SettleLoans stopped the harassment in 48 hours and negotiated a fair settlement."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="why-settleloans-founders" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Why SettleLoans is the Choice for Founders</h2>
@@ -578,7 +497,7 @@ export default function LoanSettlementStartupFoundersPage() {
                   <li className="flex items-start gap-2">✓ Shield Your Assets: We prioritize protection of your primary residence and basic life savings.</li>
                   <li className="flex items-start gap-2">✓ Professional Shield: We take 100% of the lender communication, allowing you to focus on your next job or startup.</li>
                   <li className="flex items-start gap-2">✓ Zero Harassment: We ensure your reputation among investors and the industry remains untouched during the process.</li>
-                  <li className="flex items-start gap-2">✓ Maximum Relief: We aim for at least 40% to 70% reduction in your total guaranteed exposure.</li>
+                  <li className="flex items-start gap-2">✓ Maximum Relief: We negotiate for the largest reduction in your guaranteed exposure that your case supports; the final amount depends on the lender and is not guaranteed.</li>
                 </ul>
               </div>
               <p className="font-bold text-lg text-center p-6 bg-blue-50 rounded-xl border border-blue-100 italic">

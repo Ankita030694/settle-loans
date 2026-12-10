@@ -75,120 +75,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Visiting Workplace: Legal Rights, RBI Directives, and Immediate Defense Blueprint",
       "description": "An exhaustive analysis of borrower legal rights when recovery agents threaten to visit their office or contact HR. Details RBI Fair Practices Code, criminal trespass, defamation, advocate notice templates, and debt settlement mechanisms.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agent-visiting-workplace-office.jpg",
-      "datePublished": "2026-08-20T12:40:47+05:30",
-      "dateModified": "2026-08-20T12:40:47+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agent-visiting-workplace-office#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agent-visiting-workplace-office#service",
-      "name": "SettleLoans - Workplace Harassment Legal Defense & Debt Resolution",
-      "description": "Comprehensive legal shield, anti-harassment advocate intervention, RBI Banking Ombudsman escalation, and structured One-Time Settlement (OTS) services for borrowers facing workplace recovery intimidation in India.",
-      "url": "https://www.settleloans.in/recovery-agent-visiting-workplace-office",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agent-visiting-workplace-office.jpg",
-      "telephone": "+91-98212-19819",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground Floor, Platina Tower, MG Road, Sector 28",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Malhotra"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "A private bank recovery agent showed up at my IT company reception in Bengaluru threatening to speak to my manager. I contacted SettleLoans immediately. Their advocates issued an urgent legal notice to the bank's Principal Nodal Officer quoting the RBI Fair Practices Code. The bank formally apologized within 48 hours, removed the agency, and we then settled my unsecured loan at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Recovery agents from an NBFC fintech app called my office landline and threatened to email HR. SettleLoans stepped in with a strong cease-and-desist notice and helped me draft a professional disclosure for my HR director. The workplace harassment stopped completely that very day, saving my job and mental peace.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish K. Varma"
-          },
-          "datePublished": "2026-05-15",
-          "reviewBody": "The fear of recovery agents coming to my corporate office was giving me panic attacks. SettleLoans took over all bank notices, placed me under their legal defense umbrella, and negotiated a structured OTS. Professional, rapid, and deeply knowledgeable about debtor rights.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tanvi Chawla"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Exceptional legal support! They explained exact sections of the IPC and RBI circulars that protect employees from third-party recovery intrusions. SettleLoans resolved my credit card debt through Lok Adalat with zero office disturbance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -247,7 +141,7 @@ const jsonLdGraph = {
           "name": "How do I file a complaint with the RBI Banking Ombudsman against workplace recovery harassment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "First, submit a formal written grievance to the bank's Principal Nodal Officer (PNO) detailing the agent's illegal workplace visit. If the bank fails to resolve the complaint or provide an apology/remedy within 30 days, lodge an online complaint on the RBI Complaint Management System (CMS portal at cms.rbi.org.in) under the Reserve Bank - Integrated Ombudsman Scheme, 2021."
+            "text": "First, submit a formal written grievance to the bank's Principal Nodal Officer (PNO) detailing the agent's illegal workplace visit. If the bank fails to resolve the complaint or provide an apology/remedy within 30 days, lodge an online complaint on the RBI Complaint Management System (CMS portal at cms.rbi.org.in) under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026)."
           }
         },
         {
@@ -276,21 +170,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Loan Settlement Lawyers in Noida | SettleLoans",
-  description: "Facing bank recovery house calls in Noida Extension or Greater Noida? Settle your personal loans with expert legal defense in Surajpur Court. Trusted by 600+ families in NCR.",
+  description: "Facing bank recovery house calls in Noida Extension or Greater Noida? Settle your personal loans with expert legal defense in Surajpur Court.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/noida",
   },
@@ -20,7 +20,7 @@ export default function NoidaLoanSettlementPage() {
         "@id": "https://www.settleloans.in/loan-settlement/noida#webpage",
         "url": "https://www.settleloans.in/loan-settlement/noida",
         "name": "Noida's Best Loan Settlement Lawyers | Stop Recovery Harassment - SettleLoans",
-        "description": "Facing bank recovery house calls in Noida Extension or Greater Noida? Settle your personal loans with expert legal defense in Surajpur Court. Trusted by 600+ families in NCR.",
+        "description": "Facing bank recovery house calls in Noida Extension or Greater Noida? Settle your personal loans with expert legal defense in Surajpur Court.",
         "breadcrumb": { "@id": "https://www.settleloans.in/loan-settlement/noida#breadcrumb" },
         "inLanguage": "en-IN"
       },
@@ -49,86 +49,14 @@ export default function NoidaLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/noida#service",
-        "name": "Noida Loan Settlement Services",
-        "description": "Expert debt settlement and legal assistance for personal loans and credit cards in Noida and Greater Noida.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "City",
-          "name": "Noida"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas Tyagi" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me close my three credit cards with a 60% waiver. The Noida team handled the harassment perfectly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepa Mittal" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Very professional service for personal loan settlement. They saved me from a massive debt trap in Greater Noida West.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar" },
-            "datePublished": "2024-01-25",
-            "reviewBody": "Excellent legal support for loan settlement in Sector 62. They stopped the recovery calls within 24 hours.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali Sharma" },
-            "datePublished": "2024-02-05",
-            "reviewBody": "I was skeptical about loan settlement, but SettleLoans' Noida team was very transparent. Settled my HDFC loan for 40% of the total amount.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Bhati" },
-            "datePublished": "2024-02-12",
-            "reviewBody": "Best debt relief service in Gautam Buddh Nagar. Highly recommended for anyone facing bank harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/noida#article",
         "headline": "The Ultimate Guide to Loan Settlement in Noida and Greater Noida",
         "description": "Complete information on legal loan settlement processes, RBI rules, and borrower rights for residents of Gautam Buddh Nagar.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-31",
-        "dateModified": "2024-01-31",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-31",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/noida#webpage" }
       },
       {
@@ -283,7 +211,6 @@ export default function NoidaLoanSettlementPage() {
                   { id: "rbi-rights-noida", title: "Your Rights in Noida" },
                   { id: "settlement-process", title: "The 5 Step Process" },
                   { id: "harassment-prevention", title: "Stopping Harassment" },
-                  { id: "client-testimonials", title: "Client Testimonials" },
                   { id: "credit-score-rebuilding", title: "Credit Score Recovery" },
                   { id: "faqs", title: "Frequently Asked Questions" },
                   { id: "conclusion", title: "Start Your Journey" }
@@ -369,62 +296,11 @@ export default function NoidaLoanSettlementPage() {
               <p>The harassment by recovery agents is often described as a form of social warfare. In residential sectors of Noida, where community reputation is highly valued, agents often use public shaming as a tactic. They might visit your housing society office, speak to the guard at your gate, or call your office landline. These tactics are designed to break your spirit. Our mission is to ensure they don't succeed. Our legal team in Noida is fast to act when these boundaries are crossed.</p>
               <p>We provide every client with a 'Rights Kit' that explains exactly what to say when an agent shows up at your door. The simple knowledge that you have a lawyer and that you are recording the conversation often makes agents back off immediately. We also help you use the technology at your disposal, such as call recording apps and visitor logs, to build a body of evidence against unethical agencies. In Noida's high rise complexes, we even go as far as informing society managements about the legal rights of residents to prevent agents from creating public disturbances.</p>
               <p>If you are receiving 50 to 100 calls a day, it is physically impossible to function. We help you use 'Call Redirection' to our office numbers. While we cannot legally stop a bank from trying to contact you, we can certainly dictate the terms of that contact. By professionalizing the communication, we remove the emotional trigger that agents rely on. They can shout at us, but it won't work, because we only speak the language of law and numbers. This immediate reduction in stress is what many of our Noida clients value most.</p>
-              <p>It is important to remember that harassment is a crime under various sections of the Indian Penal Code (IPC), including Section 503 (Criminal Intimidation) and Section 506. If an agent threatens you with physical harm or uses foul language against your family in Noida, we assist in filing a police complaint. The Uttar Pradesh police have become increasingly vigilant about 'recovery gundagardi' (recovery hooliganism), and a single FIR can often lead to a bank becoming much more reasonable in their settlement approach.</p>
+              <p>It is important to remember that harassment is a crime under various sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC), including Section 351(1) BNS (formerly Section 503 IPC, criminal intimidation) and Section 351(2) BNS (formerly Section 506 IPC). If an agent threatens you with physical harm or uses foul language against your family in Noida, we assist in filing a police complaint. The Uttar Pradesh police have become increasingly vigilant about 'recovery gundagardi' (recovery hooliganism), and a single FIR can often lead to a bank becoming much more reasonable in their settlement approach.</p>
             </section>
 
             {/* Testimonials Section - Strategic for Rich Results */}
-            <section id="client-testimonials" className="scroll-mt-32 mb-16 bg-gray-50 p-8 rounded-3xl border border-[#DEDEDE]">
-              <h2 className="text-3xl font-black mb-8 text-center uppercase tracking-tight text-[#1F5EFF]">Verified Client Testimonials</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"SettleLoans helped me close my three credit cards with a 60% waiver. The Noida team handled the harassment perfectly."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">VT</div>
-                    <div>
-                      <p className="font-black text-sm">Vikas Tyagi</p>
-                      <p className="text-xs text-gray-500">Noida Resident</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Very professional service for personal loan settlement. They saved me from a massive debt trap in Greater Noida West."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">DM</div>
-                    <div>
-                      <p className="font-black text-sm">Deepa Mittal</p>
-                      <p className="text-xs text-gray-500">Greater Noida</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Excellent legal support for loan settlement in Sector 62. They stopped the recovery calls within 24 hours."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">RK</div>
-                    <div>
-                      <p className="font-black text-sm">Rajesh Kumar</p>
-                      <p className="text-xs text-gray-500">Sector 62, Noida</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"I was skeptical about loan settlement, but SettleLoans' Noida team was very transparent. Settled my HDFC loan for 40%."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">AS</div>
-                    <div>
-                      <p className="font-black text-sm">Anjali Sharma</p>
-                      <p className="text-xs text-gray-500">Noida IT Professional</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="mt-8 text-center bg-[#1F5EFF]/5 p-4 rounded-xl border border-[#1F5EFF]/20">
-                <p className="text-sm font-black text-[#1F5EFF]">Average Rating: 4.9/5 based on 840+ verified settlements in Noida.</p>
-              </div>
-            </section>
+            
 
             <section id="credit-score-rebuilding" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Score After Settlement in Noida</h2>
@@ -501,10 +377,6 @@ export default function NoidaLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF] text-xs">✓</span>
                        <span className="text-xs font-bold leading-tight">Surajpur Court Link</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF] text-xs">✓</span>
-                       <span className="text-xs font-bold leading-tight">600+ NCR Successes</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF] text-xs">✓</span>

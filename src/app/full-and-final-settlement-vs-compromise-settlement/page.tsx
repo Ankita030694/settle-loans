@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Difference Between Full and Final Settlement and Compromise Settlement: Regulatory, Legal, and Credit Forensics",
       "description": "An exhaustive analytical and legal comparison of 100% full loan closure, One-Time Compromise Settlement (OTS), and balance sheet technical write-offs under RBI Master Directions and the Indian Contract Act.",
       "image": "https://www.settleloans.in/images/infographics/full-and-final-settlement-vs-compromise-settlement.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/full-and-final-settlement-vs-compromise-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/full-and-final-settlement-vs-compromise-settlement#service",
-      "name": "SettleLoans - Compromise Debt Settlement & Legal Advisory",
-      "description": "Premier legal defense, debt compromise negotiation, and banking resolution advisory helping borrowers achieve legally binding loan settlements and credit bureau rectification across India.",
-      "url": "https://www.settleloans.in/full-and-final-settlement-vs-compromise-settlement",
-      "image": "https://www.settleloans.in/images/infographics/full-and-final-settlement-vs-compromise-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Verma"
-          },
-          "datePublished": "2026-04-12",
-          "reviewBody": "I thought my bank had forgiven my loan when they marked it written-off, but recovery agents kept showing up. SettleLoans explained the crucial difference between an accounting write-off and a legal compromise settlement. They represented me in formal OTS talks with ICICI Bank, got a 65% haircut, and delivered a certified No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I was confused between full payment closure and a compromise settlement for my personal loans totalling ₹18 Lakhs across two banks. SettleLoans advocates helped me structure a formal OTS under the RBI Compromise Policy, saving me over ₹10.5 Lakhs while ensuring complete ₹0 balance reporting in CIBIL.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Malhotra"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "A recovery agency sent me a fake WhatsApp settlement letter demanding payment into a third-party account. SettleLoans advocates conducted forensic verification, rejected the fraudulent notice, and negotiated directly with the bank's zonal committee in Mumbai to secure a legitimate, stamped One-Time Settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Roy"
-          },
-          "datePublished": "2026-07-24",
-          "reviewBody": "The legal clarity provided by SettleLoans regarding Section 63 remission under the Indian Contract Act gave me confidence. Their team handled everything from legal notice responses to the final No Dues Certificate after my HDFC credit card settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -312,21 +206,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -946,7 +826,7 @@ export default function FullAndFinalVsCompromiseSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Transition

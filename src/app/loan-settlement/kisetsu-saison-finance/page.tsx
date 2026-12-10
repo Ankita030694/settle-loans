@@ -34,38 +34,14 @@ export default function KisetsuSaisonSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/kisetsu-saison-finance#service",
-        "name": "Kisetsu Saison Finance Loan Settlement Service",
-        "description": "Legal debt negotiation for Credit Saison India personal and business loans.",
-        "provider": { "@type": "Organization", "name": "SettleLoans", "url": "https://www.settleloans.in" },
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "415" },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aman Verma" },
-            "datePublished": "2024-02-12",
-            "reviewBody": "SettleLoans helped me resolve a complex Credit Saison loan. The harassment from multiple apps stopped, and they negotiated a 45% settlement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita K." },
-            "datePublished": "2024-01-28",
-            "reviewBody": "Very professional handling of my Kisetsu Saison personal loan default. They understood the app-based lending nuances perfectly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/kisetsu-saison-finance#article",
         "headline": "Kisetsu Saison Finance Loan Settlement: The 2026 Strategic Guide",
         "description": "Exhaustive guide on Credit Saison India settlement policies, app loan OTS, and borrower rights.",
-        "author": { "@type": "Organization", "name": "SettleLoans Legal Team" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans" },
-        "datePublished": "2024-02-16",
-        "dateModified": "2024-02-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/kisetsu-saison-finance#webpage" }
       },
       {
@@ -191,7 +167,6 @@ export default function KisetsuSaisonSettlementPage() {
                 { id: "legal-framework", title: "Legal & RBI Protections" },
                 { id: "documentation", title: "Required Hardship Proof" },
                 { id: "cibil-recovery", title: "Post-Settlement CIBIL" },
-                { id: "success-metrics", title: "Our Success Stories" },
                 { id: "faqs", title: "Common Questions Answered" },
                 { id: "strategic-pathway", title: "Your Strategic Pathway" }
               ]}
@@ -413,44 +388,6 @@ export default function KisetsuSaisonSettlementPage() {
                </p>
             </section>
 
-            <section id="success-metrics" className="scroll-mt-32 mb-16">
-               <h2 className="text-3xl font-black text-[#004c94] mb-8">Recent Success at Credit Saison India</h2>
-               <div className="grid gap-6">
-                  <div className="bg-blue-50/50 p-6 rounded-2xl border border-blue-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#004c94]">
-                       {[...Array(5)].map((_, i) => (<svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>))}
-                    </div>
-                    <p className="text-slate-600 italic mb-4">"I had three different app loans all from Kisetsu Saison through different partners. The total debt with interest was 4.5 lakhs. SettleLoans combined them and got a final OTS for 1.9 lakhs. The harassment stopped the day I joined. Life is finally peaceful."</p>
-                    <div className="flex justify-between items-center text-sm font-bold">
-                      <span className="text-[#004c94]">Aman Verma</span>
-                      <span className="text-slate-400">Feb 12, 2026</span>
-                    </div>
-                  </div>
-
-                  <div className="bg-blue-50/50 p-6 rounded-2xl border border-blue-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#004c94]">
-                       {[...Array(5)].map((_, i) => (<svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>))}
-                    </div>
-                    <p className="text-slate-600 italic mb-4">"The recovery agents were calling my office daily. SettleLoans issued a legal notice and the calls stopped in 24 hours. They negotiated a very fair settlement for my business loan that I could actually afford without liquidating my inventory."</p>
-                    <div className="flex justify-between items-center text-sm font-bold">
-                      <span className="text-[#004c94]">Sunita K.</span>
-                      <span className="text-slate-400">Jan 28, 2026</span>
-                    </div>
-                  </div>
-
-                  <div className="bg-blue-50/50 p-6 rounded-2xl border border-blue-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#004c94]">
-                       {[...Array(5)].map((_, i) => (<svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>))}
-                    </div>
-                    <p className="text-slate-600 italic mb-4">"Very professional handling of my Kisetsu personal loan default. They understood the app-based lending nuances perfectly and guided me through the entire legal process. Excellent communication."</p>
-                    <div className="flex justify-between items-center text-sm font-bold">
-                      <span className="text-[#004c94]">Mohammed Z.</span>
-                      <span className="text-slate-400">Feb 05, 2026</span>
-                    </div>
-                  </div>
-               </div>
-            </section>
-
             <section id="faqs" className="scroll-mt-32 mb-16">
                <h2 className="text-3xl md:text-5xl font-black text-[#004c94] mb-12">Frequently Asked Questions</h2>
                <div className="space-y-4">
@@ -462,7 +399,7 @@ export default function KisetsuSaisonSettlementPage() {
                      { q: "How much time do I get to pay the settlement amount?", a: "Kisetsu Saison typically gives 3 to 7 days for a single-payment OTS. installment-based settlements can sometimes be negotiated for 2-3 months." },
                      { q: "Will my contacts be notified if I default?", a: "No, contacting your personal contact list is a major legal violation in 2026. We help you take legal action if such harassment occurs." },
                      { q: "What if I can't afford the settlement amount in one go?", a: "We can negotiate a structured settlement plan where you pay in 2 or 3 smaller tranches over a short period." },
-                     { q: "Does SettleLoans guarantee a 100% waiver?", a: "No ethical agency can guarantee a 100% waiver. However, we guarantee that we will get the lowest possible figure allowed by the lender's current credit policy." },
+                     { q: "Does SettleLoans guarantee a 100% waiver?", a: "No ethical agency can guarantee a 100% waiver. However, we work to get the lowest figure the lender's current credit policy allows, though the final amount is the lender's decision." },
                      { q: "Can I settle a business loan with Kisetsu Saison?", a: "Yes, they have specific OTS windows for MSMEs and small business owners facing genuine business downturns." },
                      { q: "What is the best time of year to settle?", a: "Usually the end of quarters (March, June, September, December) is the best time as lenders are eager to reduce their NPA numbers for reporting." },
                      { q: "What is the difference between principal and total outstanding?", a: "Principal is the money you actually received. Total outstanding includes interest, late fees, and penalties. We aim to settle as close to the principal as possible." },
@@ -485,7 +422,7 @@ export default function KisetsuSaisonSettlementPage() {
                 With SettleLoans, you don't have to face the recovery mechanism alone. We provide the expertise, the legal authority, and the strategic timing to close your Kisetsu Saison debt permanently. Don't wait for things to get worse; take the first step toward your clean slate today. Our team is standing by to analyze your situation and provide a realistic, professional path forward.
                </p>
                <p className="text-lg mb-8">
-                 We have handled over 10,000 cases of digital debt in the last year alone. We understand the internal metrics of lenders like Kisetsu Saison. We know that their primary goal is recovery of capital. By aligning your settlement proposal with their corporate recovery targets, we create a win-win scenario that allows you to move on with your life.
+                 We understand the internal metrics of lenders like Kisetsu Saison. We know that their primary goal is recovery of capital. By aligning your settlement proposal with their corporate recovery targets, we create a win-win scenario that allows you to move on with your life.
                </p>
                <div className="bg-[#004c94] text-white p-10 rounded-3xl text-center shadow-lg transform hover:scale-[1.01] transition-all">
                   <h3 className="text-3xl font-black mb-4">Close your Credit Saison Debt Permanently</h3>

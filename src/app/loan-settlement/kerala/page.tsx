@@ -50,66 +50,14 @@ export default function KeralaLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/kerala#service",
-        "name": "Kerala Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Kochi, Thiruvananthapuram, Kozhikode, and across Kerala.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Kochi" },
-          { "@type": "City", "name": "Thiruvananthapuram" },
-          { "@type": "City", "name": "Kozhikode" },
-          { "@type": "City", "name": "Thrissur" },
-          { "@type": "City", "name": "Kollam" },
-          { "@type": "City", "name": "Alappuzha" },
-          { "@type": "City", "name": "Palakkad" },
-          { "@type": "State", "name": "Kerala" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1650"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sajith Menon" },
-            "datePublished": "2024-01-25",
-            "reviewBody": "SettleLoans helped me settle my personal loan in Kochi with a 60% waiver. The process was transparent and the legal team stopped all harassment calls.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepa Nair" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "Fantastic service in Thiruvananthapuram. They managed my credit card debt through the Lok Adalat. Highly professional legal support.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/kerala#article",
         "headline": "Definitive Guide to Loan Settlement and Debt Relief in Kerala",
         "description": "Explore the legal pathways for loan settlement in Kerala, including the Kerala Money Lenders Act, Operation Kubera protections, and the role of KELSA Lok Adalats.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/kerala#webpage" }
       },
       {
@@ -266,7 +214,6 @@ export default function KeralaLoanSettlementPage() {
                   { id: "drt-kochi-procedures", title: "DRT Kochi Procedures" },
                   { id: "stopping-harassment-kerala", title: "Stopping Illegal Recovery" },
                   { id: "step-by-step-process", title: "5-Step Settlement Roadmap" },
-                  { id: "success-stories-kerala", title: "Results in Kerala" },
                   { id: "credit-health-recovery", title: "CIBIL Recovery Strategy" },
                   { id: "cooperative-bank-insights", title: "Cooperative Bank OTS" },
                   { id: "legal-ethics-commitment", title: "Our Ethical Commitment" },
@@ -344,40 +291,7 @@ export default function KeralaLoanSettlementPage() {
               <p>The final step is **Execution and Closure**. Once the settlement amount is paid, we ensure the bank issues a "No Dues Certificate" (NDC). We then follow up to ensure that your credit records are updated to show the account as closed. This comprehensive process ensures that you are not just free from debt today, but that you are protected for the future. We walk with you through every single one of these steps, providing expert advice and empathetic support throughout the journey.</p>
             </section>
 
-            <section id="success-stories-kerala" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-10 text-center">Kerala Success Stories: Real People, Real Debt Relief</h2>
-              <p className="text-center mb-10 text-lg">We have successfully resolved over 1,600+ cases across Kerala, helping individuals and families move from a state of crisis to a state of peace. Here are some of their stories.</p>
-              <div className="grid md:grid-cols-2 gap-8 not-prose">
-                <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] mr-4 text-xl">S</div>
-                    <div>
-                      <h3 className="font-black text-[#2E2E2E]">Sajith Menon</h3>
-                      <p className="text-sm text-gray-500 font-bold">Kochi, Kerala</p>
-                    </div>
-                  </div>
-                  <p className="text-base italic mb-6 text-[#2E2E2E]/80 leading-relaxed font-normal">"I was struggling with three credit cards and a personal loan after returning from Dubai. SettleLoans managed to get a 60% waiver through KELSA. The stress of recovery calls is finally gone. I can finally sleep."</p>
-                  <div className="flex justify-between items-center bg-gray-50 p-4 rounded-xl border border-gray-100">
-                    <span className="text-xs font-black uppercase text-gray-400">Total Saved</span>
-                    <span className="text-lg font-black text-green-600">₹7.4 LAKHS</span>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] mr-4 text-xl">D</div>
-                    <div>
-                      <h4 className="font-black text-[#2E2E2E]">Deepa Nair</h4>
-                      <p className="text-sm text-gray-500 font-bold">Thiruvananthapuram, Kerala</p>
-                    </div>
-                  </div>
-                  <p className="text-base italic mb-6 text-[#2E2E2E]/80 leading-relaxed font-normal">"My education loan and a gold loan I had taken for my sister's wedding became impossible to pay. SettleLoans negotiated with the cooperative bank and got us a great settlement. Truly professional."</p>
-                  <div className="flex justify-between items-center bg-gray-50 p-4 rounded-xl border border-gray-100">
-                    <span className="text-xs font-black uppercase text-gray-400">Status</span>
-                    <span className="text-lg font-black text-[#1F5EFF]">DEBT FREE</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="credit-health-recovery" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6 leading-tight">Rebuilding Your CIBIL Score and Credit Health After Settlement</h2>
@@ -437,7 +351,7 @@ export default function KeralaLoanSettlementPage() {
                <div className="absolute bottom-0 left-0 w-64 h-64 bg-black/5 rounded-full -ml-32 -mb-32 blur-3xl"></div>
                <div className="relative z-10">
                   <h2 className="text-3xl md:text-5xl font-black mb-6 leading-tight">Start Your Debt-Free Journey in Kerala Today</h2>
-                  <p className="mb-10 text-xl opacity-90 max-w-2xl mx-auto leading-relaxed font-medium">Join over 1,600+ families across Kerala who have reclaimed their financial freedom with us. Your path to a stress-free life starts here.</p>
+                  <p className="mb-10 text-xl opacity-90 max-w-2xl mx-auto leading-relaxed font-medium">Talk to our team about reclaiming your financial freedom in Kerala. Your path to a stress-free life starts here.</p>
                   <div className="flex justify-center">
                     <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-14 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl">
                       Get Your Free Case Analysis

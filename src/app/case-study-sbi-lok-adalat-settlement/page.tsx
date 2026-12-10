@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "SBI Lok Adalat Settlement Case Study: How a ₹12 Lakh Loan Default Was Resolved for ₹5.4 Lakhs",
       "description": "A comprehensive empirical case study detailing how an MSME proprietor settled a ₹12,00,000 State Bank of India default for ₹5,40,000 (a 55% haircut) via National Lok Adalat conciliation.",
       "image": "https://www.settleloans.in/images/infographics/case-study-sbi-lok-adalat-settlement.jpg",
-      "datePublished": "2026-08-22T12:36:18+05:30",
-      "dateModified": "2026-08-22T12:36:18+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-sbi-lok-adalat-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-sbi-lok-adalat-settlement#service",
-      "name": "SettleLoans - SBI Lok Adalat Debt Settlement & Dispute Resolution",
-      "description": "Expert advocate representation and financial conciliation services for distressed borrowers facing State Bank of India loan defaults, Lok Adalat notices, and recovery disputes.",
-      "url": "https://www.settleloans.in/case-study-sbi-lok-adalat-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-sbi-lok-adalat-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikram Verma"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "When I received a National Lok Adalat notice from SBI for my ₹12 Lakh unpaid loan, I was terrified of being arrested or losing my small factory machinery. SettleLoans advocates guided me through the entire legal reality, prepared my hardship balance sheet, and represented me before the Lok Adalat judicial bench. SBI approved a final consent award of ₹5.4 Lakhs. Received the official court decree and ₹0 NDC within 30 days without any recovery agent intimidation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Narang"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "State Bank of India collection agents were constantly calling my family and threatening legal attachment for an ₹8.5 Lakh defaulted personal loan. SettleLoans immediately issued an anti-harassment legal notice and represented me at the Pune District Lok Adalat session. We concluded a formal compromise at ₹3.8 Lakhs with a 55% waiver. Outstanding legal support.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Kulkarni"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "I was overwhelmed by legal notices from SBI under Section 138 and Section 25 PSSA. SettleLoans handled the legal replies and represented my case before the Lok Adalat conciliators. The entire debt was settled for a single lump-sum payment of 48% of the principal, and all legal notices were formally withdrawn on the spot.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "The Lok Adalat settlement process with SBI seemed daunting until SettleLoans took charge. Their advocates structured our medical hardship dossier, negotiated directly with the SBI AGM at the Adalat bench, and secured a formal settlement decree with zero hidden clauses. Highly recommended for anyone fearing PSU bank legal notices.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,26 +171,12 @@ const jsonLdGraph = {
           "name": "How long does SBI take to issue the No Dues Certificate (NDC) after Lok Adalat payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, commercial banks including SBI are mandated to issue the formal No Dues Certificate (NDC) / Loan Closure Certificate within 30 calendar days of receiving full settlement funds. If the bank fails to issue the NDC within 30 days, it is liable to pay statutory compensation of ₹5,000 per day of delay to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 Sep 2023) covers the return of pledged property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. After a Lok Adalat payment, insist on a written NDC or Loan Closure Certificate from SBI and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

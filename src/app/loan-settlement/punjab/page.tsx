@@ -50,60 +50,14 @@ export default function PunjabLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/punjab#service",
-        "name": "Punjab Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Punjab.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "State",
-          "name": "Punjab"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1580"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans helped me settle my bank debts in Ludhiana. The legal team was very supportive during the Lok Adalat session at the district court.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kamal Preet" },
-            "datePublished": "2023-12-15",
-            "reviewBody": "The constant calls from recovery agents stopped immediately after I joined SettleLoans. Their team in Punjab is very professional and efficient.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/punjab#article",
         "headline": "Complete Guide to Loan Settlement in Punjab | Laws and Procedures",
         "description": "A comprehensive guide on how loan settlement works in Punjab, covering PSLSA rules, legal help, Lok Adalats, and the 2016 Agricultural Debt Act.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/punjab#webpage" }
       },
       {
@@ -283,7 +237,6 @@ export default function PunjabLoanSettlementPage() {
                   { id: "arhtiya-debt-loop", title: "Arhtiya-Bank Debt Loop" },
                   { id: "settlement-roadmap-pj", title: "Punjab Settlement Roadmap" },
                   { id: "cibil-recovery-pj", title: "CIBIL Recovery in Punjab" },
-                  { id: "success-stories-pj", title: "Punjab Success Stories" },
                   { id: "faqs", title: "FAQs" }
                 ]}
               />
@@ -311,7 +264,7 @@ export default function PunjabLoanSettlementPage() {
 
             <section id="kcc-crisis" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">The Crisis of Agricultural Debt and Kisan Credit Cards (KCC)</h2>
-              <p>Agricultural debt is perhaps the most critical financial issue in Punjab. Despite being the breadbasket of India, the state's farming community is under immense strain. The Kisan Credit Card (KCC) scheme, while intended to support productivity, has seen a sharp rise in outstanding amounts. Recent data shows that even as the number of active KCC accounts has normalized, the amount of debt per card has increased significantly.</p>
+              <p>Agricultural debt is perhaps the most critical financial issue in Punjab. Despite being the breadbasket of India, the state's farming community is under immense strain. The Kisan Credit Card (KCC) scheme, while intended to support productivity, has seen a sharp rise in outstanding amounts. Many farming households now carry larger balances on each KCC account than before.</p>
               <p>This indicates that farmers are taking on larger loans per acre to manage rising input costs and personal expenditures. In districts like Sangrur, Bathinda, and Mansa, the debt per farm household is among the highest in the country. When crops fail or prices fluctuate, these farmers find themselves at the mercy of both institutional lenders and informal commission agents (arhtiyas).</p>
               <p>Loan settlement for KCC and other agricultural loans requires a specialized understanding of the Punjab Settlement of Agricultural Indebtedness Act, 2016. This Act provides a framework for fair resolution through specialized tribunals and forums. We guide farmers through these legal avenues, helping them negotiate with commercial and cooperative banks to waive off accumulated interest and penalties, allowing them to start fresh without the shadow of a default.</p>
             </section>
@@ -400,34 +353,7 @@ export default function PunjabLoanSettlementPage() {
               <p>The final step is 'Formal Settlement and Closure.' We ensure that every agreement is documented in a 'Full and Final Settlement' letter issued by the bank. We advise our clients to make payments only after receiving this legal guarantee. Once the payment is made, we follow up to ensure you receive the 'No Dues Certificate' and that the account status is updated with credit bureaus like CIBIL. This meticulous attention to detail ensures that your debt is closed not just in the bank's books, but in every legal sense.</p>
             </section>
 
-            <section id="success-stories-pj" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Punjab Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have successfully helped over 1500+ families across Punjab reclaim their financial lives. Here are a few notable success stories from the region.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">V</div>
-                    <div>
-                      <h3 className="font-bold">Vikram Singh</h3>
-                      <p className="text-xs text-gray-500">Ludhiana, Punjab</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I was struggling with multiple personal loans in Ludhiana. SettleLoans took over my cases and negotiated a 60% waiver. The process was transparent and the legal team was excellent."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹12.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">K</div>
-                    <div>
-                      <h4 className="font-bold">Kamal Preet</h4>
-                      <p className="text-xs text-gray-500">Amritsar, Punjab</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"The constant harassment from credit card agents had made my life miserable. SettleLoans provided me legal protection and settled my debt for a manageable amount. Highly recommended."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery-pj" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Health in Punjab Post-Settlement</h2>
@@ -502,10 +428,6 @@ export default function PunjabLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>
                        <span className="text-xs font-bold">Expertise in PSLSA Procedures</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF]">✓</span>
-                       <span className="text-xs font-bold">1500+ Punjab Success Stories</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>

@@ -119,137 +119,16 @@ const jsonLdGraph = {
       "headline": "CIBIL Score Kaise Sudhare Settlement Ke Baad: From 550 to 750+ Strategic Roadmap",
       "description": "An exhaustive technical analysis of post-settlement credit bureau dynamics under RBI Master Directions and CICRA 2005, guiding borrowers through NDC verification, secured card utilization, and legal status upgrades.",
       "image": "https://www.settleloans.in/images/infographics/cibil-score-kaise-sudhare-settlement-ke-baad.jpg",
-      "datePublished": "2026-08-26T09:00:00+05:30",
-      "dateModified": "2026-08-26T09:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cibil-score-kaise-sudhare-settlement-ke-baad#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer support",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/cibil-score-kaise-sudhare-settlement-ke-baad#service",
-      "name": "SettleLoans Credit Rebuilding & Legal Debt Resolution Advisory",
-      "description": "Specialized legal consultation and credit repair advisory assisting Indian consumers in resolving banking defaults, disputing bureau discrepancies, and systematically rebuilding credit scores to 750+.",
-      "url": "https://www.settleloans.in/cibil-score-kaise-sudhare-settlement-ke-baad",
-      "image": "https://www.settleloans.in/images/infographics/cibil-score-kaise-sudhare-settlement-ke-baad.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "After settling my credit card debt, my CIBIL score plummeted to 560 and my loan accounts showed incorrect overdue balances. SettleLoans guided me through verifying my No Dues Certificate, filing an online CICRA dispute with TransUnion CIBIL, and using a secured FD card. Within 16 months, my CIBIL reached 764 and I secured a car loan at prime rates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "I thought my credit score was ruined permanently after a personal loan settlement. The legal and credit team at SettleLoans explained the exact difference between Settled and Closed remarks, drafted a settlement waiver audit, and showed me how to maintain a 20% utilization on an FD-backed card. My score improved from 580 to 752 in just over a year.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Gupta"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "The bank failed to report my zero balance to Experian and CIBIL even four months after I paid my OTS amount. SettleLoans advocates issued a formal notice under Section 21 of CICRA 2005. The bureau updated my outstanding balance to zero within 25 days. Outstanding legal and credit advisory!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Clear, practical, and highly analytical guidance. Following their disciplined step-by-step credit rebuilding protocol, I avoided high-interest fintech traps and built a rock-solid repayment history. My CIBIL is now 778, completely overcoming my past settlement history.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/cibil-score-kaise-sudhare-settlement-ke-baad#faq",
@@ -744,7 +623,7 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
                   Loan settlement ke baad sabse badi samasya yeh hoti hai ki conventional banks aapko fresh unsecured credit card ya personal loan dene se seedhe inkaar kar dete hain, kyu ki automated risk engines 550 CIBIL score par application reject kar dete hain. Is vicious cycle ko todne ka ekmatra proven instrument hai: <strong>Secured Credit Card against Fixed Deposit (FD)</strong>.
                 </p>
                 <p>
-                  Secured credit card ek 100% guaranteed approval financial product hota hai. Isme aap bank mein ek choti fixed deposit (jaise ₹20,000 se ₹50,000) open karte hain, aur bank us FD ka 80% se 90% credit limit ke roop mein card issue kar deta hai. Chuki bank ke paas aapki FD ka lien / collateral hota hai, isliye credit history ya CIBIL score check kiye bina card turant sanction ho jata hai.
+                  Secured credit card aam taur par aasani se approve hone wala financial product hota hai. Isme aap bank mein ek choti fixed deposit (jaise ₹20,000 se ₹50,000) open karte hain, aur bank us FD ka 80% se 90% credit limit ke roop mein card issue kar deta hai. Chuki bank ke paas aapki FD ka lien / collateral hota hai, isliye credit history ya CIBIL score check kiye bina card turant sanction ho jata hai.
                 </p>
                 <p>
                   Yeh card aapke credit score ko kaise boost karta hai?
@@ -879,7 +758,7 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
                     <tr className="border-b border-slate-200">
                       <td className="p-3 border-r border-slate-200 font-semibold text-slate-900">FD Secured Card + CUR Discipline</td>
                       <td className="p-3 border-r border-slate-200 text-emerald-700 font-semibold">100% RBI &amp; CICRA Compliant</td>
-                      <td className="p-3 border-r border-slate-200">Steady &amp; Guaranteed (12–18 Months)</td>
+                      <td className="p-3 border-r border-slate-200">Steady (typically 12–18 Months)</td>
                       <td className="p-3 border-r border-slate-200 text-emerald-700 font-semibold">Zero Risk</td>
                       <td className="p-3 font-semibold text-slate-800">Score reaches 750+; Prime Credit Rebuilt</td>
                     </tr>
@@ -1102,13 +981,13 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹10 Lakh Loan Settlement
                 </Link>
                 <Link
-                  href="/5-lakh-personal-loan-settlement"
+                  href="/5-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹5 Lakh Loan Settlement
@@ -1132,25 +1011,25 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
                   Credit Card Settlement Guide
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   SBI Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Bajaj Finance Settlement
@@ -1234,11 +1113,11 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Zero-Balance NDC Audit:</strong> Guaranteed forensic audit of stamped bank closure certificates.</span>
+                  <span><strong>Zero-Balance NDC Audit:</strong> Forensic audit of stamped bank closure certificates.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Resolved:</strong> Trusted by 12,000+ borrowers across all 28 Indian states.</span>
+                  <span><strong>In-House Advocates:</strong> Settlement and credit report support for borrowers across India.</span>
                 </div>
               </div>
             </div>

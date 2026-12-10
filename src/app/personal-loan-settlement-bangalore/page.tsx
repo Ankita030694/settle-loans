@@ -81,14 +81,8 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Personal Loan Settlement Company Bangalore",
-          "item": "https://www.settleloans.in/personal-loan-settlement-bangalore"
+          "item": "https://www.settleloans.in/loan-settlement/bengaluru"
         }
       ]
     },
@@ -98,38 +92,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Company Bangalore: Tech Corridor Legal Defense & 40%–70% OTS Debt Relief",
       "description": "An authoritative legal and financial guide for distressed salaried tech professionals and entrepreneurs in Bangalore. Learn court jurisdiction dynamics in Mayo Hall, City Civil Court, ACMM Nrupathunga Road, Section 171 banker lien defenses, KSLSA Lok Adalat settlement mechanics, and how seasoned Bangalore advocates secure 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bangalore.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-bangalore#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-bangalore#faq",
@@ -204,95 +176,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Never hand over cash to collection agents or transfer money into third-party settlement accounts. A legitimate settlement requires an official Settlement Sanction Letter issued on the bank's corporate letterhead, digitally signed by an authorized Zonal Credit Manager from the bank's Bangalore SARB or Regional Office. Settlement payments must be deposited directly into your designated loan account via NEFT/RTGS, followed by an official ₹0 No Dues Certificate (NDC) and updated credit registry records."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-bangalore#service",
-      "name": "SettleLoans - Personal Loan Settlement Company Bangalore & Legal Defense",
-      "description": "Premier debt settlement advisory, tech corridor legal defense, and KSLSA Lok Adalat representation for IT professionals, salaried executives, and founders facing loan defaults across Bangalore, Whitefield, Electronic City, and ORR.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-bangalore",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bangalore.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Outer Ring Road, Kadubeesanahalli, Marathahalli",
-        "addressLocality": "Bangalore",
-        "addressRegion": "Karnataka",
-        "postalCode": "560103",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1820",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Working as a lead engineer at a multinational tech firm in Bellandur, I was hit by sudden health complications while managing ₹22 Lakhs in personal loans and credit cards. SettleLoans assigned a senior Bangalore advocate who shielded my payroll account from Section 171 banker liens, stopped workplace harassment, and secured a 62% OTS waiver via KSLSA Lok Adalat. Outstanding legal protection.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Hegde"
-          },
-          "datePublished": "2026-07-09",
-          "reviewBody": "Recovery agents from an aggressive NBFC were attempting to enter my gated community in Whitefield. SettleLoans issued a statutory Cease-and-Desist notice citing RBI guidelines within 24 hours. The harassment ceased immediately, and their team negotiated a clean OTS reducing my ₹9.5 Lakh debt to ₹3.8 Lakhs with an official ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep Rao"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Received a Section 138 summons from the Mayo Hall Court for an HDFC personal loan. The SettleLoans advocate handled bail seamlessly at the first appearance, challenged the bank's interest compounding, and structured a one-time settlement at Lok Adalat. The criminal summons was compounded and dismissed without any hassle.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Kulkarni"
-          },
-          "datePublished": "2026-08-12",
-          "reviewBody": "Following a startup shutdown in Koramangala, servicing multiple unsecured lines became impossible. SettleLoans consolidated my cases across Mayo Hall and City Civil Courts, negotiated directly with the bank's Bangalore Zonal Stressed Assets Committee, and saved me over ₹16 Lakhs in principal and penalties.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
           }
         }
       ]

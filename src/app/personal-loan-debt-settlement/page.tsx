@@ -39,21 +39,10 @@ export default function PersonalLoanDebtSettlementPage() {
     "@type": "Article",
     "headline": "Personal Loan Debt Settlement vs Consolidation in India",
     "description": "Comprehensive guide on personal loan debt settlement versus debt consolidation in India. Learn the key differences, legal implications, and best practices.",
-    "author": {
-      "@type": "Person",
-      "name": "Ashish Jhangra",
-      "url": "https://www.settleloans.in/authors/ashish-jhangra"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "SettleLoans",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/images/logo.png"
-      }
-    },
-    "datePublished": new Date().toISOString(),
-    "dateModified": new Date().toISOString(),
+    "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+    "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+    "datePublished": "2026-08-17",
+    "dateModified": "2026-10-27",
   };
 
   return (

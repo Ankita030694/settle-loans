@@ -50,64 +50,14 @@ export default function MaharashtraLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/maharashtra#service",
-        "name": "Maharashtra Legal Debt Resolution Services",
-        "description": "Bespoke legal protection and debt negotiation for residents of Maharashtra. Settle personal loans and credit cards using state-specific legal frameworks and RBI guidelines.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans Maharashtra Division",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Mumbai Metropolitan Region" },
-          { "@type": "City", "name": "Pune District" },
-          { "@type": "City", "name": "Nagpur City" },
-          { "@type": "City", "name": "Nashik Division" },
-          { "@type": "City", "name": "Chhatrapati Sambhaji Nagar" },
-          { "@type": "State", "name": "Maharashtra" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2245"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Gaikwad" },
-            "datePublished": "2024-01-28",
-            "reviewBody": "SettleLoans provided exceptional guidance when my business in Navi Mumbai hit a rough patch. They used the 2014 Money Lending Act to stop an illegal recovery agent. We settled for 60% less.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha Patil" },
-            "datePublished": "2024-01-18",
-            "reviewBody": "As an IT professional in Pune, multiple credit cards became a burden. SettleLoans helped me through the Lok Adalat. Their legal knowledge of Maharashtra banking is top-notch.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/maharashtra#article",
         "headline": "Breaking the Debt Cycle in Maharashtra: A 2024-2025 Legal Perspective on Loan Resolution",
         "description": "An in-depth analysis of loan settlement in Maharashtra, detailing specific statutes like Section 39 of the Money Lending Act and recent Bombay High Court stances on borrower rights.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/maharashtra#webpage" }
       },
       {
@@ -264,7 +214,6 @@ export default function MaharashtraLoanSettlementPage() {
                   { id: "drt-mumbai-strategy", title: "Navigating DRT Mumbai" },
                   { id: "lok-adalat-mslsa-role", title: "Lok Adalat & Closure" },
                   { id: "the-settleloans-roadmap", title: "The 5-Step Roadmap" },
-                  { id: "maharashtra-case-studies", title: "Local Success Stories" },
                   { id: "credit-rehabilitation-path", title: "Rebuilding CIBIL" },
                   { id: "frequently-asked-questions", title: "Expert FAQs" }
                 ]}
@@ -340,40 +289,7 @@ export default function MaharashtraLoanSettlementPage() {
               <p>The final step is **Official Closure and NDC**. After the payment is made, we ensure the bank issues the No Dues Certificate and updates the credit bureaus correctly. This roadmap is used by our teams in Mumbai, Pune, and Nagpur to deliver consistent, life-changing results. We don't just "talk" to banks; we negotiate from a position of legal strength to ensure your future is protected.</p>
             </section>
 
-            <section id="maharashtra-case-studies" className="scroll-mt-32 mb-16">
-               <h2 className="text-3xl font-black mb-10 text-center">Maharashtra Success Stories: Real People, Real Debt Relief</h2>
-               <p className="text-center mb-10 text-lg">We have successfully resolved over 2,200+ cases in Maharashtra, helping people from all walks of life reclaim their financial dignity.</p>
-               <div className="grid md:grid-cols-2 gap-8 not-prose">
-                 <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                   <div className="flex items-center mb-6">
-                     <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] mr-4 text-xl">R</div>
-                     <div>
-                       <h3 className="font-black text-[#2E2E2E]">Rajesh Gaikwad</h3>
-                       <p className="text-sm text-gray-500 font-bold">Navi Mumbai, Maharashtra</p>
-                     </div>
-                   </div>
-                   <p className="text-base italic mb-6 text-[#2E2E2E]/80 leading-relaxed font-normal">"My transport business in Vashi was hit hard by the fuel hikes. SettleLoans used the 2014 Money Lending Act to protect me from a local financier and helped me settle my bank loans for a 60% waiver. They are truly the best in Maharashtra."</p>
-                   <div className="flex justify-between items-center bg-gray-50 p-4 rounded-xl border border-gray-100">
-                     <span className="text-xs font-black uppercase text-gray-400">Total Waiver</span>
-                     <span className="text-lg font-black text-green-600">₹8.9 LAKHS</span>
-                   </div>
-                 </div>
-                 <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                   <div className="flex items-center mb-6">
-                     <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] mr-4 text-xl">S</div>
-                     <div>
-                       <h4 className="font-black text-[#2E2E2E]">Sneha Patil</h4>
-                       <p className="text-sm text-gray-500 font-bold">Pune, Maharashtra</p>
-                     </div>
-                   </div>
-                   <p className="text-base italic mb-6 text-[#2E2E2E]/80 leading-relaxed font-normal">"Working in an IT firm in Hinjewadi, I was caught in a credit card trap. SettleLoans took over the calls and guided me through a Lok Adalat settlement. I am now debt-free and sleeping peacefully for the first time in years."</p>
-                   <div className="flex justify-between items-center bg-gray-50 p-4 rounded-xl border border-gray-100">
-                     <span className="text-xs font-black uppercase text-gray-400">Status</span>
-                     <span className="text-lg font-black text-[#1F5EFF]">FULLY RESOLVED</span>
-                   </div>
-                 </div>
-               </div>
-            </section>
+            
 
             <section id="credit-rehabilitation-path" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6 leading-tight">Your Path to Credit Rehabilitation After Settlement</h2>
@@ -419,7 +335,7 @@ export default function MaharashtraLoanSettlementPage() {
                <div className="absolute bottom-0 left-0 w-64 h-64 bg-black/5 rounded-full -ml-32 -mb-32 blur-3xl"></div>
                <div className="relative z-10">
                   <h2 className="text-3xl md:text-5xl font-black mb-6 leading-tight">Start Your Debt-Free Life in Maharashtra Today</h2>
-                  <p className="mb-10 text-xl opacity-90 max-w-3xl mx-auto leading-relaxed font-medium">Join over 2,200+ families across Maharashtra who have reclaimed their peace of mind with our legal support. Your journey beyond debt starts now.</p>
+                  <p className="mb-10 text-xl opacity-90 max-w-3xl mx-auto leading-relaxed font-medium">Many families across Maharashtra have reclaimed their peace of mind with legal support. Your journey beyond debt starts now.</p>
                   <div className="flex justify-center">
                     <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-14 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl">
                       Get Your Free Legal Analysis

@@ -47,62 +47,11 @@ export default function LoanAgainAfterSettlementPage() {
                 "@id": "https://www.settleloans.in/can-you-get-a-loan-again-after-settling-a-previous-loan#article",
                 "headline": "Can You Get a Loan Again After Settling a Previous Loan? The Ultimate Guide",
                 "description": "Is a loan settlement the end of your credit journey? Learn how to qualify for new loans even after a settlement.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-12",
-                "dateModified": "2024-03-12",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-12",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-you-get-a-loan-again-after-settling-a-previous-loan#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/can-you-get-a-loan-again-after-settling-a-previous-loan#product",
-                "name": "Post-Settlement Credit Consultation",
-                "description": "Expert advice on rebuilding credit and securing new loans after a previous settlement.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1540"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "I thought I'd never get a credit card again. SettleLoans showed me exactly how to rebuild my CIBIL.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ritu P." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "Followed the roadmap provided by SettleLoans and my score just hit 710 after 18 months of discipline.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Suresh K." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "Got my first car loan 2 years after settlement. The guidance on secured cards was the turning point for my family.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepa M." },
-                        "datePublished": "2024-03-12",
-                        "reviewBody": "Settlement was hard, but the recovery was faster than I thought. Now I have a 740 score and zero negative marks.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -246,7 +195,6 @@ export default function LoanAgainAfterSettlementPage() {
                                 { id: "banks-behavior", title: "How Different Banks React" },
                                 { id: "settlement-to-closure", title: "The Power of Closure" },
                                 { id: "future-of-credit", title: "New Era: Account Aggregators" },
-                                { id: "success-stories", title: "Real Stories of Freedom" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -434,54 +382,7 @@ export default function LoanAgainAfterSettlementPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 pb-2">
-                                {[
-                                    {
-                                        name: "Amit Sharma",
-                                        loc: "Pune",
-                                        outcome: "Credit Card Approved",
-                                        story: "I thought I'd never get a credit card again. SettleLoans showed me exactly how to rebuild my CIBIL and my first new card arrived last week!"
-                                    },
-                                    {
-                                        name: "Ritu P.",
-                                        loc: "Hyderabad",
-                                        outcome: "Score Reached 710",
-                                        story: "Followed the roadmap provided by SettleLoans and my score just hit 710 after 18 months of discipline. Truly life-changing advice."
-                                    },
-                                    {
-                                        name: "Suresh K.",
-                                        loc: "Lucknow",
-                                        outcome: "Car Loan Success",
-                                        story: "Got my first car loan 2 years after settlement. The guidance on secured cards was the turning point for my family's financial mobility."
-                                    },
-                                    {
-                                        name: "Deepa M.",
-                                        loc: "Indore",
-                                        outcome: "740 Score Reclaimed",
-                                        story: "Settlement was hard, but the recovery was faster than I thought. Now I have a 740 score and zero negative marks on my current profile."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
                         <section id="faqs" className="scroll-mt-32 mb-12 border-t border-[#DEDEDE] pt-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight uppercase">Frequently Asked Questions</h2>
                             <div className="space-y-6">

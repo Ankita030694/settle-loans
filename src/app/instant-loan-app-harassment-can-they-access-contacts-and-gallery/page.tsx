@@ -47,69 +47,11 @@ export default function LoanAppHarassmentPage() {
         "@id": "https://www.settleloans.in/instant-loan-app-harassment-can-they-access-contacts-and-gallery#article",
         "headline": "Instant Loan App Harassment: Can They Legally Access My Contacts and Photo Gallery?",
         "description": "Learn how illegal lending apps hack your phone to steal contacts and galleries, and what immediate legal actions to take.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-22",
-        "dateModified": "2024-03-22",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/instant-loan-app-harassment-can-they-access-contacts-and-gallery#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/instant-loan-app-harassment-can-they-access-contacts-and-gallery#product",
-        "name": "Cyber-Legal Anti-Harassment Services",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert legal assistance to stop illegal loan app blackmail and file cyber complaints.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1850",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "They were blackmailing me with morphed photos. SettleLoans helped me file an FIR instantly and guided me to format my phone. The harassment stopped within a day.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya S." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "A fake loan app hacked my contacts and abused my relatives. With SettleLoans' legal experts, we filed a cyber cell complaint and completely blocked their access.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas T." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I didn't even take the loan, but the 7-day app installed malware on my phone. SettleLoans showed me the exact RBI guidelines and took over my case.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Pooja D." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "Outstanding support during a horrific blackmail crisis. The cyber experts saved my reputation.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -254,7 +196,6 @@ export default function LoanAppHarassmentPage() {
                   { id: "rbi-guidelines", title: "RBI's Strict Stance" },
                   { id: "immediate-action", title: "Immediate Survival Steps" },
                   { id: "cyber-complaint", title: "Filing a Cyber Complaint" },
-                  { id: "victim-stories", title: "Stories of Survival" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -415,7 +356,7 @@ export default function LoanAppHarassmentPage() {
               </div>
 
               <p className="text-lg leading-relaxed mb-6">
-                Blackmail and data theft are severe criminal offenses under the Information Technology (IT) Act, 2000, and the Indian Penal Code (IPC). Follow these steps to register your complaint:
+                Blackmail and data theft are severe criminal offenses under the Information Technology (IT) Act, 2000, and the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024. Follow these steps to register your complaint:
               </p>
 
               <div className="space-y-12 my-8">
@@ -452,36 +393,7 @@ export default function LoanAppHarassmentPage() {
             </section>
 
             {/* Success Stories */}
-            <section id="victim-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Victim Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { name: "Rahul M.", amt: "₹5,000 Extortion", settled: "Police FIR", desc: "They were blackmailing me with morphed photos. SettleLoans helped me file an FIR instantly and guided me to format my phone. The harassment stopped within a day." },
-                  { name: "Ananya S.", amt: "Contact Hack", settled: "Blocked", desc: "A fake loan app hacked my contacts and abused my relatives. With SettleLoans' legal experts, we filed a cyber cell complaint and completely blocked their access." },
-                  { name: "Vikas T.", amt: "Spyware Installed", settled: "Phone Reset", desc: "I didn't even take the loan, but the 7-day app installed malware on my phone. SettleLoans showed me the exact RBI guidelines and took over my case." },
-                  { name: "Pooja D.", amt: "WhatsApp Threats", settled: "Cyber Action", desc: "Outstanding support during a horrific blackmail crisis. The cyber experts saved my reputation and stopped the fake Chinese app in its tracks." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all group">
-                    <div className="flex items-center gap-4 mb-6">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center font-black text-xl group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <div className="flex gap-1 text-yellow-400">
-                          ★★★★★
-                        </div>
-                      </div>
-                    </div>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      <span className="px-3 py-1 bg-red-100 text-red-700 text-xs font-bold rounded-full">{review.amt}</span>
-                      <span className="px-3 py-1 bg-green-100 text-green-700 text-xs font-bold rounded-full">{review.settled}</span>
-                    </div>
-                    <p className="text-gray-600 italic">"{review.desc}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

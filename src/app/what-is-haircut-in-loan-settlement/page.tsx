@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'What Is a Haircut in Loan Settlement? | SettleLoans',
-    description: 'Learn what a debt haircut means in bank loan settlement, internal NPA provisioning rules, RBI compromise frameworks, and how to negotiate up to 75% waivers.',
+    description: 'Learn what a debt haircut means in bank loan settlement, internal NPA provisioning rules, RBI compromise frameworks, and how waivers are negotiated.',
     images: ['https://www.settleloans.in/images/infographics/what-is-haircut-in-loan-settlement.jpg'],
   },
 };
@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "What Is a Haircut in Loan Settlement? Meaning, Calculation & RBI Guidelines",
       "description": "An exhaustive technical and legal manual explaining the concept of debt haircuts in Indian banking, NPA provisioning mechanics, RBI compromise settlement rules, and how to secure maximum debt reductions.",
       "image": "https://www.settleloans.in/images/infographics/what-is-haircut-in-loan-settlement.jpg",
-      "datePublished": "2026-08-22T12:09:04+05:30",
-      "dateModified": "2026-08-22T12:09:04+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/what-is-haircut-in-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/what-is-haircut-in-loan-settlement#service",
-      "name": "SettleLoans - Loan Haircut & Compromise Settlement Advisory",
-      "description": "Professional debt resolution and legal advocacy helping borrowers negotiate maximum permissible haircuts on unsecured loans, credit cards, and distressed banking debts under RBI guidelines.",
-      "url": "https://www.settleloans.in/what-is-haircut-in-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/what-is-haircut-in-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Rao"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I had an outstanding unsecured business credit line of ₹14.5 Lakh with a private bank that had accumulated hefty penal charges. SettleLoans helped me understand the bank's provisioning formula and negotiated an official 55% haircut. I paid ₹6.5 Lakh and received my authentic No Dues Certificate within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Recovery agents kept calling my workplace demanding ₹7.8 Lakh on two defaulted credit cards. SettleLoans advocates served legal representation to the bank's Zonal Settlement Committee, proving my medical emergency hardship. We secured a 62% haircut settlement and completely stopped all harassment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Chauhan"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "The technical explanation of how banks calculate Net Present Value (NPV) recovery versus litigation costs gave me the confidence to negotiate. SettleLoans handled the entire communication with the Stressed Assets Recovery Branch and got me a 48% principal waiver on my personal loan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepa Kulkarni"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "I was terrified that the bank would reject any settlement offer. SettleLoans audited my loan ledger, separated the compounding late fees from actual principal, and structured a solid OTS proposal under RBI Master Directions. Truly transparent and legally protective service.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -290,21 +184,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

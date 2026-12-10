@@ -47,48 +47,11 @@ export default function LoanSettlementInstallmentsPage() {
         "@id": "https://www.settleloans.in/is-loan-settlement-in-installments-possible#article",
         "headline": "Is Loan Settlement in Installments Possible? A Path to Financial Freedom",
         "description": "Discover how you can settle your bank debt through manageable installments while protecting your legal rights in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/is-loan-settlement-in-installments-possible#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/is-loan-settlement-in-installments-possible#product",
-        "name": "Loan Settlement Negotiation Services",
-        "description": "Professional assistance in negotiating installment-based loan settlements with banks and NBFCs.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh P." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me get a 6-month installment plan for my credit card settlement. I can finally breathe again.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "Their experts handled the recovery agents and got me a fair deal. Highly recommended for anyone in distress.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -244,10 +207,8 @@ export default function LoanSettlementInstallmentsPage() {
                 { id: "legal-rights", title: "Your Legal Rights" },
                 { id: "negotiation-tactics", title: "Tactical Advice" },
                 { id: "methodology", title: "The SettleLoans Methodology" },
-                { id: "case-studies", title: "Real Success Stories" },
                 { id: "digital-age", title: "Digital Era Settlements" },
                 { id: "psychology", title: "Managing Debt Stress" },
-                { id: "ombudsman", title: "The Role of Ombudsman" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -513,27 +474,7 @@ export default function LoanSettlementInstallmentsPage() {
               </div>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Installment Success</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                  <h3 className="font-bold text-[#1F5EFF] mb-2 uppercase text-xs tracking-widest">Small Business Owner (Pune)</h3>
-                  <p className="text-sm italic mb-4">"Business dropped 70% during the slowdown. SettleLoans secured a 60% discount on my 15 lakh loan with a 6-month installment plan. I am finally debt-free and restarting today."</p>
-                  <div className="flex justify-between items-center text-xs font-bold text-gray-500">
-                    <span>Target: 15L</span>
-                    <span className="text-green-600">Settled: 6L (Installments)</span>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                  <h4 className="font-bold text-[#1F5EFF] mb-2 uppercase text-xs tracking-widest">IT Professional (Bangalore)</h4>
-                  <p className="text-sm italic mb-4">"Medical emergencies drained my savings. EMIs exceeded my salary. SettleLoans managed four lenders at once and got me an 11-month payment plan. They were my shield."</p>
-                  <div className="flex justify-between items-center text-xs font-bold text-gray-500">
-                    <span>Target: Multiple</span>
-                    <span className="text-green-600">Status: Fully Recovered</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="digital-age" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Practicality in the Digital Age</h2>
@@ -577,58 +518,7 @@ export default function LoanSettlementInstallmentsPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Installment Settlement Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions on Installments</h2>

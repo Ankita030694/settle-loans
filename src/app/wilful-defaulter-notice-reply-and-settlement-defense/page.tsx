@@ -122,120 +122,14 @@ const jsonLdGraph = {
       "headline": "Wilful Defaulter Notice Reply Format & Settlement Defense: RBI Master Directions, GRC Hearings & 21-Day Representation Guide",
       "description": "An exhaustive regulatory defense guide explaining how borrowers and corporate directors can contest wrongful Wilful Defaulter classifications, invoke the mandatory 21-day representation window, defend before Review Committees, and structure an institutional One Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/wilful-defaulter-notice-reply-and-settlement-defense.jpg",
-      "datePublished": "2026-08-28T09:00:00+05:30",
-      "dateModified": "2026-08-28T09:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/wilful-defaulter-notice-reply-and-settlement-defense#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/wilful-defaulter-notice-reply-and-settlement-defense#service",
-      "name": "SettleLoans - Wilful Defaulter Legal Defense & Regulatory Dispute Resolution",
-      "description": "Specialized legal representation, forensic ledger audits, and institutional dispute resolution for borrowers and directors facing Wilful Defaulter show cause notices, Identification Committee proceedings, and Grievance Redressal Committee hearings across India.",
-      "url": "https://www.settleloans.in/wilful-defaulter-notice-reply-and-settlement-defense",
-      "image": "https://www.settleloans.in/images/infographics/wilful-defaulter-notice-reply-and-settlement-defense.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Kumar Aggarwal"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Our firm received a Wilful Defaulter notice from public sector banks for ₹14 Crores. The bank alleged fund diversion without sharing audit reports. SettleLoans filed a detailed reply within the 21-day window. They proved genuine market losses from high raw material costs. They defended us before the Review Committee. The committee dropped the tag and approved a structured OTS of ₹6.2 Crores.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Mahesh Venkatraman"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "Bank of Baroda sent a wilful defaulter notice threatening our board of directors over a ₹3.8 Crore credit line. SettleLoans cited the Supreme Court Jah Developers ruling. They demanded bank inspection records and audit logs. Their team proved zero fund siphoning. They turned the hostile case into a smooth One Time Settlement with a full No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep Chawla"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "A private bank gave me a 15-day wilful default notice for a ₹75 Lakh overdraft. The bank bypassed the mandatory 21-day RBI rule. SettleLoans sent a legal reply citing the RBI Master Directions. This stopped wrongful CIBIL wilful default reporting. They defended me at the GRC hearing and closed the loan with a 48% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Nambiar"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "When our export business lost big orders, the lender tagged our directors as wilful defaulters to force repayment. SettleLoans filed a High Court Writ Petition under Article 226 against the Identification Committee order. The High Court stayed the bank action and directed talks. This led to a fair compromise settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -286,7 +180,7 @@ const jsonLdGraph = {
           "name": "What are the severe consequences of being officially declared a Wilful Defaulter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A wilful defaulter tag brings severe fines. You face a 5-year ban on new bank loans. Promoters face a Section 29A IBC bar on bidding for assets. It also causes director disqualification and potential Section 406/420 IPC cases."
+            "text": "A wilful defaulter tag brings severe fines. You face a 5-year ban on new bank loans. Promoters face a Section 29A IBC bar on bidding for assets. It also causes director disqualification and potential Sections 316(2)/318(4) BNS (formerly Section 406/420 IPC) cases."
           }
         },
         {
@@ -323,21 +217,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -429,7 +309,7 @@ export default function WilfulDefaulterNoticeReplyPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -632,7 +512,7 @@ export default function WilfulDefaulterNoticeReplyPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <AlertCircle className="w-4 h-4 text-red-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Criminal Action &amp. Travel Bans:</strong> Risk of FIRs under Section 406 and Section 420 IPC, plus Look Out Circulars (LOC) stopping foreign travel.</span>
+                  <span><strong>Criminal Action &amp. Travel Bans:</strong> Risk of FIRs under Section 406 and Section 318(4) BNS (formerly Section 420 IPC), plus Look Out Circulars (LOC) stopping foreign travel.</span>
                 </li>
               </ul>
 
@@ -873,8 +753,8 @@ export default function WilfulDefaulterNoticeReplyPage() {
                 <ul className="list-disc pl-5 space-y-1 text-xs text-emerald-950">
                   <li><strong>Board-Approved Sanction Letter:</strong> The OTS must be approved by the bank Special Committee. It must state court suit numbers and the exact agreed payment.</li>
                   <li><strong>Withdrawal of Wilful Defaulter Recommendations:</strong> A clear written clause confirming that all wilful default notices and committee claims are fully cancelled.</li>
-                  <li><strong>Quashing of Criminal actions &amp. LOCs:</strong> A binding term requiring the bank to file joint pleas to close Section 406/420 IPC cases and drop Look Out Circulars.</li>
-                  <li><strong>Mandatory 30-Day Document Return (RBI/2023-24/60):</strong> Release of all original title deeds and issue of a ₹0 No Dues Certificate (NDC) within 30 days. Delays carry a penalty of ₹5,000 per day.</li>
+                  <li><strong>Quashing of Criminal actions &amp. LOCs:</strong> A binding term requiring the bank to file joint pleas to close Sections 316(2)/318(4) BNS (formerly Section 406/420 IPC) cases and drop Look Out Circulars.</li>
+                  <li><strong>Mandatory 30-Day Document Return (RBI/2023-24/60):</strong> Release of all original property documents within 30 days of full repayment or settlement, with ₹5,000 per day compensation for delay caused by the lender. The circular sets no timeline for a ₹0 No Dues Certificate (NDC), so get that commitment in writing.</li>
                 </ul>
               </div>
 
@@ -945,7 +825,7 @@ export default function WilfulDefaulterNoticeReplyPage() {
                       <td>IPC / Bharatiya Nyaya Sanhita (BNS).</td>
                       <td>Arrest risk. Look Out Circulars. travel bans.</td>
                       <td>Immediate Anticipatory Bail.</td>
-                      <td>Section 482 CrPC plea in High Court. proving civil dispute.</td>
+                      <td>Section 528 BNSS (formerly Section 482 CrPC) plea in High Court. proving civil dispute.</td>
                     </tr>
                   </tbody>
                 </table>

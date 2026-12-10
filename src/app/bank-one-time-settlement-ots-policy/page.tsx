@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Bank One-Time Settlement (OTS) Policy: How to Negotiate & RBI Haircut Calculation Guide",
       "description": "An exhaustive technical and legal manual on how Indian commercial banks and NBFCs evaluate One-Time Settlement (OTS) proposals, calculate NPA haircuts, and apply RBI Compromise Settlement Directives.",
       "image": "https://www.settleloans.in/images/infographics/bank-one-time-settlement-ots-policy.jpg",
-      "datePublished": "2026-08-20T11:13:33+05:30",
-      "dateModified": "2026-08-20T11:13:33+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-one-time-settlement-ots-policy#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-one-time-settlement-ots-policy#service",
-      "name": "SettleLoans - Bank One-Time Settlement & NPA Dispute Resolution",
-      "description": "Expert legal and financial advisory for negotiating One-Time Settlements (OTS) with Indian commercial banks and NBFCs, securing maximum debt haircuts under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/bank-one-time-settlement-ots-policy",
-      "image": "https://www.settleloans.in/images/infographics/bank-one-time-settlement-ots-policy.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Malhotra"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "My ₹18 Lakh business loan was stuck in NPA for over 18 months with mounting legal threats. SettleLoans helped me understand the bank's internal provisioning formula and drafted a comprehensive OTS proposal. We secured an official 52% haircut approval from the Zonal Credit Committee within 6 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Roy"
-          },
-          "datePublished": "2026-07-08",
-          "reviewBody": "Third-party recovery agents were harassing me daily demanding ₹9.4 Lakh on an unsecured personal loan. SettleLoans stepped in, halted all calls using the RBI Fair Practices Code, and negotiated a structured one-time settlement of ₹3.9 Lakh. Received my official stamped bank sanction letter and No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sengupta"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "The deep insights into how banks calculate Net Present Value (NPV) and write off Doubtful NPAs helped us structure our OTS proposal perfectly. SettleLoans navigated the Stressed Assets Recovery Branch (SARB) protocols seamlessly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Nair"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Outstanding legal support. They audited my medical hardship records, ensured my settlement amount was directly credited to the core bank account, and prevented any recovery scam. Highly recommended for distressed borrowers.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -285,26 +179,12 @@ const jsonLdGraph = {
           "name": "How long does a bank have to issue the No Dues Certificate and return property papers post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs are legally mandated to release all original movable/immovable property documents and issue full closure certificates within 30 days of receiving the final settlement payment. For every day of delay beyond 30 days attributable to the lender, the bank must pay relief of ₹5,000 per day to the borrower."
+            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs must release all original movable/immovable property documents within 30 days of receiving full repayment or settlement. For every day of delay beyond 30 days attributable to the lender, it must pay ₹5,000 per day to the borrower. The circular sets no timeline for a No Dues Certificate, so get the closure certificate commitment in writing."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

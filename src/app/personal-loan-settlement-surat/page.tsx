@@ -121,120 +121,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Services in Surat: How Traders, MSMEs & Borrowers Resolve Unsecured Debt",
       "description": "A comprehensive regulatory and financial guide to settling unsecured personal loans, business credit lines, and overdrafts in Surat, Gujarat. Covers RBI IRACP prudential guidelines, Surat local court defenses under Section 138 NI Act, Net Present Value recovery formulas, and compromise procedures for textile and diamond traders.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-surat.jpg",
-      "datePublished": "2026-08-27T10:00:00+05:30",
-      "dateModified": "2026-08-27T10:00:00+05:30",
+      "datePublished": "2026-08-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-surat#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-surat#service",
-      "name": "SettleLoans - Loan Settlement Services in Surat",
-      "description": "Specialized legal representation and debt resolution advisory for textile traders, diamond brokers, MSME business owners, and salaried borrowers managing delinquent personal loans and credit lines in Surat, Gujarat.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-surat",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-surat.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ring Road Textile Market Commercial Complex",
-        "addressLocality": "Surat",
-        "addressRegion": "Gujarat",
-        "postalCode": "395002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harshadbhai Patel"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Our synthetic textile weaving unit on Ring Road faced massive working capital contraction after raw yarn prices surged and payments from North Indian wholesalers stalled. We had unsecured business loans and an overdraft of ₹28 Lakhs across HDFC and ICICI. Recovery agents harassed us at the market. SettleLoans advocates issued formal legal notices, halted the visits, and negotiated a structured OTS of ₹12.5 Lakhs with zero litigation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Bhavin Zaveri"
-          },
-          "datePublished": "2026-07-08",
-          "reviewBody": "As a diamond polishing and trading broker in Mahidharpura, the global export slowdown severely hit my commission cash flows. I accumulated personal loans and credit card liabilities of ₹19.5 Lakhs with Axis Bank and Kotak. SettleLoans presented our audited financial distress dossier to the zonal stressed asset desk and finalized a full settlement for ₹8.2 Lakhs with official No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kinjal Shah"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I run a boutique garment manufacturing unit in Sachin GIDC, Surat. Following order cancellations, four instant fintech business loans and an NBFC credit line totalled ₹14 Lakhs with aggressive daily compounding interest. SettleLoans stepped in, defended against Section 138 threats in Surat court, and closed all four accounts for ₹5.8 Lakhs total.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pratik Desai"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Working as an IT manager in Vesu, Surat, family medical emergencies led to multiple personal loans of ₹11.5 Lakhs. When EMI bounces occurred, recovery calls started at my office. SettleLoans took over communications under RBI Fair Practices Code, defended my Lok Adalat summons, and secured a clean 55% waiver with full CIBIL zero-balance closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -301,7 +195,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue a No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs must deliver a formal No Dues Certificate (NDC) / Loan Closure Letter and update credit bureau records within 30 calendar days of receiving the full settlement amount. Lenders failing to adhere to this timeline are liable to pay statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -314,21 +208,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -422,7 +302,7 @@ export default function PersonalLoanSettlementSuratPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -500,7 +380,7 @@ export default function PersonalLoanSettlementSuratPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day RBI NDC Release:</strong> Under RBI Circular RBI/2023-24/60, lenders must issue an official No Dues Certificate within 30 days of settlement payment, backed by a ₹5,000 per day statutory delay penalty.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -858,16 +738,16 @@ export default function PersonalLoanSettlementSuratPage() {
                 Remitting the agreed compromise amount represents a decisive milestone, but debt resolution is complete only when the lender legally closes the account and credit bureau records reflect zero outstanding liability.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all commercial banks, urban cooperative banks, and NBFCs must comply with strict statutory timelines:
+                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans), lenders must meet a fixed timeline for returning property documents on secured loans. It does not cover No Dues Certificates:
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Statutory Mandate on 30-Day NDC Delivery &amp; Compensation</span>
+                  <span>What the Circular Covers, and What It Does Not</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  The lending institution is statutorily required to deliver an official <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, return all unencumbered original documents or security cheques, and update all credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving full settlement remittance. Any unjustified delay makes the lender liable to pay statutory compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  The lender must return original property documents and remove registered charges within <strong>30 calendar days</strong> of full settlement of a secured loan, with ₹5,000 per day of compensation for lender-caused delay. For an unsecured personal loan there is no RBI-mandated timeline for the <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, so insist on it in writing, collect any security cheques, and check that CIBIL, Experian, Equifax and CRIF High Mark are updated.
                 </p>
               </div>
 
@@ -1071,7 +951,7 @@ export default function PersonalLoanSettlementSuratPage() {
                   SME Loan Dispute Resolution
                 </Link>
                 <Link
-                  href="/case-study-axis-bank-business-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Business Loan Case Study

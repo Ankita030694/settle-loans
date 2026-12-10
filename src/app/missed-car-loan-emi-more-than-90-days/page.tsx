@@ -53,11 +53,7 @@ export default function MissedCarLoanEmiPage() {
         "@id": "https://www.settleloans.in/missed-car-loan-emi-more-than-90-days/#article",
         "headline": "Missed Car Loan EMI More Than 90 Days? Stop Illegal Vehicle Seizure",
         "description": "Comprehensive guide on what happens when you miss 3 months of car loan EMIs, RBI guidelines on repossession, and how to stop unlawful recovery agents.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team",
-          "url": "https://www.settleloans.in"
-        }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -144,51 +140,6 @@ export default function MissedCarLoanEmiPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/missed-car-loan-emi-more-than-90-days/#service",
-        "name": "Auto Loan Default Legal Protection Service",
-        "description": "Expert legal consultation and protection against illegal vehicle repossession by banks and recovery agents.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoan"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "142"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Verma" },
-            "datePublished": "2024-03-12",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Recovery agents were threatening to tow my car from my office. SettleLoan helped me send a legal notice and stopped the harassment immediately."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-02-28",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I was 4 months behind on my car EMI due to a job loss. The lawyers helped me negotiate a settlement and I kept my car."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Neha Gupta" },
-            "datePublished": "2024-01-15",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Bank seized my car illegally without any notice. SettleLoan filed a complaint and got my car released within a week."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun Patel" },
-            "datePublished": "2023-11-20",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "reviewBody": "Very professional service. They explained the RBI vehicle seizure rules clearly and handled the bank's recovery agency perfectly."
-          }
-        ]
       }
     ]
   };
@@ -199,7 +150,6 @@ export default function MissedCarLoanEmiPage() {
     { id: 'consequences', title: 'Consequences of Default' },
     { id: 'stop-towing', title: 'How to Stop Illegal Towing' },
     { id: 'negotiation', title: 'Negotiating with the Bank' },
-    { id: 'success-stories', title: 'Real Success Stories' },
     { id: 'faq', title: 'Frequently Asked Questions' }
   ];
 
@@ -383,56 +333,7 @@ export default function MissedCarLoanEmiPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Success Stories: Stopping Vehicle Seizure
-              </h2>
-              
-              {/* Review Grid */}
-              <div className="grid md:grid-cols-2 gap-6 mt-8">
-                {/* Card 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all duration-300">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      M
-                    </div>
-                    <div className="flex gap-1">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-lg text-[#4A4A4A] italic mb-6">"Recovery agents tried to tow my Creta from my office parking. SettleLoan stepped in, sent a notice, and stopped them. We later settled the dues amicably."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-bold">Loan: ₹12 Lakhs</span>
-                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">Car Saved</span>
-                  </div>
-                </div>
-
-                {/* Card 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all duration-300">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      P
-                    </div>
-                    <div className="flex gap-1">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-lg text-[#4A4A4A] italic mb-6">"I had a missed car loan emi for 4 months. The bank seized it without notice. The lawyers fought the case, proved illegal seizure, and got it released."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-bold">NPA Overdue</span>
-                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">Released in 10 Days</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

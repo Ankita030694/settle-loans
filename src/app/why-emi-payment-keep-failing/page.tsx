@@ -17,7 +17,6 @@ const tocItems = [
   { id: 'nach-mandate-failure', title: 'Top NACH Mandate Failure Reasons' },
   { id: 'ecs-bounce-charges', title: 'Illegal ECS Bounce Charges' },
   { id: 'how-to-fix', title: 'How to Fix Auto Debit EMI Failing' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faq', title: 'Frequently Asked Questions' },
 ];
 
@@ -53,19 +52,8 @@ export default function WhyEmiFailsPage() {
       "@type": "Article",
       "headline": "Why EMI Payment Keep Failing | NACH & Auto Debit Bounce Reasons",
       "description": "Are your EMI auto-debits constantly failing despite having balance? Learn the top NACH mandate failure reasons and how to stop illegal ECS bounce charges.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "mainEntityOfPage": "https://www.settleloans.in/why-emi-payment-keep-failing"
     },
     {
@@ -151,51 +139,6 @@ export default function WhyEmiFailsPage() {
             "@type": "Answer",
             "text": "No, it is illegal. If a lender deducts money after loan closure, you can file a complaint with the Banking Ombudsman and claim a refund with compensation."
           }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Legal Support for EMI Failures and Bounce Charges",
-      "description": "Expert legal assistance to stop illegal ECS bounce charges and fix auto debit EMI failing issues.",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "128"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Vikram Singh" },
-          "datePublished": "2024-03-12",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "My bank charged me ₹1500 in bounce fees because their system failed. SettleLoans helped me get a full refund!"
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Sneha R." },
-          "datePublished": "2024-02-28",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "My NACH mandate was failing for no reason. I reached out to SettleLoans and they helped me navigate the grievance process perfectly."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rahul M." },
-          "datePublished": "2024-01-15",
-          "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-          "reviewBody": "Got my CIBIL score fixed after the bank incorrectly reported a default due to an auto debit EMI failing glitch."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Amit Patel" },
-          "datePublished": "2023-12-05",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "Highly recommend them if you're dealing with unfair ECS bounce charges. They know exactly how to deal with bank managers."
         }
       ]
     }
@@ -374,60 +317,7 @@ export default function WhyEmiFailsPage() {
               </p>
             </div>
 
-            {/* Success Stories / Reviews */}
-            <div id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
-                Success Stories: Stopping Unfair Charges
-              </h2>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      VS
-                    </div>
-                    <div>
-                      <h3 className="font-black text-[#2E2E2E]">Vikram Singh</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-6">"My bank charged me ₹1500 in bounce fees over two months because their system failed. SettleLoans helped me draft a legal notice and I got a full refund!"</p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-100 text-red-700 py-1 px-3 rounded-full">Bounce Fees: ₹1,500</span>
-                    <span className="bg-green-100 text-green-700 py-1 px-3 rounded-full">Refunded: ₹1,500</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      SR
-                    </div>
-                    <div>
-                      <h4 className="font-black text-[#2E2E2E]">Sneha R.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-6">"My NACH mandate was failing for no reason and ruining my CIBIL score. I reached out to SettleLoans and they helped me get the reporting reversed."</p>
-                  <div className="flex gap-2 text-xs font-bold">
-                    <span className="bg-red-100 text-red-700 py-1 px-3 rounded-full">Issue: CIBIL Drop</span>
-                    <span className="bg-green-100 text-green-700 py-1 px-3 rounded-full">Status: Resolved</span>
-                  </div>
-                </div>
-              </div>
-            </div>
+            
 
             {/* FAQs */}
             <div id="faq" className="scroll-mt-32 mb-16">

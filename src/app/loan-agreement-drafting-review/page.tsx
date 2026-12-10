@@ -48,48 +48,11 @@ export default function LoanAgreementDraftingPage() {
                 "@id": "https://www.settleloans.in/loan-agreement-drafting-review#article",
                 "headline": "Drafting a Bulletproof Loan Agreement: The Complete Legal Checklist for 2024",
                 "description": "Navigate the complexities of Indian financial contracts with our masterclass on loan agreement drafting, review strategies, and essential legal clauses.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Unit"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-agreement-drafting-review#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-agreement-drafting-review#product",
-                "name": "Loan Agreement Drafting & Review Service",
-                "description": "Professional legal assistance in drafting and vetting loan documents to protect borrower interests and ensure regulatory compliance.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun Mehta" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "The team identified three hidden penalty clauses in my commercial loan agreement that would have cost me lakhs. Highly recommend their review service.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sita Ram" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Professional and thorough. They made sure the repayment terms were flexible as per my business cycles.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -257,7 +220,7 @@ export default function LoanAgreementDraftingPage() {
                                 A loan agreement is more than just a piece of paper; it is a legally binding blueprint of your financial relationship with a lender. In India, where financial litigation can drag on for years, the strength of your loan contract is your primary shield. Whether you are securing a venture capital influx for a startup or a home loan for your family, understanding the legal foundations of these documents is non-negotiable.
                             </p>
                             <p className="mb-8 leading-relaxed">
-                                Governed by the <strong>Indian Contract Act, 1872</strong>, a valid loan agreement must satisfy the core elements of a contract: offer, acceptance, consideration, and the lawful intent of both parties. For financial institutions, this framework is further layered with <strong>RBI Master Directions</strong>, which mandate transparency and standardized conduct. A poorly drafted agreement is an invitation to harassment; a well-vetted one is a guarantee of peace of mind.
+                                Governed by the <strong>Indian Contract Act, 1872</strong>, a valid loan agreement must satisfy the core elements of a contract: offer, acceptance, consideration, and the lawful intent of both parties. For financial institutions, this framework is further layered with <strong>RBI Master Directions</strong>, which mandate transparency and standardized conduct. A poorly drafted agreement is an invitation to harassment; a well-vetted one gives you far more peace of mind.
                             </p>
                             <div className="bg-blue-50 p-10 rounded-[32px] border-2 border-blue-100 my-12 shadow-sm">
                                 <h3 className="text-2xl font-black text-blue-900 mb-6 uppercase tracking-wider">The "Non-Negotiable" Rule</h3>
@@ -439,32 +402,7 @@ export default function LoanAgreementDraftingPage() {
                         </section>
 
                         <section id="case-victories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Drafting & Vetting Victories"
-                                reviews={[
-                                    {
-                                        name: "Arjun Mehta",
-                                        loc: "New Delhi",
-                                        loan: "Commercial Project Loan",
-                                        res: "Hidden Penalties Removed",
-                                        story: "The team identified three hidden penalty clauses in my commercial loan agreement that would have cost me over 4 lakhs in the long run. Professional and thorough review."
-                                    },
-                                    {
-                                        name: "Sita Ram",
-                                        loc: "Hyderabad",
-                                        loan: "MSME Expansion Loan",
-                                        res: "Flexible Repayment Vetted",
-                                        story: "Professional and thorough. They made sure the repayment terms were flexible as per my business cycles and removed a tricky 'Recall at Will' clause."
-                                    },
-                                    {
-                                        name: "Vikram Nath",
-                                        loc: "Mumbai",
-                                        loan: "Personal Loan (High Value)",
-                                        res: "APR Corrected",
-                                        story: "I didn't realize my '10% loan' was actually an 18% loan until they calculated the APR. They helped me negotiate a much better deal with another institution."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -497,7 +435,7 @@ export default function LoanAgreementDraftingPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2 uppercase tracking-tighter">Secure Your Future?</h3>
-                                    <p className="opacity-90 text-sm italic font-medium">Join 10,000+ Indians who've protected their financial rights with our expert review.</p>
+                                    <p className="opacity-90 text-sm italic font-medium">Protect your financial rights with an expert review before you sign.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg uppercase tracking-tight">

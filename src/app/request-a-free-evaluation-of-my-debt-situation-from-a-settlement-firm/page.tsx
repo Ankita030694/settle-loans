@@ -48,20 +48,10 @@ export default function DebtEvaluationPage() {
         "@id": "https://www.settleloans.in/request-a-free-evaluation-of-my-debt-situation-from-a-settlement-firm#article",
         "headline": "How to Request a Free Evaluation of Your Debt Situation: The 2024 Professional Guide",
         "description": "A comprehensive analysis of the debt evaluation process. Learn how professional firms assess your financial hardship and build a case for settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/request-a-free-evaluation-of-my-debt-situation-from-a-settlement-firm#webpage" }
       },
       {
@@ -150,108 +140,9 @@ export default function DebtEvaluationPage() {
           }
         ]
       },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/request-a-free-evaluation-of-my-debt-situation-from-a-settlement-firm#product",
-        "name": "Free Debt Evaluation Service",
-        "description": "Professional 360-degree audit of personal and business debt to determine settlement eligibility and DTI ratio.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1240"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Suresh P." },
-            "datePublished": "2024-03-12",
-            "reviewBody": "I didn't realize how deep I was until SettleLoans did a free evaluation. They showed me that 70% of my income was going to interest alone. Their audit gave me the courage to stop the cycle and start settlement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali M." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "After my shop closed, I was terrified of recovery agents. Amalegal's free evaluation was a life-saver. They didn't just look at my debt; they looked at my rights. I finally felt safe.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rohit V." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "I had 15 different app loans. CredSettle's digital evaluation aggregated everything into one dashboard. For the first time in 2 years, I knew exactly what I owed to whom. Truly radical transparency.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        },
-        "sameAs": [
-          "https://www.facebook.com/settleloans",
-          "https://twitter.com/settleloans",
-          "https://www.linkedin.com/company/settleloans"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-XXXXXXXXXX",
-          "contactType": "Customer Service",
-          "areaServed": "IN",
-          "availableLanguage": "en"
-        }
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
-
-  const reviews = [
-    {
-      name: "Suresh P.",
-      loc: "Hyderabad",
-      loan: "Personal Loan & Credit Cards",
-      res: "Evaluation revealed 70% Over-leverage",
-      story: "I didn't realize how deep I was until SettleLoans did a free evaluation. They showed me that 70% of my income was going to interest alone. Their audit gave me the courage to stop the cycle and start settlement."
-    },
-    {
-      name: "Anjali M.",
-      loc: "Bangalore",
-      loan: "Business Loan Default",
-      res: "Legal Shield via Amalegal",
-      story: "After my shop closed, I was terrified of recovery agents. Amalegal's free evaluation was a life-saver. They didn't just look at my debt; they looked at my rights. I finally felt safe."
-    },
-    {
-      name: "Rohit V.",
-      loc: "Chennai",
-      loan: "Mali-app & Fintech Loans",
-      res: "Transparency at its best",
-      story: "I had 15 different app loans. CredSettle's digital evaluation aggregated everything into one dashboard. For the first time in 2 years, I knew exactly what I owed to whom. Truly radical transparency."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -317,7 +208,6 @@ export default function DebtEvaluationPage() {
                 { id: "firm-comparison", title: "Top Firms: A Comparative View" },
                 { id: "document-prep", title: "Document Preparation" },
                 { id: "psychological-impact", title: "The Psychological Relief" },
-                { id: "success-stories", title: "Evaluation Success Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -397,7 +287,7 @@ export default function DebtEvaluationPage() {
                 In a market as sensitive as debt settlement, there is unfortunately a rise in "vulture consultants" who prey on the desperate. One of the most common red flags is a company that asks for an "evaluation fee," "file opening charges," or "registration costs" before they have even analyzed your case. 
               </p>
               <p className="text-lg leading-relaxed mb-6 font-bold">
-                At SettleLoans, Amalegal, and CredSettle, the initial 360-degree evaluation is always free. Why? Because we believe that you cannot ethically charge someone who might not even be a candidate for your services. An evaluation is a feasibility study. If we cannot help you, or if your situation is better served by a simple bankruptcy filing or a family-loan, we will tell you that for free. Charging for advice that might not lead anywhere is a hallmark of a scam.
+                At SettleLoans, Amalegal, and CredSettle, the initial 360-degree evaluation is always free. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. Why? Because we believe that you cannot ethically charge someone who might not even be a candidate for your services. An evaluation is a feasibility study. If we cannot help you, or if your situation is better served by a simple bankruptcy filing or a family-loan, we will tell you that for free. Charging for advice that might not lead anywhere is a hallmark of a scam.
               </p>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="bg-white p-6 rounded-xl border border-red-100 shadow-sm border-l-4 border-l-red-500">
@@ -569,7 +459,7 @@ export default function DebtEvaluationPage() {
               </div>
             </section>
 
-            <ReviewSnippets reviews={reviews} title="Verified Evaluation Case Studies" />
+            
 
             <section id="document-prep" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Document Preparation: Your Arsenal for Success</h2>
@@ -607,7 +497,7 @@ export default function DebtEvaluationPage() {
               </p>
               <div className="bg-yellow-50 p-8 rounded-xl border border-yellow-200 mb-8 italic text-sm text-yellow-900 border-l-8 border-l-yellow-400">
                 <p className="font-black mb-2 uppercase tracking-wide">A Note from Our Founders:</p>
-                "We see thousands of borrowers every month. The ones who succeed in achieving financial freedom are not the ones with the most money it's the ones who are willing to look their debt in the eye through a professional evaluation. Once you face the numbers, they lose their power to terrify you. Let our audit be the last time you feel helpless."
+                "We speak with many borrowers. The ones who succeed in achieving financial freedom are not the ones with the most money it's the ones who are willing to look their debt in the eye through a professional evaluation. Once you face the numbers, they lose their power to terrify you. Let our audit be the last time you feel helpless."
               </div>
               <p className="text-lg leading-relaxed mb-6">
                 Our counselors are trained in 'Financial Empathy.' We know the shame that comes with a default. We know the fear of a SARFAESI notice. Our evaluation calls are safe spaces where your integrity is never questioned, only your math is improved. This is why thousands of Indians trust SettleLoans to be their first point of contact in their journey back to a debt-free life.

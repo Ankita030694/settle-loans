@@ -18,7 +18,6 @@ const tocItems = [
   { id: "what-happens-on-day-91", title: "What Happens on Day 91?" },
   { id: "how-to-avoid-npa", title: "How to Avoid NPA Classification" },
   { id: "npa-rules-for-nbfcs", title: "NPA Rules for NBFCs and Banks" },
-  { id: "success-stories", title: "Borrower Success Stories" },
   { id: "faq", title: "Frequently Asked Questions" },
 ];
 
@@ -36,17 +35,17 @@ export default function LoanNPAStatusPage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in/" },
-          { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/resources/" },
+          { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/all-queries" },
           { "@type": "ListItem", "position": 3, "name": "Loan NPA Status Explained", "item": "https://www.settleloans.in/loan-npa-status" }
         ]
       },
       {
         "@type": "Article",
         "headline": "When Does Your Loan Become an NPA?",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" } },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-07-25",
-        "dateModified": "2026-07-25",
+        "dateModified": "2026-10-27",
       },
       {
         "@type": "FAQPage",
@@ -61,21 +60,6 @@ export default function LoanNPAStatusPage() {
           { "@type": "Question", "name": "Can I settle my loan after it becomes an NPA?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, lenders are often open to a One-Time Settlement (OTS) once the account is classified as an NPA, though this involves negotiating the outstanding amount." } },
           { "@type": "Question", "name": "What happens if I ignore NPA notices?", "acceptedAnswer": { "@type": "Answer", "text": "Ignoring notices can lead to aggressive recovery tactics, legal action, lok adalat summons, or asset seizure in case of secured loans." } },
           { "@type": "Question", "name": "Do I have to pay bounce charges when my loan is an NPA?", "acceptedAnswer": { "@type": "Answer", "text": "Bounce charges and penal interest typically keep accumulating. However, during a loan settlement, these charges are usually waived." } }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Loan Settlement Services",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1045"
-        },
-        "review": [
-          { "@type": "Review", "author": "Rahul S.", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "SettleLoan helped me settle my personal loan right after it hit the 90-day NPA mark. Saved me a lot of stress!" },
-          { "@type": "Review", "author": "Anita P.", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "I didn't know what to do on Day 91. The advisory team guided me through the NPA rules perfectly." },
-          { "@type": "Review", "author": "Vikas M.", "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "reviewBody": "Very professional. Helped negotiate my NPA account when the bank was threatening legal action." },
-          { "@type": "Review", "author": "Sneha K.", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Excellent service. My loan was 4 months overdue and they managed to close it with a great settlement." }
         ]
       }
     ]
@@ -294,60 +278,7 @@ export default function LoanNPAStatusPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Borrower Success Stories
-              </h2>
-              <p className="text-lg leading-relaxed mb-8">
-                If your loan has already become an NPA, don't panic. Many borrowers have successfully settled their NPA accounts and closed their loans legally.
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                {/* Story 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RS
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-lg">Rahul S.</h3>
-                      <div className="flex text-yellow-400 gap-1 mt-1">
-                        {[1,2,3,4,5].map(i => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic">"My personal loan hit NPA on Day 91. Recovery agents were ruthless. SettleLoan stepped in and negotiated a 45% waiver on the outstanding balance."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: ₹5,00,000</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Settled: ₹2,75,000</span>
-                  </div>
-                </div>
-
-                {/* Story 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      AP
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-lg">Anita P.</h4>
-                      <div className="flex text-yellow-400 gap-1 mt-1">
-                        {[1,2,3,4,5].map(i => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic">"I didn't know the rules. After 4 months of default, the legal notices started. The team helped me arrange a One-Time Settlement (OTS) quickly."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: ₹3,20,000</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Settled: ₹1,50,000</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

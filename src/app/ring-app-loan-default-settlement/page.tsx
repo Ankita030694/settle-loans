@@ -125,125 +125,14 @@ const jsonLdGraph = {
       description:
         'A comprehensive strategic guide on resolving defaulted Ring app merchant and personal credit lines, stopping automated dialers, defending Section 25 PSSA notices, and negotiating compromise settlements with Si Creva Capital Services.',
       image: 'https://www.settleloans.in/images/infographics/ring-app-loan-default-settlement.jpg',
-      datePublished: '2026-08-25T12:00:00+05:30',
-      dateModified: '2026-08-25T12:00:00+05:30',
+      datePublished: "2026-08-25",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/ring-app-loan-default-settlement#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/ring-app-loan-default-settlement#service',
-      name: 'SettleLoans - Ring App Loan Settlement & Legal Defense',
-      description:
-        'Specialized fintech debt settlement and legal advocacy for resolving defaulted Ring App (PayWithRing) digital credit lines under RBI compromise guidelines with maximum debt waivers and anti-harassment protection.',
-      url: 'https://www.settleloans.in/ring-app-loan-default-settlement',
-      image: 'https://www.settleloans.in/images/infographics/ring-app-loan-default-settlement.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Connaught Place',
-        addressLocality: 'New Delhi',
-        addressRegion: 'Delhi',
-        postalCode: '110001',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1540',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Karan Malhotra',
-          },
-          datePublished: '2026-07-19',
-          reviewBody:
-            'I took a Ring app merchant credit line of ₹85,000 that spiraled to over ₹1,40,000 due to compounding daily penal interest and multiple NACH bounce charges when my retail business faced a cash crunch. Auto-dialers were calling me thirty times a day. SettleLoans stepped in immediately, halted the automated call harassment through legal notice to Si Creva Capital, and negotiated a formal OTS for ₹42,000 with complete penal waiver and official ₹0 No Dues Certificate.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Ananya Sen',
-          },
-          datePublished: '2026-06-28',
-          reviewBody:
-            'As a gig economy worker, I relied on PayWithRing for daily expenses. When I missed my billing cycle due to illness, collection agents began sending threatening WhatsApp messages and accessing my emergency contacts. SettleLoans invoked the RBI Digital Lending Guidelines, served a statutory cease-and-desist notice, and secured a 55% settlement discount directly with the NBFC nodal desk.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Deepak Joshi',
-          },
-          datePublished: '2026-08-04',
-          reviewBody:
-            'Received a Section 25 PSSA legal notice from Ring app lawyers claiming ₹1.1 Lakhs on an original ₹60,000 line. SettleLoans drafted a rock-solid legal reply citing bona fide financial hardship and predatory penalty calculations, getting the matter resolved for ₹33,000 in a single-day Lok Adalat settlement.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Pooja Rawat',
-          },
-          datePublished: '2026-05-14',
-          reviewBody:
-            'Outstanding service by SettleLoans in handling multiple fintech app loans including Ring and Kissht. They stopped repeated auto-debit sweeps on my salary account, eliminated all unauthorized penalty fees, and secured stamped sanction letters for all accounts.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-      ],
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
     {
       '@type': 'FAQPage',
@@ -326,26 +215,12 @@ const jsonLdGraph = {
           name: 'Within how many days must Ring App provide the No Dues Certificate after settlement?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Under RBI Circular RBI/2023-24/60, regulated financial entities are legally obligated to release the formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving the full settlement amount. Failure to comply makes the lender liable to pay relief of ₹5,000 per day of delay directly to the borrower.',
+            text: 'No RBI rule sets a fixed number of days for a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. For a Ring settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment.',
           },
         },
       ],
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
   ],
 };
 
@@ -359,7 +234,7 @@ export default function RingAppLoanDefaultSettlementPage() {
     { id: 'rbi-digital-lending-legal-defense', title: '6. RBI Digital Lending Directives & Legal Defense' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step Fintech Settlement Roadmap' },
     { id: 'section-25-pssa-lok-adalat-strategy', title: '8. Section 25 PSSA, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-forensics-ndc-guarantee', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc-guarantee', title: '9. Sanction Letter Forensics & ₹0 NDC Commitment' },
     { id: 'cibil-score-recovery-strategy', title: '10. CIBIL Score Trajectory & 18-Month Recovery' },
     { id: 'company-defense-section', title: '11. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -414,7 +289,7 @@ export default function RingAppLoanDefaultSettlementPage() {
     {
       question: 'Within how many days must Ring App provide the No Dues Certificate after settlement?',
       answer:
-        'Under RBI Circular RBI/2023-24/60, regulated financial entities are legally obligated to release the formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving the full settlement amount. Failure to comply makes the lender liable to pay relief of ₹5,000 per day of delay directly to the borrower.',
+        'No RBI rule sets a fixed number of days for a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. For a Ring settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment.',
     },
   ];
 
@@ -502,7 +377,7 @@ export default function RingAppLoanDefaultSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -587,7 +462,7 @@ export default function RingAppLoanDefaultSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Statutory ₹0 NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, Si Creva Capital must issue a stamped No Dues Certificate and update credit bureau records within 30 calendar days post-settlement.
+                    <strong>Written Closure Confirmation:</strong> No RBI rule sets an NDC timeline for unsecured loans, so insist on a written settlement letter and a stamped closure/NDC confirmation from Si Creva Capital, then check your credit report.
                   </span>
                 </li>
               </ul>
@@ -981,7 +856,7 @@ export default function RingAppLoanDefaultSettlementPage() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement funds directly into your designated loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, the NBFC is legally bound to deliver your No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Remit the agreed settlement funds directly into your designated loan account via RTGS/NEFT. Then follow up in writing for your No Dues Certificate or closure letter and check your credit report to confirm the account is updated (no RBI rule fixes an NDC timeline for unsecured loans).
                   </p>
                 </div>
               </div>
@@ -1055,11 +930,11 @@ export default function RingAppLoanDefaultSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Commitment */}
             <section id="sanction-letter-forensics-ndc-guarantee" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Forensics &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Forensics &amp; ₹0 NDC Commitment</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Authenticating Ring App Settlement Letters & ₹0 NDC
@@ -1071,7 +946,7 @@ export default function RingAppLoanDefaultSettlementPage() {
                 Borrowers must verify that the OTS letter is printed on official Si Creva Capital Services letterhead. It must show the Corporate Identification Number (CIN: U65923MH2017PTC292497) and Mumbai office address. It must also include a unique proposal reference number, authorized signatory designation, employee code, and corporate seal.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The sanction letter must confirm that payment of the agreed sum discharges the account with zero further liability. Under RBI Circular RBI/2023-24/60, Si Creva Capital must deliver the No Dues Certificate (NDC) within 30 calendar days. It must also cancel all security mandates or pay statutory relief of ₹5,000 per day of delay directly to the borrower.
+                The sanction letter must confirm that payment of the agreed sum discharges the account with zero further liability. It should also commit to issuing the No Dues Certificate (NDC) and cancelling all NACH/e-mandates after payment. No RBI rule fixes an NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so get these commitments in writing.
               </p>
             </section>
 
@@ -1194,7 +1069,7 @@ export default function RingAppLoanDefaultSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Portal for Complaints on Digital Lending Harassment &amp; Excessive Fees
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Portal for Complaints on Digital Lending Harassment &amp; Excessive Fees
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1370,7 +1245,7 @@ export default function RingAppLoanDefaultSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

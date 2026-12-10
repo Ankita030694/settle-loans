@@ -47,62 +47,11 @@ export default function WhenToChooseSettlementPage() {
                 "@id": "https://www.settleloans.in/when-should-you-choose-loan-settlement-instead-of-repayment#article",
                 "headline": "When Should You Choose Loan Settlement Instead of Repayment?",
                 "description": "Analyzing the pros, cons, and criteria for choosing debt settlement over full repayment.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-12",
-                "dateModified": "2024-03-12",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-12",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/when-should-you-choose-loan-settlement-instead-of-repayment#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/when-should-you-choose-loan-settlement-instead-of-repayment#product",
-                "name": "Debt Settlement Decision Support",
-                "description": "Professional guidance on whether you should settle your loan or pursue full repayment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Gupta" },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "SettleLoans helped me realize that settlement was my only option to save my family from harassment. Today I am debt-free.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun V." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "Their honest analysis helped me choose repayment for my car loan while settling my unsecured cards. Strategic and professional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Neelam S." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "The comparison tool they provided was eye-opening. I chose settlement for my high-interest cards and saved over 6 lakhs.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Kabir T." },
-                        "datePublished": "2024-03-12",
-                        "reviewBody": "I was confused, but their legal team explained the RBI rules clearly. Settled for 35% and my stress is gone.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -246,7 +195,6 @@ export default function WhenToChooseSettlementPage() {
                                 { id: "psychological-impact", title: "The Emotional Cost" },
                                 { id: "professional-negotiation", title: "Why Experts Matter" },
                                 { id: "exit-strategy", title: "Creating Your Exit Plan" },
-                                { id: "success-stories", title: "Real Stories of Freedom" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -416,15 +364,15 @@ export default function WhenToChooseSettlementPage() {
                             <div className="grid md:grid-cols-2 gap-6 items-center">
                                 <div>
                                     <ul className="space-y-4 text-sm leading-relaxed">
-                                        <li className="flex gap-2"><span>★</span> <strong>Legal Buffer:</strong> We handle all communications, stopping the constant harassment of calls and home visits.</li>
-                                        <li className="flex gap-2"><span>★</span> <strong>Better Ratios:</strong> We know the 'Bottom Line' of every bank. We can often secure a 20-30% better deal than an unassisted borrower.</li>
-                                        <li className="flex gap-2"><span>★</span> <strong>Future Roadmap:</strong> We don't just settle; we give you the exact steps to bring your CIBIL back to 750+.</li>
+                                        <li className="flex gap-2"><span>•</span> <strong>Legal Buffer:</strong> We handle all communications, stopping the constant harassment of calls and home visits.</li>
+                                        <li className="flex gap-2"><span>•</span> <strong>Better Ratios:</strong> We understand how banks set their 'Bottom Line' and negotiate from documented hardship, though the final figure is always the bank's decision.</li>
+                                        <li className="flex gap-2"><span>•</span> <strong>Future Roadmap:</strong> We don't just settle; we give you the exact steps to bring your CIBIL back to 750+.</li>
                                     </ul>
                                 </div>
                                 <div className="bg-blue-600 p-8 rounded-3xl text-white">
-                                    <h3 className="font-bold mb-2">Our Success Rate</h3>
-                                    <div className="text-5xl font-black mb-2">94%</div>
-                                    <p className="text-xs opacity-80">of our clients achieve a legal settlement within 6 to 9 months of joining our program.</p>
+                                    <h3 className="font-bold mb-2">Our Commitment</h3>
+                                    <div className="text-5xl font-black mb-2">In writing</div>
+                                    <p className="text-xs opacity-80">Every settlement term is confirmed in writing on the lender&apos;s letterhead before you pay.</p>
                                 </div>
                             </div>
                         </section>
@@ -466,54 +414,7 @@ export default function WhenToChooseSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 pb-2">
-                                {[
-                                    {
-                                        name: "Rajesh Gupta",
-                                        loc: "Patna",
-                                        outcome: "Survival Success",
-                                        story: "SettleLoans helped me realize that settlement was my only option to save my family from constant harassment. Today I am completely debt-free and peaceful."
-                                    },
-                                    {
-                                        name: "Arjun V.",
-                                        loc: "Coimbatore",
-                                        outcome: "Strategic Debt Plan",
-                                        story: "Their honest analysis helped me choose repayment for my car loan while settling my high-interest unsecured cards. Strategic and very professional approach."
-                                    },
-                                    {
-                                        name: "Neelam S.",
-                                        loc: "Jaipur",
-                                        outcome: "6 Lakhs Saved",
-                                        story: "The comparison tool they provided was eye-opening for my situation. I chose settlement for my high-interest cards and saved over 6 lakhs in total."
-                                    },
-                                    {
-                                        name: "Kabir T.",
-                                        loc: "Lucknow",
-                                        outcome: "RBI-Compliant Deal",
-                                        story: "I was confused between paths, but their legal team explained the RBI rules clearly. Settled for 35% of my balance and my stress is finally gone."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
                         <section id="faqs" className="scroll-mt-32 mb-12 border-t border-[#DEDEDE] pt-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight uppercase">Frequently Asked Questions</h2>
                             <div className="space-y-6">

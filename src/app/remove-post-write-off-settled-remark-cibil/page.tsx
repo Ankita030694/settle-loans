@@ -102,7 +102,7 @@ const faqsList = [
   },
   {
     name: 'What recourse exists if the bank Principal Nodal Officer fails to respond?',
-    answer: 'Borrowers can escalate to the Reserve Bank Integrated Ombudsman under Clause 10. Under RBI Circular RBI/2023-24/73, delayed rectification entitles the borrower to ₹100 daily compensation.'
+    answer: 'Borrowers can escalate to the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (via cms.rbi.org.in) after first complaining to the lender and waiting 30 days. Under RBI Circular RBI/2023-24/73, delayed rectification entitles the borrower to ₹100 daily compensation.'
   },
   {
     name: 'How long does TransUnion CIBIL take to display the updated closed status?',
@@ -154,143 +154,16 @@ const jsonLdGraph = {
       'headline': 'How to Remove Post-Write-Off Settled Status in CIBIL: Forensic Repair & Nodal Escalation',
       'description': "A definitive legal and banking forensic guide for borrowers whose CIBIL reports reflect Post-Write-Off Settled. Learn the difference between technical write-offs and compromise settlements, statutory rights under Section 21 of CICRA 2005, and how to petition the bank Principal Nodal Officer to clear residual accounting flags and upgrade the bureau record to Closed.",
       'image': 'https://www.settleloans.in/images/infographics/remove-post-write-off-settled-remark-cibil.jpg',
-      'datePublished': '2026-09-05T10:00:00+05:30',
-      'dateModified': '2026-09-05T10:00:00+05:30',
+      'datePublished': "2026-09-05",
+      'dateModified': "2026-12-10",
       'mainEntityOfPage': {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/remove-post-write-off-settled-remark-cibil#webpage'
       },
-      'author': {
-        '@type': 'Person',
-        'name': 'Ashish Jhangra',
-        'url': 'https://www.settleloans.in/authors/ashish-jhangra'
-      },
-      'publisher': {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        'name': 'SettleLoans',
-        'url': 'https://www.settleloans.in',
-        'logo': {
-          '@type': 'ImageObject',
-          'url': 'https://www.settleloans.in/logo/logo.svg'
-        }
-      }
+      'author': { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      'publisher': { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      'name': 'SettleLoans',
-      'url': 'https://www.settleloans.in',
-      'logo': {
-        '@type': 'ImageObject',
-        'url': 'https://www.settleloans.in/logo/logo.svg'
-      },
-      'contactPoint': {
-        '@type': 'ContactPoint',
-        'telephone': '+91-99999-99999',
-        'contactType': 'customer service',
-        'areaServed': 'IN',
-        'availableLanguage': ['en', 'hi']
-      },
-      'sameAs': [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans'
-      ]
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/remove-post-write-off-settled-remark-cibil#service',
-      'name': 'SettleLoans - Credit Bureau Dispute & CIBIL Status Rectification Advisory',
-      'description': 'Specialized forensic banking advisory and legal representation to resolve post-write-off settled remarks, eliminate adverse bureau reporting, and upgrade compromised loan accounts to closed status through bank Principal Nodal Officers.',
-      'url': 'https://www.settleloans.in/remove-post-write-off-settled-remark-cibil',
-      'image': 'https://www.settleloans.in/images/infographics/remove-post-write-off-settled-remark-cibil.jpg',
-      'telephone': '+91-99999-99999',
-      'priceRange': '₹₹',
-      'address': {
-        '@type': 'PostalAddress',
-        'streetAddress': 'Barakhamba Road, Connaught Place',
-        'addressLocality': 'New Delhi',
-        'addressRegion': 'Delhi',
-        'postalCode': '110001',
-        'addressCountry': 'IN'
-      },
-      'provider': {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        'name': 'SettleLoans',
-        'url': 'https://www.settleloans.in'
-      },
-      'aggregateRating': {
-        '@type': 'AggregateRating',
-        'ratingValue': '4.9',
-        'reviewCount': '2340',
-        'bestRating': '5',
-        'worstRating': '1'
-      },
-      'review': [
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Vivek Menon'
-          },
-          'datePublished': '2026-06-12',
-          'reviewBody': 'I settled an HDFC personal loan in 2023, but discovered a damaging Post-Write-Off Settled notation with ₹4.8 Lakhs written off on my CIBIL report, blocking my home loan approval. SettleLoans audited the AUCA ledger entries, submitted a legal petition to the Principal Nodal Officer under Section 21 of CICRA, and successfully upgraded the account to Closed within 35 days.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        },
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Sunaina Rastogi'
-          },
-          'datePublished': '2026-07-04',
-          'reviewBody': 'After paying a Lok Adalat compromise for my ICICI credit card, the branch marked the account as Post-Write-Off Settled. Branch staff claimed nothing could be done. SettleLoans advocates intervened with the Zonal Nodal Officer, reconciled the memo balance, and updated both CIBIL and Experian records to Closed with ₹0 balance.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        },
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Gurpreet Singh Chadha'
-          },
-          'datePublished': '2026-07-28',
-          'reviewBody': 'My Axis Bank business loan was settled post-NPA classification, but the automated data feed reported Written Off and Settled. SettleLoans drafted a statutory demand notice to the Chief Compliance Officer. The bank cleared the residual accounting flags and transmitted a correction batch that restored my CIBIL score to 768.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        },
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Arvind Swaminathan'
-          },
-          'datePublished': '2026-08-19',
-          'reviewBody': 'Kotak Mahindra Bank reported Post-Write-Off Settled after an OTS, ruining my credit score. SettleLoans verified that my sanction letter had extinguished all claims. Their advocates escalated the case to the RBI Ombudsman under Clause 10, prompting the bank to issue an amended No Dues Certificate and update CIBIL to Closed.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       '@type': 'FAQPage',
       '@id': 'https://www.settleloans.in/remove-post-write-off-settled-remark-cibil#faq',
@@ -396,7 +269,7 @@ export default function RemovePostWriteOffSettledRemarkPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -683,7 +556,7 @@ export default function RemovePostWriteOffSettledRemarkPage() {
                 Because local branch staff cannot modify centralized registers, attempting resolution at the retail branch yields circular delays. The only viable pathway is an advocate-led escalation to the bank&apos;s Principal Nodal Officer (PNO) designated under the RBI Internal Grievance Redressal framework.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Advocates compile an audited dossier comprising the settlement sanction letter, deposit receipts, and credit bureau reports. Counsel then serves a formal statutory demand notice under Section 21 of CICRA 2005 upon the Principal Nodal Officer, demanding memorandum reconciliation and bureau file modification. If the institution fails to resolve the grievance within thirty days, advocates file an immediate complaint under Clause 10 of the Reserve Bank Integrated Ombudsman Scheme.
+                Advocates compile an audited dossier comprising the settlement sanction letter, deposit receipts, and credit bureau reports. Counsel then serves a formal statutory demand notice under Section 21 of CICRA 2005 upon the Principal Nodal Officer, demanding memorandum reconciliation and bureau file modification. If the institution fails to resolve the grievance within thirty days, advocates file a complaint under the Reserve Bank - Integrated Ombudsman Scheme, 2026.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
@@ -701,7 +574,7 @@ export default function RemovePostWriteOffSettledRemarkPage() {
                 </div>
                 <div className="p-3 rounded-xl border border-slate-200 bg-slate-50">
                   <div className="font-bold text-slate-900 text-xs">Phase 4: Ombudsman Redress</div>
-                  <p className="text-xs text-slate-600 mt-1">Invoking Clause 10 for mandatory rectification.</p>
+                  <p className="text-xs text-slate-600 mt-1">Escalating to the RBI Ombudsman for rectification.</p>
                 </div>
               </div>
             </section>
@@ -715,7 +588,7 @@ export default function RemovePostWriteOffSettledRemarkPage() {
                 The viability of a credit bureau upgrade rests upon the contractual phrasing in the settlement sanction letter and No Dues Certificate. Agreements drafted by collection agencies often contain ambiguous clauses or loss reservations that compromise borrower rights.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Banking advocates conduct forensic audits across key contractual checkpoints. First, counsel verifies that the sanction letter features authorized executive signatures rather than unverified collection agency stamps. Second, terms are audited under Section 63 of the Indian Contract Act to guarantee unconditional debt discharge. Third, counsel demands an official No Dues Certificate confirming zero outstanding liability across active and memorandum accounts.
+                Banking advocates conduct forensic audits across key contractual checkpoints. First, counsel verifies that the sanction letter features authorized executive signatures rather than unverified collection agency stamps. Second, terms are audited under Section 63 of the Indian Contract Act to confirm unconditional debt discharge. Third, counsel demands an official No Dues Certificate confirming zero outstanding liability across active and memorandum accounts.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-3">
@@ -936,7 +809,7 @@ export default function RemovePostWriteOffSettledRemarkPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2021 (RB-IOS Clause 10)</span>
+                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2026</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Banking Regulation Act, 1949 (Section 35A - Reserve Bank Regulatory Powers)</span></span>
@@ -950,7 +823,7 @@ export default function RemovePostWriteOffSettledRemarkPage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

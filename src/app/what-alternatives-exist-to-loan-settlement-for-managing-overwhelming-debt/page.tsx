@@ -48,20 +48,10 @@ export default function DebtAlternativesPage() {
         "@id": "https://www.settleloans.in/what-alternatives-exist-to-loan-settlement-for-managing-overwhelming-debt#article",
         "headline": "What Alternatives Exist to Loan Settlement for Managing Overwhelming Debt? A Comprehensive 2024 Analysis",
         "description": "Exploring high-impact alternatives to loan settlement in India. Learn how to protect your credit score while resolving debt through consolidation and restructuring.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-alternatives-exist-to-loan-settlement-for-managing-overwhelming-debt#webpage" }
       },
       {
@@ -149,67 +139,9 @@ export default function DebtAlternativesPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-alternatives-exist-to-loan-settlement-for-managing-overwhelming-debt#product",
-        "name": "Debt Management Alternatives Guide",
-        "description": "Comprehensive guide on debt management alternatives in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "640"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit S." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans helped me consolidate into one EMI. My interest rate dropped by 18%, and I am finally seeing progress.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya K." },
-            "datePublished": "2024-02-05",
-            "reviewBody": "After my business slowing down, I couldn't pay my high EMIs. Amalegal guided me through the restructuring process. The bank extended my tenure, and I didn't have to default.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
-
-  const reviews = [
-    {
-      name: "Amit S.",
-      loc: "Delhi",
-      loan: "Multiple Credit Cards",
-      res: "Debt Consolidation Success",
-      story: "I was drowning in 5 different credit card payments. SettleLoans helped me consolidate into one EMI. My interest rate dropped by 18%, and I am finally seeing progress."
-    },
-    {
-      name: "Priya K.",
-      loc: "Mumbai",
-      loan: "Personal Loan Restructure",
-      res: "EMI Reduced by 40%",
-      story: "After my business slowing down, I couldn't pay my high EMIs. Amalegal guided me through the restructuring process. The bank extended my tenure, and I didn't have to default."
-    },
-    {
-      name: "Vikram R.",
-      loc: "Pune",
-      loan: "Home Top-up Consolidation",
-      res: "Saved 4 Lakhs in Interest",
-      story: "I used a top-up on my home loan to clear all my small personal loans. CredSettle's tech-driven analysis showed me exactly how much I'd save. Best decision ever."
-    },
-    {
-      name: "Deepa M.",
-      loc: "Chennai",
-      loan: "Credit Counseling",
-      res: "Full Principal Paid",
-      story: "I wanted to pay my debts but needed more time. The Debt Management Plan set up for me was perfect. I closed 4 loans in 3 years without ruining my credit score."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -276,7 +208,6 @@ export default function DebtAlternativesPage() {
                 { id: "top-up-loans", title: "Top-up Loan Options" },
                 { id: "comparison-table", title: "Direct Comparison" },
                 { id: "choosing-right", title: "Making the Right Choice" },
-                { id: "success-stories", title: "Success Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -423,7 +354,7 @@ export default function DebtAlternativesPage() {
                 </ul>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                Firms like <strong>Amalegal Solutions</strong> specialize in the "Legal Engineering" of these proposals. Simply calling a bank manager rarely works; you need a detailed financial dossier showing your cash flows, your hardship proof, and a mathematical projection of how you will repay the debt. Banks require a "Resolution Plan" that follows the internal board policies mandated by the RBI circular of June 2023.
+                Firms like <strong>Amalegal Solutions</strong> specialize in the "Legal Engineering" of these proposals. Simply calling a bank manager rarely works; you need a detailed financial dossier showing your cash flows, your hardship proof, and a mathematical projection of how you will repay the debt. Banks require a "Resolution Plan" that follows the internal board policies mandated by the RBI circular of June 2023. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
               <p className="text-lg leading-relaxed mb-6 italic text-blue-900 bg-blue-50/50 p-4 rounded-lg">
                 Pro Tip: Never use the word "settlement" when you mean "restructuring." If you tell a bank you want to settle, they immediately assume you won't pay the principal. If you tell them you want to restructure, they see a customer who wants to honor their commitment.
@@ -565,7 +496,7 @@ export default function DebtAlternativesPage() {
               </div>
             </section>
 
-            <ReviewSnippets reviews={reviews} title="Real Stories of Debt Recovery" />
+            
 
             <section id="choosing-right" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Data-Driven: How to Choose the Right Alternative?</h2>

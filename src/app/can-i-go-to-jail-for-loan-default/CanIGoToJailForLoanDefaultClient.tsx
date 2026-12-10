@@ -335,7 +335,7 @@ Yours faithfully,
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Reviewed by SettleLoans Legal Advisory Board</span>
+              <span>Reviewed by SettleLoans team</span>
             </div>
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
@@ -433,7 +433,7 @@ Yours faithfully,
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>One-Time Settlement (OTS) Dissolves All Liability:</strong> A formal debt settlement through SettleLoans permanently closes the loan account, halts legal notices, and secures a 100% binding No Dues Certificate (NDC).
+                    <strong>One-Time Settlement (OTS) Dissolves All Liability:</strong> A formal debt settlement closes the loan account once paid, should end legal notices on that account, and should be confirmed by a written No Dues Certificate (NDC).
                   </span>
                 </li>
               </ul>
@@ -472,7 +472,7 @@ Yours faithfully,
                 2. Civil Debt vs Criminal Fraud: Legal Demarcation
               </h2>
               <p className="text-base leading-relaxed mb-5 text-slate-700">
-                To eliminate borrower anxiety, it is essential to analyze how Indian criminal law (the <em>Indian Penal Code, 1860</em> and the <em>Bharatiya Nyaya Sanhita, 2023</em>) defines financial crimes versus civil contract breaches. Recovery agents routinely drop terms like <em>&quot;Section 420 IPC&quot;</em> or <em>&quot;FIR for cheating&quot;</em> to intimidate borrowers into borrowing from relatives or illegal loan sharks to pay the bank.
+                To eliminate borrower anxiety, it is essential to analyze how Indian criminal law (the <em>Indian Penal Code, 1860</em> and the <em>Bharatiya Nyaya Sanhita, 2023</em>) defines financial crimes versus civil contract breaches. Recovery agents routinely drop terms like <em>&quot;Section 318(4) BNS (formerly Section 420 IPC)&quot;</em> or <em>&quot;FIR for cheating&quot;</em> to intimidate borrowers into borrowing from relatives or illegal loan sharks to pay the bank.
               </p>
 
               {/* 4-Sided Bordered Comparative Table */}
@@ -639,7 +639,7 @@ Yours faithfully,
                     </span>
                   </div>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    The bank dispatches formal advocate demand notices (Loan Recall Notice, Section 138 notice for bounced cheques, Section 25 PSSA notice for bounced NACH, or pre-litigation Lok Adalat notices). At this stage, engaging professional debt settlement representation like SettleLoans allows you to secure a 40% to 70% OTS waiver and permanently close the debt.
+                    The bank dispatches formal advocate demand notices (Loan Recall Notice, Section 138 notice for bounced cheques, Section 25 PSSA notice for bounced NACH, or pre-litigation Lok Adalat notices). At this stage, engaging professional debt settlement representation like SettleLoans can help you negotiate an OTS waiver and close the debt; the amount depends on the lender and your case.
                   </p>
                 </div>
               </div>
@@ -1011,7 +1011,7 @@ Yours faithfully,
                 </div>
                 <div className="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
                   <span className="text-xs text-slate-300">
-                    Over 10,000+ borrowers successfully defended across India.
+                    Outcomes depend on the lender and the facts of your case.
                   </span>
                   <Link
                     href="/contact"

@@ -41,11 +41,11 @@ export default function LoanWriteOffVsSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/difference-between-loan-write-off-and-loan-settlements#article",
                 "headline": "What is the difference between loan write-off and loan settlement?",
                 "description": "A deep-dive into bank accounting vs. borrower resolution. Learn why a write-off doesn't mean you don't owe the money.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Expert Team" },
-                "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" } },
-                "datePublished": "2024-02-22",
-                "dateModified": "2024-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -55,18 +55,6 @@ export default function LoanWriteOffVsSettlementPage() {
                     { "@type": "Question", "name": "What is the CIBIL status for a write-off?", "acceptedAnswer": { "@type": "Answer", "text": "The status will show as 'Written-Off'. This is considered highly negative by lenders and will prevent you from getting any new credit." } },
                     { "@type": "Question", "name": "Can I settle a loan after it has been written off?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it is actually one of the best times to settle. Since the bank has already provisioned for the loss, they are often more open to a lump-sum compromise settlement." } }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/difference-between-loan-write-off-and-loan-settlements#service",
-                "name": "Debt Resolution Consultation",
-                "description": "Professional guidance on settling 'Written-Off' accounts and improving CIBIL health through legal settlements.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                }
             }
         ]
     };
@@ -136,8 +124,7 @@ export default function LoanWriteOffVsSettlementPage() {
                                 { id: "institutional-memory", title: "Internal Bank Records" },
                                 { id: "comparative-matrix", title: "The Ultimate Comparison" },
                                 { id: "comparative-matrix", title: "The Ultimate Comparison" },
-                                { id: "faq", title: "Detailed FAQ" },
-                                { id: "reviews", title: "Client Success Stories" }
+                                { id: "faq", title: "Detailed FAQ" }
                             ]}
                         />
                     </aside>
@@ -621,13 +608,7 @@ export default function LoanWriteOffVsSettlementPage() {
                             </div>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                { name: "Vikram Malhotra", loc: "Delhi", loan: "ICICI Bank: ₹7.8L", res: "Status: Settled (Waiver 55%)", story: "I thought a write-off meant I don't have to pay. SettleLoans explained the long-term impact on my credit and helped me negotiate a settlement that actually closed the loop." },
-                                { name: "Anjali Deshmukh", loc: "Pune", loan: "HDFC Credit Card: ₹4.2L", res: "Status: Settled (Waiver 60%)", story: "The bank internal teams were pushing for a write-off which would have ruined my chance for future loans. SettleLoans fought for a settlement instead." }
-                            ]}
-                            title="Write-off Resolution Stories"
-                        />
+                        
 
                         <section className="bg-[#1F5EFF] rounded-[10px] p-8 md:p-12 text-center text-white relative overflow-hidden shadow-2xl">
                             <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
@@ -641,7 +622,7 @@ export default function LoanWriteOffVsSettlementPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
-                            <p>Disclaimer: Loan settlement is a negotiation process. Outcomes vary based on lender policies and borrower hardship proof. SettleLoans provides professional negotiation services and is not a financial institution or a law firm.</p>
+                            <p>Disclaimer: Loan settlement is a negotiation process. Outcomes vary based on lender policies and borrower hardship proof. SettleLoans provides professional negotiation services and is not a financial institution; our in-house advocates handle the legal side of each case.</p>
                         </div>
                     </article>
 

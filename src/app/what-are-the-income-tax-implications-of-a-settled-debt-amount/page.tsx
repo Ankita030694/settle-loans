@@ -47,20 +47,10 @@ export default function TaxImplicationsPage() {
         "@id": "https://www.settleloans.in/what-are-the-income-tax-implications-of-a-settled-debt-amount#article",
         "headline": "What are the Income Tax Implications of a Settled Debt Amount in India?",
         "description": "Explaining the taxability of loan waivers, Section 41(1), and the landmark Finance Act 2023 changes affecting business and personal debt settlements.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-19",
-        "dateModified": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-income-tax-implications-of-a-settled-debt-amount#webpage" }
       },
       {
@@ -148,33 +138,6 @@ export default function TaxImplicationsPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-the-income-tax-implications-of-a-settled-debt-amount#product",
-        "name": "Debt Settlement Tax Advisory Services",
-        "description": "Expert tax guidance on income tax implications of settled debt amounts in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "650"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikash G." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "After my loan settlement, I was scared of a tax notice. SettleLoans connected me with the right legal experts and explained everything clearly. No surprise tax bill. Pure relief.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Prathima S." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "The tax implications guide here is absolutely brilliant. As a small business owner, I learned that my situation was taxable. SettleLoans helped me prepare a proper response for my CA.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -239,7 +202,6 @@ export default function TaxImplicationsPage() {
                 { id: "global-perspective", title: "Global Perspective" },
                 { id: "future-trends", title: "Future Trends in India" },
                 { id: "reporting", title: "ITR Reporting" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Common FAQs" }
               ]}
             />
@@ -323,7 +285,7 @@ export default function TaxImplicationsPage() {
                   From April 1, 2023 (Assessment Year 2024 to 2025) onwards, the protection offered by the Mahindra and Mahindra judgment has effectively vanished for business entities. Now, if a bank waives a term loan or a working capital loan for your business, the Income Tax Department can classify it as a cash benefit arising from your business. This means the waived amount is added to your total business income and taxed at the applicable corporate or individual slab rate.
                 </p>
                 <p className="mb-0 text-base leading-relaxed italic">
-                  This is a monumental shift that makes the role of professional legal firms like <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link> even more critical. They can help navigate the complex documentation required to see if any specific part of the settlement can still be classified under alternative tax-neutral heads.
+                  This is a monumental shift that makes the role of professional legal firms like <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link> even more critical. They can help navigate the complex documentation required to see if any specific part of the settlement can still be classified under alternative tax-neutral heads. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
               </div>
             </section>
@@ -503,58 +465,7 @@ export default function TaxImplicationsPage() {
                 </ul>
               </div>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikash G.",
-                    loc: "Ahmedabad",
-                    type: "Business Loan Waiver",
-                    outcome: "Tax Notice Resolved Successfully",
-                    story: "I settled a business loan of 40 lakhs for 22 lakhs and immediately got worried about Section 41(1). SettleLoans guided me on how to use carried-forward losses to set off the deemed income. The tax outgo was near zero."
-                  },
-                  {
-                    name: "Prathima S.",
-                    loc: "Coimbatore",
-                    type: "Personal Loan Settlement",
-                    outcome: "No Tax Liability Confirmed",
-                    story: "I was terrified that my personal loan settlement would trigger an income tax notice. SettleLoans clearly explained that personal capital receipts are generally not taxable. I filed my ITR with complete confidence."
-                  },
-                  {
-                    name: "Naresh B.",
-                    loc: "Delhi",
-                    type: "Credit Card Settlement",
-                    outcome: "AIS Discrepancy Resolved",
-                    story: "The settled amount appeared in my Annual Information Statement. My CA was confused. SettleLoans helped draft the perfect response explaining the capital nature of the receipt. The tax department accepted it without further questions."
-                  },
-                  {
-                    name: "Ananya K.",
-                    loc: "Mumbai",
-                    type: "MSME Working Capital Loan",
-                    outcome: "Tax Set-Off Strategy Executed",
-                    story: "Our MSME settled a huge working capital loan and faced a massive deemed income tax. SettleLoans helped us use our business losses to offset the entire tax liability. We saved both the debt and the tax. Exceptional expertise."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Frequently Asked Questions</h2>

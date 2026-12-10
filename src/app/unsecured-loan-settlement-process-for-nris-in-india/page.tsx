@@ -33,21 +33,9 @@ export default function NRILoanSettlementPage() {
         "@type": "Article",
         "headline": "The Complete Loan Settlement Process for NRIs (Non-Resident Indians)",
         "description": "A targeted resource for NRIs who took unsecured loans in India but are now facing job loss or financial hardship abroad. Understand the NRI loan default in India process.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans" },
-        "datePublished": "2024-03-20"
-      },
-      {
-        "@type": "Product",
-        "name": "NRI Loan Settlement Advisory",
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "890" },
-        "review": [
-          { "@type": "Review", "author": { "@type": "Person", "name": "Rahul Desai" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Lost my job in the Gulf and was worried about my NRI loan default in India. SettleLoans handled everything with the bank while I stayed abroad." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Priya Sharma" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Wanted to settle personal loan from abroad but wasn't sure how. These guys acted as my POA and got a 60% waiver. Highly recommended." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Amit Patel" }, "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "reviewBody": "I was very stressed about my NRI CIBIL score default impacting my return to India. The legal team helped me settle without any travel." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Suresh Menon" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "I kept asking, can bank file case against NRI in India? The experts here explained the legal side and successfully closed my 4 credit cards." },
-          { "@type": "Review", "author": { "@type": "Person", "name": "Vikram Singh" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Smooth process. Didn't have to fly back once. Best agency to settle personal loan from abroad." }
-        ]
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-21"
       },
       {
         "@type": "FAQPage",
@@ -68,8 +56,7 @@ export default function NRILoanSettlementPage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in/" },
-          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-          { "@type": "ListItem", "position": 3, "name": "The Complete Loan Settlement Process for NRIs" }
+          { "@type": "ListItem", "position": 2, "name": "The Complete Loan Settlement Process for NRIs" }
         ]
       }
     ]
@@ -133,7 +120,6 @@ export default function NRILoanSettlementPage() {
                   { id: "harassment", title: "Preventing Harassment" },
                   { id: "cibil-impact", title: "CIBIL Score Impact" },
                   { id: "returning-to-india", title: "Returning to India" },
-                  { id: "reviews", title: "Success Stories" },
                   { id: "faqs", title: "Common FAQs" }
                 ]}
               />
@@ -309,71 +295,7 @@ export default function NRILoanSettlementPage() {
             </section>
             
             {/* Reviews Section matching the requested styling */}
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center">
-                Success Stories from <span className="text-[#1F5EFF]">NRIs</span>
-              </h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                {[
-                  { 
-                    name: "Rahul Desai", 
-                    loc: "Dubai", 
-                    loan: "Personal Loan: ₹12 Lakhs", 
-                    res: "Settled for: ₹4.8 Lakhs",
-                    story: "Lost my job in the Gulf and was worried about my NRI loan default in India. SettleLoans handled everything with the bank while I stayed abroad."
-                  },
-                  { 
-                    name: "Priya Sharma", 
-                    loc: "London", 
-                    loan: "Credit Cards: ₹7 Lakhs", 
-                    res: "Settled for: ₹2.1 Lakhs",
-                    story: "Wanted to settle personal loan from abroad but wasn't sure how. These guys acted as my POA and got a 70% waiver. Highly recommended."
-                  },
-                  { 
-                    name: "Amit Patel", 
-                    loc: "New York", 
-                    loan: "Unsecured Loan: ₹18 Lakhs", 
-                    res: "Settled for: ₹8 Lakhs",
-                    story: "I was very stressed about my NRI CIBIL score default impacting my return to India. The legal team helped me settle without any travel."
-                  },
-                  { 
-                    name: "Suresh Menon", 
-                    loc: "Singapore", 
-                    loan: "Multiple Loans: ₹20 Lakhs", 
-                    res: "Settled for: ₹8.5 Lakhs",
-                    story: "I kept asking, can bank file case against NRI in India? The experts here explained the legal side and successfully closed my accounts."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300 group">
-                    <div className="flex items-center mb-6">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-xl mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-[#747474] font-bold uppercase tracking-wider">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto flex text-yellow-400">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
-                        ))}
-                      </div>
-                    </div>
-                    <div className="mb-6 flex flex-col gap-2">
-                      <div className="px-4 py-2 bg-red-50 text-red-700 rounded-lg text-xs font-black border border-red-100 flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
-                        {review.loan}
-                      </div>
-                      <div className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-xs font-black border border-green-100 flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>
-                        {review.res}
-                      </div>
-                    </div>
-                    <p className="text-[#2E2E2E] italic leading-relaxed text-sm opacity-80 group-hover:opacity-100 transition-opacity">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* FAQs Section matching requested styling */}
             <section id="faqs" className="scroll-mt-32 mb-16">

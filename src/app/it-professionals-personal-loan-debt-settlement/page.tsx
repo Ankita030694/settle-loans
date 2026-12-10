@@ -124,120 +124,14 @@ const jsonLdGraph = {
       "headline": "Personal Loan & Credit Card Debt Settlement for IT Professionals: Tech Layoff Relief, Advocate Negotiations & RBI OTS Framework",
       "description": "An exhaustive technical and legal guide for software developers, engineering leads, and technology executives managing unsecured personal loans and credit card debt defaults in major Indian tech hubs.",
       "image": "https://www.settleloans.in/images/infographics/it-professionals-personal-loan-debt-settlement.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/it-professionals-personal-loan-debt-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/it-professionals-personal-loan-debt-settlement#service",
-      "name": "SettleLoans - IT Professional Debt Resolution & Confidential Legal Defense",
-      "description": "Specialized confidential legal advocacy and debt compromise settlement advisory for IT professionals, software engineers, and tech managers facing personal loan and credit card debt defaults in Bengaluru, Hyderabad, Pune, Chennai, and NCR.",
-      "url": "https://www.settleloans.in/it-professionals-personal-loan-debt-settlement",
-      "image": "https://www.settleloans.in/images/infographics/it-professionals-personal-loan-debt-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Outer Ring Road, Bellandur",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "postalCode": "560103",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Sundaram (Staff Software Architect, Bengaluru)"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Following a sudden restructuring in my MNC tech firm in Bellandur, I was left with ₹28 Lakhs in unsecured personal loans and premium credit card dues across HDFC, ICICI, and Axis Bank. SettleLoans stepped in immediately, established legal power of attorney, stopped all recovery agent calls to my references, and negotiated an official OTS sanction letter directly from bank zonal offices with a 54% overall debt reduction. The entire process was 100% digital and strictly confidential without any HR or workplace exposure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshpande (Principal Product Manager, Pune)"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "A startup shutdown in Hinjawadi eliminated my fixed pay and wiped out my unvested equity options, leaving me unable to service ₹18.5 Lakhs in credit card and top-up loan EMIs. Recovery agencies were threatening office visits and NACH bounce charges were compounding weekly. SettleLoans revoked my automated mandates, defended a Section 25 PSSA notice before the magistrate court, and finalized a single OTS payment of ₹8.1 Lakhs with ₹0 No Dues Certificates issued within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Reddy (Senior Engineering Manager, Hyderabad)"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I had accumulated multiple high-interest personal loans during the tech boom in Gachibowli, relying on annual bonuses that were subsequently suspended. When I defaulted, the recovery calls caused immense mental strain. Ashish Jhangra and the SettleLoans legal team handled all bank communications, audited predatory penalty interest charges, and secured an authorized 58% principal waiver across three lenders through official banking channels.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nair (Lead DevOps Consultant, Bengaluru)"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "SettleLoans gave me complete legal protection when dealing with ₹14 Lakhs of debt across multiple fintech NBFCs and private banks. Their advocates drafted thorough hardship replies, prevented any background verification flags for my subsequent job switch, and helped me obtain valid stamped settlement letters with clean CIBIL closure updates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -320,26 +214,12 @@ const jsonLdGraph = {
           "name": "What statutory protections exist under RBI rules if a bank delays issuing the No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs must release all loan documents, issue a formal ₹0 No Dues Certificate (NDC), and update credit bureau records within 30 calendar days of receiving full OTS payment. For every single day of delay beyond 30 days attributable to the lender, the bank is statutorily mandated to pay compensation of ₹5,000 per day directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -355,7 +235,6 @@ export default function ITProfessionalsLoanSettlementPage() {
     { id: 'sanction-letter-audit-ndc-compliance', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
     { id: 'cibil-recovery-bgv-screening-guide', title: '9. CIBIL Rebuilding & Tech BGV Protection' },
     { id: 'comparative-resolution-matrix', title: '10. Comparative Resolution Matrix' },
-    { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
   ];
 
@@ -398,7 +277,7 @@ export default function ITProfessionalsLoanSettlementPage() {
     },
     {
       question: "What statutory protections exist under RBI rules if a bank delays issuing the No Dues Certificate?",
-      answer: "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs must release all loan documents, issue a formal ₹0 No Dues Certificate (NDC), and update credit bureau records within 30 calendar days of receiving full OTS payment. For every single day of delay beyond 30 days attributable to the lender, the bank is statutorily mandated to pay compensation of ₹5,000 per day directly to the borrower."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     }
   ];
 
@@ -481,7 +360,7 @@ export default function ITProfessionalsLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -559,7 +438,7 @@ export default function ITProfessionalsLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory ₹5,000/Day Delay Guarantee:</strong> Under RBI Circular RBI/2023-24/60, banks must deliver an authentic stamped No Dues Certificate (NDC) within 30 days of settlement payment or compensate the borrower ₹5,000 per calendar day of delay.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -903,7 +782,7 @@ export default function ITProfessionalsLoanSettlementPage() {
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
                   <div className="text-xs sm:text-sm text-blue-900 leading-relaxed">
-                    <strong>RBI Circular RBI/2023-24/60 Mandate:</strong> Regulated lenders are legally obligated to issue a formal ₹0 No Dues Certificate (NDC) and release all original documents within 30 calendar days of full settlement payment. If the lender fails to deliver the NDC within 30 days without valid legal cause, it is statutorily mandated to pay compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                    <strong>RBI Circular RBI/2023-24/60:</strong> This circular requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with compensation of <strong>₹5,000 per day of delay</strong> caused by the lender. It does not cover No Dues Certificates: for an unsecured personal loan there is no RBI-mandated NDC timeline, so insist on a written closure or No Dues confirmation and check your credit report.
                   </div>
                 </div>
               </div>
@@ -1094,7 +973,7 @@ export default function ITProfessionalsLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online CMS Portal for Harassment Redressal, Predatory Penalties &amp; NDC Delay Penalties
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online CMS Portal for Harassment Redressal, Predatory Penalties &amp; NDC Delay Penalties
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1284,7 +1163,7 @@ export default function ITProfessionalsLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> Continuous legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-Up:</strong> Continuous legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

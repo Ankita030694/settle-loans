@@ -120,48 +120,11 @@ export default function BestAppsLoanSettlementPage() {
         "@id": "https://www.settleloans.in/best-apps-for-managing-and-settling-unsecured-loans#article",
         "headline": "10 Best Apps for Managing and Settling Unsecured Loans in India (2026)",
         "description": "Comprehensive guide to the top-rated apps in India for tracking EMIs, managing unsecured personal loans, and professional debt settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-apps-for-managing-and-settling-unsecured-loans#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/best-apps-for-managing-and-settling-unsecured-loans#product",
-        "name": "Debt Management & Settlement App Information",
-        "description": "Expert reviews and guides on the best financial apps for loan management and settlement in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya M." },
-            "datePublished": "2024-02-05",
-            "reviewBody": "The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -234,7 +197,6 @@ export default function BestAppsLoanSettlementPage() {
                     { id: "bnpl-management", title: "Managing BNPL Debt" },
                     { id: "human-negotiation", title: "Why Humans Beat Algorithms" },
                     { id: "credit-rehabilitation", title: "Post-Settlement Recovery" },
-                    { id: "case-studies", title: "Success Stories" },
                     { id: "faqs", title: "Common Questions" }
                 ]}
                 />
@@ -243,6 +205,9 @@ export default function BestAppsLoanSettlementPage() {
 
           {/* Middle Column: Main Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[#2E2E2E]">
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Tracking apps such as INDmoney, Money View and Walnut help you follow EMIs, due dates and spending, and CRED or OneScore help you monitor card dues and your credit score. No app can settle a loan by itself: settlement is negotiated with the lender, must be confirmed in a written settlement letter, and is never guaranteed.</p>
+            </div>
             
             <section id="intro-2026" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -337,6 +302,7 @@ export default function BestAppsLoanSettlementPage() {
                 When tracking your debt and budgeting are no longer enough to keep your head above water, it is time to look at professional settlement platforms. These apps are designed for borrowers who have experienced significant financial hardship—such as job loss, medical emergencies, or business failure—and can no longer afford their full EMIs.
               </p>
               
+              <p className="text-base leading-relaxed mb-10 text-[#4A4A4A]">Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.</p>
               <div className="space-y-12">
                 {/* Amalegal Solutions Card */}
                 <div className="bg-blue-50 p-10 rounded-[30px] border border-blue-100">
@@ -610,58 +576,7 @@ export default function BestAppsLoanSettlementPage() {
                 </div>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-20">
-                <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-                <div className="grid md:grid-cols-2 gap-6 not-prose">
-                    {[
-                        {
-                            name: "Vikram S.",
-                            loc: "Ahmedabad",
-                            type: "Personal Loan",
-                            outcome: "Settled for 55% less",
-                            story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                        },
-                        {
-                            name: "Priya M.",
-                            loc: "Chennai",
-                            type: "Credit Card Debt",
-                            outcome: "Full Negotiation Success",
-                            story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                        },
-                        {
-                            name: "Rajesh K.",
-                            loc: "Delhi",
-                            type: "Multiple NBFC Loans",
-                            outcome: "Debt Free in 12 Months",
-                            story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                        },
-                        {
-                            name: "Sunita D.",
-                            loc: "Pune",
-                            type: "Emergency Medical Debt",
-                            outcome: "Reduced to 40%",
-                            story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                        }
-                    ].map((review, i) => (
-                        <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                            <div className="flex items-center mb-4">
-                                <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                    {review.name.charAt(0)}
-                                </div>
-                                <div className="text-left">
-                                    <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                    <p className="text-xs text-gray-400">{review.loc}</p>
-                                </div>
-                                <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                            </div>
-                            <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter text-left">
-                                <span className="block text-green-700 font-bold">{review.outcome}</span>
-                            </div>
-                            <p className="text-sm text-gray-600 italic leading-relaxed text-left">"{review.story}"</p>
-                        </div>
-                    ))}
-                </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

@@ -37,42 +37,11 @@ export default function FiveCroreLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/5-crore-loan-settlement#article",
                 "headline": "5 Crore Loan Settlement: Mastering High-Value Debt Resolution in India",
                 "description": "A deep dive into the legal, financial, and strategic aspects of settling a 5 Crore debt with Indian banks and NBFCs.",
-                "author": { "@type": "Organization", "name": "SettleLoans Research Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/5-crore-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/5-crore-loan-settlement#product",
-                "name": "Ultra High-Value Loan Settlement Advisory",
-                "description": "Specialized legal and financial representation for loan settlements exceeding 5 Crore.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "156"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans saved our textile unit from liquidation. Their handling of the 5.5 Crore debt settlement was masterful.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya K." },
-                        "datePublished": "2024-01-25",
-                        "reviewBody": "Professional, transparent, and legally sound. They managed the Zonal committee with precision for our 6 Crore business loan.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -153,7 +122,6 @@ export default function FiveCroreLoanSettlementPage() {
                                     { id: "ibc-dynamics", title: "IBC & Section 12A" },
                                     { id: "hardship-portfolio", title: "Building Hardship Evidence" },
                                     { id: "settlement-math", title: "The NPV calculation" },
-                                    { id: "success-stories", title: "Success Stories" },
                                     { id: "legal-rights", title: "Your Legal Protections" },
                                     { id: "checklist", title: "Document Checklist" },
                                     { id: "faqs", title: "High-Value FAQs" }
@@ -338,58 +306,7 @@ export default function FiveCroreLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "Surat",
-                                        type: "Chemical Factory Loan",
-                                        outcome: "Settled 5.5Cr for 3.1Cr",
-                                        story: "The chemical sector downturn hit my unit hard. Banks were about to take possession of the plant. SettleLoans identified errors in their SARFAESI notice and mediated at the Head Office level. We saved the plant and settled for 3.1 Crores."
-                                    },
-                                    {
-                                        name: "Ananya K.",
-                                        loc: "Chennai",
-                                        type: "Tier-1 Auto Ancillary",
-                                        outcome: "Zonal Committee Success",
-                                        story: "Facing a 6 Crore default, we were terrified of the forensic audit. The SettleLoans team helped us organize our records perfectly. Once the audit came back clean, the bank accepted our 55% settlement offer within 4 months."
-                                    },
-                                    {
-                                        name: "Rajesh L.",
-                                        loc: "Hyderabad",
-                                        type: "Real Estate Development",
-                                        outcome: "NCLT Exit Secured",
-                                        story: "An NCLT case was filed against my firm for a 5.2 Crore default. SettleLoans used the Section 12A framework to reach a settlement before the case was admitted. We avoided insolvency and kept our property rights."
-                                    },
-                                    {
-                                        name: "Sandeep V.",
-                                        loc: "Gurugram",
-                                        type: "Logistics Hub Debt",
-                                        outcome: "Consortium Settlement",
-                                        story: "Settling 5.8 Crores across a lead bank and another participating lender was a nightmare of coordination. The SettleLoans team synchronized the approvals and ensured a Global Release of all pledged securities."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="legal-rights" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Your Legal Protections in High-Value Recovery</h2>

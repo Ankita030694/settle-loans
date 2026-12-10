@@ -180,7 +180,7 @@ export default function CanBankSeizePropertyForPersonalLoanClient() {
       question: "Why do banks prefer a One-Time Settlement (OTS) over filing property attachment suits?",
       answer: (
         <p>
-          Filing a civil recovery suit in Indian civil courts is burdensome for banks. They must pay upfront ad-valorem court fees (5% to 8% of the claim). They also incur heavy advocate retainers and must endure 3 to 7 years of contested litigation with uncertain recovery outcomes. Through Net Present Value (NPV) recovery calculations, banks achieve vastly superior financial recovery by granting a 40% to 70% OTS waiver to recover immediate liquid cash rather than pursuing long civil execution suits.
+          Filing a civil recovery suit in Indian civil courts is burdensome for banks. They must pay upfront ad-valorem court fees (5% to 8% of the claim). They also incur heavy advocate retainers and must endure 3 to 7 years of contested litigation with uncertain recovery outcomes. Through Net Present Value (NPV) recovery calculations, banks achieve vastly superior financial recovery by granting an OTS waiver to recover immediate liquid cash rather than pursuing long civil execution suits.
         </p>
       )
     },
@@ -255,7 +255,7 @@ export default function CanBankSeizePropertyForPersonalLoanClient() {
 
           {/* Subtitle */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Are recovery agents threatening to seize your house, tow your car, or auction your assets for an unpaid personal loan? Discover why personal loans are 100% unsecured, why SARFAESI does not apply, and how Section 60 CPC protects your home.
+            Are recovery agents threatening to seize your house, tow your car, or auction your assets for an unpaid personal loan? Discover why personal loans are 100% unsecured, why SARFAESI does not apply, and what Section 60 CPC exempts from attachment.
           </p>
 
           {/* Metadata Bar */}
@@ -277,7 +277,7 @@ export default function CanBankSeizePropertyForPersonalLoanClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Reviewed by SettleLoans Legal Advisory Board</span>
+              <span>Reviewed by SettleLoans team</span>
             </div>
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
@@ -374,7 +374,7 @@ export default function CanBankSeizePropertyForPersonalLoanClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Statutory Shield under Section 60 CPC:</strong> The Code of Civil Procedure, 1908 guarantees absolute immunity for residential houses, essential belongings, tools of trade, and salary subsistence portions.
+                    <strong>Statutory Shield under Section 60 CPC:</strong> Section 60 of the Code of Civil Procedure, 1908 exempts certain property from attachment in execution of a decree, such as necessary clothing and bedding, tools of artisans, and a portion of salary.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -809,7 +809,7 @@ export default function CanBankSeizePropertyForPersonalLoanClient() {
                 </div>
                 <div className="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
                   <span className="text-xs text-slate-300">
-                    Over 10,000+ distressed borrowers successfully protected across India.
+                    Outcomes depend on the lender and the facts of your case.
                   </span>
                   <Link
                     href="/contact"

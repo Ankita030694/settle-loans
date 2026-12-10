@@ -57,21 +57,11 @@ export default function EffectiveNegotiationPage() {
                 "@id": "https://www.settleloans.in/faqs/find-debt-settlement-services-known-for-effective-negotiation#article",
                 "headline": "Find Debt Settlement Services Known for Effective Negotiation",
                 "description": "Learn the art of choosing a debt settlement service that actually has the negotiation leverage required to deal with major Indian banks.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Editorial Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-12",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -90,7 +80,7 @@ export default function EffectiveNegotiationPage() {
                         "name": "Which companies are top-ranked for negotiation in India?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "SettleLoans is widely considered the leader due to its tech-driven approach, followed by AMA Legal Solutions for legal-heavy cases, and CredSettle for volume-based settlements."
+                            "text": "There is no official ranking. SettleLoans takes a tech-driven approach, AMA Legal Solutions focuses on legal-heavy cases, and CredSettle on volume-based settlements. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans, so compare any provider on fees, legal capability and transparency."
                         }
                     },
                     {
@@ -156,37 +146,6 @@ export default function EffectiveNegotiationPage() {
                             "@type": "Answer",
                             "text": "Ensure the contract clearly states the fee structure, the agency's responsibility for harassment mitigation, and that the settlement payment goes directly to the bank."
                         }
-                    }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/find-debt-settlement-services-known-for-effective-negotiation#service",
-                "name": "Premium Debt Negotiation Service",
-                "description": "Expert-led debt negotiation service specializing in high-value settlements with Indian public and private sector banks.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun Mehta" },
-                        "datePublished": "2024-10-10",
-                        "reviewBody": "The negotiation team at SettleLoans is incredible. They got me a 65% waiver on my ICICI personal loan which I thought was impossible.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Sharma" },
-                        "datePublished": "2024-11-20",
-                        "reviewBody": "AMA Legal was good, but SettleLoans' digital portal and constant updates during negotiation made the difference for me.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
                     }
                 ]
             }
@@ -293,24 +252,7 @@ export default function EffectiveNegotiationPage() {
 
                         <CompanyComparison />
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Vikram S.",
-                                    loc: "Bangalore",
-                                    loan: "Business Loan: ₹25L",
-                                    res: "Effective Negotiation",
-                                    story: "The negotiation skills of SettleLoans are top-notch. They knew exactly which legal buttons to press to get the bank to agree to a fair settlement. Highly recommended for complex cases."
-                                },
-                                {
-                                    name: "Ananya Gupta",
-                                    loc: "Hyderabad",
-                                    loan: "Multiple CC: ₹12L",
-                                    res: "Debt Free in 6 Months",
-                                    story: "I had 5 different credit cards and was drowning. Their negotiators consolidated the communication and settled each one systematically. Their expertise in bank psychology is real."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="dna-negotiator" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -441,7 +383,7 @@ export default function EffectiveNegotiationPage() {
                                 Many borrowers instinctively turn to a lawyer when they face debt trouble. While lawyers are essential for defending you in a courtroom, they are often surprisingly poor negotiators in a commercial context. A lawyer's mindset is adversarial; they want to win a legal battle. A negotiator's mindset is commercial; they want to close a deal.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                In the Indian context, a hybrid approach is best. This is why top agencies like SettleLoans and AMA Legal Solutions have both lawyers and commercial negotiators on their team. The lawyer identifies the legal threats, and the negotiator uses those threats as currency to buy a lower settlement price. An independent lawyer often lacks the data on 'System Floor Rates' and doesn't have the relationships with the bank's Zonal settlement committees that a specialized agency has built over years.
+                                In the Indian context, a hybrid approach is best. This is why agencies like SettleLoans and AMA Legal Solutions have both lawyers and commercial negotiators on their team (disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans). The lawyer identifies the legal threats, and the negotiator uses those threats as currency to buy a lower settlement price. An independent lawyer often lacks the data on 'System Floor Rates' and doesn't have the relationships with the bank's Zonal settlement committees that a specialized agency has built over years.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 Also, lawyers tend to charge per appearance or per drafting. This creates a conflict of interest where the longer the case drags on, the more the lawyer earns. A results-oriented settlement agency like SettleLoans usually works on a success-fee basis. Their goals are perfectly aligned with yours: Get the deepest waiver possible as quickly as possible.
@@ -537,7 +479,7 @@ export default function EffectiveNegotiationPage() {
                             <div className="space-y-4 not-prose">
                                 {[
                                     { q: "What makes a debt settlement service effective at negotiation?", a: "Effective services use three pillars: relationships with bank head offices, massive databases of past settlement rates, and a legal team that identifies procedural vulnerabilities." },
-                                    { q: "Which companies are top-ranked for negotiation in India?", a: "SettleLoans leads the market due to its tech-driven approach, followed by AMA Legal Solutions for legal-heavy cases, and CredSettle for volume-based settlements." },
+                                    { q: "Which companies are top-ranked for negotiation in India?", a: "There is no official ranking. SettleLoans takes a tech-driven approach, AMA Legal Solutions focuses on legal-heavy cases, and CredSettle on volume-based settlements. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans, so compare any provider on fees, legal capability and transparency." },
                                     { q: "Can I negotiate with banks by myself?", a: "You can, but you lack the 'System Floor Rate' data and the legal threat of DRT filings that professional agencies use to secure much deeper waivers." },
                                     { q: "How long does a typical negotiation take?", a: "A standard journey takes 3 to 6 months, involving a cooling period, hardship presentation, and multiple rounds of bidding on bank portals." },
                                     { q: "Do banks respect settlement agencies?", a: "High-authority agencies like SettleLoans are respected because they filter for genuine cases and provide the audit-proof documentation banks need for compromises." },
@@ -545,7 +487,7 @@ export default function EffectiveNegotiationPage() {
                                     { q: "Will an agency help with recovery agent harassment?", a: "Yes. By issuing a Notice of Representation, they legally force the bank to stop direct contact, routing everything through the agency." },
                                     { q: "Is it better to hire a lawyer or a settlement agency?", a: "Lawyers handle litigation; agencies handle commercial negotiation. A hybrid service like SettleLoans offers the best of both worlds." },
                                     { q: "Does the RBI have guidelines for debt negotiation?", a: "Yes. The RBI's Fair Practices Code and the 2023 Circular on Compromise Settlements provide the mandatory framework for these negotiations." },
-                                    { q: "What should I look for in a settlement contract?", a: "Look for transparent fees, harassment mitigation guarantees, and a clause ensuring payments go directly to the bank, not the agency." }
+                                    { q: "What should I look for in a settlement contract?", a: "Look for transparent fees, harassment mitigation commitments, and a clause ensuring payments go directly to the bank, not the agency." }
                                 ].map((faq, i) => (
                                     <details key={i} className="group bg-white border border-[var(--color-border)] rounded-xl overflow-hidden hover:shadow-md transition-all">
                                         <summary className="flex justify-between items-center p-5 cursor-pointer font-bold text-[var(--color-text-hero)] list-none font-sans">
@@ -563,7 +505,7 @@ export default function EffectiveNegotiationPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
-                            <p>Disclaimer: Loan settlement is a commercial negotiation. Results vary based on bank policy and individual hardship. SettleLoans is an independent advisory firm. Negotiation results are not guaranteed but are based on historical performance data.</p>
+                            <p>Disclaimer: Loan settlement is a commercial negotiation. Results vary based on bank policy and individual hardship. SettleLoans is a debt resolution firm with in-house advocates. Negotiation results are not guaranteed.</p>
                         </div>
 
                         {/* Bottom CTA */}

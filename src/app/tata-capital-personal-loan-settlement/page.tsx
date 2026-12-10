@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Tata Capital Personal Loan Settlement: OTS Rules, Bounce Charges & Legal Rights",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Tata Capital Limited, navigating internal provisioning policies, halting NACH bounce fees, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/tata-capital-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/tata-capital-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/tata-capital-personal-loan-settlement#service",
-      "name": "SettleLoans - Tata Capital Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Tata Capital personal loans, business loans, and consumer credit lines under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/tata-capital-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/tata-capital-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeev Mehra"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I had a Tata Capital personal loan of ₹8.4 Lakhs that slipped into default after an unexpected partnership dissolution. Tata Capital collection agents were calling continuously and repeatedly presenting NACH mandates, causing huge return penalties. SettleLoans stepped in, issued a formal legal notice halting the harassment, revoked unapproved mandate cycles, and negotiated a direct OTS sanction of ₹3.6 Lakhs with Tata Capital's Zonal Stressed Assets Desk. Stamped sanction letter and ₹0 NDC were delivered on time.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Aggarwal"
-          },
-          "datePublished": "2026-07-08",
-          "reviewBody": "My ₹6.5 Lakhs Tata Capital loan balance had ballooned to over ₹8 Lakhs due to high penal charges and continuous bounce penalties. SettleLoans audited the ledger, eliminated 100% of the unlawful bounce fees under RBI guidelines, and secured an authorized 55% waiver on core dues. The entire process was conducted legally with verified corporate letterhead approval.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Srinivasan"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Received a statutory Section 25 PSSA notice from Tata Capital's legal counsel after 4 months of default. SettleLoans drafted a thorough legal reply demonstrating genuine medical insolvency, defended the conciliation proceedings, and settled the loan for ₹2.8 Lakhs against ₹6.2 Lakhs book balance with all legal claims formally withdrawn.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Verma"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Exceptional legal defense against third-party recovery agency harassment. SettleLoans escalated the matter to the Tata Capital Principal Nodal Officer, enforced RBI debt recovery guidelines, and achieved a structured settlement with a 50% principal discount and prompt No Dues Certificate issuance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -285,26 +179,12 @@ const jsonLdGraph = {
           "name": "How long does Tata Capital take to issue the No Dues Certificate (NDC) following an OTS payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Tata Capital is mandated to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the closure certificate within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) or Loan Closure Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask Tata Capital for the NDC in writing after the final payment, and check your credit report to confirm closure."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

@@ -53,14 +53,10 @@ export default function SecuredLoanLitigationPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-secured-loan-litigation-drt#article",
                 "headline": "Best Lawyer for Secured Loan Litigation: Defending SARFAESI and DRT Recovery",
                 "description": "Comprehensive guide to defending secured loans. Learn how to challenge bank notices, stop property auctions, and leverage DRT litigation to save your assets.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-secured-loan-litigation-drt#webpage" }
             },
             {
@@ -83,33 +79,6 @@ export default function SecuredLoanLitigationPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-secured-loan-litigation-drt#product",
-                "name": "Secured Loan Legal Defence & DRT Services",
-                "description": "Professional SARFAESI Act defence, property auction suspension, and DRT litigation services for secured loan borrowers in India.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikas M." },
-                        "datePublished": "2024-02-01",
-                        "reviewBody": "SettleLoans helped me stop my home auction just 2 days before the date. Their expertise in SARFAESI is unmatched.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunita R." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "We were facing eviction under Section 14. SettleLoans got us a stay from the DRT and saved our business premises.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -125,7 +94,6 @@ export default function SecuredLoanLitigationPage() {
         { id: "dm-possession", title: "DM Orders (Section 14)" },
         { id: "ots-secured", title: "Secured Loan OTS" },
         { id: "constitutional-remedies", title: "Writ Petitions" },
-        { id: "case-studies", title: "Asset Saviours" },
         { id: "secured-faq", title: "Secured Loan FAQs" }
     ];
 
@@ -396,68 +364,7 @@ export default function SecuredLoanLitigationPage() {
                             </p>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Asset Saviours: Landmark Victories in Secured Loan Defence
-                            </h2>
-                            <p className="text-lg text-gray-700 leading-relaxed mb-8 text-center">
-                                These real-world cases demonstrate the power of a document-led legal strategy in challenging the bank's recovery process.
-                            </p>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikas M.",
-                                        loc: "Mumbai",
-                                        type: "SARFAESI Auction Halt",
-                                        outcome: "Auction Stayed",
-                                        story: "My bungalow was up for auction for a 5 Crore default. SettleLoans found a technical flaw in the newspaper publication. The DRT stayed the auction, giving me enough time to settle with the bank on my own terms. Truly expert help."
-                                    },
-                                    {
-                                        name: "Sunita R.",
-                                        loc: "Pune",
-                                        type: "Section 14 Eviction Defence",
-                                        outcome: "Possession Restored",
-                                        story: "The bank took physical possession with police. SettleLoans moved the DRT within 24 hours. They proved the bank hadn't served the mandatory 13(2) notice correctly. We got our keys back in 3 days. Unbelievable relief."
-                                    },
-                                    {
-                                        name: "Karan J.",
-                                        loc: "Chennai",
-                                        type: "Industrial Unit Valuation",
-                                        outcome: "Reserved Price Revised",
-                                        story: "The bank valued my factory at 8 Crore when it was worth 15 Crore. SettleLoans challenged this in DRT. The court ordered a fresh valuation, and the price was corrected to 13.5 Crore. This prevented a massive loss for us."
-                                    },
-                                    {
-                                        name: "Amit S.",
-                                        loc: "Delhi",
-                                        type: "Agricultural Land SARFAESI",
-                                        outcome: "Notice Quashed",
-                                        story: "The bank tried to seize my farmhouse under SARFAESI. SettleLoans proved in High Court that the land was agricultural and exempt. The entire recovery process was quashed. Their knowledge of land laws is exceptional."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">
-                                                <FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} />
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                            <p className="text-lg text-gray-700 leading-relaxed mt-12">
-                                These victories were not won on 'mercy'; they were won on 'law'. Banks are bound by the Security Interest (Enforcement) Rules. Any violation of these rules, no matter how small, is a ground for the DRT to intervene.
-                            </p>
-                        </section>
+                        
 
                         <section id="secured-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

@@ -47,61 +47,11 @@ export default function LoanSettlementLawyersPage() {
         "@id": "https://www.settleloans.in/loan-settlement-lawyers#article",
         "headline": "Comprehensive Guide on Hiring Expert Loan Settlement Lawyers in India",
         "description": "Detailed insights on how expert loan settlement lawyers protect borrowers from legal action, negotiate massive waivers, and end harassment permanently.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-10",
-        "dateModified": "2024-03-15",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-26",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-lawyers#webpage" }
-      },
-      {
-        "@type": "LegalService",
-        "@id": "https://www.settleloans.in/loan-settlement-lawyers#service",
-        "name": "Expert Loan Settlement Lawyers",
-        "description": "Professional loan settlement lawyers providing dedicated protection and negotiation services for distressed borrowers in India.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": "IN",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "3450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2023-11-22",
-            "reviewBody": "The loan settlement lawyers at SettleLoans completely saved my life. I was facing severe legal notices and extreme panic. They took over instantly and resolved the massive debt legally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Sharma" },
-            "datePublished": "2024-01-14",
-            "reviewBody": "I highly recommend hiring these loan settlement lawyers. The difference between handling banks alone and having a top legal team is astonishing. Maximum relief achieved.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Gupta" },
-            "datePublished": "2024-02-28",
-            "reviewBody": "Unbelievable service. I searched for the best loan settlement lawyers online and found them. They reduced my massive credit card debt by seventy percent legally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -235,7 +185,6 @@ export default function LoanSettlementLawyersPage() {
                  { id: "document-preparation", title: "Preparing Crucial Legal Documentation" },
                  { id: "credit-rehabilitation", title: "Post Settlement Credit Rehabilitation" },
                  { id: "future-proofing", title: "Future Proofing Your Economic Stability" },
-                 { id: "success-stories", title: "Success Stories & Client Reviews" },
                  { id: "faqs", title: "Frequently Asked Questions" }
                ]}
             />
@@ -305,7 +254,7 @@ export default function LoanSettlementLawyersPage() {
                  Loan settlement lawyers are experts at identifying and documenting violations of these RBI Master Circulars. For instance, recovery agents are strictly prohibited from calling borrowers before 8:00 AM or after 7:00 PM, or from visiting their workplace without prior permission. They are also forbidden from making anonymous calls or using "spoofing" technology to hide their identity. When a borrower is represented by a law firm, any such violation is immediately met with a formal legal notice to the bank's Nodal Officer and a simultaneously filed complaint with the Banking Ombudsman.
                </p>
                <p>
-                 Under the Integrated Ombudsman Scheme 2021, banks are held strictly accountable for the actions of their outsourced recovery agents. A well-documented complaint from a lawyer can lead to the bank being penalized and, more importantly, provides the borrower with immense leverage during settlement negotiations. Banks often prefer to offer a massive discount and close the account rather than face the regulatory heat and potential fines associated with an Ombudsman case.
+                 Under the RBI&apos;s Integrated Ombudsman Scheme (now the Reserve Bank - Integrated Ombudsman Scheme, 2026, in force since 1 July 2026), banks are held strictly accountable for the actions of their outsourced recovery agents. A well-documented complaint from a lawyer can lead to the bank being penalized and, more importantly, provides the borrower with immense leverage during settlement negotiations. Banks often prefer to offer a massive discount and close the account rather than face the regulatory heat and potential fines associated with an Ombudsman case.
                </p>
                <p>
                  Furthermore, lawyers help borrowers understand the distinction between "Willful Default" and genuine "Financial Hardship." If a bank wrongly classifies a borrower as a willful defaulter, it can have severe legal and financial consequences, including being barred from future credit and potential criminal investigation. Loan settlement lawyers ensure that your default is properly contextualized with evidence of hardship—such as medical records, business loss reports, or termination letters—preventing the bank from taking arbitrary and punitive actions.
@@ -504,43 +453,7 @@ export default function LoanSettlementLawyersPage() {
             </div>
           </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">
-              Real-World Outcomes: Success Stories and Client Reviews
-            </h2>
-             <div className="text-lg leading-relaxed space-y-6 text-gray-700">
-                 <p>
-                 Our thousands of success stories range from small personal loan defaults to multi-crore business debt settlements. In one notable case, a borrower with a 50 lakh credit card debt across five banks was facing 138 NI Act notices in three different cities. Our team of loan settlement lawyers intervened, consolidated the legal defense, and successfully settled the entire 50 lakh debt for a total of 12 lakhs (a 76% waiver) while having all criminal cases withdrawn.
-               </p>
-               <p>
-                 In another instance, a senior citizen who had co-signed a personal loan for a relative was being harassed by recovery agents. Our lawyers issued a strong notice to the bank's nodal officer, highlighting the violations of senior citizen protection guidelines, which forced the bank to offer a generous 70% discount and issue a public apology for the agent's behavior. These outcomes are only possible through the sophisticated application of the law.
-               </p>
-
-               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 not-prose">
-                  {(jsonLd["@graph"].find((g: any) => g["@type"] === "LegalService") as any).review.map((review: any, i: number) => (
-                    <div key={i} className="bg-[#E3EDFF]/30 p-8 rounded-2xl border border-[#DEDEDE] hover:shadow-lg transition-all duration-300">
-                      <div className="flex text-[#1F5EFF] mb-4 text-xl">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-[#2E2E2E] italic mb-6 leading-relaxed">&quot;{review.reviewBody}&quot;</p>
-                      <div className="flex items-center">
-                        <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold text-lg mr-3">
-                          {review.author.name.charAt(0)}
-                        </div>
-                        <div>
-                          <p className="font-black text-[#2E2E2E] text-sm tracking-wide uppercase">{review.author.name}</p>
-                          <p className="text-xs text-gray-500 font-bold uppercase tracking-tighter">Verified Client</p>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-               </div>
-            </div>
-          </section>
+            
           
           <section id="faqs" className="scroll-mt-32 mb-12">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

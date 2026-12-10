@@ -48,32 +48,11 @@ export default function CreditCardDefaultPage() {
                 "@id": "https://www.settleloans.in/legal-action-for-credit-card-default#article",
                 "headline": "Credit Card Default in India: Legal Consequences and Defensive Strategies",
                 "description": "An in-depth analysis of what happens when you default on a credit card and the legal protections available to you under RBI guidelines.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-action-for-credit-card-default#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/legal-action-for-credit-card-default#product",
-                "name": "Credit Card Debt Resolution",
-                "description": "Professional mediation and legal settlement services for credit card defaulters facing harassment or litigation.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.96",
-                    "reviewCount": "4200"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -324,7 +303,7 @@ export default function CreditCardDefaultPage() {
                                 </div>
                                 <div className="p-10 bg-[#2E2E2E] text-white rounded-[48px] shadow-xl border-l-8 border-red-500">
                                     <h4 className="text-2xl font-black mb-4 uppercase italic leading-none">Criminal Case: Sec 420 Ipc</h4>
-                                    <p className="text-sm leading-relaxed opacity-90 font-medium">If the bank proves you obtained the card by providing forged income documents or misrepresenting identity, they can file a 'Cheating' case under IPC 420.</p>
+                                    <p className="text-sm leading-relaxed opacity-90 font-medium">If the bank proves you obtained the card by providing forged income documents or misrepresenting identity, they can file a 'Cheating' case under Section 318(4) BNS (formerly Section 420 IPC).</p>
                                 </div>
                             </div>
                         </section>
@@ -429,39 +408,7 @@ export default function CreditCardDefaultPage() {
                         </section>
 
                         <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Credit Card Debt Victories"
-                                reviews={[
-                                    {
-                                        name: "Vikram Malhotra",
-                                        loc: "MUMBAI",
-                                        loan: "Credit Card Debt: 12L",
-                                        res: "Settled at 2.5L",
-                                        story: "After 2 years of constant harassment, SettleLoans identified the agent violations and filed an Ombudsman complaint. The bank immediately agreed to a 75% waiver just to close the dispute."
-                                    },
-                                    {
-                                        name: "Anjali Sharma",
-                                        loc: "GURGAON",
-                                        loan: "Multiple Card Defaults",
-                                        res: "CIBIL score +200",
-                                        story: "I had 4 cards in default. We negotiated OTS for all of them and followed the 'Secured Card' strategy. My score went from 510 to 715 in less than 18 months."
-                                    },
-                                    {
-                                        name: "Rohit Bansal",
-                                        loc: "BENGALURU",
-                                        loan: "Expired Card Debt",
-                                        res: "Lawsuit Dismissed",
-                                        story: "A bank sued me for a 7-year-old card debt. We used the Limitation Act defense in the very first hearing. The court dismissed the case with costs."
-                                    },
-                                    {
-                                        name: "Pallavi Das",
-                                        loc: "KOLKATA",
-                                        loan: "Unfair Interest Case",
-                                        res: "4L Refund Credited",
-                                        story: "I was paying minimum dues for years without principal reduction. We challenged the 'Rule of 78' allocation. The consumer court ordered the bank to refund the excess interest as per RBI guidelines."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -485,7 +432,7 @@ export default function CreditCardDefaultPage() {
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
                             <p className="text-gray-400 text-sm italic font-black uppercase tracking-tighter leading-relaxed">
-                                Disclaimer: SettleLoans is a financial consultancy specializing in debt restructuring. We are not a law firm. Credit card laws in India are subject to banking regulations. Always verify your card member agreement and consult a qualified legal professional for your specific case.
+                                Disclaimer: SettleLoans is a financial consultancy specializing in debt restructuring, with in-house advocates who handle legal matters. Credit card laws in India are subject to banking regulations. Always verify your card member agreement and consult a qualified legal professional for your specific case.
                             </p>
                         </div>
 
@@ -533,7 +480,7 @@ export default function CreditCardDefaultPage() {
                                     <Link href="/can-bank-file-case-for-personal-loan" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Personal Loan Litigation</Link>
                                     <Link href="/bank-sent-legal-notice-for-loan-what-to-do" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Bank Notice Checklist</Link>
                                     <Link href="/bank-arbitration-notice-loan" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Arbitration Defense</Link>
-                                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">New RBI Rules 2026</Link>
+                                    <Link href="/rbi-rules-for-recovery-agents" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">New RBI Rules 2026</Link>
                                     <Link href="/best-loan-emi-settlement-lawyer" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">EMI Settlement Expert</Link>
                                 </nav>
                             </div>

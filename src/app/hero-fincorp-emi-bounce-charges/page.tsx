@@ -126,18 +126,8 @@ export default function HeroFincorpEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/hero-fincorp-emi-bounce-charges#article",
         "headline": "Hero FinCorp Personal Loan EMI & NACH Bounce Charges (Verified Schedule)",
         "description": "Verified guide to Hero FinCorp and SimplyCash personal loan EMI bounce fees (Rs. 350 incl. taxes), 3% monthly penal charges, NACH retries, and settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

@@ -44,15 +44,6 @@ export default function ForgotEMIPaymentPage() {
         "description": "Forgot your EMI date because you were traveling or busy with festivals? See if your bank offers a hidden 'Grace Period' to avoid CIBIL damage."
       },
       {
-        "@type": "Product",
-        "name": "SettleLoan Debt Resolution Services",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "124"
-        }
-      },
-      {
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "What happens if I forgot to pay EMI on time?", "acceptedAnswer": { "@type": "Answer", "text": "If you forgot to pay your EMI on time, banks typically charge a late payment fee. If paid within a few days, it might not hit your CIBIL score." } },
@@ -220,28 +211,6 @@ export default function ForgotEMIPaymentPage() {
                   </p>
                 </div>
 
-                <h3 className="text-2xl font-bold text-[#2E2E2E] mb-6 mt-12">Client Success Stories</h3>
-                <div className="grid md:grid-cols-2 gap-6 mb-8">
-                  <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                    <div className="flex items-center gap-4 mb-4">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                        R
-                      </div>
-                      <div className="flex gap-1">
-                        {[1, 2, 3, 4, 5].map((star) => (
-                          <svg key={star} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                    </div>
-                    <p className="text-gray-700 italic mb-6">"Missed my EMI during Diwali travels. The SettleLoan guide helped me draft an email to the bank, and my late fees were fully reversed!"</p>
-                    <div className="flex flex-wrap gap-2">
-                      <span className="text-xs font-bold px-3 py-1 bg-red-100 text-red-700 rounded-full">Late Fee Waived</span>
-                      <span className="text-xs font-bold px-3 py-1 bg-green-100 text-green-700 rounded-full">CIBIL Protected</span>
-                    </div>
-                  </div>
-                </div>
               </section>
 
               <section id="legal-consequences" className="scroll-mt-32 mb-16">
@@ -284,7 +253,7 @@ export default function ForgotEMIPaymentPage() {
                 <div className="bg-gray-50 p-8 rounded-2xl mb-8 border border-gray-200">
                   <h3 className="text-xl font-black text-[#2E2E2E] mb-4">Automate and Organize</h3>
                   <p className="text-lg leading-relaxed mb-4 text-gray-800">
-                    Traveling and celebrating festivals should be stress-free. To ensure your loan obligations don't disrupt your peace of mind, you need a foolproof system to manage your EMIs. Here are effective strategies to guarantee you never miss a payment, no matter where you are in the world.
+                    Traveling and celebrating festivals should be stress-free. To ensure your loan obligations don't disrupt your peace of mind, you need a foolproof system to manage your EMIs. Here are effective strategies to help make sure you never miss a payment, no matter where you are in the world.
                   </p>
                   <ul className="space-y-4 mt-6">
                     <li className="flex items-start gap-3">

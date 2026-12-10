@@ -47,20 +47,10 @@ export default function MasteringLoanSettlementPage() {
         "@id": "https://www.settleloans.in/mastering-loan-settlement#article",
         "headline": "Mastering Loan Settlement: Tips to Negotiate Your Debt Wisely",
         "description": "Unlock the secrets to mastering loan settlement with our expert tips! Negotiate your debt wisely and gain financial freedom today.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-19",
-        "dateModified": "2026-02-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/mastering-loan-settlement#webpage" }
       },
       {
@@ -89,29 +79,6 @@ export default function MasteringLoanSettlementPage() {
               "@type": "Answer",
               "text": "Credit card debt, personal loans, and medical bills are the most common types of debt that can be negotiated for a reduced settlement."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Debt Negotiation Mastery Service",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha" },
-            "reviewBody": "Managed to settle ₹25 Lakhs in credit card debt for just ₹10 Lakhs. It changed my life!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Manish" },
-            "reviewBody": "Settled my ₹40 Lakhs business loan for ₹18 Lakhs. Professional and helpful guidance.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       }
@@ -182,7 +149,6 @@ export default function MasteringLoanSettlementPage() {
                  { id: "settlement-companies", title: "Settlement Companies" },
                  { id: "legal-aspects", title: "Legal Considerations" },
                  { id: "avoid-pitfalls", title: "Avoiding Pitfalls" },
-                 { id: "success-stories", title: "Success Stories" },
                  { id: "faqs", title: "Common FAQs" }
               ]}
             />
@@ -328,58 +294,7 @@ export default function MasteringLoanSettlementPage() {
             </div>
           </section>
 
-          <section id="success-stories" className="scroll-mt-32 mb-16 text-center">
-            <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12">Real-Life Success Stories</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-left">
-               <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl hover:scale-105 transition-transform">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xl">S</div>
-                    <div>
-                      <h3 className="font-black text-lg">Sneha</h3>
-                      <p className="text-xs text-gray-500 uppercase font-bold tracking-widest text-[#1F5EFF]">Debt: ₹25 Lakhs</p>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "After losing my job, I found it impossible to keep up with my ₹25 Lakhs credit card debt. Sneha decided to negotiate with her creditors and was able to settle her debt for ₹10 Lakhs, saving her ₹15 Lakhs. This allowed her to regain control."
-                  </p>
-                  <div className="flex items-center justify-between pt-6 border-t border-gray-100">
-                     <span className="text-green-500 font-black text-sm">Settled for: ₹10 Lakhs</span>
-                  </div>
-               </div>
-
-               <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl hover:scale-105 transition-transform">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xl">J</div>
-                    <div>
-                      <h4 className="font-black text-lg">Jatin & Lalita</h4>
-                      <p className="text-xs text-gray-500 uppercase font-bold tracking-widest text-[#1F5EFF]">Medical Bills: ₹5 Lakhs</p>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "Accumulated ₹5 Lakhs in medical bills after unexpected health issues. They worked with a debt settlement company which successfully negotiated a settlement of ₹2 Lakhs. Relief at last."
-                  </p>
-                  <div className="flex items-center justify-between pt-6 border-t border-gray-100">
-                     <span className="text-green-500 font-black text-sm">Settled for: ₹2 Lakhs</span>
-                  </div>
-               </div>
-
-               <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl hover:scale-105 transition-transform">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xl">M</div>
-                    <div>
-                      <h4 className="font-black text-lg">Manish</h4>
-                      <p className="text-xs text-gray-500 uppercase font-bold tracking-widest text-[#1F5EFF]">Business Loan: ₹40 Lakhs</p>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "Manish had taken out a personal loan of ₹40 Lakhs to support his business. When it faced challenges, he negotiated directly with the lender and settled for ₹18 Lakhs."
-                  </p>
-                  <div className="flex items-center justify-between pt-6 border-t border-gray-100">
-                     <span className="text-green-500 font-black text-sm">Settled for: ₹18 Lakhs</span>
-                  </div>
-               </div>
-            </div>
-          </section>
+          
 
           <section id="faqs" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Commonly Asked Questions</h2>

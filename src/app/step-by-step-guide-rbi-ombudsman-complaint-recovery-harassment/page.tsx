@@ -41,7 +41,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'File RBI Ombudsman Harassment Complaint | SettleLoans',
-  description: 'Step-by-step guide to filing an RBI Ombudsman complaint against recovery agent harassment. Claim up to ₹20 Lakh compensation with SettleLoans.',
+  description: 'Step-by-step guide to filing an RBI Ombudsman complaint against recovery agent harassment under the Integrated Ombudsman Scheme, 2026: bank first, 30-day wait, evidence, compensation.',
   keywords: [
     'how to file complaint in rbi ombudsman against recovery agents',
     'rbi ombudsman complaint online cms portal',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     'rbi ombudsman compensation limit 20 lakh',
     'evidence required for rbi ombudsman recovery complaint',
     'bank loan recovery harassment complaint format',
-    'rbi integrated ombudsman scheme 2021 recovery agent',
+    'rbi integrated ombudsman scheme 2026 recovery agent',
     'how to complain against recovery agents to rbi',
     'nbfc recovery agent harassment rbi complaint'
   ],
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'How to File Complaint in RBI Ombudsman Against Recovery Agents | Step-by-Step CMS Portal Guide',
-    description: 'Step-by-step guide to filing an RBI Ombudsman complaint against recovery agent harassment. Claim up to ₹20 Lakh compensation with SettleLoans.',
+    description: 'Step-by-step guide to filing an RBI Ombudsman complaint against recovery agent harassment under the Integrated Ombudsman Scheme, 2026: bank first, 30-day wait, evidence, compensation.',
     url: 'https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment',
     siteName: 'SettleLoans',
     images: [
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'File RBI Ombudsman Harassment Complaint | SettleLoans',
-    description: 'Step-by-step guide to filing an RBI Ombudsman complaint against recovery agent harassment. Claim up to ₹20 Lakh compensation with SettleLoans.',
+    description: 'Step-by-step guide to filing an RBI Ombudsman complaint against recovery agent harassment under the Integrated Ombudsman Scheme, 2026: bank first, 30-day wait, evidence, compensation.',
     images: ['https://www.settleloans.in/images/infographics/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment.jpg'],
   },
 };
@@ -84,7 +84,7 @@ export const metadata: Metadata = {
 const faqsList = [
   {
     name: "Can I file an RBI Ombudsman complaint against recovery agents without complaining to the bank first?",
-    answer: "No. You must complain to the bank first. Under Clause 10 of the Reserve Bank - Integrated Ombudsman Scheme, 2021. You must write to the bank GRO first. The bank gets 30 days to reply. You can go to the RBI Ombudsman if the bank rejects your plea. You can also file if the bank ignores you for 30 days."
+    answer: "No. You must complain to the bank first. Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), you must write to the bank GRO first. The bank gets 30 days to reply. You can go to the RBI Ombudsman if the bank rejects your plea. You can also file if the bank ignores you for 30 days."
   },
   {
     name: "What is the official website to file an online RBI Ombudsman complaint?",
@@ -96,7 +96,7 @@ const faqsList = [
   },
   {
     name: "What maximum compensation can the RBI Ombudsman award for recovery agent harassment?",
-    answer: "Under Clause 15(3) of the Reserve Bank - Integrated Ombudsman Scheme. The Ombudsman can award up to ₹20 Lakhs for money loss. The Ombudsman can also award up to ₹1 Lakh for mental agony and costs."
+    answer: "Under the 2021 scheme, the Ombudsman could award up to ₹20 Lakhs for money loss and up to ₹1 Lakh for mental agony and costs. Complaints filed since 1 July 2026 fall under the Reserve Bank - Integrated Ombudsman Scheme, 2026, so check that scheme on rbi.org.in for the current limits."
   },
   {
     name: "Are mobile call recordings and WhatsApp screenshots accepted as evidence by the RBI Ombudsman?",
@@ -128,7 +128,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment#webpage",
       "url": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment",
       "name": "How to File Complaint in RBI Ombudsman Against Recovery Agents | Step-by-Step Guide",
-      "description": "Comprehensive legal and regulatory manual explaining how to lodge an online complaint against bank and NBFC recovery agents on the RBI CMS portal (cms.rbi.org.in), submit audio and WhatsApp evidence, and claim statutory compensation up to ₹20 Lakhs.",
+      "description": "Comprehensive legal and regulatory manual explaining how to lodge an online complaint against bank and NBFC recovery agents on the RBI CMS portal (cms.rbi.org.in), submit audio and WhatsApp evidence, and seek compensation under the Reserve Bank - Integrated Ombudsman Scheme, 2026.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment#breadcrumb"
       },
@@ -162,142 +162,18 @@ const jsonLdGraph = {
       "@type": "Article",
       "@id": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment#article",
       "headline": "How to File Complaint in RBI Ombudsman Against Recovery Agents: Step-by-Step CMS Portal Guide",
-      "description": "An exhaustive, procedural analysis detailing the statutory process of lodging an online grievance on cms.rbi.org.in against coercive recovery agents. Covers the mandatory 30-day GRO escalation, category selection, electronic evidence verification, compensation limits up to ₹20 Lakhs, and OTS debt settlement pathways.",
+      "description": "An exhaustive, procedural analysis detailing the statutory process of lodging an online grievance on cms.rbi.org.in against coercive recovery agents. Covers the mandatory 30-day GRO escalation, category selection, electronic evidence verification, compensation limits, and OTS debt settlement pathways.",
       "image": "https://www.settleloans.in/images/infographics/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["English", "Hindi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment#service",
-      "name": "SettleLoans - Banking Regulatory Redressal & Debt Settlement Services",
-      "description": "Professional advocate-led representation for lodging statutory grievances with the Reserve Bank of India Ombudsman, enforcing Fair Practices Codes against aggressive recovery agents, and negotiating structured One-Time Settlements (OTS).",
-      "url": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment",
-      "image": "https://www.settleloans.in/images/infographics/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Roy"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "A private bank collection agency called my office. They threatened my manager. SettleLoans sent a 30-day GRO notice. Then they filed an RBI CMS complaint with call records. In 12 days, the bank recalled the agency. The bank apologized. They settled my ₹8.5 Lakh debt at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Deshmukh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Loan agents sent abusive messages on WhatsApp to my contacts. Ashish Jhangra guided me to upload proof on cms.rbi.org.in. The RBI Ombudsman took swift action. They ordered the NBFC to stop harassment. They also granted payout.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Pandey"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "I did not know calls before 8 AM or after 7 PM broke RBI rules. SettleLoans drafted a strong complaint citing Outsourcing Directions. Ombudsman pressure pushed the bank to an amicable Lok Adalat settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "Great legal support. SettleLoans managed my grievance from the bank Nodal Officer to the RBI Ombudsman portal. All aggressive calls stopped fast. My CIBIL record was also updated after settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment#faq",
@@ -320,7 +196,7 @@ const tocItems = [
   { id: 'step-by-step-cms-portal-walkthrough', title: '4. Step-by-Step CMS Portal (cms.rbi.org.in) Filing Guide' },
   { id: 'infographic-ombudsman-complaint-process', title: '5. RBI Ombudsman Redressal Infographic' },
   { id: 'evidentiary-forensics-audio-whatsapp-cdr', title: '6. Evidentiary Forensics: Audio, WhatsApp & Section 63 BSA' },
-  { id: 'compensation-claim-20-lakh-npv-model', title: '7. Claiming ₹20 Lakh Compensation & Bank NPV Economics' },
+  { id: 'compensation-claim-20-lakh-npv-model', title: '7. Claiming Compensation & Bank NPV Economics' },
   { id: 'post-complaint-ots-settlement-cibil-fix', title: '8. Post-Ombudsman OTS Resolution & CIBIL Rectification' },
   { id: 'comparative-redressal-matrix', title: '9. Comparative Legal Redressal Matrix' },
   { id: 'settleloans-regulatory-defense', title: '10. SettleLoans Legal Defense & Representation' },
@@ -388,7 +264,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 py-1 px-3.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-black mb-4 tracking-wider uppercase">
             <Landmark className="w-3.5 h-3.5" />
-            <span>Regulatory Redressal Guide • RBI Integrated Ombudsman Scheme 2021</span>
+            <span>Regulatory Redressal Guide • RBI Integrated Ombudsman Scheme 2026</span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-black leading-tight tracking-tight text-white mb-5">How to File an RBI Ombudsman Recovery Complaint</h1>
@@ -401,7 +277,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -444,7 +320,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                 <span>Executive Case Crux</span>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Recovery agents cannot call outside 8 AM to 7 PM. They cannot contact family members or visit workplaces. Such actions violate RBI Master Directions. Under the Reserve Bank - Integrated Ombudsman Scheme, 2021, borrowers can file online complaints at cms.rbi.org.in. You can stop abusive collection tactics right away. You can also claim payout up to ₹20 Lakhs for losses and mental distress.
+                Recovery agents cannot call outside 8 AM to 7 PM. They cannot contact family members or visit workplaces. Such actions violate RBI Master Directions. Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), borrowers can file online complaints at cms.rbi.org.in after first complaining to the lender and waiting 30 days. A complaint can help stop abusive collection tactics, and you can also seek compensation for losses and mental distress.
               </p>
             </div>
 
@@ -475,7 +351,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Substantial Statutory payout:</strong> The Ombudsman can award up to ₹20 Lakhs for money loss. You can also get up to ₹1 Lakh for mental stress.</span>
+                  <span><strong>Compensation:</strong> The Ombudsman can award compensation for money loss and mental stress within the limits of the 2026 scheme (the 2021 scheme allowed up to ₹20 Lakhs and ₹1 Lakh respectively).</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -491,7 +367,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                 Unsecured loans and credit cards have grown fast across India. Many borrowers face debt trouble after job loss or illness. When payments stop, third-party agents often use harsh methods to collect money. These agents make endless calls at odd hours. They use foul words. They send threats to relatives. They also show up at homes and workplaces.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Many borrowers believe missing a loan payment is a crime. That is false. Under the Indian Contract Act, 1872, a loan default is a simple civil breach of contract. It is not a crime. Lenders can seek civil remedies in court. But they cannot threaten or harass you. To stop these abuses, the RBI created the <em>Reserve Bank - Integrated Ombudsman Scheme, 2021 (RB-IOS 2021)</em>. This scheme gives borrowers a strong path to hold banks and NBFCs accountable for agent misconduct.
+                Many borrowers believe missing a loan payment is a crime. That is false. Under the Indian Contract Act, 1872, a loan default is a simple civil breach of contract. It is not a crime. Lenders can seek civil remedies in court. But they cannot threaten or harass you. To stop these abuses, the RBI created the Integrated Ombudsman Scheme, now the <em>Reserve Bank - Integrated Ombudsman Scheme, 2026</em> (in force since 1 July 2026; RB-IOS 2021 governs only complaints filed before that date). This scheme gives borrowers a strong path to hold banks and NBFCs accountable for agent misconduct.
               </p>
               <div className="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl my-4">
                 <div className="flex items-center gap-2 text-amber-900 font-bold text-xs uppercase tracking-wider mb-1">
@@ -511,7 +387,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
             <section id="mandatory-30-day-gro-escalation" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">2. Mandatory Prerequisite</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Every borrower must follow one key rule before filing an RBI complaint. Under Clause 10 of the Integrated Ombudsman Scheme, you must write to the bank first. You must give the bank a fair chance to fix the issue. Skipping this step leads to case dismissal.
+                Every borrower must follow one key rule before filing an RBI complaint. Under the Integrated Ombudsman Scheme, you must write to the bank first. You must give the bank a fair chance to fix the issue. Skipping this step leads to case dismissal.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 First, draft a clear complaint to the Principal Nodal Officer (PNO) or Grievance Redressal Officer (GRO) of the bank or NBFC. List specific dates, phone numbers, agent words, and RBI Fair Practices Code violations. Send this notice by email and registered post. This builds a solid written record.
@@ -713,11 +589,11 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
               </p>
             </section>
 
-            {/* Section 7: Claiming ₹20 Lakh Compensation & Bank NPV Economics */}
+            {/* Section 7: Claiming Compensation & Bank NPV Economics */}
             <section id="compensation-claim-20-lakh-npv-model" className="space-y-4">
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">7. Claiming Statutory Compensation Up to ₹20 Lakhs</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">7. Claiming Compensation Through the Ombudsman</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                The Reserve Bank - Integrated Ombudsman Scheme, 2021 gives the Ombudsman power to award money to borrowers. Under Clause 15(3), the Ombudsman can award up to <strong>₹20 Lakhs</strong> for direct financial loss caused by bank service issues. The Ombudsman can also award up to <strong>₹1 Lakh</strong> for mental agony, lost time. And legal expenses.
+                The Reserve Bank - Integrated Ombudsman Scheme gives the Ombudsman power to award money to borrowers. Under the 2021 scheme, the Ombudsman could award up to <strong>₹20 Lakhs</strong> for direct financial loss caused by bank service issues and up to <strong>₹1 Lakh</strong> for mental agony, lost time and legal expenses. Complaints filed since 1 July 2026 fall under the 2026 scheme, so check its current limits on rbi.org.in.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 To claim payout, show your actual losses clearly. This includes lost job contracts, medical bills from stress. And legal fees spent defending against threats.
@@ -741,7 +617,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                An active Ombudsman case cuts recovery value. Facing a possible ₹20 Lakh penalty and audits, banks prefer to pull back agents. They often offer a 40% to 65% One-Time Settlement waiver instead.
+                An active Ombudsman case cuts recovery value. Facing a possible compensation award and supervisory scrutiny, banks often prefer to pull back agents and may become more open to a One-Time Settlement.
               </p>
             </section>
 
@@ -767,7 +643,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">2. Stamped No Dues Certificate</p>
-                    <p className="text-slate-600">Ensure the bank issues a signed No Dues Certificate (NDC) under RBI Circular RBI/2023-24/60 confirming zero remaining balance.</p>
+                    <p className="text-slate-600">Ensure the bank issues a signed No Dues Certificate (NDC) confirming zero remaining balance. No RBI rule sets an NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans), so get it in writing.</p>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Credit Bureau Rectification</p>
@@ -802,10 +678,10 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                   <tbody>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Integrated Ombudsman (CMS).</td>
-                      <td>Section 35A Banking Regulation Act / RB-IOS 2021.</td>
+                      <td>Section 35A Banking Regulation Act / RB-IOS 2026.</td>
                       <td>30 to 90 Days.</td>
                       <td><strong>₹0 (Completely Free)</strong></td>
-                      <td>Awards up to ₹20 Lakhs direct damages. Awards ₹1 Lakh for mental agony. Enforces direct bank supervisory sanctions.</td>
+                      <td>Awards compensation within scheme limits (under the 2021 scheme: up to ₹20 Lakhs direct loss and ₹1 Lakh mental agony). Enforces direct bank supervisory sanctions.</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Bank Internal Nodal Desk (GRO).</td>
@@ -909,7 +785,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2021 (RB-IOS)</span>
+                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2026 (RB-IOS)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -947,7 +823,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                   Can Recovery Agents Enter House Without Permission?
                 </Link>
                 <Link
-                  href="/can-recovery-agents-visit-home-on-sunday-or-holidays"
+                  href="/recovery-agent-home-visit-rules"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Can Recovery Agents Visit on Sunday or Holidays?
@@ -977,7 +853,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                   Bank Sending Notice to Employer
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check
@@ -1064,7 +940,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RB-IOS 2021 Statutory Protection</span>
+                  <span>RB-IOS 2026 Statutory Protection</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />
@@ -1076,7 +952,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                 </div>
                 <div className="flex items-center gap-2">
                   <Scale className="w-4 h-4 text-amber-500 flex-shrink-0" />
-                  <span>₹20 Lakh Compensation Claim Enforcement</span>
+                  <span>Ombudsman Compensation Claims</span>
                 </div>
               </div>
             </div>

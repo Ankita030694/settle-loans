@@ -151,7 +151,7 @@ export default function BajajHarassmentStoppedClient() {
       question: "Where can a borrower file a formal complaint against Bajaj Finance recovery harassment?",
       answer: (
         <p>
-          Borrowers can file complaints through four escalating channels: (1) Bajaj Finance Principal Nodal Officer (PNO) and Chief Grievance Redressal Officer; (2) The Reserve Bank of India (RBI) Integrated Ombudsman Portal (cms.rbi.org.in); (3) The local police station or Cyber Crime Cell for criminal intimidation (Section 503/506 IPC); and (4) The National Consumer Disputes Redressal Commission (NCDRC) for deficiency of service and harassment damages.
+          Borrowers can file complaints through four escalating channels: (1) Bajaj Finance Principal Nodal Officer (PNO) and Chief Grievance Redressal Officer; (2) The Reserve Bank of India (RBI) Integrated Ombudsman Portal (cms.rbi.org.in); (3) The local police station or Cyber Crime Cell for criminal intimidation (Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC)); and (4) The National Consumer Disputes Redressal Commission (NCDRC) for deficiency of service and harassment damages.
         </p>
       )
     },
@@ -387,7 +387,7 @@ export default function BajajHarassmentStoppedClient() {
                 Furthermore, by confronting receptionists, security officers, and team managers, recovery agents commit the civil tort of intentional infliction of emotional distress and tortious interference with contractual relations. By creating an environment where an employee faces disciplinary inquiry or loss of employment reputation due to private financial obligations, the recovery agency and its principal lender expose themselves to substantial damages under the Law of Torts.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4">
-                Under the Indian Penal Code, 1860 (now Bharatiya Nyaya Sanhita, 2023), aggressive on-site harassment fulfills the statutory ingredients of Criminal Intimidation (Section 503/506 IPC), Intentional Insult with Intent to Provoke Breach of Peace (Section 504 IPC), and Defamation (Section 499/500 IPC). The Supreme Court&apos;s categorical directive in <em>ICICI Bank Ltd. v. Prakash Kaur (2007)</em> reiterated that banks cannot employ musclemen or extra-judicial coercion to recover debt, holding that recovery processes must strictly follow the rule of law.
+                Under the Indian Penal Code, 1860 (now Bharatiya Nyaya Sanhita, 2023), aggressive on-site harassment fulfills the statutory ingredients of Criminal Intimidation (Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC)), Intentional Insult with Intent to Provoke Breach of Peace (Section 352 BNS (formerly Section 504 IPC)), and Defamation (Sections 356(1)/356(2) BNS (formerly Section 499/500 IPC)). The Supreme Court&apos;s categorical directive in <em>ICICI Bank Ltd. v. Prakash Kaur (2007)</em> reiterated that banks cannot employ musclemen or extra-judicial coercion to recover debt, holding that recovery processes must strictly follow the rule of law.
               </p>
             </section>
 
@@ -746,7 +746,7 @@ export default function BajajHarassmentStoppedClient() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Bajaj Finance Personal Loan Settlement

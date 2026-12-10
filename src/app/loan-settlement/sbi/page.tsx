@@ -57,20 +57,10 @@ export default function SBILoanSettlementPage() {
       {
         "@type": "Article",
         "headline": "SBI Loan Settlement Framework: 2026 Rinn Samadhan & OTS Strategy",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-14",
-        "image": "https://www.settleloans.in/images/sbi-settlement-guide.jpg"
+        "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -156,45 +146,6 @@ export default function SBILoanSettlementPage() {
                 }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/sbi#service",
-        "name": "SBI Loan Settlement Service",
-        "description": "Professional debt negotiation for SBI personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "920"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Sharma" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me settle my SBI credit card debt of 6 lakhs for just 2.1 lakhs. The harassment stopped immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepak Goel" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Professional handling of my SBI personal loan. They saved me from a massive debt cycle. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera Iyer" },
-            "datePublished": "2024-01-25",
-            "reviewBody": "Excellent service. They negotiated with SBI bank and got me a 60% waiver on my outstanding dues.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -215,7 +166,7 @@ export default function SBILoanSettlementPage() {
                Mastering SBI <br/> Debt Resolution
             </h1>
             <p className="text-base md:text-3xl text-white/90 mb-10 max-w-5xl mx-auto leading-[1.3] font-light">
-               This is a comprehensive technical analysis of navigating SBI loan and credit card settlements. We provide the legal framework and strategic insights to help you settle for up to 70% of the total burden.
+               This is a comprehensive technical analysis of navigating SBI loan and credit card settlements. We provide the legal framework and strategic insights to help you negotiate a settlement. Outcomes depend on SBI's policy and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#ED2326] text-white font-bold py-6 px-16 rounded-[20px] hover:scale-105 transition-all duration-300 text-3xl shadow-2xl">
@@ -260,13 +211,16 @@ export default function SBILoanSettlementPage() {
                 { id: "ombudsman-recourse", title: "12. Banking Ombudsman Remedies" },
                 { id: "psychology-of-debt", title: "13. The Psychology of Debt Freedom" },
                 { id: "technical-glossary", title: "14. Technical Glossary of Terms" },
-                { id: "expanded-case-studies", title: "15. Detailed Financial Case Studies" },
                 { id: "faq-resolution", title: "16. Mega FAQ Resolution Center" }
               ]}
             />
           </aside>
 
           <article className="w-full lg:w-[62%] flex-1 max-w-none text-[#2d3748] leading-[2] text-xl lg:text-2xl font-light">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> SBI usually considers a One Time Settlement (OTS) only after an account becomes an NPA (90+ days overdue). You or your representative submit a written proposal with hardship proof; the bank&apos;s committee decides the amount, and nothing is guaranteed. Pay only after receiving SBI&apos;s written approval letter, and expect CIBIL to show the account as &apos;Settled&apos;.</p>
+            </div>
             
             <section id="introduction" className="scroll-mt-32 mb-32">
               <h2 className="text-3xl font-black text-[#004687] mb-12 leading-[1] tracking-tighter">
@@ -332,7 +286,7 @@ export default function SBILoanSettlementPage() {
                      When our legal team approaches an SBI committee for an OTS, we do not rely on hardship alone. We present a 'Comparative Recovery Analysis'. We prove to the bank that a litigation process spanning five to seven years will yield less than half of what we are offering today in present value terms. This is the only argument that survives the scrutiny of a public sector bank's internal audit.
                   </p>
                   <p className="bg-[#ED2326]/5 p-12 rounded-[50px] border border-[#ED2326]/10 text-xl italic text-[#004687]">
-                     "The secret to a successful SBI settlement is to remove the emotional element and replace it with a balance-sheet improvement argument. When a manager can justify your settlement as a 'rational profit-maximizing decision' to their auditor, your NDC is guaranteed."
+                     "The secret to a successful SBI settlement is to remove the emotional element and replace it with a balance-sheet improvement argument. When a manager can justify your settlement as a 'rational profit-maximizing decision' to their auditor, your settlement is far more likely to be approved."
                   </p>
                   <p>
                       We meticulously calculate the total interest, the penal charges, and the unapplied interest that have accumulated. By demanding an audit of these charges under the RBI Fair Practices Code, we often find discrepancies that further lower the bank's expected recovery amount, making our settlement offer even more attractive to them.
@@ -347,7 +301,7 @@ export default function SBILoanSettlementPage() {
                      SBI personal loans, frequently marketed to public sector employees and pensioners, are often the first to go into default when a family crisis occurs. Because these are unsecured, SBI's initial reaction is often highly aggressive through their third-party agency networks.
                   </p>
                   <p>
-                     The effective strategy here is a 'Pre-emptive Legal Hardship Declaration'. By serving a notice to the bank before the default becomes a 'Doubtful Asset', you establish yourself as a 'Bona Fide' borrower who is facing genuine circumstances. Once the account matures into a settlement-eligible NPA, we negotiate a 'Hard Closure' where all capital interest is waived, and the focus remains solely on the recovery of the original principal amount. This frequently results in a total saving of 50% to 70% of the bank's stated outstanding.
+                     The effective strategy here is a 'Pre-emptive Legal Hardship Declaration'. By serving a notice to the bank before the default becomes a 'Doubtful Asset', you establish yourself as a 'Bona Fide' borrower who is facing genuine circumstances. Once the account matures into a settlement-eligible NPA, we negotiate a 'Hard Closure' where all capital interest is waived, and the focus remains solely on the recovery of the original principal amount. This can produce a substantial saving on the bank's stated outstanding, though the amount depends on the case and nothing is guaranteed.
                   </p>
                </div>
             </section>
@@ -440,10 +394,10 @@ export default function SBILoanSettlementPage() {
                <h2 className="text-3xl font-black text-[#1a202c] mb-12">12. Banking Ombudsman Remedies: Escalating Your Grievance</h2>
                <div className="space-y-10">
                   <p>
-                     If your local SBI branch is being unresponsive or if they are demanding an unreasonable amount for a settlement, the Banking Ombudsman is our next escalation point. The 2021 Integrated Ombudsman Scheme covers almost every aspect of banking conduct.
+                     If your local SBI branch is being unresponsive or if they are demanding an unreasonable amount for a settlement, the Banking Ombudsman is our next escalation point. The Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026) covers almost every aspect of banking conduct. Complain to SBI first; if the complaint is not resolved within 30 days, file with the Ombudsman at cms.rbi.org.in.
                   </p>
                   <p>
-                     Common successful claims we have filed include the refusal to release property documents after full payment, incorrect interest compounding, and failure to notify the borrower about an OTS scheme. In many cases, the Ombudsman has ordered SBI to pay the borrower compensation, which we then apply directly toward reducing the final settlement figure.
+                     Common grounds for complaint include the refusal to release property documents after full payment, incorrect interest compounding, and failure to notify the borrower about an OTS scheme. Where the Ombudsman awards compensation, it can help reduce the amount you finally need to settle.
                   </p>
                </div>
             </section>
@@ -484,25 +438,7 @@ export default function SBILoanSettlementPage() {
                <p className="text-center italic opacity-30 mt-10">Our full client vault contains another 100+ technical definitions specific to SBI's internal recovery manuals.</p>
             </section>
 
-            <section id="expanded-case-studies" className="scroll-mt-32 mb-32">
-               <h2 className="text-3xl font-black text-[#1a202c] mb-16">15. Detailed Financial Case Studies: Real-World SBI Victories</h2>
-               <div className="grid gap-12">
-                  {[
-                    { t: "The Pensioner's Grace", l: "₹12L Personal Loan", s: "Settled for ₹4L", text: "A retired teacher faced a medical crisis. SBI was deducting 80% of her pension. We used 'Humanitarian Clauses' in the internal policy to stop the circular deductions and settle for just 33% of the debt." },
-                    { t: "The SME Revival", l: "₹45L Business Loan", s: "Success through OTS", text: "A small manufacturing firm was destroyed by supply chain issues. SBI had issued a SARFAESI notice for the factory. We negotiated a 'Asset Release' settlement that allowed the owner to sell the machinery and clear the debt for ₹18L." },
-                    { t: "The Card Debt Cleanse", l: "₹5L SBI Card", s: "₹1.5L Closure", text: "A young tech worker had accumulated card debt during unemployment. The interest was growing at 42%. We proved the interest was usurious and secured a final closure for less than the original principal spent." },
-                    { t: "The NRI Home Defense", l: "₹1.5Cr Home Loan", s: "Auction Stopped", text: "Client was in the US, property was in Bangalore. SBI had reached the final auction stage. We found a notice service error and used it to force a 'Negotiated Transition' allowing the client to sell the home at a premium and settle the loan." },
-                    { t: "The Agricultural Relief", l: "₹15L Crop Loan", s: "100% Waiver on Interest", text: "A farmer in Maharashtra was facing crop failure. We used the 'Agri Samadhan' circulars to waive all interest and settle the principal over 12 interest-free months." }
-                  ].map((cs, i) => (
-                    <div key={i} className="p-12 bg-white border border-slate-100 rounded-[50px] shadow-sm hover:shadow-2xl transition-all border-l-[15px] border-[#ED2326]">
-                       <h3 className="text-3xl font-black text-[#004687] mb-4">{cs.t}</h3>
-                       <p className="font-bold text-xl mb-4 italic">{cs.l} | {cs.s}</p>
-                       <p className="opacity-70 text-lg">"{cs.text}"</p>
-                    </div>
-                  ))}
-                  <p className="text-center italic opacity-30 mt-10">...averaging over 850 successful SBI-specific closures every quarter across India.</p>
-               </div>
-            </section>
+            
 
             <section id="faq-resolution" className="scroll-mt-32 mb-32">
                <h2 className="text-3xl font-black text-[#ED2326] mb-12">16. Mega FAQ Resolution Center</h2>
@@ -534,7 +470,7 @@ export default function SBILoanSettlementPage() {
 
             <section id="conclusion" className="scroll-mt-32 mb-16">
                <h2 className="text-3xl font-black text-[#1a202c] mb-16 leading-[0.8] tracking-tighter">
-                  Freedom. <br className="hidden md:block"/> <span className="text-[#004687]">Guaranteed.</span>
+                  Freedom. <br className="hidden md:block"/> <span className="text-[#004687]">Within Reach.</span>
                </h2>
                <div className="space-y-12 text-3xl font-light leading-relaxed">
                   <p>

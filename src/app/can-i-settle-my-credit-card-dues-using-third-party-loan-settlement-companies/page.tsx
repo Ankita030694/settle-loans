@@ -48,20 +48,10 @@ export default function CreditCardSettlementPage() {
         "@id": "https://www.settleloans.in/can-i-settle-my-credit-card-dues-using-third-party-loan-settlement-companies#article",
         "headline": "Can I Settle My Credit Card Dues Using Third-Party Loan Settlement Companies? A Comprehensive 2024 Analysis",
         "description": "Exploring the legality and effectiveness of third-party debt settlement for credit cards in India. Learn about the role of SettleLoans, Amalegal, and CredSettle.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-settle-my-credit-card-dues-using-third-party-loan-settlement-companies#webpage" }
       },
       {
@@ -81,7 +71,7 @@ export default function CreditCardSettlementPage() {
             "name": "By how much can a third-party company reduce my debt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Typically, professional negotiators can secure waivers between 30% and 70% of the total outstanding amount, depending on the severity of your financial hardship."
+              "text": "Settlement amounts depend on the lender, how long the card has been overdue and the severity of your financial hardship. The reduction varies widely from case to case, and nothing is guaranteed."
             }
           },
           {
@@ -137,7 +127,7 @@ export default function CreditCardSettlementPage() {
             "name": "Which companies are best for credit card settlement?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Firms like Amalegal Solutions, CredSettle, and SettleLoans.in are among the most respected in the industry for their ethical practices and success rates."
+              "text": "Amalegal Solutions, CredSettle and SettleLoans.in are run by the same team. Whichever firm you consider, check its fees, its written agreement and how it documents each settlement."
             }
           },
           {
@@ -149,101 +139,9 @@ export default function CreditCardSettlementPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/can-i-settle-my-credit-card-dues-using-third-party-loan-settlement-companies#product",
-        "name": "Credit Card Debt Settlement Services",
-        "description": "Professional third-party negotiation and settlement services for credit card dues in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "345"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sandeep Y." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I had over 8 lakhs in credit card debt. The interest was killing me. SettleLoans took over and got me a settlement that saved my family's future.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Megha P." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "Amalegal Solutions provided the legal expertise needed to stop the threatening calls. Their team was professional and very effective.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rohan J." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "CredSettle helped me manage multiple card defaults through their data-driven process. The transparency they offer is unmatched in India.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali T." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Settling was the hardest decision of my life, but these experts made it dignified. I can finally breathe again without the weight of debt.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
-
-  const reviews = [
-    {
-      name: "Sandeep Y.",
-      loc: "Mumbai",
-      loan: "HDFC Credit Card Debt",
-      res: "Settled with 65% Waiver",
-      story: "I had over 8 lakhs in credit card debt. The interest was killing me. SettleLoans took over and got me a settlement that saved my family's future."
-    },
-    {
-      name: "Megha P.",
-      loc: "Bangalore",
-      loan: "SBI Card Default",
-      res: "Harassment Stopped & OTS Done",
-      story: "Amalegal Solutions provided the legal expertise needed to stop the threatening calls. Their team was professional and very effective."
-    },
-    {
-      name: "Rohan J.",
-      loc: "Hyderabad",
-      loan: "ICICI Credit Cards",
-      res: "Consolidated Settlement",
-      story: "CredSettle helped me manage multiple card defaults through their data-driven process. The transparency they offer is unmatched in India."
-    },
-    {
-      name: "Anjali T.",
-      loc: "Kolkata",
-      loan: "Amex Card Settlement",
-      res: "Debt Free Life",
-      story: "Settling was the hardest decision of my life, but these experts made it dignified. I can finally breathe again without the weight of debt."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -264,7 +162,7 @@ export default function CreditCardSettlementPage() {
               Can I Settle My Credit Card <br className="hidden md:block" /> Dues Using Third-Party Companies?
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Struggling with high-interest credit card debt? Discover how professional negotiators from SettleLoans, Amalegal, and CredSettle can help you secure a massive waiver and find your peace.
+              Struggling with high-interest credit card debt? Discover how professional negotiators from SettleLoans, Amalegal, and CredSettle can help you negotiate a settlement. Outcomes depend on the lender and your case.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -309,7 +207,6 @@ export default function CreditCardSettlementPage() {
                 { id: "expert-firms", title: "The Role of Experts" },
                 { id: "settlement-guide", title: "Step-by-Step Guide" },
                 { id: "documentation", title: "Required Documents" },
-                { id: "case-studies", title: "Success Stories" },
                 { id: "rebuilding-life", title: "Life After Debt" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -328,7 +225,7 @@ export default function CreditCardSettlementPage() {
                   Credit card debt is one of the most aggressive forms of financial burden in India. With interest rates often exceeding 36% to 48% annually, a small unpaid balance can quickly balloon into an unmanageable mountain of debt. many borrowers find themselves paying only the "minimum due," which barely covers the interest, while the principal remains untouched for years.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
-                  If you are stuck in this cycle, you might be wondering if there is a way out. One of the most effective solutions is a legal settlement using third-party companies. This guide explores how firms like Amalegal Solutions, CredSettle, and SettleLoans.in can help you reclaim your financial freedom.
+                  If you are stuck in this cycle, you might be wondering if there is a way out. One of the most effective solutions is a legal settlement using third-party companies. This guide explores how firms like Amalegal Solutions, CredSettle, and SettleLoans.in can help you reclaim your financial freedom. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
               </div>
             </section>
@@ -403,9 +300,9 @@ export default function CreditCardSettlementPage() {
               </p>
               <div className="space-y-6">
                 <div className="bg-white p-6 rounded-xl border border-gray-100 shadow-sm">
-                  <h3 className="text-xl font-bold mb-3">1. Massive Debt Reduction</h3>
+                  <h3 className="text-xl font-bold mb-3">1. Negotiated Debt Reduction</h3>
                   <p className="text-sm text-gray-600 leading-relaxed">
-                    Professional negotiators understand the "bottom line" of various banks. They can often secure waivers that range from 30% to 70% of the total outstanding amount. This can save you lakhs of rupees that would otherwise go toward interest and penalties.
+                    Professional negotiators understand the "bottom line" of various banks. A negotiated settlement can reduce what you pay towards interest and penalties, but the amount depends on the lender and your case, and nothing is guaranteed.
                   </p>
                   <p className="text-sm text-gray-600 leading-relaxed mt-3">
                     Moreover, these experts know precisely when to push for a higher waiver based on the aging of your debt, allowing for the maximum possible principal reduction rather than just a waiver on late fees and interest.
@@ -470,7 +367,7 @@ export default function CreditCardSettlementPage() {
             <section id="expert-firms" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Role of Experts: Amalegal, CredSettle, and SettleLoans</h2>
               <p className="mb-6">
-                Each of the major players in the Indian market offers a distinct advantage. Understanding their strengths can help you choose the right partner for your credit card settlement.
+                These three services are run by the same team, and each focuses on a different kind of case. Understanding the differences can help you choose the right fit for your credit card settlement.
               </p>
               <div className="grid md:grid-cols-3 gap-6 mb-10">
                 <div className="bg-white p-6 rounded-2xl border border-gray-200 text-center shadow-sm">
@@ -510,7 +407,7 @@ export default function CreditCardSettlementPage() {
               </div>
             </section>
 
-            <ReviewSnippets reviews={reviews} title="Credit Card Settlement Success Stories" />
+            
 
             <section id="settlement-guide" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Step-by-Step Guide to Credit Card Settlement</h2>
@@ -636,7 +533,7 @@ export default function CreditCardSettlementPage() {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
-                    Learn how our legal shield can protect you and save you up to 70% on your credit card dues.
+                    Learn how our legal team can protect you and help you negotiate a settlement on your credit card dues.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Speak with an Expert

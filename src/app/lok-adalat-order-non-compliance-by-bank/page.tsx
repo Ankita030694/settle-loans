@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "What to Do If Bank Does Not Follow Lok Adalat Settlement Order: Section 21 LSA Act Execution, NDC Issuance & CIBIL Dispute Resolution",
       "description": "An exhaustive analytical and statutory examination of borrower legal remedies when commercial lenders or NBFCs fail to honor Lok Adalat settlement awards. Explains Section 21 of the Legal Services Authorities Act, Civil Court Execution under Order 21 CPC, RBI Circular RBI/2023-24/60 penalty mandates, and CIBIL rectification protocols.",
       "image": "https://www.settleloans.in/images/infographics/lok-adalat-order-non-compliance-by-bank.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/lok-adalat-order-non-compliance-by-bank#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/lok-adalat-order-non-compliance-by-bank#service",
-      "name": "SettleLoans - Lok Adalat Award Enforcement & Banking Dispute Resolution",
-      "description": "Specialized banking litigation advocacy and post-settlement legal enforcement. Representing borrowers in executing Lok Adalat decrees under Order 21 CPC, compelling bank NDC issuance, securing RBI delay compensation, and correcting credit bureau records.",
-      "url": "https://www.settleloans.in/lok-adalat-order-non-compliance-by-bank",
-      "image": "https://www.settleloans.in/images/infographics/lok-adalat-order-non-compliance-by-bank.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Rathore"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I paid the ₹2.4 Lakhs Lok Adalat settlement on time. But the bank delayed my NDC for 4 months. Recovery calls started again. SettleLoans stepped in fast. They filed an Execution Petition under Section 21 LSA Act. They also alerted the RBI Ombudsman. The bank issued my NDC and paid ₹25,000 in delay payout.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "After a Lok Adalat award, the bank still showed ₹4.8 Lakhs overdue on CIBIL. My loan was rejected. SettleLoans sent a legal notice under Section 21(2). They filed a CICRA dispute. In 3 weeks, CIBIL showed 'Settled' with ₹0 balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Prateek Mukherjee"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "An NBFC claimed the Lok Adalat order was just advice. They asked for ₹65,000 extra. SettleLoans cited the Supreme Court Jalour Singh ruling. The lender dropped the demand. They issued my NDC in 10 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Kaur"
-          },
-          "datePublished": "2026-05-11",
-          "reviewBody": "Great legal help! When the bank delayed my Lok Adalat award, SettleLoans sent a notice to the Nodal Officer. They drafted a civil execution plea. The bank resolved everything quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -285,7 +179,7 @@ const jsonLdGraph = {
           "name": "What is the RBI timeline for the bank to issue a No Dues Certificate after Lok Adalat payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must return papers and issue an NDC within 30 days. Delays carry a ₹5,000 per day fine."
+            "text": "For secured loans, RBI Circular RBI/2023-24/60 requires banks to return original property documents within 30 days of full repayment or settlement, with ₹5,000 per day compensation for delay the bank causes. There is no RBI-mandated timeline for a No Dues Certificate on an unsecured loan, so insist on written closure confirmation and check your credit report."
           }
         },
         {
@@ -330,21 +224,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -436,7 +316,7 @@ export default function LokAdalatOrderNonCompliancePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -510,7 +390,7 @@ export default function LokAdalatOrderNonCompliancePage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>RBI ₹5,000 Daily Penalty:</strong> Under RBI Circular RBI/2023-24/60, banks must return papers in 30 days. Delays mandate ₹5,000 daily fines.</span>
+                  <span><strong>RBI ₹5,000 Daily Penalty:</strong> Under RBI Circular RBI/2023-24/60, banks must return property papers on secured loans within 30 days. Delays caused by the bank carry ₹5,000 daily compensation.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -827,9 +707,11 @@ export default function LokAdalatOrderNonCompliancePage() {
                 </p>
                 <ul className="space-y-1.5 text-xs text-emerald-900 list-disc pl-4">
                   <li>Release all original property documents within <strong>30 calendar days</strong> of full settlement.</li>
-                  <li>Issue an official <strong>No Dues Certificate (NDC)</strong> confirming zero remaining liability.</li>
-                  <li>Pay payout of <strong>₹5,000 per day of delay</strong> beyond 30 days directly to the borrower.</li>
+                  <li>Pay compensation of <strong>₹5,000 per day of delay</strong> beyond 30 days directly to the borrower where the delay is caused by the lender.</li>
                 </ul>
+                <p className="leading-relaxed text-emerald-900">
+                  The circular does not set a timeline for a <strong>No Dues Certificate (NDC)</strong>. For unsecured loans, insist on a written NDC confirming zero remaining liability and check your credit report.
+                </p>
               </div>
 
               <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900 space-y-2 my-4">
@@ -878,7 +760,7 @@ export default function LokAdalatOrderNonCompliancePage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman.</td>
-                      <td>RBI Integrated Ombudsman Scheme, 2021.</td>
+                      <td>RBI Integrated Ombudsman Scheme, 2026.</td>
                       <td>Online portal grievance with award proof.</td>
                       <td>30 to 45 Calendar Days.</td>
                       <td>RBI order forcing NDC, CIBIL fix. And delay fines.</td>
@@ -1000,7 +882,7 @@ export default function LokAdalatOrderNonCompliancePage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Settlement Case Study
@@ -1024,7 +906,7 @@ export default function LokAdalatOrderNonCompliancePage() {
                   CIBIL Wrong Overdue Dispute Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Case Study

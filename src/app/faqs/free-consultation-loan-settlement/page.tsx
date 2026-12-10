@@ -49,55 +49,6 @@ export default function FreeConsultationPage() {
             "item": "https://www.settleloans.in/faqs/free-consultation-loan-settlement"
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/free-consultation-loan-settlement#service",
-        "name": "Free Loan Settlement Consultation",
-        "description": "Expert consultation service to help borrowers understand loan settlement options and manage debt.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1540"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Alok Nath" },
-            "datePublished": "2024-11-25",
-            "reviewBody": "The free consultation was a eye-opener. I finally understood my legal rights as a borrower. No pressure, just pure value.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ramesh V." },
-            "datePublished": "2024-12-12",
-            "reviewBody": "Clear legal advice on how to handle ICICI recovery agents. The strategy session gave me the confidence to face my debt.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha K." },
-            "datePublished": "2025-01-08",
-            "reviewBody": "They identified my job loss as a genuine hardship. The roadmap to settlement was very clear and realistic.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Michael D." },
-            "datePublished": "2025-01-20",
-            "reviewBody": "Honest assessment. They didn't promise miracles but gave me a solid legal plan to stop the harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ],
-        "serviceType": "Financial Consultancy",
-        "areaServed": "India",
-        "isSimilarTo": "https://www.settleloans.in/faqs/eligibility-checker-for-loan-settlement"
       }
     ]
   };
@@ -177,7 +128,6 @@ export default function FreeConsultationPage() {
                 { id: "red-flags", title: "Warning Signs" },
                 { id: "confidentiality", title: "Privacy & Confidentiality" },
                 { id: "process", title: "Consultation Process" },
-                { id: "success-stories", title: "Success Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -550,64 +500,8 @@ export default function FreeConsultationPage() {
             </section>
 
             {/* Success Stories */}
-            <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Client Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-              {[
-                {
-                  name: "Alok Nath",
-                  loc: "Pune",
-                  loan: "HSBC Personal Loan: ₹6L",
-                  res: "Strategy: 55% Waiver",
-                  story: "The free consultation was a eye-opener. I finally understood my legal rights as a borrower. No pressure, just pure value."
-                },
-                {
-                  name: "Ramesh V.",
-                  loc: "Chennai",
-                  loan: "ICICI Personal Loan: ₹5L",
-                  res: "Strategy: 60% Waiver",
-                  story: "Clear legal advice on how to handle ICICI recovery agents. The strategy session gave me the confidence to face my debt."
-                },
-                {
-                  name: "Sneha K.",
-                  loc: "Mumbai",
-                  loan: "SBI Personal Loan: ₹3L",
-                  res: "Strategy: 50% Waiver",
-                  story: "They identified my job loss as a genuine hardship. The roadmap to settlement was very clear and realistic."
-                },
-                {
-                  name: "Michael D.",
-                  loc: "Kochi",
-                  loan: "HDFC Personal Loan: ₹10L",
-                  res: "Strategy: 65% Waiver",
-                  story: "Honest assessment. They didn't promise miracles but gave me a solid legal plan to stop the harassment."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                    <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                    <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                    </div>
-                  </div>
-                  <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                    <span className="block text-red-600 mb-1 flex items-center">
-                      <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                      {review.loan}
-                    </span>
-                    <span className="block text-green-600 font-bold flex items-center">
-                      <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                      {review.res}
-                    </span>
-                  </div>
-                  <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
+            
+            
 
             {/* Section 7: FAQs (Expanded) */}
             <section id="faqs" className="scroll-mt-32 mb-12">
@@ -648,7 +542,7 @@ export default function FreeConsultationPage() {
                   },
                   {
                     q: "Do you guarantee a specific settlement amount?",
-                    a: "No honest company can guarantee a fixed amount as it depends on the bank's policy and your delinquency status. However, we historically achieve 40%-50% waivers for our clients."
+                    a: "No honest company can guarantee a fixed amount as it depends on the bank's policy and your delinquency status. We will tell you honestly what range is realistic for your case, but nothing is guaranteed."
                   },
                   {
                     q: "Is late fee and penalty waivable?",
@@ -684,7 +578,7 @@ export default function FreeConsultationPage() {
               <div className="relative z-10">
                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Stop Stressing, Start Settling</h2>
                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                  Join 10,000+ Indians who have successfully escaped the debt trap with professional help. Your path to freedom starts here.
+                  Get professional help to understand your options for escaping the debt trap. Your path to freedom starts here.
                 </p>
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                   Start My Free Analysis

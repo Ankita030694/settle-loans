@@ -53,42 +53,11 @@ export default function UnsecuredLoanLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-unsecured-loan#article",
                 "headline": "Best Lawyer for Unsecured Loan: Navigating Recovery Harassment and Debt Settlement in India",
                 "description": "Deep dive into legal protections for unsecured loan borrowers. Learn how to handle recovery agents, negotiate haircuts, and defend against civil/DRT suits.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-unsecured-loan#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-unsecured-loan#product",
-                "name": "Unsecured Loan Legal Defence Services",
-                "description": "Professional legal representation and consultancy for borrowers facing collection harassment and debt recovery litigation for unsecured loans.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1940"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh V." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans saved me from the constant harassment of recovery agents. Their legal team is extremely professional and handled everything.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anil K." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "The DRT defense strategy provided by SettleLoans was top-notch. They helped me get a stay order and eventually a very good settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -189,7 +158,6 @@ export default function UnsecuredLoanLawyerPage() {
         { id: "legal-loopholes", title: "Loopholes & Defences" },
         { id: "limitation-act", title: "The Limitation Act" },
         { id: "cibil-management", title: "CIBIL Impact & Repair" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "comprehensive-faq", title: "Loan Legal FAQs" }
     ];
 
@@ -242,7 +210,7 @@ export default function UnsecuredLoanLawyerPage() {
                                 <li><strong>Invasion of Privacy:</strong> Passing on loan details to neighbors, relatives, or office colleagues. This is a violation of the 'Duty of Confidentiality' that exists between a bank and its customer. Agents have no right to disclose your financial status to anyone else.</li>
                                 <li><strong>Threats and Coercion:</strong> Threatening to 'send the police', 'get you jailed', or 'blackball your children's future'. These are empty threats used to create fear. Debt default is a civil matter, and the police generally do not get involved in civil recovery unless there is a specific criminal allegation like check bounce or fraud.</li>
                                 <li><strong>Untimely Calls:</strong> Calling before 7 AM or after 7 PM. Any call outside this window is a direct violation of the RBI Master Circular. Furthermore, the frequency of calls matters; calling 20-30 times a day is considered 'harassment by frequency'.</li>
-                                <li><strong>Criminal Intimidation:</strong> Any use of muscle power, abusive language, or physical threats is a criminal offence under Section 506 and 509 of the Indian Penal Code. If an agent enters your house without permission, it is criminal trespass.</li>
+                                <li><strong>Criminal Intimidation:</strong> Any use of muscle power, abusive language, or physical threats is a criminal offence under Sections 351(2) and 79 of the Bharatiya Nyaya Sanhita (formerly Section 506 and 509 of the Indian Penal Code). If an agent enters your house without permission, it is criminal trespass.</li>
                             </ul>
                             <div className="bg-yellow-50 p-6 rounded-xl border border-yellow-200 mb-8">
                                 <h4 className="font-bold text-[#856404] mb-2 uppercase text-sm tracking-widest">Action Step: The Documentation Strategy</h4>
@@ -416,68 +384,7 @@ export default function UnsecuredLoanLawyerPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Real Impact: Success Stories in Unsecured Loan Defence
-                            </h2>
-                            <p className="text-lg text-gray-700 leading-relaxed mb-8 text-center">
-                                To understand the power of expert legal representation, look at these real-world examples.
-                            </p>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh V.",
-                                        loc: "Bangalore",
-                                        type: "Credit Card Settlement",
-                                        outcome: "Settled for 70% Haircut",
-                                        story: "I was drowning in credit card debt with 4 banks. The calls wouldn't stop. SettleLoans' legal team took over. They stopped the harassment and settled everything for a fraction of what I owed. Simply lifesaving."
-                                    },
-                                    {
-                                        name: "Anil K.",
-                                        loc: "Mumbai",
-                                        type: "DRT OA Defence",
-                                        outcome: "Stay Order Obtained",
-                                        story: "The bank moved DRT for a 45 Lakh loan. SettleLoans challenged their interest calculation and got a stay on the property attachment. We eventually settled on very favorable terms without losing our asset."
-                                    },
-                                    {
-                                        name: "Meera S.",
-                                        loc: "Delhi",
-                                        type: "Recovery Harassment",
-                                        outcome: "Harassment Stopped",
-                                        story: "Recovery agents were visiting my office and shaming me. SettleLoans sent a strong legal notice and filed a complaint with the RBI Nodal Officer. The harassment stopped within 48 hours. I feel safe again."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Hyderabad",
-                                        type: "Personal Loan OTS",
-                                        outcome: "Debt Free in 6 Months",
-                                        story: "I had multiple personal loans during my job loss. SettleLoans helped me prioritize and negotiate one-time settlements for each. I am now debt-free and rebuilding my CIBIL score. Highly recommended."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">
-                                                <FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} /><FontAwesomeIcon icon={faStar} />
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                            <p className="text-lg text-gray-700 leading-relaxed mt-12 mb-6">
-                                These cases prove that with the right legal strategy, no debt is 'unsolvable'. The key is to act early. The longer you wait, the more interest builds up and the more aggressive the banks become.
-                            </p>
-                        </section>
+                        
 
                         <section id="psychological-resilience" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

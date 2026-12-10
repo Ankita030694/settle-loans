@@ -19,7 +19,6 @@ const tocItems = [
   { id: 'negotiation-process', title: 'How to Negotiate Closure Fees' },
   { id: 'balance-transfer', title: 'The Balance Transfer Strategy' },
   { id: 'legal-recourse', title: 'Legal Recourse Against Unfair Fees' },
-  { id: 'success-stories', title: 'Client Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' },
 ];
 
@@ -47,7 +46,7 @@ export default function ProfessionalLoanForeclosurePage() {
         "@id": "https://www.settleloans.in/professional-loan-foreclosure-charges/#article",
         "headline": "Professional Loan Foreclosure Charges: Doctor & CA Closure Fees",
         "description": "Banks often hide massive penalties in the fine print. Learn how to negotiate and reduce closure fees.",
-        "author": { "@type": "Organization", "name": "SettleLoans" }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -62,49 +61,6 @@ export default function ProfessionalLoanForeclosurePage() {
           { "@type": "Question", "name": "How do banks calculate the foreclosure amount?", "acceptedAnswer": { "@type": "Answer", "text": "The foreclosure amount equals the outstanding principal plus interest until the date of closure, plus the pre-closure penalty percentage on the outstanding principal, plus applicable GST." } },
           { "@type": "Question", "name": "Is there a lock-in period for professional loans?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, most professional loans have a lock-in period of 6 to 12 months. Foreclosing during this period usually incurs much higher penalties or is strictly prohibited." } },
           { "@type": "Question", "name": "Do I need legal help to close my professional loan?", "acceptedAnswer": { "@type": "Answer", "text": "While not strictly required, legal help is highly recommended if the bank is demanding unreasonable fees, refusing a waiver, or delaying the issuance of your No Objection Certificate (NOC)." } }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Professional Loan Settlement Consultation",
-        "description": "Expert legal help for Doctors and CAs to reduce professional loan foreclosure charges and penalties.",
-        "brand": { "@type": "Brand", "name": "SettleLoan" },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "218"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Dr. Ananya S." },
-            "reviewBody": "Saved me ₹2 Lakhs in hidden foreclosure charges on my clinic expansion loan."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "CA Rajesh M." },
-            "reviewBody": "Excellent negotiation skills. They got my CA loan closure penalty completely waived off."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Dr. Vikram K." },
-            "reviewBody": "Very professional service. The bank was delaying my NOC, but they resolved it in days."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "author": { "@type": "Person", "name": "Dr. Priya T." },
-            "reviewBody": "Highly recommended for medical professionals dealing with aggressive bank policies."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "CA Sunil V." },
-            "reviewBody": "They know exactly how to push back against private banks. Flawless execution."
-          }
         ]
       }
     ]
@@ -316,56 +272,7 @@ export default function ProfessionalLoanForeclosurePage() {
             </div>
 
             {/* Review / Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Client Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-6 text-gray-700">See how we have helped other professionals like you save on their loan closure fees.</p>
-
-              <div className="grid md:grid-cols-2 gap-8 my-8">
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      DR
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E]">Dr. Sharma, Orthopedic</h3>
-                      <div className="flex gap-1 text-yellow-400 mt-1">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 text-lg mb-6">"The bank demanded a massive 4% penalty to close my clinic expansion loan. The legal team intervened, cited RBI floating rate rules, and got it completely waived."</p>
-                  <div className="flex gap-4">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-sm font-bold">Penalty Asked: ₹2.4L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-sm font-bold">Paid: ₹0</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      CA
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E]">CA Rajesh M.</h4>
-                      <div className="flex gap-1 text-yellow-400 mt-1">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 text-lg mb-6">"My office loan had a deceptive clause burying pre-closure charges. SettleLoan stepped in and forced a settlement, saving me thousands of rupees in an instant."</p>
-                  <div className="flex gap-4">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-sm font-bold">Penalty Asked: ₹1.8L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-sm font-bold">Paid: ₹30k</span>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

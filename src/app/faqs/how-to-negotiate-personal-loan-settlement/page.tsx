@@ -7,7 +7,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "How to Negotiate a Personal Loan Settlement with Lenders | 2026 Guide",
-    description: "Master the art of personal loan settlement negotiation in India. Get expert tips, learn RBI guidelines, avoid common mistakes, and save up to 50-70% on your debt.",
+    description: "Master the art of personal loan settlement negotiation in India. Get expert tips, learn RBI guidelines, avoid common mistakes, and understand what affects the final settlement amount.",
     alternates: {
         canonical: "https://www.settleloans.in/faqs/how-to-negotiate-personal-loan-settlement",
     },
@@ -54,22 +54,12 @@ export default function NegotiatePersonalLoanSettlementPage() {
                 "@type": "Article",
                 "@id": "https://www.settleloans.in/faqs/how-to-negotiate-personal-loan-settlement#article",
                 "headline": "How can I negotiate a personal loan settlement with lenders",
-                "description": "The ultimate roadmap to negotiating a debt settlement for personal loans in India. Learn the strategies used by professionals to reduce debt by 50% or more.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Expert Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-15",
-                "dateModified": "2024-02-21"
+                "description": "The ultimate roadmap to negotiating a debt settlement for personal loans in India. Learn the strategies professionals use to negotiate a lower settlement amount.",
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -156,51 +146,6 @@ export default function NegotiatePersonalLoanSettlementPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/how-to-negotiate-personal-loan-settlement#service",
-                "name": "Professional Loan Settlement Negotiation",
-                "description": "Expert negotiation services to help you settle your personal loans for a fraction of the total cost while providing legal protection.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-12-10",
-                        "reviewBody": "SettleLoans helped me negotiate my HDFC personal loan from 8 lakhs down to 3.5 lakhs. The process was transparent and the harassment stopped within days.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunil Mehta" },
-                        "datePublished": "2024-12-28",
-                        "reviewBody": "My personal loan settlement was stuck for months. SettleLoans got it closed in 3 weeks with a 60% waiver.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepa Francis" },
-                        "datePublished": "2025-01-05",
-                        "reviewBody": "Saved me from a legal notice. Highly professional team who knows how to handle bank managers effectively.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera Krishnan" },
-                        "datePublished": "2025-01-15",
-                        "reviewBody": "Extremely professional. They handled the legal notices and got me a second chance at settlement when I had almost given up.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -225,7 +170,7 @@ export default function NegotiatePersonalLoanSettlementPage() {
                             How can I negotiate a personal <br className="hidden md:block" /> loan settlement with lenders
                         </h1>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
-                            Take control of your financial future. Learn the exact strategies used by professional negotiators to settle debts for up to 50% less while protecting your legal rights.
+                            Take control of your financial future. Learn the strategies professional negotiators use to negotiate a lower settlement amount while protecting your legal rights.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -647,64 +592,8 @@ export default function NegotiatePersonalLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Client Success Stories</h2>
-                        <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-                            {[
-                                {
-                                    name: "Rajesh Kumar",
-                                    loc: "Mumbai",
-                                    loan: "HDFC Personal Loan: ₹8L",
-                                    res: "Settled: ₹3.5L",
-                                    story: "SettleLoans helped me negotiate my HDFC personal loan from 8 lakhs down to 3.5 lakhs. The process was transparent and the harassment stopped within days."
-                                },
-                                {
-                                    name: "Sunil Mehta",
-                                    loc: "Delhi",
-                                    loan: "ICICI Personal Loan: ₹12L",
-                                    res: "Settled: ₹4.8L",
-                                    story: "My personal loan settlement was stuck for months. SettleLoans got it closed in 3 weeks with a 60% waiver. Highly professional team."
-                                },
-                                {
-                                    name: "Deepa Francis",
-                                    loc: "Kochi",
-                                    loan: "Axis Bank Loan: ₹5.5L",
-                                    res: "Settled: ₹2.2L",
-                                    story: "Saved me from a legal notice. Highly professional team who knows how to handle bank managers effectively."
-                                },
-                                {
-                                    name: "Meera Krishnan",
-                                    loc: "Bangalore",
-                                    loan: "Bajaj Finance: ₹4L",
-                                    res: "Settled: ₹1.8L",
-                                    story: "Extremely professional. They handled the legal notices and got me a second chance at settlement when I had almost given up."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Disclaimer: Loan settlement is a negotiation process and outcomes are not guaranteed. The information provided is for educational purposes and does not constitute legal or financial advice. Settling a loan has a negative impact on your credit score. SettleLoans is a professional service provider and not an affiliate of the RBI or any banking institution.</p>
@@ -716,7 +605,7 @@ export default function NegotiatePersonalLoanSettlementPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Ready to Start Your Negotiation?</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                                    Join 10,000+ Indians who have successfully settled their debts with professional help. Break the debt cycle today.
+                                    Many borrowers have settled their debts with professional help. Break the debt cycle today.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Start My Free Analysis
@@ -747,7 +636,7 @@ export default function NegotiatePersonalLoanSettlementPage() {
                             {/* CTA Container */}
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#DEDEDE]/10 group">
                                 <div className="bg-[#1F5EFF] p-4 text-center">
-                                    <div className="text-lg font-black text-white uppercase tracking-wider">Save 50% Today</div>
+                                    <div className="text-lg font-black text-white uppercase tracking-wider">Start Your Settlement</div>
                                 </div>
                                 <div className="p-8 text-center">
                                     <p className="mb-8 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-normal">

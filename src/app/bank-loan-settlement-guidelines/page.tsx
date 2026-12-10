@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Understand the latest bank loan settlement rules in India. Learn about RBI guidelines, One-Time Settlement (OTS) processes, and how to settle your debt...',
     url: 'https://www.settleloans.in/bank-loan-settlement-guidelines',
     type: "article",
-    images: ['https://www.settleloans.in/images/bank-loan-settlement-guidelines.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Bank Loan Settlement Guidelines & RBI Rules',
     description: 'Understand the latest bank loan settlement rules in India. Learn about RBI guidelines, One-Time Settlement (OTS) processes, and how to settle your debt...',
-    images: ['https://www.settleloans.in/images/bank-loan-settlement-guidelines.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function BankLoanSettlementGuidelinesPage() {
                 "@id": "https://www.settleloans.in/bank-loan-settlement-guidelines#article",
                 "headline": "Comprehensive Bank Loan Settlement Guidelines: RBI Rules, Process, and CIBIL Impact",
                 "description": "Understand the latest bank loan settlement rules in India. Learn about RBI guidelines, One-Time Settlement (OTS) processes, and how to settle your debt while protecting your rights.",
-                "image": "https://www.settleloans.in/images/bank-loan-settlement-guidelines.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/bank-loan-settlement-guidelines" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-loan-settlement-guidelines#product",
-                "name": "Bank Loan Settlement Advisory Service",
-                "description": "Professional assistance in negotiating with banks for loan settlement and debt resolution.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans guided me through the entire OTS process with my bank. I was able to settle my personal loan at a 60% discount. Their knowledge of RBI rules is impeccable.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anjali Sharma" },
-                        "datePublished": "2024-03-15",
-                        "reviewBody": "I was facing harassment from recovery agents for a business loan. SettleLoans took over the communication and helped me get a fair settlement letter within 2 months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Patel" },
-                        "datePublished": "2024-04-05",
-                        "reviewBody": "Excellent service. They explained the CIBIL impact clearly and helped me choose the best time for settlement. Highly recommended for anyone in financial distress.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sneha Gupta" },
-                        "datePublished": "2024-04-20",
-                        "reviewBody": "The team at SettleLoans is very professional. They managed to halt the legal proceedings and negotiated a structured settlement that I could actually afford.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-05-01",
-                        "reviewBody": "Settled my credit card debt through their assistance. The process was transparent and they ensured I got the final 'No Dues Certificate' correctly.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -181,7 +129,7 @@ export default function BankLoanSettlementGuidelinesPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Guidelines", "item": "https://www.settleloans.in/guidelines" },
+                    { "@type": "ListItem", "position": 2, "name": "Guidelines", "item": "https://www.settleloans.in/bank-loan-settlement-guidelines" },
                     { "@type": "ListItem", "position": 3, "name": "Bank Loan Settlement", "item": "https://www.settleloans.in/bank-loan-settlement-guidelines" }
                 ]
             }
@@ -199,7 +147,6 @@ export default function BankLoanSettlementGuidelinesPage() {
         { id: "professional-help", title: "Seeking Professional Help" },
         { id: "common-mistakes", title: "Mistakes to Avoid" },
         { id: "helpful-resources", title: "Helpful Resources" },
-        { id: "success-history", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -657,58 +604,7 @@ export default function BankLoanSettlementGuidelinesPage() {
                             </div>
                         </section>
 
-                        <section id="success-history" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">National Settlement Success History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh Kumar",
-                                        loc: "Delhi",
-                                        outcome: "60% Principal Waiver",
-                                        story: "Rajesh had an outstanding credit card debt of 5 lakhs accumulated over years. He lost his job in 2023. SettleLoans identified illegal compounding of interest in his account. We negotiated a final settlement of 1.8 lakhs, saving him over 3.2 lakhs."
-                                    },
-                                    {
-                                        name: "Anjali Sharma",
-                                        loc: "Mumbai",
-                                        outcome: "Legal Notices Withdrawn",
-                                        story: "Anjali was receiving Section 138 notices for her business loan. She was terrified of the court proceedings. Our legal team represented her in court and simultaneously negotiated with the bank's recovery department. We settled the 12 lakh debt for 6 lakhs, and the bank withdrew all criminal cases."
-                                    },
-                                    {
-                                        name: "Amit Patel",
-                                        loc: "Ahmedabad",
-                                        outcome: "Property Sale Avoided",
-                                        story: "The bank had issued a physical possession notice for Amit's industrial unit. We filed an IA in the DRT challenging the auction reserve price. This gridlock forced the bank to offer an OTS of 45 lakhs on a 70 lakh outstanding, allowing Amit to keep his business alive."
-                                    },
-                                    {
-                                        name: "Sneha Gupta",
-                                        loc: "Bangalore",
-                                        outcome: "Mental Peace & 70% Hair-cut",
-                                        story: "Sneha was dealing with 15 calls a day from various lenders. We took over all communications and combined her debts into a single resolution plan. Her personal loan from a major NBFC was settled for 30% of the total claim, and the calls stopped within 48 hours."
-                                    },
-                                    {
-                                        name: "Vikram Singh",
-                                        loc: "Lucknow",
-                                        outcome: "NDC Secured After Dispute",
-                                        story: "Vikram had paid a settlement but the bank refused to issue the No Dues Certificate, claiming 'system errors.' We filed an Ombudsman complaint on his behalf. Within 21 days, the bank issued the NDC and updated his CIBIL score correctly."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-4 text-lg">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400 font-bold uppercase tracking-widest">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-6 text-xs font-mono bg-green-50 p-3 rounded-xl border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-black">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-base text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Detailed Loan Settlement FAQs (2024 Edition)</h2>

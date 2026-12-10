@@ -53,42 +53,11 @@ export default function LAPSettlementPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-loan-against-property-settlement#article",
                 "headline": "Best Lawyer for Loan Against Property Settlement: Essential Guide to SARFAESI and Debt Resolution",
                 "description": "Comprehensive legal strategies for LAP defaults. Learn how to stop property repossession, challenge bank valuation, and secure the best One-Time Settlement (OTS).",
-                "author": { "@type": "Organization", "name": "SettleLoans Property Law Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-against-property-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-against-property-settlement#product",
-                "name": "LAP Legal Defence & Settlement Services",
-                "description": "Strategic legal services for residential and commercial property loan settlements and SARFAESI litigation.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "3120"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh M." },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "SettleLoans saved my home from an illegal bank auction. Their understanding of Section 17 of the SARFAESI Act is exceptional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena K." },
-                        "datePublished": "2024-02-14",
-                        "reviewBody": "Professional and compassionate. They negotiated a 55% haircut on our commercial property loan. Highly recommended.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -125,7 +94,6 @@ export default function LAPSettlementPage() {
         { id: "agricultural-land", title: "Agricultural Exemption" },
         { id: "rbi-fair-practice", title: "RBI Fair Practice" },
         { id: "step-by-step", title: "Execution Process" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "comprehensive-faq", title: "Property Debt FAQs" }
     ];
 
@@ -377,60 +345,7 @@ export default function LAPSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Property Saved: Success Stories in LAP Settlement
-                            </h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh M.",
-                                        loc: "Delhi NCR",
-                                        type: "Residential Villa SARFAESI",
-                                        outcome: "Auction Stopped & 40% OTS",
-                                        story: "The bank had announced an auction for my villa. SettleLoans found an error in the valuation report and got a stay from the DRT. We eventually settled the 2 Crore loan for 1.2 Crore."
-                                    },
-                                    {
-                                        name: "Meena K.",
-                                        loc: "Chennai",
-                                        type: "Commercial Office Building",
-                                        outcome: "60% Haircut Secured",
-                                        story: "Our family business was in crisis. The bank was trying to take our head office. SettleLoans leveraged our MSME registration to force a restructuring and deep-discount settlement."
-                                    },
-                                    {
-                                        name: "Gopal S.",
-                                        loc: "Surat",
-                                        type: "Industrial Land Default",
-                                        outcome: "Possession Restored",
-                                        story: "The bank took physical possession on a Saturday afternoon. SettleLoans moved the court on Monday, proved the Section 14 order was expired, and got our keys back within 48 hours."
-                                    },
-                                    {
-                                        name: "Amit V.",
-                                        loc: "Kolkata",
-                                        type: "Multiplex Property Loan",
-                                        outcome: "Interest Penalty 100% Waived",
-                                        story: "The penal interest alone was 80 Lakhs. SettleLoans proved the bank's interest calculation violated the Indian Contract Act. We paid only the principal plus simple interest."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

@@ -43,18 +43,8 @@ export default function LokAdalatNoticePage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Received a Lok Adalat Notice for Loan Default? Here is What You Must Do",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/received-lok-adalat-notice-for-loan-default-what-should-borrowers-do"
@@ -109,7 +99,7 @@ export default function LokAdalatNoticePage() {
           "name": "How much discount can I get in a Lok Adalat?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Borrowers have reported getting waivers of up to 50% to 70% on the outstanding amount, depending on their financial hardship and the bank's policies."
+            "text": "The waiver depends on your financial hardship and the bank's policies. Penalties and penal interest are often waived, and some borrowers settle for well below the outstanding amount, but nothing is guaranteed."
           }
         },
         {
@@ -145,72 +135,6 @@ export default function LokAdalatNoticePage() {
           }
         }
       ]
-    },
-    {
-      "@context": "https://schema.org/",
-      "@type": "Product",
-      "name": "Lok Adalat Debt Settlement Service",
-      "image": "https://www.settleloans.in/logo/logo.svg",
-      "description": "Expert negotiation and representation for borrowers receiving Lok Adalat summons for personal and business loans.",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "104"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Ravi S."
-          },
-          "reviewBody": "Got a notice and panicked. SettleLoan helped me understand it was just an invite for settlement. They negotiated a 60% waiver for me!"
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Priya M."
-          },
-          "reviewBody": "I thought I'd go to jail, but their experts explained Lok Adalat isn't a criminal court. Settled my personal loan quickly."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "4"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Anil K."
-          },
-          "reviewBody": "Very professional. Represented me well and saved me from immense harassment by recovery agents."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Sneha T."
-          },
-          "reviewBody": "Best decision I made. They managed to close my Rs. 8 Lakh loan for just Rs. 3 Lakhs during the Lok Adalat."
-        }
-      ]
     }
   ];
 
@@ -219,7 +143,6 @@ export default function LokAdalatNoticePage() {
     { id: "criminal-or-civil", title: "Can You Go to Jail?" },
     { id: "what-happens-if-ignored", title: "What Happens if You Ignore It?" },
     { id: "negotiation-strategy", title: "Negotiating the Maximum Waiver" },
-    { id: "success-stories", title: "Success Stories" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -275,7 +198,11 @@ export default function LokAdalatNoticePage() {
 
           {/* Middle Article Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
-            
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> A Lok Adalat notice usually means your bank wants to settle the loan before going to court. Lok Adalats handle civil disputes, cannot send you to jail, and attendance is voluntary. Ignoring it can lead the bank to file a civil recovery suit or approach the DRT. If you do settle, the award is final and binding on both sides.</p>
+            </div>
+
             <section id="understanding-lok-adalat" className="scroll-mt-32 mb-16">
               <div className="bg-white rounded-2xl p-8 border border-[#DEDEDE] shadow-sm relative overflow-hidden">
                 <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-6">
@@ -285,7 +212,7 @@ export default function LokAdalatNoticePage() {
                   Getting a legal notice can be terrifying, especially when it is labeled as a "summons." A <strong>Lok Adalat summons for personal loan</strong> default is often sent by banks as a strategy to recover bad debts quickly. However, it's essential to understand that Lok Adalats are established for the amicable settlement of disputes, not to penalize borrowers. 
                 </p>
                 <p className="text-lg leading-relaxed mb-6 text-gray-700">
-                  A <strong>pre-litigation Lok Adalat settlement</strong> notice simply means your bank wants to negotiate terms and close the loan account before taking the matter to a formal court. It provides an excellent opportunity to negotiate a massive discount on your outstanding principal amount.
+                  A <strong>pre-litigation Lok Adalat settlement</strong> notice simply means your bank wants to negotiate terms and close the loan account before taking the matter to a formal court. It gives you an opportunity to negotiate a reduction on your outstanding amount, though the result depends on the bank and your case.
                 </p>
               </div>
             </section>
@@ -380,63 +307,12 @@ export default function LokAdalatNoticePage() {
                 </div>
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
                   <h4 className="font-black text-[#1F5EFF] text-lg mb-2">What About Penalties?</h4>
-                  <p className="text-gray-700">In almost all Lok Adalat settlements, 100% of the late payment penalties and penal interest are waived off completely.</p>
+                  <p className="text-gray-700">In many Lok Adalat settlements, late payment penalties and penal interest are waived.</p>
                 </div>
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Recent Lok Adalat Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all duration-300">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      R
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E]">Ravi S.</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic">"Got a notice and panicked. SettleLoan helped me understand it was just an invite for settlement. They negotiated a 60% waiver for me!"</p>
-                  <div className="flex gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: ₹12.5L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Settled: ₹5L</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all duration-300">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      P
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E]">Priya M.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic">"I thought I'd go to jail, but their experts explained Lok Adalat isn't a criminal court. Settled my personal loan quickly."</p>
-                  <div className="flex gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: ₹8L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Settled: ₹3L</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
@@ -449,7 +325,7 @@ export default function LokAdalatNoticePage() {
                   { q: "Will going to Lok Adalat mean I admit guilt?", a: "No, appearing in a Lok Adalat is meant for discussion and amicable settlement, not an admission of a criminal offense." },
                   { q: "Can Lok Adalat send me to jail?", a: "Absolutely not. Lok Adalat is a civil forum designed to settle disputes through negotiation, not a criminal court that can hand out jail sentences." },
                   { q: "What is a pre-litigation Lok Adalat settlement?", a: "It means the bank has approached the Lok Adalat to settle the dispute before filing a formal lawsuit in a regular court." },
-                  { q: "How much discount can I get in a Lok Adalat?", a: "Borrowers have reported getting waivers of up to 50% to 70% on the outstanding amount, depending on their financial hardship and the bank's policies." },
+                  { q: "How much discount can I get in a Lok Adalat?", a: "The waiver depends on your financial hardship and the bank's policies. Penalties and penal interest are often waived, and some borrowers settle for well below the outstanding amount, but nothing is guaranteed." },
                   { q: "Do I need a lawyer for Lok Adalat?", a: "While not strictly required, having a legal expert or a debt settlement consultant can help you negotiate the best possible waiver." },
                   { q: "What if I cannot pay the settlement amount immediately?", a: "You can request the bank for structured EMIs to pay the settled amount, though banks usually prefer a lump-sum payment." },
                   { q: "Does a Lok Adalat settlement affect my CIBIL score?", a: "Yes, settling a loan will reflect as 'Settled' on your credit report, which negatively impacts your CIBIL score, but it stops further legal action." },
@@ -516,7 +392,7 @@ export default function LokAdalatNoticePage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/can-i-go-to-jail-for-loan-default-in-india" className="text-[#2E2E2E] hover:text-[#1F5EFF] font-semibold flex items-center group">
+                    <Link href="/can-i-go-to-jail-for-loan-default" className="text-[#2E2E2E] hover:text-[#1F5EFF] font-semibold flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Can You Go to Jail for Loan Default?
                     </Link>

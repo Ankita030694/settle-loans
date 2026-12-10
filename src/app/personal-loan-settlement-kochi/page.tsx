@@ -113,12 +113,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Personal Loan Settlement Kochi",
           "item": "https://www.settleloans.in/personal-loan-settlement-kochi"
         }
@@ -130,145 +124,16 @@ const jsonLdGraph = {
       "headline": "Debt Settlement Advocates in Kochi Kerala: Legal Notice Defense & Kerala OTS Haircut Blueprint",
       "description": "An authoritative legal and financial roadmap for salaried professionals, business owners, and Gulf NRI returnees facing personal loan and credit card defaults in Kochi, Thiruvananthapuram, and Kozhikode.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-kochi.jpg",
-      "datePublished": "2026-08-27T12:00:00+05:30",
-      "dateModified": "2026-08-27T12:00:00+05:30",
+      "datePublished": "2026-08-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-kochi#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "ml", "hi"]
-        }
-      ],
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-kochi#service",
-      "name": "SettleLoans - Debt Settlement Advocates in Kochi Kerala",
-      "description": "Specialized advocate-led debt settlement, legal notice defense, and RBI OTS negotiation for defaulted unsecured personal loans, credit cards, and NRI returnee debts across Kochi, Ernakulam, Thiruvananthapuram, and Kozhikode.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-kochi",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-kochi.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "MG Road, Ravipuram / Marine Drive",
-        "addressLocality": "Kochi",
-        "addressRegion": "Kerala",
-        "postalCode": "682016",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Mathew Varghese"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "After returning from Dubai following a sudden construction sector slowdown, I was burdened with ₹18.5 Lakhs in unsecured credit card and personal loan dues across two private banks in Kochi. Recovery agents started visiting my family home near Kakkanad. SettleLoans advocates issued formal cease-and-desist notices under RBI rules and replied to Section 25 PSSA summons from Ernakulam Magistrate Court. Within 9 weeks, they settled both liabilities at a 55% principal waiver directly through the bank's MG Road Zonal Stressed Assets desk.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Nair"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "My IT services consultancy in Infopark Kochi suffered severe client payment defaults, causing me to fall behind on three personal credit lines totaling ₹12 Lakhs. SettleLoans stepped in, prevented the lending bank from executing an unlawful Section 171 banker's lien on my operational account, and structured a one-time settlement at a 60% haircut. I received a pristine stamped bank sanction letter and my ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Abdul Rasheed"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Received threatening Section 138 NI Act legal notices from a major NBFC in Kozhikode. I was deeply stressed about court appearances while searching for new employment. SettleLoans advocates drafted a robust 15-day statutory reply citing Kerala High Court precedents on involuntary financial incapacity and took the matter to the DLSA Lok Adalat. The entire debt was settled for less than half the outstanding balance with zero police interference.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Kumar"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Working as an engineer in Saudi Arabia, I could not travel to India to handle my pending personal loan in Thiruvananthapuram. Through a consular Special Power of Attorney, SettleLoans represented me directly before the bank's Stressed Asset Resolution Branch. They eliminated all accumulated penal compounding and completed an OTS seamlessly via my NRE account.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-kochi#faq",
@@ -334,7 +199,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue a No Dues Certificate under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs must release the official ₹0 No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records across CIBIL, Experian, Equifax, and CRIF High Mark within 30 calendar days of receiving full settlement payment. If a lender fails to issue the NDC within 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -458,7 +323,7 @@ export default function Page() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -536,7 +401,7 @@ export default function Page() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC within 30 Days:</strong> Under RBI Circular RBI/2023-24/60, commercial banks and NBFCs must deliver the final No Dues Certificate within 30 calendar days of settlement remittance or pay statutory compensation of ₹5,000 per day of delay.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -807,7 +672,7 @@ export default function Page() {
                 Before releasing any settlement funds, our legal advocates verify five non-negotiable forensic criteria in the bank&apos;s <strong>OTS Sanction Letter</strong>: (1) It must be issued on official bank letterhead with digital signatures and employee codes; (2) It must clearly state the exact loan account number and compromised settlement amount; (3) It must define a clear payment schedule (lump-sum or structured tranches); (4) It must contain an unambiguous debt extinguishment clause confirming that upon payment, all remaining dues stand fully waived with termination of legal proceedings; (5) It must mandate the issuance of a formal ₹0 No Dues Certificate.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, all regulated lenders are legally mandated to release the official <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> and update credit bureau records within <strong>30 calendar days</strong> of receiving full settlement payment. If the bank fails to deliver the NDC within 30 days due to administrative delay, it is statutorily liable to pay mandatory compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                <strong>RBI Circular RBI/2023-24/60</strong> requires lenders to return original property documents within <strong>30 calendar days</strong> of settling a secured loan, with <strong>₹5,000 for each day of delay</strong> caused by the lender. It does not cover the <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>: for unsecured loans there is no RBI-mandated NDC timeline, so insist on a written NDC and check that your credit bureau records are updated.
               </p>
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                 Following settlement, the bank reports the account status across all four credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) as <strong>&apos;Settled&apos;</strong> or <strong>&apos;Post-Write-off Settled&apos;</strong> with an outstanding balance of <strong>₹0</strong>. While this causes a temporary credit score drop and triggers an RBI-mandated 12-month cooling period, it permanently halts open delinquency compounding. Borrowers can systematically rebuild their CIBIL score back to 750+ within 18 to 24 months through disciplined credit repair strategies, such as utilizing secured fixed-deposit credit cards and maintaining credit utilization below 30%.
@@ -974,31 +839,31 @@ export default function Page() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

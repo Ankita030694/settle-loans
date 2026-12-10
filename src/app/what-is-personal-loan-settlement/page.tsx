@@ -47,20 +47,10 @@ export default function WhatIsPersonalLoanSettlementPage() {
         "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#article",
         "headline": "What is Personal Loan Settlement? A Deep Dive Guide for 2026",
         "description": "Everything you need to know about settling your personal loans in India, including the legal framework and negotiation strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-19",
-        "dateModified": "2026-02-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#webpage" }
       },
       {
@@ -148,49 +138,6 @@ export default function WhatIsPersonalLoanSettlementPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "name": "Personal Loan Settlement Service",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#review1",
-            "author": { "@type": "Person", "name": "Rajesh Sharma" },
-            "reviewBody": "SettleLoans helped me settle my 10 Lakh personal loan for just 4 Lakhs. The pressure from recovery agents stopped immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-01-15"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#review2",
-            "author": { "@type": "Person", "name": "Suman Gupta" },
-            "reviewBody": "Professional and transparent. They handled all my legal notices and got me a great deal with the bank.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-02-02"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#review3",
-            "author": { "@type": "Person", "name": "Karan Verma" },
-            "reviewBody": "The negotiation process was worth it. I saved over 9 lakhs in principal and interest. Highly recommend.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-02-10"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#review4",
-            "author": { "@type": "Person", "name": "Priyanka Das" },
-            "reviewBody": "SettleLoans stopped the harassment. Their advice was genuine and helped me rebuild my financial life.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-02-15"
-          }
-        ]
       }
     ]
   };
@@ -265,7 +212,6 @@ export default function WhatIsPersonalLoanSettlementPage() {
                  { id: "rebuilding-credit", title: "Rebuilding Your Credit" },
                  { id: "alternatives", title: "Alternatives to Consider" },
                  { id: "psychology", title: "Psychology of Debt" },
-                 { id: "reviews", title: "Client Stories" },
                  { id: "faqs", title: "Common FAQs" }
               ]}
             />
@@ -640,91 +586,9 @@ export default function WhatIsPersonalLoanSettlementPage() {
             </p>
           </section>
 
-          <section id="more-case-studies" className="scroll-mt-32 mb-16">
-             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12">More Stories of Financial Recovery</h2>
-             <div className="grid md:grid-cols-2 gap-8 text-left">
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl">
-                   <h3 className="font-black text-lg mb-4">Suresh, Hyderabad</h3>
-                   <p className="text-gray-600 mb-6 italic leading-relaxed">
-                     "I had five different credit cards and two personal loans. My total debt was twenty five lakhs. My business collapsed during the supply chain crisis. SettleLoans consolidated the negotiation. It took nine months, but they got me a combined settlement for nine point eight lakhs. I saved over fifteen lakhs in debt."
-                   </p>
-                   <div className="text-xs font-bold text-[#1F5EFF]">Savings: 15.2 Lakhs</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl">
-                   <h4 className="font-black text-lg mb-4">Anjali, Pune</h4>
-                   <p className="text-gray-600 mb-6 italic leading-relaxed">
-                     "My father took a loan for my education and I was the co-borrower. When he passed away, the burden fell on me. The bank was very aggressive. SettleLoans spoke to the regional manager and got the interest and penalties waived based on compassionate grounds. Life is finally peaceful again."
-                   </p>
-                   <div className="text-xs font-bold text-[#1F5EFF]">Outcome: Compassionate Waiver</div>
-                </div>
-             </div>
-          </section>
+          
 
-          <section id="reviews" className="scroll-mt-32 mb-16">
-            <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center">
-              Stories of <span className="text-[#1F5EFF]">Hope</span>
-            </h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              {[
-                { 
-                  name: "Rajesh Sharma", 
-                  loc: "New Delhi", 
-                  loan: "Personal Loan: ₹10 Lakhs", 
-                  res: "Settled for: ₹4 Lakhs",
-                  story: "SettleLoans helped me settle my 10 Lakh personal loan for just 4 Lakhs. The pressure from recovery agents stopped immediately. Their legal team was very professional."
-                },
-                { 
-                  name: "Suman Gupta", 
-                  loc: "Mumbai", 
-                  loan: "Multiple App Loans: ₹6 Lakhs", 
-                  res: "Settled for: ₹2.2 Lakhs",
-                  story: "I was trapped in a cycle of high-interest app loans. They handled all my legal notices and got me a great deal. I finally have my peace of mind back."
-                },
-                { 
-                  name: "Karan Verma", 
-                  loc: "Bangalore", 
-                  loan: "Unsecured Loan: ₹15 Lakhs", 
-                  res: "Settled for: ₹5.5 Lakhs",
-                  story: "The negotiation process took about 6 months, but it was worth it. I saved over 9 lakhs in principal and interest. Highly recommend their services."
-                },
-                { 
-                  name: "Priyanka Das", 
-                  loc: "Kolkata", 
-                  loan: "Credit Card & Loan: ₹8 Lakhs", 
-                  res: "Settled for: ₹3.1 Lakhs",
-                  story: "After my medical emergency, I couldn't pay EMIs. SettleLoans stepped in and stopped the harassment. Their advice was genuine and helped me rebuild."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300 group">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-xl mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      {review.name.charAt(0)}
-                    </div>
-                    <div>
-                      <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                      <p className="text-xs text-[#747474] font-bold uppercase tracking-wider">{review.loc}</p>
-                    </div>
-                    <div className="ml-auto flex text-yellow-400">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="mb-6 flex flex-col gap-2">
-                    <div className="px-4 py-2 bg-red-50 text-red-700 rounded-lg text-xs font-black border border-red-100 flex items-center gap-2">
-                       <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
-                       {review.loan}
-                    </div>
-                    <div className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-xs font-black border border-green-100 flex items-center gap-2">
-                       <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>
-                       {review.res}
-                    </div>
-                  </div>
-                  <p className="text-[#2E2E2E] italic leading-relaxed text-sm opacity-80 group-hover:opacity-100 transition-opacity">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
-          </section>
+          
 
           <section id="faqs" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

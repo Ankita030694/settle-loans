@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Can Police Arrest You for Defaulting on a Personal Loan or Credit Card in India?",
-  description: "Debunking the myth: Understand your legal rights regarding police arrest for loan default in India, Section 420 IPC, and how to stop illegal recovery threats.",
+  description: "Debunking the myth: Understand your legal rights regarding police arrest for loan default in India, Section 318(4) BNS (formerly Section 420 IPC), and how to stop illegal recovery threats.",
   alternates: {
     canonical: "https://www.settleloans.in/can-police-arrest-you-for-personal-loan-or-credit-card-default-in-india",
   },
@@ -46,70 +46,12 @@ export default function PoliceArrestForLoanDefaultPage() {
         "@type": "Article",
         "@id": "https://www.settleloans.in/can-police-arrest-you-for-personal-loan-or-credit-card-default-in-india#article",
         "headline": "Can Police Arrest You for Defaulting on a Personal Loan or Credit Card in India?",
-        "description": "Explains the difference between civil liability and criminal fraud (Section 420 IPC), and how recovery agents illegally use the threat of police to extort money.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2025-01-01",
-        "dateModified": "2025-01-01",
+        "description": "Explains the difference between civil liability and criminal fraud (Section 318(4) BNS (formerly Section 420 IPC)), and how recovery agents illegally use the threat of police to extort money.",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-police-arrest-you-for-personal-loan-or-credit-card-default-in-india#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/can-police-arrest-you-for-personal-loan-or-credit-card-default-in-india#product",
-        "name": "Legal Protection from Recovery Agents",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Stop illegal intimidation and police threats from recovery agents with professional legal representation and debt settlement.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2150",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-11-12",
-            "reviewBody": "Recovery agents threatened to send police to my office. The lawyers at SettleLoans clarified my rights and sent a legal notice. The threats stopped instantly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha V." },
-            "datePublished": "2024-12-05",
-            "reviewBody": "I was terrified of being arrested for my credit card default under Section 420. Thanks to this guide and their team, I realized it's a civil matter and settled my debt peacefully.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-10-22",
-            "reviewBody": "Agents sent fake police notices on WhatsApp. SettleLoans took immediate action, proved they were fake, and negotiated a 65% waiver on my personal loan.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anita R." },
-            "datePublished": "2024-09-15",
-            "reviewBody": "Extremely professional service. They stopped the harassment and handled all communication. I slept peacefully knowing the police wouldn't arrest me.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4.5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -144,7 +86,7 @@ export default function PoliceArrestForLoanDefaultPage() {
             "name": "What does Section 420 mean for loan default?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Section 420 of the IPC relates to cheating and dishonestly inducing delivery of property. It does not apply to a genuine inability to repay a loan due to financial hardship."
+              "text": "Section 318(4) BNS (formerly Section 420 of the IPC) relates to cheating and dishonestly inducing delivery of property. It does not apply to a genuine inability to repay a loan due to financial hardship."
             }
           },
           {
@@ -249,7 +191,7 @@ export default function PoliceArrestForLoanDefaultPage() {
                 items={[
                   { id: "intro", title: "The Fear of Arrest" },
                   { id: "civil-vs-criminal", title: "Civil vs. Criminal Offence" },
-                  { id: "section-420", title: "Section 420 IPC Explained" },
+                  { id: "section-420", title: "Section 318(4) BNS (formerly Section 420 IPC) Explained" },
                   { id: "recovery-tactics", title: "Illegal Recovery Tactics" },
                   { id: "bounced-cheques", title: "Section 138 & ECS Bounce" },
                   { id: "cibil-impact", title: "The Real Consequence: CIBIL Score" },
@@ -257,7 +199,6 @@ export default function PoliceArrestForLoanDefaultPage() {
                   { id: "mental-health", title: "Managing Psychological Stress" },
                   { id: "your-rights", title: "Your Legal Rights" },
                   { id: "actionable-steps", title: "Steps to Take Now" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -311,10 +252,10 @@ export default function PoliceArrestForLoanDefaultPage() {
 
             <section id="section-420" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Section 420 IPC: The Cheating Myth
+                Section 318(4) BNS (formerly Section 420 IPC): The Cheating Myth
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                Recovery agents love to throw around "Section 420" to terrify borrowers. Section 420 of the Indian Penal Code (IPC) deals with cheating and dishonestly inducing delivery of property. For a loan default to be considered criminal cheating, the bank must prove criminal intent.
+                Recovery agents love to throw around "Section 420" to terrify borrowers. Section 318(4) of the Bharatiya Nyaya Sanhita (formerly Section 420 of the Indian Penal Code) (IPC) deals with cheating and dishonestly inducing delivery of property. For a loan default to be considered criminal cheating, the bank must prove criminal intent.
               </p>
 
               <div className="bg-gray-50 p-8 rounded-2xl mb-8 border border-gray-200">
@@ -346,7 +287,7 @@ export default function PoliceArrestForLoanDefaultPage() {
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
                   <h4 className="font-black text-[#1F5EFF] text-lg mb-3">Impersonating Officers</h4>
                   <p className="text-sm text-gray-700 leading-relaxed">
-                    It is common for an agent to call pretending to be an Inspector from a local police station. They will speak aggressively and demand immediate payment to "close the FIR." This impersonation is a severe crime under the IPC.
+                    It is common for an agent to call pretending to be an Inspector from a local police station. They will speak aggressively and demand immediate payment to "close the FIR." This impersonation is a serious offence, for example under Section 204 BNS (formerly Section 170 IPC, personating a public servant).
                   </p>
                 </div>
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
@@ -511,60 +452,7 @@ export default function PoliceArrestForLoanDefaultPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Real Stories of Freedom
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold mr-3 transition-colors">
-                      R
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E]">Rahul M.</h3>
-                      <div className="flex text-yellow-400 text-sm">
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Personal Loan</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Settled</span>
-                  </div>
-                  <p className="text-sm text-gray-600 italic leading-relaxed">"Recovery agents threatened to send police to my office. The lawyers at SettleLoans clarified my rights and sent a legal notice. The threats stopped instantly and we negotiated a settlement."</p>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold mr-3 transition-colors">
-                      S
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E]">Sneha V.</h4>
-                      <div className="flex text-yellow-400 text-sm">
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Credit Card</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Waiver</span>
-                  </div>
-                  <p className="text-sm text-gray-600 italic leading-relaxed">"I was terrified of being arrested under Section 420. Thanks to this team, I realized it's a civil matter and settled my debt peacefully without fear."</p>
-                </div>
-
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
@@ -575,7 +463,7 @@ export default function PoliceArrestForLoanDefaultPage() {
                   { q: "Can bank send police for credit card recovery?", a: "No. A bank cannot send police for credit card recovery. Unpaid credit card debt is a civil matter, and police have no jurisdiction to recover civil debts." },
                   { q: "Is loan default a criminal offence in India?", a: "No, defaulting on an unsecured personal loan or credit card is not a criminal offence in India; it is a civil breach of contract." },
                   { q: "Can a recovery agent file an FIR against me?", a: "Recovery agents cannot arbitrarily file an FIR for non-payment. An FIR can only be filed if there is clear evidence of criminal intent or fraud at the time of taking the loan." },
-                  { q: "What does Section 420 mean for loan default?", a: "Section 420 of the IPC relates to cheating and dishonestly inducing delivery of property. It does not apply to a genuine inability to repay a loan due to financial hardship." },
+                  { q: "What does Section 420 mean for loan default?", a: "Section 318(4) BNS (formerly Section 420 of the IPC) relates to cheating and dishonestly inducing delivery of property. It does not apply to a genuine inability to repay a loan due to financial hardship." },
                   { q: "What if an agent sends a police notice on WhatsApp?", a: "Police notices are never sent informally via WhatsApp by recovery agents. Such documents are almost always fake and used as illegal intimidation tactics." },
                   { q: "Can I be jailed for bouncing a cheque for my loan EMI?", a: "A bounced cheque falls under Section 138 of the Negotiable Instruments Act. While it can involve criminal proceedings, the primary goal is debt recovery, and it is a bailable offence." },
                   { q: "How do I stop recovery agents from threatening me?", a: "You can issue a legal notice to the bank for harassment, file a complaint with the local police against the agent, or approach the RBI Ombudsman." },

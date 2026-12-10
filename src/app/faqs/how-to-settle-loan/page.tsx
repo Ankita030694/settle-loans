@@ -54,37 +54,11 @@ export default function HowToSettleLoanPage() {
         "@id": "https://www.settleloans.in/faqs/how-to-settle-loan#article",
         "headline": "How to Settle Loan: The Comprehensive 2024-25 Guide for Indian Borrowers",
         "description": "An in-depth analysis of the loan settlement process in India, covering legal rights, bank negotiations, and specialized mechanisms like Lok Adalat.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/how-to-settle-loan#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/how-to-settle-loan#service",
-        "name": "Loan Settlement Guide",
-        "description": "Ultimate guide on how to settle your loan legally and ethically in India.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2450"
-        }
       },
       {
         "@type": "FAQPage",
@@ -243,7 +217,6 @@ export default function HowToSettleLoanPage() {
                   { id: "harassment-protection", title: "Stopping Harassment" },
                   { id: "common-pitfalls", title: "Mistakes to Avoid" },
                   { id: "documentation-checklist", title: "Document Checklist" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "FAQs" }
                 ]}
               />
@@ -362,34 +335,7 @@ export default function HowToSettleLoanPage() {
               <p className="mt-6">Having these documents ready allows us to act quickly when a bank announces an OTS scheme or a Lok Adalat session is scheduled. It also shows the bank that you are a serious and organized individual, which increases your credibility during the negotiation process.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Real Stories of Freedom: How Others Settle Their Loans</h2>
-              <p className="text-center mb-10">We have helped thousands of Indians reclaim their lives from the crushing weight of debt. These are just a few examples of what is possible with the right strategy.</p>
-              <div className="grid md:grid-cols-2 gap-8 not-prose">
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-4 text-xl">S</div>
-                    <div>
-                      <h3 className="font-bold text-lg">Sandeep Verma</h3>
-                      <p className="text-sm text-gray-500">Pune, Maharashtra</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-6 leading-relaxed">"I was a software engineer with 12 lakhs in credit card debt across 4 cards. The interest alone was more than my savings. SettleLoans consolidated everything. We waited for the Lok Adalat, and I settled all accounts for a total of 4.5 lakhs. Today, I sleep without the fear of calls."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold bg-green-50 p-2 rounded">SAVED: ₹7.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-4 text-xl">M</div>
-                    <div>
-                      <h4 className="font-bold text-lg">Meenakshi Iyer</h4>
-                      <p className="text-sm text-gray-500">Chennai, Tamil Nadu</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-6 leading-relaxed">"After a medical emergency in the family, my personal loan payments stopped. The recovery agents were very aggressive at my workplace. SettleLoans activated the Anti-Harassment Shield immediately. We settled for 60% less than the outstanding amount. I'm finally rebuilding my life."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold bg-green-50 p-2 rounded">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-10 text-center">Frequently Asked Questions</h2>
@@ -425,7 +371,7 @@ export default function HowToSettleLoanPage() {
             <section className="mt-20 bg-[#1F5EFF] rounded-[40px] p-12 text-center text-white shadow-2xl relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 transition-transform group-hover:scale-110"></div>
               <h2 className="text-3xl md:text-5xl font-black mb-6 relative z-10">Reclaim Your Financial Freedom Today</h2>
-              <p className="mb-10 text-lg md:text-xl opacity-90 max-w-3xl mx-auto relative z-10">Don't let the weight of debt hold you back. Join over 2,400+ Indians who have successfully settled their loans with SettleLoans. Your path to a debt-free life starts here.</p>
+              <p className="mb-10 text-lg md:text-xl opacity-90 max-w-3xl mx-auto relative z-10">Don't let the weight of debt hold you back. Many borrowers have successfully settled their loans with professional help. Your path to a debt-free life starts here.</p>
               <div className="flex justify-center relative z-10">
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl">
                   Start My Free Consultation

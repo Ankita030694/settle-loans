@@ -47,33 +47,12 @@ export default function RecoveryHarassmentPage() {
                 "@type": "Article",
                 "@id": "https://www.settleloans.in/recovery-agents-threatening-me-what-to-do#article",
                 "headline": "Defeating Debt Harassment: Your Legal Shield Against Recovery Agents",
-                "description": "How to handle illegal threats from recovery agents using RBI guidelines and Indian Penal Code (IPC) protections.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Anti-Harassment Taskforce"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "description": "How to handle illegal threats from recovery agents using RBI guidelines and Bharatiya Nyaya Sanhita (BNS, formerly IPC) protections.",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agents-threatening-me-what-to-do#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/recovery-agents-threatening-me-what-to-do#product",
-                "name": "Harassment Redressal Mediation",
-                "description": "Professional mediation and legal assistance to stop illegal recovery agent harassment and negotiate loan settlements.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.98",
-                    "reviewCount": "5400"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -84,7 +63,7 @@ export default function RecoveryHarassmentPage() {
                         "name": "Are recovery agents allowed to call at night?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "No. Under RBI guidelines (effective July 1, 2026), recovery calls are strictly prohibited between 7:00 PM and 7:00 AM."
+                            "text": "No. RBI circular RBI/2022-23/108 (12 August 2022) bars recovery calls before 8:00 AM and after 7:00 PM. The final RBI amendment directions issued on 6 August 2026 keep this window when they take effect on 1 January 2027."
                         }
                     },
                     {
@@ -100,7 +79,7 @@ export default function RecoveryHarassmentPage() {
                         "name": "What should I do if an agent threatens me physically?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Physical threats are a criminal offense under Section 503 and 506 of the IPC. You should record the threat if possible and file an FIR at your local police station immediately."
+                            "text": "Physical threats are a criminal offense under Sections 351(1) and 351(2) BNS (formerly Section 503 and 506 of the IPC). You should record the threat if possible and file an FIR at your local police station immediately."
                         }
                     },
                     {
@@ -132,7 +111,7 @@ export default function RecoveryHarassmentPage() {
                         "name": "What laws protect me from loan harassment in India?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "You are protected by RBI guidelines, the Consumer Protection Act, and various IPC sections (503, 506, 504, 509) dealing with criminal intimidation and harassment."
+                            "text": "You are protected by RBI guidelines, the Consumer Protection Act, and Bharatiya Nyaya Sanhita (BNS) provisions dealing with criminal intimidation and harassment, such as Section 351 BNS (formerly Sections 503 and 506 IPC), Section 352 BNS (formerly Section 504 IPC) and Section 79 BNS (formerly Section 509 IPC)."
                         }
                     },
                     {
@@ -216,13 +195,12 @@ export default function RecoveryHarassmentPage() {
                                 items={[
                                     { id: "harassment-defensive-overview", title: "Overview" },
                                     { id: "rbi-fair-practices-code", title: "RBI Guidelines" },
-                                    { id: "ipc-criminal-protections", title: "IPC & Police Aid" },
+                                    { id: "ipc-criminal-protections", title: "BNS (IPC) & Police Aid" },
                                     { id: "collecting-evidence-harassment", title: "Evidence Kit" },
                                     { id: "legal-rights-of-defaulters", title: "Borrower Rights" },
                                     { id: "grievance-ombudsman-protocol", title: "Ombudsman Step" },
                                     { id: "harassment-at-workplace", title: "Workplace Shield" },
                                     { id: "legal-notice-against-bank", title: "Going Offensive" },
-                                    { id: "summary-victories", title: "Success Stories" },
                                     { id: "faqs", title: "Common FAQs" }
                                 ]}
                             />
@@ -252,12 +230,12 @@ export default function RecoveryHarassmentPage() {
                                 RBI Guidelines: The Invisible Shield
                             </h2>
                             <p className="mb-8 font-medium">
-                                The <strong>RBI Master Circular on Recovery Agents</strong> is the most potent weapon in your arsenal. Any violation of these codes can lead to the bank being fined or even losing its license to use recovery agents.
+                                RBI&apos;s rules on recovery agents (the 2008 guidelines and circular <strong>RBI/2022-23/108</strong>) are the most potent weapon in your arsenal. Any violation of these codes can lead to the bank being fined or even losing its license to use recovery agents.
                             </p>
                             <div className="grid md:grid-cols-2 gap-6 mb-12">
                                 <div className="p-10 bg-blue-50 border border-blue-100 rounded-[32px] hover:shadow-md transition-all">
-                                    <h3 className="text-xl font-black text-[#1F5EFF] mb-4 uppercase italic leading-none">The 7 to 7 Rule</h3>
-                                    <p className="text-sm font-bold opacity-80 uppercase leading-snug">Effective July 1, 2026, no bank or agency can call you Before 7:00 AM or after 7:00 PM. Calls at 9 PM or 10 PM are illegal.</p>
+                                    <h3 className="text-xl font-black text-[#1F5EFF] mb-4 uppercase italic leading-none">The 8 to 7 Rule</h3>
+                                    <p className="text-sm font-bold opacity-80 uppercase leading-snug">Under RBI circular RBI/2022-23/108, no lender or agent can make recovery calls before 8:00 AM or after 7:00 PM. Calls at 9 PM or 10 PM break this rule. The final 2026 directions keep this window from 1 January 2027.</p>
                                 </div>
                                 <div className="p-10 bg-blue-50 border border-blue-100 rounded-[32px] hover:shadow-md transition-all">
                                     <h4 className="text-xl font-black text-[#1F5EFF] mb-4 uppercase italic leading-none">No Anonymous Calls</h4>
@@ -278,37 +256,37 @@ export default function RecoveryHarassmentPage() {
 
                         <section id="ipc-criminal-protections" className="scroll-mt-32 mb-20 p-12 bg-[#2E2E2E] rounded-[48px] shadow-2xl relative mt-20 text-white">
                             <h2 className="text-3xl md:text-4xl font-black mb-8 border-l-8 border-[#1F5EFF] pl-6 uppercase tracking-tighter italic">
-                                The IPC Arsenal: Filing a Police Complaint
+                                The BNS (formerly IPC) Arsenal: Filing a Police Complaint
                             </h2>
                             <p className="mb-8 leading-relaxed font-bold opacity-80">
-                                Harassment is not a "banking issue"; it is a criminal issue. The <strong>Indian Penal Code (IPC)</strong> provides specific sections that apply directly to abusive recovery agents.
+                                Harassment is not a "banking issue"; it is a criminal issue. The <strong>Bharatiya Nyaya Sanhita (BNS)</strong>, which replaced the Indian Penal Code (IPC) from 1 July 2024, provides specific sections that apply directly to abusive recovery agents.
                             </p>
                             <div className="space-y-6">
                                 <div className="flex gap-6 items-start">
-                                    <div className="w-24 h-24 shrink-0 bg-[#1F5EFF] rounded-2xl flex items-center justify-center font-black text-2xl">503</div>
+                                    <div className="w-24 h-24 shrink-0 bg-[#1F5EFF] rounded-2xl flex items-center justify-center font-black text-2xl">351</div>
                                     <div>
-                                        <h3 className="text-xl font-black uppercase text-[#1F5EFF] mb-2 leading-none">Criminal Intimidation</h3>
+                                        <h3 className="text-xl font-black uppercase text-[#1F5EFF] mb-2 leading-none">Criminal Intimidation: Section 351 BNS (formerly Section 503 IPC)</h3>
                                         <p className="text-sm opacity-70 font-bold italic leading-relaxed">Threatening you with injury to your person, reputation, or property to force you to perform an act (paying money) you're not legally bound to at that moment physically.</p>
                                     </div>
                                 </div>
                                 <div className="flex gap-6 items-start">
-                                    <div className="w-24 h-24 shrink-0 bg-[#1F5EFF] rounded-2xl flex items-center justify-center font-black text-2xl">504</div>
+                                    <div className="w-24 h-24 shrink-0 bg-[#1F5EFF] rounded-2xl flex items-center justify-center font-black text-2xl">352</div>
                                     <div>
-                                        <h4 className="text-xl font-black uppercase text-[#1F5EFF] mb-2 leading-none">Intentional Insult</h4>
+                                        <h4 className="text-xl font-black uppercase text-[#1F5EFF] mb-2 leading-none">Intentional Insult: Section 352 BNS (formerly Section 504 IPC)</h4>
                                         <p className="text-sm opacity-70 font-bold italic leading-relaxed">Using abusive language or insults intended to provoke a breach of the peace. Perfect for recording agents who use profanity.</p>
                                     </div>
                                 </div>
                                 <div className="flex gap-6 items-start">
-                                    <div className="w-24 h-24 shrink-0 bg-[#1F5EFF] rounded-2xl flex items-center justify-center font-black text-2xl">509</div>
+                                    <div className="w-24 h-24 shrink-0 bg-[#1F5EFF] rounded-2xl flex items-center justify-center font-black text-2xl">79</div>
                                     <div>
-                                        <h4 className="text-xl font-black uppercase text-[#1F5EFF] mb-2 leading-none">Insult to Modesty</h4>
+                                        <h4 className="text-xl font-black uppercase text-[#1F5EFF] mb-2 leading-none">Insult to Modesty: Section 79 BNS (formerly Section 509 IPC)</h4>
                                         <p className="text-sm opacity-70 font-bold italic leading-relaxed">If recovery agents use inappropriate language or gestures toward female family members, this section carries severe penalties including immediate arrest.</p>
                                     </div>
                                 </div>
                             </div>
                             <div className="mt-12 p-8 bg-red-900/30 border border-red-500/20 rounded-3xl">
                                 <h4 className="text-xl font-black text-red-400 mb-2 uppercase">Police Refusing FIR?</h4>
-                                <p className="text-sm italic font-bold text-red-200">Demand a written refusal. You can then escalate to the Superintendent of Police (SP) or file a private complaint with a Judicial Magistrate under Section 156(3) of the CrPC.</p>
+                                <p className="text-sm italic font-bold text-red-200">Demand a written refusal. You can then escalate to the Superintendent of Police (SP) or file a private complaint with a Judicial Magistrate under Section 175(3) BNSS (formerly Section 156(3) of the CrPC).</p>
                             </div>
                         </section>
 
@@ -397,39 +375,7 @@ export default function RecoveryHarassmentPage() {
                         </section>
 
                         <section id="summary-victories" className="scroll-mt-32 mb-20 mt-20">
-                            <ReviewSnippets
-                                title="Harassment Redressal Victories"
-                                reviews={[
-                                    {
-                                        name: "Deepak Chawla",
-                                        loc: "PUNE",
-                                        loan: "Personal Loan Default",
-                                        res: "FIR filed, Bank apologized",
-                                        story: "The recovery agent threatened my 70-year-old mother. We recorded the call and filed an FIR under IPC 506. The bank's regional manager personally visited our house to apologize and settled the loan for 20% of the dues."
-                                    },
-                                    {
-                                        name: "Sneha Reddy",
-                                        loc: "BENGALURU",
-                                        loan: "Unpaid Credit Card",
-                                        res: "Ombudsman Penalty: 50k",
-                                        story: "An agent called me at 11:30 PM. I filed an Ombudsman complaint with the call log evidence. The RBI penalized the bank ₹50,000, which was adjusted against my outstanding principal."
-                                    },
-                                    {
-                                        name: "Rajesh Khanna",
-                                        loc: "DELHI",
-                                        loan: "Small NBFC Loan",
-                                        res: "Cyber Crime Complaint",
-                                        story: "They created a WhatsApp group with my contacts. We filed a complaint on the National Cyber Crime Portal. The agency was blacklisted, and my loan was closed as 'Settled' with zero payment."
-                                    },
-                                    {
-                                        name: "Vikas Mehra",
-                                        loc: "KOLKATA",
-                                        loan: "Multiple Micro-loans",
-                                        res: "Injunction Suit Won",
-                                        story: "Agents were visiting my shop daily. We filed an Injunction suit. The court ordered that no agent can come within 500 meters of my shop. All harassment stopped overnight."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -502,7 +448,7 @@ export default function RecoveryHarassmentPage() {
                                     <Link href="/bank-arbitration-notice-loan" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Arbitration Defense</Link>
                                     <Link href="/can-bank-file-case-for-personal-loan" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Personal Loan Litigation</Link>
                                     <Link href="/bank-sent-legal-notice-for-loan-what-to-do" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Legal Notice Guide</Link>
-                                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">New RBI Rules</Link>
+                                    <Link href="/rbi-rules-for-recovery-agents" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">New RBI Rules</Link>
                                 </nav>
                             </div>
                         </div>

@@ -120,120 +120,14 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Advocates in Hubli Dharwad",
       "description": "A strategic legal manual for personal loan borrowers, APMC traders, MSME directors, and IT professionals in Hubli, Dharwad, and Belgaum to negotiate structured bank OTS waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-hubli-dharwad.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-hubli-dharwad#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-hubli-dharwad#service",
-      "name": "SettleLoans - Personal Loan Settlement Advocates in Hubli Dharwad",
-      "description": "Premier advocate-led loan settlement consultancy in Hubli-Dharwad providing bank OTS negotiation, civil defense against illegal recovery harassment, and legal compromise services.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-hubli-dharwad",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-hubli-dharwad.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Gokul Road, Near Industrial Estate",
-        "addressLocality": "Hubli-Dharwad",
-        "addressRegion": "Karnataka",
-        "postalCode": "580030",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Basavaraj Patil, APMC Cotton Trader"
-          },
-          "datePublished": "2026-05-12",
-          "reviewBody": "Textile mill payment delays locked my capital on ₹34 Lakhs in unsecured debt. SettleLoans advocates stopped collection visits to my APMC shop and secured a 54% OTS waiver from the bank SARB branch in Hubli.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anand Kulkarni, Tarihal Industrial Area"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "My auto-components workshop faced cash flow stagnation on ₹48 Lakhs in loans. SettleLoans sent legal cease-and-desist notices to agents and secured a 51% haircut through Lok Adalat conciliation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sneha Hegde, Aryabhata Tech Park"
-          },
-          "datePublished": "2026-07-25",
-          "reviewBody": "Medical bills pushed my credit card and loan debt to ₹19 Lakhs. SettleLoans represented me, eliminated all penal charges, and delivered my authentic No Dues Certificate within four weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manjunath Bellad, Logistics Operator, Belur"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "Diesel price inflation and freight payment delays left ₹28 Lakhs in unsecured debt. SettleLoans defended our rights against arbitrary arbitration and settled the account with a formal bank sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -244,7 +138,7 @@ const jsonLdGraph = {
           "name": "How does advocate-led loan settlement work in Hubli-Dharwad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our advocates submit a documented hardship dossier to bank Zonal Stressed Assets Recovery Branches (SARB). We negotiate complete penal fee waivers and a 40% to 60% principal reduction, concluding with an audited sanction letter and ₹0 NDC."
+            "text": "Our advocates submit a documented hardship dossier to bank Zonal Stressed Assets Recovery Branches (SARB). We negotiate for penal fee waivers and a principal reduction (the amount depends on your case and is not guaranteed), concluding with an audited sanction letter and ₹0 NDC."
           }
         },
         {
@@ -300,7 +194,7 @@ const jsonLdGraph = {
           "name": "How long does it take to obtain the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue the No Dues Certificate within 30 days of payment. Unjustified delays make the lender liable to pay ₹5,000 per day in statutory compensation."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -321,21 +215,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -348,7 +228,7 @@ export default function HubliDharwadLoanSettlementPage() {
     { id: 'infographic-hubli-settlement-blueprint', title: '5. Hubli-Dharwad Settlement Blueprint' },
     { id: 'bank-accounting-npv-math', title: '6. Bank Accounting & NPV Recovery Math' },
     { id: 'step-by-step-hubli-ots-roadmap', title: '7. Step-by-Step OTS Negotiation Protocol' },
-    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & Written NDC' },
     { id: 'cibil-rehabilitation-north-karnataka', title: '9. Credit Bureau Score Rehabilitation' },
     { id: 'comparative-resolution-matrix', title: '10. Legal Avenues Comparative Matrix' },
     { id: 'company-resolution-section', title: '11. SettleLoans Hubli Legal Representation' },
@@ -358,7 +238,7 @@ export default function HubliDharwadLoanSettlementPage() {
   const faqs = [
     {
       question: "How does advocate-led loan settlement work in Hubli-Dharwad?",
-      answer: "Our advocates submit a documented hardship dossier to bank Zonal Stressed Assets Recovery Branches (SARB). We negotiate complete penal fee waivers and a 40% to 60% principal reduction, concluding with an audited sanction letter and ₹0 NDC."
+      answer: "Our advocates submit a documented hardship dossier to bank Zonal Stressed Assets Recovery Branches (SARB). We negotiate for penal fee waivers and a principal reduction (the amount depends on your case and is not guaranteed), concluding with an audited sanction letter and ₹0 NDC."
     },
     {
       question: "Can recovery agents visit my shop in APMC Yard or factory in Tarihal?",
@@ -386,7 +266,7 @@ export default function HubliDharwadLoanSettlementPage() {
     },
     {
       question: "How long does it take to obtain the No Dues Certificate (NDC)?",
-      answer: "Under RBI Circular RBI/2023-24/60, banks must issue the No Dues Certificate within 30 days of payment. Unjustified delays make the lender liable to pay ₹5,000 per day in statutory compensation."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     },
     {
       question: "How can I restore my credit score after a personal loan settlement?",
@@ -482,7 +362,7 @@ export default function HubliDharwadLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -560,7 +440,7 @@ export default function HubliDharwadLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory ₹0 NDC Delivery:</strong> Lenders are legally bound under RBI Circular RBI/2023-24/60 to deliver formal closure certificates within 30 days.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -803,13 +683,13 @@ export default function HubliDharwadLoanSettlementPage() {
                 <span>7. Sanction Letter Forensic Verification</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Sanction Letter Forensic Audit &amp; RBI NDC Mandate
+                Sanction Letter Forensic Audit &amp; Written NDC
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A major hazard for borrowers involves fraudulent settlement receipts issued by rogue recovery agents seeking to meet monthly targets. Agents often forge compromise letters and divert payments into third-party accounts, leaving the debt unpaid. SettleLoans conducts a strict forensic audit of every sanction letter, verifying official letterhead, branch seals, employee codes, unique CBS reference numbers, and non-liability closure clauses.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to release documentation and issue a formal No Dues Certificate within thirty calendar days of settlement. If lenders delay unjustifiably, they must pay statutory compensation of ₹5,000 for each day of default. Our legal team guarantees complete compliance with this protection.
+                RBI Circular RBI/2023-24/60 requires lenders to return original property documents within thirty days of settling a secured loan, with ₹5,000 per day of compensation for lender-caused delay. It does not cover No Dues Certificates: for an unsecured personal loan there is no RBI-mandated NDC timeline, so our legal team insists on a written closure or No Dues confirmation and checks your credit report.
               </p>
             </section>
 
@@ -1067,7 +947,7 @@ export default function HubliDharwadLoanSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-25-lakh-multiple-bank-settlement"
+                  href="/multiple-personal-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Multiple Bank Debt Resolution Case Study
@@ -1101,7 +981,7 @@ export default function HubliDharwadLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,500 clients across Karnataka in structured debt settlements, Lok Adalat conciliation, and NPA legal defense under RBI directives.
+                Ashish has guided clients across Karnataka in structured debt settlements, Lok Adalat conciliation, and NPA legal defense under RBI directives.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link

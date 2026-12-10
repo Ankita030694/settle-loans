@@ -48,48 +48,13 @@ export default function TrackLoanSettlementStatusPage() {
         "@id": "https://www.settleloans.in/can-i-track-my-loan-settlement-status-through-financial-service-websites#article",
         "headline": "How to Track Your Loan Settlement Status: A Guide to Financial Service Websites",
         "description": "Discover the most effective ways to monitor your debt resolution journey using professional settlement platforms and legal services.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Tech Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-track-my-loan-settlement-status-through-financial-service-websites#webpage" }
       },
-      {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg"
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/can-i-track-my-loan-settlement-status-through-financial-service-websites#product",
-        "name": "Settlement Status Tracking Support",
-        "description": "Professional support in managing and monitoring the progress of loan settlement negotiations and documentation.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "980"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kiran P." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Using SettleLoans made it so easy to stay updated on my case. I knew exactly where I stood at every step.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/can-i-track-my-loan-settlement-status-through-financial-service-websites#faq",
@@ -267,7 +232,7 @@ export default function TrackLoanSettlementStatusPage() {
                   The answer is a nuanced "Yes." While there isn't a single, universal government portal like a passport tracker for loan settlements, professional financial service websites have developed sophisticated systems to keep their clients informed. In an era where you can track a food delivery in real time, it is only fair that you expect transparency when it comes to your financial future.
                 </p>
                 <p className="mb-6 leading-relaxed">
-                  However, it is vital to manage expectations. Loan settlement is a human intensive process involving bank officials, legal experts, and mediators. Tracking your status is more about monitoring milestones and verifying documents than watching a progress bar move. In this comprehensive guide, we will explore how leading platforms like <strong>amalegalsolutions.com</strong>, <strong>credsettle.com</strong>, and <strong>settleloans.in</strong> empower you to stay on top of your case. We will also discuss the true "final tracker" of any settlement: your credit report.
+                  However, it is vital to manage expectations. Loan settlement is a human intensive process involving bank officials, legal experts, and mediators. Tracking your status is more about monitoring milestones and verifying documents than watching a progress bar move. In this comprehensive guide, we will explore how leading platforms like <strong>amalegalsolutions.com</strong>, <strong>credsettle.com</strong>, and <strong>settleloans.in</strong> empower you to stay on top of your case. We will also discuss the true "final tracker" of any settlement: your credit report. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
               </div>
             </section>
@@ -500,39 +465,7 @@ export default function TrackLoanSettlementStatusPage() {
               </p>
             </section>
 
-            <ReviewSnippets 
-              title="Verified Settlement Tracking Success"
-              reviews={[
-                {
-                  name: "Amit S.",
-                  loc: "New Delhi",
-                  loan: "SBI Personal Loan ¥4.5L",
-                  res: "Status: Fully Settled & Tracked",
-                  story: "I was extremely anxious about my SBI settlement. Amalegal helped me track every legal notice and bank response. Having that transparency was the only thing that kept me sane until I received my NDC."
-                },
-                {
-                  name: "Priya K.",
-                  loc: "Mumbai",
-                  loan: "HDFC Credit Card ¥2.1L",
-                  res: "Status: Settlement Confirmed",
-                  story: "CredSettle was amazing. They provided me with digital copies of every negotiation milestone. I could see the status changing from 'In Review' to 'Offered' in real-time. Truly professional tracking."
-                },
-                {
-                  name: "Rajesh V.",
-                  loc: "Bangalore",
-                  loan: "Axis Bank Personal Loan ¥8L",
-                  res: "Status: NDC Received & Verified",
-                  story: "The SettleLoans dashboard is a game-changer. I didn't have to call anyone; I just logged in to see where my case stood. They even helped me verify the final status on my CIBIL report."
-                },
-                {
-                  name: "Vikram R.",
-                  loc: "Chennai",
-                  loan: "ICICI Business Loan ¥12L",
-                  res: "Status: Case Effectively Closed",
-                  story: "Tracking a complex business loan settlement is hard, but SettleLoans made it look easy. I received proactive updates on every document submission. Their transparency is unmatched in India."
-                }
-              ]}
-            />
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Frequently Asked Questions</h2>
@@ -560,7 +493,7 @@ export default function TrackLoanSettlementStatusPage() {
                   },
                   { 
                     q: "Why is Amalegal and SettleLoans highly recommended?", 
-                    a: "They combine legal expertise with technology to provide the highest level of transparency and documentation support in the industry." 
+                    a: "They are run by the same team and combine legal expertise with technology to give clients written updates and documentation support at each stage." 
                   },
                   { 
                     q: "What if my tracking shows the case is closed but agents are still calling?", 
@@ -595,7 +528,7 @@ export default function TrackLoanSettlementStatusPage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: Mention of third-party platforms is based on industry research. SettleLoans is an independent consultancy. We recommend conducting your own due diligence before engaging any professional service.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans, so this page is not an independent comparison. We recommend conducting your own due diligence before engaging any professional service.</p>
             </div>
 
             {/* Mobile CTA */}
@@ -603,7 +536,7 @@ export default function TrackLoanSettlementStatusPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready for a Fresh Start?</h3>
-                  <p className="opacity-90 text-sm">Join the 10,000+ Indians who have tracked their way to financial freedom with us.</p>
+                  <p className="opacity-90 text-sm">Track every step of your settlement with written updates and documents.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

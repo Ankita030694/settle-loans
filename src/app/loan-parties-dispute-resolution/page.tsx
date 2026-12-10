@@ -47,62 +47,11 @@ export default function LoanPartiesDisputeResolutionPage() {
                 "@id": "https://www.settleloans.in/loan-parties-dispute-resolution#article",
                 "headline": "Loan Parties Dispute Resolution in India: A Comprehensive Legal Guide",
                 "description": "Understanding the landscape of loan disputes, from consumer forums to Debt Recovery Tribunals and ADR mechanisms.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-parties-dispute-resolution#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-parties-dispute-resolution#product",
-                "name": "Loan Dispute Legal Representation",
-                "description": "Professional legal services for resolving complex loan disputes and recovery conflicts in India.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1420"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ramesh P." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "A disagreement over loan terms had stalled my business for 2 years. SettleLoans stepped in, represented me in arbitration, and reached an amicable settlement that saved me from bankruptcy.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunita G." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "My business partner left the country, and the bank was harassing me for the full loan. SettleLoans mediated a three way meeting with the bank and the partner's family, resulting in a fair split of the liability.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita P." },
-                        "datePublished": "2024-03-02",
-                        "reviewBody": "I paid off my loan, but the bank lost my property papers. Through the Consumer Court, SettleLoans forced the bank to issue public notices at their cost and pay me substantial compensation for the delay.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan D." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "Recovery agents were threatening my parents for a loan I had already settled with another branch. SettleLoans filed a police complaint and an RBI complaint. Within 2 days, the bank manager apologized in writing.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -266,7 +215,6 @@ export default function LoanPartiesDisputeResolutionPage() {
                                 { id: "intro-dispute-resolution", title: "Introduction to Resolution" },
                                 { id: "dynamics-of-loan-parties", title: "The Dynamics of Loan Parties" },
                                 { id: "common-points-of-conflict", title: "Common Points of Conflict" },
-                                { id: "drt-legal-framework", title: "DRT & Legal Framework" },
                                 { id: "challenging-sarfaesi", title: "Challenging SARFAESI Actions" },
                                 { id: "adr-powerhouse", title: "Alternative Dispute Resolution" },
                                 { id: "mediation-strategies", title: "Mediation & Negotiation" },
@@ -277,7 +225,6 @@ export default function LoanPartiesDisputeResolutionPage() {
                                 { id: "legal-reply-masterclass", title: "The Art of Legal Replies" },
                                 { id: "avoiding-litigation", title: "Avoiding Long Term Litigation" },
                                 { id: "settleloans-methodology", title: "Our Strategic Shield" },
-                                { id: "success-case-studies", title: "Resolution Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -608,58 +555,7 @@ export default function LoanPartiesDisputeResolutionPage() {
                             </div>
                         </section>
 
-                        <section id="success-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Stories of Successfully Resolved Disputes</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul M.",
-                                        loc: "Pune",
-                                        type: "Interest Rate Dispute",
-                                        outcome: "5 Lakh Refunded",
-                                        story: "The bank had increased my home loan rate by 3% without notice. SettleLoans took the matter to the Banking Ombudsman. Not only did the rate get corrected, but the bank also had to refund the excess interest collected over 2 years."
-                                    },
-                                    {
-                                        name: "Sunita G.",
-                                        loc: "Kolkata",
-                                        type: "Co-borrower Conflict",
-                                        outcome: "Liability Shared & Fixed",
-                                        story: "My business partner left the country, and the bank was harassing me for the full loan. SettleLoans mediated a three way meeting with the bank and the partner's family, resulting in a fair split of the liability."
-                                    },
-                                    {
-                                        name: "Anita P.",
-                                        loc: "Chennai",
-                                        type: "Lost Title Deeds",
-                                        outcome: "2 Lakh Compensation",
-                                        story: "I paid off my loan, but the bank lost my property papers. Through the Consumer Court, SettleLoans forced the bank to issue public notices at their cost and pay me substantial compensation for the delay."
-                                    },
-                                    {
-                                        name: "Karan D.",
-                                        loc: "Delhi",
-                                        type: "Agencies & Harassment",
-                                        outcome: "Harassment Stopped",
-                                        story: "Recovery agents were threatening my parents for a loan I had already settled with another branch. SettleLoans filed a police complaint and an RBI complaint. Within 2 days, the bank manager apologized in writing."
-                                    }
-                                ].map((s, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs mr-4">
-                                                {s.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{s.name}</h3>
-                                                <p className="text-xs text-gray-400">{s.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{s.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{s.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -694,7 +590,7 @@ export default function LoanPartiesDisputeResolutionPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled legal advisory firm. We are not a law firm, but we work with a network of experienced advocates and specialists to provide resolution services. Final legal decisions and outcomes depend on the facts of each case and the discretion of the respective judicial authorities.</p>
+                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled legal advisory firm. Our in-house advocates, working with experienced specialists, provide resolution services. Final legal decisions and outcomes depend on the facts of each case and the discretion of the respective judicial authorities.</p>
                         </div>
 
                         {/* Mobile CTA */}

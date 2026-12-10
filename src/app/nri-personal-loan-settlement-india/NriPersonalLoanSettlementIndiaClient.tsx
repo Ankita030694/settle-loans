@@ -164,7 +164,7 @@ export default function NriPersonalLoanSettlementIndiaClient() {
       question: 'What happens if the bank files a Section 138 cheque bounce case while the NRI is abroad?',
       answer: (
         <p>
-          If a lender deposits a security cheque that bounces, your defense advocate in India can file an application under <strong>Section 205 or Section 317 CrPC</strong> to dispense with your physical personal appearance in court. The advocate represents you, furnishes the required surety/bail bond, and moves the matter for immediate compounding under Section 147 of the Negotiable Instruments Act upon fulfillment of the OTS agreement.
+          If a lender deposits a security cheque that bounces, your defense advocate in India can file an application under <strong>Section 228 BNSS (formerly Section 205 CrPC)</strong>, or the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) for former Section 317 CrPC, to dispense with your physical personal appearance in court. The advocate represents you, furnishes the required surety/bail bond, and moves the matter for immediate compounding under Section 147 of the Negotiable Instruments Act upon fulfillment of the OTS agreement.
         </p>
       ),
     },
@@ -253,7 +253,7 @@ export default function NriPersonalLoanSettlementIndiaClient() {
 
           {/* Subtitle */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Living abroad with unpaid personal loans or credit card debt in India? Overcome airport arrest anxiety, execute a Consular Power of Attorney (POA), shield family members from collection harassment, and resolve bank debt remotely with 40%–70% OTS waivers.
+            Living abroad with unpaid personal loans or credit card debt in India? Overcome airport arrest anxiety, execute a Consular Power of Attorney (POA), shield family members from collection harassment, and resolve bank debt remotely through an OTS.
           </p>
 
           {/* Author & Review Meta Bar */}
@@ -275,12 +275,12 @@ export default function NriPersonalLoanSettlementIndiaClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Reviewed by SettleLoans Legal Advisory Board</span>
+              <span>Reviewed by SettleLoans team</span>
             </div>
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 22, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -384,7 +384,7 @@ export default function NriPersonalLoanSettlementIndiaClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Court Compounding via Section 205 CrPC:</strong> Pending Section 138 cheque bounce or NACH bounce matters are defended by counsel without requiring your physical presence, followed by full compounding.
+                    <strong>Court Compounding via Section 228 BNSS (formerly Section 205 CrPC):</strong> Pending Section 138 cheque bounce or NACH bounce matters are defended by counsel without requiring your physical presence, followed by full compounding.
                   </span>
                 </li>
               </ul>
@@ -822,7 +822,7 @@ export default function NriPersonalLoanSettlementIndiaClient() {
                       <tr>
                         <td><strong>NRI Physical Appearance</strong></td>
                         <td>Never required; executed via POA</td>
-                        <td>Dispensed with under Sec 205 CrPC</td>
+                        <td>Dispensed with under Section 228 BNSS (formerly Sec 205 CrPC)</td>
                         <td>Never required; advocate represents</td>
                         <td>Never required; advocate represents</td>
                       </tr>
@@ -1120,7 +1120,7 @@ export default function NriPersonalLoanSettlementIndiaClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Judicial Compounding:</strong> Section 205 / 317 CrPC court representation and complete Section 147 compounding.
+                    <strong>Judicial Compounding:</strong> Court representation under Section 228 BNSS (formerly Section 205 CrPC) and the corresponding BNSS provision for former Section 317 CrPC, and Section 147 compounding.
                   </span>
                 </li>
               </ul>

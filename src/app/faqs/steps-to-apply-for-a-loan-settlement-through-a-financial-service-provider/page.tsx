@@ -55,21 +55,11 @@ export default function SettlementStepsPage() {
                 "@id": "https://www.settleloans.in/faqs/steps-to-apply-for-a-loan-settlement-through-a-financial-service-provider#article",
                 "headline": "Steps to apply for a loan settlement through a financial service provider",
                 "description": "The ultimate roadmap to professional debt settlement in India. Navigate the complexities of banking negotiations with a structured, multi-phase approach.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Expert Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-01",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -156,37 +146,6 @@ export default function SettlementStepsPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/steps-to-apply-for-a-loan-settlement-through-a-financial-service-provider#service",
-                "name": "Professional Debt Resolution Service",
-                "description": "A complete end-to-end service for managing loan settlements with Indian banks and NBFCs, including legal drafting, negotiation, and closure verification.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.92",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikas Khanna" },
-                        "datePublished": "2024-11-20",
-                        "reviewBody": "SettleLoans took over my four personal loans. They handled every call and every legal notice. The process was stress-free and I saved over 60% on my total debt.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Neha Gupta" },
-                        "datePublished": "2024-12-15",
-                        "reviewBody": "I was confused about the steps, but their team explained every phase clearly. They got my ICICI loan settled within 4 months with a proper NDC letter.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "4" }
-                    }
-                ]
             }
         ]
     };
@@ -267,9 +226,7 @@ export default function SettlementStepsPage() {
                                 { id: "harassment-prevention", title: "Stopping Harassment" },
                                 { id: "npa-strategy", title: "Strategic NPA Management" },
                                 { id: "provider-vetting", title: "Vetting Your Provider" },
-                                { id: "cost-benefit", title: "Cost-Benefit Analysis" },
-                                { id: "faqs", title: "Process FAQs" },
-                                { id: "success-stories", title: "Client Stories" }
+                                { id: "faqs", title: "Process FAQs" }
                             ]}
                         />
                     </aside>
@@ -557,64 +514,8 @@ export default function SettlementStepsPage() {
                             </div>
                         </section>
 
-                        <h2 id="success-stories" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Settlement Journey Success</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose mb-16">
-                            {[
-                                {
-                                    name: "Vikas Khanna",
-                                    loc: "Ludhiana",
-                                    loan: "4 Personal Loans (Total: ₹25L)",
-                                    res: "Settled Status: 100% (saved ₹15L)",
-                                    story: "SettleLoans took over my four personal loans. They handled every call and every legal notice. The process was stress-free and I saved over 60% on my total debt."
-                                },
-                                {
-                                    name: "Neha Gupta",
-                                    loc: "Bangalore",
-                                    loan: "ICICI Personal Loan: ₹12L",
-                                    res: "Final NDC Received: Feb 2024",
-                                    story: "I was confused about the steps, but their team explained every phase clearly. They got my ICICI loan settled within 4 months with a proper NDC letter and CIBIL update."
-                                },
-                                {
-                                    name: "Rajesh Iyer",
-                                    loc: "Chennai",
-                                    loan: "SBI Credit Cards: ₹6L",
-                                    res: "Waiver: 65% Principal Only",
-                                    story: "The professionalism in their negotiation was amazing. They knew exactly when the bank manager was bluffing. Saved ₹4L and the agents stopped visiting my home."
-                                },
-                                {
-                                    name: "Simran Kaur",
-                                    loc: "Delhi",
-                                    loan: "Legal Stage (138 NI Act)",
-                                    res: "Case Withdrawn Post Settlement",
-                                    story: "My case was already in Lok Adalat. SettleLoans lawyers went with me and closed the settlement right there. The criminal complaint was withdrawn as per our agreement."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faClockRotateLeft} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Disclaimer: SettleLoans is a private debt resolution firm. We are not a bank or a government agency. Results depend on the bank's willingness to settle and the borrower's hardship documentation. Settlement negatively affects the credit score.</p>
@@ -626,7 +527,7 @@ export default function SettlementStepsPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter text-[#DEDEDE]">Ready to Outsource Your Stress?</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal text-[#DEDEDE]">
-                                    Follow the professional steps used by 10,000+ Indians to settle debt for less. Start your audit now.
+                                    Follow the professional steps to settle your debt. Start your audit now.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Start My Settlement Process

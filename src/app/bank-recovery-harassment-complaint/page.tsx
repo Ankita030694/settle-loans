@@ -48,32 +48,11 @@ export default function RecoveryHarassmentComplaintPage() {
                 "@id": "https://www.settleloans.in/bank-recovery-harassment-complaint#article",
                 "headline": "Filing a Complaint Against Bank Recovery Agents: The Definitive Protocol",
                 "description": "Explaining the hierarchy of complaints from Bank Nodal Officers to the RBI Integrated Ombudsman and Police FIRs.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Advocacy"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-recovery-harassment-complaint#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-recovery-harassment-complaint#product",
-                "name": "Legal Harassment Redressal Support",
-                "description": "Expert assistance in drafting legal notices, filing Ombudsman complaints, and stopping illegal debt recovery tactics.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.99",
-                    "reviewCount": "6200"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -100,7 +79,7 @@ export default function RecoveryHarassmentComplaintPage() {
                         "name": "Can I file an FIR for recovery agent harassment?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes. If an agent uses physical force, enters your property without permission, or threatens your life/reputation, you can file an FIR under relevant IPC sections like 503, 506, and 441."
+                            "text": "Yes. If an agent uses physical force, enters your property without permission, or threatens your life/reputation, you can file an FIR under relevant sections of the Bharatiya Nyaya Sanhita (BNS), such as Section 351 (formerly Sections 503 and 506 IPC) and Section 329 (formerly Section 441 IPC)."
                         }
                     },
                     {
@@ -222,7 +201,6 @@ export default function RecoveryHarassmentComplaintPage() {
                                     { id: "evidential-requirements", title: "Evidence Checklist" },
                                     { id: "legal-notice-to-bank", title: "Drafting Notice" },
                                     { id: "compensation-and-damages", title: "Seeking Damages" },
-                                    { id: "success-stories", title: "Victory Logs" },
                                     { id: "comprehensive-faqs", title: "Detailed FAQs" }
                                 ]}
                             />
@@ -304,12 +282,12 @@ export default function RecoveryHarassmentComplaintPage() {
                             </p>
                             <div className="grid md:grid-cols-2 gap-8 my-12">
                                 <div className="p-10 bg-[#2E2E2E] text-white rounded-[48px] shadow-xl border-t-8 border-red-600">
-                                    <h3 className="text-2xl font-black mb-4 uppercase italic leading-none">Section 503 & 506 IPC</h3>
+                                    <h3 className="text-2xl font-black mb-4 uppercase italic leading-none">Sections 351(1) & 351(2) BNS (formerly Section 503 & 506 IPC)</h3>
                                     <p className="text-sm leading-relaxed opacity-90 font-bold uppercase italic border-b border-white/20 pb-4">Criminal Intimidation</p>
                                     <p className="text-xs leading-relaxed opacity-70 mt-4">Applies when agents threaten to ruin your life, family, or property. This is a non-bailable offense in many contexts.</p>
                                 </div>
                                 <div className="p-10 bg-[#2E2E2E] text-white rounded-[48px] shadow-xl border-t-8 border-blue-600">
-                                    <h4 className="text-2xl font-black mb-4 uppercase italic leading-none">Section 441 IPC</h4>
+                                    <h4 className="text-2xl font-black mb-4 uppercase italic leading-none">Section 329(1) BNS (formerly Section 441 IPC)</h4>
                                     <p className="text-sm leading-relaxed opacity-90 font-bold uppercase italic border-b border-white/20 pb-4">Criminal Trespass</p>
                                     <p className="text-xs leading-relaxed opacity-70 mt-4">Applies when agents enter your home or office despite being told to leave or without a valid authorization letter.</p>
                                 </div>
@@ -408,44 +386,7 @@ export default function RecoveryHarassmentComplaintPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Stories of Redressal Victory</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Amit D.",
-                                        loc: "Mumbai",
-                                        type: "Credit Card Default",
-                                        outcome: "₹75,000 Compensation",
-                                        story: "An agent messaged my boss on LinkedIn. I filed a complaint with the RBI Ombudsman using screenshots. The RBI didn't just stop the agents; they ordered the bank to pay me ₹75k for defamation."
-                                    },
-                                    {
-                                        name: "Sumanth R.",
-                                        loc: "Hyderabad",
-                                        type: "Unpaid Business Loan",
-                                        outcome: "FIR filed & Interest Waived",
-                                        story: "Agents tried to seize my factory illegally. I called the police and filed an FIR under Section 441 IPC (Trespass). The bank was so scared of the criminal case that they waived 100% of my interest in exchange for withdrawing the complaint."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faqs" className="scroll-mt-32 mb-12 mt-20">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-widest decoration-[#1F5EFF] underline underline-offset-8 leading-none">Harassment Complaint FAQs</h2>

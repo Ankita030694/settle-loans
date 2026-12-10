@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Instant App Loan Settlement Success: How We Settled 5 App Loans & Stopped 50+ Harassment Calls",
       "description": "A comprehensive proof-of-concept case study detailing how SettleLoans defended a salaried professional trapped in multi-app debt across Navi, KreditBee, MoneyView, SmartCoin, and mPokket, stopping cyber harassment and securing a 57.5% consolidated OTS waiver.",
       "image": "https://www.settleloans.in/images/infographics/case-study-multiple-app-loan-settlement.jpg",
-      "datePublished": "2026-08-22T13:00:00+05:30",
-      "dateModified": "2026-08-22T13:00:00+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-multiple-app-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-multiple-app-loan-settlement#service",
-      "name": "SettleLoans - Instant App Loan Settlement & Anti-Harassment Defense",
-      "description": "Specialized legal representation to halt fintech loan app harassment, serve statutory RBI cease-and-desist notices to digital lenders, consolidate multi-app liabilities, and negotiate One-Time Settlement (OTS) waivers.",
-      "url": "https://www.settleloans.in/case-study-multiple-app-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-multiple-app-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rahul Sharma"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "I was trapped in a nightmare with 5 instant loan apps including Navi, KreditBee, and MoneyView totaling ₹2 Lakhs. Collection agents were calling my contacts and making 50+ abusive calls a day. SettleLoans stepped in, served RBI cease-and-desist notices to all 5 digital lenders, stopped the harassment within 48 hours, and settled all 5 loans for just ₹85,000 total with official No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "After losing my freelance clients, I defaulted on 4 digital loan apps. The automated dialers and WhatsApp threats from recovery agents drove me into severe panic. SettleLoans took over legal representation immediately, routed all communications to their legal desk, and negotiated a 58% overall debt waiver across all lenders.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Raja"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "I had taken small loans from MoneyView and SmartCoin that ballooned due to extreme bounce penalties and interest surcharges. SettleLoans audited the sanction agreements, eliminated all illegal late penalties under RBI digital lending rules, and structured a clean one-time settlement within 35 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "The recovery agents from KreditBee and mPokket were threatening to contact my workplace HR. SettleLoans served formal legal notices citing RBI Master Directions on outsourcing and Article 21 privacy rights. The calls ceased immediately, and we settled both accounts at a 60% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -245,7 +139,7 @@ const jsonLdGraph = {
           "name": "What should a borrower do if an instant loan app threatens police arrest or FIR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Defaulting on an unsecured personal or instant app loan is strictly a civil matter under the Indian Contract Act, 1872. Police cannot register an FIR, summon you, or make an arrest for genuine inability to repay unsecured credit. Threats of criminal arrest by recovery telecallers are illegal tactics of criminal intimidation punishable under Section 506 of the Indian Penal Code."
+            "text": "Defaulting on an unsecured personal or instant app loan is strictly a civil matter under the Indian Contract Act, 1872. Police cannot register an FIR, summon you, or make an arrest for genuine inability to repay unsecured credit. Threats of criminal arrest by recovery telecallers are illegal tactics of criminal intimidation punishable under Section 351(2) of the Bharatiya Nyaya Sanhita (formerly Section 506 of the Indian Penal Code)."
           }
         },
         {
@@ -261,7 +155,7 @@ const jsonLdGraph = {
           "name": "Can an instant app loan settlement result in an official No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Under RBI Circular RBI/2023-24/60, regulated digital lenders and NBFCs are legally mandated to issue a formal No Dues Certificate (NDC) or loan closure confirmation within 30 days of receiving the sanctioned settlement payment and reflect the loan status as fully settled with ₹0 outstanding balance."
+            "text": "Yes, a regulated lender can issue a No Dues Certificate (NDC) or loan closure confirmation after settlement, but no RBI rule sets a deadline for it on an unsecured app loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents on secured loans. Insist on a written settlement letter and closure confirmation, and check your credit report to confirm the loan shows as settled with ₹0 outstanding."
           }
         },
         {
@@ -282,21 +176,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

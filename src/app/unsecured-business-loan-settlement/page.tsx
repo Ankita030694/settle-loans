@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Unsecured Business Loan Settlement: MSME Distress & Haircut Guide",
       "description": "Comprehensive legal and banking manual on the unsecured business loan settlement process for distressed SME founders, proprietorships, partnerships, and corporate directors under RBI frameworks.",
       "image": "https://www.settleloans.in/images/infographics/unsecured-business-loan-settlement.jpg",
-      "datePublished": "2026-08-22T11:43:53+05:30",
-      "dateModified": "2026-08-22T11:43:53+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/unsecured-business-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/unsecured-business-loan-settlement#service",
-      "name": "SettleLoans - Unsecured Business Loan Settlement & MSME Debt Resolution",
-      "description": "Strategic legal defense and debt talks advisory for small business owners and corporate directors facing unsecured working capital loan defaults, personal guarantee invocations, and multi-lender debt distress.",
-      "url": "https://www.settleloans.in/unsecured-business-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/unsecured-business-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Singhania"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "Our textile manufacturing firm shut down following a major export cancellation, leaving ₹38 Lakhs across three unsecured business loans. Lenders threatened personal guarantee enforcement. SettleLoans stepped in, audited our audited balance sheets and GST filings, and negotiated a structured 54% OTS haircut across all three institutions with full release of personal guarantees.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Patel"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "As a sole proprietor of a retail distribution firm that suffered cash flow collapse, fintech lenders were sending aggressive agents to my home and calling suppliers. SettleLoans issued formal cease-and-desist notices under RBI Fair Practices Code and secured an official bank sanction letter settling my ₹14 Lakh business loan for ₹6.1 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Navigating corporate debt settlement as a director of a distressed Private Limited company was terrifying due to Section 138 cheque notices. SettleLoans handled the criminal notice replies perfectly, proving bona fide business loss, and represented our case before the Zonal Credit Committee to obtain a ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh Bhasin"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Outstanding corporate advisory for MSME entrepreneurs. They stopped unilateral arbitration notices, reconciled inflated penal interest, and secured a 60% haircut on our machinery and working capital overdraft facilities without touching our residential assets.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -274,21 +168,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

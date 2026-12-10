@@ -75,120 +75,14 @@ const jsonLdGraph = {
       "headline": "Can I Go to Jail for Loan Default in India? What Happens If You Stop Paying Personal Loans",
       "description": "An exhaustive, authoritative legal breakdown of personal loan defaults in India. Explains why inability to pay is purely a civil dispute, dismantles recovery agent arrest threats, analyzes Section 138 NI Act and Section 25 PSSA, and details structured debt settlement as the ultimate clean exit.",
       "image": "https://www.settleloans.in/images/infographics/can-i-go-to-jail-for-loan-default.jpg",
-      "datePublished": "2026-08-20T13:23:20+05:30",
-      "dateModified": "2026-08-20T13:23:20+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default#service",
-      "name": "SettleLoans - Loan Default Legal Protection & Debt Settlement",
-      "description": "Expert advocate representation, protection against recovery agent harassment, civil & Section 138 defense, and structured One-Time Settlement (OTS) negotiation for distressed personal loan borrowers across India.",
-      "url": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default",
-      "image": "https://www.settleloans.in/images/infographics/can-i-go-to-jail-for-loan-default.jpg",
-      "telephone": "+91-98212-19819",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground Floor, Platina Tower, MG Road, Sector 28",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "After losing my tech job, recovery agents sent fake police arrest warrants over WhatsApp, claiming police would arrest me for defaulting on my ₹6.5 Lakh personal loan. I was suffering severe anxiety. SettleLoans stepped in immediately, assigned an empaneled advocate who issued a strict Cease & Desist notice, and explained my legal rights. The harassment stopped within 24 hours, and they settled the entire loan at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "I had 3 personal loans totaling ₹18 Lakhs and couldn't pay after a massive medical crisis in my family. Collection agents threatened to file an FIR under Section 420 IPC and lock me up. SettleLoans clarified that inability to pay is a purely civil breach under Indian law and not fraud. Their advocates represented me before Lok Adalat and negotiated structured One-Time Settlements for all 3 accounts with official bank NDCs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Tyagi"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "When my business collapsed, my bank filed a Section 25 NACH bounce complaint and agents threatened jail time. SettleLoans defended me, demonstrated that NACH dishonour is bailable and compoundable, and handled court appearances. We settled the ₹9 Lakh liability for ₹3.9 Lakhs in two installments. Highly recommended for any borrower trapped in debt stress.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Verma"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "The psychological relief SettleLoans gave me is immeasurable. Knowing that the Supreme Court of India in Jolly George Varghese protected honest defaulters against imprisonment gave me back my dignity. Their team stopped all third-party harassment and helped me achieve complete financial freedom.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -276,21 +170,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

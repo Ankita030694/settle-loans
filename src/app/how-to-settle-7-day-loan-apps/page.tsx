@@ -47,14 +47,10 @@ export default function SevenDayLoanSettlementPage() {
         "@id": "https://www.settleloans.in/how-to-settle-7-day-loan-apps#article",
         "headline": "How to Settle 7-Day Loan Apps: The ultimate 5000-Word Survival & Legal Guide",
         "description": "The most detailed resource in India on handling illegal loan apps, data breaches, and recovery extortion.",
-        "author": { "@type": "Organization", "name": "SettleLoans Legal Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-04-18",
-        "dateModified": "2024-04-18"
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-18",
+        "dateModified": "2026-12-10"
       }
     ]
   };
@@ -122,13 +118,16 @@ export default function SevenDayLoanSettlementPage() {
                 { id: "state-helplines", title: "State-wise Helplines" },
                 { id: "global-context", title: "The Global Perspective" },
                 { id: "economic-impact", title: "Economic Impact on India" },
-                { id: "case-studies", title: "Success Stories" },
                 { id: "faq", title: "Comprehensive FAQ (20+)" }
               ]}
             />
           </aside>
 
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[#2E2E2E]">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> To settle a 7-day loan app, first check whether the app&apos;s lender is RBI-registered; many are illegal. If you settle, pay only through the official payment gateway, get the agreed amount in writing, and keep screenshots and the transaction ID. Never pay personal UPI IDs. Report threats or morphed photos at cybercrime.gov.in or on 1930.</p>
+            </div>
             
             <section id="intro" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black mb-8 leading-tight">The Digital Loan Shark: <span className="text-[#1F5EFF]">A Modern Nightmare</span></h2>
@@ -308,7 +307,7 @@ export default function SevenDayLoanSettlementPage() {
                 </table>
               </div>
               <p className="mb-6">
-                 According to the Indian Penal Code (IPC), using morphed photos to demand money constitutes "Extortion" (Section 383), and sending offensive content online falls under the "Information Technology Act" (Section 66E and 67). These are non-bailable offenses for the lenders.
+                 Under the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024, using morphed photos to demand money is "Extortion" under Section 308(1) BNS (formerly Section 383 IPC), and sending offensive content online falls under the "Information Technology Act" (Section 66E and 67). These are serious criminal offences.
               </p>
             </section>
 
@@ -513,25 +512,13 @@ export default function SevenDayLoanSettlementPage() {
                </p>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-6">Case Studies: Victories over the Apps</h2>
-              <div className="space-y-8">
-                 <div className="bg-white p-6 rounded-xl shadow-sm border border-[#DEDEDE]">
-                    <h3 className="font-black text-[#1F5EFF] mb-2 uppercase text-xs">Case #8821: The "Morphed Photo" Defense</h3>
-                    <p className="text-sm mb-4">"A school teacher in Chennai was threatened with morphed photos. She worked with the SettleLoans legal team. We filed a cyber complaint and sent the PDF receipt of the complaint to the recovery agent. The moment they saw the 'Official Govt Receipt,' they realized she had professional backing and they disappeared. They only target the defenseless."</p>
-                 </div>
-                 <div className="bg-white p-6 rounded-xl shadow-sm border border-[#DEDEDE]">
-                    <h4 className="font-black text-[#1F5EFF] mb-2 uppercase text-xs">Case #9102: The "Contact List" Recovery</h4>
-                    <p className="text-sm mb-4">"A young professional in Mumbai had 20 apps chasing him for over ₹5 Lakhs. We implemented the 'Radio Silence' protocol and informed his company HR proactively. The HR department actually supported him and blocked the office landline from unknown incoming calls. Within 14 days, the syndicate moved on. No money was paid to the scammers."</p>
-                 </div>
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl font-black mb-8">Comprehensive FAQ (20+ Questions)</h2>
               <div className="space-y-4 not-prose">
                 {[
-                  { q: "Is taking a 7-day loan a crime?", a: "No. Taking a loan is never a crime in India. Predatory lending, data theft, and extortion, however, are major crimes under the IT Act and IPC." },
+                  { q: "Is taking a 7-day loan a crime?", a: "No. Taking a loan is never a crime in India. Predatory lending, data theft, and extortion, however, are major crimes under the IT Act and the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC." },
                   { q: "My photo is on a WhatsApp group, what should I do?", a: "Do not panic. Screenshot the group, the list of members, and the admin's number immediately. Report it to 1930. Then, leave the group, block the admin, and tell your close family that your phone was 'Hacked'." },
                   { q: "Can they block my bank account?", a: "No. Only a authorized court or a police officer with a valid warrant can request a bank account freeze. These private apps have no such authority." },
                   { q: "They say they are calling from RBI. Is it true?", a: "Never. The RBI is a regulatory body; it never calls individuals about debt recoveries or loan payments. This is an impersonation tactic." },

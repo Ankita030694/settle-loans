@@ -50,64 +50,14 @@ export default function HaryanaLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/haryana#service",
-        "name": "Haryana Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Gurgaon, Faridabad, and across Haryana.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Gurgaon" },
-          { "@type": "City", "name": "Faridabad" },
-          { "@type": "City", "name": "Panipat" },
-          { "@type": "City", "name": "Ambala" },
-          { "@type": "City", "name": "Rohtak" },
-          { "@type": "State", "name": "Haryana" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1420"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Sharma" },
-            "datePublished": "2024-02-05",
-            "reviewBody": "SettleLoans helped me settle my credit card debt in Gurgaon. The calls from recovery agents stopped immediately after I joined. Highly professional service.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali Gupta" },
-            "datePublished": "2024-01-28",
-            "reviewBody": "The team at SettleLoans is very knowledgeable about Haryana local laws. They helped me get a 60% waiver on my personal loan. Excellent experience.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/haryana#article",
         "headline": "Complete Guide to Loan Settlement in Haryana: Legal Rights and Procedures",
         "description": "A comprehensive guide for Haryana residents on how to settle bank loans legally, including the role of HALSA Lok Adalats and state-specific borrower protections.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/haryana#webpage" }
       },
       {
@@ -265,7 +215,6 @@ export default function HaryanaLoanSettlementPage() {
                   { id: "physical-possession-section-14", title: "Section 14 Possession Rulings" },
                   { id: "time-barred-debts-haryana", title: "Time-Barred Debt Protections" },
                   { id: "settlement-roadmap-haryana", title: "Path to Financial Independence" },
-                  { id: "haryana-success-stories", title: "Local Success Case Studies" },
                   { id: "rebuilding-credit-haryana", title: "CIBIL Score Recovery" },
                   { id: "expert-negotiation-strategies", title: "High-Level Bank Negotiation" },
                   { id: "haryana-loan-faqs", title: "Haryana-Specific FAQs" }
@@ -349,34 +298,7 @@ export default function HaryanaLoanSettlementPage() {
               <p>The fourth stage is the **Verification of the Settlement Terms**. We insist on a formal, authenticated settlement letter on the bank's official letterhead. Our legal team scrutinizes this document for any hidden clauses that could cause issues later. The final stage is the **Account Closure and NDC Procurement**. After the negotiated payment is made, we ensure that the bank symbols the account as closed in their records and issues a "No Dues Certificate." This is your certificate of freedom, allowing you to start your financial life anew.</p>
             </section>
 
-            <section id="haryana-success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Local Haryana Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have empowered thousands of families across Gurgaon, Faridabad, and Panipat to reclaim their financial peace. Here are two examples of how we navigated complex cases in the state.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">S</div>
-                    <div>
-                      <h3 className="font-bold">Sandeep M.</h3>
-                      <p className="text-xs text-gray-500">Gurgaon, Haryana</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"Working in an MNC in Gurgaon, I had accumulated multiple credit cards and a personal loan of 15 lakhs. When I was laid off, the debt became a nightmare. SettleLoans issued the legal notices that stopped the recovery calls immediately. They then negotiated a settlement of 5.5 lakhs across all accounts. I am finally debt free and can focus on my new job."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹9.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">V</div>
-                    <div>
-                      <h4 className="font-bold">Vikram S.</h4>
-                      <p className="text-xs text-gray-500">Faridabad, Haryana</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"My small industrial unit in Faridabad hit a rough patch and the bank initiated SARFAESI proceedings. SettleLoans' legal team identified procedural lapses in the Section 14 filing and managed to stay the possession. They then negotiated a compromise settlement that allowed me to keep my property and close the loan for a 50% waiver."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">PROPERTY PROTECTED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="rebuilding-credit-haryana" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">CIBIL Score Recovery in the NCR Financial Ecosystem</h2>

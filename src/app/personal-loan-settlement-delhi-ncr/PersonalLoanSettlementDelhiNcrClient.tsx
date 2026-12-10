@@ -91,7 +91,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
     { id: 'dslsa-lok-adalat-dynamics', title: '4. DSLSA Lok Adalat Settlement Mechanics' },
     { id: 'compact-infographic-banner', title: '5. Legal Defense & Action Blueprint' },
     { id: 'step-by-step-defense-protocol', title: '6. 5-Stage Legal Defense Protocol' },
-    { id: 'npv-accounting-and-waivers', title: '7. NPV Formulas & 40-70% Debt Waivers' },
+    { id: 'npv-accounting-and-waivers', title: '7. NPV Formulas & How Waivers Are Decided' },
     { id: 'anti-harassment-protections', title: '8. Anti-Harassment & High Court Rules' },
     { id: 'sanction-letter-verification', title: '9. Sanction Letter Forensics & ₹0 NDC' },
     { id: 'ncr-court-directory-matrix', title: '10. NCR Court Matrix & Resolution Channels' },
@@ -137,7 +137,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
       question: "Can Delhi, Gurugram, or Noida police arrest me for defaulting on an unsecured personal loan?",
       answer: (
         <p>
-          <strong>No. Defaulting on an unsecured personal loan is strictly a civil breach of contract</strong> under the Indian Contract Act, 1872. The Delhi Police, Haryana Police, and UP Police have zero statutory authority to arrest, detain, or summon borrowers over pure financial defaults. If recovery agents threaten police intervention or file false Section 420 IPC complaints, your lawyer can invoke Supreme Court directives (<em>Arnesh Kumar v. State of Bihar</em>) to quash such coercive tactics.
+          <strong>No. Defaulting on an unsecured personal loan is strictly a civil breach of contract</strong> under the Indian Contract Act, 1872. The Delhi Police, Haryana Police, and UP Police have zero statutory authority to arrest, detain, or summon borrowers over pure financial defaults. If recovery agents threaten police intervention or file false Section 318(4) BNS (formerly Section 420 IPC) complaints, your lawyer can invoke Supreme Court directives (<em>Arnesh Kumar v. State of Bihar</em>) to quash such coercive tactics.
         </p>
       )
     },
@@ -161,7 +161,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
       question: "How do lawyers protect borrowers from aggressive recovery agents visiting homes or workplaces in Delhi, Noida, or Gurgaon?",
       answer: (
         <p>
-          Advocates issue formal Cease-and-Desist legal notices citing RBI Master Directions on Recovery Agents, Section 35A of the Banking Regulation Act, and the landmark Supreme Court judgment in <em>ICICI Bank v. Shanti Devi Sharma</em>. If unlawful visits persist, advocates initiate police complaints for criminal intimidation (Sections 351/352 BNS / 503/506 IPC) and file direct complaints before the RBI Banking Ombudsman and Chief Metropolitan Magistrate.
+          Advocates issue formal Cease-and-Desist legal notices citing RBI Master Directions on Recovery Agents, Section 35A of the Banking Regulation Act, and the landmark Supreme Court judgment in <em>ICICI Bank v. Shanti Devi Sharma</em>. If unlawful visits persist, advocates initiate police complaints for criminal intimidation (Sections 351/352 BNS / 503/506 IPC) and file complaints before the RBI Ombudsman and Chief Metropolitan Magistrate.
         </p>
       )
     },
@@ -243,7 +243,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Facing legal notices, Section 138/25 summons, or recovery harassment across Tis Hazari, Saket, Karkardooma, Rohini, Dwarka, Gurugram, or Noida? Retain senior debt settlement advocates to secure binding compromise decrees and 40% to 70% debt waivers.
+            Facing legal notices, Section 138/25 summons, or recovery harassment across Tis Hazari, Saket, Karkardooma, Rohini, Dwarka, Gurugram, or Noida? Our debt settlement advocates negotiate compromise settlements and represent you before Lok Adalat; settlement amounts depend on the lender and your case, and nothing is guaranteed.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -319,7 +319,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 <span>Delhi NCR Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Facing loan litigation across Tis Hazari, Saket, or Karkardooma? Specialized Delhi NCR debt advocates provide immediate court appearance, dismiss coercive Section 138/25 proceedings, and secure 40%–70% OTS waivers at DSLSA Lok Adalats.
+                Facing loan litigation across Tis Hazari, Saket, or Karkardooma? Specialized Delhi NCR debt advocates provide court appearance, defend Section 138/25 proceedings, and negotiate OTS settlements, including at DSLSA Lok Adalats. Outcomes depend on the lender and your case.
               </p>
             </div>
           </aside>
@@ -349,7 +349,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-1" />
                   <span>
-                    <strong>DSLSA Lok Adalat Compromise:</strong> Settlements finalized under Section 21 of the Legal Services Authorities Act, 1987, operate as unappealable civil court decrees, granting 100% court fee refunds and complete immunity against future litigation.
+                    <strong>DSLSA Lok Adalat Compromise:</strong> Settlements finalized under Section 21 of the Legal Services Authorities Act, 1987, are deemed civil court decrees and are final, with no appeal; where a pending court case is settled, the court fee paid is refundable.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -505,7 +505,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Takeaway:</strong> Professional NCR advocate representation stops recovery harassment, dismisses Section 138/25 summons, and delivers 40%–70% OTS waivers backed by unappealable DSLSA Lok Adalat decrees.</span>
+                    <span><strong>Key Takeaway:</strong> Professional NCR advocate representation acts against recovery harassment, defends Section 138/25 summons, and negotiates OTS settlements, including DSLSA Lok Adalat awards that cannot be appealed. Outcomes depend on the lender and your case.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -550,7 +550,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 <span>6. Banking Accounting &amp; NPV Mechanics</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Banking Accounting Rules, NPV Calculations &amp; Securing 40%–70% Waivers
+                Banking Accounting Rules, NPV Calculations &amp; How Waivers Are Decided
               </h2>
               <p className="text-base text-slate-700 leading-relaxed mb-4">
                 To negotiate maximum debt waivers with public and private sector banks in Delhi NCR, one must understand how Indian banking institutions account for non-performing assets (NPAs). Under Reserve Bank of India Master Directions on Prudential Norms on Income Recognition, Asset Classification and Provisioning, a loan account where EMI payments remain overdue for more than 90 days is classified as a Non-Performing Asset (Substandard). As default delinquency crosses 12 months, the account transitions into Doubtful and ultimately Loss asset categories.
@@ -879,7 +879,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                   Can Bank Seize Property for Personal Loan
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Bank Personal Loan Settlement
@@ -911,7 +911,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish is a seasoned banking law strategist who has advised on over 1,400+ debt settlement cases across Tis Hazari, Saket, Rohini, Karkardooma, and Gurugram courts. He specializes in DSLSA Lok Adalat conciliation, Section 138/25 defense, and RBI Fair Practices enforcement.
+                Ashish is a seasoned banking law strategist who has advised on debt settlement cases across Tis Hazari, Saket, Rohini, Karkardooma, and Gurugram courts. He specializes in DSLSA Lok Adalat conciliation, Section 138/25 defense, and RBI Fair Practices enforcement.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -979,7 +979,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete tracking until official No Dues Certificates are delivered and pending criminal/civil proceedings are formally withdrawn.
+                    <strong>NDC follow-up:</strong> Tracking of No Dues Certificate requests and of the formal withdrawal of pending criminal/civil proceedings after payment.
                   </span>
                 </li>
               </ul>

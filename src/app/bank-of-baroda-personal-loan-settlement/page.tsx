@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "Bank of Baroda Personal Loan Settlement: SARB Process, Zonal Office OTS Rules & Haircut Matrix",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Bank of Baroda for personal loans, navigating SARB provisioning policies, Zonal Office approval thresholds, and Lok Adalat conciliation benches.",
       "image": "https://www.settleloans.in/images/infographics/bank-of-baroda-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-of-baroda-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-of-baroda-personal-loan-settlement#service",
-      "name": "SettleLoans - Bank of Baroda Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial talks advisory for settling defaulted Bank of Baroda personal loans and retail credit lines under RBI compromise frameworks and PSU banking guidelines.",
-      "url": "https://www.settleloans.in/bank-of-baroda-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/bank-of-baroda-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1980",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Trivedi"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "I had a Bank of Baroda Baroda Personal Loan of ₹12.8 Lakhs that defaulted after severe losses in my manufacturing supply firm. The branch transferred my file to the Ahmedabad SARB branch, and I received notices under Section 25 PSSA. SettleLoans stepped in, filed a comprehensive hardship reply, and negotiated directly with the BOB Zonal Stressed Assets Committee. They secured an official stamped OTS sanction letter for ₹5.4 Lakhs (58% reduction) with a complete waiver of penal charges. I received my zero-balance NDC within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "After an unexpected job layoff in Bengaluru, my Bank of Baroda salary loan account went into 120+ DPD default. Recovery agents were calling continuously and threatening to freeze my husband's accounts. SettleLoans advocates issued a formal cease-and-desist under RBI Recovery Agent Master Directions, stopped the harassment immediately, and represented me at the National Lok Adalat conciliation bench. BOB sanctioned an OTS at a 52% haircut with a structured two-installment closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Nambiar"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Bank of Baroda placed a Section 171 Banker's lien on my Baroda savings account due to a defaulted unsecured personal loan. SettleLoans analyzed the account structure, protected my exempted statutory funds, and prepared an ironclad One-Time Settlement dossier for the Zonal Credit Committee. We settled the ₹8.5 Lakhs debt for ₹3.6 Lakhs. Professional, legally thorough, and completely transparent throughout.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "SettleLoans helped me navigate Bank of Baroda's rigorous PSU settlement audit. They explained why branch managers have limited discretionary waiver powers and escalated my proposal directly to the Regional Head and SARB. We received an authentic bank letterhead sanction with clear debt extinguishment terms and closed the loan smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -325,26 +219,12 @@ const jsonLdGraph = {
           "name": "What is the statutory timeline for Bank of Baroda to issue the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Bank of Baroda is legally mandated to issue a formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records within 30 calendar days of receiving the final settlement tranche. If the bank fails to issue the NDC within 30 days without lawful cause, it is statutorily obligated to pay relief of ₹5,000 for each day of delay directly to the borrower."
+            "text": "No RBI rule sets a statutory timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask Bank of Baroda to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -358,7 +238,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
     { id: 'bob-ots-policy-npv-recovery-formula', title: '6. OTS Policy & NPV Recovery Valuation Formula' },
     { id: 'sarb-settlement-roadmap-zonal-hierarchy', title: '7. Step-by-Step SARB Settlement Roadmap' },
     { id: 'lok-adalat-judicial-compromise', title: '8. National Lok Adalat Judicial Compromise' },
-    { id: 'sanction-letter-forensics-ndc-cibil', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc-cibil', title: '9. Sanction Letter Forensics & ₹0 NDC Checks' },
     { id: 'comparative-matrix-professional-advocacy', title: '10. Comparative Matrix & Legal Representation' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
   ];
@@ -438,7 +318,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -532,7 +412,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>RBI 30-Day NDC Protection:</strong> Under RBI Circular RBI/2023-24/60, Bank of Baroda must deliver an official stamped No Dues Certificate and update credit bureaus within 30 days of settlement, backed by a mandatory ₹5,000 per day penalty for delays.</span>
+                  <span><strong>Written NDC Protection:</strong> No RBI rule sets an NDC deadline for unsecured personal loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans). Insist on a written closure or NDC confirmation from Bank of Baroda and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -886,7 +766,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
                 <span>9. Sanction Letter Forensics, No Dues Certificate &amp; CIBIL Trajectory</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Verifying Bank Letterhead Sanctions, ₹0 NDC Mandate, and Credit Repair
+                Verifying Bank Letterhead Sanctions, Written ₹0 NDC, and Credit Repair
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 A compromise settlement is only as legally binding as the records that certifies it. Borrowers must perform rigorous legal forensics on any settlement letter provided by Bank of Baroda before remitting a single rupee:
@@ -917,7 +797,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
-                Following complete payment, <strong>RBI Circular RBI/2023-24/60</strong> imposes a strict statutory mandate: Bank of Baroda must issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> within <strong>30 calendar days</strong>. If the bank defaults on this timeline, it is statutorily liable to pay relief of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                Following complete payment, ask Bank of Baroda for a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) sets a <strong>30-day</strong> deadline, with <strong>₹5,000 per day</strong> compensation for lender-caused delay, only for returning original property documents on secured loans. It does not cover NDCs on unsecured personal loans, so insist on the written closure letter and check your credit report afterwards.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Regarding credit score impact, a &apos;Settled&apos; tag causes an immediate temporary drop of 75 to 150 points in credit score and a mandatory 12-month cooling window under RBI compromise directives. However, because the loan ledger is closed with ₹0 balance, ongoing negative DPD compounding stops completely. By obtaining a secured credit card against a fixed deposit, maintaining credit use under 30%, and ensuring flawless on-time payments, borrowers successfully rebuild their CIBIL score back to 750+ within 18 to 24 months.
@@ -1064,7 +944,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -1087,31 +967,31 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

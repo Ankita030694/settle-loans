@@ -85,107 +85,14 @@ const jsonLdGraph = {
       "headline": "How to Remove Settled Status from CIBIL: The Complete Legal & Procedural Guide to Upgrade to Closed",
       "description": "An exhaustive, authoritative guide explaining how borrowers in India can legitimately remove or upgrade a 'Settled' loan remark in CIBIL, CRIF, and Experian reports to 'Closed' status by paying residual balances, securing an authentic No Dues Certificate, and filing bureau dispute rectifications.",
       "image": "https://www.settleloans.in/images/infographics/remove-settled-status-from-cibil.jpg",
-      "datePublished": "2026-08-19T09:00:00+05:30",
-      "dateModified": "2026-08-19T09:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/remove-settled-status-from-cibil#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/remove-settled-status-from-cibil#product",
-      "name": "CIBIL Settled-to-Closed Status Upgrade & Dispute Resolution",
-      "description": "Expert legal advisory, bank balance waiver negotiation, No Dues Certificate retrieval, and bureau dispute filing to upgrade 'Settled' loan accounts to 'Closed' in CIBIL, Experian, and CRIF reports.",
-      "image": "https://www.settleloans.in/images/infographics/remove-settled-status-from-cibil.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar V. Pillai"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "I settled my ICICI personal loan in 2023 with a ₹1.4 Lakh discount. When I applied for a SBI home loan in 2026, my application was blocked due to the 'Settled' tag. SettleLoans coordinated with ICICI's nodal operations, helped me pay the exact net balance of ₹1.4 Lakh without penal charges, secured the unconditional NDC, and updated CIBIL to 'Closed' within 35 days. My home loan was approved at 8.4%!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Axis Bank had falsely reported my settled credit card as 'Written Off' with an active ₹85,000 overdue. SettleLoans advocates issued a formal legal notice under RBI circulars. The bank rectified the entry, cleared all overdue balances, and updated the record properly. Exceptional legal precision and support.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gaurav K. Malhotra"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "I fell victim to an online 'CIBIL clearance agent' who took ₹25,000 and did nothing. Then I found SettleLoans. They clearly explained the real legal process. We approached HDFC Bank formally, paid the genuine principal haircut, and received the authentic bank closure letter. My CIBIL score has rebounded from 610 to 765.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Rawat"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "SettleLoans guided me through rebuilding my credit after settling two NBFC instant loans. They gave me a foolproof blueprint with secured cards and dispute mechanisms. Today my CIBIL score is 778 and I just received my pre-approved auto loan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -244,7 +151,7 @@ const jsonLdGraph = {
           "name": "What if the bank refuses to accept the remaining balance or issue a closure letter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Master Directives on Customer Service and Fair Practice Code, banks cannot legally refuse a borrower's bona fide request to repay unpaid legitimate debts. If the branch delays or ignores your request, submit an escalation to the Principal Nodal Officer (PNO), and subsequently file a complaint with the RBI Banking Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2021."
+            "text": "Under RBI Master Directives on Customer Service and Fair Practice Code, banks cannot legally refuse a borrower's bona fide request to repay unpaid legitimate debts. If the branch delays or ignores your request, submit an escalation to the Principal Nodal Officer (PNO), and subsequently file a complaint with the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (at cms.rbi.org.in) if the bank does not resolve it within 30 days."
           }
         },
         {
@@ -273,21 +180,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

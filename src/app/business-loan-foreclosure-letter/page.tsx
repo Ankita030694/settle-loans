@@ -18,7 +18,6 @@ const tocItems = [
   { id: 'letter-format', title: 'Business Loan Foreclosure Letter Format' },
   { id: 'step-by-step', title: 'Step-by-Step Foreclosure Process' },
   { id: 'bank-stalling', title: 'What to Do if the Bank Stalls' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faq', title: 'Frequently Asked Questions' },
 ];
 
@@ -32,14 +31,7 @@ export default function BusinessLoanForeclosurePage() {
         "url": "https://www.settleloans.in/business-loan-foreclosure-letter",
         "name": "Business Loan Foreclosure Letter Format",
         "description": "Legally vetted business loan foreclosure letter format to close your MSME loan quickly without unnecessary delays.",
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        }
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "BreadcrumbList",
@@ -62,14 +54,8 @@ export default function BusinessLoanForeclosurePage() {
         "@type": "Article",
         "headline": "Business Loan Foreclosure Letter Format",
         "description": "Use our legally vetted Foreclosure Letter Format to ensure the bank doesn't stall the closure of your business loan.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/business-loan-foreclosure-letter"
@@ -157,42 +143,6 @@ export default function BusinessLoanForeclosurePage() {
               "@type": "Answer",
               "text": "Foreclosing a loan generally has a positive impact on your CIBIL score as it reduces your outstanding debt and shows repayment capability."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Business Loan Foreclosure Assistance",
-        "description": "Expert assistance and letter formats for closing expensive business and MSME loans quickly.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1350"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Verma" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "The format worked perfectly. The bank issued my foreclosure statement within 4 days of sending the email."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Shah" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I was struggling with high interest. Used their legally vetted format and finally closed my MSME loan without paying extra hidden fees."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sanjay Gupta" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "reviewBody": "Very helpful template. The bank tried to stall, but having a formal written letter made a huge difference."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Desai" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Highly recommend using this exact format. It covers all legal grounds and forces the bank to act."
           }
         ]
       }
@@ -424,55 +374,7 @@ export default function BusinessLoanForeclosurePage() {
             </section>
 
             {/* Success Stories Section */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Success Stories: MSME Loan Closures
-              </h2>
-              
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      R
-                    </div>
-                    <div className="flex gap-1">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h3 className="font-bold text-xl text-[#2E2E2E] mb-4">HDFC Business Loan</h3>
-                  <p className="text-gray-600 mb-6 italic">&quot;The branch kept telling me the system was down. I sent this exact letter format to the Nodal officer and got my statement the next day.&quot;</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: ₹15L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Closed in 4 Days</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      A
-                    </div>
-                    <div className="flex gap-1">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h4 className="font-bold text-xl text-[#2E2E2E] mb-4">Bajaj Finserv MSME</h4>
-                  <p className="text-gray-600 mb-6 italic">&quot;Having a formal paper trail is crucial. Once I submitted the letter, the relationship manager stopped offering excuses and processed my NOC.&quot;</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: ₹40L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Waiver secured</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQ Section */}
             <section id="faq" className="scroll-mt-32 mb-16">
@@ -654,7 +556,7 @@ export default function BusinessLoanForeclosurePage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="flex items-center text-sm font-bold text-gray-700 hover:text-[#1F5EFF] transition-colors group">
+                    <Link href="/rbi-rules-for-recovery-agents" className="flex items-center text-sm font-bold text-gray-700 hover:text-[#1F5EFF] transition-colors group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       RBI Recovery Rules
                     </Link>

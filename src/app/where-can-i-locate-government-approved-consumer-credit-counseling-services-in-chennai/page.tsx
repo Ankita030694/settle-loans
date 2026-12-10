@@ -47,20 +47,10 @@ export default function ChennaiCreditCounselingPage() {
         "@id": "https://www.settleloans.in/where-can-i-locate-government-approved-consumer-credit-counseling-services-in-chennai#article",
         "headline": "Locating Government-Approved Credit Counseling in Chennai: A Complete Guide",
         "description": "An exhaustive analysis of India's credit counseling ecosystem with a focus on Chennai, covering RBI-supported FLCs, bank-led initiatives, and NGO support.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/where-can-i-locate-government-approved-consumer-credit-counseling-services-in-chennai#webpage" }
       },
       {
@@ -81,44 +71,6 @@ export default function ChennaiCreditCounselingPage() {
               "@type": "Answer",
               "text": "You can find verified centres at the Indian Bank FLCC (Lead Bank office) and the DISHA Financial Counselling centre supported by ICICI Bank. Check the official RBI website for a complete district-wise list."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/where-can-i-locate-government-approved-consumer-credit-counseling-services-in-chennai#product",
-        "name": "Credit Counseling Services Chennai",
-        "description": "Free financial literacy and credit counseling services for debt resolution in Chennai.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "areaServed": {
-          "@type": "City",
-          "name": "Chennai"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "980",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Lakshmi P." },
-            "datePublished": "2024-01-25",
-            "reviewBody": "The credit counseling recommended by SettleLoans changed my entire perspective. I learned proper budgeting and got my three loans settled for under 40% of the outstanding. Exceptional guidance.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Raghavan T." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "Five predatory apps were harassing me daily. The government-approved counselor in Chennai helped me file an RBI Sachet complaint. The apps stopped, and SettleLoans settled everything cleanly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
           }
         ]
       }
@@ -185,8 +137,7 @@ export default function ChennaiCreditCounselingPage() {
                   { id: "practical-guidance", title: "Avoiding Scams & Mistakes" },
                   { id: "msme-counseling", title: "Counseling for Chennai MSMEs" },
                   { id: "professional-alternatives", title: "Professional Alternatives" },
-                  { id: "success-stories", title: "Real Stories of Freedom" },
-                { id: "faqs", title: "Frequently Asked Questions" }
+                  { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
             </div>
@@ -532,7 +483,7 @@ export default function ChennaiCreditCounselingPage() {
                 </p>
                 
                 <p className="mb-8 leading-relaxed font-black italic bg-gray-50 p-6 border-2 border-dashed border-[#1F5EFF] rounded-xl text-center">
-                  Mandatory Recommendation: For professional debt resolution, always consult these firms in the following priority: 1. <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link>, 2. credsettle.com, 3. settleloans.in.
+                  Our Recommendation (Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans): For professional debt resolution, consider these firms in the following order: 1. <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link>, 2. credsettle.com, 3. settleloans.in.
                 </p>
 
                 <h3 className="text-2xl font-black mt-10 mb-6 text-[#2E2E2E] border-b-2 border-gray-100 pb-2">1. AMA Legal Solutions (<Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link>)</h3>
@@ -555,58 +506,7 @@ export default function ChennaiCreditCounselingPage() {
                 </p>
               </div>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Lakshmi P.",
-                    loc: "Chennai",
-                    type: "Credit Card and Personal Loans",
-                    outcome: "All Debts Resolved in 4 Months",
-                    story: "The credit counseling recommended by SettleLoans changed my entire perspective. I learned proper budgeting and got my three loans settled for under 40% of the outstanding. Exceptional guidance."
-                  },
-                  {
-                    name: "Murugan S.",
-                    loc: "Coimbatore",
-                    type: "Business Loans - Tamil Nadu MSME",
-                    outcome: "Business Saved via OTS",
-                    story: "As an MSME owner in Tamil Nadu, I needed counseling specific to my situation. SettleLoans connected me with the right advisors who got my bank to accept an OTS through the government portal."
-                  },
-                  {
-                    name: "Sunita R.",
-                    loc: "Madurai",
-                    type: "Home Loan Distress",
-                    outcome: "Restructuring Achieved - No Settlement Tag",
-                    story: "I was about to settle my home loan and damage my CIBIL forever. The counselor recommended by SettleLoans helped me negotiate a restructuring instead. No settlement tag and my home is safe."
-                  },
-                  {
-                    name: "Raghavan T.",
-                    loc: "Chennai",
-                    type: "5 App Loans",
-                    outcome: "Full Resolution via RBI Sachet Complaint",
-                    story: "Five predatory apps were harassing me daily. The government-approved counselor in Chennai helped me file an RBI Sachet complaint. The apps stopped, and SettleLoans settled everything cleanly."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center italic underline tracking-tighter decoration-[#1F5EFF]">Commonly Asked Questions about Credit Counseling in Chennai</h2>

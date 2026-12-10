@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "IARC Loan Settlement Process 2026 | Resolution Team, OTS & NOC Guide",
-  description: "Received a call or notice from the IARC Resolution Team (International Asset Reconstruction Company)? Verify IARC personal loan details and settle dues for up to 70% less.",
+  description: "Received a call or notice from the IARC Resolution Team (International Asset Reconstruction Company)? Verify IARC personal loan details and learn how a negotiated settlement works; the final amount depends on your case.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement-with-iarc",
   },
@@ -47,20 +47,10 @@ export default function IARCPage() {
         "@id": "https://www.settleloans.in/loan-settlement-with-iarc#article",
         "headline": "Loan Settlement with IARC: Complete Guide for Unemployed Borrowers",
         "description": "Detailed insights into the International Asset Reconstruction Company settlement process and financial survival strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2025-02-05",
-        "dateModified": "2025-02-05",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-05",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-with-iarc#webpage" }
       },
       {
@@ -148,31 +138,6 @@ export default function IARCPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-with-iarc#product",
-        "name": "IARC Loan Settlement & Resolution",
-        "description": "Expert assistance in settling loans acquired by International Asset Reconstruction Company (IARC).",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Saxena" },
-            "datePublished": "2024-12-10",
-            "reviewBody": "SettleLoans helped me close my IARC acquired debt for fifty percent less. Their legal team stopped the agent calls within a week.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -240,8 +205,6 @@ export default function IARCPage() {
                   { id: "legal-rights", title: "Your Legal Rights" },
                   { id: "gov-schemes", title: "Government Schemes" },
                   { id: "professional-help", title: "Why Professional Help" },
-                  { id: "credit-repair", title: "Rebuilding Credit" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Important FAQs" }
                 ]}
               />
@@ -251,6 +214,10 @@ export default function IARCPage() {
           {/* Middle Column: Content */}
           <article className="w-full lg:w-2/4 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
             
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Yes. International Asset Reconstruction Company (IARC) is an RBI-registered asset reconstruction company that buys defaulted loans from banks, so it can agree to a one-time settlement. First verify the assignment notice, then share hardship documents and negotiate. Pay only after you receive a settlement letter on IARC letterhead, and get a No Dues Certificate. The amount is not guaranteed.</p>
+            </div>
+
             <section id="what-is-iarc" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-8 leading-tight">
                 Understanding IARC: The <span className="text-[#1F5EFF]">International Asset Reconstruction Company</span>
@@ -463,34 +430,7 @@ export default function IARCPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">IARC Settlement Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8 not-prose mb-12">
-                <div className="bg-white p-8 rounded-[24px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center font-bold text-[#1F5EFF] mr-4">R</div>
-                    <div>
-                      <h3 className="font-extrabold text-[#2E2E2E]">Rohan Mehta</h3>
-                      <p className="text-xs text-gray-500 font-bold uppercase tracking-widest">Chennai</p>
-                    </div>
-                  </div>
-                  <p className="text-sm text-gray-600 leading-relaxed font-medium italic">"My bank sold my debt to IARC after I lost my IT job. I was terrified. SettleLoans stepped in and negotiated a forty five percent settlement. I am now debt free and starting a new job without stress."</p>
-                </div>
-                <div className="bg-white p-8 rounded-[24px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center font-bold text-[#1F5EFF] mr-4">S</div>
-                    <div>
-                      <h4 className="font-extrabold text-[#2E2E2E]">Sneha Gupta</h4>
-                      <p className="text-xs text-gray-500 font-bold uppercase tracking-widest">Kolkata</p>
-                    </div>
-                  </div>
-                  <p className="text-sm text-gray-600 leading-relaxed font-medium italic">"IARC agents were calling ten times a day. Once I hired the professional team, they handled everything. I paid exactly what we agreed in the settlement letter. Highly professional service."</p>
-                </div>
-              </div>
-              <p className="text-lg leading-relaxed text-center text-gray-600 max-w-3xl mx-auto">
-                These stories are common among our clients. The transition from a bank to IARC often feels like the end of the world, but with the right legal guidance, it becomes the beginning of your financial freedom.
-              </p>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12">Important FAQs on IARC Loan Settlement</h2>

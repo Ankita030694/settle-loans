@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "MobiKwik ZIP Pay Later Default Settlement: Complete Process, Late Fee Waiver & CIBIL Resolution",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements for defaulted MobiKwik ZIP Pay Later credit lines, eliminating predatory late fees, navigating partner NBFC write-offs, and curing active credit bureau defaults.",
       "image": "https://www.settleloans.in/images/infographics/mobikwik-zip-pay-later-settlement-process.jpg",
-      "datePublished": "2026-09-03T09:00:00+05:30",
-      "dateModified": "2026-09-03T09:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/mobikwik-zip-pay-later-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/mobikwik-zip-pay-later-settlement-process#service",
-      "name": "SettleLoans - MobiKwik ZIP Pay Later Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for resolving defaulted MobiKwik ZIP Pay Later accounts and digital micro-credit facilities under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/mobikwik-zip-pay-later-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/mobikwik-zip-pay-later-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "My MobiKwik ZIP credit line of ₹25,000 grew fast due to late fees. SettleLoans sent a notice to the lending NBFC (Transactree/Lendbox). They removed all late fees and settled the account for ₹13,500. I got my No Dues Certificate within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sneha Sen"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "An unpaid ₹18,000 MobiKwik ZIP balance hurt my CIBIL score. SettleLoans reviewed my account and negotiated an OTS waiver. They closed the line for good with a ₹0 balance on CIBIL.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Raja"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Recovery callers were calling my office for a ₹35,000 ZIP balance. SettleLoans escalated the issue to the NBFC Nodal Officer and RBI Ombudsman. The calls stopped in 48 hours. We settled the debt with a 50% principal waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-18",
-          "reviewBody": "SettleLoans verified the stamped settlement letter from the NBFC before I paid. They stopped the autopay mandate. My credit report now shows a settled status with zero dues.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -307,26 +201,12 @@ const jsonLdGraph = {
           "name": "How long does it take to receive the No Dues Certificate (NDC) from the partner NBFC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate within 30 days of settlement. They must also update credit bureaus in this time. If they delay past 30 days, they must pay ₹5,000 per day in compensation."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured pay later or personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the NBFC to confirm closure in writing with a No Dues Certificate, and check your credit report to confirm the account has been updated."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -340,7 +220,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
     { id: 'recovery-harassment-dpdp-defense', title: '6. Harassment Defense & DPDP Protections' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step MobiKwik ZIP Settlement' },
     { id: 'legal-notices-pssa-lok-adalat', title: '8. Legal Notices, Section 25 & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Checks' },
     { id: 'cibil-restoration-rehabilitation', title: '10. CIBIL Resolution & Credit Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -381,7 +261,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
     },
     {
       question: "How long does it take to receive the No Dues Certificate (NDC) from the partner NBFC?",
-      answer: "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate within 30 days of settlement. They must also update credit bureaus in this time. If they delay past 30 days, they must pay ₹5,000 per day in compensation."
+      answer: "No RBI rule sets a deadline for a No Dues Certificate on an unsecured pay later or personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the NBFC to confirm closure in writing with a No Dues Certificate, and check your credit report to confirm the account has been updated."
     }
   ];
 
@@ -462,7 +342,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -532,7 +412,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Structured 40%–60% Principal Haircut:</strong> Loans overdue past 90 days allow lenders to approve deep principal discounts.</span>
+                  <span><strong>Principal Discounts Possible:</strong> Once a loan is overdue past 90 days, lenders may approve principal discounts. The amount depends on the lender and your case, and nothing is guaranteed.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -540,7 +420,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC &amp; CIBIL Resolution:</strong> Under RBI Circular RBI/2023-24/60, the NBFC must issue a No Dues Certificate within 30 days. This clears active defaults.</span>
+                  <span><strong>Written ₹0 NDC &amp; CIBIL Check:</strong> No RBI rule sets a No Dues Certificate deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans). Insist on a written closure or NDC confirmation and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -636,6 +516,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm text-slate-500 mb-4">These ranges are indicative only. Actual settlement amounts depend on the lender and your case, and nothing is guaranteed.</p>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 After 180 days, the NBFC writes off the defaulted loan on its books. Any recovery from an OTS brings fresh cash to the lender. This gives credit teams room to approve large principal discounts.
@@ -735,6 +616,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm text-slate-500 mb-4">These ranges are indicative only. Actual settlement amounts depend on the lender and your case, and nothing is guaranteed.</p>
             </section>
 
             {/* Section 5: High-Impact Visual Resolution Blueprint (Infographic Banner) */}
@@ -884,7 +766,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                     Official Account Remittance &amp; Securing the ₹0 No Dues Certificate
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the settlement directly to the official NBFC loan account using NEFT or RTGS. Under RBI Circular RBI/2023-24/60, obtain your No Dues Certificate within 30 days.
+                    Pay the settlement directly to the official NBFC loan account using NEFT or RTGS. No RBI rule sets an NDC deadline for unsecured loans, so ask the NBFC to confirm closure in writing with a No Dues Certificate and check your credit report.
                   </p>
                 </div>
               </div>
@@ -948,20 +830,21 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm text-slate-500 mb-4">These ranges are indicative only. Actual settlement amounts depend on the lender and your case, and nothing is guaranteed.</p>
             </section>
 
             {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; ₹0 NDC Checks</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Forensic Verification of NBFC Settlement Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Never pay money to personal UPI accounts. Always ask for an official sanction letter from the lending NBFC. It must show company details, loan account numbers, settlement amounts, and full debt release terms.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate and update credit bureaus within 30 days. If the lender delays, they must pay ₹5,000 per day in compensation.
+                RBI Circular RBI/2023-24/60 (13 September 2023) requires lenders to return original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. It does not cover No Dues Certificates for unsecured loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report afterwards.
               </p>
             </section>
 
@@ -1078,7 +961,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank:</strong> Integrated Ombudsman Scheme, 2021
+                    <strong>Reserve Bank:</strong> Integrated Ombudsman Scheme, 2026
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1257,7 +1140,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We track the process until your No Dues Certificate is issued and records are updated.
+                    <strong>NDC Follow-Up:</strong> We follow up with the lender for a written No Dues Certificate and check that credit records are updated.
                   </span>
                 </li>
               </ul>

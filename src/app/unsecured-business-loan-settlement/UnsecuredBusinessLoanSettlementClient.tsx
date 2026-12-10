@@ -253,7 +253,7 @@ export default function UnsecuredBusinessLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Navigate working capital loan defaults, fintech debt distress, personal guarantee invocations, and commercial insolvency. Learn how corporate settlement differs from retail loans and how to secure 45%–65% haircuts under RBI OTS frameworks.
+            Navigate working capital loan defaults, fintech debt distress, personal guarantee invocations, and commercial insolvency. Learn how corporate settlement differs from retail loans and how haircuts are negotiated under RBI OTS frameworks.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -264,7 +264,7 @@ export default function UnsecuredBusinessLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -716,10 +716,10 @@ export default function UnsecuredBusinessLoanSettlementClient() {
                   <strong>Phase 3: Formal Legal Notice Reply &amp; Harassment Shield.</strong> Our advocates issue formal legal representations to bank Nodal Officers and SARB Heads, channeling all future notice exclusively through legal counsel and halting unauthorized recovery visits under the RBI Fair Practices Code.
                 </p>
                 <p>
-                  <strong>Phase 4: Direct Credit Committee Compromise talks.</strong> Once the loan enters the 100% provisioning window, our senior counsel negotiates directly with the bank&apos;s Zonal Settlement Authority, leveraging NPV calculations to secure an approved 45% to 65% principal haircut.
+                  <strong>Phase 4: Direct Credit Committee Compromise talks.</strong> Once the loan enters the 100% provisioning window, our senior counsel negotiates directly with the bank&apos;s Zonal Settlement Authority, leveraging NPV calculations to seek an approved principal haircut; the amount depends on the lender and your case.
                 </p>
                 <p>
-                  <strong>Phase 5: Sanction Letter Verification &amp; Dual Discharge NDC.</strong> Before any payment is transferred, we audit the bank&apos;s official settlement sanction letter to verify that it explicitly discharges both the corporate entity and all personal guarantors. Following payment, we secure the stamped zero-balance No Dues Certificate (NDC) within 30 days under RBI Circular RBI/2023-24/60.
+                  <strong>Phase 5: Sanction Letter Verification &amp; Dual Discharge NDC.</strong> Before any payment is transferred, we audit the bank&apos;s official settlement sanction letter to verify that it explicitly discharges both the corporate entity and all personal guarantors. Following payment, we follow up for the stamped zero-balance No Dues Certificate (NDC); for unsecured loans there is no RBI-mandated NDC timeline (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans).
                 </p>
               </div>
             </section>
@@ -842,13 +842,13 @@ export default function UnsecuredBusinessLoanSettlementClient() {
                   Bank OTS Policy Guide
                 </Link>
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹10 Lakh Loan Settlement
                 </Link>
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹20 Lakh Loan Settlement
@@ -878,19 +878,19 @@ export default function UnsecuredBusinessLoanSettlementClient() {
                   Credit Card vs Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Bajaj Finance Settlement
@@ -933,7 +933,7 @@ export default function UnsecuredBusinessLoanSettlementClient() {
                 Facing Business Loan Defaults or Guarantee Invocations?
               </div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Get senior advocate intervention to defend Section 138 / Section 25 notices, stop recovery harassment, and secure a 45%–65% OTS haircut with complete personal guarantee discharge.
+                Get senior advocate intervention to defend Section 138 / Section 25 notices, stop recovery harassment, and negotiate an OTS that seeks discharge of personal guarantees. Outcomes depend on the lender and your case.
               </p>
               <Link
                 href="/contact"
@@ -953,7 +953,7 @@ export default function UnsecuredBusinessLoanSettlementClient() {
               <div className="space-y-2.5 text-xs">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>100% Legal Protection:</strong> Representation served directly to Bank Nodal Officers and SARB Committees under RBI frameworks.</span>
+                  <span><strong>Legal Protection:</strong> Representation served directly to Bank Nodal Officers and SARB Committees under RBI frameworks.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -962,10 +962,6 @@ export default function UnsecuredBusinessLoanSettlementClient() {
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span><strong>Official Stamped Sanctions:</strong> Every settlement verified by an authentic bank approval letter before payment.</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Trusted by 12,000+ business owners and borrowers across India.</span>
                 </div>
               </div>
             </div>

@@ -47,48 +47,11 @@ export default function LoanEMISettlementLawyerPage() {
                 "@id": "https://www.settleloans.in/best-loan-emi-settlement-lawyer#article",
                 "headline": "Hiring the Best Loan EMI Settlement Lawyer: Your Guide to Strategic Debt Relief",
                 "description": "An in-depth look at how a specialized lawyer can help you negotiate EMI settlements, stop bank harassment, and rebuild your financial life.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Content Vertical"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-loan-emi-settlement-lawyer#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-loan-emi-settlement-lawyer#product",
-                "name": "EMI Settlement Legal Defense",
-                "description": "Specialized legal services for negotiating loan EMI settlements and defending against aggressive bank recovery.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajiv K." },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "Dealing with 5 different loan EMIs was breaking me. The settlement lawyer at SettleLoans negotiated with all banks and got me a 50% waiver on total dues.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita B." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "The best decision I made was hiring a specialized lawyer. They stopped the recovery calls within 24 hours and settled my personal loan honorably.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -244,7 +207,6 @@ export default function LoanEMISettlementLawyerPage() {
                                 { id: "asset-protection", title: "Secured Asset Protection" },
                                 { id: "credit-rehabilitation", title: "Credit Rehabilitation" },
                                 { id: "settleloans-advantage", title: "The SettleLoans Difference" },
-                                { id: "case-studies", title: "Client Success Stories" },
                                 { id: "starting-process", title: "Beginning Your Settlement" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
@@ -447,58 +409,7 @@ export default function LoanEMISettlementLawyerPage() {
                             </div>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Financial Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Anand M.",
-                                        loc: "Mumbai",
-                                        type: "3 Credit Cards",
-                                        outcome: "₹18 Lakh Total Debt Settled for ₹5 Lakh",
-                                        story: "I lost my tech job and couldn't pay my cards. SettleLoans stopped the abusive calls from agents and negotiated a settlement that allowed me to restart my life."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Bangalore",
-                                        type: "Home Loan Dispute",
-                                        outcome: "Stayed Auction & Restructured",
-                                        story: "The bank tried to auction my home for a 3-month default. SettleLoans' lawyer challenged the notice in DRT and forced the bank to restructure my loan into lower EMIs."
-                                    },
-                                    {
-                                        name: "Kavita S.",
-                                        loc: "Delhi",
-                                        type: "Multiple PL & App Loans",
-                                        outcome: "Saved ₹12 Lakhs in Interest",
-                                        story: "I was in a debt trap where I took one loan to pay another. SettleLoans consolidated everything and negotiated one-time settlements for all. I am finally debt-free."
-                                    },
-                                    {
-                                        name: "Ravi G.",
-                                        loc: "Hyderabad",
-                                        type: "Business Loan (NBFC)",
-                                        outcome: "Harassment Stopped in 24 Hours",
-                                        story: "Multiple agents were coming to my shop daily. SettleLoans issued a legal notice and everything stopped instantly. They are true saviors."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="starting-process" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Beginning Your Path to Freedom</h2>

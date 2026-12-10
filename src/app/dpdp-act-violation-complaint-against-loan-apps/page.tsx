@@ -162,140 +162,16 @@ const jsonLdGraph = {
       "headline": "DPDP Act Violation Complaint Against Loan Apps Accessing Contacts: Legal Guide",
       "description": "An exhaustive statutory analysis of borrower data privacy rights against illegal phonebook access by fintech applications in India. Explains DPDP Act 2023 compliance, Data Protection Board procedures, RBI digital lending mandates, and cybercrime defense.",
       "image": "https://www.settleloans.in/images/infographics/dpdp-act-violation-complaint-against-loan-apps.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/dpdp-act-violation-complaint-against-loan-apps#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.facebook.com/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.linkedin.com/company/settleloans"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer support",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/dpdp-act-violation-complaint-against-loan-apps#service",
-      "name": "SettleLoans - Fintech Cyber Harassment Defense & DPDP Act Resolution",
-      "description": "Specialized cyber privacy defense and statutory debt resolution for borrowers subjected to illegal contact scraping, photo defamation, and predatory collection by digital lending applications across India.",
-      "url": "https://www.settleloans.in/dpdp-act-violation-complaint-against-loan-apps",
-      "image": "https://www.settleloans.in/images/infographics/dpdp-act-violation-complaint-against-loan-apps.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "An instant loan app accessed my contacts and made WhatsApp groups to threaten me. SettleLoans advocates served a swift legal notice under the DPDP Act 2023. The harassment stopped at once and my data was erased.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Venkatesh"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Multiple apps harassed my contacts with illegal demands. SettleLoans stepped in and alerted the partner NBFC fiduciaries under RBI and DPDP rules. They settled my debts cleanly without privacy breaches.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arjun Singhal"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Ashish Jhangra and his legal team gave stellar counsel when an app harassed my office. Their swift action under the DPDP Act and IT Act forced the lender to halt collection agents.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-08-20",
-          "reviewBody": "The legal notice from SettleLoans cited DPDP Section 6 and Section 8 violations. The NBFC nodal officer apologized for their agency's conduct and approved a fair compromise settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/dpdp-act-violation-complaint-against-loan-apps#faq",
@@ -467,7 +343,7 @@ export default function DpdpActViolationComplaintAgainstLoanAppsPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Direct Advocate Intervention.</strong> A legal Cease-and-Desist notice stops harassment at once. It also opens official bank settlement channels.</span>
+                  <span><strong>Direct Advocate Intervention.</strong> A legal Cease-and-Desist notice can stop harassment quickly. It also opens the lender&apos;s official settlement channels.</span>
                 </li>
               </ul>
             </div>
@@ -725,7 +601,7 @@ export default function DpdpActViolationComplaintAgainstLoanAppsPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                A DPDP legal notice alters the risk balance. The threat of a ₹250 Crore fine exceeds the loan balance. Lenders agree to a One-Time Settlement (OTS) with 40% to 70% waivers and data deletion.
+                A DPDP legal notice alters the risk balance. The threat of a ₹250 Crore fine exceeds the loan balance. Lenders may then be more open to a One-Time Settlement (OTS) and data deletion; the waiver depends on your case.
               </p>
             </section>
 
@@ -960,7 +836,7 @@ export default function DpdpActViolationComplaintAgainstLoanAppsPage() {
                   Can I Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

@@ -433,7 +433,7 @@ PAN: [Your PAN]`;
       question: "Does submitting a settlement letter stop bank recovery agent harassment immediately?",
       answer: (
         <p>
-          Submitting a formal written letter establishes your formal intent to resolve the debt lawfully under the <strong>RBI Fair Practices Code</strong>. Once submitted, you should inform collection agents that a formal OTS is pending before the bank&apos;s Credit Committee. If agents persist with abusive calls or unannounced visits, you can file a formal complaint with the Bank&apos;s Principal Nodal Officer and escalate to the <strong>RBI Integrated Banking Ombudsman</strong>.
+          Submitting a formal written letter establishes your formal intent to resolve the debt lawfully under the <strong>RBI Fair Practices Code</strong>. Once submitted, you should inform collection agents that a formal OTS is pending before the bank&apos;s Credit Committee. If agents persist with abusive calls or unannounced visits, you can file a formal complaint with the Bank&apos;s Principal Nodal Officer and escalate to the <strong>RBI Ombudsman</strong>.
         </p>
       )
     },
@@ -537,7 +537,7 @@ PAN: [Your PAN]`;
             <div className="hidden sm:block text-slate-600">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-[#1F5EFF]" />
-              <span className="text-slate-300">Updated: August 19, 2026</span>
+              <span className="text-slate-300">Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -622,7 +622,7 @@ PAN: [Your PAN]`;
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Non-Negotiable Safeguards:</strong> Never pay any settlement sum until you hold an official <strong>OTS Sanction Letter on bank letterhead</strong> and a written guarantee of a final <strong>No Dues Certificate (NDC)</strong>.
+                    <strong>Non-Negotiable Safeguards:</strong> Never pay any settlement sum until you hold an official <strong>OTS Sanction Letter on bank letterhead</strong> and a written commitment to issue a final <strong>No Dues Certificate (NDC)</strong>.
                   </span>
                 </li>
               </ul>
@@ -968,7 +968,7 @@ PAN: [Your PAN]`;
                 5. Crucial Supporting Documents to Attach with Your Settlement Letter
               </h2>
               <p className="text-base leading-relaxed mb-5 text-slate-700">
-                A settlement proposal without verifiable hardship evidence is almost universally rejected or categorized as a deliberate strategic default. To secure an approval with an optimal 40%–60% haircut, you must substantiate your claims with objective proof:
+                A settlement proposal without verifiable hardship evidence is almost universally rejected or categorized as a deliberate strategic default. To give your proposal the best chance of approval, you must substantiate your claims with objective proof:
               </p>
 
               <div className="my-8 overflow-x-auto">
@@ -1261,7 +1261,7 @@ PAN: [Your PAN]`;
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Statutory Dispute Escalation Portal for OTS Non-Compliance &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Statutory Dispute Escalation Portal for OTS Non-Compliance &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1410,7 +1410,7 @@ PAN: [Your PAN]`;
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal representations served directly to Bank Nodal Officers under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal representations served directly to Bank Nodal Officers under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

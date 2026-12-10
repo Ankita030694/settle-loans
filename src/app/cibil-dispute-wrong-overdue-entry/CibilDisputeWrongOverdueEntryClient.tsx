@@ -184,7 +184,7 @@ export default function CibilDisputeWrongOverdueEntryClient() {
       question: "Does disputing an error on CIBIL also correct it on Experian, Equifax, and CRIF High Mark?",
       answer: (
         <p>
-          <strong>No. India&apos;s four RBI-licensed credit bureaus operate entirely independent databases.</strong> While member banks are legally obligated to broadcast batch corrections across all four bureaus, discrepancies frequently persist due to staggered reporting schedules. Borrowers must lodge independent dispute filings across Experian, Equifax, and CRIF High Mark to guarantee universal score restoration.
+          <strong>No. India&apos;s four RBI-licensed credit bureaus operate entirely independent databases.</strong> While member banks are legally obligated to broadcast batch corrections across all four bureaus, discrepancies frequently persist due to staggered reporting schedules. Borrowers should lodge separate dispute filings with Experian, Equifax, and CRIF High Mark so that the correction is reflected in every bureau.
         </p>
       )
     }
@@ -279,7 +279,7 @@ export default function CibilDisputeWrongOverdueEntryClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </div>
           </div>
 
@@ -648,7 +648,7 @@ export default function CibilDisputeWrongOverdueEntryClient() {
               </div>
 
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                If the lending institution fails to rectify the error after escalation to the Principal Nodal Officer, you should immediately file a formal complaint under the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021</strong> via the online Complaint Management System (CMS) at <strong>cms.rbi.org.in</strong>. The RBI Ombudsman possesses quasi-judicial powers to issue binding directives against defaulting banks, enforce immediate credit report corrections, and award statutory delay compensation alongside damages for mental harassment.
+                If the lending institution fails to rectify the error after escalation to the Principal Nodal Officer, you can file a formal complaint under the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026</strong> (in force since 1 July 2026) via the online Complaint Management System (CMS) at <strong>cms.rbi.org.in</strong>, once 30 days have passed after your complaint to the bank. The Ombudsman can pass an award directing the bank to correct the reporting error.
               </p>
             </section>
 
@@ -813,13 +813,13 @@ export default function CibilDisputeWrongOverdueEntryClient() {
                   Settlement vs Consolidation
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Bajaj Finance Loan Settlement

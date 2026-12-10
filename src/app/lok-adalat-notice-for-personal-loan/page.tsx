@@ -53,35 +53,13 @@ const jsonLdGraph = {
       "headline": "Lok Adalat Notice for Personal Loan Default: Attendance Rules, Arrest Myths & Binding Settlement Guide",
       "description": "An exhaustive, forensic legal guide for Indian borrowers receiving Lok Adalat notices for personal loan defaults. Discover why attendance is voluntary, why no arrest warrants can be issued, how Section 21 of the Legal Services Authorities Act makes settlements final, and step-by-step negotiation tactics.",
       "image": "https://www.settleloans.in/images/infographics/lok-adalat-notice-for-personal-loan.jpg",
-      "datePublished": "2026-08-20T13:09:22+05:30",
-      "dateModified": "2026-08-20T13:09:22+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": "https://www.settleloans.in/lok-adalat-notice-for-personal-loan",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.settleloans.in/lok-adalat-notice-for-personal-loan#breadcrumb",
@@ -95,12 +73,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Lok Adalat Notice for Personal Loan",
           "item": "https://www.settleloans.in/lok-adalat-notice-for-personal-loan"
         }
@@ -147,7 +119,7 @@ const jsonLdGraph = {
           "name": "How much discount or waiver can I get on a personal loan in Lok Adalat?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Settlement discounts in Lok Adalat for unsecured personal loans typically range from 40% to 75% of the total outstanding demand, depending on the default vintage and hardship severity. Banks are generally willing to waive 100% of accumulated penal interest, late payment fines, and legal costs, while negotiating a significant haircut (20% to 50%) on the core principal amount if you can pay the agreed sum in a lump-sum or within 2 to 3 structured installments."
+            "text": "Settlement discounts in Lok Adalat for unsecured personal loans typically range from 40% to 75% of the total outstanding demand, depending on the default vintage and hardship severity. Banks are generally willing to waive 100% of accumulated penal interest, late payment fines, and legal costs, while negotiating a significant haircut (20% to 50%) on the core principal amount if you can pay the agreed sum in a lump-sum or within 2 to 3 structured installments. These are typical ranges, not promises; the final amount depends on the lender and your case."
           }
         },
         {
@@ -163,7 +135,7 @@ const jsonLdGraph = {
           "name": "Do I need to hire a lawyer to represent me at Lok Adalat?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "While hiring an advocate is not legally mandatory, having an experienced debt settlement advocate accompany you is strongly recommended. A specialized advocate ensures your financial hardship documents (ITR, medical records, job termination) are properly presented, protects you from aggressive bank representatives pressuring you into unrealistic payment schedules, and scrutinizes the final Award text to ensure zero hidden liabilities and guaranteed No Dues Certificate issuance."
+            "text": "While hiring an advocate is not legally mandatory, having an experienced debt settlement advocate accompany you is strongly recommended. A specialized advocate ensures your financial hardship documents (ITR, medical records, job termination) are properly presented, protects you from aggressive bank representatives pressuring you into unrealistic payment schedules, and scrutinizes the final Award text to check for hidden liabilities and make sure it provides for closure of the loan and issue of a No Dues Certificate."
           }
         },
         {
@@ -188,91 +160,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A genuine Lok Adalat notice is issued under the authority of the District Legal Services Authority (DLSA) or State Legal Services Authority (SLSA), contains a specific Pre-Litigation Case (PLC) Number, the date and venue of the District Court complex, and is served via Speed Post or official court notice. Fake notices sent by recovery agents often lack a PLC number, feature fabricated police stamps, threaten arrest within 24 hours, or demand payments directly to personal UPI handles."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/lok-adalat-notice-for-personal-loan#service",
-      "name": "SettleLoans - Lok Adalat Notice Legal Representation & Debt Settlement",
-      "description": "Specialized advocate representation at National Lok Adalat sessions, pre-litigation conciliation defense, and RBI-compliant One-Time Settlement (OTS) negotiations for personal loans across India.",
-      "url": "https://www.settleloans.in/lok-adalat-notice-for-personal-loan",
-      "image": "https://www.settleloans.in/images/infographics/lok-adalat-notice-for-personal-loan.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Patil"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "I was terrified when I received a National Lok Adalat notice for my ₹8.5 Lakh ICICI Bank personal loan default. SettleLoans explained that it was voluntary and accompanied me to the Pune District Court bench. Their advocate negotiated a final binding award of ₹3.2 Lakhs payable in 2 installments. Full decree received on the spot!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "Recovery agents were threatening me with police arrest citing a Lok Adalat notice on WhatsApp. SettleLoans advocates verified the notice, exposed the recovery agent harassment, and represented me before the DLSA bench in Chennai. We settled the ₹5 Lakh loan for ₹1.8 Lakhs with full No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Saxena"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "Outstanding legal assistance! When HDFC Bank sent a pre-litigation Lok Adalat summons in Delhi, SettleLoans prepared my medical hardship file and negotiated directly with the bank's Stressed Assets manager. Got a 62% waiver on total outstanding and closed the dispute permanently.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ankita Roy"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "The team at SettleLoans gave me clarity and confidence. They helped me understand Section 21 of the Legal Services Authorities Act, ensuring the Lok Adalat award clearly stated zero future liability. Received my official NDC from Axis Bank within 3 weeks of the hearing.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
           }
         }
       ]

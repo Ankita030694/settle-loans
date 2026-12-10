@@ -87,107 +87,14 @@ const jsonLdGraph = {
       "headline": "How Much Do Loan Settlement Companies Charge in India? (2026 Fee Guide, Pricing Models & Scam Warnings)",
       "description": "An exhaustive investigative guide into loan settlement company fee structures in India. Compare success fee vs enrolled debt models (10–20% of savings), upfront fee scam red flags, RBI fair practices, legal safeguards, and real calculation case studies.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-debt-settlement.jpg",
-      "datePublished": "2026-08-19T10:00:00+05:30",
-      "dateModified": "2026-08-19T10:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-fees#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-fees#product",
-      "name": "Debt Settlement Legal Advisory & Fee Evaluation Services",
-      "description": "Transparent, success-linked loan settlement legal representation, anti-harassment protection, and OTS negotiation for borrowers facing financial distress across India.",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-debt-settlement.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Nambiar"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "I was quoted ₹1.5 Lakhs upfront by a shady debt relief agency in Mumbai. Luckily, I consulted SettleLoans. They explained the transparent 15% success-on-savings model, halted recovery agent harassment within 48 hours, and settled my ₹8.5 Lakhs personal loan for ₹3.4 Lakhs. I saved over ₹5 Lakhs net!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "Total transparency from day one. No hidden costs or false promises about CIBIL. SettleLoans charged their success fee only after ICICI Bank issued the official OTS sanction letter. Outstanding legal defense.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikram Rathore"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "As a small business owner with personal credit card debt of ₹14 Lakhs, I was terrified of upfront fee scams. SettleLoans advocates handled everything ethically under Indian Contract Act norms. Settled at 42% of total dues.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Their fee calculator was spot on. Paid a nominal legal retainer and the success fee only after receiving my final No Dues Certificate. Saved me from severe court litigation and predatory collection agents.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -275,21 +182,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

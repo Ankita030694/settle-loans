@@ -117,120 +117,14 @@ const jsonLdGraph = {
       "headline": "Personal Loan Taken for Trading Loss Settlement: How to Resolve F&O and Crypto Debt",
       "description": "A strategic legal and financial roadmap for resolving personal loan defaults triggered by derivatives trading and cryptocurrency market collapses under RBI compromise settlement frameworks.",
       "image": "https://www.settleloans.in/images/infographics/trading-crypto-loss-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/trading-crypto-loss-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/trading-crypto-loss-personal-loan-settlement#service",
-      "name": "SettleLoans - Trading & Crypto Debt Settlement Advisory",
-      "description": "Specialized legal defense and financial negotiation advisory for settling unsecured personal loans defaulted due to stock options (F&O) and cryptocurrency trading losses under official RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/trading-crypto-loss-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/trading-crypto-loss-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "I took three instant personal loans totaling ₹14 Lakhs to trade Nifty options and lost the entire capital in two expiry cycles. The monthly EMIs exceeded ₹45,000 while my net salary was ₹60,000. SettleLoans stepped in, audited my Zerodha P&L to construct a verifiable hardship dossier, stopped recovery calls to my workplace, and negotiated an official 52% OTS haircut. I received a zero-balance NDC from all three banks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "After losing ₹8.5 Lakhs of borrowed money in crypto futures during a market crash, I was receiving relentless harassment calls and a Section 25 PSSA notice. SettleLoans advocates drafted a robust legal reply establishing genuine financial insolvency without criminal intent. They represented me before the bank settlement committee and closed the loan for ₹3.8 Lakhs across two tranches.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Venkat"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "The psychological stress of trading debt is paralyzing. I took personal loans from HDFC and Bajaj Finance to cover previous trading debts, getting trapped in a ₹18 Lakh spiral. The legal team at SettleLoans gave me clarity, asserted my statutory rights under RBI Fair Practices Code, and negotiated a structured compromise settlement that saved my family from financial ruin.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Recovery agents were threatening to file an FIR for cheating because I used loan proceeds for stock trading. SettleLoans clarified the civil nature of loan default under the Indian Contract Act and sent a formal legal notice to the bank MD. The harassment ceased immediately, and we concluded a 48% settlement through National Lok Adalat.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -249,7 +143,7 @@ const jsonLdGraph = {
           "name": "How much haircut can I realistically negotiate on a trading loss personal loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under official RBI compromise settlement frameworks, unsecured personal loans in default past 120 to 180 days typically settle at a 40% to 60% haircut on the core principal balance. In addition, 100% of accrued penal interest, late fees, and automated mandate bounce penalties are completely waived, delivering overall debt relief often exceeding 55% to 70% of the inflated ledger claim."
+            "text": "Under the RBI compromise settlement framework, each lender applies its own board-approved policy. In cases we see, unsecured personal loans in default past 120 to 180 days often settle at a 40% to 60% haircut on the core principal balance, and accrued penal interest, late fees, and mandate bounce penalties are frequently waived. Amounts depend on the lender and your case, and nothing is guaranteed."
           }
         },
         {
@@ -305,7 +199,7 @@ const jsonLdGraph = {
           "name": "What must be verified in the bank's OTS Sanction Letter before transferring settlement funds?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The sanction letter must be issued on official bank letterhead with an authorized signatory stamp, state your exact loan account number and full name, specify the exact settlement amount and tranche dates, include an unambiguous clause extinguishing all residual balance claims, and guarantee the delivery of a stamped zero-balance No Dues Certificate (NDC) within 30 days."
+            "text": "The sanction letter must be issued on official bank letterhead with an authorized signatory stamp, state your exact loan account number and full name, specify the exact settlement amount and tranche dates, include an unambiguous clause extinguishing all residual balance claims, and commit in writing to deliver a stamped zero-balance No Dues Certificate (NDC) within a stated period, such as 30 days."
           }
         },
         {
@@ -318,21 +212,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -1074,13 +954,13 @@ export default function TradingCryptoLossPersonalLoanSettlementPage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹10 Lakh Loan Settlement
                 </Link>
                 <Link
-                  href="/5-lakh-personal-loan-settlement"
+                  href="/5-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹5 Lakh Loan Settlement

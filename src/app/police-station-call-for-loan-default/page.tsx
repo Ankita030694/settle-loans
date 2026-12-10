@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Calling From Police Station: Legal Rights, Fake Notice Verification & Anti-Extortion Guide",
       "description": "An exhaustive legal guide on handling recovery agents falsely claiming to call from police stations or crime branches. Explains civil debt distinctions, Supreme Court anti-harassment rulings, penal provisions for police impersonation, and advocate-led debt resolution.",
       "image": "https://www.settleloans.in/images/infographics/police-station-call-for-loan-default.jpg",
-      "datePublished": "2026-08-25T10:00:00+05:30",
-      "dateModified": "2026-08-25T10:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/police-station-call-for-loan-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/police-station-call-for-loan-default#service",
-      "name": "SettleLoans - Anti-Harassment Legal Defense & Debt Settlement Advisory",
-      "description": "Comprehensive legal advocacy, criminal complaint drafting against rogue recovery agencies, and institutional debt settlement negotiation for distressed borrowers facing harassment and unlawful intimidation in India.",
-      "url": "https://www.settleloans.in/police-station-call-for-loan-default",
-      "image": "https://www.settleloans.in/images/infographics/police-station-call-for-loan-default.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "A recovery agency claiming to be from the Crime Branch Cyber Cell in Mumbai sent fake arrest warrants on WhatsApp for a defaulted personal loan. SettleLoans stepped in immediately, verified that no FIR existed on CCTNS, and issued a criminal complaint notice under Section 384 and 419 IPC. The threatening calls stopped within 24 hours, and they negotiated a 55% OTS waiver directly with the bank.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Swaminathan"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "I was terrified when someone claiming to be a Sub-Inspector called my father threatening immediate arrest for an unpaid credit card. SettleLoans advocates took over all communications, reported the agency to the RBI Ombudsman, and handled the debt legally. We settled the ₹6.8 Lakh card balance for ₹2.6 Lakhs with an official bank sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Singhal"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "Third-party agents spoofed a local police station landline to intimidate me into paying exorbitant penal fees. SettleLoans drafted a formal complaint to the Cyber Cell and the Senior Superintendent of Police. Their legal team turned the tables on the lender and closed the loan account through an official Lok Adalat settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Received forged PDF documents with state police emblems demanding immediate UPI transfers. SettleLoans provided instant reassurance, drafted legal notices under Section 66D of the IT Act, and negotiated a structured compromise settlement with full zero-balance NDC closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -275,12 +169,12 @@ const jsonLdGraph = {
           "name": "What should I do immediately when receiving a fake police threat call for an overdue loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Remain calm and avoid arguing aggressively. Record the entire telephone conversation using an automatic call recorder. Save screenshots of all WhatsApp messages, caller profile photos, and forged documents. State clearly: 'Loan default is a civil matter. Provide your GD number and send a formal summons under Section 41A CrPC to my registered address. I am recording this call for submission to the Cyber Cell and the RBI Banking Ombudsman.' Then contact a specialized debt defense advocate."
+            "text": "Remain calm and avoid arguing aggressively. Record the entire telephone conversation using an automatic call recorder. Save screenshots of all WhatsApp messages, caller profile photos, and forged documents. State clearly: 'Loan default is a civil matter. Provide your GD number and send a formal summons under Section 35(3) BNSS (formerly Section 41A CrPC) to my registered address. I am recording this call for submission to the Cyber Cell and the RBI Banking Ombudsman.' Then contact a specialized debt defense advocate."
           }
         },
         {
           "@type": "Question",
-          "name": "Can a bank or recovery agent file a cheating case under Section 420 IPC for simple loan default?",
+          "name": "Can a bank or recovery agent file a cheating case under Section 318(4) BNS (formerly Section 420 IPC) for simple loan default?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "To establish cheating under Section 420 IPC (or Section 318 BNS), the lender must prove fraudulent intention right from the inception of the loan (e.g., submitting forged PAN/salary slips). If you made initial EMI payments or defaulted due to genuine financial distress (job loss, business closure, medical crisis), the Supreme Court has ruled that default is purely civil and criminal cheating charges cannot be maintained."
@@ -312,29 +206,15 @@ const jsonLdGraph = {
         },
         {
           "@type": "Question",
-          "name": "What is the penalty if a bank fails to provide a No Dues Certificate after loan settlement?",
+          "name": "What can I do if a bank fails to provide a No Dues Certificate after loan settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders are legally required to issue an official No Dues Certificate and update all four credit bureaus (CIBIL, Experian, Equifax, CRIF) to reflect a zero balance within 30 days of receiving the final agreed settlement payment. Any unjustified delay mandates the bank to pay statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "No RBI rule sets a No Dues Certificate timeline or penalty for unsecured loans. RBI Circular RBI/2023-24/60 only covers the return of original property documents on secured loans (within 30 days of full repayment or settlement, with ₹5,000 per day for lender-caused delay). If your NDC is delayed, write to the bank's grievance officer with your settlement letter and payment proof, check that CIBIL, Experian, Equifax and CRIF show a zero balance, and if the complaint is not resolved within 30 days, approach the RBI Ombudsman at cms.rbi.org.in."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -346,7 +226,7 @@ const tocItems = [
   { id: 'police-intimidation-defense-roadmap', title: '5. Anti-Extortion & Resolution Visual Roadmap' },
   { id: 'how-to-verify-fir-and-station-jurisdiction', title: '6. How to Verify Real FIR Status & Expose Scams' },
   { id: 'filing-criminal-extortion-complaints', title: '7. Filing Extortion & Impersonation Complaints (IPC/BNS)' },
-  { id: 'remittance-rbi-ndc-mandate-cibil', title: '8. Remittance, RBI ₹0 NDC & Credit Recovery' },
+  { id: 'remittance-rbi-ndc-mandate-cibil', title: '8. Remittance, Written ₹0 NDC & Credit Recovery' },
   { id: 'harassment-defense-comparative-matrix', title: '9. Dispute Resolution & Defense Comparative Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -428,7 +308,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -506,7 +386,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Delivery:</strong> Following settlement fulfillment, RBI directives require lenders to deliver an official No Dues Certificate within 30 days under a ₹5,000 per day delay penalty.</span>
+                  <span><strong>Written ₹0 NDC:</strong> Following settlement fulfillment, insist on an official No Dues Certificate in writing; no RBI rule sets an NDC timeline for unsecured loans.</span>
                 </li>
               </ul>
             </div>
@@ -553,7 +433,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                     <span>Hridaya Ranjan Prasad Verma (2000)</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The Supreme Court established the definitive legal distinction between mere breach of contract and criminal cheating under Section 420 IPC. To sustain a criminal charge, fraudulent intention must exist at the very inception of the transaction.
+                    The Supreme Court established the definitive legal distinction between mere breach of contract and criminal cheating under Section 318(4) BNS (formerly Section 420 IPC). To sustain a criminal charge, fraudulent intention must exist at the very inception of the transaction.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border border-slate-200 bg-slate-50 space-y-2">
@@ -571,7 +451,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                     <span>Police Act, 1861 &amp; CCTNS Mandates</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Police officers are bound by state police manuals and the Police Act. Investigating commercial civil transactions without a formal magistrate reference under Section 156(3) CrPC is illegal and exposes police personnel to disciplinary inquiry and suspension.
+                    Police officers are bound by state police manuals and the Police Act. Investigating commercial civil transactions without a formal magistrate reference under Section 175(3) BNSS (formerly Section 156(3) CrPC) is illegal and exposes police personnel to disciplinary inquiry and suspension.
                   </p>
                 </div>
               </div>
@@ -614,7 +494,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                     <span>Red Flag 2: WhatsApp Delivery Without Speed Post or Registered Mail</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Legitimate judicial summonses and statutory police notices under Section 41A CrPC must be formally served in physical writing by an assigned process server or sent via registered Speed Post with an official acknowledgment card. Real police officers never send informal PDF attachments via disposable prepaid mobile numbers on WhatsApp.
+                    Legitimate judicial summonses and statutory police notices under Section 35(3) BNSS (formerly Section 41A CrPC) must be formally served in physical writing by an assigned process server or sent via registered Speed Post with an official acknowledgment card. Real police officers never send informal PDF attachments via disposable prepaid mobile numbers on WhatsApp.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border-l-4 border-blue-500 bg-slate-50 space-y-1">
@@ -632,7 +512,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                     <span>Red Flag 4: Territorial Jurisdiction Absurdities</span>
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    A borrower residing in Bengaluru will receive a threat call from an alleged <em>&quot;Rohini Crime Branch Police Station in Delhi&quot;</em> or <em>&quot;Khar Police Station in Mumbai&quot;</em>. Under Section 177 CrPC, criminal inquiries can only be initiated within the local jurisdiction where the alleged cause of action arose. A distant police station cannot initiate proceedings for an unsecured loan taken locally.
+                    A borrower residing in Bengaluru will receive a threat call from an alleged <em>&quot;Rohini Crime Branch Police Station in Delhi&quot;</em> or <em>&quot;Khar Police Station in Mumbai&quot;</em>. Under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 177 CrPC), criminal inquiries can only be initiated within the local jurisdiction where the alleged cause of action arose. A distant police station cannot initiate proceedings for an unsecured loan taken locally.
                   </p>
                 </div>
               </div>
@@ -746,7 +626,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Steps 3–4: RBI Violation &amp; Criminal Complaint</span>
-                  <span>Document violations under RBI Fair Practices Code; file formal criminal complaint under Sections 384 and 419 IPC against the agency.</span>
+                  <span>Document violations under RBI Fair Practices Code; file formal criminal complaint under Sections 308(2) and 319(2) BNS (formerly Sections 384 and 419 IPC) against the agency.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Step 5: Advocate-Led Bank Settlement</span>
@@ -788,10 +668,10 @@ export default function PoliceStationCallForLoanDefaultPage() {
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
                   <h4 className="font-bold text-slate-900 text-xs sm:text-sm flex items-center gap-2">
                     <span className="w-5 h-5 rounded-full bg-[#1F5EFF] text-white flex items-center justify-center text-xs">3</span>
-                    <span>Demand a Formal Section 41A CrPC Written Notice</span>
+                    <span>Demand a Formal Section 35(3) BNSS (formerly Section 41A CrPC) Written Notice</span>
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    State clearly on the call: <em>&quot;Under Section 41A of the Code of Criminal Procedure, please issue a formal written notice signed by the Station House Officer (SHO) and dispatch it to my registered postal address. I will appear with my legal counsel.&quot;</em> No collection agency can produce a lawful 41A notice for commercial loan defaults.
+                    State clearly on the call: <em>&quot;Under Section 35(3) of the Bharatiya Nagarik Suraksha Sanhita (formerly Section 41A of the Code of Criminal Procedure), please issue a formal written notice signed by the Station House Officer (SHO) and dispatch it to my registered postal address. I will appear with my legal counsel.&quot;</em> No collection agency can produce a lawful 41A notice for commercial loan defaults.
                   </p>
                 </div>
 
@@ -869,10 +749,10 @@ export default function PoliceStationCallForLoanDefaultPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, RBI ₹0 NDC Mandate & Credit Recovery */}
+            {/* Section 8: Remittance, Written ₹0 NDC & Credit Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Loan Remittance Protocols, RBI No Dues Certificate (NDC) Mandate &amp; CIBIL Bureau Restoration
+                8. Loan Remittance Protocols, Written No Dues Certificate (NDC) &amp; CIBIL Bureau Restoration
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Once advocate representation halts police impersonation threats and transitions the dispute into legitimate One-Time Settlement (OTS) negotiations, executing the settlement cleanly is essential to prevent future disputes.
@@ -896,7 +776,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <BadgePercent className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>RBI 30-Day Mandatory NDC Rule:</strong> Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated commercial banks and NBFCs must issue a zero-balance <strong>No Dues Certificate (NDC)</strong> within 30 calendar days of settlement completion. Any delay entitles the borrower to statutory compensation of <strong>₹5,000 per day of delay</strong>.</span>
+                  <span><strong>What RBI Circular RBI/2023-24/60 Covers:</strong> It requires banks and NBFCs to return original property documents on secured loans within 30 days of full repayment or settlement, with <strong>₹5,000 per day</strong> compensation for lender-caused delay. It sets no timeline for a zero-balance <strong>No Dues Certificate (NDC)</strong> on unsecured loans, so get the NDC commitment in writing.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <BadgePercent className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />

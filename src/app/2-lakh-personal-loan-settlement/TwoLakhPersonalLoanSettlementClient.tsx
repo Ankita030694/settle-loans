@@ -272,7 +272,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -568,7 +568,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Takeaway:</strong> A ₹2 Lakh unsecured loan default qualifies for a 50%–70% OTS waiver under RBI IRACP provisioning rules.</span>
+                    <span><strong>Key Takeaway:</strong> A ₹2 Lakh unsecured loan default may be eligible for an OTS waiver, which lenders assess against RBI IRACP provisioning rules; the amount depends on the lender and your case.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -685,7 +685,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
                 To protect against fraud, borrowers must insist on an official <strong>OTS Sanction Letter</strong> printed on the bank&apos;s authorized letterhead, bearing the signature and seal of an authorized branch manager or SARB official. The document must explicitly specify the exact settlement amount, payment deadlines, and contain an unambiguous clause affirming that upon receipt of the settlement sum, all remaining principal, interest, and charges stand fully waived and the loan account will be closed.
               </p>
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                Additionally, under <strong>RBI Circular RBI/2023-24/60</strong>, regulated financial entities are legally obligated to release a formal <strong>₹0 No Dues Certificate (NDC) / Loan Closure Certificate</strong> within <strong>30 calendar days</strong> of receiving the final settlement tranche. Any unexcused delay by the bank triggers statutory penalty compensation of ₹5,000 per day payable directly to the borrower.
+                For an unsecured personal loan, there is <strong>no RBI-mandated timeline</strong> for issuing a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final tranche, and check your credit report to confirm the account is updated. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
               </p>
             </section>
 
@@ -788,7 +788,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Official Portal for Coercive Recovery &amp; Settlement Non-Compliance Grievances
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Official Portal for Coercive Recovery &amp; Settlement Non-Compliance Grievances
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -824,13 +824,13 @@ export default function TwoLakhPersonalLoanSettlementClient() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/5-lakh-personal-loan-settlement"
+                  href="/5-lakhs-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   5 Lakh Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/10-lakh-personal-loan-settlement"
+                  href="/10-lakhs-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   10 Lakh Personal Loan Settlement
@@ -910,7 +910,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,850+ successful bank compromise negotiations across SBI, HDFC Bank, ICICI, Axis Bank, and leading NBFCs. He specializes in retail banking NPA haircuts, SARB conciliation, and borrower legal defense under RBI Master Directions.
+                Ashish has led bank compromise negotiations across SBI, HDFC Bank, ICICI, Axis Bank, and leading NBFCs. He specializes in retail banking NPA haircuts, SARB conciliation, and borrower legal defense under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -978,7 +978,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete end-to-end tracking until your formal No Dues Certificate is delivered and CIBIL status is updated.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your No Dues Certificate request and CIBIL status update after the final payment.
                   </span>
                 </li>
               </ul>

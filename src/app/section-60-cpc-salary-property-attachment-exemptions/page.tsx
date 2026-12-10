@@ -128,120 +128,14 @@ const jsonLdGraph = {
       "headline": "Section 60 CPC Property & Salary Attachment Exemptions: Complete Legal Shield Against Bank Civil Execution",
       "description": "An exhaustive statutory analysis of Section 60 of the Code of Civil Procedure, 1908. Details non-attachable assets, wage garnishment limits, Stridhan protections, PF/Gratuity immunity, and bank compromise settlement mechanisms.",
       "image": "https://www.settleloans.in/images/infographics/section-60-cpc-salary-property-attachment-exemptions.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/section-60-cpc-salary-property-attachment-exemptions#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/section-60-cpc-salary-property-attachment-exemptions#service",
-      "name": "SettleLoans - Civil Debt Defense & Attachment Exemption Advisory",
-      "description": "Specialized legal defense against bank civil execution proceedings, Order XXI attachment orders, salary garnishment threats, and advocate-led One-Time Settlement (OTS) structuring.",
-      "url": "https://www.settleloans.in/section-60-cpc-salary-property-attachment-exemptions",
-      "image": "https://www.settleloans.in/images/infographics/section-60-cpc-salary-property-attachment-exemptions.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kailash Narang"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "A private bank obtained an ex-parte civil decree for a ₹14 Lakh business loan default and threatened to attach my wife's gold jewellery and my provident fund. SettleLoans advocates filed an immediate objection under Section 60 CPC, demonstrating the Stridhan status of the jewellery and absolute statutory immunity of PF. The executing court stayed the warrant, and the bank settled at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Deshmukh"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Recovery agents sent fake court execution notices claiming they would attach 100% of my private company salary and seize my ancestral agricultural tools. SettleLoans stepped in, cited Section 60(1)(b) and Section 60(1)(i) CPC salary caps, and served a cease-and-desist notice on the bank's Nodal Officer. The harassment stopped immediately.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Following the demise of my husband, an NBFC filed an execution petition trying to attach his Life Insurance Policy proceeds and family pension for an unsecured personal loan. SettleLoans advocates invoked Section 60(1)(g) and (ka) CPC, proving total exemption of insurance money and pensions. The petition was dismissed with costs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arunabh Sengupta"
-          },
-          "datePublished": "2026-08-15",
-          "reviewBody": "I was sued under Order 37 CPC by a leading bank for ₹8.5 Lakhs credit card debt. SettleLoans drafted a rock-solid leave to defend and later represented me in Lok Adalat, settling the entire outstanding for ₹3.2 Lakhs with an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -316,7 +210,7 @@ const jsonLdGraph = {
           "name": "How can a borrower stop court execution proceedings and resolve the debt?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Borrowers can engage debt defense advocates to file Section 60 CPC exemption objections, apply for stay of execution under Order XXI Rule 26 CPC, and simultaneously initiate negotiations for an advocate-led One-Time Settlement (OTS) to settle the account at a 45% to 65% principal haircut."
+            "text": "Borrowers can engage debt defense advocates to file Section 60 CPC exemption objections, apply for stay of execution under Order XXI Rule 26 CPC, and simultaneously initiate negotiations for an advocate-led One-Time Settlement (OTS). Any principal haircut depends on the lender and the case."
           }
         },
         {
@@ -324,26 +218,12 @@ const jsonLdGraph = {
           "name": "What timeline does the RBI mandate for releasing a No Dues Certificate after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated lenders must issue an official No Dues Certificate (NDC) and update credit bureau records to reflect a zero balance within 30 calendar days of receiving the agreed settlement amount. Any delay beyond 30 days incurs a mandatory statutory compensation of ₹5,000 per day payable to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return original property documents within 30 days of full repayment or settlement, with ₹5,000 per day compensation for lender-caused delay. For unsecured loans, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -354,8 +234,8 @@ const tocItems = [
   { id: 'bank-accounting-npv-recovery-formula', title: '4. Bank NPA Accounting & NPV Settlement Formula' },
   { id: 'section-60-visual-roadmap', title: '5. Visual Shield & Resolution Roadmap' },
   { id: 'four-stage-advocate-defense-protocol', title: '6. 4-Stage Advocate Defense Protocol' },
-  { id: 'confidential-ots-structuring', title: '7. Discretionary 45%–65% OTS Structuring' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'confidential-ots-structuring', title: '7. Discretionary OTS Structuring' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-legal-matrix', title: '9. Comparative Matrix: Threats vs. Lawful Attachment' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -437,7 +317,7 @@ export default function Section60CpcExemptionsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -489,6 +369,10 @@ export default function Section60CpcExemptionsPage() {
 
           {/* Middle Column: Editorial Content Body */}
           <main className="blog-content w-full bg-white space-y-10 min-w-0">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Section 60 CPC limits what a bank can attach after winning a civil court decree. The first ₹1,000 of salary and two-thirds of the rest are exempt (Section 60(1)(i)), as are necessary clothing, cooking vessels, bedding, artisans&apos; tools, provident fund and pensions. Salary attached for 24 months becomes exempt for the next 12 months.</p>
+            </div>
             
             {/* Top Key Takeaways Box */}
             <div className="bg-blue-50/80 border border-blue-200 rounded-2xl p-5 sm:p-6 shadow-sm">
@@ -515,7 +399,7 @@ export default function Section60CpcExemptionsPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Compromise Settlement Leverage:</strong> Because civil court execution takes 2 to 4 years and yields capped recoveries, banks routinely agree to advocate-led One-Time Settlements (OTS) at 45% to 65% principal haircuts backed by official ₹0 No Dues Certificates.</span>
+                  <span><strong>Compromise Settlement Leverage:</strong> Because civil court execution takes 2 to 4 years and yields capped recoveries, banks often consider advocate-led One-Time Settlements (OTS). The haircut depends on the lender and your case, and every settlement should be backed by a written No Dues Certificate.</span>
                 </li>
               </ul>
             </div>
@@ -761,7 +645,7 @@ export default function Section60CpcExemptionsPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                When a bank compares the discounted present value of multi-year litigation against an immediate upfront lump-sum recovery of 35% to 55% via a structured One-Time Settlement (OTS), the financial committee will almost always approve the settlement to release locked capital and purge bad debts from its balance sheet.
+                When a bank compares the discounted present value of multi-year litigation against an immediate upfront lump-sum recovery of 35% to 55% via a structured One-Time Settlement (OTS), the financial committee will often approve the settlement to release locked capital and purge bad debts from its balance sheet.
               </p>
             </section>
 
@@ -796,7 +680,7 @@ export default function Section60CpcExemptionsPage() {
                   <span>Protect livelihood assets and leverage the bank&apos;s NPA provisioning burden to force realistic OTS compromise values.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Pillar 5: Advocate-Led 55% OTS &amp; ₹0 NDC</span>
+                  <span className="font-bold text-slate-900 block mb-1">Pillar 5: Advocate-Led OTS &amp; Written NDC</span>
                   <span>Conclude institutional compromise settlement with official bank-stamped zero-balance No Dues Certificate.</span>
                 </div>
               </div>
@@ -842,7 +726,7 @@ export default function Section60CpcExemptionsPage() {
             {/* Section 7: Confidential 45%-65% OTS Structuring */}
             <section id="confidential-ots-structuring" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                7. Negotiating a Discretionary 45%–65% One-Time Settlement (OTS)
+                7. Negotiating a Discretionary One-Time Settlement (OTS)
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The ultimate goal of debt defense is permanently extinguishing civil liability through an institutional <strong>One-Time Settlement (OTS)</strong>. An OTS is a consensual, legally binding compromise contract wherein the lender accepts a discounted lump sum or structured installment payment to close the loan account in full and final satisfaction of all claims.
@@ -858,7 +742,7 @@ export default function Section60CpcExemptionsPage() {
                     <span>Deep Principal Haircuts</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    We secure complete 100% waivers of all accumulated penal interest, late fees, and legal expenses, alongside a <strong>45% to 65% reduction on the principal ledger balance</strong> based on default vintage.
+                    We negotiate for waivers of accumulated penal interest, late fees, and legal expenses, and for a <strong>reduction on the principal ledger balance</strong> based on default vintage. Outcomes depend on the lender and your case, and nothing is guaranteed.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -894,7 +778,7 @@ export default function Section60CpcExemptionsPage() {
             {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Sanction Letter Forensics, Direct Remittance, RBI ₹0 NDC Mandate &amp; Bureau Trajectory
+                8. Sanction Letter Forensics, Direct Remittance, No Dues Certificate &amp; Bureau Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A critical hazard in loan resolution is falling victim to unauthorized settlement promises manufactured by rogue recovery agents. Unscrupulous tele-callers frequently fabricate fake discount letters to collect partial payments that are subsequently misapplied toward overdue penal fees rather than settling the loan. Borrowers must never disburse settlement funds until the approval letter passes rigorous forensic verification.
@@ -916,10 +800,10 @@ export default function Section60CpcExemptionsPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: Property Documents and Your NDC</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, all commercial banks and NBFCs are legally mandated to deliver a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and update credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving the agreed settlement sum. If a bank fails to issue the NDC within 30 days, the lender is legally required to pay a mandatory statutory penalty of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                  For a secured loan, <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) requires the lender to return original movable or immovable property documents within <strong>30 days</strong> of full repayment or settlement, and to pay <strong>₹5,000 for each day of delay</strong> caused by the lender. For an unsecured loan there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, so insist on a written settlement letter and closure or NDC confirmation, and check that CIBIL, Experian, Equifax and CRIF High Mark show the account as closed.
                 </p>
               </div>
 
@@ -992,7 +876,7 @@ export default function Section60CpcExemptionsPage() {
                   10. SettleLoans Legal Defense &amp; Debt Resolution Advisory
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Defending borrowers against aggressive banking litigation requires seasoned legal advocates who master the nuances of Section 60 CPC statutory exemptions, Order XXI execution procedures, Reserve Bank of India Fair Practices Codes, and institutional debt restructuring. SettleLoans provides complete, confidential legal protection across India: serving formal cease-and-desist notices to stop harassment, filing Section 60 CPC exemption briefs before civil courts, escalating violations to the RBI Banking Ombudsman, and negotiating directly with bank zonal committees to secure 45% to 65% principal haircuts backed by official No Dues Certificates.
+                  Defending borrowers against aggressive banking litigation requires seasoned legal advocates who master the nuances of Section 60 CPC statutory exemptions, Order XXI execution procedures, Reserve Bank of India Fair Practices Codes, and institutional debt restructuring. SettleLoans provides complete, confidential legal protection across India: serving formal cease-and-desist notices to stop harassment, filing Section 60 CPC exemption briefs before civil courts, escalating violations to the RBI Ombudsman, and negotiating directly with bank zonal committees for principal reductions backed by written No Dues Certificates.
                 </p>
               </div>
 
@@ -1195,7 +1079,7 @@ export default function Section60CpcExemptionsPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Are Banks Threatening Court Attachment?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not let recovery agents intimidate your family or threaten to attach your salary. Retain senior civil debt advocates to invoke Section 60 CPC exemptions and negotiate a 45%–65% OTS.
+                Do not let recovery agents intimidate your family or threaten to attach your salary. Retain senior civil debt advocates to invoke Section 60 CPC exemptions and negotiate an OTS that fits your case.
               </p>
               <Link
                 href="/contact"

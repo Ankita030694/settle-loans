@@ -43,20 +43,10 @@ export default function TimeBarredDebtPage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Time-Barred Debts: What is the Limitation Period for Loan Recovery in India?",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-05-15T08:00:00+08:00",
-      "dateModified": "2024-05-15T08:00:00+08:00"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-21",
+      "dateModified": "2026-11-09"
     },
     {
       "@context": "https://schema.org",
@@ -143,67 +133,6 @@ export default function TimeBarredDebtPage() {
           }
         }
       ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Legal Consultation for Time-Barred Debt Defense",
-      "description": "Expert legal assistance to stop harassment and defend against illegal recovery of time-barred loans in India.",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "128"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rahul S."
-          },
-          "reviewBody": "My personal loan was 4 years old, and agents were threatening a lawsuit. SettleLoan helped me prove it was a time-barred debt, and the harassment stopped completely!"
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Neha K."
-          },
-          "reviewBody": "I almost paid ₹500 to a recovery agent just to get rid of them. Thank god I consulted with the legal team here first. They explained how that would have reset my 3-year clock."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "4.8"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Vikas M."
-          },
-          "reviewBody": "Excellent guidance on the Limitation Act. The advocates were extremely knowledgeable and handled the bank's fake legal notices flawlessly."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Priya D."
-          },
-          "reviewBody": "Highly recommend them if you have old debts. I was living in fear for years until they showed me my legal rights against time-barred recoveries."
-        }
-      ]
     }
   ];
 
@@ -218,7 +147,6 @@ export default function TimeBarredDebtPage() {
     { id: 'how-the-clock-resets', title: 'How Borrowers Reset the Clock' },
     { id: 'token-payments', title: '1. Making a Token Payment' },
     { id: 'written-acknowledgment', title: '2. Written Acknowledgment' },
-    { id: 'success-stories', title: 'Success Stories' },
     { id: 'faqs', title: 'FAQs' },
   ];
 
@@ -417,45 +345,7 @@ export default function TimeBarredDebtPage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
-                Success Stories: Stopping Harassment on Time-Barred Debts
-              </h2>
-              
-              <div className="grid sm:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RS
-                    </div>
-                    <div className="flex text-yellow-400">
-                      ★★★★★
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"A bank was harassing me for a 4.5-year-old personal loan. SettleLoan advocates sent a legal notice proving the debt was time-barred. The agents vanished overnight!"</p>
-                  <div className="flex gap-2">
-                    <span className="text-xs font-bold px-3 py-1 bg-red-100 text-red-700 rounded-full">Old Debt: ₹4.5L</span>
-                    <span className="text-xs font-bold px-3 py-1 bg-green-100 text-green-700 rounded-full">Result: Harassment Stopped</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      NK
-                    </div>
-                    <div className="flex text-yellow-400">
-                      ★★★★★
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"I was about to pay ₹500 to a recovery agent to buy some time. SettleLoan warned me that it would reset the 3-year clock. Their legal advice saved me from a massive trap."</p>
-                  <div className="flex gap-2">
-                    <span className="text-xs font-bold px-3 py-1 bg-red-100 text-red-700 rounded-full">Old Debt: ₹8L</span>
-                    <span className="text-xs font-bold px-3 py-1 bg-green-100 text-green-700 rounded-full">Result: Clock Never Reset</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

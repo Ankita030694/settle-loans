@@ -52,20 +52,10 @@ export default function RecoveryAgentHarassmentGuide() {
         "@type": "Article",
         "@id": "https://www.settleloans.in/how-recovery-agents-get-your-number-when-friend-defaults#article",
         "headline": "How Recovery Agents Get Your Details and How to Stop Harassment",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-01",
-        "dateModified": "2024-03-01",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-27",
+        "dateModified": "2026-12-10",
         "description": "Learn the technical and legal reasons why recovery agents call you for someone else's debt and the RBI rules that protect you.",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-recovery-agents-get-your-number-when-friend-defaults#webpage" }
       },
@@ -277,7 +267,6 @@ export default function RecoveryAgentHarassmentGuide() {
                   { id: "rbi-2026-deep-dive", title: "RBI 2026: The New Shield" },
                   { id: "legal-remedies", title: "Legal Remedies & Injunctions" },
                   { id: "fir-guide", title: "The FIR Guide: Police Action" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "FAQs" }
                 ]}
               />
@@ -549,7 +538,7 @@ export default function RecoveryAgentHarassmentGuide() {
             <section id="future-recovery" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Future of Recovery: The 2026 RBI Rules</h2>
               <p className="text-lg leading-relaxed mb-6">
-                The RBI has proposed even stricter rules starting July 1, 2026. These include:
+                After drafts in February and May 2026, RBI issued final recovery directions on 6 August 2026. They take effect on 1 January 2027; until then the existing rules (including the 8 AM to 7 PM calling window from the 12 August 2022 circular) apply. Key points include:
               </p>
               <div className="space-y-4">
                 <div className="p-6 border border-gray-100 rounded-3xl bg-gray-50 flex items-center">
@@ -558,7 +547,7 @@ export default function RecoveryAgentHarassmentGuide() {
                 </div>
                 <div className="p-6 border border-gray-100 rounded-3xl bg-gray-50 flex items-center">
                   <div className="w-4 h-4 rounded-full bg-[#1F5EFF] mr-4 flex-shrink-0"></div>
-                  <p className="text-gray-800"><strong>No Calling on Holidays:</strong> A complete ban on recovery calls during festivals, national holidays, and family emergencies like deaths.</p>
+                  <p className="text-gray-800"><strong>Contact Hours and Call Records:</strong> Contact only between 8 AM and 7 PM unless you authorise otherwise, with recovery calls recorded and kept for 6 months.</p>
                 </div>
                 <div className="p-6 border border-gray-100 rounded-3xl bg-gray-50 flex items-center">
                   <div className="w-4 h-4 rounded-full bg-[#1F5EFF] mr-4 flex-shrink-0"></div>
@@ -587,7 +576,7 @@ export default function RecoveryAgentHarassmentGuide() {
                 </div>
                 <div className="p-8 bg-black text-white rounded-3xl">
                   <h3 className="text-xl font-bold mb-4 text-[#1F5EFF]">Level 4: Police FIR</h3>
-                  <p className="text-sm opacity-80 leading-relaxed">For threats of violence or trespass, go to the local police station and file an FIR under IPC Section 506 (Criminal Intimidation).</p>
+                  <p className="text-sm opacity-80 leading-relaxed">For threats of violence or trespass, go to the local police station and file an FIR under Section 351(2) BNS (formerly IPC Section 506) (Criminal Intimidation).</p>
                 </div>
               </div>
             </section>
@@ -610,7 +599,7 @@ export default function RecoveryAgentHarassmentGuide() {
                   </li>
                    <li className="flex items-start">
                     <span className="text-[#1F5EFF] mr-3 font-bold text-xl">🛡</span>
-                    <span><strong>Settlement Negotiation:</strong> If your friend wants to pay, we negotiate a 40-70% waiver to close the case legally and stop the calling machine.</span>
+                    <span><strong>Settlement Negotiation:</strong> If your friend wants to pay, we negotiate a settlement waiver to close the case legally and stop the calling machine.</span>
                   </li>
                 </ul>
               </div>
@@ -720,7 +709,7 @@ export default function RecoveryAgentHarassmentGuide() {
             <section id="fir-guide" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">The FIR Guide: Taking Criminal Action</h2>
               <p className="text-lg leading-relaxed mb-6">
-                When harassment crosses the line into threats of physical violence, trespassing at your home or office, or character assassination (morphing photos), it is no longer a civil matter. It is a crime under the Indian Penal Code (IPC).
+                When harassment crosses the line into threats of physical violence, trespassing at your home or office, or character assassination (morphing photos), it is no longer a civil matter. It is a crime under the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024.
               </p>
               <div className="bg-red-900 text-white rounded-[40px] p-12 shadow-2xl">
                 <h3 className="text-2xl font-black mb-6 text-red-500 flex items-center">
@@ -732,8 +721,8 @@ export default function RecoveryAgentHarassmentGuide() {
                     <p className="text-sm opacity-80 leading-relaxed">Write a formal letter to the Senior Inspector of your local Police Station. Detail the phone numbers, the names used by agents, and the specific threats made. Attach call recordings on a pen drive or CD.</p>
                   </div>
                   <div className="border-b border-white/10 pb-6">
-                    <h4 className="font-bold text-lg mb-2 underline decoration-red-500">Step 2: Relevant IPC Sections</h4>
-                    <p className="text-sm opacity-80 leading-relaxed">Ensure your complaint mentions <strong>Section 503/506</strong> (Criminal Intimidation), <strong>Section 509</strong> (Outraging Modesty, if applicable), and <strong>Section 354C/66E IT Act</strong> (Voyeurism/Privacy violation).</p>
+                    <h4 className="font-bold text-lg mb-2 underline decoration-red-500">Step 2: Relevant BNS Sections</h4>
+                    <p className="text-sm opacity-80 leading-relaxed">Ensure your complaint mentions <strong>Sections 351(1) to 351(3) BNS (formerly Sections 503/506 IPC)</strong> (Criminal Intimidation), <strong>Section 79 BNS (formerly Section 509 IPC)</strong> (Insulting the modesty of a woman, if applicable), the corresponding BNS provision on voyeurism (formerly Section 354C IPC), and <strong>Section 66E IT Act</strong> (Privacy violation).</p>
                   </div>
                   <div className="border-b border-white/10 pb-6">
                     <h4 className="font-bold text-lg mb-2 underline decoration-red-500">Step 3: Demand a CSR or FIR</h4>
@@ -746,41 +735,7 @@ export default function RecoveryAgentHarassmentGuide() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Reviews & Testimonials</h2>
-              <div className="grid gap-8">
-                {[
-                  { 
-                    name: "Rahul Verma", 
-                    role: "Software Engineer", 
-                    text: "An agent was calling me 50 times a day for a cousin's loan. They even threatened to call my HR. SettleLoans helped me file an RBI Ombudsman complaint, and within 48 hours, I got an apology email from the bank's Nodal Officer.",
-                    rating: 5
-                  },
-                  { 
-                    name: "Deepa Nair", 
-                    role: "Homemaker", 
-                    text: "They added me to a WhatsApp group with relatives I hadn't seen in years. It was so embarrassing. SettleLoans' legal team sent a notice to the collection agency, and the calls stopped immediately.",
-                    rating: 5
-                  }
-                ].map((testimonial, idx) => (
-                  <div key={idx} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-lg transition-all">
-                    <div className="flex items-center mb-6">
-                      <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center font-black text-xl mr-4">
-                        {testimonial.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-black text-xl text-gray-900">{testimonial.name}</h3>
-                        <p className="text-gray-500 text-sm">{testimonial.role}</p>
-                      </div>
-                      <div className="ml-auto flex text-yellow-400">
-                        {Array(testimonial.rating).fill(0).map((_, i) => <span key={i}>★</span>)}
-                      </div>
-                    </div>
-                    <p className="text-gray-700 italic text-lg leading-relaxed">"{testimonial.text}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>
@@ -808,7 +763,7 @@ export default function RecoveryAgentHarassmentGuide() {
 
             <div className="mt-20 p-10 bg-black rounded-3xl text-center">
                <h3 className="text-3xl font-black text-white mb-6">End the Harassment Today</h3>
-               <p className="text-[#DEDEDE] mb-8 max-w-xl mx-auto opacity-80">Join 50,000+ Indians who have reclaimed their peace of mind with SettleLoans. No more calls, no more threats. Just legal freedom.</p>
+               <p className="text-[#DEDEDE] mb-8 max-w-xl mx-auto opacity-80">Get legal help from SettleLoans to deal with recovery calls and threats, and to settle the debt behind them.</p>
                <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all shadow-xl text-xl">
                  Get a Free Consultation
                </Link>

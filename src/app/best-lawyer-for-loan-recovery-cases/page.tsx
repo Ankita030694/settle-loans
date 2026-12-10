@@ -53,42 +53,11 @@ export default function LoanRecoveryCasesPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-cases#article",
                 "headline": "Best Lawyer for Loan Recovery: Advanced Strategies for Lenders and Creditors in India",
                 "description": "Comprehensive legal guide on the loan recovery process, from demand notices to execution of stays and property auctions under SARFAESI and CPC.",
-                "author": { "@type": "Organization", "name": "SettleLoans Recovery Litigation Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-cases#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-cases#product",
-                "name": "Professional Loan Recovery Legal Service",
-                "description": "Comprehensive lender-side legal representation for recovering bad debts through fast-track courts and specialized recovery tribunals.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2560"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Rathore" },
-                        "datePublished": "2024-02-01",
-                        "reviewBody": "We recovered a legacy debt of 5 Crores within 8 months using their Order 37 summary suit strategy. They are the best in the business.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita Desai" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans handled our 138 NI Act cases across four states with absolute professionalism. Their network is incredible.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -125,7 +94,6 @@ export default function LoanRecoveryCasesPage() {
         { id: "asset-tracing", title: "Tracing & Attachment" },
         { id: "execution-decree", title: "Enforcing Judgments" },
         { id: "why-heavy-hitting", title: "The Litigation Advantage" },
-        { id: "success-stories", title: "Lender Case Studies" },
         { id: "recovery-faq", title: "Recovery Intelligence" }
     ];
 
@@ -346,60 +314,7 @@ export default function LoanRecoveryCasesPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Victory Reports: Notable Loan Recovery Successes
-                            </h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram Rathore",
-                                        loc: "Bangalore",
-                                        type: "Inter-Corporate Debt",
-                                        outcome: "5 Crore Recovered",
-                                        story: "An associate company defaulted on a loan. SettleLoans filed a Summary Suit and obtained an attachment order on their inventory within 6 weeks. The company settled the full amount plus interest."
-                                    },
-                                    {
-                                        name: "Anita Desai",
-                                        loc: "Surat",
-                                        type: "Cheque Bounce (138 NI)",
-                                        outcome: "Non-Bailable Warrant issued",
-                                        story: "The borrower was evasive for 2 years. Through SettleLoans' persistent prosecution, a warrant was issued. The borrower's family cleared the 45 Lakh debt within 48 hours of the arrest warrant being served."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Chennai",
-                                        type: "Home Loan Recovery (SARFAESI)",
-                                        outcome: "Auction Successful",
-                                        story: "As a small financier, I was struggling with a defaulted mortgage. SettleLoans handled the 13(2) and 13(4) notices perfectly, stopping the borrower's stay attempt in DRT. Property was auctioned, and funds recovered."
-                                    },
-                                    {
-                                        name: "Kunal M.",
-                                        loc: "Gurgaon",
-                                        type: "Corporate IBC Action",
-                                        outcome: "Settled at NCLT Stage",
-                                        story: "We filed a Section 7 under IBC against a defaulting builder. Facing insolvency, the builder brought a white-knight investor and cleared our dues to keep the project alive."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="recovery-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

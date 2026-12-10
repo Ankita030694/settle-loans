@@ -185,7 +185,7 @@ export default function PersonalLoanSettlementPuneClient() {
       question: 'What must be verified in the bank OTS Sanction Letter before making payment?',
       answer: (
         <p>
-          Before transferring any settlement funds, you must verify five essential components: (1) The letter must be printed on official bank letterhead with an authorized signatory&apos;s physical or digital signature and branch stamp; (2) Your loan account number, PAN, and full name must be accurately detailed; (3) The exact negotiated settlement amount and installment schedule must match your agreement; (4) The letter must explicitly stipulate that payment fully extinguishes all outstanding claims; and (5) The bank must guarantee issuance of a <strong>₹0 No Dues Certificate (NDC) within 30 calendar days</strong>.
+          Before transferring any settlement funds, you must verify five essential components: (1) The letter must be printed on official bank letterhead with an authorized signatory&apos;s physical or digital signature and branch stamp; (2) Your loan account number, PAN, and full name must be accurately detailed; (3) The exact negotiated settlement amount and installment schedule must match your agreement; (4) The letter must explicitly stipulate that payment fully extinguishes all outstanding claims; and (5) The letter should commit to issuing a <strong>₹0 No Dues Certificate (NDC)</strong> within a stated period after the final payment.
         </p>
       ),
     },
@@ -254,7 +254,7 @@ export default function PersonalLoanSettlementPuneClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Struggling with multiple personal loan defaults, aggressive collection harassment, or court notices across Pune, Hinjewadi, Magarpatta, and PCMC? Discover how banking advocates shield your career, stop recovery intimidation, and negotiate 40%–70% One-Time Settlement waivers under RBI rules.
+            Struggling with multiple personal loan defaults, aggressive collection harassment, or court notices across Pune, Hinjewadi, Magarpatta, and PCMC? Discover how banking advocates shield your career, stop recovery intimidation, and negotiate One-Time Settlement waivers under RBI rules.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -265,7 +265,7 @@ export default function PersonalLoanSettlementPuneClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -374,7 +374,7 @@ export default function PersonalLoanSettlementPuneClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Mandatory ₹0 No Dues Certificate:</strong> Lenders must issue an authentic stamped No Dues Certificate within 30 days of settlement payment under RBI Circular RBI/2023-24/60, halting negative DPD counter updates in CIBIL.
+                    <strong>Written ₹0 No Dues Certificate:</strong> For unsecured loans there is no RBI-mandated NDC timeline (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a stamped No Dues Certificate in writing and check that CIBIL stops showing new overdue DPD.
                   </span>
                 </li>
               </ul>
@@ -562,7 +562,7 @@ export default function PersonalLoanSettlementPuneClient() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Takeaway:</strong> Pune borrowers can settle unsecured personal loans at 40%–70% waivers under RBI IRACP rules and obtain a stamped ₹0 NDC.</span>
+                    <span><strong>Key Takeaway:</strong> Pune borrowers may be able to settle unsecured personal loans through an OTS, which lenders assess against RBI IRACP rules, and should obtain a stamped ₹0 NDC; the amount depends on the lender and your case.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -745,7 +745,7 @@ export default function PersonalLoanSettlementPuneClient() {
               </div>
 
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated financial entities are legally obligated to issue a <strong>₹0 No Dues Certificate (NDC)</strong> and return all original security documents within <strong>30 calendar days</strong> of receiving full settlement funds. Any delay beyond 30 days entitles the borrower to statutory compensation of ₹5,00,0 per day of delay payable directly by the lending institution.
+                Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated financial entities must return all original movable/immovable property documents within <strong>30 calendar days</strong> of full repayment or settlement, and a delay beyond 30 days attributable to the lender entitles the borrower to compensation of ₹5,000 per day. For an unsecured personal loan there is no RBI-mandated timeline for a <strong>₹0 No Dues Certificate (NDC)</strong>, so insist on a written closure confirmation or NDC and check your credit report.
               </p>
             </section>
 
@@ -881,7 +881,7 @@ export default function PersonalLoanSettlementPuneClient() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/personal-loan-settlement-mumbai"
+                  href="/loan-settlement/mumbai"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Mumbai
@@ -899,25 +899,25 @@ export default function PersonalLoanSettlementPuneClient() {
                   Bank One-Time Settlement (OTS) Policy
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Bajaj Finance Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   ICICI Personal Loan Settlement
@@ -967,7 +967,7 @@ export default function PersonalLoanSettlementPuneClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,850+ successful bank compromise negotiations across SBI, HDFC Bank, ICICI, Axis Bank, Bajaj Finance, and leading NBFCs. He specializes in retail banking NPA haircuts, PDLSA Lok Adalat conciliation, and borrower legal shielding under RBI Master Directions.
+                Ashish has led bank compromise negotiations across SBI, HDFC Bank, ICICI, Axis Bank, Bajaj Finance, and leading NBFCs. He specializes in retail banking NPA haircuts, PDLSA Lok Adalat conciliation, and borrower legal shielding under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1035,7 +1035,7 @@ export default function PersonalLoanSettlementPuneClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> End-to-end tracking until your official stamped No Dues Certificate is issued and your CIBIL profile is updated.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your stamped No Dues Certificate request and CIBIL profile update after the final payment.
                   </span>
                 </li>
               </ul>

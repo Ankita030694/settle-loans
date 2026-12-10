@@ -49,21 +49,11 @@ export default function OneCroreLoanSettlement() {
                 "@id": "https://www.settleloans.in/1-crore-loan-settlement#article",
                 "headline": "1 Crore Loan Settlement: Navigating the Ultra-High Value Debt Landscape",
                 "description": "A comprehensive guide to settling 1 Crore plus loans in India, focusing on corporate debt restructuring and legal defenses.",
-                "image": "https://www.settleloans.in/images/1-crore-loan-settlement.jpg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo.png"
-                    }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05"
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -108,33 +98,6 @@ export default function OneCroreLoanSettlement() {
                             "@type": "Answer",
                             "text": "Yes, settlements can be reached through the 'Section 12A withdrawal' process under the IBC, provided 90% of the Committee of Creditors agrees."
                         }
-                    }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/1-crore-loan-settlement#product",
-                "name": "High-Value Loan Settlement Services",
-                "description": "Expert legal representation and negotiation for settling loans of 1 Crore and above.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "128"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun V." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Managing a 1.2 Crore debt was crushing my manufacturing business. SettleLoans negotiated with the zonal office and saved my factory with a 65 Lakh settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sneh L." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "Our education trust was in deep trouble with a 1.5Cr loan. The team's understanding of Head Office approvals was the difference maker.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
                     }
                 ]
             }
@@ -206,7 +169,6 @@ export default function OneCroreLoanSettlement() {
                                 { id: 'corporate-debt', title: 'Corporate Debt (CDR)' },
                                 { id: 'sarfaesi-defense', title: 'SARFAESI Act Defense' },
                                 { id: 'nclt-ibc', title: 'NCLT & IBC Implications' },
-                                { id: 'success-stories', title: 'Ultra-High Value Cases' },
                                 { id: 'doc-checklist', title: 'Documentation Protocol' },
                                 { id: 'faqs', title: 'Comprehensive FAQs' }
                             ]}
@@ -410,21 +372,7 @@ export default function OneCroreLoanSettlement() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                                High-Level Success Stories: <span className="text-black">Resolving 1 Crore+ Debts</span>
-                            </h2>
-                            <div className="space-y-8">
-                                <div className="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm border-l-8 border-[#1F5EFF]">
-                                    <h3 className="text-xl font-bold mb-4 underline decoration-[#1F5EFF]">Case Study 1: The Manufacturing Unit Stay</h3>
-                                    <p className="text-gray-700 mb-4 italic">A steel fabrication plant in Pune had a 1.2 Crore NPA. The bank moved for possession. We identified a flaw in the Section 13(4) notice and obtained a stay in the DRT. With the bank's recovery halted, they agreed to a settlement of 75 lakhs paid over 6 months.</p>
-                                </div>
-                                <div className="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm border-l-8 border-[#1F5EFF]">
-                                    <h4 className="text-xl font-bold mb-4 underline decoration-[#1F5EFF]">Case Study 2: Exit from IBC Pre-Admission</h4>
-                                    <p className="text-gray-700 mb-4 italic">A tech firm with a 1.05 Crore default was threatened with NCLT by an NBFC. We negotiated a settlement of 65 lakhs just 48 hours before the admission of the petition, saving the directors from being ousted.</p>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="doc-checklist" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -479,58 +427,7 @@ export default function OneCroreLoanSettlement() {
                             </Link>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Arjun V.",
-                                        loc: "Mumbai",
-                                        type: "Manufacturing Loan",
-                                        outcome: "Settled 1.2Cr for 65L",
-                                        story: "Managing a 1.2 Crore debt was crushing my manufacturing business. The recovery pressure was immense. SettleLoans negotiated directly with the zonal office and saved my factory from SARFAESI possession. Truly a life-saver."
-                                    },
-                                    {
-                                        name: "Sneh L.",
-                                        loc: "Bangalore",
-                                        type: "Institutional Debt",
-                                        outcome: "Zonal Committee Sucess",
-                                        story: "Our education trust was in deep trouble with a 1.5Cr loan default. We didn't know how to reach the decision-makers. The team's understanding of Head Office approval protocols was the difference maker for us."
-                                    },
-                                    {
-                                        name: "Karan M.",
-                                        loc: "Delhi",
-                                        type: "Real Estate Loan",
-                                        outcome: "SARFAESI Defense Won",
-                                        story: "I was facing a symbolic possession notice for my commercial property. SettleLoans identified procedural flaws in the bank's action and obtained a stay. This forced the bank to finally discuss a reasonable settlement."
-                                    },
-                                    {
-                                        name: "Anita R.",
-                                        loc: "Hyderabad",
-                                        type: "Consortium Debt",
-                                        outcome: "Multi-Bank Resolution",
-                                        story: "Settling a 2Cr debt across three different banks seemed impossible. SettleLoans synchronized the process and ensured a Global Settlement that cleared all my liabilities simultaneously. I'm finally debt-free."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Conclusion: Reclaiming Your Path</h2>

@@ -44,20 +44,10 @@ export default function LoanEMIOverdue1Day() {
       "@type": "Article",
       "headline": "Loan EMI Overdue by 1 Day: What Actually Happens?",
       "description": "Missed your loan EMI by 1 day? Find out if there is a grace period for personal loans, the exact impact on your CIBIL score, and how to avoid late payment charges.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-05-15",
-      "dateModified": "2024-05-15"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-24",
+      "dateModified": "2026-10-27"
     },
     {
       "@context": "https://schema.org",
@@ -144,71 +134,6 @@ export default function LoanEMIOverdue1Day() {
           }
         }
       ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Debt Settlement Services",
-      "description": "Professional help to manage and settle overdue personal loans and avoid harassment.",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoan"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "1245"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rahul M."
-          },
-          "reviewBody": "They helped me settle my personal loan when I was struggling with EMIs. Highly recommended."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Anita S."
-          },
-          "reviewBody": "SettleLoan guided me through my late payment situation and saved me from penalty charges."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "4"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Vikram P."
-          },
-          "reviewBody": "Good advice on handling bank recovery agents after my EMI bounced."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Neha K."
-          },
-          "reviewBody": "Very professional team. They stopped the harassment and settled my debt for less."
-        }
-      ]
     }
   ];
 
@@ -219,7 +144,6 @@ export default function LoanEMIOverdue1Day() {
     { id: "penalty-charges", title: "Late Payment Charges & Penalty Interest" },
     { id: "bank-reaction", title: "How Banks React to a 1-Day Delay" },
     { id: "action-steps", title: "4 Steps to Take If You Missed the EMI Date" },
-    { id: "success-stories", title: "Recent Settlements" },
     { id: "faq", title: "Frequently Asked Questions" }
   ];
 
@@ -433,66 +357,7 @@ export default function LoanEMIOverdue1Day() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Recent Debt Settlements</h2>
-              <p className="text-lg leading-relaxed mb-8 text-gray-700">
-                If your 1-day delay has turned into a 90-day delay, you might need professional help. Here are some users who settled their overdue loans successfully.
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-shadow group">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      RM
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[1,2,3,4,5].map((star) => (
-                        <svg key={star} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="space-y-4 mb-6">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-500 font-medium">Loan Amount</span>
-                      <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 font-bold text-sm">₹8,50,000</span>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-500 font-medium">Settled Amount</span>
-                      <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 font-bold text-sm">₹3,40,000</span>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic">"I was struggling after a job loss. SettleLoan helped negotiate a massive reduction and stopped the constant calls."</p>
-                </div>
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-shadow group">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      AS
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[1,2,3,4,5].map((star) => (
-                        <svg key={star} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="space-y-4 mb-6">
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-500 font-medium">Loan Amount</span>
-                      <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 font-bold text-sm">₹5,00,000</span>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-500 font-medium">Settled Amount</span>
-                      <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 font-bold text-sm">₹2,10,000</span>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic">"Highly professional service. They handled the bank directly and closed my loan account legally."</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

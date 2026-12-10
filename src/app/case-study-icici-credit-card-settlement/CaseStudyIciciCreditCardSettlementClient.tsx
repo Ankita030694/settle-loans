@@ -903,7 +903,7 @@ export default function CaseStudyIciciCreditCardSettlementClient() {
                   Credit Card vs Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   ICICI Personal Loan Settlement

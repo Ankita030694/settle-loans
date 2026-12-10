@@ -38,7 +38,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Police Complaint Against Recovery Agent Format | Legal Draft & Rights',
-  description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under IPC Sections 506.',
+  description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under Section 351(2) BNS (formerly IPC Sections 506).',
   keywords: [
     'police complaint against recovery agent format',
     'complaint letter against recovery agent to police',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Police Complaint Against Recovery Agent Format | SettleLoans',
-    description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under IPC Sections 506.',
+    description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under Section 351(2) BNS (formerly IPC Sections 506).',
     url: 'https://www.settleloans.in/police-complaint-format-recovery-agent-harassment',
     siteName: 'SettleLoans',
     images: [
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Police Complaint Against Recovery Agent Format | SettleLoans',
-    description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under IPC Sections 506.',
+    description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under Section 351(2) BNS (formerly IPC Sections 506).',
     images: ['https://www.settleloans.in/images/infographics/police-complaint-format-recovery-agent-harassment.jpg'],
   },
 };
@@ -86,7 +86,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment#webpage",
       "url": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment",
       "name": "Police Complaint Against Recovery Agent Format | Legal Draft & Rights",
-      "description": "Statutory legal guide and formal police complaint framework against abusive loan recovery agents. Details IPC Sections 506, 509, 383, RBI Master Directions, evidentiary requirements, and advocate-led resolution.",
+      "description": "Statutory legal guide and formal police complaint framework against abusive loan recovery agents. Details Sections 351(2) , 79 , 308(1) BNS (formerly IPC Sections 506, 509, 383), RBI Master Directions, evidentiary requirements, and advocate-led resolution.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment#breadcrumb"
       },
@@ -119,123 +119,17 @@ const jsonLdGraph = {
     {
       "@type": "Article",
       "@id": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment#article",
-      "headline": "Police Complaint Against Recovery Agent Format: Legal Draft, IPC Sections & RBI Safeguards",
-      "description": "An exhaustive statutory analysis of legal remedies against loan recovery agent harassment in India. Examines Indian Penal Code Sections 506, 509, 383, 441, RBI Fair Practices Code, police station filing procedures, and debt settlement talks strategies.",
+      "headline": "Police Complaint Against Recovery Agent Format: Legal Draft, BNS (formerly IPC) Sections & RBI Safeguards",
+      "description": "An exhaustive statutory analysis of legal remedies against loan recovery agent harassment in India. Examines Sections 351(2), 79, 308(1) and 329(1) of the Bharatiya Nyaya Sanhita (formerly Indian Penal Code Sections 506, 509, 383, 441), RBI Fair Practices Code, police station filing procedures, and debt settlement talks strategies.",
       "image": "https://www.settleloans.in/images/infographics/police-complaint-format-recovery-agent-harassment.jpg",
-      "datePublished": "2026-08-25T10:00:00+05:30",
-      "dateModified": "2026-08-25T10:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment#service",
-      "name": "SettleLoans - Legal Debt Defense & Harassment Protection Advisory",
-      "description": "Comprehensive legal defense against recovery agent harassment, unlawful criminal intimidation, unauthorized workplace intrusions, and deceptive collection practices, combined with structured One-Time Settlement (OTS) talks.",
-      "url": "https://www.settleloans.in/police-complaint-format-recovery-agent-harassment",
-      "image": "https://www.settleloans.in/images/infographics/police-complaint-format-recovery-agent-harassment.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Singhal"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "Third-party collection agents were barging into my residential society and threatening my family with physical violence over an overdue unsecured personal loan. SettleLoans advocates drafted an airtight formal police complaint under IPC Sections 506 and 441, served it to the local SHO and Bank Nodal Officer, and halted all harassment within 24 hours.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Venkatesh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Recovery agents called my workplace HR and sent obscene WhatsApp voice notes threatening social defamation. The SettleLoans legal team invoked Section 509 IPC and RBI Fair Practices Code, submitted a complaint to the Cyber Cell, and forced the lending institution into a formal compromise settlement with a 58% principal waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Tripathi"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "I was overwhelmed by endless threatening calls at midnight from unregistered mobile numbers. Ashish Jhangra and his legal team structured a comprehensive evidentiary log, filed an escalation with the District Superintendent of Police, and transitioned the entire portfolio to an official Bank-sanctioned OTS letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Menon"
-          },
-          "datePublished": "2026-05-17",
-          "reviewBody": "The police complaint framework provided by SettleLoans completely disarmed the collection agency. Once the bank legal team realized their agents were exposed to non-bailable criminal charges, they recalled the agency and issued our official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -246,15 +140,15 @@ const jsonLdGraph = {
           "name": "Can I legally file a police complaint against a bank loan recovery agent in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. While loan default itself is a civil contractual matter, any act of criminal intimidation, verbal abuse, stalking, physical assault, extortion, unauthorized trespassing into private premises, or contacting third parties constitutes a cognizable penal offense under the Indian Penal Code (Sections 506, 509, 383, 441) and corresponding provisions of the Bharatiya Nyaya Sanhita (BNS). You have the constitutional right to lodge a formal complaint at your local police station."
+            "text": "Yes. While loan default itself is a civil contractual matter, any act of criminal intimidation, verbal abuse, stalking, physical assault, extortion, unauthorized trespassing into private premises, or contacting third parties constitutes a cognizable penal offense under the Bharatiya Nyaya Sanhita (BNS), Sections 351(2), 79, 308(1) and 329(1) (formerly Sections 506, 509, 383 and 441 of the Indian Penal Code). You have the constitutional right to lodge a formal complaint at your local police station."
           }
         },
         {
           "@type": "Question",
-          "name": "Which IPC sections apply to debt recovery agent harassment and abuse?",
+          "name": "Which BNS (formerly IPC) sections apply to debt recovery agent harassment and abuse?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Key penal provisions include Section 506 (Criminal Intimidation), Section 509 (Word, gesture or act intended to insult the modesty of a woman), Section 383/384 (Extortion through coercion), Section 441/447 (Criminal Trespass into residential premises), Section 504 (Intentional insult with intent to provoke breach of peace), and Section 354D (Stalking and continuous digital surveillance)."
+            "text": "Key penal provisions include Section 351(2) BNS, formerly Section 506 IPC (Criminal Intimidation); Section 79 BNS, formerly Section 509 IPC (Word, gesture or act intended to insult the modesty of a woman); Sections 308(1)/308(2) BNS, formerly Sections 383/384 IPC (Extortion through coercion); Sections 329(1)/329(3) BNS, formerly Sections 441/447 IPC (Criminal Trespass into residential premises); Section 352 BNS, formerly Section 504 IPC (Intentional insult with intent to provoke breach of peace); and Section 78 BNS, formerly Section 354D IPC (Stalking and continuous digital surveillance)."
           }
         },
         {
@@ -262,7 +156,7 @@ const jsonLdGraph = {
           "name": "What essential details must be included in a police complaint against recovery agents?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A legally robust complaint must include: your full identity and address; loan account details with the principal lender; chronological timeline of harassment incidents; exact dates, times, and phone numbers used; specific verbal threats or physical actions; names of agents if disclosed; digital evidence (call recordings, WhatsApp screenshots, CCTV footage); citations of violated IPC sections and RBI Fair Practices Code; and a specific prayer requesting an FIR or GD entry."
+            "text": "A legally robust complaint must include: your full identity and address; loan account details with the principal lender; chronological timeline of harassment incidents; exact dates, times, and phone numbers used; specific verbal threats or physical actions; names of agents if disclosed; digital evidence (call recordings, WhatsApp screenshots, CCTV footage); citations of violated BNS sections (formerly IPC) and RBI Fair Practices Code; and a specific prayer requesting an FIR or GD entry."
           }
         },
         {
@@ -310,26 +204,12 @@ const jsonLdGraph = {
           "name": "Can recovery agents carry out asset seizure or confiscate personal belongings without a court order?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. For unsecured personal loans and credit cards, lenders and their agents have zero legal authority to seize vehicles, household items, or property without a formal execution decree from a competent civil court. Any attempt to forcibly take possession of belongings constitutes criminal trespass, theft under Section 379 IPC, and extortion under Section 384 IPC."
+            "text": "No. For unsecured personal loans and credit cards, lenders and their agents have zero legal authority to seize vehicles, household items, or property without a formal execution decree from a competent civil court. Any attempt to forcibly take possession of belongings constitutes criminal trespass, theft under the corresponding provision of the Bharatiya Nyaya Sanhita (BNS) (formerly Section 379 IPC), and extortion under Section 308(2) BNS (formerly Section 384 IPC)."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -408,7 +288,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 py-1 px-3.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-black mb-4 tracking-wider uppercase">
             <Gavel className="w-3.5 h-3.5" />
-            <span>Statutory Legal Defense • IPC Sections 506 &amp; 509 • Police SHO Recourse</span>
+            <span>Statutory Legal Defense • Section 351(2) BNS (formerly IPC Sections 506) &amp; 509 • Police SHO Recourse</span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-black leading-tight tracking-tight text-white mb-5">
@@ -423,7 +303,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -466,7 +346,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                 <span>Executive Legal Crux</span>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Financial default on an unsecured bank loan is strictly a civil dispute. When debt recovery agents resort to threats, stalking, abusive notice, or unlawful trespassing, their actions cross into cognizable criminal offenses under IPC Sections 506, 509, 383, and 441, making them directly liable for police prosecution.
+                Financial default on an unsecured bank loan is strictly a civil dispute. When debt recovery agents resort to threats, stalking, abusive notice, or unlawful trespassing, their actions cross into cognizable criminal offenses under Sections 351(2), 79, 308(1) and 329(1) BNS (formerly IPC Sections 506, 509, 383 and 441), making them directly liable for police prosecution.
               </p>
             </div>
 
@@ -489,7 +369,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Penal Code Applicability:</strong> Recovery agents uttering verbal threats, insulting female modesty, or trespassing face prosecution under IPC Sections 506, 509, 383, and 441.</span>
+                  <span><strong>Penal Code Applicability:</strong> Recovery agents uttering verbal threats, insulting female modesty, or trespassing face prosecution under Sections 351(2), 79, 308(1) and 329(1) BNS (formerly IPC Sections 506, 509, 383 and 441).</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -580,7 +460,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                In addition to these core provisions, complaints cite Section 504 IPC (Intentional insult) and Section 354D IPC (Stalking). These sections apply when recovery agents make continuous abusive calls or track the physical movements of borrowers and their family members.
+                In addition to these core provisions, complaints cite Section 352 BNS (formerly Section 504 IPC) (Intentional insult) and Section 78 BNS (formerly Section 354D IPC) (Stalking). These sections apply when recovery agents make continuous abusive calls or track the physical movements of borrowers and their family members.
               </p>
             </section>
 
@@ -609,7 +489,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
 
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900">2. Clear &amp; Specific Subject Line</p>
-                    <p className="text-slate-600 mt-1">"Complaint against illegal criminal intimidation, verbal abuse, unlawful trespassing, and extortion by recovery agents of [Lending Bank/NBFC Name]. Filed under Sections 506, 509, 383, 441, and 504 of the Indian Penal Code and the RBI Fair Practices Code."</p>
+                    <p className="text-slate-600 mt-1">"Complaint against illegal criminal intimidation, verbal abuse, unlawful trespassing, and extortion by recovery agents of [Lending Bank/NBFC Name]. Filed under Sections 351(2), 79, 308(1), 329(1) and 352 of the Bharatiya Nyaya Sanhita, 2023 (formerly Sections 506, 509, 383, 441 and 504 of the Indian Penal Code) and the RBI Fair Practices Code."</p>
                   </div>
 
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
@@ -634,7 +514,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
 
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900">7. Explicit Relief &amp; Prayer Clause</p>
-                    <p className="text-slate-600 mt-1">Specifically pray for: (a) Immediate registration of an FIR against the recovery agents and lending institution. (b) Initiation of formal inquiry under Section 156 CrPC. And (c) Immediate issuance of restraining directions to ensure life and liberty protection.</p>
+                    <p className="text-slate-600 mt-1">Specifically pray for: (a) Immediate registration of an FIR against the recovery agents and lending institution. (b) Initiation of formal investigation under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 156 CrPC). And (c) Immediate issuance of restraining directions to ensure life and liberty protection.</p>
                   </div>
                 </div>
               </div>
@@ -793,7 +673,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">4. Stamped NDC &amp; CIBIL Reconciliation</p>
-                    <p className="text-slate-600">Remitting settlement amounts directly to the bank loan account and securing a stamped No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60.</p>
+                    <p className="text-slate-600">Remitting settlement amounts directly to the bank loan account and securing a written settlement letter and a stamped No Dues Certificate. For unsecured loans there is no RBI-mandated NDC timeline, so insist on it in writing and check your credit report.</p>
                   </div>
                 </div>
               </div>
@@ -826,7 +706,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                   <tbody>
                     <tr>
                       <td className="font-semibold text-slate-900">Local Police Station (SHO)</td>
-                      <td>IPC 506, 509, 383 / CrPC 154</td>
+                      <td>BNS 351(2), 79, 308(1) (formerly IPC 506, 509, 383) / BNSS FIR provision (formerly CrPC 154)</td>
                       <td>Local Territorial Police</td>
                       <td>24 to 72 Hours</td>
                       <td>GD Entry, FIR registration, physical harassment halted</td>
@@ -840,14 +720,14 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Judicial Magistrate Court</td>
-                      <td>Section 156(3) / 200 CrPC</td>
+                      <td>Sections 175(3)/223 BNSS (formerly Section 156(3) / 200 CrPC)</td>
                       <td>Metropolitan / Judicial Magistrate</td>
                       <td>30 to 60 Days</td>
                       <td>Court-mandated FIR and formal police inquiry</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Integrated Ombudsman</td>
-                      <td>RBI Ombudsman Scheme 2021</td>
+                      <td>RBI Integrated Ombudsman Scheme 2026</td>
                       <td>Reserve Bank of India Portal</td>
                       <td>30 to 45 Days</td>
                       <td>Institutional penalty, borrower relief up to ₹20L</td>
@@ -871,7 +751,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                   10. SettleLoans Legal Ecosystem: Restoring Dignity
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Navigating collection tactics, false police threats, and banking regulations requires seasoned legal advocates. SettleLoans stands as India’s foremost debt defense platform. We safeguard borrowers from harassment while negotiating binding One-Time Settlements. Our team serves cease-and-desist notices, prepares police complaints under IPC Sections 506 and 509, files escalations with the RBI Ombudsman, and secures large principal waivers backed by official No Dues Certificates.
+                  Navigating collection tactics, false police threats, and banking regulations requires seasoned legal advocates. SettleLoans stands as India’s foremost debt defense platform. We safeguard borrowers from harassment while negotiating binding One-Time Settlements. Our team serves cease-and-desist notices, prepares police complaints under Sections 351(2) and 79 BNS (formerly IPC Sections 506 and 509), files escalations with the RBI Ombudsman, and secures large principal waivers backed by official No Dues Certificates.
                 </p>
               </div>
 
@@ -888,7 +768,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 mb-6">
-                Clear, legally verified answers regarding recovery agent harassment, police complaint formats, IPC sections, and borrower rights under Indian law.
+                Clear, legally verified answers regarding recovery agent harassment, police complaint formats, BNS (formerly IPC) sections, and borrower rights under Indian law.
               </p>
 
               <div className="space-y-3">
@@ -937,7 +817,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                   <span className="font-semibold text-slate-800">Supreme Court of India (ICICI Bank v. Prakash Kaur Ruling)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
-                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Indian Penal Code, 1860 (Sections 506, 509, 383 &amp; 441)</span></span>
+                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Bharatiya Nyaya Sanhita, 2023 (Sections 351, 79, 308 &amp; 329; formerly IPC Sections 506, 509, 383 &amp; 441)</span></span>
                 <a
                   href="https://cms.rbi.org.in"
                   target="_blank"
@@ -978,7 +858,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                   Recovery Harassment Legal Complaint
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check
@@ -1008,7 +888,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/case-study-bajaj-finance-harassment-stopped"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Case Study: Harassment Stopped

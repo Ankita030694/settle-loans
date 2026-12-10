@@ -155,7 +155,7 @@ export default function LoanWriteOffVsLoanWaiveOffClient() {
       question: "Can recovery agents harass me for a loan that was written off years ago?",
       answer: (
         <p>
-          While banks maintain the legal right to demand repayment, recovery agents are strictly prohibited from harassing, threatening, calling outside 8 AM to 7 PM, or visiting workplaces under RBI Fair Practices Code. If recovery agents violate these regulations, you can serve legal notices and file formal complaints with the RBI Banking Ombudsman.
+          While banks maintain the legal right to demand repayment, recovery agents are strictly prohibited from harassing, threatening, calling outside 8 AM to 7 PM, or visiting workplaces under RBI Fair Practices Code. If recovery agents violate these regulations, you can serve legal notices and file formal complaints with the RBI Ombudsman.
         </p>
       )
     },
@@ -517,7 +517,7 @@ export default function LoanWriteOffVsLoanWaiveOffClient() {
               <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span><strong>Key Takeaway:</strong> A bank write-off never forgives debt; only a formal compromise settlement guarantees full legal closure and ₹0 NDC.</span>
+                  <span><strong>Key Takeaway:</strong> A bank write-off never forgives debt; only full repayment or a formal compromise settlement, confirmed in a written settlement letter, brings legal closure and a ₹0 NDC.</span>
                 </div>
                 <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                   Get Free Case Evaluation &rarr;
@@ -680,7 +680,7 @@ export default function LoanWriteOffVsLoanWaiveOffClient() {
                 While commercial lenders possess the right to seek recovery of written-off debts, they are strictly bound by the Reserve Bank of India Fair Practices Code for Lenders and Guidelines on Recovery Agents. Under these statutory directives, recovery personnel are strictly prohibited from resorting to intimidation, verbal abuse, public humiliation, contacting borrowers before 8:00 AM or after 7:00 PM, or making unauthorized visits to borrower workplaces and residential premises.
               </p>
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                If collection agents violate these statutory boundaries, borrowers possess robust legal remedies. SettleLoans legal advocates serve formal cease-and-desist notices to bank nodal officers, file administrative complaints before the RBI Integrated Banking Ombudsman, and initiate criminal complaints under relevant provisions of the Bharatiya Nyaya Sanhita (BNS) for criminal intimidation, defamation, and extortion.
+                If collection agents violate these statutory boundaries, borrowers possess robust legal remedies. SettleLoans legal advocates serve formal cease-and-desist notices to bank nodal officers, file administrative complaints before the RBI Integrated Ombudsman, and initiate criminal complaints under relevant provisions of the Bharatiya Nyaya Sanhita (BNS) for criminal intimidation, defamation, and extortion.
               </p>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
                 Furthermore, in cases involving Section 138 cheque bounce or Section 25 NACH dishonour notices, legal representation ensures that valid statutory defenses are mounted. Courts recognize genuine financial impossibility, and formal compromise negotiations often lead to the quashing of criminal proceedings upon the execution of a lawful settlement agreement.
@@ -696,7 +696,7 @@ export default function LoanWriteOffVsLoanWaiveOffClient() {
                 Navigating the complex institutional hierarchy of public and private commercial banks requires specialized legal and financial expertise. As India&apos;s premier debt settlement and borrower advocacy platform, SettleLoans bridges the gap between distressed borrowers and institutional lenders.
               </p>
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                Our empaneled legal advocates represent borrowers holding single or multi-lender portfolios across major institutions including HDFC Bank, ICICI Bank, State Bank of India, Axis Bank, Kotak Mahindra Bank, Bajaj Finance, and leading ARCs. We handle all lender communications, neutralize unlawful third-party recovery harassment, negotiate the highest legally achievable settlement discounts, and guarantee that every client receives a verified, tamper-proof ₹0 No Dues Certificate.
+                Our empaneled legal advocates represent borrowers holding single or multi-lender portfolios across major institutions including HDFC Bank, ICICI Bank, State Bank of India, Axis Bank, Kotak Mahindra Bank, Bajaj Finance, and leading ARCs. We handle all lender communications, neutralize unlawful third-party recovery harassment, negotiate the best settlement terms each case allows, and follow up for a verified ₹0 No Dues Certificate after the final payment.
               </p>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
                 By transforming unpayable written-off liabilities into structured, affordable compromise settlements, SettleLoans restores peace of mind, preserves personal dignity, and provides a clear pathway toward complete credit rehabilitation.
@@ -912,7 +912,7 @@ export default function LoanWriteOffVsLoanWaiveOffClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -924,7 +924,7 @@ export default function LoanWriteOffVsLoanWaiveOffClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

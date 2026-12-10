@@ -86,11 +86,11 @@ export default function LokAdalatMeLoanSettlementClient() {
     },
     {
       question: "Kya Lok Adalat ka notice aane par court jana compulsory ya mandatory hota hai?",
-      answer: "No, attending Lok Adalat is 100% voluntary. Under Section 20 of the Legal Services Authorities Act, 1987, Lok Adalat exercises conciliation jurisdiction based strictly on mutual consent. If you do not attend or choose not to participate, no arrest warrant, ex-parte penalty, or default judgment can be passed against you. The Lok Adalat bench simply records the matter as 'Disposed of as Not Settled' and returns the file to the lender. However, attending Lok Adalat is strongly recommended because it offers an exceptional opportunity to secure direct 40% to 75% loan waivers from senior bank managers."
+      answer: "No, attending Lok Adalat is 100% voluntary. Under Section 20 of the Legal Services Authorities Act, 1987, Lok Adalat exercises conciliation jurisdiction based strictly on mutual consent. If you do not attend or choose not to participate, no arrest warrant, ex-parte penalty, or default judgment can be passed against you. The Lok Adalat bench simply records the matter as 'Disposed of as Not Settled' and returns the file to the lender. However, attending Lok Adalat is strongly recommended because it offers an opportunity to negotiate a settlement directly with senior bank managers; the amount depends on the lender and your case."
     },
     {
       question: "Kya Lok Adalat me loan settlement ke liye advocate ya lawyer hire karna jaruri hai?",
-      answer: "No, hiring an advocate is not legally mandatory to attend Lok Adalat. Borrowers have the full statutory right to represent themselves directly before the bench. However, having a specialized debt settlement advocate represent you or review the draft terms is highly advantageous. An experienced advocate verifies that your financial hardship documents (such as medical records, salary slips, or business loss audits) are formally submitted, protects you from aggressive bank recovery pressure, and ensures that the final Lok Adalat Award text contains explicit full-and-final extinguishment clauses and guaranteed No Dues Certificate issuance."
+      answer: "No, hiring an advocate is not legally mandatory to attend Lok Adalat. Borrowers have the full statutory right to represent themselves directly before the bench. However, having a specialized debt settlement advocate represent you or review the draft terms is highly advantageous. An experienced advocate verifies that your financial hardship documents (such as medical records, salary slips, or business loss audits) are formally submitted, protects you from aggressive bank recovery pressure, and checks that the final Lok Adalat Award text contains explicit full-and-final extinguishment clauses and a commitment to issue a No Dues Certificate."
     },
     {
       question: "Lok Adalat me personal loan ya credit card par kitna discount ya haircut mil sakta hai?",
@@ -110,7 +110,7 @@ export default function LokAdalatMeLoanSettlementClient() {
     },
     {
       question: "Lok Adalat settlement ke baad CIBIL score par kya asar padta hai aur No Dues Certificate kab milta hai?",
-      answer: "Following full payment of the agreed settlement sum, the lending institution updates the loan account status with credit bureaus (CIBIL, Experian, Equifax, CRIF) as 'Settled' or 'Post-Lok Adalat Settled' with a ₹0 balance. While a 'Settled' remark causes an initial credit score drop of 50 to 100 points, it halts continuous negative overdue compounding (DPD). Under RBI Circular RBI/2023-24/60, the bank is legally obligated to deliver an official stamped No Dues Certificate within 30 days of payment, subject to a ₹5,000 per day relief penalty for unjustified delays."
+      answer: "Following full payment of the agreed settlement sum, the lending institution updates the loan account status with credit bureaus (CIBIL, Experian, Equifax, CRIF) as 'Settled' or 'Post-Lok Adalat Settled' with a ₹0 balance. While a 'Settled' remark causes an initial credit score drop of 50 to 100 points, it halts continuous negative overdue compounding (DPD). There is no RBI-mandated No Dues Certificate timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of original property documents on secured loans), so ask the bank in writing for a stamped No Dues Certificate and check your credit report."
     },
     {
       question: "WhatsApp par aaya hua Lok Adalat notice real hai ya recovery agent ka fake notice?",
@@ -192,7 +192,7 @@ export default function LokAdalatMeLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -257,7 +257,7 @@ export default function LokAdalatMeLoanSettlementClient() {
                 <span>Lok Adalat Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                National Lok Adalat is an ADR forum, not a criminal court. Attendance is 100% voluntary, no lawyer is mandatory, court fee is ₹0, and borrowers can secure 40%–75% binding OTS decrees under Section 21 of the LSA Act.
+                National Lok Adalat is an ADR forum, not a criminal court. Attendance is 100% voluntary, no lawyer is mandatory, court fee is ₹0, and a settlement recorded as an award is binding under Section 21 of the LSA Act.
               </p>
             </div>
           </aside>
@@ -290,7 +290,7 @@ export default function LokAdalatMeLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Zero Court Fees &amp; 30-Day NDC Mandate:</strong> There are zero filing or court fees in Lok Adalat. Once the compromised amount is remitted, RBI Circular RBI/2023-24/60 statutorily obligates the bank to deliver a stamped No Dues Certificate within 30 days under penalty of ₹5,000 per day.</span>
+                  <span><strong>Zero Court Fees &amp; Written NDC:</strong> There are zero filing or court fees in Lok Adalat. Once the compromised amount is remitted, ask the bank in writing for a stamped No Dues Certificate; there is no RBI-mandated NDC timeline for unsecured loans.</span>
                 </li>
               </ul>
             </div>
@@ -442,7 +442,7 @@ export default function LokAdalatMeLoanSettlementClient() {
                 How to Secure Highest Haircut on the Spot at Lok Adalat
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
-                Securing an aggressive 40% to 75% debt haircut at Lok Adalat is not a matter of emotional pleading. It is an analytical exercise rooted in banking regulations and asset classification rules established by the Reserve Bank of India. To negotiate effectively before the Lok Adalat bench, borrowers must understand how commercial banks evaluate non-performing assets on their balance sheets.
+                Negotiating a debt haircut at Lok Adalat is not a matter of emotional pleading. It is an analytical exercise rooted in banking regulations and asset classification rules established by the Reserve Bank of India. To negotiate effectively before the Lok Adalat bench, borrowers must understand how commercial banks evaluate non-performing assets on their balance sheets.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Under the <strong>RBI Master Directions on Prudential Norms on Income Recognition, Asset Classification and Provisioning (IRACP)</strong>, once an unsecured loan defaults past 90 days, it is classified as a Non-Performing Asset (Sub-Standard). If default extends past 12 months, the loan deteriorates into a Doubtful Asset (D1, D2, D3). Banks must then lock 25% to 100% of the loan amount in capital provisioning from operating profits. For unsecured credit, banks must maintain 100% provisioning against Loss Assets.
@@ -589,7 +589,7 @@ export default function LokAdalatMeLoanSettlementClient() {
                   </li>
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                    <span><strong>Mandatory 30-Day NDC Delivery:</strong> Under <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct)</strong>, all regulated commercial banks and NBFCs are statutorily mandated to issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> within <strong>30 calendar days</strong> of settlement clearance. Delays beyond 30 days obligate the lender to pay mandatory relief of <strong>₹5,000 per day</strong> directly to the borrower.</span>
+                    <span><strong>Written NDC Confirmation:</strong> For unsecured loans there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>, so ask for it in writing after settlement clearance and check your credit report. <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct)</strong> requires lenders to return original property documents on secured loans within <strong>30 calendar days</strong>, with <strong>₹5,000 per day</strong> compensation for lender-caused delay.</span>
                   </li>
                 </ul>
               </div>
@@ -655,10 +655,10 @@ export default function LokAdalatMeLoanSettlementClient() {
                       <td>Meticulous Section 21 Award &amp; Decree Forensics</td>
                     </tr>
                     <tr>
-                      <td className="font-semibold text-slate-900">Post-Payment NDC Guarantee</td>
+                      <td className="font-semibold text-slate-900">Post-Payment NDC Follow-up</td>
                       <td>Frequent administrative delays by branch</td>
                       <td>Zero post-payment support</td>
-                      <td>Enforced 30-Day RBI NDC &amp; CIBIL Bureau Update</td>
+                      <td>Written NDC Follow-up &amp; CIBIL Bureau Check</td>
                     </tr>
                   </tbody>
                 </table>
@@ -784,25 +784,25 @@ export default function LokAdalatMeLoanSettlementClient() {
                   Lok Adalat Notice Guide
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Settlement

@@ -47,48 +47,11 @@ export default function PostLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/post-loan-settlement-legal-help#article",
                 "headline": "Post-Loan Settlement Legalities: The Essential Guide to Full Closure",
                 "description": "Deep dive into life after settlement, ensuring legal immunity, and technical steps to restore your financial health.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/post-loan-settlement-legal-help#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/post-loan-settlement-legal-help#product",
-                "name": "Post Settlement Legal Advisory",
-                "description": "Expert assistance in obtaining NOCs, correcting credit reports, and preventing post-settlement harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1120"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun S." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "SettleLoans helped me get my NOC after the bank delayed it for 6 months. Their legal pressure worked wonders.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya V." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "Highly professional. They handled the credit score correction process flawlessly after my settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -243,7 +206,6 @@ export default function PostLoanSettlementPage() {
                                 { id: "lost-docs-retrieval", title: "Lost Docs Retrieval" },
                                 { id: "credit-rebuilding-plan", title: "Rebuilding Strategy" },
                                 { id: "settleloans-methodology", title: "Our Post-Debt Shield" },
-                                { id: "success-case-studies", title: "Recovery Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -370,7 +332,7 @@ export default function PostLoanSettlementPage() {
                                 'Zombie Debt' is a term used for debt that has been settled but continues to haunt you through aggressive recovery agents. This often happens because the bank's 'Collection Agency' list was not updated, or the debt was sold to an Asset Reconstruction Company (ARC) without including the settlement status. Continuing to call, visit, or threaten a borrower after a settlement is a serious legal violation.
                             </p>
                             <p className="mb-6 text-lg leading-relaxed">
-                                If you face post-settlement harassment, your first action must be to send a 'Cease and Desist' notice. This notice should include a copy of your Settlement Letter and the NOC. If the calls persist, it becomes a case of criminal intimidation under Section 503 of the Indian Penal Code. We represent borrowers in filing complaints with the Cyber Cell and the local police to ensure that these illegal actions are stopped immediately.
+                                If you face post-settlement harassment, your first action must be to send a 'Cease and Desist' notice. This notice should include a copy of your Settlement Letter and the NOC. If the calls persist, it becomes a case of criminal intimidation under Section 351(1) of the Bharatiya Nyaya Sanhita (formerly Section 503 of the Indian Penal Code). We represent borrowers in filing complaints with the Cyber Cell and the local police to ensure that these illegal actions are stopped immediately.
                             </p>
                         </section>
 
@@ -472,58 +434,7 @@ export default function PostLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Stories of Post-Settlement Victory</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Arjun S.",
-                                        loc: "Chennai",
-                                        type: "Credit Card Settlement",
-                                        outcome: "NOC obtained after 4 months delay",
-                                        story: "I settled my card but the bank kept saying 'system error' for the NOC. SettleLoans sent a formal legal notice to the Nodal Officer. I received the digital NOC in 48 hours and the physical one in a week."
-                                    },
-                                    {
-                                        name: "Priya V.",
-                                        loc: "Delhi",
-                                        type: "Personal Loan",
-                                        outcome: "CIBIL Score increased by 110 points",
-                                        story: "Two months after my settlement, my CIBIL still showed an 8 Lakh balance. SettleLoans filed a technical dispute with CIBIL. Once corrected, my score jumped from 610 to 720, allowing me to finally get a rental apartment."
-                                    },
-                                    {
-                                        name: "Vikram K.",
-                                        loc: "Mumbai",
-                                        type: "Consumer Loan",
-                                        outcome: "Harassment stopped within 12 hours",
-                                        story: "Rogue agents were calling my office even after I paid the settlement. SettleLoans' legal team spoke to the agency manager and shared the FIR draft. The calls stopped permanently and I got a written apology."
-                                    },
-                                    {
-                                        name: "Sunita M.",
-                                        loc: "Ahmedabad",
-                                        type: "Business Loan",
-                                        outcome: "Settled status updated to Closed",
-                                        story: "I wanted to buy a home but 'Settled' status was a hurdle. SettleLoans advised me on the 'Settlement to Closed' transition. By paying the remaining part of the waiver, I cleaned my record and finally got my home loan sanctioned."
-                                    }
-                                ].map((s, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs mr-4">
-                                                {s.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{s.name}</h3>
-                                                <p className="text-xs text-gray-400">{s.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{s.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{s.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -558,7 +469,7 @@ export default function PostLoanSettlementPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled financial and legal advisory. We are not a law firm, but we facilitate resolution through a network of experienced senior advocates and credit experts. Final results at credit bureaus and banks depend on institutional policies and legal merits of each case.</p>
+                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled financial and legal advisory with in-house advocates, working alongside experienced senior advocates and credit experts. Final results at credit bureaus and banks depend on institutional policies and legal merits of each case.</p>
                         </div>
 
                         {/* Mobile CTA */}

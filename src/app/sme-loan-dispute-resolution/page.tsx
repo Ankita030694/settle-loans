@@ -48,48 +48,11 @@ export default function SMELoanDisputePage() {
                 "@id": "https://www.settleloans.in/sme-loan-dispute-resolution#article",
                 "headline": "SME Loan Dispute Resolution: Protecting Your MSME from Predatory Recovery",
                 "description": "Navigate the complex landscape of SME loan disputes in India with our comprehensive guide on MSME Samadhan, DRT, and legal settlements.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/sme-loan-dispute-resolution#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/sme-loan-dispute-resolution#product",
-                "name": "MSME Legal Defense Services",
-                "description": "Professional legal assistance for MSMEs facing loan disputes, recovery actions, and NPA classifications.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anil Mehta" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "SettleLoans saved my garment manufacturing unit from an unfair DRT proceeding. Their understanding of MSMED Act is unmatched.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunit Kumar" },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "The MSME Samadhan advice provided here helped us recover pending payments and settle our bank dues peacefully.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -269,7 +232,7 @@ export default function SMELoanDisputePage() {
                                 <div className="absolute top-0 right-0 w-64 h-64 bg-[#1F5EFF]/20 rounded-full -mr-32 -mt-32 blur-[80px]"></div>
                                 <h3 className="text-2xl font-black mb-6 relative z-10 text-blue-400">The SME Default Paradox</h3>
                                 <p className="text-lg opacity-80 leading-relaxed relative z-10 font-medium">
-                                    Statistics show that most MSME defaults occur because of 'Institutional Delay'. When a government department or a large corporate buyer delays a payment beyond 45 days, the MSME's working capital cycle breaks. The bank, however, follows the rigorous 90-day NPA rule. This 45-day gap is where most successful businesses are destroyed. Our dispute resolution strategy recognizes this paradox and uses it to force banks into more realistic repayment structures.
+                                    Many MSME defaults occur because of 'Institutional Delay'. When a government department or a large corporate buyer delays a payment beyond 45 days, the MSME's working capital cycle breaks. The bank, however, follows the rigorous 90-day NPA rule. This 45-day gap is where most successful businesses are destroyed. Our dispute resolution strategy recognizes this paradox and uses it to force banks into more realistic repayment structures.
                                 </p>
                             </div>
                         </section>
@@ -306,7 +269,7 @@ export default function SMELoanDisputePage() {
                                 The Micro and Small Enterprise Facilitation Council (MSEFC) acts as a quasi-judicial body. Its unique feature is the mandatory two-stage process: <strong>Conciliation</strong> first, then <strong>Arbitration</strong>. This is highly effective because it prevents the 'Litigation Fatigue' associated with traditional courts.
                             </p>
                             <p className="mb-8">
-                                If conciliation fails, the MSEFC either takes up the matter for arbitration itself or refers it to an institution providing alternative dispute resolution services. The arbitral award passed by the Council is final and can be executed like a decree of a civil court. For an SME in a loan dispute, an award from the MSEFC against a buyer can be presented to the bank as a 'Guaranteed Source of Inflow', which is often enough to stay a recovery action or negotiate an NPA reclassification to 'Standard'.
+                                If conciliation fails, the MSEFC either takes up the matter for arbitration itself or refers it to an institution providing alternative dispute resolution services. The arbitral award passed by the Council is final and can be executed like a decree of a civil court. For an SME in a loan dispute, an award from the MSEFC against a buyer can be presented to the bank as an enforceable source of inflow, which can support a request to stay a recovery action or to negotiate an NPA reclassification to 'Standard'.
                             </p>
                             <blockquote className="my-12">
                                 "The MSEFC process is a time-bound mechanism. Under Section 18 of the MSMED Act, the Council must decide the reference within 90 days. This speed is what saves MSMEs from being choked by debt."
@@ -458,39 +421,7 @@ export default function SMELoanDisputePage() {
                         </section>
 
                         <section id="case-victories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="MSME Success Stories"
-                                reviews={[
-                                    {
-                                        name: "Anil Mehta",
-                                        loc: "Ahmedabad",
-                                        loan: "SME Loan - Garment Unit",
-                                        res: "DRT Stay & Settlement",
-                                        story: "SettleLoans saved my garment manufacturing unit from an unfair DRT proceeding. Their understanding of MSMED Act is unmatched. I was about to lose my factory, but their legal team intervened at the right moment."
-                                    },
-                                    {
-                                        name: "Sunit Kumar",
-                                        loc: "Delhi",
-                                        loan: "MSME Working Capital",
-                                        res: "Samadhan Recovery",
-                                        story: "The MSME Samadhan advice provided here helped us recover pending payments from a large corporate buyer, which allowed us to settle our bank dues peacefully. Highly recommended for business owners."
-                                    },
-                                    {
-                                        name: "Rajesh Khanna",
-                                        loc: "Mumbai",
-                                        loan: "SME Business Loan",
-                                        res: "OTS Negotiated Success",
-                                        story: "We were struggling with high interest rates after the pandemic. SettleLoans negotiated a 50% waiver on our outstanding amount. Now my business is back on its feet."
-                                    },
-                                    {
-                                        name: "Meera Bai",
-                                        loc: "Chennai",
-                                        loan: "Machinery Loan Dispute",
-                                        res: "Arbitration Victory",
-                                        story: "The legal support we received during the arbitration process was phenomenal. They proved the bank's charges were incorrectly calculated. A true partner for SMEs."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -521,7 +452,7 @@ export default function SMELoanDisputePage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to us about a practical path to financial freedom.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

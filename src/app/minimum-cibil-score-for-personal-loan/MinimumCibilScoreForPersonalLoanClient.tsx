@@ -1045,7 +1045,7 @@ export default function MinimumCibilScoreForPersonalLoanClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal legal notices served to banks under RBI Fair Practices Codes.
+                    <strong>Legal Protection:</strong> Formal legal notices served to banks under RBI Fair Practices Codes.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1057,7 +1057,7 @@ export default function MinimumCibilScoreForPersonalLoanClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All OTS sanction letters verified on official bank letterheads with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All OTS sanction letters verified on official bank letterheads, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

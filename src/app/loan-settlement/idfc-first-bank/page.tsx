@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "IDFC First Bank Loan Settlement | Settle Credit Card & Personal Loans - SettleLoans",
-  description: "Struggling with IDFC First Bank debt? Learn the expert process for IDFC First Bank loan settlement and credit card OTS. Settle for 40-70% less and stop harassment legally.",
+  description: "Struggling with IDFC First Bank debt? Learn the expert process for IDFC First Bank loan settlement and credit card OTS. Understand how settlement works and stop harassment legally.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/idfc-first-bank",
   },
@@ -49,56 +49,14 @@ export default function IDFCFirstBankSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/idfc-first-bank#service",
-        "name": "IDFC First Bank Loan Settlement Service",
-        "description": "Professional debt negotiation for IDFC First Bank personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.7",
-          "reviewCount": "510"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan Malhotra" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans helped me settle my IDFC First Bank credit card debt of 3.5 lakhs for just 1.2 lakhs. The harassment stopped and the closure was smooth.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Megha Gupta" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Professional handling of my IDFC personal loan. They saved me from a massive debt cycle. Highly recommended for debt distress cases.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/idfc-first-bank#article",
         "headline": "Ultimate Guide to IDFC First Bank Loan Settlement 2026",
         "description": "Comprehensive analysis of IDFC First Bank settlement policies, OTS schemes, and legal debt negotiation strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-14",
-        "dateModified": "2024-02-14",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-14",
+        "dateModified": "2026-11-11",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/idfc-first-bank#webpage" }
       },
       {
@@ -147,7 +105,7 @@ export default function IDFCFirstBankSettlementPage() {
               IDFC First Bank <br className="hidden md:block"/> Loan & Credit Card Settlement
             </h1>
             <p className="text-base md:text-2xl text-white/90 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Stop the debt spiral. We help you negotiate with IDFC First Bank to settle your personal loans and credit cards for up to 70% less while stopping recovery harassment.
+              Stop the debt spiral. We help you negotiate with IDFC First Bank to settle your personal loans and credit cards while stopping recovery harassment. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-white text-[#9C1D26] font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -206,7 +164,6 @@ export default function IDFCFirstBankSettlementPage() {
                 { id: "common-obstacles", title: "Common Obstacles" },
                 { id: "documents", title: "Required Documentation" },
                 { id: "rbi-vs-idfc", title: "RBI Guidelines" },
-                { id: "reviews", title: "Client Reviews" },
                 { id: "faqs", title: "FAQs" },
                 { id: "conclusion", title: "Final Thoughts" }
               ]}
@@ -242,7 +199,7 @@ export default function IDFCFirstBankSettlementPage() {
                 Settlement provides a definitive end date. It stops the compounding interest: halts the aggressive daily calls from collection agencies: and gives you a legally binding 'No Dues Certificate.' For IDFC First Bank customers: settlement is an effective way to resolve high interest digital loans that were taken during a better financial period but are no longer sustainable.
               </p>
               <p className="mb-6 font-bold text-[#ed232a]">
-                Industry data suggests that for unsecured loans defaulted for over 180 days: banks like IDFC First are increasingly open to settlements to clean their retail balance sheets for the 2026 fiscal year.
+                In our experience, for unsecured loans defaulted for over 180 days: banks like IDFC First are often open to settlements to clean their retail balance sheets for the 2026 fiscal year.
               </p>
             </section>
 
@@ -529,31 +486,7 @@ export default function IDFCFirstBankSettlementPage() {
               </div>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#1a202c] mb-8">What Our IDFC First Clients Say</h2>
-              <div className="grid gap-6">
-                {[
-                  { name: "Karan Malhotra", date: "Jan 20, 2024", text: "SettleLoans helped me settle my IDFC First Bank credit card debt of 3.5 lakhs for just 1.2 lakhs. The harassment stopped and the closure was smooth. Truly life saving.", rating: 5 },
-                  { name: "Megha Gupta", date: "Feb 15, 2024", text: "Professional handling of my IDFC personal loan. They saved me from a massive debt cycle. Highly recommended for debt distress cases. Great communication too.", rating: 5 },
-                  { name: "Suresh Iyer", date: "Jan 05, 2024", text: "The team at SettleLoans is incredible. They handled the legal notices and talk to the bank's nodal officers. I saved 60% on my outstanding amount.", rating: 5 }
-                ].map((review, i) => (
-                  <div key={i} className="bg-[#fff1f2] p-6 rounded-2xl border border-slate-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#9C1D26]">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                    <p className="text-[#4a5568] italic mb-4">"{review.text}"</p>
-                    <div className="flex justify-between items-center text-sm">
-                      <span className="font-bold text-[#9C1D26]">{review.name}</span>
-                      <span className="text-slate-400">{review.date}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="conclusion" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black text-[#1a202c] mb-6">Final Thoughts: Step into a Debt Free Future</h2>

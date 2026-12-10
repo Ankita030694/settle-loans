@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Kotak Bank Loan Settlement | Settle Credit Card & Personal Loans - SettleLoans",
-  description: "Struggling with Kotak Mahindra Bank debt? Learn the expert process for Kotak Bank loan settlement and credit card OTS. Settle for 40-70% less and stop harassment legally.",
+  description: "Struggling with Kotak Mahindra Bank debt? Learn the expert process for Kotak Bank loan settlement and credit card OTS, what affects the settlement amount, and how to stop harassment legally.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/kotak-bank",
   },
@@ -49,56 +49,14 @@ export default function KotakBankSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/kotak-bank#service",
-        "name": "Kotak Bank Loan Settlement Service",
-        "description": "Professional debt negotiation for Kotak Bank personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "620"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me settle my Kotak credit card debt of 4 lakhs for just 1.5 lakhs. The recovery calls stopped immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Sharma" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Highly professional handling of my Kotak personal loan. They saved me from a massive debt cycle. The OTS letter was issued within 45 days.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/kotak-bank#article",
         "headline": "Ultimate Guide to Kotak Mahindra Bank Loan Settlement 2026",
         "description": "Comprehensive analysis of Kotak Bank settlement policies, OTS schemes, and legal debt negotiation strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-14",
-        "dateModified": "2024-02-14",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-14",
+        "dateModified": "2026-11-11",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/kotak-bank#webpage" }
       },
       {
@@ -147,7 +105,7 @@ export default function KotakBankSettlementPage() {
               Kotak Mahindra Bank <br className="hidden md:block"/> Loan & Card Settlement
             </h1>
             <p className="text-base md:text-2xl text-white/90 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Stop the debt spiral. We help you negotiate with Kotak Bank to settle your personal loans and credit cards for up to 70% less while stopping recovery harassment.
+              Stop the debt spiral. We help you negotiate a settlement with Kotak Bank on your personal loans and credit cards while stopping recovery harassment. Settlement amounts depend on your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#ED1C24] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -206,7 +164,6 @@ export default function KotakBankSettlementPage() {
                 { id: "common-obstacles", title: "Common Obstacles" },
                 { id: "documents", title: "Required Documentation" },
                 { id: "rbi-vs-kotak", title: "RBI Guidelines" },
-                { id: "reviews", title: "Client Reviews" },
                 { id: "faqs", title: "FAQs" },
                 { id: "conclusion", title: "Final Thoughts" }
               ]}
@@ -224,7 +181,7 @@ export default function KotakBankSettlementPage() {
                 Kotak Mahindra Bank has emerged as one of India's most aggressive and tech savvy private lenders. With its innovative digital banking solutions and rapid expansion: the bank has acquired a massive portfolio of unsecured loans and credit card customers. However: for many borrowers: the convenience of a digital loan can quickly turn into a financial nightmare when unexpected hardships occur. If you are struggling to keep up with your Kotak Mahindra Bank EMIs or credit card bills: understanding the formal settlement process is essential to protecting your future.
               </p>
               <p className="text-lg mb-6">
-                A loan settlement is not a sign of failure but a strategic financial decision to resolve unmanageable debt. Kotak Bank: like any other commercial institution: prefers to recover a certain percentage of the loan rather than letting it sit as a 100% loss on their balance sheets. This process: often referred to as a One Time Settlement (OTS): involves negotiating a lump sum payment that is significantly lower than your total outstanding balance. In this extensive guide: we will break down the 2026 Kotak Bank settlement protocols: legal protections: and negotiation strategies that can help you settle for 40% to 70% less.
+                A loan settlement is not a sign of failure but a strategic financial decision to resolve unmanageable debt. Kotak Bank: like any other commercial institution: prefers to recover a certain percentage of the loan rather than letting it sit as a 100% loss on their balance sheets. This process: often referred to as a One Time Settlement (OTS): involves negotiating a lump sum payment that is significantly lower than your total outstanding balance. In this extensive guide: we will break down the 2026 Kotak Bank settlement protocols: legal protections: and negotiation strategies that can help you reach a settlement (amounts depend on your case and are never guaranteed).
               </p>
               <div className="bg-[#f0f7ff] p-8 rounded-2xl border-l-8 border-[#003874] mb-12">
                 <p className="text-lg font-medium text-[#003874]">
@@ -530,31 +487,7 @@ export default function KotakBankSettlementPage() {
               </div>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#1a202c] mb-8">What Our Kotak Bank Clients Say</h2>
-              <div className="grid gap-6">
-                {[
-                  { name: "Vikram Singh", date: "Jan 15, 2024", text: "SettleLoans helped me settle my Kotak credit card debt of 4 lakhs for just 1.5 lakhs. The recovery calls stopped immediately and the entire process was handled professionally.", rating: 5 },
-                  { name: "Priya Sharma", date: "Feb 10, 2024", text: "Highly professional handling of my Kotak personal loan. They saved me from a massive debt cycle. The OTS letter was issued within 45 days. Peace of mind restored.", rating: 5 },
-                  { name: "Arjun reddy", date: "Jan 02, 2024", text: "Truly expert negotiators. They knew exactly who to talk to at Kotak Mahindra. I got a 65% waiver on my personal loan which I thought was impossible.", rating: 5 }
-                ].map((review, i) => (
-                  <div key={i} className="bg-[#f8faff] p-6 rounded-2xl border border-slate-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#ED1C24]">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                    <p className="text-[#4a5568] italic mb-4">"{review.text}"</p>
-                    <div className="flex justify-between items-center text-sm">
-                      <span className="font-bold text-[#003874]">{review.name}</span>
-                      <span className="text-slate-400">{review.date}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="conclusion" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black text-[#1a202c] mb-6">Final Thoughts: Your Journey to a Debt Free Tomorrow</h2>

@@ -21,7 +21,6 @@ const items = [
   { id: 'job-loss-coverage', title: 'Job Loss & Medical Emergencies' },
   { id: 'legal-rights', title: 'Your Rights During a Claim' },
   { id: 'tax-impact', title: 'Tax Impact of Insurance Payouts' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' },
 ];
 
@@ -61,18 +60,8 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Credit Life Insurance Claim for Overdue Loan EMIs",
-            "author": {
-              "@type": "Organization",
-              "name": "SettleLoans"
-            },
-            "publisher": {
-              "@type": "Organization",
-              "name": "SettleLoans",
-              "logo": {
-                "@type": "ImageObject",
-                "url": "https://www.settleloans.in/logo/logo.svg"
-              }
-            },
+            "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+            "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://www.settleloans.in/credit-life-insurance-claim-overdue-loan-emi"
@@ -161,43 +150,6 @@ export default function Page() {
                   "@type": "Answer",
                   "text": "Yes, claims can be rejected for reasons like voluntary resignation, pre-existing medical conditions, or failure to submit required documents within the stipulated time."
                 }
-              }
-            ]
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "Product",
-            "name": "Credit Life Insurance Claim Assistance",
-            "description": "Expert assistance in navigating the loan insurance claim process for job loss or medical emergencies.",
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": "4.9",
-              "reviewCount": "128"
-            },
-            "review": [
-              {
-                "@type": "Review",
-                "author": { "@type": "Person", "name": "Rahul Verma" },
-                "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-                "reviewBody": "Lost my job suddenly. This guide helped me understand my credit shield and saved me from a massive default."
-              },
-              {
-                "@type": "Review",
-                "author": { "@type": "Person", "name": "Anita Desai" },
-                "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-                "reviewBody": "The step-by-step loan insurance claim process was incredibly easy to follow. My 4 months of EMIs were covered!"
-              },
-              {
-                "@type": "Review",
-                "author": { "@type": "Person", "name": "Vikram Singh" },
-                "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-                "reviewBody": "Very informative. I didn't even know I could claim insurance for a job loss loan. Highly recommended read."
-              },
-              {
-                "@type": "Review",
-                "author": { "@type": "Person", "name": "Priya K." },
-                "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-                "reviewBody": "Cleared all my doubts about personal loan defaults and medical emergencies. The templates provided were a lifesaver."
               }
             ]
           }
@@ -446,54 +398,7 @@ export default function Page() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-8">
-                See how other borrowers successfully navigated the claim process to protect their finances during the most challenging periods of their lives.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-8">
-                {/* Story 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RV
-                    </div>
-                    <div className="flex gap-1">
-                      {[1,2,3,4,5].map(star => (
-                        <svg key={star} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h3 className="text-xl font-bold text-[#2E2E2E] mb-4">Rahul Verma</h3>
-                  <p className="text-gray-600 mb-6 italic">"I was laid off during company downsizing. I submitted my termination letter to HDFC Life. My credit shield kicked in and paid my personal loan EMIs for 3 months until I found a new job. My CIBIL stayed perfect."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">EMI: ₹24,000/mo</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">3 EMIs Covered</span>
-                  </div>
-                </div>
-
-                {/* Story 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      AD
-                    </div>
-                    <div className="flex gap-1">
-                      {[1,2,3,4,5].map(star => (
-                        <svg key={star} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h4 className="text-xl font-bold text-[#2E2E2E] mb-4">Anita Desai</h4>
-                  <p className="text-gray-600 mb-6 italic">"My husband suffered a severe heart attack and couldn't work. The critical illness rider on his loan insurance cleared the entire outstanding principal of ₹8.5 Lakhs within 25 days. It was an absolute lifesaver."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Loan: ₹8.5 Lakhs</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Fully Settled</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

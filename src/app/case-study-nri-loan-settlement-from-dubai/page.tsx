@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "NRI Personal Loan Settlement Case Study: ₹10 Lakh Default Settled From Dubai via Legal Power of Attorney",
       "description": "A comprehensive proof-of-concept case study showing how an Indian expatriate working in Dubai settled a defaulted ₹10,00,000 personal loan for ₹4,10,000 using consular Power of Attorney and remote legal representation.",
       "image": "https://www.settleloans.in/images/infographics/case-study-nri-loan-settlement-from-dubai.jpg",
-      "datePublished": "2026-08-24T11:33:02+05:30",
-      "dateModified": "2026-08-24T11:33:02+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-nri-loan-settlement-from-dubai#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-nri-loan-settlement-from-dubai#service",
-      "name": "SettleLoans - NRI Loan Dispute Resolution & Remote Settlement Services",
-      "description": "Specialized legal representation and financial negotiation advisory for Non-Resident Indians (NRIs) seeking One-Time Settlement (OTS) and debt waivers for Indian bank loans via Power of Attorney.",
-      "url": "https://www.settleloans.in/case-study-nri-loan-settlement-from-dubai",
-      "image": "https://www.settleloans.in/images/infographics/case-study-nri-loan-settlement-from-dubai.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tariq Siddiqui"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Living in Dubai, I was terrified by recovery agents claiming I would be detained at Hyderabad airport for my ₹10 Lakhs Indian bank loan default. SettleLoans drafted a special Power of Attorney, had it attested at the Indian Consulate in Dubai, stopped all harassment, and negotiated a final settlement of ₹4.1 Lakhs directly with the bank committee. I received the official No Dues Certificate without taking a single day off from work.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Ranganathan"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "As an expat in Abu Dhabi, managing an unsecured personal loan default of ₹14 Lakhs in India felt impossible. SettleLoans acted as my legal proxy under an adjudicated POA, represented me before the bank Stressed Asset Branch, and secured a 58% waiver. Their legal team gave me absolute peace of mind regarding immigration safety.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manpreet Singh"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Recovery agencies were calling my elderly parents in Punjab for my overdue credit card balance in India while I was employed in Qatar. SettleLoans issued a prompt cease-and-desist notice under RBI rules, took full control of the case via consular POA, and settled the ₹7.5 Lakhs claim for ₹2.9 Lakhs. Outstanding service for Gulf NRIs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Menon"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "I had high anxiety about visiting family in Kerala due to bounced cheque legal notices sent by an Indian private bank. SettleLoans explained the civil reality, defended the Section 25 notice, and concluded an official OTS of ₹5.2 Lakhs on an ₹11.8 Lakhs loan ledger. Everything was handled remotely and professionally.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,26 +171,12 @@ const jsonLdGraph = {
           "name": "How quickly is the No Dues Certificate issued and how does it protect the NRI during travel?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks are legally mandated to issue the formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records within 30 calendar days of receiving full settlement funds. The NDC serves as conclusive, irrevocable legal proof that the borrower owes zero debt to the institution, ensuring unrestricted, 100% stress-free travel through Indian immigration."
+            "text": "RBI does not set a deadline for issuing a No Dues Certificate on an unsecured loan; RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days on secured loans. Insist on a written settlement letter and the formal No Dues Certificate (NDC) / Loan Closure Certificate, and check your credit report. Keep these documents with you: they are your written proof that the account is closed if questions arise later, including when travelling."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

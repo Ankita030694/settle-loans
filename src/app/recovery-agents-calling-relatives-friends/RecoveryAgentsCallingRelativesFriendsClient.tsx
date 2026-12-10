@@ -159,7 +159,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
       question: "How does the RBI Banking Ombudsman penalize banks for recovery agent harassment?",
       answer: (
         <p>
-          Under the <strong>RBI Integrated Ombudsman Scheme, 2021</strong>, the Ombudsman holds extensive adjudicatory powers. Upon finding a lender guilty of violating recovery guidelines, the Ombudsman can order all third-party contact halted immediately. The Ombudsman can also reverse penal charges, demand written apologies, and award compensation up to <strong>₹20 Lakhs for financial loss</strong> and <strong>₹1 Lakh for harassment</strong>.
+          Complaints filed from 1 July 2026 are handled under the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026</strong> (the 2021 scheme applies only to complaints filed before that date). After you complain to the lender and wait 30 days, you can file on cms.rbi.org.in. The Ombudsman can pass an award directing the lender to remedy the deficiency, including compensation within the limits the scheme sets.
         </p>
       )
     },
@@ -183,7 +183,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
       question: "How does SettleLoans help stop recovery agents from calling family and settle the loan?",
       answer: (
         <p>
-          SettleLoans provides comprehensive legal shielding and debt resolution: <strong>1)</strong> Our empaneled advocates issue formal statutory Cease-and-Desist Notices to bank management and recovery agencies. <strong>2)</strong> We file fast-tracked grievances with Principal Nodal Officers and the RBI Ombudsman. <strong>3)</strong> We represent you in structured One-Time Settlement (OTS) negotiations to settle unsecured debts at a substantial 50%–70% waiver with a legally binding No Dues Certificate (NDC) and ₹0 balance guarantee.
+          SettleLoans provides comprehensive legal shielding and debt resolution: <strong>1)</strong> Our empaneled advocates issue formal statutory Cease-and-Desist Notices to bank management and recovery agencies. <strong>2)</strong> We file fast-tracked grievances with Principal Nodal Officers and the RBI Ombudsman. <strong>3)</strong> We represent you in structured One-Time Settlement (OTS) negotiations to settle unsecured debts; the waiver depends on the lender and your case, and nothing is guaranteed. We insist on a written No Dues Certificate (NDC) confirming a ₹0 balance.
         </p>
       )
     }
@@ -277,7 +277,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 20, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -692,7 +692,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                     Lodge a Complaint on the RBI Complaint Management System (CMS)
                   </h4>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    If the bank fails to halt third-party calls within 24 hours of your notice, immediately log onto <strong>cms.rbi.org.in</strong> and lodge a complaint under the <em>Integrated Ombudsman Scheme, 2021</em>. The RBI issues an electronic notice directly to the bank&apos;s compliance team, triggering an immediate stop-recovery order.
+                    If the bank does not resolve your written complaint within 30 days, or rejects it, log onto <strong>cms.rbi.org.in</strong> and lodge a complaint under the <em>Reserve Bank - Integrated Ombudsman Scheme, 2026</em> (in force since 1 July 2026). The Ombudsman then takes up the complaint with the bank.
                   </p>
                 </div>
 
@@ -733,7 +733,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                 <p>&nbsp;&nbsp;&bull; Article 21 of the Constitution of India (Right to Privacy &amp; Debtor Dignity)</p>
                 <p>&nbsp;&nbsp;&bull; Sections 351 &amp; 356 of Bharatiya Nyaya Sanhita (Criminal Intimidation &amp; Defamation)</p>
                 <p>4. DEMAND: You are hereby called upon to immediately instruct all collection personnel to CEASE &amp; DESIST from contacting any third parties or non-borrowers. All future communications regarding this debt must be directed exclusively to me in writing at my registered email.</p>
-                <p>5. Failure to halt this illegal third-party contact within 24 hours will compel me to initiate formal proceedings before the RBI Banking Ombudsman and lodge a Criminal Complaint (FIR) under BNS Sections 351/308.</p>
+                <p>5. Failure to halt this illegal third-party contact within 24 hours will compel me to initiate formal proceedings before the RBI Ombudsman and lodge a Criminal Complaint (FIR) under BNS Sections 351/308.</p>
                 <br />
                 <p>Yours faithfully,</p>
                 <p>[Your Full Name]</p>
@@ -797,7 +797,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                 7. Escalating to RBI Ombudsman: CMS Portal Guide
               </h2>
               <p className="text-base leading-relaxed mb-5 text-slate-700">
-                The <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021</strong> provides a cost-free, high-speed quasi-judicial grievance mechanism for Indian bank customers. If your bank fails to resolve harassment or continues calling your family, filing a complaint on the RBI Complaint Management System (CMS) triggers immediate regulatory scrutiny:
+                The <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026</strong>, in force since 1 July 2026, provides a cost-free grievance mechanism for bank and NBFC customers. If your lender does not resolve your harassment complaint within 30 days, or keeps calling your family, you can file a complaint on the RBI Complaint Management System (CMS):
               </p>
 
               {/* Step-by-Step Filing Guide */}
@@ -816,7 +816,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                     <strong>Upload Evidence Dossier:</strong> Upload your call logs, audio recordings, text messages, and a copy of the initial complaint sent to the bank&apos;s Nodal Officer.
                   </li>
                   <li>
-                    <strong>Claim Statutory Compensation:</strong> Under Clause 15 of the Scheme, the Ombudsman has the authority to award up to <strong>₹20 Lakhs for actual loss</strong> and up to <strong>₹1 Lakh for mental agony, harassment, and loss of time</strong>.
+                    <strong>Seek Compensation:</strong> Ask for compensation in your complaint, with evidence of loss and harassment; the Ombudsman can award it within the limits the scheme sets.
                   </li>
                   <li>
                     <strong>Tracking &amp; Resolution:</strong> An electronic Complaint ID is generated. The bank is required to submit a compliance response to the RBI within 30 days.
@@ -858,7 +858,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                     </tr>
                     <tr>
                       <td className="font-bold text-[#1F5EFF]">Level 3</td>
-                      <td>RBI Banking Ombudsman (CMS)</td>
+                      <td>RBI Ombudsman (CMS)</td>
                       <td>Statutory sanction, fines &amp; compensation</td>
                       <td>30 Days</td>
                       <td>Binding Regulatory Order</td>
@@ -976,7 +976,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    RBI Complaint Management System (CMS) — Integrated Ombudsman Scheme (2021)
+                    RBI Complaint Management System (CMS) - Integrated Ombudsman Scheme (2026)
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
@@ -1158,7 +1158,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal advocate representations served to bank management under the RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal advocate representations served to bank management under the RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1170,7 +1170,7 @@ export default function RecoveryAgentsCallingRelativesFriendsClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank OTS Sanctions:</strong> All settlements sanctioned on official bank letterheads with ₹0 NDC guarantee.
+                    <strong>Direct Bank OTS Sanctions:</strong> All settlements confirmed on official bank letterheads, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

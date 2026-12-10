@@ -50,63 +50,14 @@ export default function WestBengalLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/west-bengal#service",
-        "name": "West Bengal Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Kolkata and West Bengal.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Kolkata" },
-          { "@type": "City", "name": "Howrah" },
-          { "@type": "City", "name": "Asansol" },
-          { "@type": "City", "name": "Siliguri" },
-          { "@type": "State", "name": "West Bengal" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1240"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Subir Das" },
-            "datePublished": "2024-01-18",
-            "reviewBody": "SettleLoans helped me settle my 12 lakh credit card debt for just 4.5 lakhs via Lok Adalat. Excellent legal support in Kolkata.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya Roy" },
-            "datePublished": "2024-01-05",
-            "reviewBody": "Highly professional. They used the Damdupat rule to argue my case and got me a 60% waiver. No more harassment now.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/west-bengal#article",
         "headline": "Strategic Loan Settlement Guide for West Bengal Borrowers",
         "description": "A comprehensive analysis of loan settlement laws, procedures, and legal help available in West Bengal, including Bengal Money-Lenders Act and Lok Adalats.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/west-bengal#webpage" }
       },
       {
@@ -279,7 +230,6 @@ export default function WestBengalLoanSettlementPage() {
                   { id: "drt-kolkata", title: "DRT Kolkata Expertise" },
                   { id: "anti-harassment", title: "Anti-Harassment Shield" },
                   { id: "roadmap", title: "Your 5-Step Roadmap" },
-                  { id: "success-stories", title: "West Bengal Success Stories" },
                   { id: "cibil-recovery", title: "CIBIL Recovery Plan" },
                   { id: "bank-negotiation", title: "Bank Level Negotiation" },
                   { id: "professionalism", title: "Professional Standards" },
@@ -355,34 +305,7 @@ export default function WestBengalLoanSettlementPage() {
               <p>The third step is **The Negotiation Phase**. We use our data and relationships with bank managers in Kolkata to propose a "bottom price" settlement. We aim for the highest possible waiver on your behalf. The fourth step is **Verification of the Settlement Letter**. We never advise you to pay a single rupee until we have a formal, official settlement letter from the bank on their letterhead. We verify every letter for authenticity. The final step is **Payment and Account Closure**, where you make the payment to the bank, and we follow up to ensure you receive your "No Dues Certificate" (NDC), marking the official end of your debt journey.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">West Bengal Success Stories: Reclaiming Lives</h2>
-              <p className="text-center mb-8">We have helped over 1,200+ families across West Bengal regain their financial independence. Here are some of their stories.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">S</div>
-                    <div>
-                      <h3 className="font-bold">Subir Das</h3>
-                      <p className="text-xs text-gray-500">Kolkata, West Bengal</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I lost my corporate job and was drowning in 12 lakhs of debt. SettleLoans helped me settle for 4.5 lakhs via Lok Adalat. The peace of mind I have now is incredible. They protected me from harassment from day one."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹7.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">A</div>
-                    <div>
-                      <h4 className="font-bold">Ananya Roy</h4>
-                      <p className="text-xs text-gray-500">Howrah, West Bengal</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"My boutique business hit a low and I couldn't pay my personal loan EMIs. SettleLoans used the Damdupat rule to argue my case. I got a 60% waiver and can finally focus on growing my business again."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">CIBIL Score Recovery in West Bengal: Life after Settlement</h2>

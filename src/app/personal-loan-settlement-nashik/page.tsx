@@ -113,12 +113,6 @@ const jsonLdGraph = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Services & Legal Guides',
-          item: 'https://www.settleloans.in/services',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
           name: 'Loan Settlement Services in Nashik',
           item: 'https://www.settleloans.in/personal-loan-settlement-nashik',
         },
@@ -132,141 +126,16 @@ const jsonLdGraph = {
       description:
         'An exhaustive legal and financial manual for auto-ancillary engineers, wine/agro-business owners, and salaried professionals in Nashik. Learn District Court defense, Section 138/25 PSSA procedures, DLSA Nashik Lok Adalat settlement, and RBI compromise settlement frameworks.',
       image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-nashik.jpg',
-      datePublished: '2026-09-02T10:00:00+05:30',
-      dateModified: '2026-09-02T10:00:00+05:30',
+      datePublished: "2026-09-02",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/personal-loan-settlement-nashik#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/personal-loan-settlement-nashik#service',
-      name: 'SettleLoans - Loan Settlement Services in Nashik & Legal Defense',
-      description:
-        'Specialized debt resolution, advocate-led bank negotiations, and District Lok Adalat representation for auto-ancillary engineers, wine/agro-business owners, and salaried borrowers across Nashik and North Maharashtra.',
-      url: 'https://www.settleloans.in/personal-loan-settlement-nashik',
-      image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-nashik.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Old Agra Road, Near District Court Complex, CBS',
-        addressLocality: 'Nashik',
-        addressRegion: 'Maharashtra',
-        postalCode: '422002',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1280',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          "@type": "Review",
-          author: {
-            "@type": "Person",
-            name: "Sachin Bhalerao",
-          },
-          datePublished: "2026-06-14",
-          reviewBody:
-            "I run an auto parts unit in Ambad MIDC, Nashik. Payment delays from car makers caused a cash crunch. I defaulted on two business loans worth ₹26 Lakhs. Recovery agents visited my factory floor and troubled my staff. SettleLoans assigned a senior Nashik lawyer. They sent legal notices that stopped all factory visits. Then they settled the loans directly with the bank SARB team for a 60% waiver and a ₹0 No Dues Certificate.",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-            worstRating: "1",
-          },
-        },
-        {
-          "@type": "Review",
-          author: {
-            "@type": "Person",
-            name: "Kiran Gite",
-          },
-          datePublished: "2026-07-21",
-          reviewBody:
-            "I manage an agro export unit near Dindori. Hailstorms hurt our grape crop and wiped out cash reserves. I fell behind on ₹19 Lakhs across three personal loans. The bank filed a Section 138 cheque bounce case. SettleLoans advocates represented me in Nashik District Court. They got me bail and closed the matter at the Lok Adalat for ₹7.5 Lakhs paid in easy parts.",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-            worstRating: "1",
-          },
-        },
-        {
-          "@type": "Review",
-          author: {
-            "@type": "Person",
-            name: "Rohit Kulkarni",
-          },
-          datePublished: "2026-05-19",
-          reviewBody:
-            "I work as an IT lead living in Indira Nagar, Nashik. A sudden layoff made it hard to pay ₹15.8 Lakhs in credit card and loan debt. Agents threatened home visits to my parents. SettleLoans stepped in with legal protection. They stopped NACH auto-debits and won a 55% waiver with an official bank sanction letter.",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-            worstRating: "1",
-          },
-        },
-        {
-          "@type": "Review",
-          author: {
-            "@type": "Person",
-            name: "Manoj Bora",
-          },
-          datePublished: "2026-08-04",
-          reviewBody:
-            "I run an electrical store near College Road, Nashik. Credit delays caused e-mandate defaults across two loan apps. SettleLoans defended us against Section 25 PSSA notices. They proved our business hardship under RBI rules and negotiated an OTS deal that saved us over ₹9 Lakhs.",
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: "5",
-            bestRating: "5",
-            worstRating: "1",
-          },
-        },
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-nashik#faq",
@@ -340,7 +209,7 @@ const jsonLdGraph = {
           name: "How long does a bank take to deliver the No Dues Certificate (NDC) after loan settlement in Maharashtra?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Under RBI Circular RBI/2023-24/60, banks must issue your No Dues Certificate within 30 days of full payment. If the bank delays without reason, it must pay you ₹5,000 for each day of delay.",
+            text: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report.",
           },
         },
       ],
@@ -418,7 +287,7 @@ export default function PersonalLoanSettlementNashikPage() {
       question:
         'How long does a bank take to deliver the No Dues Certificate (NDC) after loan settlement in Maharashtra?',
       answer:
-        'Under RBI Circular RBI/2023-24/60, banks must issue your No Dues Certificate within 30 days of full payment. If the bank delays without reason, it must pay you ₹5,000 for each day of delay.',
+        'There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report.',
     },
   ];
 
@@ -499,7 +368,7 @@ export default function PersonalLoanSettlementNashikPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -894,7 +763,7 @@ export default function PersonalLoanSettlementNashikPage() {
                 </div>
               </div>
               <div className="bg-blue-50/60 border border-blue-200 p-4 rounded-xl text-xs text-blue-950">
-                <strong>RBI 30-Day Mandatory Rule (RBI/2023-24/60):</strong> Banks must issue an official No Dues Certificate (NDC) and update credit bureaus within 30 days of payment. Lenders delaying past 30 days must pay ₹5,000 per day of delay to the borrower.
+                <strong>No Dues Certificate (NDC):</strong> There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 applies to secured loans: lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report once the lender updates it.
               </div>
             </section>
 
@@ -997,7 +866,7 @@ export default function PersonalLoanSettlementNashikPage() {
                 <span>12. SettleLoans Legal Defense &amp; Debt Advisory in Nashik</span>
               </h2>
               <p>
-                SettleLoans is India&apos;s leading legal debt resolution service. Our Nashik legal team brings deep knowledge in banking rules, bank SARB talks, and court defense at the Old Agra Road Court Complex. We have helped over 1,200 borrowers across Maharashtra stop recovery harassment and secure maximum debt waivers.
+                SettleLoans is India&apos;s leading legal debt resolution service. Our Nashik legal team brings deep knowledge in banking rules, bank SARB talks, and court defense at the Old Agra Road Court Complex. We help borrowers across Maharashtra stop recovery harassment and negotiate settlements based on their documented hardship.
               </p>
               <CompanySection />
             </section>
@@ -1233,7 +1102,7 @@ export default function PersonalLoanSettlementNashikPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200 debt settlements across HDFC Bank, ICICI Bank, Axis Bank, SBI, and major NBFCs. He specializes in North Maharashtra debt defense, Section 138 and 25 PSSA representation in District Courts, and borrower rights under RBI Master Directions.
+                Ashish has led debt settlements across HDFC Bank, ICICI Bank, Axis Bank, SBI, and major NBFCs. He specializes in North Maharashtra debt defense, Section 138 and 25 PSSA representation in District Courts, and borrower rights under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1279,7 +1148,7 @@ export default function PersonalLoanSettlementNashikPage() {
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3.5">
               <div className="font-bold text-xs uppercase tracking-wider text-slate-600 flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>SettleLoans Legal Guarantees</span>
+                <span>SettleLoans Legal Commitments</span>
               </div>
               <ul className="space-y-2.5 text-xs text-slate-600">
                 <li className="flex items-start gap-2">
@@ -1292,7 +1161,7 @@ export default function PersonalLoanSettlementNashikPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Official ₹0 NDC:</strong> Stamped No Dues Certificates delivered within 30 days.</span>
+                  <span><strong>NDC follow-up:</strong> We follow up until you receive a stamped No Dues Certificate.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />

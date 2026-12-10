@@ -68,7 +68,7 @@ const faqsData = [
   },
   {
     name: "Why does IDFC First Bank's digital settlement portal offer smaller discounts than legal representation?",
-    text: "IDFC First Bank's automated digital settlement portal operates on rigid rule-based algorithms designed to maximize quick recovery for the bank with minimal balance-sheet impact. The portal typically offers only a 10% to 25% waiver, primarily discounting accrued penal interest while demanding the bulk of the principal. In contrast, experienced legal debt advocates bypass automated web portals to engage directly with senior credit committees and zonal nodal officers. By presenting documented insolvency evidence and leveraging statutory RBI provisioning mandates, legal advocates routinely secure 45% to 65% principal haircuts."
+    text: "IDFC First Bank's automated digital settlement portal operates on rigid rule-based algorithms designed to maximize quick recovery for the bank with minimal balance-sheet impact. The portal typically offers only a 10% to 25% waiver, primarily discounting accrued penal interest while demanding the bulk of the principal. In contrast, experienced legal debt advocates bypass automated web portals to engage directly with senior credit committees and zonal nodal officers. By presenting documented insolvency evidence and leveraging statutory RBI provisioning mandates, legal advocates can often negotiate larger principal haircuts, though the amount depends on the lender and your case."
   },
   {
     name: "What percentage of debt waiver or haircut can you realistically get from IDFC First Bank?",
@@ -100,7 +100,7 @@ const faqsData = [
   },
   {
     name: "What is the statutory timeline for IDFC First Bank to deliver the No Dues Certificate under RBI rules?",
-    text: "Under RBI Circular RBI/2023-24/60, IDFC First Bank is legally required to issue an official No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau databases within 30 calendar days of receiving the full settlement amount. If the bank fails to issue the closure letter within 30 days without lawful justification, it is statutorily mandated to pay compensation of ₹5,000 per day of delay directly to the borrower."
+    text: "For an unsecured personal loan there is no RBI-mandated timeline for IDFC First Bank to issue a No Dues Certificate (NDC) / Loan Closure Certificate. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final payment, and check your credit report. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans."
   }
 ];
 
@@ -192,7 +192,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on an IDFC First Bank personal loan or consumer durable finance? Learn why the automated digital settlement portal underdelivers, how to handle Section 25 PSSA legal summons, and how advocate-led negotiation unlocks 45%–65% principal haircuts with an authentic ₹0 NDC.
+            Defaulted on an IDFC First Bank personal loan or consumer durable finance? Learn why the automated digital settlement portal underdelivers, how to handle Section 25 PSSA legal summons, and how advocate-led negotiation works toward a principal haircut and an authentic ₹0 NDC.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -203,7 +203,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -268,7 +268,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
                 <span>IDFC First Quick Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                IDFC First Bank maintains an aggressive digital lending footprint in consumer durable and personal loans. While their digital portal provides rigid 10%–25% discounts, advocate-led escalation to Zonal SAMG committees unlocks 45%–65% principal haircuts.
+                IDFC First Bank maintains an aggressive digital lending footprint in consumer durable and personal loans. While their digital portal provides rigid 10%–25% discounts, advocate-led escalation to Zonal SAMG committees can support larger principal haircuts, depending on your case.
               </p>
             </div>
           </aside>
@@ -285,7 +285,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
               <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Digital Portal Limitation:</strong> IDFC First&apos;s self-service online settlement portal uses automated algorithms offering meager 10% to 25% waivers, whereas formal advocate representation secures 45% to 65% principal waivers.</span>
+                  <span><strong>Digital Portal Limitation:</strong> IDFC First&apos;s self-service online settlement portal uses automated algorithms offering meager 10% to 25% waivers, whereas formal advocate representation can negotiate for larger principal waivers, depending on your case.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -301,7 +301,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Compliance:</strong> Under RBI Circular RBI/2023-24/60, IDFC First Bank must issue an authentic No Dues Certificate within 30 days of settlement payment under a ₹5,000 daily penalty rule.</span>
+                  <span><strong>Written Closure Proof:</strong> There is no RBI-mandated NDC timeline for unsecured loans, so insist on a written settlement letter and a written closure confirmation or No Dues Certificate from IDFC First Bank, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -363,7 +363,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
                     <li><strong>Deep 45%–65% Principal Haircuts:</strong> Leverages RBI provisioning schedules to negotiate substantial write-downs on principal debt.</li>
                     <li><strong>Hardship Dossier Submission:</strong> Formally presents verified insolvency evidence to justify credit committee write-off approvals.</li>
                     <li><strong>Complete Legal Shield:</strong> Drafts statutory replies to Section 25 PSSA and Section 138 notices, neutralizing court risks.</li>
-                    <li><strong>Structured Multi-Tranche Terms:</strong> Negotiates manageable installment milestones spread over 30 to 90 days with guaranteed ₹0 NDC.</li>
+                    <li><strong>Structured Multi-Tranche Terms:</strong> Negotiates manageable installment milestones spread over 30 to 90 days, with a written ₹0 NDC commitment in the settlement letter.</li>
                   </ul>
                 </div>
               </div>
@@ -697,19 +697,19 @@ export default function IDFCFirstBankLoanSettlementClient() {
             {/* Section 8: Loan Remittance, RBI ₹0 NDC & Credit Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil-recovery" className="scroll-mt-24 md:scroll-mt-28 space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Loan Remittance, RBI ₹0 No Dues Certificate Mandate &amp; CIBIL Trajectory
+                8. Loan Remittance, ₹0 No Dues Certificate &amp; CIBIL Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Following the successful deposit of the agreed settlement amount, the debt resolution process enters its final statutory phase. Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable / Immovable Property Documents and Issuance of NDC), all regulated banking institutions including IDFC First Bank are statutorily required to issue an official <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> and update credit information bureaus within <strong>30 calendar days</strong> of receiving the full settlement amount.
+                Following the successful deposit of the agreed settlement amount, the debt resolution process enters its final phase. For an unsecured personal loan, there is no RBI-mandated timeline for IDFC First Bank to issue a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>, so ask for it in writing and check that the credit bureaus are updated. <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable / Immovable Property Documents on Repayment/Settlement of Personal Loans) applies to property documents on secured loans.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Statutory Delay Compensation Mandate</span>
+                  <span>What RBI/2023-24/60 Actually Covers</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  If IDFC First Bank fails to issue the No Dues Certificate or update closure records with credit bureaus within the mandatory 30-day window without lawful justification, the bank is legally required to pay statutory compensation of <strong>₹5,000 for each calendar day of delay</strong> directly to the borrower.
+                  The compensation of <strong>₹5,000 for each calendar day of delay</strong> under this circular applies when a lender delays returning original property documents on a secured loan beyond 30 days. It does not apply to a No Dues Certificate on an unsecured personal loan, so get the NDC commitment in the settlement letter itself.
                 </p>
               </div>
               
@@ -863,7 +863,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2026, in force from 1 July 2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -895,37 +895,37 @@ export default function IDFCFirstBankLoanSettlementClient() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/kotak-bank-personal-loan-settlement"
+                  href="/loan-settlement/kotak-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Kotak Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

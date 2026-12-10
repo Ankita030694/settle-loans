@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "Can Bank Freeze Salary Account for Loan Default? Legal Remedies, Right of Set-Off Limits & Account Unfreezing Blueprint",
       "description": "An in-depth legal analysis examining whether commercial banks can freeze or sweep salary accounts for loan defaults. Explains Section 171 Contract Act, Section 60 CPC salary attachment exemptions, Article 21 livelihood rights, RBI Fair Practices Code, and emergency unfreezing protocols.",
       "image": "https://www.settleloans.in/images/infographics/bank-freeze-salary-account-loan-default.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-freeze-salary-account-loan-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-freeze-salary-account-loan-default#service",
-      "name": "SettleLoans - Bank Account Lien & Emergency Unfreezing Advisory",
-      "description": "Specialized legal representation and financial resolution advisory for salaried borrowers facing illegal bank account freezes, unannounced set-off debits, and coercive debt recovery on unsecured loans.",
-      "url": "https://www.settleloans.in/bank-freeze-salary-account-loan-default",
-      "image": "https://www.settleloans.in/images/infographics/bank-freeze-salary-account-loan-default.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Nambiar"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "My entire monthly salary of ₹82,000 was swept without notice by HDFC Bank against an old overdue credit card balance, leaving my family completely penniless. SettleLoans advocates immediately served a formal legal notice invoking Section 60 CPC and RBI Fair Practices Code. The bank unblocked the account within 48 hours and agreed to a structured 55% settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-07-09",
-          "reviewBody": "ICICI Bank placed a complete operational debit freeze on my salary savings account over a personal loan default, causing my child's school fee cheque and house rent to bounce. SettleLoans escalated the violation to the Principal Nodal Officer and prepared an RBI Ombudsman complaint. The bank released the lien and we negotiated an affordable OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Verma"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "Axis Bank used an arbitrary Right of Set-Off clause to freeze my salary inflow. I had no idea Section 60 of CPC exempts the bulk of salary from coercive attachment. SettleLoans stepped in, challenged the unilateral set-off without notice, and forced the branch to release my livelihood funds while structuring a clean compromise closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Kotak Mahindra Bank froze my joint salary account where my spouse's earnings were also deposited. SettleLoans advocates demonstrated the lack of mutuality in joint accounts under banking law. Kotak removed the hold immediately, and we concluded a 50% principal settlement on the underlying personal loan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -323,26 +217,12 @@ const jsonLdGraph = {
           "name": "What are the RBI rules on issuing a No Dues Certificate after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all commercial banks and NBFCs are legally mandated to deliver a formal No Dues Certificate (NDC) and update credit bureau records to zero balance within 30 days of settlement payment. Any unjustified delay incurs a mandatory statutory penalty of ₹5,000 per day payable directly to the borrower."
+            "text": "No RBI rule sets a timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the balance shows zero."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -354,7 +234,7 @@ const tocItems = [
   { id: 'unfreeze-salary-account-roadmap', title: '5. Account Unfreezing & Resolution Roadmap' },
   { id: 'emergency-advocate-unfreeze-protocol', title: '6. Emergency Advocate 4-Stage Protocol' },
   { id: 'forcing-compromise-settlement-ots', title: '7. Converting Account Hold into 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & ₹0 NDC Checks' },
   { id: 'dispute-resolution-comparative-matrix', title: '9. Comparative Legal Matrix: Set-Off vs Decree' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -436,7 +316,7 @@ export default function BankFreezeSalaryAccountPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -865,7 +745,7 @@ export default function BankFreezeSalaryAccountPage() {
             {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Sanction Letter Forensics, Direct Remittance, RBI ₹0 NDC Mandate &amp; CIBIL Bureau Trajectory
+                8. Sanction Letter Forensics, Direct Remittance, ₹0 NDC Checks &amp; CIBIL Bureau Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A critical danger during debt resolution is falling victim to unauthorized settlement promises made by external recovery agents. Unscrupulous tele-callers frequently issue fake WhatsApp approval slips to hit monthly recovery quotas. A borrower must never disburse funds until the settlement letter undergoes rigorous forensic verification.
@@ -887,10 +767,10 @@ export default function BankFreezeSalaryAccountPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Does and Does Not Cover</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, regulated lenders are legally mandated to issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and update credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving the final settlement tranche. Any unjustified delay beyond 30 days makes the bank liable to pay statutory compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                  <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within <strong>30 days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover No Dues Certificates for unsecured personal loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report to confirm the balance shows zero.
                 </p>
               </div>
 
@@ -939,7 +819,7 @@ export default function BankFreezeSalaryAccountPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman</td>
-                      <td>RBI Integrated Ombudsman Scheme 2021 (Deficiency)</td>
+                      <td>RBI Integrated Ombudsman Scheme 2026 (Deficiency)</td>
                       <td>Directs unfreezing of livelihood funds</td>
                       <td>30 – 45 Days</td>
                       <td>Regulatory order forcing bank compliance &amp; damages</td>
@@ -1080,25 +960,25 @@ export default function BankFreezeSalaryAccountPage() {
                   Loan Default &amp; Jail Rights
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/kotak-bank-personal-loan-settlement"
+                  href="/loan-settlement/kotak-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Kotak Bank Loan Settlement

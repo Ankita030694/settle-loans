@@ -124,18 +124,8 @@ export default function AxisBankPersonalLoanEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/axis-bank-personal-loan-emi-bounce-charges#article",
         "headline": "Axis Bank Personal Loan EMI & NACH Dishonour Charges (Verified Schedule)",
         "description": "Verified guide to Axis Bank personal loan EMI bounce fees (Rs. 339 to Rs. 500 + GST), 8% p.a. penal charges, salary account sweeps, and salaried settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

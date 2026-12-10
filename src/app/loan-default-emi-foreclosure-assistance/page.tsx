@@ -47,62 +47,11 @@ export default function LoanDefaultEMIAsistancePage() {
                 "@id": "https://www.settleloans.in/loan-default-emi-foreclosure-assistance#article",
                 "headline": "Loan Default and EMI Foreclosure Assistance: Your Legal Rights in India",
                 "description": "A deep dive into surviving financial distress, stopping foreclosure, and exercising borrower rights under RBI and SARFAESI laws.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Advisory"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-default-emi-foreclosure-assistance#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-default-emi-foreclosure-assistance#product",
-                "name": "Foreclosure Defense & EMI Assistance",
-                "description": "Specialized legal services to stop bank foreclosure and provide relief for loan defaulters.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1650"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arun V." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "The bank had announced an auction for my 2BHK. SettleLoans found that the 13(2) notice was sent to an old address. The DRT stayed the auction, and we eventually reached a 50% OTS settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "My export business took a hit during the pandemic. SettleLoans helped me present a restructuring plan to the bank. My tenure was extended by 5 years, and my EMI dropped from 2 Lakh to 85,000.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sanjay R." },
-                        "datePublished": "2024-03-02",
-                        "reviewBody": "I was getting 50 calls a day. SettleLoans took over. They filed an RBI complaint against the aggressive agencies. No more calls. I settled all 4 loans for a total discount of 12 Lakh rupees.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rekha T." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "The bank had filed a Section 138 case against me. SettleLoans represented me in court, settled the debt for a lump sum, and ensured the criminal case was dismissed the same day.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -278,7 +227,6 @@ export default function LoanDefaultEMIAsistancePage() {
                                 { id: "credit-score-recovery", title: "Path to Credit Recovery" },
                                 { id: "debt-consolidation-strategies", title: "Consolidation Strategies" },
                                 { id: "settleloans-strategic-approach", title: "The SettleLoans Approach" },
-                                { id: "foreclosure-survival-stories", title: "Foreclosure Survival Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -442,7 +390,7 @@ export default function LoanDefaultEMIAsistancePage() {
                                     </div>
                                     <div className="p-4 bg-white/5 rounded-xl">
                                         <span className="block font-black mb-1">Police Action</span>
-                                        <span className="text-xs opacity-60">Direct support for filing IPC 506 complaints.</span>
+                                        <span className="text-xs opacity-60">Direct support for filing criminal intimidation complaints under Section 351(2) BNS (formerly Section 506 IPC).</span>
                                     </div>
                                 </div>
                             </div>
@@ -514,46 +462,7 @@ export default function LoanDefaultEMIAsistancePage() {
                             </div>
                         </section>
 
-                        <section id="foreclosure-survival-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest">Foreclosure Survival Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-8 not-prose">
-                                {[
-                                    {
-                                        user: "Arun V.", city: "Mumbai", type: "Home Loan Default", outcome: "Auction Stopped",
-                                        text: "The bank had announced an auction for my 2BHK. SettleLoans found that the 13(2) notice was sent to an old address. The DRT stayed the auction, and we eventually reached a 50% OTS settlement."
-                                    },
-                                    {
-                                        user: "Priya M.", city: "Delhi", type: "Business Loan NPA", outcome: "EMI Restructured",
-                                        text: "My export business took a hit during the pandemic. SettleLoans helped me present a restructuring plan to the bank. My tenure was extended by 5 years, and my EMI dropped from 2 Lakh to 85,000."
-                                    },
-                                    {
-                                        user: "Sanjay R.", city: "Bangalore", type: "Multiple Personal Loans", outcome: "Agents Stopped",
-                                        text: "I was getting 50 calls a day. SettleLoans took over. They filed an RBI complaint against the aggressive agencies. No more calls. I settled all 4 loans for a total discount of 12 Lakh rupees."
-                                    },
-                                    {
-                                        user: "Rekha T.", city: "Hyderabad", type: "Credit Card Default", outcome: "Legal Case Closed",
-                                        text: "The bank had filed a Section 138 case against me. SettleLoans represented me in court, settled the debt for a lump sum, and ensured the criminal case was dismissed the same day."
-                                    }
-                                ].map((s, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs mr-4">
-                                                {s.user.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{s.user}</h3>
-                                                <p className="text-xs text-gray-400">{s.city}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{s.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{s.text}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

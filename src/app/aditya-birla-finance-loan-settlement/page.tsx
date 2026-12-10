@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Aditya Birla Capital Loan Settlement: OTS Rules, Legal Defense & Haircut Guide",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Aditya Birla Finance Limited, navigating internal provisioning policies, halting NACH bounce fees, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/aditya-birla-finance-loan-settlement.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/aditya-birla-finance-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/aditya-birla-finance-loan-settlement#service",
-      "name": "SettleLoans - Aditya Birla Capital Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Aditya Birla Capital personal loans, business loans, and commercial credit lines under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/aditya-birla-finance-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/aditya-birla-finance-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1680",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Singhal"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I had an Aditya Birla Capital unsecured business installment loan of ₹14.5 Lakhs that defaulted after a major corporate contract cancellation. ABFL recovery agency callers were threatening my office staff and presenting NACH mandates three times a month. SettleLoans stepped in immediately, issued a statutory cease-and-desist notice, revoked the unapproved mandate sweeps, and negotiated a formal OTS sanction of ₹6.2 Lakhs directly with ABFL's Zonal Stressed Assets Desk. Stamped sanction letter and ₹0 NDC were delivered flawlessly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "My Aditya Birla Finance personal loan of ₹7.8 Lakhs accumulated over ₹1.4 Lakhs in unlawful bounce penalties and penal interest after I lost my tech job. SettleLoans conducted a complete ledger forensic audit, eliminated 100% of the penalty charges under RBI rules, and negotiated an authorized 55% waiver on core dues. The entire settlement was executed through official ABFL banking channels.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Narang"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "Received a statutory Section 25 PSSA legal notice alongside an arbitration notice from Aditya Birla Finance's legal advocates in Mumbai. SettleLoans drafted a thorough legal reply demonstrating genuine commercial hardship, challenged the unilateral arbitrator appointment under Supreme Court precedents, and resolved the matter through an official OTS for ₹4.1 Lakhs against a ₹9.6 Lakhs claim with all legal proceedings fully withdrawn.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitav Roy"
-          },
-          "datePublished": "2026-08-06",
-          "reviewBody": "Outstanding legal defense against aggressive collection calls and unauthorized workplace visits. SettleLoans escalated the issue to the Aditya Birla Finance Principal Nodal Officer, enforced RBI recovery directives, and helped me close my unsecured business loan with an authentic stamped OTS letter and 52% principal reduction.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does Aditya Birla Finance take to issue the No Dues Certificate (NDC) following an OTS payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Aditya Birla Finance Limited is mandated to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the closure certificate within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. For an Aditya Birla Finance settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -348,7 +228,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
     { id: 'recovery-agent-rules-anti-harassment', title: '6. Recovery Practices & RBI Harassment Defense' },
     { id: 'step-by-step-abfl-settlement', title: '7. Step-by-Step NBFC Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 Notices, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Commitment' },
     { id: 'cibil-impact-credit-rehabilitation', title: '10. CIBIL Score Trajectory & Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -393,7 +273,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
     },
     {
       question: "How long does Aditya Birla Finance take to issue the No Dues Certificate (NDC) following an OTS payment?",
-      answer: "Under RBI Circular RBI/2023-24/60, Aditya Birla Finance Limited is mandated to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the closure certificate within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. For an Aditya Birla Finance settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment."
     }
   ];
 
@@ -480,7 +360,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -558,7 +438,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI Circular RBI/2023-24/60, Aditya Birla Finance must deliver a No Dues Certificate and update credit bureaus within 30 days of payment, subject to a ₹5,000/day statutory penalty for non-compliance.</span>
+                  <span><strong>Written Closure Confirmation:</strong> No RBI rule sets an NDC timeline for unsecured loans, so insist on a written settlement letter and a closure/NDC confirmation from Aditya Birla Finance, then check your credit report. (RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans within 30 days.)</span>
                 </li>
               </ul>
             </div>
@@ -918,7 +798,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Deposit the agreed settlement amount directly into your designated Aditya Birla Finance loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, ABFL is legally required to deliver a formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Deposit the agreed settlement amount directly into your designated Aditya Birla Finance loan account via RTGS/NEFT. Then follow up in writing for the formal No Dues Certificate or closure letter and check your credit report to confirm the account is updated (no RBI rule fixes an NDC timeline for unsecured loans).
                   </p>
                 </div>
               </div>
@@ -991,11 +871,11 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & ₹0 NDC Commitment */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; ₹0 NDC Commitment</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Authenticating Aditya Birla Finance Settlement Letters &amp; Enforcing the ₹0 NDC
@@ -1007,7 +887,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
                 Borrowers must verify that the OTS sanction letter is printed on official Aditya Birla Finance Limited letterhead containing the Corporate Identification Number (CIN: U65990GJ1991PLC064603), registered office address, unique settlement proposal reference number, authorized signatory name, employee code, and official branch seal.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The sanction letter must explicitly confirm that upon payment of the agreed sum, the account is fully discharged with zero further financial liability. Under RBI Circular RBI/2023-24/60, Aditya Birla Finance must deliver the formal No Dues Certificate (NDC) and cancel all security mandates within 30 calendar days, or pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower.
+                The sanction letter must explicitly confirm that upon payment of the agreed sum, the account is fully discharged with zero further financial liability. It should also commit to issuing the formal No Dues Certificate (NDC) and cancelling all NACH/e-mandates after payment. No RBI rule fixes an NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so get these commitments in writing.
               </p>
             </section>
 
@@ -1130,7 +1010,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1315,7 +1195,7 @@ export default function AdityaBirlaFinanceLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

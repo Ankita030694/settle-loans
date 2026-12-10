@@ -47,48 +47,11 @@ export default function WorkingCapitalLoanLegalHelpPage() {
                 "@id": "https://www.settleloans.in/working-capital-loan-legal-help#article",
                 "headline": "Working Capital Loan Legal Help in India: Your Professional Shield",
                 "description": "Navigate the complex landscape of working capital loan recovery, legal notices, and settlement strategies in India with expert guidance.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/working-capital-loan-legal-help#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/working-capital-loan-legal-help#product",
-                "name": "Business Loan Legal Advisory Services",
-                "description": "Expert legal representation and negotiation services for business and working capital loan settlements.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit K." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "SettleLoans helped my business when we were overwhelmed by recovery calls for our working capital loan. Their legal team is top notch.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sanjay R." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "The best legal support for MSME business loans. They understood our cash flow issues and negotiated a fair settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -248,7 +211,6 @@ export default function WorkingCapitalLoanLegalHelpPage() {
                                 { id: "legal-notice-reply", title: "How to Reply to Notices" },
                                 { id: "avoiding-insolvency", title: "Avoiding Insolvency" },
                                 { id: "settleloans-expertise", title: "How We Protect You" },
-                                { id: "client-testimonials", title: "Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -590,65 +552,14 @@ export default function WorkingCapitalLoanLegalHelpPage() {
                                 <ul className="space-y-3 text-sm opacity-90">
                                     <li className="flex items-center gap-2">✓ Stop recovery agent harassment immediately through formal legal intervention.</li>
                                     <li className="flex items-center gap-2">✓ Professional replies to all bank notices, including Section 13(2) and Section 13(4) notices.</li>
-                                    <li className="flex items-center gap-2">✓ Expert representation in OTS negotiations to save you up to 70% on your total dues.</li>
+                                    <li className="flex items-center gap-2">✓ Expert representation in OTS negotiations to reduce your total dues where your case allows.</li>
                                     <li className="flex items-center gap-2">✓ Legal team dedicated to DRT and NCLT defence to protect your business assets and identity.</li>
                                     <li className="flex items-center gap-2">✓ Strategic advice on restructuring and debt consolidation to improve your cash flow.</li>
                                 </ul>
                             </div>
                         </section>
 
-                        <section id="client-testimonials" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Business Owners Who Found Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Amit K.",
-                                        loc: "Ludhiana",
-                                        type: "Cash Credit Limit",
-                                        outcome: "Settled for 45% of Dues",
-                                        story: "Our textile unit was struggling after a major order was canceled. The bank was threatening to seize our looms. SettleLoans stayed the action and negotiated an OTS. Today, my factory is running again."
-                                    },
-                                    {
-                                        name: "Sanjay R.",
-                                        loc: "Indore",
-                                        type: "Ad-hoc Working Capital",
-                                        outcome: "Restructured for 5 Years",
-                                        story: "We were in an overdrawn status for six months. SettleLoans helped us present a turnaround plan to the bank. They accepted it, and we got a 2-year moratorium on principal. A true life saver."
-                                    },
-                                    {
-                                        name: "Meera D.",
-                                        loc: "Surat",
-                                        type: "MSME Overdraft",
-                                        outcome: "Harassment Stopped",
-                                        story: "The recovery agents were sitting in my office reception. It was embarrassing and scary. SettleLoans stepped in, sent a legal notice to the bank, and the harassment stopped within 24 hours. We are now settling peacefully."
-                                    },
-                                    {
-                                        name: "Rahul G.",
-                                        loc: "Bangalore",
-                                        type: "Personal Loan for Business",
-                                        outcome: "Debt Free in 12 Months",
-                                        story: "I had taken personal loans to fund my startup. When the startup failed, I thought I'd lose my home. SettleLoans handled the multiple lenders professionally and negotiated reasonable settlements for all."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

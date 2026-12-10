@@ -47,48 +47,11 @@ export default function RecoveryAgentCallingReferencesPage() {
         "@id": "https://www.settleloans.in/recovery-agent-calling-references#article",
         "headline": "Recovery Agent Calling References: RBI Rules and How to Stop Harassment",
         "description": "A deep dive into the legal protections for borrowers when recovery agents illegally contact references and third parties.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agent-calling-references#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/recovery-agent-calling-references#product",
-        "name": "Loan Recovery Protection Services",
-        "description": "Legal assistance and negotiation services to protect borrowers from recovery agent harassment.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh M." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans stopped the calls to my references in just 24 hours. Their legal team is truly amazing.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anita S." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "I was terrified when they called my boss. SettleLoans handled everything professionally and saved my reputation.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -244,11 +207,7 @@ export default function RecoveryAgentCallingReferencesPage() {
                 { id: "legal-notices", title: "The Power of Legal Notice" },
                 { id: "psychological-impact", title: "Mental Health Guidance" },
                 { id: "settleloans-shield", title: "Our Settlement Shield" },
-                { id: "success-case-studies", title: "Real Victim Stories" },
                 { id: "rebuilding-trust", title: "Rebuilding Reputation" },
-                { id: "financial-freedom", title: "Path to Debt Freedom" },
-                { id: "expert-tips", title: "Daily Protection Tips" },
-                { id: "closing-thoughts", title: "Concluding Advice" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -382,9 +341,9 @@ export default function RecoveryAgentCallingReferencesPage() {
                   </p>
                 </div>
                 <div className="bg-blue-50/50 p-6 rounded-xl border border-blue-100">
-                  <h3 className="text-xl font-bold text-blue-800 mb-3">Criminal Defamation (IPC)</h3>
+                  <h3 className="text-xl font-bold text-blue-800 mb-3">Criminal Defamation (BNS, formerly IPC)</h3>
                   <p className="text-sm text-blue-900/80 leading-relaxed">
-                    Under sections 499 and 500 of the Indian Penal Code, an individual can be sentenced to up to two years in prison for defamation. Filing a criminal complaint against an agent is often the fastest way to make the bank take notice.
+                    Under Sections 356(1) and 356(2) of the Bharatiya Nyaya Sanhita (formerly Sections 499 and 500 IPC), an individual can be sentenced to up to two years in prison for defamation. Filing a criminal complaint against an agent is often the fastest way to make the bank take notice.
                   </p>
                 </div>
               </div>
@@ -457,7 +416,7 @@ export default function RecoveryAgentCallingReferencesPage() {
             <section id="legal-notices" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Power of a Formal Legal Notice</h2>
               <p className="mb-6">
-                A common recovery tactic is to send you "fake" legal notices designed to look like they come from a court. However, a "real" legal notice sent by a reputable law firm on your behalf is a different matter entirely. When SettleLoans drafts a legal notice to a bank, it contains precise references to the RBI circulars and the sections of the IPC that are being violated.
+                A common recovery tactic is to send you "fake" legal notices designed to look like they come from a court. However, a "real" legal notice sent by a reputable law firm on your behalf is a different matter entirely. When SettleLoans drafts a legal notice to a bank, it contains precise references to the RBI circulars and the sections of the Bharatiya Nyaya Sanhita (BNS, which replaced the IPC) that are being violated.
               </p>
               <p className="mb-6">
                 When the bank’s legal department receives a well-drafted notice, they realize that they are dealing with an informed borrower who has professional representation. They know that if the harassment continues, the bank itself could face a multi-crore lawsuit or a massive fine from the RBI. This almost always leads to an immediate halt in calls to your references and makes the bank more open to a reasonable settlement.
@@ -504,64 +463,13 @@ export default function RecoveryAgentCallingReferencesPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="w-6 h-6 bg-[#1F5EFF] rounded-full flex items-center justify-center flex-shrink-0 text-[10px]">03</span>
-                    <span><strong>Expert Negotiation:</strong> Once the harassment stops, we move into the negotiation phase to settle your debt for an amount that you can actually afford, often saving up to 70% of the total dues.</span>
+                    <span><strong>Expert Negotiation:</strong> Once the harassment stops, we move into the negotiation phase to settle your debt for an amount that you can actually afford. The final amount depends on the lender and your case.</span>
                   </li>
                 </ul>
               </div>
             </section>
 
-            <section id="success-case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Restored Dignity</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rahul P.",
-                    loc: "Bangalore",
-                    type: "Personal Loan",
-                    outcome: "Harassment Stopped in 48 Hours",
-                    story: "The agents called my father-in-law. I was on the verge of a divorce. SettleLoans stepped in, sent a notice to the bank's VP, and the calls stopped the next day. They eventually helped me settle the loan for 40% of the value."
-                  },
-                  {
-                    name: "Meera G.",
-                    loc: "Mumbai",
-                    type: "Credit Card Debt",
-                    outcome: "Workplace Privacy Protected",
-                    story: "They were calling my office reception. It was terrifying. SettleLoans assigned a consultant who talked to the bank's legal team. Not only did the calls stop, but I also got a formal apology from the bank's collection manager."
-                  },
-                  {
-                    name: "Anand K.",
-                    loc: "Delhi",
-                    type: "App-Based Loan",
-                    outcome: "Cyber-Harassment Ended",
-                    story: "The app scraped my contacts and called my old school teachers. SettleLoans helped me file an RBI and Cyber-Cell complaint. We fought back, and the debt was eventually closed after the bank realized their agency had committed a crime."
-                  },
-                  {
-                    name: "Deepa R.",
-                    loc: "Hyderabad",
-                    type: "Unsecured Loan",
-                    outcome: "Reputation Restored",
-                    story: "My neighbors were called. SettleLoans provided me with a message to send to everyone explaining the legal situation. It gave me the courage to face them. I am now debt-free and my relationships are back to normal."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="rebuilding-trust" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Beyond the Harassment: Rebuilding Your Financial Life</h2>
@@ -712,12 +620,12 @@ export default function RecoveryAgentCallingReferencesPage() {
               Enough is Enough. <br /> Stop the Reference Harassment Today.
             </h2>
             <p className="text-lg md:text-xl mb-12 opacity-90 max-w-2xl mx-auto">
-              Our legal experts have helped over 10,000 Indians just like you. We will stop the calls, protect your privacy, and settle your debt legally.
+              Our in-house advocates can help you challenge unlawful calls, protect your privacy, and work towards a legal settlement of your debt.
             </p>
             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
               Get Your Free Consultation Now
             </Link>
-            <p className="mt-8 text-sm opacity-70 underline">100% Privacy Guaranteed • Trusted by Thousands Across India</p>
+            <p className="mt-8 text-sm opacity-70 underline">Confidential Consultation • Advocate-Led Process</p>
           </div>
         </section>
       </main>

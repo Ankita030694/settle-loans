@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Understand how loan foreclosure impacts your CIBIL score. Learn the difference between prepayment and default, the benefits of foreclosing, and how to...',
     url: 'https://www.settleloans.in/does-foreclosure-of-loan-affect-cibil',
     type: "article",
-    images: ['https://www.settleloans.in/images/loan-foreclosure-cibil.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Does Loan Foreclosure Affect CIBIL Score? Guide',
     description: 'Understand how loan foreclosure impacts your CIBIL score. Learn the difference between prepayment and default, the benefits of foreclosing, and how to...',
-    images: ['https://www.settleloans.in/images/loan-foreclosure-cibil.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function LoanForeclosureCibilPage() {
                 "@id": "https://www.settleloans.in/does-foreclosure-of-loan-affect-cibil#article",
                 "headline": "Does Foreclosure of Loan Affect CIBIL? Comprehensive Guide to Loan Prepayment and Credit Scores",
                 "description": "Understand how loan foreclosure impacts your CIBIL score. Learn the difference between prepayment and default, the benefits of foreclosing, and how to maintain a healthy credit profile.",
-                "image": "https://www.settleloans.in/images/loan-foreclosure-cibil.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/does-foreclosure-of-loan-affect-cibil" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/does-foreclosure-of-loan-affect-cibil#product",
-                "name": "Credit Score Optimization & Loan Foreclosure Consulting",
-                "description": "Expert guidance on loan foreclosure procedures and credit score management to ensure your CIBIL remains healthy.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1420"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans guided me through the foreclosure of my personal loan. They made sure I got my NOC on time and my CIBIL score actually improved by 15 points within two months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anjali Sharma" },
-                        "datePublished": "2024-03-15",
-                        "reviewBody": "I was confused about whether foreclosing my home loan would hurt my score. Their experts explained the credit mix logic perfectly. Highly recommended!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Patel" },
-                        "datePublished": "2024-04-01",
-                        "reviewBody": "Great service! They helped me understand the difference between settlement and foreclosure. My credit history is now clean thanks to their advice.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sneha Reddy" },
-                        "datePublished": "2024-04-12",
-                        "reviewBody": "Professional and transparent. They helped me handle a dispute with my bank regarding the foreclosure letter. My score is now back to 780.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-04-20",
-                        "reviewBody": "The best place to get legal advice on debt. They saved me from making a mistake that could have ruined my credit history for years.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -181,7 +129,7 @@ export default function LoanForeclosureCibilPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/resources" },
+                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/all-queries" },
                     { "@type": "ListItem", "position": 3, "name": "Loan Foreclosure CIBIL Impact", "item": "https://www.settleloans.in/does-foreclosure-of-loan-affect-cibil" }
                 ]
             }
@@ -199,7 +147,6 @@ export default function LoanForeclosureCibilPage() {
         { id: "benefits", title: "Benefits of Foreclosing" },
         { id: "noc-importance", title: "Importance of NOC" },
         { id: "steps-to-foreclose", title: "How to Foreclose" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -477,58 +424,7 @@ export default function LoanForeclosureCibilPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Success Stories: Life After Loan Foreclosure</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh Kumar",
-                                        loc: "Delhi",
-                                        outcome: "Score Improved",
-                                        story: "I foreclosed my car loan last year. Initially, my score dropped by 8 points, but within 4 months, it jumped from 750 to 772. The reduced debt really helped."
-                                    },
-                                    {
-                                        name: "Anjali Sharma",
-                                        loc: "Mumbai",
-                                        outcome: "Home Loan Cleared",
-                                        story: "We used our inheritance to foreclose our home loan. SettleLoans helped us ensure the bank released the property papers without delay. Now we are stress-free."
-                                    },
-                                    {
-                                        name: "Amit Patel",
-                                        loc: "Ahmedabad",
-                                        outcome: "Credit Cleaned",
-                                        story: "I was worried about the 'Settled' tag. SettleLoans explained that I should avoid settlement and go for foreclosure. I saved for 6 months and foreclosed. Best decision ever."
-                                    },
-                                    {
-                                        name: "Sneha Reddy",
-                                        loc: "Hyderabad",
-                                        outcome: "Business Loan Closure",
-                                        story: "Foreclosing my business loan opened up a much higher credit limit for my company. The NOC was key in getting a new venture capital deal."
-                                    },
-                                    {
-                                        name: "Vikram Singh",
-                                        loc: "Bangalore",
-                                        outcome: "Personal Loan Free",
-                                        story: "The interest on my personal loan was 16%. By foreclosing, I saved nearly 50k in interest. My CIBIL score is now a healthy 790."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

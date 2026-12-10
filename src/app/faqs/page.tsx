@@ -37,12 +37,6 @@ export default function FAQsPage() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Services",
-            "item": "https://www.settleloans.in/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
             "name": "FAQs",
             "item": "https://www.settleloans.in/faqs"
           }

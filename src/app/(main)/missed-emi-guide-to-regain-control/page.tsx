@@ -16,7 +16,6 @@ export default function MissedEmiGuidePage() {
     { id: '5-step-plan', title: '5-Step Crisis Management Plan' },
     { id: 'financial-planning', title: 'Financial Planning After Default' },
     { id: 'regain-control', title: 'How to Regain Credit Control' },
-    { id: 'success-stories', title: 'Client Success Stories' },
     { id: 'faq', title: 'Frequently Asked Questions' }
   ];
 
@@ -65,10 +64,7 @@ export default function MissedEmiGuidePage() {
         "@type": "Article",
         "headline": "Missed EMI? A Complete Guide to Regain Control",
         "description": "Missed your first EMI and feeling overwhelmed? Take a deep breath and follow our 5-step crisis management guide to regain control of your finances.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoan"
-        }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -80,45 +76,6 @@ export default function MissedEmiGuidePage() {
             "text": faq.a
           }
         }))
-      },
-      {
-        "@type": "Product",
-        "name": "Debt Management & Settlement Consultation",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ramesh K." },
-            "datePublished": "2024-03-12",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I lost my job and missed three personal loan EMIs. The harassment was non-stop. The team helped me restructure the loan and eventually settle it for an amount I could afford."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha M." },
-            "datePublished": "2024-05-18",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Credit card dues piled up after a medical emergency. I felt completely trapped. They provided legal protection from agents and negotiated a fantastic settlement."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas S." },
-            "datePublished": "2024-01-22",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4.5" },
-            "reviewBody": "After missing my business loan EMI, the bank became aggressive. Expert counseling helped me regularize my account without falling into a debt trap."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya T." },
-            "datePublished": "2024-06-05",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I was overwhelmed with phone calls after missing 2 EMIs. Their intervention gave me the breathing room to gather funds and pay off the overdue amount."
-          }
-        ]
       }
     ]
   };
@@ -312,64 +269,7 @@ export default function MissedEmiGuidePage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Client Success Stories
-              </h2>
-              <p className="text-lg leading-relaxed mb-8 text-[#4B5563]">
-                See how borrowers who missed multiple EMIs partnered with experts to regain control over their financial lives.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-6">
-                {/* Review 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RK
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E]">Ramesh K.</h3>
-                      <div className="flex text-yellow-400">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4">
-                    <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Owed: ₹8.5L</span>
-                    <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹3.2L</span>
-                  </div>
-                  <p className="text-[#4B5563] text-sm italic">
-                    "I lost my job and missed three personal loan EMIs. The harassment was non-stop. The team helped me restructure the loan and eventually settle it for an amount I could afford."
-                  </p>
-                </div>
-
-                {/* Review 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SM
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E]">Sneha M.</h4>
-                      <div className="flex text-yellow-400">
-                        {[...Array(5)].map((_, i) => (
-                          <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4">
-                    <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Owed: ₹4.2L</span>
-                    <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹1.8L</span>
-                  </div>
-                  <p className="text-[#4B5563] text-sm italic">
-                    "Credit card dues piled up after a medical emergency. I felt completely trapped. They provided legal protection from agents and negotiated a fantastic settlement."
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faq" className="scroll-mt-32 mb-16">

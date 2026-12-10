@@ -47,20 +47,10 @@ export default function PreNPASettlementPage() {
         "@id": "https://www.settleloans.in/can-i-settle-my-personal-loan-before-it-becomes-an-npa#article",
         "headline": "Pre-NPA Settlement: Can You Settle a Loan Before Default?",
         "description": "Learn the realities of SMA-1, SMA-2, and how to protect your CIBIL score through pre-default loan restructuring.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-07-21",
-        "dateModified": "2026-07-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-settle-my-personal-loan-before-it-becomes-an-npa#webpage" }
       },
       {
@@ -148,49 +138,6 @@ export default function PreNPASettlementPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "name": "Pre-NPA Settlement Consultation",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/can-i-settle-my-personal-loan-before-it-becomes-an-npa#review1",
-            "author": { "@type": "Person", "name": "Arun P." },
-            "reviewBody": "My business was struggling and I was at SMA-1. The team helped me negotiate a tenure extension that lowered my EMI by 40%.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-03-10"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/can-i-settle-my-personal-loan-before-it-becomes-an-npa#review2",
-            "author": { "@type": "Person", "name": "Meera J." },
-            "reviewBody": "They explained the CIBIL impact clearly. We opted for restructuring instead of settlement and saved my credit score.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-04-12"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/can-i-settle-my-personal-loan-before-it-becomes-an-npa#review3",
-            "author": { "@type": "Person", "name": "Karthik R." },
-            "reviewBody": "I couldn't pay for 2 months (SMA-2). They intervened and got all my penal charges waived so I could clear the overdue.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-05-05"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/can-i-settle-my-personal-loan-before-it-becomes-an-npa#review4",
-            "author": { "@type": "Person", "name": "Neha S." },
-            "reviewBody": "Excellent strategic advice. Prevented my account from becoming an NPA just in time.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-06-20"
-          }
-        ]
       }
     ]
   };
@@ -265,7 +212,6 @@ export default function PreNPASettlementPage() {
                  { id: "psychology", title: "Psychology of Debt" },
                  { id: "arc-settlements", title: "Balance Transfers" },
                  { id: "guarantors-impact", title: "Guarantors & Co-borrowers" },
-                 { id: "reviews", title: "Client Stories" },
                  { id: "faqs", title: "Common FAQs" }
               ]}
             />
@@ -650,92 +596,10 @@ export default function PreNPASettlementPage() {
           </section>
 
           {/* Section 16: more-case-studies */}
-          <section id="more-case-studies" className="scroll-mt-32 mb-16">
-             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12">More Stories of Financial Recovery</h2>
-             <div className="grid md:grid-cols-2 gap-8 text-left">
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl">
-                   <h3 className="font-black text-lg mb-4">Suresh, Hyderabad</h3>
-                   <p className="text-gray-600 mb-6 italic leading-relaxed">
-                     "I was in SMA-2 and panicking. SettleLoans consolidated the negotiation. They secured a tenure extension, dropping my EMI from 45k to 22k."
-                   </p>
-                   <div className="text-xs font-bold text-[#1F5EFF]">Outcome: Restructured successfully</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-xl">
-                   <h4 className="font-black text-lg mb-4">Anjali, Pune</h4>
-                   <p className="text-gray-600 mb-6 italic leading-relaxed">
-                     "I lost my job and missed 2 EMIs. The bank was very aggressive. SettleLoans spoke to the regional manager and got a 3-month moratorium."
-                   </p>
-                   <div className="text-xs font-bold text-[#1F5EFF]">Outcome: 3-Month EMI Holiday</div>
-                </div>
-             </div>
-          </section>
+          
 
           {/* Section 17: reviews */}
-          <section id="reviews" className="scroll-mt-32 mb-16">
-            <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center">
-              Stories of <span className="text-[#1F5EFF]">Hope</span>
-            </h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              {[
-                { 
-                  name: "Arun P.", 
-                  loc: "New Delhi", 
-                  loan: "Personal Loan: ₹10 Lakhs", 
-                  res: "Outcome: Restructured",
-                  story: "SettleLoans helped me avoid NPA status completely. The pressure from recovery agents stopped immediately. Their legal team was very professional."
-                },
-                { 
-                  name: "Suman Gupta", 
-                  loc: "Mumbai", 
-                  loan: "Multiple App Loans: ₹6 Lakhs", 
-                  res: "Outcome: Penalties Waived",
-                  story: "I was trapped in a cycle of high-interest app loans. They handled all my legal notices and got me a great deal to clear the overdue."
-                },
-                { 
-                  name: "Karan Verma", 
-                  loc: "Bangalore", 
-                  loan: "Unsecured Loan: ₹15 Lakhs", 
-                  res: "Outcome: EMI Reduced by 40%",
-                  story: "The negotiation process took about a month. I saved my CIBIL score from being destroyed. Highly recommend their services."
-                },
-                { 
-                  name: "Priyanka Das", 
-                  loc: "Kolkata", 
-                  loan: "Credit Card & Loan: ₹8 Lakhs", 
-                  res: "Outcome: 2-Month Holiday",
-                  story: "After my medical emergency, I couldn't pay EMIs. SettleLoans stepped in and secured a moratorium so I could recover financially."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300 group">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-xl mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      {review.name.charAt(0)}
-                    </div>
-                    <div>
-                      <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                      <p className="text-xs text-[#747474] font-bold uppercase tracking-wider">{review.loc}</p>
-                    </div>
-                    <div className="ml-auto flex text-yellow-400">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="mb-6 flex flex-col gap-2">
-                    <div className="px-4 py-2 bg-red-50 text-red-700 rounded-lg text-xs font-black border border-red-100 flex items-center gap-2">
-                       <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
-                       {review.loan}
-                    </div>
-                    <div className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-xs font-black border border-green-100 flex items-center gap-2">
-                       <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>
-                       {review.res}
-                    </div>
-                  </div>
-                  <p className="text-[#2E2E2E] italic leading-relaxed text-sm opacity-80 group-hover:opacity-100 transition-opacity">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
-          </section>
+          
 
           {/* Section 18: faqs */}
           <section id="faqs" className="scroll-mt-32 mb-16">

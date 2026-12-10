@@ -98,23 +98,11 @@ const jsonLdGraph = {
       "headline": "Personal Loan & Top-Up Default at the Same Bank: Salaried Guide",
       "description": "In-depth legal and banking guide for Indian salaried borrowers holding both a base Personal Loan and a Top-Up Personal Loan (or parallel pre-approved loans) at the same bank. Explains RBI UCIC borrower-wise NPA classification, contractual cross-default clauses, secured collateral NOC risks, and combined ₹3L+ One-Time Settlement structuring.",
       "image": "https://www.settleloans.in/images/infographics/case-study-25-lakh-multiple-bank-settlement-settleloans.jpg",
-      "datePublished": "2026-11-11T11:45:00+05:30",
-      "dateModified": "2026-11-11T11:45:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
       "mainEntityOfPage": "https://www.settleloans.in/personal-loan-top-up-default-same-bank",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

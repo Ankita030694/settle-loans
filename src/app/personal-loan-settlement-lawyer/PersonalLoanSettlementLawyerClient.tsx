@@ -18,7 +18,7 @@ const tableOfContents = [
 
 const faqs = [
   { question: "Is it legal to settle a personal loan in India?", answer: "Yes, it is entirely legal. Loan settlement is a mutual agreement between the borrower and the bank/NBFC where the lender agrees to accept a lesser amount than what is owed, usually due to the borrower's genuine financial hardship." },
-  { question: "Will hiring a lawyer stop recovery agents from harassing me?", answer: "Yes. A lawyer can send a formal 'cease and desist' legal notice to the bank and its recovery agents. Under RBI guidelines, banks must communicate respectfully. If harassment continues, a lawyer can file a police complaint for criminal intimidation or approach the Banking Ombudsman." },
+  { question: "Will hiring a lawyer stop recovery agents from harassing me?", answer: "Yes. A lawyer can send a formal 'cease and desist' legal notice to the bank and its recovery agents. Under RBI guidelines, banks must communicate respectfully. If harassment continues, a lawyer can file a police complaint for criminal intimidation or approach the RBI Ombudsman." },
   { question: "How much can a lawyer reduce my personal loan amount?", answer: "While outcomes vary based on individual circumstances and the bank's policies, a skilled settlement lawyer can often negotiate a waiver of 30% to 70% on the outstanding principal, entirely waiving off the late payment penalties and penal interest." },
   { question: "What happens if I ignore a legal notice from the bank?", answer: "Ignoring a legal notice is highly inadvisable. It can lead to ex-parte orders where the court or arbitrator rules in favor of the bank without hearing your side. Always consult a lawyer to draft and send a proper reply within the stipulated time." },
   { question: "Can a bank file a criminal case for a personal loan default?", answer: "A simple failure to repay a loan is a civil breach of contract, not a criminal offense. However, if you issued a security cheque that bounced, the bank can file a criminal case under Section 138 of the Negotiable Instruments Act. A lawyer is crucial in defending such cases." },
@@ -69,40 +69,11 @@ export default function PersonalLoanSettlementLawyerClient() {
             Hire a Personal Loan Settlement Lawyer to <span className="text-[#2D68FF] bg-clip-text">Stop Harassment</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-300 max-w-3xl mb-10 leading-relaxed font-medium">
-            Are recovery agents crossing the line? Have you received a legal notice for defaulting on your personal loan? Protect your rights, stop the harassment instantly, and negotiate a favorable settlement with the help of specialized debt relief advocates in India.
+            Are recovery agents crossing the line? Have you received a legal notice for defaulting on your personal loan? Protect your rights, act to stop the harassment, and negotiate a favorable settlement with the help of specialized debt relief advocates in India.
           </p>
           <button className="bg-[#2D68FF] hover:bg-blue-600 transition-colors text-white text-lg font-bold py-4 px-10 rounded-full shadow-lg shadow-blue-500/30">
             Consult a Lawyer Today
           </button>
-        </div>
-      </section>
-
-      {/* Achievements Banner */}
-      <section className="w-full border-b border-slate-200 bg-white">
-        <div className="max-w-6xl mx-auto px-4 py-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-4 text-center divide-x divide-slate-100">
-            <div className="flex flex-col items-center justify-center">
-              <span className="text-3xl font-black text-slate-900 mb-1">100CR+</span>
-              <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider">Amount Recovered</span>
-            </div>
-            <div className="flex flex-col items-center justify-center">
-              <span className="text-3xl font-black text-slate-900 mb-1">10,000+</span>
-              <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider">Cases Handled</span>
-            </div>
-            <div className="flex flex-col items-center justify-center">
-              <div className="flex items-center justify-center gap-1.5 mb-1">
-                <span className="text-3xl font-black text-[#2D68FF]">4.7</span>
-                <div className="flex bg-white rounded-full p-0.5 shadow-[0_0_2px_rgba(0,0,0,0.2)]">
-                  <svg className="w-5 h-5 text-blue-500 fill-current" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-                </div>
-              </div>
-              <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider">Google Rating</span>
-            </div>
-            <div className="flex flex-col items-center justify-center">
-              <span className="text-3xl font-black text-slate-900 mb-1">15,000+</span>
-              <span className="text-sm font-semibold text-slate-500 uppercase tracking-wider">Customers Counselled</span>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -251,14 +222,14 @@ export default function PersonalLoanSettlementLawyerClient() {
                   <div className="w-10 h-10 bg-[#2D68FF] rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0 mr-4 shadow-md shadow-blue-500/20">2</div>
                   <div>
                     <h4 className="text-lg font-bold text-slate-900 mt-1 mb-2">Filing a Police Complaint for Criminal Intimidation</h4>
-                    <p className="text-slate-600 m-0">If recovery agents cross the line into physical threats, defamation, or severe mental harassment, the lawyer can help you file an FIR under Sections 503 (Criminal Intimidation) and 506 of the Indian Penal Code against the agents and the bank officials.</p>
+                    <p className="text-slate-600 m-0">If recovery agents cross the line into physical threats, defamation, or severe mental harassment, the lawyer can help you file an FIR for criminal intimidation under Sections 351(1) and 351(2) of the Bharatiya Nyaya Sanhita (BNS) (formerly Sections 503 and 506 IPC) against the agents and the bank officials.</p>
                   </div>
                 </div>
                 <div className="flex">
                   <div className="w-10 h-10 bg-[#2D68FF] rounded-full flex items-center justify-center text-white font-bold text-lg flex-shrink-0 mr-4 shadow-md shadow-blue-500/20">3</div>
                   <div>
-                    <h4 className="text-lg font-bold text-slate-900 mt-1 mb-2">Approaching the Banking Ombudsman</h4>
-                    <p className="text-slate-600 m-0">If the bank fails to respond to the legal notice within 30 days, your advocate will escalate the matter to the RBI Banking Ombudsman, providing evidence of the harassment. The RBI takes a very strict view of banks that violate their fair recovery guidelines.</p>
+                    <h4 className="text-lg font-bold text-slate-900 mt-1 mb-2">Approaching the RBI Ombudsman</h4>
+                    <p className="text-slate-600 m-0">If the bank fails to resolve your complaint within 30 days, your advocate can escalate the matter to the RBI Ombudsman on cms.rbi.org.in under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), providing evidence of the harassment.</p>
                   </div>
                 </div>
               </div>
@@ -439,7 +410,7 @@ export default function PersonalLoanSettlementLawyerClient() {
                 <li>1. Reserve Bank of India (RBI) - <a href="https://m.rbi.org.in/Scripts/FAQView.aspx?Id=86" target="_blank" rel="noopener noreferrer" className="hover:text-[#2D68FF] hover:underline">Guidelines on Fair Practices Code for NBFCs</a></li>
                 <li>2. RBI Circular on Recovery Agents - <a href="https://rbi.org.in/scripts/NotificationUser.aspx?Id=4124&Mode=0" target="_blank" rel="noopener noreferrer" className="hover:text-[#2D68FF] hover:underline">Engagement of Recovery Agents by Banks</a></li>
                 <li>3. The Negotiable Instruments Act, 1881 - <a href="https://legislative.gov.in/sites/default/files/A1881-26.pdf" target="_blank" rel="noopener noreferrer" className="hover:text-[#2D68FF] hover:underline">Section 138 (Dishonour of cheque)</a></li>
-                <li>4. Indian Penal Code, 1860 - Sections 503 & 506 (Criminal Intimidation)</li>
+                <li>4. Bharatiya Nyaya Sanhita, 2023 - Sections 351(1) & 351(2) (Criminal Intimidation; formerly Sections 503 & 506 IPC)</li>
               </ul>
             </div>
 
@@ -465,32 +436,7 @@ export default function PersonalLoanSettlementLawyerClient() {
               </div>
             </div>
 
-            {/* Client Reviews Block */}
-            <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
-              <div className="flex items-center mb-4">
-                <div className="flex items-center text-yellow-400">
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                </div>
-                <span className="ml-2 font-bold text-slate-900">4.8/5</span>
-              </div>
-              <p className="text-sm text-slate-600 italic mb-4 leading-relaxed">
-                "I was receiving 50 calls a day from recovery agents threatening me over a 4 lakh personal loan. The lawyer from SettleLoans stepped in, sent a legal notice, and the calls stopped entirely in 48 hours. They eventually settled my loan for just 1.5 lakhs. Life savers!"
-              </p>
-              <div className="flex items-center">
-                <div className="w-8 h-8 rounded-full bg-slate-200 mr-3 flex items-center justify-center text-slate-500 font-bold text-xs">RM</div>
-                <div>
-                  <p className="text-xs font-bold text-slate-900">Rahul M.</p>
-                  <p className="text-[10px] text-green-600 font-bold uppercase flex items-center">
-                    <svg className="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" /></svg>
-                    Verified Client
-                  </p>
-                </div>
-              </div>
-            </div>
+            
 
           </aside>
         </div>

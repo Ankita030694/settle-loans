@@ -120,122 +120,16 @@ const jsonLdGraph = {
       "@type": "Article",
       "@id": "https://www.settleloans.in/loan-na-chukane-par-kya-hoga#article",
       "headline": "Loan Na Chukane Par Kya Hota Hai? Bank Action, Police Threat Myths & Legal Exit via Settlement",
-      "description": "An exhaustive guide addressing borrower anxieties when unable to service loans in India. Covers civil vs criminal liability, Section 420 IPC myths, landmark Supreme Court rulings, RBI Fair Practices Code, CIBIL repair, and One-Time Settlement protocols.",
+      "description": "An exhaustive guide addressing borrower anxieties when unable to service loans in India. Covers civil vs criminal liability, Section 318(4) BNS (formerly Section 420 IPC) myths, landmark Supreme Court rulings, RBI Fair Practices Code, CIBIL repair, and One-Time Settlement protocols.",
       "image": "https://www.settleloans.in/images/infographics/loan-na-chukane-par-kya-hoga.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-na-chukane-par-kya-hoga#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-na-chukane-par-kya-hoga#service",
-      "name": "SettleLoans - Debt Resolution & Legal Protection Services",
-      "description": "Professional advocate-led legal protection against unlawful debt recovery intimidation, false criminal complaints, and unyielding collection agents, combined with structured One-Time Settlement (OTS) negotiations.",
-      "url": "https://www.settleloans.in/loan-na-chukane-par-kya-hoga",
-      "image": "https://www.settleloans.in/images/infographics/loan-na-chukane-par-kya-hoga.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2450",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Kumar Sharma"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Recovery agents threatened police custody for my unpaid personal loan. SettleLoans advocates intervened, stopped the calls, and resolved the matter at a 55% waiver with a bank NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "After job loss, agents harassed my family. SettleLoans explained civil protections under Supreme Court rulings and secured an official OTS closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sen"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "Agents sent fake court summons on WhatsApp. Advocates filed counter-complaints under Section 506 IPC and negotiated a clean debt exit.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Removed all fear of criminal arrest. We settled multiple unsecured debts systematically with authentic bank-stamped sanction letters.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -254,7 +148,7 @@ const jsonLdGraph = {
           "name": "What is the legal difference between civil loan default and Section 420 cheating?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Section 420 IPC requires proving dishonest intention from day one. Genuine default due to financial hardship after paying initial EMIs is strictly a civil breach, not cheating."
+            "text": "Section 318(4) BNS (formerly Section 420 IPC) requires proving dishonest intention from day one. Genuine default due to financial hardship after paying initial EMIs is strictly a civil breach, not cheating."
           }
         },
         {
@@ -262,7 +156,7 @@ const jsonLdGraph = {
           "name": "Recovery agent police ki dhamki kyu dete hain aur fake notice kyu bhejte hain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Agents darr peda karke vasooli karne ke liye dhamki dete hain kyunki civil court me 3-5 saal lagte hain. Farzi notices bhejna IPC Section 506 aur 383 ke tehat dandniya hai."
+            "text": "Agents darr peda karke vasooli karne ke liye dhamki dete hain kyunki civil court me 3-5 saal lagte hain. Farzi notices bhejna Section 351(2) BNS (formerly IPC Section 506) aur Section 308(1) BNS (formerly Section 383 IPC) ke tehat dandniya hai."
           }
         },
         {
@@ -315,27 +209,13 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
 const tocItems = [
   { id: 'anxiety-and-the-police-arrest-myth', title: '1. The Core Fear: Kya Police Pakad Legi?' },
-  { id: 'civil-vs-criminal-law-protections', title: '2. Civil Breach vs Criminal Fraud: IPC 420' },
+  { id: 'civil-vs-criminal-law-protections', title: '2. Civil Breach vs Criminal Fraud: Section 318(4) BNS (IPC 420)' },
   { id: 'recovery-agent-tactics-and-harassment', title: '3. Recovery Agent Coercion & Fake Notices' },
   { id: 'bank-npa-accounting-and-npv-formula', title: '4. Bank NPA Accounting & NPV Strategy' },
   { id: 'infographic-loan-default-realities', title: '5. Visual Guide: Loan Default Legal Realities' },
@@ -423,7 +303,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -489,7 +369,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Section 420 IPC Inapplicable:</strong> Cheating requires proving pre-planned deceit at loan disbursement; genuine post-disbursement default is purely a commercial failure.</span>
+                  <span><strong>Section 318(4) BNS (formerly Section 420 IPC) Inapplicable:</strong> Cheating requires proving pre-planned deceit at loan disbursement; genuine post-disbursement default is purely a commercial failure.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -521,7 +401,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                   <span>Kanooni Adhar (Constitutional Principle)</span>
                 </div>
                 <p className="text-xs sm:text-sm text-amber-800 leading-relaxed">
-                  Supreme Court ne tay kiya hai ki police debt recovery agency nahi hai. Agar agent arrest ki dhamki deta hai, to wo khud IPC Section 506 ke tehat apradh karta hai.
+                  Supreme Court ne tay kiya hai ki police debt recovery agency nahi hai. Agar agent arrest ki dhamki deta hai, to wo khud Section 351(2) BNS (formerly IPC Section 506) ke tehat apradh karta hai.
                 </p>
               </div>
             </section>
@@ -529,10 +409,10 @@ export default function LoanNaChukaneParKyaHogaPage() {
             {/* Section 2: Civil Breach vs Criminal Fraud: IPC 420 & BNS Debunked */}
             <section id="civil-vs-criminal-law-protections" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                2. Civil Breach vs Criminal Fraud: Section 420 IPC &amp; BNS Provisions Debunked
+                2. Civil Breach vs Criminal Fraud: Section 318(4) BNS (formerly Section 420 IPC) Debunked
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Recovery agents darre hue borrowers ko Section 420 IPC (Cheating) aur Section 406 (Criminal Breach of Trust) ke tehat FIR ki dhamki dete hain. Lekin kanoon ke mutabiq Section 420 ke liye shuruat se hi thagne ki mansha (mens rea) hona zaroori hai. Asali documents par liye gaye loan me baad ka default dhokhadhadi nahi banta.
+                Recovery agents darre hue borrowers ko Section 318(4) BNS (formerly Section 420 IPC) (Cheating) aur Section 316(2) BNS (formerly Section 406 IPC) (Criminal Breach of Trust) ke tehat FIR ki dhamki dete hain. Lekin kanoon ke mutabiq Section 318(4) BNS (formerly Section 420 IPC) ke liye shuruat se hi thagne ki mansha (mens rea) hona zaroori hai. Asali documents par liye gaye loan me baad ka default dhokhadhadi nahi banta.
               </p>
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 my-4 space-y-3">
                 <h3 className="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
@@ -565,7 +445,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
                   <h3 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Fake Police Notices</h3>
-                  <p className="text-xs text-slate-600">WhatsApp par farzi seals aur arrest warrants bhejkar darana IPC Section 465/468 ke tehat non-bailable forgery apradh hai.</p>
+                  <p className="text-xs text-slate-600">WhatsApp par farzi seals aur arrest warrants bhejkar darana Section 336(3) BNS (formerly Section 468 IPC) aur BNS ke anya forgery provisions ke tehat apradh hai.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
                   <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Relatives &amp; Workplace Calls</h4>
@@ -573,7 +453,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
                   <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Abusive Language &amp; Odd Hours</h4>
-                  <p className="text-xs text-slate-600">Subah 8 baje se pehle ya sham 7 baje ke baad call karna, gaali dena IPC Section 506 ke tehat dandniya hai.</p>
+                  <p className="text-xs text-slate-600">Subah 8 baje se pehle ya sham 7 baje ke baad call karna, gaali dena Section 351(2) BNS (formerly IPC Section 506) ke tehat dandniya hai.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
                   <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Illegal Home Visits</h4>
@@ -650,7 +530,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                 <div className="p-4 bg-white border border-slate-200 rounded-xl shadow-sm flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Counter-Complaints for Coercion (IPC 506)</h4>
+                    <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Counter-Complaints for Coercion (Section 351 BNS, formerly IPC 506)</h4>
                     <p className="text-xs text-slate-600 mt-1">Farzi notices ka record banakar Cyber Crime aur Magistrate ke samne counter-criminal proceedings ki jati hain.</p>
                   </div>
                 </div>
@@ -671,13 +551,13 @@ export default function LoanNaChukaneParKyaHogaPage() {
               </div>
             </section>
 
-            {/* Section 7: Sanction Letter Forensics & Section 482 CrPC Quashing */}
+            {/* Section 7: Sanction Letter Forensics & Section 528 BNSS (formerly Section 482 CrPC) Quashing */}
             <section id="sanction-letter-forensics-and-quashing" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                7. Sanction Letter Forensics &amp; Section 482 CrPC / 528 BNSS Quashing Precedents
+                7. Sanction Letter Forensics &amp; Section 528 BNSS (formerly Section 482 CrPC) Quashing Precedents
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Yadi collection agency Magistrate ke samne Section 156(3) ya Section 200 CrPC ke tehat farzi criminal complaint dakhil kare, to High Court me Section 482 CrPC (Section 528 BNSS) ke tehat petition dakhil karke use turant quash karwaya jata hai:
+                Yadi collection agency Magistrate ke samne Section 175(3) BNSS (formerly Section 156(3) CrPC) ya Section 223 BNSS (formerly Section 200 CrPC) ke tehat farzi criminal complaint dakhil kare, to High Court me Section 528 BNSS (formerly Section 482 CrPC) ke tehat petition dakhil karke use turant quash karwaya jata hai:
               </p>
               <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm text-slate-700">
                 <li><strong>No Initial Deceit:</strong> Sanction letters aur KYC sabit karte hain ki borrower ne shuruat me koi jaal-saazi nahi ki.</li>
@@ -741,7 +621,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                     <tr>
                       <td className="font-semibold text-slate-900">Police FIR / Arrest Threat</td>
                       <td>Local Police Station</td>
-                      <td>Section 420 IPC / 318 BNS</td>
+                      <td>Section 318(4) BNS (formerly Section 420 IPC)</td>
                       <td><strong>Zero</strong> (Rejected)</td>
                       <td>Quashed or closed as civil matter</td>
                     </tr>
@@ -886,7 +766,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                   Can I Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Reality Check
@@ -916,19 +796,19 @@ export default function LoanNaChukaneParKyaHogaPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

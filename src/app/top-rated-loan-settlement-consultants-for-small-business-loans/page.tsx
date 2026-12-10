@@ -46,56 +46,12 @@ export default function BusinessLoanSettlementPage() {
         "@type": "Article",
         "@id": "https://www.settleloans.in/top-rated-loan-settlement-consultants-for-small-business-loans#article",
         "headline": "Top Rated Loan Settlement Consultants for Small Business Loans in India: 2025 Expert Review",
-        "description": "Discover the top-rated consultants for small business loan settlement in India. Detailed reviews of AMA Legal Solutions, CredSettle, and SettleLoans.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Business Strategy Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-19",
-        "dateModified": "2024-03-19",
+        "description": "Discover the top-rated consultants for small business loan settlement in India. Profiles of AMA Legal Solutions, CredSettle, and SettleLoans, which are run by the same team.",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/top-rated-loan-settlement-consultants-for-small-business-loans#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/top-rated-loan-settlement-consultants-for-small-business-loans#product",
-        "name": "Business Loan Settlement Consultation",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert negotiation and legal support for MSME and small business loan settlement in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Sharma" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped my manufacturing unit settle a 50 lakh loan when we were on the verge of closure. Their team is professional and highly effective.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali Mehta" },
-            "datePublished": "2024-03-01",
-            "reviewBody": "AMA Legal Solutions provided great legal protection against recovery agents. Highly recommend their service for business owners.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -122,7 +78,7 @@ export default function BusinessLoanSettlementPage() {
             "name": "Who are the top rated settlement consultants in India?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The top-rated consultants are AMA Legal Solutions, CredSettle, and SettleLoans, known for their expertise in business debt negotiation and legal advocacy."
+              "text": "This page profiles AMA Legal Solutions, CredSettle, and SettleLoans, which are run by the same team, so it is not an independent ranking. Compare any consultant on fees, written agreements and experience with business debt negotiation and legal advocacy."
             }
           },
           {
@@ -248,10 +204,8 @@ export default function BusinessLoanSettlementPage() {
                 { id: "process-steps", title: "Step-by-Step Process" },
                 { id: "top-consultants", title: "Top Consultant Reviews" },
                 { id: "fees-success", title: "Fees and Success Rates" },
-                { id: "business-case-studies", title: "Real Business Stories" },
                 { id: "red-flags-scams", title: "Avoiding Scams" },
                 { id: "rebuilding-credit", title: "Rebuilding Business Credit" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -339,7 +293,7 @@ export default function BusinessLoanSettlementPage() {
               <div className="bg-blue-50 p-8 rounded-xl border border-blue-200 mb-8">
                 <h3 className="text-xl font-bold mb-4 text-blue-900">The Mathematics of Settlement</h3>
                 <p className="text-sm text-blue-800 leading-relaxed mb-4">
-                  For a bank, a loan that is not being repaid is an NPA. Maintaining an NPA on the balance sheet requires the bank to set aside 'provisioning' funds, which blocks their capital. This is why banks are often willing to settle. If you owe 50 lakhs and have not paid for a year, the bank might agree to settle for 25 lakhs. For them, receiving 25 lakhs today and clearing their books is often more profitable than spending 5 years in court to maybe recover 50 lakhs.
+                  For a bank, a loan that is not being repaid is an NPA. Maintaining an NPA on the balance sheet requires the bank to set aside 'provisioning' funds, which blocks their capital. This is why banks are often willing to settle. If you owe 50 lakhs and have not paid for a year, the bank might agree to settle for 25 lakhs (an illustration only; actual amounts depend on the lender and your case). For them, receiving 25 lakhs today and clearing their books is often more profitable than spending 5 years in court to maybe recover 50 lakhs.
                 </p>
               </div>
             </section>
@@ -464,11 +418,12 @@ export default function BusinessLoanSettlementPage() {
 
             <section id="top-consultants" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Top Rated Loan Settlement Consultants for Business Loans</h2>
+              <p className="mb-6 text-sm text-gray-600">Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.</p>
               <div className="space-y-8">
                 <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:border-[#1F5EFF] transition-all">
                   <h3 className="text-2xl font-bold text-[#1F5EFF] mb-4">1. <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions (amalegalsolutions.com)</Link></h3>
                   <p className="text-lg leading-relaxed mb-4">
-                    <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> is widely regarded as one of the most authoritative voices in loan settlement, particularly for complex business and MSME debts. Their core strength lies in their high-powered legal team. Unlike many agencies that are purely 'negotiators', <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal</Link> understands the nuances of SARFAESI notices, DRT proceedings, and section 138 (cheque bounce) cases.
+                    <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> focuses on loan settlement, particularly for complex business and MSME debts. Their core strength lies in their high-powered legal team. Unlike many agencies that are purely 'negotiators', <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal</Link> understands the nuances of SARFAESI notices, DRT proceedings, and section 138 (cheque bounce) cases.
                   </p>
                   <p className="mb-4">
                     For a business owner, they offer a 'Legal Shield'. They step between you and the bank's legal department, ensuring that your rights are not trampled during the recovery phase. Their approach is highly analytical; they conduct a full legal audit of the bank's documentation to find flaws that can be used as leverage for a better settlement deal.
@@ -485,13 +440,13 @@ export default function BusinessLoanSettlementPage() {
                 <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:border-[#1F5EFF] transition-all">
                   <h3 className="text-2xl font-bold text-[#1F5EFF] mb-4">2. CredSettle (credsettle.com)</h3>
                   <p className="text-lg leading-relaxed mb-4">
-                    CredSettle is a modern, data-driven platform that has gained popularity for its transparency and streamlined process. They have built strong relationship channels with major private banks and NBFCs, which allows for faster communication and resolution. Their platform provides borrowers with a clear dashboard to track their settlement progress.
+                    CredSettle is a modern, data-driven platform that has gained popularity for its transparency and streamlined process. Their platform provides borrowers with a clear dashboard to track their settlement progress.
                   </p>
                   <p className="mb-4">
                     They are particularly effective for small to medium-sized business loans that are in the early stages of default. CredSettle focuses on 'Sustainable Settlement', ensuring that the final deal is something the business owner can realistically pay without further strain. Their team is empathetic and communicative, providing much-needed mental relief during the stressful negotiation period.
                   </p>
                   <p className="mb-4 text-sm font-bold text-gray-500 italic uppercase">
-                    Key Strength: Technology-driven transparency and strong relationships with private lenders.
+                    Key Strength: Technology-driven transparency and clear progress tracking.
                   </p>
                   <div className="flex gap-2">
                     <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-md text-xs font-bold uppercase">Digital First</span>
@@ -536,8 +491,8 @@ export default function BusinessLoanSettlementPage() {
                 </div>
                 <div className="p-6 bg-white border border-[#DEDEDE] rounded-xl shadow-sm text-center">
                   <h4 className="font-bold text-[#1F5EFF] mb-2 uppercase text-xs tracking-widest">Success Rate</h4>
-                  <p className="text-3xl font-black text-[#2E2E2E] mb-2">85%+</p>
-                  <p className="text-xs text-gray-500">For genuine cases with documented hardship and realistic settlement funds.</p>
+                  <p className="text-3xl font-black text-[#2E2E2E] mb-2">Varies</p>
+                  <p className="text-xs text-gray-500">Depends on the lender, documented hardship and available settlement funds. No consultant can promise an outcome.</p>
                 </div>
               </div>
               <p className="mb-6 font-bold text-gray-600">
@@ -545,61 +500,7 @@ export default function BusinessLoanSettlementPage() {
               </p>
             </section>
 
-            <section id="business-case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-[0.2em] underline decoration-[#1F5EFF] decoration-4 underline-offset-8">Real Business Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8 not-prose">
-                {[
-                  {
-                    name: "Rajesh V.",
-                    loc: "Ludhiana",
-                    business: "Textile Manufacturing",
-                    debt: "₹1.2 Crores",
-                    saved: "₹65 Lakhs Saved",
-                    story: "Our export orders were cancelled during the global shift in 2023. We were paying 6 lakhs a month in EMI. SettleLoans stepped in, stopped the recovery pressure, and settled the whole account for 55 lakhs. We are now debt-free and operating at a small scale again."
-                  },
-                  {
-                    name: "Anand K.",
-                    loc: "Coimbatore",
-                    business: "Precision Engineering",
-                    debt: "₹75 Lakhs",
-                    saved: "₹40 Lakhs Saved",
-                    story: "The bank sent me a SARFAESI notice for my factory. <Link href=\"https://amalegalsolutions.com\" target=\"_blank\" className=\"text-[#1F5EFF] hover:underline\">AMA Legal Solutions</Link> found a technical error in the notice and used it to negotiate a brilliant settlement. They saved my property and my livelihood."
-                  },
-                  {
-                    name: "Sneha G.",
-                    loc: "Bangalore",
-                    business: "Retail Chain",
-                    debt: "₹35 Lakhs",
-                    saved: "₹22 Lakhs Saved",
-                    story: "I had taken high-interest personal loans for business expansion. CredSettle consolidated everything and negotiated with 4 different lenders to get a collective settlement. My EMI is gone, and I can finally breathe."
-                  },
-                  {
-                    name: "Amit P.",
-                    loc: "Ahmedabad",
-                    business: "Chemical Trading",
-                    debt: "₹90 Lakhs",
-                    saved: "₹45 Lakhs Saved",
-                    story: "Delayed payments from a major client pushed us into NPA. SettleLoans used the MSMED Act to show why we were in distress. The bank committee agreed to a 50% waiver. A complete life-saver."
-                  }
-                ].map((item, i) => (
-                  <div key={i} className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:translate-y-[-5px] transition-all duration-300 group">
-                    <div className="flex items-center mb-6">
-                      <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                        {item.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E] text-lg">{item.name}</h3>
-                        <p className="text-xs text-gray-400 font-black uppercase tracking-widest">{item.loc} | {item.business}</p>
-                      </div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter text-center">
-                      <span className="block text-green-700 font-bold">{item.saved}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed font-medium">"{item.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="red-flags-scams" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center text-red-600 uppercase">Alert: Avoiding Business Debt Scams</h2>
@@ -668,58 +569,7 @@ export default function BusinessLoanSettlementPage() {
                 The sunset of debt is the sunrise of wealth. It takes time, it takes discipline, but your business can and will reach 10x its current size. We are with you on that journey.
               </p>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rajesh M.",
-                    loc: "Ahmedabad",
-                    type: "MSME Working Capital Loan - 80L",
-                    outcome: "OTS Accepted - 40 Lakh Waiver",
-                    story: "My textile business failed during COVID. SettleLoans presented a professional business viability report to the bank. The OTS was accepted with a 40 lakh waiver. My family's future is now secure."
-                  },
-                  {
-                    name: "Preethi N.",
-                    loc: "Coimbatore",
-                    type: "Manufacturing Business Loan - 50L",
-                    outcome: "Debt Restructured - Business Survived",
-                    story: "I did not want a settlement tag destroying my business reputation. SettleLoans negotiated a MSME restructuring plan instead. My factory is running again and the debt is being serviced peacefully."
-                  },
-                  {
-                    name: "Suresh V.",
-                    loc: "Bengaluru",
-                    type: "Startup Working Capital",
-                    outcome: "55% Settled via IBC Fresh Start",
-                    story: "My startup failed and I had personal guarantees on business loans. SettleLoans' legal team used the IBC Fresh Start process creatively. The final settlement was only 45% of the total outstanding."
-                  },
-                  {
-                    name: "Anand T.",
-                    loc: "Hyderabad",
-                    type: "GST Registered Business Loan",
-                    outcome: "Bank Harassment Stopped - GST Cleared",
-                    story: "The bank was threatening SARFAESI action on my business assets. SettleLoans stopped the process with a legal notice and negotiated a settlement through the Bank's OTS committee. Professional and effective."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-widest bg-blue-600 text-white p-6 rounded-2xl text-center">Business Debt FAQ</h2>

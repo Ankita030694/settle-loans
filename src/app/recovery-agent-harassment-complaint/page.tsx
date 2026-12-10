@@ -49,48 +49,11 @@ export default function RecoveryHarassmentComplaintPage() {
         "@id": "https://www.settleloans.in/recovery-agent-harassment-complaint#article",
         "headline": "How to File a Recovery Agent Harassment Complaint: Your Complete Legal Guide",
         "description": "Navigate the complex landscape of debt recovery harassment in India. Learn the official complaint process, RBI regulations, and your constitutional rights as a borrower.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agent-harassment-complaint#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/recovery-agent-harassment-complaint#product",
-        "name": "Debt Harassment Protection Services",
-        "description": "Professional legal negotiation and protection against aggressive debt recovery agents.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans stopped the constant harassment from bank agents within 24 hours. They are a life saver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "I was terrified of the recovery calls. The SettleLoans team handled everything legally and professionally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -162,7 +125,6 @@ export default function RecoveryHarassmentComplaintPage() {
                   { id: "legal-remedies", title: "Police & Legal Routes" },
                   { id: "mental-health", title: "Emotional Well-being" },
                   { id: "settleloans-shield", title: "How We Protect You" },
-                  { id: "case-studies", title: "Case Studies" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -426,7 +388,7 @@ export default function RecoveryHarassmentComplaintPage() {
                 Navigating the RBI Integrated Ombudsman Scheme (RB-IOS)
               </h2>
               <p className="text-lg leading-relaxed mb-8">
-                The Integrated Ombudsman Scheme 2021 is a masterstroke in consumer protection. It brought all commercial banks, NBFCs, and Digital Lenders under one umbrella. This means regardless of where you took your loan, you have one central place to seek justice. The process is completely free and can be done from the comfort of your home.
+                The Integrated Ombudsman Scheme, first introduced in 2021, was a masterstroke in consumer protection. It brought all commercial banks, NBFCs, and Digital Lenders under one umbrella. Since 1 July 2026, complaints are handled under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (the 2021 scheme now governs only complaints filed before that date). This means regardless of where you took your loan, you have one central place to seek justice. The process is completely free and can be done from the comfort of your home.
               </p>
 
               <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm mb-12">
@@ -445,7 +407,7 @@ export default function RecoveryHarassmentComplaintPage() {
                   <div className="p-4 bg-gray-50 rounded-xl">
                     <span className="block text-[#1F5EFF] font-black text-3xl mb-2">20L</span>
                     <p className="text-sm font-bold text-gray-800 uppercase tracking-tighter">Max Compensation</p>
-                    <p className="text-xs text-gray-500 mt-2">The Ombudsman can award up to 20 lakhs for losses and up to 1 lakh for mental agony and harassment.</p>
+                    <p className="text-xs text-gray-500 mt-2">Under the 2021 scheme, the Ombudsman could award up to 20 lakhs for losses and up to 1 lakh for mental agony and harassment. Check the 2026 scheme on rbi.org.in for the current limits.</p>
                   </div>
                 </div>
               </div>
@@ -548,27 +510,7 @@ export default function RecoveryHarassmentComplaintPage() {
               </p>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Real Stories of Legal Defense</h2>
-              
-              <div className="space-y-8">
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm relative overflow-hidden">
-                  <div className="absolute top-0 left-0 w-2 h-full bg-blue-500"></div>
-                  <h3 className="text-2xl font-bold mb-4">Case Study 1: The Midnight Call Victory</h3>
-                  <p className="mb-4"><strong>The Situation:</strong> An NBFC recovery agent was calling Mr. Sharma at 11:30 PM daily and messaging his wife on Facebook, claiming he was a criminal.</p>
-                  <p className="mb-4"><strong>Our Action:</strong> We documented the call logs and the Facebook messages. We sent a stern legal notice to the NBFC's Nodal Officer and filed an Ombudsman complaint simultaneously.</p>
-                  <p className="font-bold text-green-600"><strong>The Result:</strong> The bank immediately removed the recovery agency from the case, offered a formal apology, and agreed to a 60% waiver on the total dues to settle the matter out of court.</p>
-                </div>
-
-                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm relative overflow-hidden">
-                  <div className="absolute top-0 left-0 w-2 h-full bg-red-500"></div>
-                  <h3 className="text-2xl font-bold mb-4">Case Study 2: Stopping the Workplace Shame</h3>
-                  <p className="mb-4"><strong>The Situation:</strong> A credit card agent visited Ms. Verma's office and spoke loudly about her unpaid bills in front of her supervisor.</p>
-                  <p className="mb-4"><strong>Our Action:</strong> We secured a witness statement from her colleague and filed a police complaint for defamation and intentional insult under the BNS.</p>
-                  <p className="font-bold text-green-600"><strong>The Result:</strong> Fearing criminal charges and a massive fine from the RBI, the bank settled the entire 4lakh debt for just 80,000 rupees and deleted the negative remarks from her HR file.</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions (FAQ)</h2>
@@ -588,7 +530,7 @@ export default function RecoveryHarassmentComplaintPage() {
                   { q: "Can I stop calls if I am genuinely unable to pay?", a: "Yes. By following the complaint process and informing the bank of your genuine hardship, you can request them to stop the calls and initiate a settlement discussion." },
                   { q: "What is the penalty for a bank if they harass me?", a: "The RBI can impose heavy monetary fines on the bank and can also ban them from using certain recovery agencies for a long period." },
                   { q: "Can SettleLoans stop the calls today?", a: "Once you enroll with us, we send an immediate notice of representation to your creditors. This often leads to a significant reduction in aggressive recovery calls within 24 to 48 hours." },
-                  { q: "What is the maximum compensation the Ombudsman can grant?", a: "The Ombudsman can award up to 20 lakh rupees for actual losses and an additional 1 lakh rupees for mental agony and harassment." }
+                  { q: "What is the maximum compensation the Ombudsman can grant?", a: "Under the 2021 scheme, the Ombudsman could award up to 20 lakh rupees for actual losses and an additional 1 lakh rupees for mental agony and harassment. Complaints filed from 1 July 2026 fall under the Reserve Bank - Integrated Ombudsman Scheme, 2026, so check that scheme on rbi.org.in for the current limits." }
                 ].map((faq, i) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">
                     <summary className="flex justify-between items-center p-5 cursor-pointer font-black text-[#2E2E2E] list-none bg-gray-50 group-open:bg-white transition-colors">
@@ -625,26 +567,7 @@ export default function RecoveryHarassmentComplaintPage() {
             </div>
 
             {/* Review Snippets */}
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Client Success Stories</h2>
-              <div className="bg-[#F8F9FA] rounded-3xl p-4 md:p-8 border border-[#DEDEDE]">
-                <div className="grid md:grid-cols-2 gap-6">
-                  {[
-                    { name: "Rahul M.", location: "Delhi", text: "I was getting 50+ calls a day. SettleLoans stepped in and within 48 hours, the calls stopped completely. They helped me settle my 10L debt for 4L.", rating: 5 },
-                    { name: "Saritha V.", location: "Bangalore", text: "The recovery agents were threatening to visit my parents. SettleLoans sent a legal notice and everything changed. I am now debt-free.", rating: 5 }
-                  ].map((review, i) => (
-                    <div key={i} className="bg-white p-6 rounded-2xl shadow-sm border border-[#EEEEEE]">
-                      <div className="flex text-yellow-400 mb-4">
-                        {[...Array(review.rating)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-4 h-4" />)}
-                      </div>
-                      <p className="text-gray-600 mb-4 italic leading-relaxed">&quot;{review.text}&quot;</p>
-                      <div className="font-black text-[#2E2E2E]">{review.name}</div>
-                      <div className="text-xs text-gray-400 capitalize">{review.location} Case</div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </section>
+            
 
           </article>
 

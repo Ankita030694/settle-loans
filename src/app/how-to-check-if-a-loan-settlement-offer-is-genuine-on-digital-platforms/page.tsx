@@ -47,59 +47,13 @@ export default function GenuineSettlementOfferPage() {
         "@id": "https://www.settleloans.in/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms#article",
         "headline": "How to Check if a Loan Settlement Offer is Genuine on Digital Platforms",
         "description": "Protect yourself from fraudulent loan settlement offers. Learn the verification steps and red flags to watch for in 2026.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-19",
-        "dateModified": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms#webpage" }
       },
-      {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg",
-        "sameAs": [
-          "https://www.facebook.com/settleloans",
-          "https://www.linkedin.com/company/settleloans"
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms#product",
-        "name": "Debt Settlement Verification Service",
-        "description": "Expert guidance on verifying the authenticity of loan settlement offers from Indian banks and NBFCs.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya R." },
-            "datePublished": "2026-01-15",
-            "reviewBody": "SettleLoans helped me spot a fake settlement offer that looked incredibly real. They saved me from losing 1 lakh rupees.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2026-02-10",
-            "reviewBody": "The verification process they explained was a lifesaver. I finally got my genuine settlement done with my bank.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms#faq",
@@ -247,7 +201,6 @@ export default function GenuineSettlementOfferPage() {
                 { id: "digital-vulnerability", title: "Digital Vulnerability" },
                 { id: "settlement-reality", title: "Understanding Settlement" },
                 { id: "common-red-flags", title: "Common Red Flags" },
-                { id: "upfront-fee-scams", title: "Upfront Fee Scams" },
                 { id: "payment-channel-fraud", title: "Payment Channel Fraud" },
                 { id: "verification-steps", title: "5 Essential Verifications" },
                 { id: "rbi-guidelines", title: "RBI & Legal Protection" },
@@ -256,7 +209,6 @@ export default function GenuineSettlementOfferPage() {
                 { id: "credsettle-benefits", title: "Benefits of CredSettle" },
                 { id: "settleloans-security", title: "Security with SettleLoans" },
                 { id: "psychological-impact", title: "Psychological Defense" },
-                { id: "success-stories", title: "Verification Success" },
                 { id: "path-forward", title: "Your Path Forward" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -443,7 +395,7 @@ export default function GenuineSettlementOfferPage() {
             <section id="amalegal-role" className="scroll-mt-32 mb-12">
               <h3 className="text-2xl font-bold text-[#1F5EFF] mb-4">Solving Complex Cases with <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">Ama Legal Solutions</Link></h3>
               <p className="mb-4">
-                For borrowers facing complex legal notices or those whose cases have moved to the Debt Recovery Tribunal (DRT), <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">**Ama Legal Solutions** (amalegalsolutions.com)</Link> provides high-end legal expertise. They specialize in high-ticket loan disputes and can verify even the most complex settlement structures. Their team of lawyers ensures that every document you sign is legally binding and that the bank's claims are verified against the actual ledger.
+                For borrowers facing complex legal notices or those whose cases have moved to the Debt Recovery Tribunal (DRT), <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">**Ama Legal Solutions** (amalegalsolutions.com)</Link> provides high-end legal expertise. They specialize in high-ticket loan disputes and can verify even the most complex settlement structures. Their team of lawyers ensures that every document you sign is legally binding and that the bank's claims are verified against the actual ledger. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
               <p className="mb-4">
                 When you are dealing with millions of rupees, you cannot afford to rely on a digital offer without a legal review. <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">Ama Legal Solutions</Link> provides that critical layer of protection, ensuring that your settlement is final and that your assets are safe.
@@ -466,13 +418,13 @@ export default function GenuineSettlementOfferPage() {
                 At <strong>SettleLoans.in</strong>, we have built a reputation on trust and transparency. We understand the fear that comes with digital lending, which is why we have implemented a strict verification protocol for every client. When we handle your case, we take full responsibility for verifying the authenticity of the lender's communication.
               </p>
               <div className="bg-[#2E2E2E] text-white p-8 rounded-2xl mb-8">
-                <h3 className="text-2xl font-bold mb-4">Our Three-Way Verification Guarantee</h3>
+                <h3 className="text-2xl font-bold mb-4">Our Three-Way Verification Process</h3>
                 <p className="mb-4 opacity-80">
-                  When a settlement offer is received through our mediation, we don't just hand it to the client. We perform a three-step check that eliminates any possibility of fraud:
+                  When a settlement offer is received through our mediation, we don't just hand it to the client. We perform a three-step check designed to catch fraud:
                 </p>
                 <ul className="space-y-3 text-sm opacity-90">
                   <li className="flex items-center gap-2">✓ <strong>Digital Traceability:</strong> We verify the digital headers of the communication to ensure it originated from the bank's official servers.</li>
-                  <li className="flex items-center gap-2">✓ <strong>Internal Bank Confirmation:</strong> We use our established channels within the banking system to confirm that the offer is uploaded to the bank's internal portal.</li>
+                  <li className="flex items-center gap-2">✓ <strong>Lender Confirmation:</strong> We confirm the offer directly with the lender through its official contact channels before any payment is made.</li>
                   <li className="flex items-center gap-2">✓ <strong>Legal Validity Check:</strong> Our legal team reviews the settlement letter for any clauses that could leave the borrower vulnerable in the future.</li>
                 </ul>
               </div>
@@ -494,58 +446,7 @@ export default function GenuineSettlementOfferPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Saved Wealth</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Spotting a Fake",
-                    outcome: "Saved 50,000 INR",
-                    story: "I got a WhatsApp from 'HDFC Recovery' with a perfect letter. They asked for 5,000 as a processing fee. SettleLoans checked it and found the URN was fake. I almost paid it because I was so stressed."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Email Verification",
-                    outcome: "Genuine Offer Confirmed",
-                    story: "I was skeptical about an email offer. SettleLoans verified the email domain and checked with the bank branch. It was genuine, and I settled my card debt for 60% off safely."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "UPI Fraud Avoidance",
-                    outcome: "Stopped 20k Scam",
-                    story: "An agent sent me a QR code to pay my first installment. I used the SettleLoans protocol and checked the payee name. It was an individual, not the bank. These guys are lifesavers."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "CIBIL Scam Detection",
-                    outcome: "Avoided Fraud Expert",
-                    story: "Someone told me they could remove my 'settled' status for 10k. SettleLoans explained it's a scam and only banks can do it. They saved my money and my hope."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="path-forward" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Your Path Forward: Actionable Steps</h2>

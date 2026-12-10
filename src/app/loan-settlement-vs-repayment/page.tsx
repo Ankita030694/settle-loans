@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Understand key differences between loan settlement and repayment. Learn the impact on CIBIL scores, future credit eligibility, and OTS terms.',
     url: 'https://www.settleloans.in/loan-settlement-vs-repayment',
     type: "article",
-    images: ['https://www.settleloans.in/images/loan-settlement-vs-repayment.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Loan Settlement vs Repayment: Which is Better?',
     description: 'Understand key differences between loan settlement and repayment. Learn the impact on CIBIL scores, future credit eligibility, and OTS terms.',
-    images: ['https://www.settleloans.in/images/loan-settlement-vs-repayment.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function LoanSettlementVsRepaymentPage() {
                 "@id": "https://www.settleloans.in/loan-settlement-vs-repayment#article",
                 "headline": "Loan Settlement vs. Repayment: A Comprehensive Guide for Indian Borrowers",
                 "description": "Understand the critical differences between loan settlement and full repayment. Learn about the impact on CIBIL scores, future loan eligibility, and how to make the right financial choice.",
-                "image": "https://www.settleloans.in/images/loan-settlement-vs-repayment.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/loan-settlement-vs-repayment" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-settlement-vs-repayment#product",
-                "name": "Debt Resolution Advisory",
-                "description": "Expert consultancy on choosing between loan settlement and full repayment based on your financial situation.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "SettleLoans provided a clear comparison that helped me realize full repayment was better for my long-term goals despite the current struggle.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Deshmukh" },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "Excellent guidance on how to negotiate a settlement when repayment became impossible due to medical bills.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sandeep Gupta" },
-                        "datePublished": "2024-03-20",
-                        "reviewBody": "The detailed breakdown of CIBIL impact for both options was eye-opening. Highly professional team.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera Iyer" },
-                        "datePublished": "2024-04-02",
-                        "reviewBody": "They helped me understand that restructuring was an option before jumping into settlement. Saved my credit score!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karthik Raja" },
-                        "datePublished": "2024-04-15",
-                        "reviewBody": "Very human approach. They didn't just push for settlement but actually analyzed my ability to repay fully.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -181,7 +129,7 @@ export default function LoanSettlementVsRepaymentPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/resources" },
+                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/all-queries" },
                     { "@type": "ListItem", "position": 3, "name": "Loan Settlement vs Repayment", "item": "https://www.settleloans.in/loan-settlement-vs-repayment" }
                 ]
             }
@@ -203,9 +151,7 @@ export default function LoanSettlementVsRepaymentPage() {
         { id: "psychological-impact", title: "Psychological Impact of Debt" },
         { id: "hidden-costs", title: "The Hidden Costs of Debt" },
         { id: "borrower-profiles", title: "Salaried vs. Business Borrowers" },
-        { id: "case-studies-deep-dive", title: "Case Studies: Real Stories" },
         { id: "global-context", title: "Global vs. Indian Context" },
-        { id: "success-stories", title: "Success History" },
         { id: "credit-repair", title: "Credit Repair After Settlement" },
         { id: "common-myths", title: "Common Myths & Realities" },
         { id: "professional-help", title: "Role of Debt Consultants" },
@@ -575,23 +521,7 @@ export default function LoanSettlementVsRepaymentPage() {
                             </p>
                         </section>
 
-                        <section id="case-studies-deep-dive" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Case Studies: Real-World Scenarios</h2>
-                            <div className="space-y-8">
-                                <div className="p-8 bg-blue-50 rounded-2xl border border-blue-100">
-                                    <h3 className="font-bold text-xl mb-4 text-blue-900">Case Study 1: The IT Professional's Comeback</h3>
-                                    <p className="text-sm text-blue-800 leading-relaxed">
-                                        Amit, a software engineer, had 12 Lakhs in credit card debt across 5 cards. His EMIs were 80% of his salary. He was considering settlement. After a consultation with SettleLoans, we identified that he had a piece of land in his hometown. We helped him get a 'Loan Against Property' at 9% interest to pay off the 40% interest credit cards. By choosing <strong>Repayment</strong> through consolidation, he saved his CIBIL score and is now eligible for a home loan.
-                                    </p>
-                                </div>
-                                <div className="p-8 bg-red-50 rounded-2xl border border-red-100">
-                                    <h4 className="font-bold text-xl mb-4 text-red-900">Case Study 2: The SME Owner's Reset</h4>
-                                    <p className="text-sm text-red-800 leading-relaxed">
-                                        Mrs. Desai ran a garment export business that collapsed during the pandemic. She owed 45 Lakhs to an NBFC. There was no hope of the business restarting. We negotiated a <strong>Settlement</strong> at 18 Lakhs. While her credit score dropped, she was able to stop the recovery harassment and focus on a new consulting job. For her, settlement was the only logical choice to prevent total financial ruin.
-                                    </p>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="global-context" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Global vs. Indian Context: Debt Resolution Trends</h2>
@@ -603,64 +533,7 @@ export default function LoanSettlementVsRepaymentPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">What Our Clients Say (Success History)</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Ananya Sharma",
-                                        loc: "Delhi",
-                                        outcome: "Avoided Settlement",
-                                        story: "SettleLoans provided a clear comparison that helped me realize full repayment was better for my long-term goals despite the current struggle. They helped me consolidate my debt into a lower interest plan."
-                                    },
-                                    {
-                                        name: "Rahul Deshmukh",
-                                        loc: "Pune",
-                                        outcome: "45% Settlement Secured",
-                                        story: "Excellent guidance on how to negotiate a settlement when repayment became impossible due to medical bills. They handled all communication with the bank's recovery cell."
-                                    },
-                                    {
-                                        name: "Sandeep Gupta",
-                                        loc: "Lucknow",
-                                        outcome: "CIBIL Audit Completed",
-                                        story: "The detailed breakdown of CIBIL impact for both options was eye-opening. Their professional approach gave me the confidence to negotiate a closure instead of a settlement."
-                                    },
-                                    {
-                                        name: "Meera Iyer",
-                                        loc: "Chennai",
-                                        outcome: "Loan Restructured",
-                                        story: "They helped me understand that restructuring was an option before jumping into settlement. Saved my credit score and reduced my EMI by 40% through tenure extension."
-                                    },
-                                    {
-                                        name: "Karthik Raja",
-                                        loc: "Bengaluru",
-                                        outcome: "Harassment Stopped",
-                                        story: "Very human approach. They didn't just push for settlement but actually analyzed my ability to repay fully. Most importantly, the recovery calls stopped the day they took over."
-                                    },
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "Mumbai",
-                                        outcome: "OTS Letter Verified",
-                                        story: "I was about to pay a fake settlement agent. SettleLoans verified the letter and helped me get a genuine one from the bank branch directly. Saved me 4 Lakhs."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name[0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="credit-repair" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Credit Repair: Can You Turn 'Settled' into 'Closed'?</h2>

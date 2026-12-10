@@ -47,48 +47,11 @@ export default function DRTCaseDefencePage() {
         "@id": "https://www.settleloans.in/drt-case-defence-for-borrowers#article",
         "headline": "How to Defend Your DRT Case: A Comprehensive Guide for Indian Borrowers",
         "description": "Receiving a notice from the Debt Recovery Tribunal can be overwhelming. This guide explains the step-by-step procedures to defend your case and protect your assets legally.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-22",
-        "dateModified": "2024-03-22",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/drt-case-defence-for-borrowers#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/drt-case-defence-for-borrowers#product",
-        "name": "DRT Legal Defence Consultation",
-        "description": "Expert advisory and legal strategy services for borrowers facing Debt Recovery Tribunal cases and SARFAESI notices.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "940"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh M." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans helped me stay the auction of my factory just in time. Their knowledge of SARFAESI procedural lapses is Incredible. I finally reached a fair settlement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kiran S." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Professional and deeply knowledgeable about DRT procedures. They identified errors in the bank's NPA classification that saved my home.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",

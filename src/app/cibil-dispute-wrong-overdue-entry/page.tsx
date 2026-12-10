@@ -50,35 +50,13 @@ const jsonLdGraph = {
       "headline": "How to Raise CIBIL Dispute for Wrong Overdue Entry? Step-by-Step Legal & Procedural Guide",
       "description": "An exhaustive technical and legal breakdown on how to initiate an official CIBIL dispute under CICRA 2005 for erroneous overdue amounts, un-updated paid loans, and fraudulent PAN entries.",
       "image": "https://www.settleloans.in/images/infographics/cibil-dispute-wrong-overdue-entry.jpg",
-      "datePublished": "2026-08-22T10:00:00+05:30",
-      "dateModified": "2026-08-22T10:00:00+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry#breadcrumb",
@@ -92,12 +70,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "CIBIL Dispute for Wrong Entry",
           "item": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry"
         }
@@ -177,91 +149,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. Each of India's four RBI-licensed credit bureaus operates an independent database. While the bank is legally obligated to broadcast corrections to all bureaus, discrepancies often persist due to divergent reporting cycles. You should submit separate dispute requests across Experian, Equifax, and CRIF High Mark to ensure complete synchronization."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry#service",
-      "name": "SettleLoans - CIBIL Dispute Resolution & Credit Rectification Advisory",
-      "description": "Authoritative legal advisory, forensic CIBIL dispute filing, bank nodal officer escalations, and credit report rectification services for retail borrowers across India.",
-      "url": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry",
-      "image": "https://www.settleloans.in/images/infographics/cibil-dispute-wrong-overdue-entry.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "A paid personal loan from 2023 was still showing an active overdue balance of ₹48,000 on my CIBIL report, causing repeated home loan rejections. SettleLoans advocates audited my CIR, obtained the ECN, drafted a Section 21 CICRA dispute with the bank nodal officer, and had the entry completely updated to Closed within 21 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Singhania"
-          },
-          "datePublished": "2026-06-30",
-          "reviewBody": "Someone fraudulently took a ₹25,000 fintech loan using my PAN card. I was completely panicking until SettleLoans guided me through filing a cybercrime complaint and lodged a forensic ownership dispute with TransUnion CIBIL. The fraudulent account was completely expunged, restoring my 785 score.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Nambiar"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "My credit card settlement was mistakenly tagged as 'Written-Off' instead of 'Settled' with an incorrect overdue amount. SettleLoans leveraged the bank's official OTS sanction letter to force a rectification under RBI guidelines, eliminating the false overdue mark across all 4 bureaus.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "The clarity provided on RBI delay compensation rules and the exact online dispute workflow was exceptional. The SettleLoans team helped me escalate an overdue discrepancy to the RBI CMS portal after the bank ignored my emails for 45 days, securing both the CIBIL fix and statutory compensation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
           }
         }
       ]

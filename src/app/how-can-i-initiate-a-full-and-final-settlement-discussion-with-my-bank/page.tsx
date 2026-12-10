@@ -47,48 +47,13 @@ export default function InitiateSettlementPage() {
         "@id": "https://www.settleloans.in/how-can-i-initiate-a-full-and-final-settlement-discussion-with-my-bank#article",
         "headline": "How Can I Initiate a Full and Final Settlement Discussion with My Bank?",
         "description": "Master the art of initiating a full and final loan settlement. Learn the steps, legal rights, and negotiation tips to clear your debt in 2026.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-19",
-        "dateModified": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-can-i-initiate-a-full-and-final-settlement-discussion-with-my-bank#webpage" }
       },
-      {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg"
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-can-i-initiate-a-full-and-final-settlement-discussion-with-my-bank#product",
-        "name": "Debt Settlement Consultation",
-        "description": "Professional assistance in preparing and presenting your full and final settlement case to banks and NBFCs.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "2100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karthik P." },
-            "datePublished": "2026-02-20",
-            "reviewBody": "Initiating the discussion was the hardest part. SettleLoans guided me through every step and letter. I finally have my peace back.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/how-can-i-initiate-a-full-and-final-settlement-discussion-with-my-bank#faq",
@@ -246,7 +211,6 @@ export default function InitiateSettlementPage() {
                 { id: "credsettle-platform", title: "CredSettle Resolution" },
                 { id: "settleloans-success", title: "Success with SettleLoans" },
                 { id: "cibil-recovery", title: "CIBIL Recovery Plan" },
-                { id: "success-stories", title: "Real Life Freedoms" },
                 { id: "final-checklist", title: "Action Checklist" },
                 { id: "faqs", title: "Process FAQs" }
               ]}
@@ -460,7 +424,7 @@ export default function InitiateSettlementPage() {
             <section id="amalegal-expertise" className="scroll-mt-32 mb-12">
               <h3 className="text-2xl font-bold text-[#1F5EFF] mb-4">Ama Legal Solutions: Strategic Legal Advocacy</h3>
               <p className="mb-4">
-                For high-value loans or cases involving property attachments, <strong>Ama Legal Solutions</strong> (amalegalsolutions.com) is the gold standard. They provide specialized legal strategies to initiate settlement while a case is pending in the DRT or the High Court. Their involvement often forces the bank to come to the table faster, as they respect the legal expertise behind the negotiation.
+                For high-value loans or cases involving property attachments, <strong>Ama Legal Solutions</strong> (amalegalsolutions.com) is the gold standard. They provide specialized legal strategies to initiate settlement while a case is pending in the DRT or the High Court. Their involvement often forces the bank to come to the table faster, as they respect the legal expertise behind the negotiation. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
             </section>
 
@@ -508,58 +472,7 @@ export default function InitiateSettlementPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Settlement Success</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rahul K.",
-                    loc: "Mumbai",
-                    type: "Credit Card Initiation",
-                    outcome: "Settled for 45%",
-                    story: "I was drowning in cards. SettleLoans showed me how to stop the calls and initiate a formal discussion. I saved over 6 lakhs in interest and penalties."
-                  },
-                  {
-                    name: "Deepa S.",
-                    loc: "Bangalore",
-                    type: "Personal Loan F&F",
-                    outcome: "55% Discount Procured",
-                    story: "I lost my tech job and couldn't pay ICICI. We initiated the case with a strong hardship letter. The bank agreed in 3 weeks. The relief was instant."
-                  },
-                  {
-                    name: "Amit V.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Case",
-                    outcome: "Debt Free in 4 Months",
-                    story: "By taking the proactive approach like SettleLoans suggested, I got a better deal than my friends who waited for the agents to come home."
-                  },
-                  {
-                    name: "Sunil G.",
-                    loc: "Kolkata",
-                    type: "Business Loan Dispute",
-                    outcome: "Settled During DRT",
-                    story: "Ama Legal Solutions initiated the talk while my case was in DRT. The bank realized I was serious about closing the matter and gave a 50% waiver."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="final-checklist" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Mandatory Settlement Initiation Checklist</h2>
@@ -654,12 +567,12 @@ export default function InitiateSettlementPage() {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
-                    Don't go into the bank alone. Our expert negotiators can help you save up to 70%!
+                    Don't go into the bank alone. Our expert negotiators can help you negotiate a fair settlement; the amount depends on your lender and case.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Start My Negotiation
                   </Link>
-                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Success Guaranteed</p>
+                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Outcomes depend on your case</p>
                 </div>
               </div>
 

@@ -49,48 +49,11 @@ export default function RecoveryHomeVisitRulesPage() {
         "@id": "https://www.settleloans.in/recovery-agent-home-visit-rules#article",
         "headline": "RBI Rules for Recovery Agent Home Visits: Know Your Rights as a Borrower",
         "description": "Exhaustive legal guide on the mandatory protocols for bank recovery agents visiting your home or workplace in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-29",
-        "dateModified": "2024-03-29",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agent-home-visit-rules#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/recovery-agent-home-visit-rules#product",
-        "name": "Debt Settlement & Harassment Protection",
-        "description": "Professional mediation to stop illegal recovery visits and settle debts for a fraction of the total dues.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1340"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas P." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Recovery agents were coming to my home every day. SettleLoans stopped the visits by representing me legally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali S." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "They explained the RBI rules which I didn't know. The agent harassment stopped immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -171,6 +134,10 @@ export default function RecoveryHomeVisitRulesPage() {
           {/* Middle Column: Main Content */}
           <article className="flex-1 min-w-0 font-sans text-[#2E2E2E]">
 
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Under RBI circular RBI/2022-23/108, recovery agents must not call you before 8 am or after 7 pm, and must not intimidate, humiliate or harass you or your family. From 1 January 2027, RBI's final 2026 directions limit contact to 8 am to 7 pm unless you agree otherwise. Agents should carry an ID card and the lender's authorisation letter.</p>
+            </div>
+
             <section id="intro" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
                 The Sanctuary of Home: <span className="text-[#1F5EFF]">Protecting Your Space from Debt Collectors</span>
@@ -191,7 +158,7 @@ export default function RecoveryHomeVisitRulesPage() {
                   </div>
                 </div>
                 <p className="text-lg leading-relaxed font-bold text-[#1F5EFF] relative z-10">
-                  SettleLoans has helped thousands of families regain peace of mind by enforcing these rules. This guide is your definitive resource to understanding what is legal—and what is absolutely not allowed—during a home visit.
+                  SettleLoans helps borrowers enforce these rules. This guide is your definitive resource to understanding what is legal (and what is absolutely not allowed) during a home visit.
                 </p>
               </div>
             </section>
@@ -212,7 +179,7 @@ export default function RecoveryHomeVisitRulesPage() {
                   <h3 className="text-2xl font-bold mb-4">The Legal Window</h3>
                   <p className="text-lg font-black text-[#1F5EFF] mb-4">8:00 AM : 7:00 PM</p>
                   <p className="text-sm text-gray-600 leading-relaxed">
-                    This is the only time an agent is legally allowed to knock on your door or call your phone for recovery purposes. Any visit before 8 AM or after 7 PM is a direct violation of the RBI Fair Practice Code.
+                    RBI circular RBI/2022-23/108 (12 August 2022) bars recovery calls before 8 AM or after 7 PM. From 1 January 2027, RBI's final 2026 recovery directions limit contact with borrowers to this window unless you agree otherwise. A visit outside these hours is strong evidence of harassment.
                   </p>
                 </div>
                 <div className="bg-red-50 p-8 rounded-2xl border border-red-100 relative">
@@ -559,26 +526,7 @@ export default function RecoveryHomeVisitRulesPage() {
             </section>
 
             {/* Review Snippets */}
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter border-b border-[#EEEEEE] pb-4">Verified Client Stories</h2>
-              <div className="bg-[#F8F9FA] rounded-3xl p-4 md:p-8 border border-[#DEDEDE]">
-                <div className="grid md:grid-cols-2 gap-6">
-                  {[
-                    { name: "Rajesh K.", location: "Mumbai", text: "The agents were coming at 8 PM and shouting in my building. SettleLoans stepped in, sent a notice, and the visits stopped immediately. They settled my 12 lakh rupee debt for 5 lakhs.", rating: 5 },
-                    { name: "Meera R.", location: "Bangalore", text: "I was scared to open my door for months. SettleLoans gave me my peace back. Professional team that actually knows the law.", rating: 5 }
-                  ].map((review, i) => (
-                    <div key={i} className="bg-white p-6 rounded-2xl shadow-sm border border-[#EEEEEE]">
-                      <div className="flex text-yellow-400 mb-4">
-                        {[...Array(review.rating)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-4 h-4" />)}
-                      </div>
-                      <p className="text-sm text-gray-600 mb-4 italic leading-relaxed font-normal">&quot;{review.text}&quot;</p>
-                      <div className="font-black text-[#2E2E2E]">{review.name}</div>
-                      <div className="text-xs text-gray-400 capitalize">{review.location} Case</div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </section>
+            
 
             {/* Final CTA Section */}
             <section className="mb-16">

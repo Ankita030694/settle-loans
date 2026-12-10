@@ -47,48 +47,11 @@ export default function PossessionNoticeChallengePage() {
         "@id": "https://www.settleloans.in/possession-notice-challenge#article",
         "headline": "Possession Notice Challenge: How to Protect Your Property from Bank Auctions",
         "description": "Discover your legal rights under the SARFAESI Act and learn how to challenge a possession notice in the Debt Recovery Tribunal (DRT).",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-22",
-        "dateModified": "2024-03-22",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/possession-notice-challenge#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/possession-notice-challenge#product",
-        "name": "Possession Notice Legal Support Information",
-        "description": "Expert insights into SARFAESI Act rights and DRT challenge procedures.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1540"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit R." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans saved my home. The bank was at my door for possession, but their timely legal strategy got us a stay from the DRT.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera T." },
-            "datePublished": "2024-02-12",
-            "reviewBody": "The pressure of a SARFAESI notice was unbearable. This team acted as our shield and got us the time we needed to settle with the bank.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -247,7 +210,6 @@ export default function PossessionNoticeChallengePage() {
                 { id: "role-of-dm-section-14", title: "District Magistrate's Role" },
                 { id: "procedural-lapses", title: "Common Bank Errors" },
                 { id: "ots-negotiation", title: "Reaching a Settlement" },
-                { id: "success-stories", title: "Real Life Victories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -518,58 +480,7 @@ export default function PossessionNoticeChallengePage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black mt-16 mb-8 text-center">Real Stories of Property Protection</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Amit R.",
-                    loc: "Ahmedabad",
-                    type: "Home Loan Dispute",
-                    outcome: "Stay Granted by DRT",
-                    story: "The bank pasted a notice while my father was in the hospital. I was devastated. SettleLoans found that the bank hadn't replied to our objection notice. The DRT granted an immediate stay, and eventually, the bank agreed to a reasonable OTS."
-                  },
-                  {
-                    name: "Meera T.",
-                    loc: "Pune",
-                    type: "Shop Possession",
-                    outcome: "Auction Halted",
-                    story: "My business shop was under symbolic possession. The bank set a reserve price that was 30% below market value. This team helped us challenge the valuation. We stopped the auction and I found a buyer myself to pay off the bank in full."
-                  },
-                  {
-                    name: "Sanjay K.",
-                    loc: "Delhi",
-                    type: "Industrial Land",
-                    outcome: "Wrongful NPA Corrected",
-                    story: "The bank tagged my account as NPA even though I had submitted a restructuring request. SettleLoans audit proved the bank was wrong. The court ordered the bank to withdraw their possession notice completely."
-                  },
-                  {
-                    name: "Rashmi D.",
-                    loc: "Bangalore",
-                    type: "Apartment Possession",
-                    outcome: "15 Month Stay + Settlement",
-                    story: "We were about to lose our home. The legal strategy used by SettleLoans bought us 15 months of time through the DRT. In that time, we managed to arrange funds and settled the loan for 40% of the interest waived."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black mt-16 mb-8">Frequently Asked Questions</h2>
@@ -610,7 +521,7 @@ export default function PossessionNoticeChallengePage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Fight Back?</h3>
-                  <p className="opacity-90 text-sm">Join the 15,000+ Indians we've helped protect their homes and financial dignity.</p>
+                  <p className="opacity-90 text-sm">Get help protecting your home and financial dignity.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

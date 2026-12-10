@@ -48,46 +48,11 @@ const ChargesPage = () => {
         "@id": "https://www.settleloans.in/what-are-the-charges-for-loan-settlement-services-by-top-financial-firms/#article",
         "headline": "What are the Charges for Loan Settlement Services by Top Financial Firms in India?",
         "description": "A comprehensive guide to understanding the fee structures of leading debt relief and loan settlement companies in India for 2026.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2026-03-18",
-        "dateModified": "2026-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-charges-for-loan-settlement-services-by-top-financial-firms/#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-the-charges-for-loan-settlement-services-by-top-financial-firms/#product",
-        "name": "Professional Loan Settlement Services",
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert negotiation and legal protection services for loan settlement in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "2150"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Sharma" },
-            "datePublished": "2026-02-15",
-            "reviewBody": "Very transparent fee structure. Worth every penny for the savings they achieved.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -243,9 +208,7 @@ const ChargesPage = () => {
                 { id: "how-to-choose", title: "How to Choose Based on Cost" },
                 { id: "detailed-breakdown", title: "Anatomy of a Success Fee" },
                 { id: "legal-costs-vs-debt-relief", title: "Legal vs Debt Relief Costs" },
-                { id: "operational-costs", title: "Operational Overhead Costs" },
                 { id: "tax-implications", title: "Tax Implications of Settlement" },
-                { id: "success-stories", title: "Real Client Outcomes" },
                 { id: "final-verdict", title: "The Final Verdict" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -297,7 +260,7 @@ const ChargesPage = () => {
                 </div>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                A significant portion of the charges goes toward maintaining a legal team. This team provides protection against aggressive recovery practices. When you enroll with a firm like AMA Legal Solutions or SettleLoans, they take over the communication with your creditors. This "Shielding" service has a massive operational cost but provides the borrower with the mental peace required to reorganize their life.
+                A significant portion of the charges goes toward maintaining a legal team. This team provides protection against aggressive recovery practices. When you enroll with a firm like AMA Legal Solutions or SettleLoans, they take over the communication with your creditors. This "Shielding" service has a massive operational cost but provides the borrower with the mental peace required to reorganize their life. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 Furthermore, the documentation required for a successful settlement is extensive. From drafting hardship letters to verifying the bank's settlement offer for loopholes, every step requires professional eyes. Errors in the settlement letter can lead to the bank demanding the remaining balance later, effectively making the settlement void. Reputable firms charge to ensure that your legal discharge from the debt is absolute and final.
@@ -539,58 +502,7 @@ const ChargesPage = () => {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center underline font-bold italic">Success Based Outcomes</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose font-bold italic">
-                {[
-                  {
-                    name: "Rahul V.",
-                    loc: "Mumbai",
-                    type: "Multiple PLs",
-                    outcome: "₹12L Debt Settled for ₹4L",
-                    story: <>I was worried about the fees, but <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions'</Link> retainer was very fair. They saved me over ₹8 Lakhs and more importantly, they stopped the daily harassment from agents.</>
-                  },
-                  {
-                    name: "Deepa R.",
-                    loc: "Bangalore",
-                    type: "Credit Card",
-                    outcome: "70% Waiver Achieved",
-                    story: "CredSettle's success-based model meant they only got paid when they delivered results. It gave me the confidence to trust them with my last savings."
-                  },
-                  {
-                    name: "Suresh P.",
-                    loc: "Hyderabad",
-                    type: "NBFC Debt",
-                    outcome: "Debt Free in 6 Months",
-                    story: "SettleLoans set a target and hit it. Their 35/15 model was easy for me to understand and plan my family budget around. No hidden charges at all."
-                  },
-                  {
-                    name: "Anjali G.",
-                    loc: "Pune",
-                    type: "Business Loan",
-                    outcome: "Settled for 40% Total",
-                    story: "The legal protection included in SettleLoans' fee was worth every penny. I could focus on my work while they handled the bank's legal department professionally."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E] underline">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="future-transparency" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 underline">The Future of Debt Transparency: 2027 and Beyond</h2>

@@ -113,12 +113,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Loan Settlement Lawyer in Vizag Visakhapatnam",
           "item": "https://www.settleloans.in/personal-loan-settlement-visakhapatnam"
         }
@@ -130,52 +124,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Lawyer in Vizag Visakhapatnam: Legal Notice Defense & Andhra OTS Blueprint",
       "description": "An authoritative legal and financial roadmap for salaried professionals, port employees, and industrial business owners facing personal loan defaults in Visakhapatnam, Gajuwaka, MVP Colony, and Madhurawada.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-visakhapatnam.jpg",
-      "datePublished": "2026-09-01T12:00:00+05:30",
-      "dateModified": "2026-09-01T12:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-visakhapatnam#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "te", "hi"]
-        }
-      ],
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-visakhapatnam#faq",
@@ -241,77 +199,8 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks in Visakhapatnam to deliver a No Dues Certificate under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs must act fast. They must issue the ₹0 No Dues Certificate (NDC) within 30 days of full payment. They must also update credit bureaus like CIBIL and Experian. If the lender delays past 30 days without cause, it must pay ₹5,000 per day of delay to the borrower."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-visakhapatnam#service",
-      "name": "SettleLoans - Loan Settlement Lawyer in Vizag Visakhapatnam & Legal Dispute Resolution",
-      "description": "Specialized advocate-led debt settlement, legal notice defense, and RBI OTS negotiation for defaulted unsecured personal loans, credit cards, and SME business debts across Visakhapatnam, Gajuwaka, MVP Colony, and Madhurawada.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-visakhapatnam",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-visakhapatnam.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Dwaraka Nagar / Siripuram Main Road",
-        "addressLocality": "Visakhapatnam",
-        "addressRegion": "Andhra Pradesh",
-        "postalCode": "530016",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1520",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Venkata Satyanarayana"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I work in shipping near Vizag Port. A medical crisis caused me to fall behind on ₹16 Lakhs in loans. Recovery agents threatened my office. SettleLoans assigned a Vizag debt lawyer. The lawyer sent legal notices and handled talks at Dwaraka Nagar SARB. We closed an official OTS with a 58% waiver and got the ₹0 NDC."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "P. Sireesha"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "I faced salary cuts at Parawada Pharma SEZ. An NBFC started aggressive collection calls. SettleLoans replied to a Section 25 PSSA notice in Vizag court. This stopped warrant threats. We then settled the loan at DLSA Lok Adalat with a 52% reduction."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Varma"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "I had ₹11 Lakhs in credit card debt in Madhurawada. SettleLoans took over my case. They shielded my salary account from bank liens. They arranged a settlement at the Visakhapatnam District Court Lok Adalat with a 62% haircut."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "M. Koteswara Rao"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "My factory in Gajuwaka faced slow payments from clients. A private bank sent an arbitration notice from Chennai. SettleLoans challenged the court venue. They negotiated with the bank's Stressed Assets desk in Vizag. We secured a clean one-time settlement."
         }
       ]
     }
@@ -416,7 +305,7 @@ export default function Page() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -728,10 +617,10 @@ export default function Page() {
                 Never pay on verbal promises. We review the bank&apos;s official <strong>OTS Sanction Letter</strong>. We check the bank letterhead and loan numbers. We verify settlement sums, payment dates. And waiver terms.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue the <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong> of payment. If they delay, they must pay <strong>₹5,000 per day</strong> to the borrower.
+                <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within <strong>30 days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover <strong>No Dues Certificates (NDC)</strong> for unsecured personal loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report.
               </p>
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                After settlement, credit reports show &apos;Settled&apos. with a ₹0 balance. This stops interest adding. Borrowers can rebuild CIBIL scores to 750+ within 18 to 24 months. Secured credit cards help speed up this recovery.
+                After settlement, credit reports show &apos;Settled&apos; with a ₹0 balance. This stops interest adding. Borrowers can rebuild CIBIL scores to 750+ within 18 to 24 months. Secured credit cards help speed up this recovery.
               </p>
             </section>
 
@@ -929,31 +818,31 @@ export default function Page() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

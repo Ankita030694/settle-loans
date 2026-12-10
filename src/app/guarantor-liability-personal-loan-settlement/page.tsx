@@ -123,120 +123,14 @@ const jsonLdGraph = {
       "headline": "Guarantor & Co-Applicant Liability in Personal Loan Settlement: Legal Protections, Section 128 & Full OTS Discharge",
       "description": "A deep-dive technical legal analysis of guarantor and co-applicant liability in Indian personal loan defaults. Covers co-extensive liability principles, Supreme Court rulings, protections against recovery harassment of family members, and structured dual-party settlement protocols.",
       "image": "https://www.settleloans.in/images/infographics/guarantor-liability-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-25T10:00:00+05:30",
-      "dateModified": "2026-08-25T10:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/guarantor-liability-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/guarantor-liability-personal-loan-settlement#service",
-      "name": "SettleLoans - Guarantor Legal Protection & Loan Settlement Advisory",
-      "description": "Comprehensive legal shielding for guarantors and co-applicants facing debt recovery coercion, paired with direct institutional talks to secure simultaneous dual-party One-Time Settlements (OTS) with bank-stamped No Dues Certificates.",
-      "url": "https://www.settleloans.in/guarantor-liability-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/guarantor-liability-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Chawla"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "When my tech startup collapsed, recovery agents began calling my 68-year-old retired father who had co-signed my ₹14 Lakh personal loan. They threatened him with home attachment and arrest. SettleLoans advocates intervened within 24 hours, issued a cease-and-desist notice to the bank, and negotiated a structured 55% OTS that discharged both my father and me completely.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Venkatesh"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "My husband and I were co-applicants on an unsecured business overdraft. After sudden medical emergencies caused a default, recovery agents showed up at my workplace. Ashish Jhangra's legal team cited the RBI Fair Practices Code, stopped the workplace visits immediately, and secured a bank-approved compromise settlement with dual No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karanbir Sandhu"
-          },
-          "datePublished": "2026-05-27",
-          "reviewBody": "I stood as personal guarantor for my brother-in-law's ₹8 Lakh loan. When he defaulted, the bank froze my salary account under a banker lien. SettleLoans advocates challenged the lien in consumer court and negotiated a formal settlement where the bank waived the penal interest and removed the default tag from my CIBIL.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeswari Iyer"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Extremely competent legal defense. SettleLoans drafted our representation under Section 134 and 139 of the Indian Contract Act when the bank attempted to pursue my mother after settling with the main borrower. The bank had to issue an unconditional apology and formal closure letters for both PAN records.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -263,7 +157,7 @@ const jsonLdGraph = {
           "name": "Can recovery agents harass or threaten an elderly parent or spouse who co-signed a defaulted loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Harassment, verbal abuse, visiting elderly relatives at unreasonable hours, using threatening language, or shaming family members violates the RBI Master Direction on Fair Practices Code, Article 21 of the Constitution, and Sections 503 and 506 of the Indian Penal Code (Criminal Intimidation). Aggrieved co-signers can issue formal legal notices, file cyber crime complaints, and approach the RBI Ombudsman."
+            "text": "No. Harassment, verbal abuse, visiting elderly relatives at unreasonable hours, using threatening language, or shaming family members violates the RBI Master Direction on Fair Practices Code, Article 21 of the Constitution, and Sections 351(1) and 351(2) of the Bharatiya Nyaya Sanhita (formerly Sections 503 and 506 of the Indian Penal Code) (Criminal Intimidation). Aggrieved co-signers can issue formal legal notices, file cyber crime complaints, and approach the RBI Ombudsman."
           }
         },
         {
@@ -316,21 +210,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -424,7 +304,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -467,7 +347,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                 <span>Executive Legal Crux</span>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed">
-                While Section 128 of the Indian Contract Act makes a guarantor liability co-extensive with the borrower upon default, recovery agent coercion against family members violates RBI fair practice mandates and Section 506 IPC. A structured One-Time Settlement (OTS) under Section 134 discharges both the primary borrower and the co-signer simultaneously.
+                While Section 128 of the Indian Contract Act makes a guarantor liability co-extensive with the borrower upon default, recovery agent coercion against family members violates RBI fair practice mandates and Section 351(2) BNS (formerly Section 506 IPC). A structured One-Time Settlement (OTS) under Section 134 discharges both the primary borrower and the co-signer simultaneously.
               </p>
             </div>
 
@@ -494,7 +374,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Strict Ban on Family Harassment:</strong> RBI Master Directions and IPC Section 506 strictly prohibit recovery agencies from calling, abusing, or visiting unlisted relatives, workplaces, or elderly family members.</span>
+                  <span><strong>Strict Ban on Family Harassment:</strong> RBI Master Directions and Section 351(2) BNS (formerly IPC Section 506) strictly prohibit recovery agencies from calling, abusing, or visiting unlisted relatives, workplaces, or elderly family members.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -607,11 +487,11 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                   <p className="text-xs text-slate-600">RBI Master Directions strictly prohibit lenders and their outsourced agents from contacting debtors or guarantors before 8:00 AM or after 7:00 PM, calling workplace colleagues, using profane language, or making misleading legal threats.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 503 &amp; 506 IPC (Criminal Intimidation)</h4>
+                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 351 BNS, formerly Sections 503 &amp; 506 IPC (Criminal Intimidation)</h4>
                   <p className="text-xs text-slate-600">Threatening bodily injury, reputation damage, or illegal arrest to force an aging parent or spouse to pay a defaulted debt constitutes criminal intimidation punishable by up to two years of imprisonment.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 383 &amp; 384 IPC (Extortion)</h4>
+                  <h4 className="font-bold text-slate-900 text-xs sm:text-sm mb-1">Section 308 BNS, formerly Sections 383 &amp; 384 IPC (Extortion)</h4>
                   <p className="text-xs text-slate-600">Intentionally inducing severe mental terror or fear of injury to extract money under duress satisfies the essential penal ingredients of extortion under Indian law.</p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
@@ -701,7 +581,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                 <div className="p-4 bg-white border border-slate-200 rounded-xl shadow-sm flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Criminal Counter-Notices for Harassment (Section 506 IPC)</h4>
+                    <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Criminal Counter-Notices for Harassment (Section 351(2) BNS (formerly Section 506 IPC))</h4>
                     <p className="text-xs text-slate-600 mt-1">Collection agents sometimes visit elderly relatives, use abusive language, or issue false arrest threats. When this occurs, our advocates compile call logs and messages. We lodge formal complaints with the State Cyber Crime Police and local District Magistrate to halt illegal harassment.</p>
                   </div>
                 </div>
@@ -709,7 +589,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                   <Landmark className="w-5 h-5 text-indigo-600 flex-shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-slate-900 text-xs sm:text-sm">Escalation to RBI Integrated Ombudsman</h4>
-                    <p className="text-xs text-slate-600 mt-1">Under the Reserve Bank - Integrated Ombudsman Scheme, 2021, regulated entities face severe institutional penalties and relief orders up to ₹20 Lakhs for recovery agent misconduct against family co-signers.</p>
+                    <p className="text-xs text-slate-600 mt-1">Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), a guarantor or co-signer can complain about recovery agent misconduct at cms.rbi.org.in after first complaining to the lender and waiting 30 days for a reply.</p>
                   </div>
                 </div>
                 <div className="p-4 bg-white border border-slate-200 rounded-xl shadow-sm flex items-start gap-3">
@@ -764,7 +644,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                 Unrepresented settlements often lead to serious errors. A borrower settles an account, only for the bank to pursue the guarantor for residual balances or waived interest. Lenders rely on reservation clauses in boilerplate letters to preserve recovery avenues against co-signers. Professional legal drafting prevents this risk.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                To guarantee complete, irrevocable legal closure for both parties, our legal team conducts rigorous sanction letter forensics before any settlement remittance is executed:
+                To secure complete, irrevocable legal closure for both parties, our legal team conducts rigorous sanction letter forensics before any settlement remittance is executed:
               </p>
 
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
@@ -783,7 +663,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Dual Stamped NDC &amp; CIBIL Update</p>
-                    <p className="text-slate-600">Under RBI Circular RBI/2023-24/60, the bank must deliver a physical bank-stamped No Dues Certificate to both parties within 30 days and update credit bureau records to Settled / Closed.</p>
+                    <p className="text-slate-600">The letter should commit to a physical bank-stamped No Dues Certificate for both parties and an update of credit bureau records to Settled / Closed. No RBI rule sets an NDC timeline for unsecured personal loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans within 30 days), so get this in writing.</p>
                   </div>
                 </div>
               </div>
@@ -970,7 +850,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                   Stop Recovery Harassment Complaint
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Threat Reality Check

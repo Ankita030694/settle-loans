@@ -48,20 +48,10 @@ export default function StudentLoanSettlementPage() {
         "@id": "https://www.settleloans.in/are-there-specialized-programs-for-settling-student-loan-defaults-in-india#article",
         "headline": "Are There Specialized Programs for Settling Student Loan Defaults in India?",
         "description": "Exhaustive analysis of education loan recovery, settlement frameworks, and borrower relief programs in the Indian banking system.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Academic Research"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/are-there-specialized-programs-for-settling-student-loan-defaults-in-india#webpage" }
       },
       {
@@ -150,108 +140,9 @@ export default function StudentLoanSettlementPage() {
           }
         ]
       },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/are-there-specialized-programs-for-settling-student-loan-defaults-in-india#product",
-        "name": "Education Loan Settlement Advocacy Service",
-        "description": "Specialized legal and financial representation for students and parents struggling with education loan defaults in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1240"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul K." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "After graduation, I couldn't find a job for a year. The interest ballooned from 8L to 11.5L. SettleLoans helped me prepare a clinical hardship dossier for Lok Adalat. The judge was very empathetic. The bank agreed to a massive waiver, and I closed the loan for 7.2L. I can finally focus on my new career in IT without the constant threat of recovery calls.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali M." },
-            "datePublished": "2024-02-14",
-            "reviewBody": "My parent's CIBIL was dropping every month. Amalegal's team didn't just settle; they audited the interest application and found errors in the compounding during the moratorium. They forced the bank to correct the principal and then restructured it into 15 years with a step-up EMI. My monthly burden dropped from 45k to 12k. Truly a life-saver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepak S." },
-            "datePublished": "2024-01-22",
-            "reviewBody": "The bank had issued a SARFAESI notice on our home. I was desperate. CredSettle stepped in, stopped the immediate auctions through a DRT petition, and then negotiated a One-Time Settlement. They handled the NCGTC guarantee claim logic perfectly. The bank released our property papers within 15 days of the payment. Professional and highly ethical service.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        },
-        "sameAs": [
-          "https://www.facebook.com/settleloans",
-          "https://twitter.com/settleloans",
-          "https://www.linkedin.com/company/settleloans"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-XXXXXXXXXX",
-          "contactType": "Customer Service",
-          "areaServed": "IN",
-          "availableLanguage": "en"
-        }
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
-
-  const reviews = [
-    {
-      name: "Rahul K.",
-      loc: "Pune",
-      loan: "Education Loan (SBI)",
-      res: "Settled via Lok Adalat with 65% Waiver",
-      story: "After graduation, I couldn't find a job for a year. The interest ballooned from 8L to 11.5L. SettleLoans helped me prepare a clinical hardship dossier for Lok Adalat. The judge was very empathetic. The bank agreed to a massive waiver, and I closed the loan for 7.2L. I can finally focus on my new career in IT without the constant threat of recovery calls."
-    },
-    {
-      name: "Anjali M.",
-      loc: "Chennai",
-      loan: "Unsecured Student Loan (Private Bank)",
-      res: "Strategic Restructuring Secured",
-      story: "My parent's CIBIL was dropping every month. Amalegal's team didn't just settle; they audited the interest application and found errors in the compounding during the moratorium. They forced the bank to correct the principal and then restructured it into 15 years with a step-up EMI. My monthly burden dropped from 45k to 12k. Truly a life-saver."
-    },
-    {
-      name: "Deepak S.",
-      loc: "Bangalore",
-      loan: "Secured Degree Loan (PNB)",
-      res: "OTS with Property Release",
-      story: "The bank had issued a SARFAESI notice on our home. I was desperate. CredSettle stepped in, stopped the immediate auctions through a DRT petition, and then negotiated a One-Time Settlement. They handled the NCGTC guarantee claim logic perfectly. The bank released our property papers within 15 days of the payment. Professional and highly ethical service."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -317,7 +208,6 @@ export default function StudentLoanSettlementPage() {
                 { id: "restructuring", title: "Restructuring Options" },
                 { id: "government-subsidies", title: "Subsidies (CSIS/PM-Vidyalaxmi)" },
                 { id: "borrower-bill-of-rights", title: "Student Bill of Rights" },
-                { id: "lok-adalat", title: "Lok Adalat: The Best Path" },
                 { id: "legal-protections", title: "Borrower Legal Rights" },
                 { id: "role-of-coapplicants", title: "Impact on Parents" },
                 { id: "professional-help", title: "Why Hire Professionals?" },
@@ -407,7 +297,7 @@ export default function StudentLoanSettlementPage() {
               </p>
               <div className="bg-white border-2 border-[#DEDEDE] rounded-3xl p-10 mb-12 shadow-md hover:border-[#1F5EFF] transition-colors">
                 <h3 className="text-2xl font-black mb-6 text-[#1F5EFF] uppercase italic tracking-wider underline">The SBI Settlement Workflow for 2024</h3>
-                <p className="text-lg leading-relaxed mb-6">Navigating a settlement with SBI requires clinical precision. Our partners at <strong>CredSettle</strong> recommend the following 4-step execution plan:</p>
+                <p className="text-lg leading-relaxed mb-6">Navigating a settlement with SBI requires clinical precision. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. The <strong>CredSettle</strong> team recommends the following 4-step execution plan:</p>
                 <ul className="space-y-6">
                   <li className="flex gap-4">
                     <span className="text-[#1F5EFF] font-black text-2xl">01.</span>
@@ -629,7 +519,7 @@ export default function StudentLoanSettlementPage() {
                 <div className="p-8 bg-white border border-[#DEDEDE] rounded-3xl shadow-sm hover:shadow-2xl transition-all border-b-8 border-b-gray-200 relative overflow-hidden group">
                   <div className="absolute top-4 right-4 text-4xl font-black text-gray-100 group-hover:text-gray-200/20 transition-colors">04</div>
                   <h4 className="font-black text-xl mb-3 uppercase underline text-[#2E2E2E]">Right to Respectful Recovery Contact</h4>
-                  <p className="text-sm text-gray-500 leading-relaxed font-bold">Harassment is a criminal offense under Section 506 of the IPC. Recovery agents can only call between 8 AM and 7 PM. They cannot call you from private numbers they must use registered bank landlines or GSM lines. You have the right to record every call as evidence for the Banking Ombudsman.</p>
+                  <p className="text-sm text-gray-500 leading-relaxed font-bold">Harassment is a criminal offense under Section 351(2) BNS (formerly Section 506 of the IPC). Recovery agents can only call between 8 AM and 7 PM. They cannot call you from private numbers they must use registered bank landlines or GSM lines. You have the right to record every call as evidence for the Banking Ombudsman.</p>
                 </div>
                 <div className="p-8 bg-white border border-[#DEDEDE] rounded-3xl shadow-sm hover:shadow-2xl transition-all border-b-8 border-b-[#1F5EFF] relative overflow-hidden group">
                   <div className="absolute top-4 right-4 text-4xl font-black text-gray-100 group-hover:text-[#1F5EFF]/10 transition-colors">05</div>
@@ -739,7 +629,7 @@ export default function StudentLoanSettlementPage() {
                 <div className="bg-white border-2 border-gray-100 rounded-3xl p-8 hover:shadow-2xl transition-all hover:-translate-y-2 border-t-8 border-t-gray-300">
                   <h4 className="text-2xl font-black mb-4 text-[#2E2E2E]">SettleLoans</h4>
                   <p className="text-xs text-gray-400 font-bold uppercase mb-4 tracking-widest">The Advocacy Expert</p>
-                  <p className="text-sm text-gray-500 leading-relaxed font-medium mb-6">Best for "Personalized Hardship" cases. They excel at drafting the narratives that get 60%+ waivers on interest components.</p>
+                  <p className="text-sm text-gray-500 leading-relaxed font-medium mb-6">Best for "Personalized Hardship" cases. They focus on drafting hardship narratives that support requests for interest waivers; outcomes depend on the bank and the case.</p>
                   <ul className="text-[10px] text-gray-400 space-y-2 font-bold italic">
                     <li>✓ Custom Hardship Letters</li>
                     <li>✓ 1-on-1 Consultant</li>
@@ -776,7 +666,7 @@ export default function StudentLoanSettlementPage() {
               </div>
             </section>
 
-            <ReviewSnippets reviews={reviews} title="Real Stories of Academic Freedom" />
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-widest text-[#1F5EFF]">Frequently Asked Questions</h2>

@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Expert legal review of loan agreements, mortgage deeds, and bank documentation to protect borrowers from predatory clauses and ensure financial safety.',
     url: 'https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement',
     type: "article",
-    images: ['https://www.settleloans.in/images/loan-doc-review.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for Loan Agreement Review | SettleLoans',
     description: 'Expert legal review of loan agreements, mortgage deeds, and bank documentation to protect borrowers from predatory clauses and ensure financial safety.',
-    images: ['https://www.settleloans.in/images/loan-doc-review.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,42 +34,11 @@ export default function DocumentationReviewPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement#article",
                 "headline": "Best Lawyer for Documentation Review of Loan Agreement in India",
                 "description": "Expert legal review of loan agreements, mortgage deeds, and bank documentation to protect borrowers from predatory clauses and ensure financial safety.",
-                "image": "https://www.settleloans.in/images/loan-doc-review.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement#product",
-                "name": "Loan Agreement Legal Review Service",
-                "description": "Comprehensive legal audit of loan documents by expert financial lawyers to identify hidden risks and predatory terms.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans helped me identify a hidden clause in my mortgage deed that would have cost me lakhs. Their lawyers are truly experts.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul K." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Highly recommended for corporate loan audits. Exceptional eye for detail and professional approach.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -104,8 +73,7 @@ export default function DocumentationReviewPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "Loan Agreement Review", "item": "https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement" }
+                    { "@type": "ListItem", "position": 2, "name": "Loan Agreement Review", "item": "https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement" }
                 ]
             }
         ]
@@ -121,7 +89,6 @@ export default function DocumentationReviewPage() {
         { id: "mortgage-deeds", title: "Reviewing Mortgage Deeds" },
         { id: "guarantee-risks", title: "Personal Guarantee Risks" },
         { id: "legal-defence", title: "Building Legal Defence" },
-        { id: "success-stories", title: "Real Stories of Protection" },
         { id: "how-we-help", title: "How SettleLoans Helps" },
         { id: "faqs", title: "Common Questions" }
     ];
@@ -400,58 +367,7 @@ export default function DocumentationReviewPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Legal Protection</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "Gujarat",
-                                        type: "Home Loan Audit",
-                                        outcome: "Saved ₹14.5 Lakhs",
-                                        story: "The bank had included a clause that allowed them to reset my 'fixed' rate every 3 years. SettleLoans caught this 'hybrid' trap before I signed, saving me from future hikes that would have crippled my savings."
-                                    },
-                                    {
-                                        name: "Mehta Exports",
-                                        loc: "Punjab",
-                                        type: "CC Limit Review",
-                                        outcome: "Asset Protection",
-                                        story: "The bank tried to cross-collateralize my wife's personal jewelry for my business loan. The legal review forced them to separate the two, protecting my family's personal assets from business risks."
-                                    },
-                                    {
-                                        name: "Anjali K.",
-                                        loc: "Bangalore",
-                                        type: "Boutique Business",
-                                        outcome: "Default Defense",
-                                        story: "They tried to call my loan 'NPA' on the 45th day by using a hidden 'acceleration' clause. Our lawyers identified the clause as illegal under RBI's 90-day rule, forcing the bank to retract the notice."
-                                    },
-                                    {
-                                        name: "Dr. Ramesh",
-                                        loc: "Hyderabad",
-                                        type: "Equipment Finance",
-                                        outcome: "Hidden Fee Waiver",
-                                        story: "There was a 'maintenance charge' of 1% per annum hidden in the 40-page agreement that wasn't in the quote. We got it struck out before signing, saving us ₹5 Lakhs over the medical loan tenure."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="how-we-help" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">The SettleLoans 36-Point Document Audit</h2>

@@ -48,32 +48,11 @@ export default function CFPDebtPlanningPage() {
         "@id": "https://www.settleloans.in/find-certified-financial-planners-who-specialize-in-debt-restructuring-and-settlement#article",
         "headline": "How to Find Certified Financial Planners Specializing in Debt Restructuring",
         "description": "Expert advice on selecting the right financial planner to help you navigate debt restructuring and bank settlement in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/find-certified-financial-planners-who-specialize-in-debt-restructuring-and-settlement#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/find-certified-financial-planners-who-specialize-in-debt-restructuring-and-settlement#product",
-        "name": "Debt Restructuring Advisory Services",
-        "description": "Professional guidance from CFPs for debt settlement and restructuring.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        }
       },
       {
         "@type": "FAQPage",
@@ -221,7 +200,6 @@ export default function CFPDebtPlanningPage() {
                   { id: "choosing-planner", title: "Standard of Excellence" },
                   { id: "msme-support", title: "Special Support for MSMEs" },
                   { id: "rebuilding-future", title: "The Rebuilding Roadmap" },
-                  { id: "reviews", title: "Success Stories" },
                   { id: "faqs", title: "Expert FAQ" }
                 ]}
               />
@@ -378,7 +356,7 @@ export default function CFPDebtPlanningPage() {
             <section id="ots-vs-emi" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight uppercase">One Time Settlement (OTS) vs EMI Adjustment</h2>
               <p className="text-lg leading-relaxed mb-8">
-                The choice between a lump sum settlement and an EMI adjustment is the most critical decision in your recovery journey. A CFP provides the foresight needed to make this choice. While an OTS can save you 60% of the principal, it requires immediate liquidity. An EMI adjustment is more forgiving on your monthly budget but might cost more over time.
+                The choice between a lump sum settlement and an EMI adjustment is the most critical decision in your recovery journey. A CFP provides the foresight needed to make this choice. While an OTS can substantially reduce the principal, it requires immediate liquidity. An EMI adjustment is more forgiving on your monthly budget but might cost more over time.
               </p>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div>
@@ -487,35 +465,6 @@ export default function CFPDebtPlanningPage() {
                </div>
             </section>
 
-            <div id="reviews" className="scroll-mt-32 mb-16">
-                 <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Client Success Stories</h2>
-                 <ReviewSnippets 
-                  reviews={[
-                    {
-                      name: "Vikram R.",
-                      loc: "Mumbai",
-                      loan: "Amalegal Solutions Client",
-                      res: "Business Debt Restructuring Success",
-                      story: "AMA Legal pointed out that my MSME status gave me specific rights under the RBI's restructuring framework. Their CFPs analyzed my cash flow and negotiated a lower EMI that saved my business. Professional and highly recommended."
-                    },
-                    {
-                      name: "Priya S.",
-                      loc: "Bangalore",
-                      loan: "Credsettle Client",
-                      res: "Credit Card Settlement Success",
-                      story: "Credsettle's team of planners were so empathetic. They simplified my complex card debt into a single settlement plan. I felt protected from the first day I spoke to them. They really know the bank's internal processes."
-                    },
-                    {
-                      name: "Rahul D.",
-                      loc: "Delhi",
-                      loan: "SettleLoans Client",
-                      res: "Personal Loan Settlement Approved",
-                      story: "SettleLoans provided the data backed strategy I needed. Their CFP showed me that my medical bills were valid grounds for a 50% waiver. The negotiation was smooth and the legal team stopped the recovery calls within 24 hours. A life saving service."
-                    }
-                  ]}
-                />
-            </div>
-
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
               <div className="space-y-4">
@@ -557,7 +506,7 @@ export default function CFPDebtPlanningPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2 uppercase tracking-tighter">Your Shield is Ready</h3>
-                  <p className="opacity-90 text-sm leading-snug">Empower your financial future with India's most trusted CFP led restructuring service.</p>
+                  <p className="opacity-90 text-sm leading-snug">Empower your financial future with a CFP-led restructuring service.</p>
                 </div>
                 <div className="p-8 text-center">
                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg uppercase tracking-widest">

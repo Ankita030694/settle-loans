@@ -9,9 +9,29 @@ export const metadata: Metadata = {
   },
 };
 
+const profileJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://www.settleloans.in/authors/ashish-jhangra#profile",
+  "url": "https://www.settleloans.in/authors/ashish-jhangra",
+  "dateCreated": "2026-09-19",
+  "dateModified": "2026-12-10",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://www.settleloans.in/authors/ashish-jhangra#person",
+    "name": "Ashish Jhangra",
+    "url": "https://www.settleloans.in/authors/ashish-jhangra",
+    "jobTitle": "Legal and Debt Resolution Professional",
+    "worksFor": { "@type": "Organization", "name": "AMA Legal Solutions" },
+    "sameAs": ["https://www.linkedin.com/in/ashish-jhangra-ab1a54127/"],
+    "knowsAbout": ["Personal loan settlement", "Credit card debt resolution", "RBI recovery agent rules", "Lok Adalat settlements"]
+  }
+};
+
 export default function AshishJhangraProfile() {
   return (
     <div className="bg-[#F8F9FA] min-h-screen py-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileJsonLd) }} />
       <div className="max-w-[800px] mx-auto px-6">
         <div className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-slate-200">
           
@@ -37,6 +57,9 @@ export default function AshishJhangraProfile() {
           <div className="prose prose-slate max-w-none prose-p:leading-relaxed prose-p:text-slate-600 prose-li:text-slate-600">
             <p>
               Hi, I'm Ashish, a debt resolution specialist at AMA Legal Solutions. I help people and businesses resolve heavy debt through legal advice and structured settlements.
+            </p>
+            <p className="text-sm">
+              Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
             </p>
             <p>
               At AMA Legal Solutions, I work closely with borrowers facing financial stress from personal loans, credit cards, and business debts. My role is to review each case, provide practical legal guidance, and protect borrower rights under Indian law.
@@ -85,6 +108,9 @@ export default function AshishJhangraProfile() {
           </div>
 
           <div className="mt-12 pt-8 border-t border-slate-100">
+            <p className="text-sm text-slate-500 mb-4">
+              SettleLoans and AMA Legal Solutions are run by the same team. Read more <Link href="/about" className="text-[#2D68FF] hover:underline">about SettleLoans</Link> and our <Link href="/editorial-policy" className="text-[#2D68FF] hover:underline">editorial policy</Link>.
+            </p>
             <Link href="/personal-loan-settlement-services" className="text-[#2D68FF] font-bold hover:underline inline-flex items-center gap-2">
               ← Back to Settle Loans
             </Link>

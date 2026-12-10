@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "How to Verify Bank Recovery Agent ID Card & DRA Certificate: Legal Doorstep Defense & RBI Verification Protocol",
       "description": "An exhaustive statutory analysis of borrower doorstep defense rights under RBI Master Directions, detailing mandatory Bank Authorization Letters, Photo ID Cards, IIBF Debt Recovery Agent certifications, criminal trespass protections, and advocate OTS negotiation strategies.",
       "image": "https://www.settleloans.in/images/infographics/how-to-check-recovery-agent-id-card-and-dra-certificate.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-check-recovery-agent-id-card-and-dra-certificate#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/how-to-check-recovery-agent-id-card-and-dra-certificate#service",
-      "name": "SettleLoans - Doorstep Harassment Defense & Debt Settlement Advisory",
-      "description": "Specialized legal protection and financial dispute resolution for borrowers facing unauthorized doorstep collection agents, unverified recovery visits, and coercive debt recovery tactics.",
-      "url": "https://www.settleloans.in/how-to-check-recovery-agent-id-card-and-dra-certificate",
-      "image": "https://www.settleloans.in/images/infographics/how-to-check-recovery-agent-id-card-and-dra-certificate.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Malhotra"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "Two men demanded cash at my doorstep. They had no bank letter or DRA certificate. SettleLoans told me to keep the gate locked. They served a legal notice to the bank. The bank recalled the agents immediately. They settled my loan with a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Nambiar"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Collection agents visited my elderly parents. SettleLoans stepped in within two hours. They cited Section 441 IPC criminal trespass. They filed an RBI Ombudsman complaint. The bank issued a written apology. They sanctioned a clean OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "Checking the IIBF DRA certificate gave me confidence. When agents could not show proof, I refused entry. SettleLoans secured an official zero-balance No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Great legal guidance on doorstep recovery rules. The team helped me spot fake bank letters. Their advocate notice ended all home visits permanently.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -325,26 +219,12 @@ const jsonLdGraph = {
           "name": "What is the timeline for receiving a No Dues Certificate after completing a settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue an NDC within 30 days. They must update credit bureaus to zero balance. Delays bring a ₹5,000 daily penalty paid to you."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -436,7 +316,7 @@ export default function CheckRecoveryAgentIdCardAndDraCertificatePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -480,7 +360,7 @@ export default function CheckRecoveryAgentIdCardAndDraCertificatePage() {
                 <span>Executive Case Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Doorstep visits without papers violate RBI rules. They constitute Criminal Trespass under Section 441/447 IPC. You can verify papers through a closed door. Demand the Bank Auth Letter, Photo ID, and IIBF DRA Certificate. Refuse entry if papers are missing.
+                Doorstep visits without papers violate RBI rules. They constitute Criminal Trespass under Sections 329(1)/329(3) BNS (formerly Section 441/447 IPC). You can verify papers through a closed door. Demand the Bank Auth Letter, Photo ID, and IIBF DRA Certificate. Refuse entry if papers are missing.
               </p>
             </div>
           </aside>
@@ -668,7 +548,7 @@ export default function CheckRecoveryAgentIdCardAndDraCertificatePage() {
                 An authentic settlement letter uses bank letterhead. It carries a valid reference code. It lists your name, PAN. And loan account number. It states that all remaining dues and legal claims end upon payment. Pay all dues directly into your official loan account.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate (NDC) within 30 days. They must update credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) to zero balance. Delays bring a mandatory penalty of ₹5,000 per day paid to you.
+                RBI Circular RBI/2023-24/60 requires lenders to return original property documents within 30 days of settling a secured loan, with ₹5,000 per day for lender-caused delay. It does not cover the No Dues Certificate (NDC). For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written NDC and check that the credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) are updated.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 After settlement, credit bureaus list the loan as Settled with a ₹0 balance. Scores drop 70 to 120 points briefly. But default stops. And collection calls end permanently. Using a secured card, borrowers rebuild credit above 750 within 18 to 24 months.
@@ -872,13 +752,13 @@ export default function CheckRecoveryAgentIdCardAndDraCertificatePage() {
                   Loan Default &amp; Jail Rights
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Loan Settlement

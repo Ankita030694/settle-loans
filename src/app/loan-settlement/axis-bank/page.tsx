@@ -57,20 +57,10 @@ export default function AxisBankSettlementPage() {
       {
         "@type": "Article",
         "headline": "Axis Bank Loan Settlement Framework: 2026 OTS & Citi Migration Strategy",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-14",
-        "image": "https://www.settleloans.in/images/axis-settlement-guide.jpg"
+        "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -186,7 +176,6 @@ export default function AxisBankSettlementPage() {
                 { id: "one-axis-impact", title: "17. 'One Axis' Cross-Selling" },
                 { id: "education-loan-strategies", title: "18. Axis Education Debt Help" },
                 { id: "axis-audit-dossier", title: "19. The Axis Audit Dossier" },
-                { id: "victory-stories", title: "20. Axis Victory Case Studies" },
                 { id: "technical-faq", title: "21. Axis Technical FAQs" },
                 { id: "commercial-debt-workout", title: "22. Commercial Vehicle Workouts" },
                 { id: "pno-escalation", title: "23. PNO Mumbai Escalation" },
@@ -496,22 +485,7 @@ export default function AxisBankSettlementPage() {
                </div>
             </section>
 
-            <section id="victory-stories" className="scroll-mt-32 mb-32">
-               <h2 className="text-3xl font-black text-[#1a202c] mb-16">20. Real-World Axis Victory Case Studies</h2>
-               <div className="grid gap-12">
-                  {[
-                    { t: "The Migrated Citi Card Victory", l: "₹8L Outstanding", s: "Settled for ₹2.4L", text: "A former Citi cardholder was being hounded for 'Unbilled EMIs' post-migration. We audited the Citi legacy statements and proved a double-calculation error. Axis agreed to a 70% haircut within 15 days of the Mumbai Service Recovery escalation." },
-                    { t: "The MSME Non-Discretionary Closure", l: "₹25L Business Loan", s: "Standardised Exit", text: "An SME owner in Pune defaulted during a supply chain crisis. We applied for the MSME Non-Discretionary OTS path. Axis was forced to follow the RBI formula, resulting in a clean closure of ₹14L with all personal guarantees released." },
-                    { t: "The Burgundy Account Resolution", l: "₹45L Multi-Product Debt", s: "Discreet Settlement", text: "A high-net-worth client had overlapping defaults on a personal loan and premium card. We utilized his Relationship Manager to reach the 'Axis House' resolution desk directly, securing a discreet settlement that preserved his business reputation." }
-                  ].map((cs, i) => (
-                    <div key={i} className="p-12 bg-white border border-slate-100 rounded-[50px] shadow-sm hover:shadow-2xl transition-all border-l-[15px] border-[#971647]">
-                       <h3 className="text-3xl font-black text-[#971647] mb-4">{cs.t}</h3>
-                       <p className="font-bold text-xl mb-4 italic">{cs.l} | {cs.s}</p>
-                       <p className="opacity-70 text-lg">"{cs.text}"</p>
-                    </div>
-                  ))}
-               </div>
-            </section>
+            
 
             <section id="technical-faq" className="scroll-mt-32 mb-32">
                <h2 className="text-3xl font-black text-[#971647] mb-12">21. Axis-Specific Technical FAQs</h2>

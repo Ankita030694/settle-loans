@@ -176,7 +176,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
       question: "How does an advocate negotiate a 40% to 50% haircut on a ₹10 Lakh personal loan?",
       answer: (
         <p>
-          An advocate audits your loan statement to eliminate compounded penal surcharges, compiles an irrefutable hardship dossier (tax returns, termination slips, medical bills), and initiates formal representation before the bank's Zonal Settlement Committee during the NPA provisioning window. By demonstrating Net Present Value (NPV) cash recovery advantages over protracted multi-year litigation, counsel secures an authorized 40% to 50% principal haircut.
+          An advocate audits your loan statement to eliminate compounded penal surcharges, compiles an irrefutable hardship dossier (tax returns, termination slips, medical bills), and initiates formal representation before the bank's Zonal Settlement Committee during the NPA provisioning window. By demonstrating Net Present Value (NPV) cash recovery advantages over protracted multi-year litigation, counsel negotiates for a principal haircut; the amount depends on the lender and your case.
         </p>
       )
     },
@@ -269,7 +269,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on a ₹10,00,000 unsecured personal loan across SBI, HDFC, ICICI, Axis, or an NBFC? Learn how to neutralize Section 25 PSSA and Section 138 notices, stop recovery agent harassment under RBI mandates, and negotiate a 40%–50% OTS haircut for ₹4L–₹5.5L.
+            Defaulted on a ₹10,00,000 unsecured personal loan across SBI, HDFC, ICICI, Axis, or an NBFC? Learn how to neutralize Section 25 PSSA and Section 138 notices, stop recovery agent harassment under RBI mandates, and how an OTS haircut is negotiated (amounts depend on the lender and your case).
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -345,7 +345,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
                 <span>Executive Summary</span>
               </div>
               <p className="leading-relaxed text-[11px] text-slate-600">
-                At ₹10 Lakhs, lenders cannot approach the Debt Recovery Tribunal (DRT threshold is ₹20 Lakhs). While recovery agencies escalate pressure and issue Section 25 PSSA notices, banks face 5+ years in civil litigation. An advocate-managed OTS achieves a 40%–50% principal haircut with 100% penal interest waiver.
+                At ₹10 Lakhs, lenders cannot approach the Debt Recovery Tribunal (DRT threshold is ₹20 Lakhs). While recovery agencies escalate pressure and issue Section 25 PSSA notices, banks face 5+ years in civil litigation. An advocate-managed OTS aims for a principal haircut and a penal interest waiver; the amount depends on the lender and your case.
               </p>
             </div>
           </aside>
@@ -401,7 +401,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
               </h2>
               <div className="space-y-4 text-slate-700 leading-relaxed text-base">
                 <p>
-                  To secure an optimal settlement haircut of 40% to 50% on a ₹10 Lakh personal loan, one must analyze the institutional accounting incentives governing commercial lenders. In compliance with the Reserve Bank of India&apos;s Prudential Framework on Resolution of Stressed Assets, every overdue loan transitions through strictly regulated classification stages based on Days Past Due (DPD). The account is categorized as Special Mention Account-0 (SMA-0) for 1 to 30 days overdue, SMA-1 for 31 to 60 days, and SMA-2 for 61 to 90 days.
+                  To negotiate the best settlement haircut your case allows on a ₹10 Lakh personal loan, one must analyze the institutional accounting incentives governing commercial lenders. In compliance with the Reserve Bank of India&apos;s Prudential Framework on Resolution of Stressed Assets, every overdue loan transitions through strictly regulated classification stages based on Days Past Due (DPD). The account is categorized as Special Mention Account-0 (SMA-0) for 1 to 30 days overdue, SMA-1 for 31 to 60 days, and SMA-2 for 61 to 90 days.
                 </p>
                 <p>
                   Upon crossing the critical 90-day threshold of continuous non-payment, the loan is formally classified as a Non-Performing Asset (NPA) under the Substandard category. At this junction, the RBI Master Circular on Income Recognition, Asset Classification and Provisioning (IRACP) mandates that the lender set aside an immediate 15% provisioning allocation against their operating profits for unsecured debt. If the default continues past 12 months, the account slips into Doubtful Asset Stage 1 (D1), triggering a mandatory 25% to 40% provisioning requirement, which eventually climbs to 100% for Doubtful D2 and Loss Asset categories.
@@ -769,7 +769,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
                   <strong>Phase 3: Formal Legal Representation &amp; Communication Channelling.</strong> A formal Letter of Representation and advocate notice reply is served to the bank, notifying them that all future communications must be directed exclusively to legal counsel. This instantly halts unauthorized telephonic harassment and home visits.
                 </p>
                 <p>
-                  <strong>Phase 4: Direct Credit Committee Negotiation.</strong> Once the loan enters the 120+ day NPA provisioning window, our senior advocates negotiate directly with the bank&apos;s Zonal Settlement Authority, leveraging NPV calculations and hardship evidence to secure an approved 40% to 50% haircut.
+                  <strong>Phase 4: Direct Credit Committee Negotiation.</strong> Once the loan enters the 120+ day NPA provisioning window, our senior advocates negotiate directly with the bank&apos;s Zonal Settlement Authority, leveraging NPV calculations and hardship evidence to seek an approved haircut; the amount depends on the lender and your case.
                 </p>
                 <p>
                   <strong>Phase 5: Stamped Sanction Letter Vetting &amp; ₹0 NDC Issuance.</strong> Before any payment is transferred, advocates rigorously audit the bank&apos;s official settlement sanction letter to ensure complete extinguishment of all residual claims. Following payment, we track and secure the stamped No Dues Certificate (NDC) within 21 to 30 days.
@@ -898,7 +898,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/5-lakh-personal-loan-settlement"
+                  href="/5-lakhs-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ₹5 Lakh Loan Settlement
@@ -934,25 +934,25 @@ export default function TenLakhPersonalLoanSettlementClient() {
                   Credit Card vs Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   SBI Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Bajaj Finance Settlement
@@ -995,7 +995,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
                 Facing a ₹10 Lakh Legal Notice or Harassment?
               </div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Get immediate advocate intervention to respond to Section 25 PSSA / Section 138 notices, stop recovery harassment, and secure a 40%–50% OTS haircut.
+                Get immediate advocate intervention to respond to Section 25 PSSA / Section 138 notices, stop recovery harassment, and negotiate an OTS settlement. Outcomes depend on the lender and your case.
               </p>
               <Link
                 href="/contact"
@@ -1023,11 +1023,7 @@ export default function TenLakhPersonalLoanSettlementClient() {
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Stamped ₹0 NDC:</strong> Guaranteed audit and delivery of official bank No Dues Certificate.</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Trusted by 12,000+ borrowers across India.</span>
+                  <span><strong>NDC follow-up:</strong> We follow up with the bank for the No Dues Certificate after the final payment and check your credit report.</span>
                 </div>
               </div>
             </div>

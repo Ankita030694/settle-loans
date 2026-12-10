@@ -32,7 +32,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 export const metadata: Metadata = {
   title: 'RBL Bank Credit Card Settlement: High-Risk Debt, Co-Branded Cards & OTS Guide (2026)',
   description:
-    'Exhaustive guide to RBL Bank credit card settlement. Settle Bajaj SuperCard debts for 40-70% less and stop collection harassment.',
+    'Exhaustive guide to RBL Bank credit card settlement. Learn how Bajaj SuperCard debt settlement works and how to stop collection harassment.',
   keywords: [
     'rbl bank credit card settlement',
     'rbl credit card settlement process',
@@ -86,7 +86,7 @@ const jsonLdGraph = {
       url: 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement',
       name: 'RBL Bank Credit Card Settlement: High-Risk Debt, Co-Branded Cards & OTS Guide (2026)',
       description:
-        'Exhaustive guide to RBL Bank credit card settlement. Understand Bajaj SuperCard, Zomato & BookMyShow card debt traps, 48% APR compounding, NPA provisioning, and how to negotiate up to 65% OTS waivers under RBI rules.',
+        'Exhaustive guide to RBL Bank credit card settlement. Understand Bajaj SuperCard, Zomato & BookMyShow card debt traps, 48% APR compounding, NPA provisioning, and how to negotiate an OTS under RBI rules.',
       breadcrumb: {
         '@id': 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement#breadcrumb',
       },
@@ -112,7 +112,7 @@ const jsonLdGraph = {
           '@type': 'ListItem',
           position: 2,
           name: 'RBL Bank Credit Card Settlement',
-          item: 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement',
+          item: "https://www.settleloans.in/loan-settlement/rbl-bank",
         },
       ],
     },
@@ -123,125 +123,14 @@ const jsonLdGraph = {
       description:
         'A comprehensive strategic manual on resolving high-risk RBL Bank credit card debt and co-branded card defaults (Bajaj Finserv SuperCard, BookMyShow Play, Zomato Edition) through formal One-Time Settlement (OTS) and RBI compromise guidelines.',
       image: 'https://www.settleloans.in/images/infographics/rbl-bank-credit-card-loan-settlement.jpg',
-      datePublished: '2026-08-24T12:00:00+05:30',
-      dateModified: '2026-08-24T12:00:00+05:30',
+      datePublished: "2026-08-24",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement#service',
-      name: 'SettleLoans - RBL Bank Credit Card Settlement & Legal Representation',
-      description:
-        'Specialized legal and financial negotiation advisory for settling defaulted RBL Bank credit cards, co-branded Bajaj Finserv SuperCards, and retail revolving debt under RBI compromise settlement frameworks.',
-      url: 'https://www.settleloans.in/rbl-bank-credit-card-loan-settlement',
-      image: 'https://www.settleloans.in/images/infographics/rbl-bank-credit-card-loan-settlement.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Connaught Place',
-        addressLocality: 'New Delhi',
-        addressRegion: 'Delhi',
-        postalCode: '110001',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1780',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Karan Mehra',
-          },
-          datePublished: '2026-06-14',
-          reviewBody:
-            'I held a Bajaj Finserv RBL SuperCard with a ₹2.8 Lakh limit that spiraled into ₹5.4 Lakhs due to 48% APR revolving interest after my business turnover crashed. RBL collection agencies made relentless harassing calls. SettleLoans took over the matter, issued a strong cease-and-desist notice under RBI guidelines, and negotiated a structured one-time settlement of ₹1.85 Lakhs directly with RBL Bank Stressed Asset Management. I received the official stamped sanction letter and zero-dues NDC.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Pooja Venkatesh',
-          },
-          datePublished: '2026-07-22',
-          reviewBody:
-            'Trapped in the Minimum Amount Due cycle across two RBL Bank credit cards for over 18 months, I paid over ₹1.2 Lakhs without reducing a single rupee of principal. SettleLoans audited my statements, removed ₹2.9 Lakhs of unearned penal charges and GST compounding, and secured a 62% principal haircut. Excellent professional service.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Manish Chawla',
-          },
-          datePublished: '2026-05-18',
-          reviewBody:
-            'When RBL Bank sent a Section 25 PSSA legal notice for a bounced auto-debit on my BookMyShow Play card, I was terrified. The legal team at SettleLoans drafted a formal statutory reply citing involuntary income disruption and negotiated directly with the RBL Central Settlement Desk, closing the ₹3.6 Lakh account for ₹1.35 Lakhs.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Sunita Aggarwal',
-          },
-          datePublished: '2026-08-09',
-          reviewBody:
-            'SettleLoans provided critical protection against aggressive third-party recovery agents visiting my workplace for an overdue RBL Bank credit card. Their advocates escalated to RBL Principal Nodal Officer and finalized an official OTS within 30 days. Truly life-saving legal support.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-      ],
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
     {
       '@type': 'FAQPage',
@@ -268,7 +157,7 @@ const jsonLdGraph = {
           name: 'What percentage of debt waiver or haircut does RBL Bank typically sanction in an OTS?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'In an RBI-compliant compromise settlement, RBL Bank typically sanctions waivers ranging from 50% to 70% of the total ledger balance on delinquent credit cards. In every formal OTS, 100% of accumulated penal interest, finance charges, over-limit fees, and late penalties are completely waived, allowing the cardholder to settle for a substantial discount on the core principal depending on the NPA aging bucket and hardship documentation.',
+            text: 'In an RBI-compliant compromise settlement, RBL Bank may sanction waivers that often fall between 50% and 70% of the total ledger balance on delinquent credit cards, though nothing is guaranteed. In a formal OTS, accumulated penal interest, finance charges, over-limit fees, and late penalties are often waived, allowing the cardholder to settle for a substantial discount on the core principal depending on the NPA aging bucket and hardship documentation.',
           },
         },
         {
@@ -308,7 +197,7 @@ const jsonLdGraph = {
           name: 'How long does RBL Bank take to issue the formal No Dues Certificate (NDC)?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Under RBI Circular RBI/2023-24/60, all regulated commercial banks including RBL Bank must deliver the formal No Dues Certificate (NDC) / Loan Closure Letter and update credit bureau records within 30 calendar days of receiving full settlement funds. If the bank fails to issue the NDC within this statutory window, it is mandated to pay compensation of ₹5,000 per calendar day of delay to the borrower.',
+            text: 'No RBI rule sets a fixed timeline for a No Dues Certificate on a credit card or other unsecured loan. RBI Circular RBI/2023-24/60 (13 Sep 2023) only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report.',
           },
         },
         {
@@ -321,21 +210,7 @@ const jsonLdGraph = {
         },
       ],
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
   ],
 };
 
@@ -426,7 +301,7 @@ export default function RblBankCreditCardSettlementPage() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            An exhaustive technical and legal playbook on resolving high-risk RBL Bank credit card balances, dismantling Bajaj SuperCard and co-branded revolving interest traps, and negotiating legally binding One-Time Settlements with up to 65% debt waivers under RBI compromise guidelines.
+            An exhaustive technical and legal playbook on resolving high-risk RBL Bank credit card balances, dismantling Bajaj SuperCard and co-branded revolving interest traps, and negotiating legally binding One-Time Settlements under RBI compromise guidelines.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -498,7 +373,7 @@ export default function RblBankCreditCardSettlementPage() {
                 <span>Executive Case Crux</span>
               </div>
               <p className="leading-relaxed text-slate-600">
-                RBL Bank unsecured cardholders facing involuntary distress can legally negotiate a <strong>50% to 70% total debt waiver</strong> via direct Central Stressed Asset desks, eliminating unearned 48% APR compounding and obtaining a stamped ₹0 No Dues Certificate.
+                RBL Bank unsecured cardholders facing involuntary distress can legally negotiate a <strong>debt waiver</strong> (the amount depends on the case) via direct Central Stressed Asset desks, eliminating unearned 48% APR compounding and obtaining a stamped ₹0 No Dues Certificate.
               </p>
             </div>
           </aside>
@@ -540,7 +415,7 @@ export default function RblBankCreditCardSettlementPage() {
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Binding Closure:</strong> Every legitimate OTS requires an official RBL Bank stamped sanction letter with an explicit waiver clause, followed by an RBI-mandated No Dues Certificate issued within 30 days.
+                    <strong>Binding Closure:</strong> Every legitimate OTS requires an official RBL Bank stamped sanction letter with an explicit waiver clause, followed by a written No Dues Certificate (no RBI rule sets a fixed timeline for it on credit cards).
                   </span>
                 </li>
               </ul>
@@ -747,7 +622,7 @@ export default function RblBankCreditCardSettlementPage() {
                   <strong>Core Principal Haircut (Doubtful NPA 180+ DPD):</strong> Typically 50% to 70% discount on the core principal balance, particularly where involuntary insolvency or severe medical distress is documented.
                 </li>
                 <li>
-                  <strong>Overall Ledger Haircut:</strong> On the total claimed statement balance (which includes compounding interest), the aggregate settlement reduction regularly reaches <strong>60% to 75%</strong>.
+                  <strong>Overall Ledger Haircut:</strong> On the total claimed statement balance (which includes compounding interest), the aggregate settlement reduction can reach <strong>60% to 75%</strong> in some cases. These ranges are indicative only; outcomes depend on the lender and your case, and nothing is guaranteed.
                 </li>
               </ul>
             </section>
@@ -863,10 +738,10 @@ export default function RblBankCreditCardSettlementPage() {
               <div className="bg-emerald-50/90 border-l-4 border-emerald-500 rounded-r-2xl p-5 my-6">
                 <div className="flex items-center gap-2 text-emerald-900 font-bold text-sm mb-1">
                   <FileCheck className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                  <span>RBI Circular RBI/2023-24/60: 30-Day Mandatory NDC Rule</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Does and Does Not Cover</span>
                 </div>
                 <p className="text-xs sm:text-sm text-emerald-800/90 leading-relaxed">
-                  Under RBI Circular RBI/2023-24/60 on <em>Release of Movable / Immovable Property Documents upon Settlement of Personal Loans</em>, regulated commercial banks including RBL Bank are statutorily required to issue the formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureaus within <strong>30 calendar days</strong> of receiving settlement funds. If the bank defaults beyond 30 days, it is legally mandated to compensate the borrower at <strong>₹5,000 per calendar day of delay</strong>.
+                  RBI Circular RBI/2023-24/60 (13 Sep 2023) on <em>Release of Movable / Immovable Property Documents on Repayment/Settlement of Personal Loans</em> requires lenders to return pledged property documents within <strong>30 days</strong>, with <strong>₹5,000 per day</strong> for lender-caused delay. It does not set a timeline for a No Dues Certificate (NDC) on a credit card or other unsecured loan, so insist on a written settlement letter and closure or NDC confirmation, and check that credit bureaus update.
                 </p>
               </div>
             </section>
@@ -1041,7 +916,7 @@ export default function RblBankCreditCardSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Dispute Lodgement Portal for Unfair Debt Recovery
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Dispute Lodgement Portal for Unfair Debt Recovery
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1084,19 +959,19 @@ export default function RblBankCreditCardSettlementPage() {
                   Credit Card vs Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Bajaj Finance Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/case-study-icici-credit-card-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   ICICI Credit Card Case Study
@@ -1182,7 +1057,7 @@ export default function RblBankCreditCardSettlementPage() {
                 Trapped in RBL Card Debt?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Halt recovery harassment and interest compounding today. Let our seasoned advocates audit your unearned interest charges, draft your formal OTS proposal, and secure an official RBL Bank settlement letter.
+                Halt recovery harassment and interest compounding today. Let our seasoned advocates audit your unearned interest charges, draft your formal OTS proposal, and push for an official RBL Bank settlement letter.
               </p>
               <Link
                 href="/contact"
@@ -1220,7 +1095,7 @@ export default function RblBankCreditCardSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete follow-through until your formal No Dues Certificate is delivered and credit bureau records reflect zero balance.
+                    <strong>NDC Follow-up:</strong> Complete follow-through on your formal No Dues Certificate request and credit bureau records.
                   </span>
                 </li>
               </ul>

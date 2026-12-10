@@ -50,64 +50,14 @@ export default function ChandigarhLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/chandigarh#service",
-        "name": "Chandigarh Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Chandigarh, Mohali, and Panchkula.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Chandigarh" },
-          { "@type": "City", "name": "Mohali" },
-          { "@type": "City", "name": "Panchkula" },
-          { "@type": "City", "name": "Zirakpur" },
-          { "@type": "City", "name": "Kharar" },
-          { "@type": "City", "name": "Derabassi" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Sharma" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "I was facing huge debt issues in Sector 35. SettleLoans helped me settle my credit cards with HDFC and SBI. The harassment stopped immediately after their legal notice.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Gurpreet Singh" },
-            "datePublished": "2024-02-01",
-            "reviewBody": "Best debt settlement service in Tricity. They handled my case at DRT Chandigarh professionally and saved me from losing my property.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/chandigarh#article",
         "headline": "Loan Settlement in Chandigarh: A Comprehensive Legal Guide",
         "description": "The ultimate guide to settling loans in Chandigarh. Learn about DRT procedures, RBI guidelines, and how to get out of debt in the Tricity area.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/chandigarh#webpage" }
       },
       {
@@ -265,7 +215,6 @@ export default function ChandigarhLoanSettlementPage() {
                   { id: "government-employee-debt", title: "Debt & Government Employees" },
                   { id: "rebuilding-credit", title: "Rebuilding Credit in Chandigarh" },
                   { id: "why-choose-us", title: "Why Choose SettleLoans" },
-                  { id: "chandigarh-success-stories", title: "Success Stories" },
                   { id: "faqs-chandigarh", title: "Chandigarh Loan FAQs" }
                 ]}
               />
@@ -362,33 +311,7 @@ export default function ChandigarhLoanSettlementPage() {
               <p>With a track record of thousands of successful settlements and a specific focus on the legal nuances of the region, SettleLoans is your strongest ally in the fight against debt. Don't let debt dictate your life in this beautiful city. Take control today.</p>
             </section>
 
-            <section id="chandigarh-success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Success Stories from Chandigarh</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">A</div>
-                    <div>
-                      <h3 className="font-bold">Amit Sharma</h3>
-                      <p className="text-xs text-gray-500">Sector 35, Chandigarh</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I was drowning in credit card debt. SettleLoans stepped in and stopped the harassment immediately. They negotiated a 60% waiver with HDFC. Highly recommended service."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹4.2 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">G</div>
-                    <div>
-                      <h4 className="font-bold">Gurpreet Singh</h4>
-                      <p className="text-xs text-gray-500">Mohali</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"My business loan was a nightmare. SettleLoans handled the DRT proceedings professionally and helped me settle my 25 lakh loan for just 9 lakhs. Saved my property."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹16 LAKHS</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs-chandigarh" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-8">Frequently Asked Questions: Chandigarh</h2>

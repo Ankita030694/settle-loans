@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "High Court Writ Petition Against Bank Recovery Harassment: Article 226 Legal Shield, Police Protection & Injunction Guide",
       "description": "An exhaustive constitutional litigation manual explaining the jurisdiction of State High Courts under Article 226 to protect borrowers from predatory debt recovery, direct police commissioners to provide personal security, hold bank executives accountable in contempt, and force institutional compromise settlements.",
       "image": "https://www.settleloans.in/images/infographics/high-court-writ-petition-against-bank-recovery-harassment.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/high-court-writ-petition-against-bank-recovery-harassment#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/high-court-writ-petition-against-bank-recovery-harassment#service",
-      "name": "SettleLoans - High Court Constitutional Writ & Bank Harassment Defense Advisory",
-      "description": "Premier legal defense and financial resolution advisory providing senior High Court advocacy, Article 226 writ petitions, emergency police protection orders, and structured loan settlement negotiations across India.",
-      "url": "https://www.settleloans.in/high-court-writ-petition-against-bank-recovery-harassment",
-      "image": "https://www.settleloans.in/images/infographics/high-court-writ-petition-against-bank-recovery-harassment.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.94",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Singhania"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "When an NBFC deployed musclemen outside my factory gate in Ahmedabad who physically obstructed my workers and threatened violence over an overdue MSME credit line, local police refused to register an FIR claiming it was a civil matter. SettleLoans senior advocates immediately moved the Gujarat High Court under Article 226. The Hon'ble Bench issued an urgent writ of mandamus directing the Police Commissioner to provide round-the-clock protection and restrained the lender from deploying recovery agents. The bank later came forward and sanctioned a 55% One-Time Settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Third-party collection agents for a private bank barged into my apartment in Chennai, created an aggressive scene before neighbors. And threatened extortionate harm against my children. Ashish Jhangra and the SettleLoans legal team drafted an emergency Article 226 writ petition before the Madras High Court citing breach of Article 21 right to privacy and life with dignity. The court issued an interim injunction against the bank with strict warning of contempt. Within three weeks, the bank's zonal committee closed the entire loan account with an unconditional No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Col. Rajeshwar Verma (Retd.)"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "Following severe financial losses in my logistics enterprise, recovery agents started staging illegal dharnas outside my residential premises in Delhi. SettleLoans filed a Writ Petition (Civil) before the Delhi High Court. The High Court took strong cognisance of the gross violation of the Supreme Court's Prakash Kaur ruling and ordered immediate police deployment. The lender's senior legal team promptly withdrew all recovery personnel and approved a structured compromise OTS on reasonable terms.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pranab Jyoti Baruah"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Incredible constitutional litigation support from SettleLoans. When local recovery agencies subjected my family to continuous abusive calls and extortion demands, their High Court counsel secured an interim restraining order that permanently ended the harassment. Their strategic negotiation then enabled me to settle my multi-bank personal debts at a 60% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -319,21 +213,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -958,7 +838,7 @@ export default function HighCourtWritBankHarassmentPage() {
                   Stop Bank Recovery Harassment
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality

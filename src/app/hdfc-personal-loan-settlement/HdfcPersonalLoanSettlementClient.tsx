@@ -199,7 +199,7 @@ export default function HdfcPersonalLoanSettlementClient() {
       question: "How long does HDFC Bank take to issue the No Dues Certificate (NDC) after final payment?",
       answer: (
         <p>
-          under <strong>RBI Circular RBI/2023-24/60</strong>, HDFC Bank must adhere to strict post-settlement timelines. The bank is legally obligated to issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. It must also update all credit bureaus within <strong>30 calendar days</strong> of receiving the final settlement tranche. If HDFC Bank fails to complete the closure within 30 days due to internal delays, it faces penalties. The bank is legally required to pay statutory relief of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+          For an unsecured personal loan there is <strong>no RBI-mandated timeline</strong> for HDFC Bank to issue a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final tranche, and check your credit report to confirm the account is updated. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
         </p>
       )
     }
@@ -268,7 +268,7 @@ export default function HdfcPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on an HDFC Bank personal loan, InstaLoan, or credit card? Learn HDFC&apos;s internal OTS provisioning rules, how to stop third-party recovery harassment, and how to negotiate up to a 60% legal debt waiver.
+            Defaulted on an HDFC Bank personal loan, InstaLoan, or credit card? Learn HDFC&apos;s internal OTS provisioning rules, how to stop third-party recovery harassment, and how a legal debt waiver is negotiated.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -279,7 +279,7 @@ export default function HdfcPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -708,7 +708,7 @@ export default function HdfcPersonalLoanSettlementClient() {
                     The sanctioned settlement amount must be remitted strictly through verifiable banking channels (RTGS, NEFT, or Account Payee draft) directly into the designated HDFC loan account number. Third-party intermediary or collection agency accounts must never be used under any situations.
                   </p>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Under Reserve Bank of India Circular RBI/2023-24/60, HDFC Bank is legally mandated to complete full account closure and issue an official No Dues Certificate (NDC) within 30 calendar days of receiving full payment.
+                    For an unsecured personal loan there is no RBI-mandated timeline for the No Dues Certificate (NDC), so ask HDFC Bank for a written closure confirmation or NDC after the final payment and check your credit report.
                   </p>
                 </div>
               </div>
@@ -799,7 +799,7 @@ export default function HdfcPersonalLoanSettlementClient() {
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">To guarantee complete legal validity, every borrower must verify that the sanction letter is printed on official HDFC Bank stationery featuring the bank&apos;s corporate watermark, the physical address of the sanctioning retail asset branch. also, the explicit physical or digital signature of an authorized officer accompanied by their official employee code.</p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Crucially, the body of the letter must contain unambiguous legal covenants. It must state that the agreed settlement sum constitutes full and final satisfaction of all claims, permanently extinguishing all residual liabilities. also, under <strong>RBI Circular RBI/2023-24/60</strong>, HDFC Bank must release all closure certificates within 30 calendar days. The bank is liable for statutory penalties of ₹5,000 per day payable to the borrower for operational delays attributable to the bank.
+                Crucially, the body of the letter must contain unambiguous legal covenants. It must state that the agreed settlement sum constitutes full and final satisfaction of all claims, permanently extinguishing all residual liabilities. It should also commit to issuing a No Dues Certificate after the final payment. There is no RBI-mandated NDC timeline for unsecured loans (<strong>RBI Circular RBI/2023-24/60</strong> covers only the return of original property documents on secured loans), so get this commitment in writing.
               </p>
             </section>
 
@@ -935,7 +935,7 @@ export default function HdfcPersonalLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Dispute Redressal Portal for OTS Non-Compliance, Coercive Recovery &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Dispute Redressal Portal for OTS Non-Compliance, Coercive Recovery &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1046,7 +1046,7 @@ export default function HdfcPersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ successful bank compromise talks across HDFC Bank, SBI, ICICI, and Axis Bank. He specializes in banking NPA haircuts, SARB conciliation, and borrower legal defense under RBI Master Directions.
+                Ashish has led bank compromise talks across HDFC Bank, SBI, ICICI, and Axis Bank. He specializes in banking NPA haircuts, SARB conciliation, and borrower legal defense under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1076,7 +1076,7 @@ export default function HdfcPersonalLoanSettlementClient() {
                 Struggling with HDFC Loan Default?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop agent harassment today. Let our seasoned advocates audit your default bucket, draft your formal OTS proposal, and secure an official stamped HDFC Bank settlement letter.
+                Stop agent harassment today. Let our seasoned advocates audit your default bucket, draft your formal OTS proposal, and seek a signed, stamped settlement letter from HDFC Bank.
               </p>
               <Link
                 href="/contact"
@@ -1114,7 +1114,7 @@ export default function HdfcPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete end-to-end tracking until your formal No Dues Certificate is delivered and CIBIL status is updated.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your No Dues Certificate request and CIBIL status update after the final payment.
                   </span>
                 </li>
               </ul>

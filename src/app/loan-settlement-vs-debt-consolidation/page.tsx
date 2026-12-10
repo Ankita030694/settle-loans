@@ -81,12 +81,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Financial Planning & Settlement Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Loan Settlement vs Debt Consolidation",
           "item": "https://www.settleloans.in/loan-settlement-vs-debt-consolidation"
         }
@@ -98,131 +92,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement vs Debt Consolidation: The Complete Financial Planning & Legal Decision Matrix (2026)",
       "description": "An exhaustive, authoritative comparison between taking a debt consolidation loan and negotiating One-Time Settlements (OTS) across multiple personal loans and credit cards in India. Evaluates eligibility barriers, total repayment cash outgo, CIBIL reporting codes, RBI regulatory frameworks, and long-term credit recovery.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-vs-debt-consolidation.jpg",
-      "datePublished": "2026-08-20T14:35:51+05:30",
-      "dateModified": "2026-08-20T14:35:51+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement-vs-debt-consolidation#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-settlement-vs-debt-consolidation#service",
-      "name": "SettleLoans - Debt Settlement & Multi-Loan Dispute Advisory",
-      "description": "Comprehensive debt relief analysis, multi-lender compromise settlement negotiations, anti-harassment legal protection, and credit score rehabilitation services across India.",
-      "url": "https://www.settleloans.in/loan-settlement-vs-debt-consolidation",
-      "image": "https://www.settleloans.in/images/infographics/loan-settlement-vs-debt-consolidation.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Sundaram"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I was juggling 5 personal loans and 3 credit cards with ₹18 Lakhs total debt. I tried applying for a consolidation loan, but banks rejected me due to my 68% FOIR and 690 CIBIL score. SettleLoans advocates evaluated my case, stepped in to stop collection harassment, and negotiated One-Time Settlements across all 8 accounts with an overall 58% haircut. Saved me over ₹10 Lakhs in cash outgo!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Venkatesh"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "The financial comparison on this page helped me realize that taking another high-interest consolidation loan would only delay my bankruptcy. SettleLoans represented me legally under RBI compromise settlement guidelines, obtained official bank sanction letters, and delivered ₹0 No Dues Certificates for all my loans in 45 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitesh Singhal"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Excellent strategic guidance. They objectively explained when debt consolidation works (if CIBIL is 750+ and debt is small) versus when settlement is the only mathematical solution. Their legal team drafted strong responses to bank Section 138 notices and settled my debts peacefully.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Nair"
-          },
-          "datePublished": "2026-07-30",
-          "reviewBody": "I was trapped in a vicious cycle of paying minimum dues on credit cards while taking fintech app loans. SettleLoans gave me a clear legal roadmap. They negotiated structured settlements on 4 personal loans, saving me ₹7.4 Lakhs, and gave me a step-by-step credit rebuilding protocol. Outstanding service!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/loan-settlement-vs-debt-consolidation#faq",

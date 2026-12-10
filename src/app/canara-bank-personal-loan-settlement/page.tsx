@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "Canara Bank Personal Loan Settlement: OTS Rules, SAMB Process & Haircut Hierarchy",
       "description": "Comprehensive legal and operational handbook on negotiating One-Time Settlements (OTS) with Canara Bank for unsecured personal loans, navigating SAMB verticals, Circle Office financial delegation, and Lok Adalat conciliation.",
       "image": "https://www.settleloans.in/images/infographics/canara-bank-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/canara-bank-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/canara-bank-personal-loan-settlement#service",
-      "name": "SettleLoans - Canara Bank Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal representation and financial negotiation advisory for resolving defaulted Canara Bank personal loans and retail credit lines under RBI compromise settlement frameworks.",
-      "url": "https://www.settleloans.in/canara-bank-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/canara-bank-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "I had an unsecured Canara Bank personal loan of ₹11.5 Lakhs linked to my salary account in Bengaluru. After facing a medical crisis and salary reduction, the account defaulted and was transferred to the SAMB branch. Recovery callers were relentless. SettleLoans stepped in, issued a formal legal notice halting third-party calls, and submitted a detailed insolvency dossier to the Circle Office Credit Committee. We secured an approved OTS sanction letter for ₹5.1 Lakhs (56% haircut) with zero penal interest. The No Dues Certificate arrived within 24 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Venkatesh Rao"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Canara Bank placed a Section 171 banker lien on my savings account and threatened Section 25 PSSA court action over a ₹7.8 Lakhs personal loan default. SettleLoans advocates represented me, drafted a comprehensive reply under PSSA provisions, and escalated the OTS proposal to the Regional Head. The bank approved a One-Time Settlement at ₹3.4 Lakhs paid across two tranches. Excellent legal backing and zero collection harassment after engagement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Kulkarni"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My legacy Syndicate Bank personal loan (now Canara Bank) had accumulated huge penal interest, reaching ₹9.2 Lakhs total dues. The local branch manager kept rejecting any principal waiver because of limited branch powers. SettleLoans bypassed branch-level inertia, routed the file through the National Lok Adalat bench, and achieved an enforceable court decree settling the entire debt for ₹3.9 Lakhs. Truly professional advocates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep Hegde"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "SettleLoans guided me through Canara Bank's strict PSU settlement audit requirements. They verified every clause in the stamped OTS sanction letter to ensure complete debt extinguishment before I transferred the settlement funds. My CIBIL status was updated to Settled with ₹0 balance exactly on time.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -309,7 +203,7 @@ const jsonLdGraph = {
           "name": "What is the statutory deadline for Canara Bank to issue the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Canara Bank is legally required to issue an official stamped No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records within 30 calendar days of receiving the final settlement installment. If the bank fails to issue the NDC within 30 days without lawful cause, it is statutorily liable to pay compensation of ₹5,000 per day of delay to the borrower."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         },
         {
@@ -330,21 +224,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -442,7 +322,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -536,7 +416,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Enforceable 30-Day NDC Delivery:</strong> In compliance with RBI Circular RBI/2023-24/60, Canara Bank must issue an official stamped No Dues Certificate within 30 days of final payment, subject to a mandatory penalty of ₹5,000 per day for unlawful delays.</span>
+                  <span><strong>No Dues Certificate in writing:</strong> For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and closure confirmation, then check your credit report. (RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans.)</span>
                 </li>
               </ul>
             </div>
@@ -949,7 +829,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
-                Following complete payment, <strong>RBI Circular RBI/2023-24/60</strong> imposes a binding statutory obligation: Canara Bank must issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> within <strong>30 calendar days</strong>. If the bank fails to issue the NDC within 30 days without lawful reason, it is statutorily mandated to pay compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                Following complete payment, ask Canara Bank in writing for a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. There is no RBI-mandated NDC timeline for an unsecured personal loan: <strong>RBI Circular RBI/2023-24/60</strong> only requires lenders to return original property documents within 30 days on secured loans, with ₹5,000 per day compensation for delay they cause. Keep your settlement letter and payment proof, and check your credit report once the bank updates it.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 In terms of credit score trajectory, a &apos;Settled&apos; remark leads to an immediate temporary credit score reduction of 75 to 150 points and a mandatory 12-month cooling window under RBI compromise frameworks. However, because the loan is marked closed with ₹0 outstanding balance, destructive ongoing DPD compounding ends immediately. By adopting a disciplined credit rebuilding strategy—securing a credit card backed by a fixed deposit, maintaining credit utilization below 30%, and ensuring prompt repayments—borrowers systematically restore their CIBIL score to 750+ within 18 to 24 months.
@@ -1096,7 +976,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -1119,7 +999,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
@@ -1137,19 +1017,19 @@ export default function CanaraBankPersonalLoanSettlementPage() {
                   PNB Loan Settlement Process
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement

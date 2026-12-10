@@ -121,120 +121,14 @@ const jsonLdGraph = {
       "headline": "Can I Get Home Loan After Loan Settlement? The Ultimate Roadmap & CIBIL Rebuilding Guide",
       "description": "An exhaustive editorial and legal guide explaining how borrowers can overcome 'Settled' marks on their credit reports to secure a residential home loan through NBFCs, HFCs, and credit conversion.",
       "image": "https://www.settleloans.in/images/infographics/getting-home-loan-after-personal-loan-settlement.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/getting-home-loan-after-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/getting-home-loan-after-personal-loan-settlement#service",
-      "name": "SettleLoans - Post-Settlement Credit Rehabilitation & Mortgage Advisory",
-      "description": "Specialized advisory and legal assistance for credit score rehabilitation, status conversion from Settled to Closed, and structuring home loan applications following loan settlements.",
-      "url": "https://www.settleloans.in/getting-home-loan-after-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/getting-home-loan-after-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1940",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Mehra"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "After settling a ₹6 Lakh personal loan during a job transition, Tier-1 banks instantly rejected my home loan applications. SettleLoans guided me through a 24-month credit rebuilding plan with FD-backed cards and helped me approach an HFC with manual underwriting. I secured a ₹42 Lakh housing loan sanction smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "My credit report had a 'Settled' remark from 2024 that blocked all mortgage avenues. SettleLoans helped negotiate with the original bank to pay off the balance differential, converted the account status to 'Closed', updated CIBIL records. And cleared the path for our dream apartment purchase.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "The forensic breakdown of FOIR and LTV ratios made all the difference. When standard retail branches gave vague answers, SettleLoans explained how Housing Finance Companies view collateralized loans differently from past unsecured defaults. Got our joint home loan approved in Pune.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "Highly professional guidance on post-settlement mortgage approvals. They prevented multiple hard credit inquiries that would have further damaged my score and connected me with an NBFC lender willing to evaluate my current stable business cash flows.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -269,7 +163,7 @@ const jsonLdGraph = {
           "name": "Can I convert my CIBIL status from 'Settled' to 'Closed' to qualify for a home loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Pay the remaining balance to the original lender. The lender will issue an updated No Dues Certificate and update CIBIL to 'Closed' within 30 days."
+            "text": "Yes. Pay the remaining balance to the original lender. Ask the lender in writing for an updated No Dues Certificate, then check that CIBIL shows 'Closed' after the lender's next reporting cycle."
           }
         },
         {
@@ -322,21 +216,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -370,7 +250,7 @@ export default function GettingHomeLoanAfterPersonalLoanSettlementPage() {
     },
     {
       question: "Can I convert my CIBIL status from 'Settled' to 'Closed' to qualify for a home loan?",
-      answer: "Yes. Pay the remaining balance to the original lender. The lender will issue an updated No Dues Certificate and update CIBIL to 'Closed' within 30 days."
+      answer: "Yes. Pay the remaining balance to the original lender. Ask the lender in writing for an updated No Dues Certificate, then check that CIBIL shows 'Closed' after the lender's next reporting cycle."
     },
     {
       question: "Which financial institutions offer home loans to applicants with past settled loans?",
@@ -483,7 +363,7 @@ export default function GettingHomeLoanAfterPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -864,7 +744,7 @@ export default function GettingHomeLoanAfterPersonalLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Redressal of Credit Information Reporting Delays &amp. No Dues Certificate Violations
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026:</strong> Redressal of Credit Information Reporting Delays &amp. No Dues Certificate Violations
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -978,7 +858,7 @@ export default function GettingHomeLoanAfterPersonalLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,500 borrowers through debt settlement and credit repair. He helps clients secure home loans through leading banks, NBFCs, and HFCs in India.
+                Ashish guides borrowers through debt settlement and credit repair. He helps clients secure home loans through leading banks, NBFCs, and HFCs in India.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link

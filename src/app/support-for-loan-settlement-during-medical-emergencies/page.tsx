@@ -47,41 +47,11 @@ export default function MedicalEmergenciesSettlementPage() {
         "@id": "https://www.settleloans.in/support-for-loan-settlement-during-medical-emergencies#article",
         "headline": "Support for Loan Settlement During Medical Emergencies: A Comprehensive Guide",
         "description": "Navigate the complexities of loan settlement during medical crises with our in-depth guide covering RBI rules, bank negotiations, and legal protections.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/support-for-loan-settlement-during-medical-emergencies#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/support-for-loan-settlement-during-medical-emergencies#product",
-        "name": "Medical Emergency Debt Settlement Assistance",
-        "description": "Professional negotiation and legal support for settling loans during genuine medical hardships.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aman R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me when my father was hospitalized. They stopped the calls and settled the loan for 45% of the total amount.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -236,8 +206,6 @@ export default function MedicalEmergenciesSettlementPage() {
                 { id: "stop-harassment", title: "Stopping Recovery Harassment" },
                 { id: "pf-withdrawal-role", title: "Role of Provident Fund" },
                 { id: "credit-score-recovery", title: "Credit Score Rebuilding" },
-                { id: "legal-protections-ind", title: "Legal Rights in India" },
-                { id: "success-stories-med", title: "Real Life Relief Stories" },
                 { id: "faqs-med", title: "Common Questions" }
               ]}
             />
@@ -504,58 +472,7 @@ export default function MedicalEmergenciesSettlementPage() {
                 </div>
               </section>
 
-            <section id="success-stories-med" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Relief</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
               <section id="faqs-med" className="scroll-mt-32 mb-16">
                 <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">FAQs: Your Questions Answered</h2>
@@ -613,7 +530,7 @@ export default function MedicalEmergenciesSettlementPage() {
             </div>
 
             <div className="bg-blue-50 p-6 rounded-2xl border border-blue-100 italic text-xs text-blue-800 leading-relaxed shadow-inner">
-               "We helped over 10,000+ Indians find financial peace during their toughest medical challenges. You are not alone."
+               "Many borrowers face debt during a medical crisis. You are not alone."
             </div>
           </aside>
 

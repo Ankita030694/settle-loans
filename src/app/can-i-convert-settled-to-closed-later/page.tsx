@@ -47,41 +47,11 @@ export default function ConvertSettledToClosedPage() {
         "@id": "https://www.settleloans.in/can-i-convert-settled-to-closed-later#article",
         "headline": "Can I Convert a Settled Loan to 'Closed' Later? A Modern Approach to Credit Recovery",
         "description": "Discover the exact process to change your loan status from 'Settled' to 'Closed' on your credit report to enhance your future borrowing capacity.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Credit Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-convert-settled-to-closed-later#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/can-i-convert-settled-to-closed-later#product",
-        "name": "Loan Status Conversion Guidance",
-        "description": "Expert advisory on improving credit status from settled to closed.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ankit R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me understand that a settlement wasn't the end. I followed their advice to close my old debt, and my score shot up by 80 points!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -250,7 +220,6 @@ export default function ConvertSettledToClosedPage() {
                 { id: "cibil-rank-impact", title: "CIBIL Rank (Business Owners)" },
                 { id: "insurance-impact", title: "Impact on Insurance" },
                 { id: "tax-efficiency", title: "Tax Efficiency Post-Closure" },
-                { id: "success-stories", title: "Real Success Stories" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -529,7 +498,7 @@ export default function ConvertSettledToClosedPage() {
             <section id="banking-ombudsman" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Role of the Banking Ombudsman</h2>
               <p className="mb-6 leading-relaxed">
-                What if you pay the full dues, get the NDC, and the bank still refuses to update CIBIL? This is a case of "deficiency in service." Under the RBI Integrated Ombudsman Scheme, 2021, you can file a complaint online. The Ombudsman has the power to order the bank to not only update the status but also pay compensation for mental harassment and loss of credit opportunities.
+                What if you pay the full dues, get the NDC, and the bank still refuses to update CIBIL? This is a case of "deficiency in service." Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), you can file a complaint online at cms.rbi.org.in after first complaining to the bank and waiting 30 days. The Ombudsman has the power to order the bank to not only update the status but also pay compensation for mental harassment and loss of credit opportunities.
               </p>
             </section>
 
@@ -596,7 +565,7 @@ export default function ConvertSettledToClosedPage() {
             <section id="expert-assistance" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">How SettleLoans Can Help You Restore Your Credit</h2>
               <p className="mb-6">
-                Negotiating with a bank to reopen a settled file is complex. Our team of legal and financial experts acts as your representative. We know the right departments and the right legal framework to ensure your payment leads to a guaranteed status update.
+                Negotiating with a bank to reopen a settled file is complex. Our team of legal and financial experts acts as your representative. We know the right departments and the right legal framework to push for your payment to be reflected as a status update with the credit bureaus.
               </p>
               <div className="bg-[#1F5EFF] text-white p-8 rounded-2xl text-center">
                 <h3 className="text-2xl font-black mb-4">Start Your Credit Restoration Today</h3>
@@ -607,58 +576,7 @@ export default function ConvertSettledToClosedPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

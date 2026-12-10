@@ -19,7 +19,6 @@ export default function WorkplaceHarassmentPage() {
     { id: "job-security", title: "Can You Legally Lose Your Job Over a Default?" },
     { id: "actionable-steps", title: "How to Stop Them: 4 Actionable Steps" },
     { id: "cease-and-desist", title: "Sending a Legal Cease-and-Desist Notice" },
-    { id: "success-stories", title: "Success Stories: Stopping the Calls" },
     { id: "faqs", title: "Frequently Asked Questions" },
   ];
 
@@ -57,10 +56,10 @@ export default function WorkplaceHarassmentPage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Can Bank Recovery Agents Contact My Employer or HR About My Personal Loan Default?",
-      "author": { "@type": "Organization", "name": "SettleLoans" },
-      "publisher": { "@type": "Organization", "name": "SettleLoans" },
-      "datePublished": "2024-05-15T08:00:00+08:00",
-      "dateModified": "2024-05-15T08:00:00+08:00"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-22",
+      "dateModified": "2026-12-10"
     },
     {
       "@context": "https://schema.org",
@@ -73,51 +72,6 @@ export default function WorkplaceHarassmentPage() {
           "text": faq.a
         }
       }))
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Legal Protection from Workplace Harassment by Recovery Agents",
-      "description": "Professional legal services to draft and send a strict cease-and-desist notice to banks and recovery agencies to stop them from contacting your employer or HR.",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoan"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "184"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Mohit S." },
-          "datePublished": "2024-04-12",
-          "reviewBody": "Recovery agents threatened to call my HR regarding my personal loan. SettleLoan sent a legal notice within 24 hours, and the threats stopped instantly. Saved my job.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rahul V." },
-          "datePublished": "2024-03-28",
-          "reviewBody": "I was terrified they would reach out to my manager on LinkedIn. The legal team handled the bank directly, and I haven't received a harassing call since.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Kavita R." },
-          "datePublished": "2024-02-15",
-          "reviewBody": "Excellent service. The cease and desist notice was very strongly worded and forced the collection agency to back down. Highly recommend for professionals facing this issue.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "4.5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Ananya K." },
-          "datePublished": "2024-01-05",
-          "reviewBody": "They not only stopped the office calls but also helped me negotiate a settlement later. Very professional and fast.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ];
 
@@ -237,8 +191,8 @@ export default function WorkplaceHarassmentPage() {
 
               <div className="grid md:grid-cols-2 gap-6 my-8">
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
-                  <h3 className="font-black text-[#1F5EFF] text-lg mb-3">Defamation Claims (IPC 499/500)</h3>
-                  <p className="text-gray-600 text-sm">Disclosing your financial status to your employer to intentionally lower your moral or professional standing qualifies as criminal defamation under IPC Section 499/500. It is a calculated attempt to harm your reputation.</p>
+                  <h3 className="font-black text-[#1F5EFF] text-lg mb-3">Defamation Claims (BNS 356, formerly IPC 499/500)</h3>
+                  <p className="text-gray-600 text-sm">Disclosing your financial status to your employer to intentionally lower your moral or professional standing qualifies as criminal defamation under Sections 356(1)/356(2) BNS (formerly IPC Section 499/500). It is a calculated attempt to harm your reputation.</p>
                 </div>
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
                   <h3 className="font-black text-[#1F5EFF] text-lg mb-3">Right to Privacy (Article 21)</h3>
@@ -249,7 +203,7 @@ export default function WorkplaceHarassmentPage() {
                   <p className="text-gray-600 text-sm">Harassment, coercive tactics, and public shaming fall under unfair trade practices. This allows you to file complaints in consumer courts to seek substantial financial compensation for mental agony.</p>
                 </div>
                 <div className="bg-[#f8faff] p-6 rounded-xl border border-[#DEDEDE]">
-                  <h3 className="font-black text-[#1F5EFF] text-lg mb-3">Banking Ombudsman Scheme</h3>
+                  <h3 className="font-black text-[#1F5EFF] text-lg mb-3">RBI Integrated Ombudsman Scheme, 2026</h3>
                   <p className="text-gray-600 text-sm">The RBI Ombudsman explicitly accepts, investigates, and penalizes banks for complaints regarding recovery agent misbehavior, ordering banks to cease harassment and compensate the victim.</p>
                 </div>
               </div>
@@ -301,7 +255,7 @@ export default function WorkplaceHarassmentPage() {
                   <div>
                     <h3 className="text-2xl font-black text-[#2E2E2E] mb-3">File an Official Complaint with the Nodal Officer</h3>
                     <p className="text-lg text-gray-600 mb-3">Do not complain to the customer care team—they are often powerless or simply ignore such requests. You must email the Grievance Redressal Officer (GRO) or Principal Nodal Officer of the bank immediately.</p>
-                    <p className="text-lg text-gray-600">State clearly that their authorized recovery agents are violating RBI guidelines by threatening your employment and committing criminal intimidation under IPC Section 503. Demand immediate intervention and state that you will hold the bank legally liable for any damages to your career.</p>
+                    <p className="text-lg text-gray-600">State clearly that their authorized recovery agents are violating RBI guidelines by threatening your employment and committing criminal intimidation under Section 351(1) BNS (formerly IPC Section 503). Demand immediate intervention and state that you will hold the bank legally liable for any damages to your career.</p>
                   </div>
                 </div>
                 <div className="flex gap-6">
@@ -329,7 +283,7 @@ export default function WorkplaceHarassmentPage() {
                 A legal cease-and-desist notice is a formal document sent by an advocate on your behalf. It explicitly warns the bank, the NBFC, and the third-party recovery agency that any unauthorized contact with your employer, colleagues, or HR department will be treated as severe defamation, harassment, and a breach of privacy. 
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                The notice outlines the specific RBI circulars, Supreme Court judgements, and Indian Penal Code sections they are violating. Most importantly, it threatens a civil lawsuit claiming massive financial damages for reputational harm and potential loss of employment if they proceed with their illegal tactics. It places the burden of compliance entirely on the bank's shoulders.
+                The notice outlines the specific RBI circulars, Supreme Court judgements, and Bharatiya Nyaya Sanhita (BNS, formerly IPC) sections they are violating. Most importantly, it threatens a civil lawsuit claiming massive financial damages for reputational harm and potential loss of employment if they proceed with their illegal tactics. It places the burden of compliance entirely on the bank's shoulders.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 Banks and financial institutions take legal notices very seriously because they create a formal, undeniable paper trail of their non-compliance. This paper trail can later be presented to the RBI Ombudsman, Consumer Courts, or High Courts. Because the cost of defending a defamation lawsuit and the risk of regulatory fines far outweigh the value of the EMI they are trying to collect, banks will almost universally instruct the collection agency to stop the harassment tactics instantly to limit their legal exposure. It shifts the power dynamic back in your favor, allowing you peace of mind to negotiate a loan settlement on your own terms later.
@@ -337,45 +291,7 @@ export default function WorkplaceHarassmentPage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories: Stopping the Calls</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      M
-                    </div>
-                    <div className="flex gap-1">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic">"Agents started calling my office reception asking for my manager, claiming I was absconding. It was deeply humiliating and I couldn't focus on work. I contacted SettleLoan, and their lawyers sent a strong legal notice within 24 hours. The office calls completely stopped the very next day. It was like magic."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="text-xs font-bold px-3 py-1 bg-red-100 text-red-700 rounded-full">Loan Amount: ₹12 Lakhs</span>
-                    <span className="text-xs font-bold px-3 py-1 bg-green-100 text-green-700 rounded-full">Harassment Stopped</span>
-                  </div>
-                </div>
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                      R
-                    </div>
-                    <div className="flex gap-1">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.62L12 2L9.19 8.62L2 9.24L7.45 13.97L5.82 21L12 17.27Z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic">"They threatened to email my CEO and HR head, attaching my loan details. I was terrified of losing my job and was ready to take another high-interest loan to pay them. The cease and desist notice forced the bank to back off immediately. We later negotiated a peaceful settlement at a fraction of the cost."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="text-xs font-bold px-3 py-1 bg-red-100 text-red-700 rounded-full">Loan Amount: ₹8 Lakhs</span>
-                    <span className="text-xs font-bold px-3 py-1 bg-green-100 text-green-700 rounded-full">Settled Amount: 35%</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

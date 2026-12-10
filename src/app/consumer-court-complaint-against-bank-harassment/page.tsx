@@ -125,120 +125,14 @@ const jsonLdGraph = {
       "headline": "Consumer Court Case Against Bank for Harassment: Legal Defense, DCDRC Pleading & Damages Blueprint",
       "description": "A comprehensive legal blueprint detailing how aggrieved borrowers can file a consumer court case against banks and NBFCs for coercive recovery tactics under the Consumer Protection Act 2019, establish deficiency in service, claim substantial compensation for mental agony, and leverage proceedings into a favorable debt settlement.",
       "image": "https://www.settleloans.in/images/infographics/consumer-court-complaint-against-bank-harassment.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/consumer-court-complaint-against-bank-harassment#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/consumer-court-complaint-against-bank-harassment#service",
-      "name": "SettleLoans - Consumer Court Bank Harassment Defense & Compensation Advisory",
-      "description": "Specialized legal representation and financial resolution advisory for borrowers facing coercive bank collection harassment, unlawful third-party shaming, and deficiency in banking services across India.",
-      "url": "https://www.settleloans.in/consumer-court-complaint-against-bank-harassment",
-      "image": "https://www.settleloans.in/images/infographics/consumer-court-complaint-against-bank-harassment.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2380",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "A private bank's collection agency visited my elderly parents in Pune and shouted in the residential society corridor over an overdue personal loan. SettleLoans advocates drafted an urgent legal notice followed by a DCDRC complaint for deficiency of service and severe mental agony under CPA 2019. The bank's zonal legal team immediately requested mediation, offered a formal apology, awarded a ₹2.5 Lakh compensation adjustment, and closed my loan account at a 60% settlement discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Nair"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "Rogue recovery agents called my office colleagues and threatened my HR department after I defaulted on credit card dues following job loss. SettleLoans filed an National Consumer Helpline (consumerhelpline.gov.in) petition before the District Consumer Commission alleging unfair trade practices and breach of privacy under RBI Master Directions. The consumer forum issued immediate notice, prompting the bank to recall all third-party agents and grant an official One-Time Settlement with an immediate No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "When an NBFC started calling at 10 PM and sending abusive WhatsApp messages with my photo, I was on the verge of a breakdown. SettleLoans preserved the digital evidence with Section 65B certificates, lodged a formal consumer complaint, and sought ₹15 Lakhs in tortious damages. Faced with public judicial exposure, the lender settled the ₹8 Lakh balance for just ₹2.8 Lakhs and withdrew all adverse credit reporting.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Outstanding legal support from Ashish Jhangra and the SettleLoans team. They helped me take an aggressive counter-offensive in consumer court against illegal recovery harassment. The bank was forced onto the back foot, halting all harassment and settling my multiple unsecured loans smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -326,21 +220,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -1096,19 +976,19 @@ export default function ConsumerCourtBankHarassmentPage() {
                   Order 37 CPC Summary Suit
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement

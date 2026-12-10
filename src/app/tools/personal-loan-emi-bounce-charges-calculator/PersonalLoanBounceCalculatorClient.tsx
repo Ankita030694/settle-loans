@@ -722,18 +722,8 @@ export default function PersonalLoanBounceCalculatorClient() {
         "@id": "https://www.settleloans.in/tools/personal-loan-emi-bounce-charges-calculator#article",
         "headline": "Personal Loan EMI Bounce & Penal Charges Calculator by Lender (2026-27)",
         "description": "Calculate cumulative EMI bounce fees, bank NACH return charges, 18% GST, and non-capitalized penal charges across 13 Indian banks and NBFCs.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

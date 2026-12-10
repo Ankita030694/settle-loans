@@ -31,9 +31,20 @@ export const metadata: Metadata = {
   },
 };
 
+const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.settleloans.in/#website",
+  "url": "https://www.settleloans.in/",
+  "name": "SettleLoans",
+  "inLanguage": "en-IN",
+  "publisher": { "@id": "https://www.settleloans.in/#organization" }
+};
+
 export default function Home() {
   return (
     <main className="min-h-screen relative overflow-hidden bg-[var(--background)] selection:bg-[var(--color-primary)] selection:text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       
       {/* Premium Background Effects - Removed for Monochrome Theme */}
       <div className="absolute inset-0 z-0">

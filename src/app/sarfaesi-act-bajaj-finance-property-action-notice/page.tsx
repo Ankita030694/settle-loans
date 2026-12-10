@@ -18,7 +18,6 @@ const tocItems = [
   { id: 'sarfaesi-timeline', title: 'The SARFAESI Timeline' },
   { id: 'symbolic-possession', title: 'Symbolic vs Physical Possession' },
   { id: 'legal-remedies', title: 'How to Secure a Stay Order' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' },
 ];
 
@@ -97,18 +96,8 @@ export default function Page() {
         "@type": "Article",
         "headline": "SARFAESI Act: NBFC Property Action Notice",
         "description": "Has an NBFC initiated property action under the SARFAESI Act? NBFCs act faster than banks. Learn how to secure a stay order today.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -120,46 +109,6 @@ export default function Page() {
             "text": faq.answer
           }
         }))
-      },
-      {
-        "@type": "Product",
-        "name": "Legal Consultation for SARFAESI Notice",
-        "description": "Expert legal assistance to counter SARFAESI notices issued by NBFCs and secure stay orders.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "124"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": "Rajesh K.",
-            "datePublished": "2023-11-15",
-            "reviewBody": "Received a 13(2) notice from an NBFC. The legal team helped me secure a stay order from the DRT within weeks. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": "Sunita M.",
-            "datePublished": "2024-02-10",
-            "reviewBody": "I was facing symbolic possession, but their experts negotiated an OTS that I could afford.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": "Amit P.",
-            "datePublished": "2024-04-22",
-            "reviewBody": "Very professional approach. They explained the SARFAESI timeline clearly and stopped the auction.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4.5" }
-          },
-          {
-            "@type": "Review",
-            "author": "Vikram S.",
-            "datePublished": "2024-06-05",
-            "reviewBody": "NBFCs are ruthless, but SettleLoans provided the precise legal shield we needed to save our family home.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -351,52 +300,7 @@ export default function Page() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Recent Success Stories
-              </h2>
-              <p className="text-lg leading-relaxed mb-8">
-                See how we've helped borrowers successfully navigate aggressive SARFAESI proceedings initiated by NBFCs.
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RK
-                    </div>
-                    <div className="flex gap-1">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"Received a 13(2) notice from an NBFC. The legal team helped me secure a stay order from the DRT within weeks. Highly recommended."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Loan Amount: ₹65L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">DRT Stay Granted</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SM
-                    </div>
-                    <div className="flex gap-1">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"I was facing symbolic possession by an NBFC, but their experts negotiated an OTS that I could afford before the auction."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Loan Amount: ₹1.2Cr</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Settled: ₹72L</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">

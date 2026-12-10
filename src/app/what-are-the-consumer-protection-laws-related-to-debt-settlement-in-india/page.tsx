@@ -47,75 +47,13 @@ export default function ConsumerProtectionLawsPage() {
         "@id": "https://www.settleloans.in/what-are-the-consumer-protection-laws-related-to-debt-settlement-in-india#article",
         "headline": "Consumer Protection Laws in Debt Settlement: Your 2025 Legal Shield",
         "description": "A deep dive into the RBI Fair Practice Code, Consumer Protection Act 2019, and the rights of every Indian borrower.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-18",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-consumer-protection-laws-related-to-debt-settlement-in-india#webpage" }
       },
-      {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-XXXXXXXXXX",
-          "contactType": "customer service"
-        }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-the-consumer-protection-laws-related-to-debt-settlement-in-india#product",
-        "name": "Legal Debt Protection Service",
-        "description": "Expert legal guidance to protect borrowers from recovery harassment and negotiate settlements under RBI laws.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan Varma" },
-            "datePublished": "2024-03-05",
-            "reviewBody": "SettleLoans used the RBI code to stop agents from calling my office. Their legal knowledge is unmatched.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera Iyer" },
-            "datePublished": "2024-03-10",
-            "reviewBody": "I was being harassed by digital loan apps. SettleLoans explained my rights under the new RBI guidelines and handled the complaints professionally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aditya Rao" },
-            "datePublished": "2024-03-12",
-            "reviewBody": "The team helped me understand the SARFAESI notice and negotiated a settlement that saved my home. Grateful for their legal expertise.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha G." },
-            "datePublished": "2024-03-15",
-            "reviewBody": "Finally, a team that knows the Consumer Protection Act! They stopped the illegal shaming tactics used by recovery agents within 24 hours.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/what-are-the-consumer-protection-laws-related-to-debt-settlement-in-india#faq",
@@ -272,7 +210,6 @@ export default function ConsumerProtectionLawsPage() {
                 { id: "grievance-redressal-path", title: "Redressal Path" },
                 { id: "privacy-and-data-protection", title: "Data Privacy" },
                 { id: "impact-of-ibc-2016", title: "Impact of IBC 2016" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -565,58 +502,7 @@ export default function ConsumerProtectionLawsPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Karan Varma",
-                    loc: "Mumbai",
-                    type: "Legal Protection",
-                    outcome: "Harassment Stopped in 24h",
-                    story: "SettleLoans used the RBI code to stop agents from calling my office. Their legal knowledge is unmatched. I finally have my peace of mind back."
-                  },
-                  {
-                    name: "Meera Iyer",
-                    loc: "Bangalore",
-                    type: "Digital Loan Relief",
-                    outcome: "App Harassment Resolved",
-                    story: "I was being harassed by digital loan apps. SettleLoans explained my rights under the new RBI guidelines and handled the complaints professionally."
-                  },
-                  {
-                    name: "Aditya Rao",
-                    loc: "Hyderabad",
-                    type: "SARFAESI Protection",
-                    outcome: "Home Auction Prevented",
-                    story: "The team helped me understand the SARFAESI notice and negotiated a settlement that saved my home. Grateful for their legal expertise."
-                  },
-                  {
-                    name: "Sneha G.",
-                    loc: "Delhi",
-                    type: "Consumer Rights",
-                    outcome: "Illegal Shaming Stopped",
-                    story: "Finally, a team that knows the Consumer Protection Act! They stopped the illegal shaming tactics used by recovery agents within 24 hours."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                     <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                       <span className="block text-green-700 font-bold">{review.type}: {review.outcome}</span>
-                     </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions: Know Your Laws</h2>

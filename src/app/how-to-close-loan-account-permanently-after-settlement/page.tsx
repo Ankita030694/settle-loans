@@ -125,122 +125,16 @@ const jsonLdGraph = {
       "@type": "Article",
       "@id": "https://www.settleloans.in/how-to-close-loan-account-permanently-after-settlement#article",
       "headline": "Steps to Permanently Close Loan Account After Settlement: 5-Step Protocol, Bank Ledger Zeroing & CIBIL Clearance Guide",
-      "description": "An in-depth regulatory and legal guide detailing the critical post-settlement steps every Indian borrower must execute. Covers Core Banking System zeroing, physical branch No Dues Certificate issuance under RBI Circular RBI/2023-24/60, NPCI NACH mandate cancellation, salary account ECS revocation, and credit bureau remediation under CICRA 2005.",
+      "description": "An in-depth regulatory and legal guide detailing the critical post-settlement steps every Indian borrower must execute. Covers Core Banking System zeroing, physical branch No Dues Certificate issuance, property document release under RBI Circular RBI/2023-24/60, NPCI NACH mandate cancellation, salary account ECS revocation, and credit bureau remediation under CICRA 2005.",
       "image": "https://www.settleloans.in/images/infographics/how-to-close-loan-account-permanently-after-settlement.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-close-loan-account-permanently-after-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/how-to-close-loan-account-permanently-after-settlement#service",
-      "name": "SettleLoans - Post-Settlement Loan Closure & Banking Dispute Advisory",
-      "description": "Expert legal representation and banking conciliation services to secure permanent loan account closure, physical branch No Dues Certificates (NDC), NPCI e-Mandate revocations, and credit bureau record rectifications across Indian banks and NBFCs.",
-      "url": "https://www.settleloans.in/how-to-close-loan-account-permanently-after-settlement",
-      "image": "https://www.settleloans.in/images/infographics/how-to-close-loan-account-permanently-after-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "I settled an HDFC personal loan of ₹8.5 Lakhs in 2025. But the bank kept running auto-debits that caused ₹14,000 in bounce charges. SettleLoans sent a legal notice under the Payment and Settlement Systems Act. They forced the bank to refund all bounce fees, cancel the NACH mandate. And issue my physical No Dues Certificate with a round seal in two weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "After settling my ICICI credit card, the account stayed active as an overdue write-off in the bank system. Six months later, an ARC sent me a recovery notice. SettleLoans advocates stepped in. They made the bank zero out the balance and update CIBIL to ₹0.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh Bhasin"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Bajaj Finance delayed my loan closure NOC for 60 days after I paid the settlement. SettleLoans cited RBI Circular RBI/2023-24/60 and claimed ₹5,000 per day delay payout. The lender handed over the stamped No Dues Certificate, closed the loan. And cleared my credit record.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Venkatesh Ramanathan"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Kotak Mahindra Bank kept showing an overdue of ₹72,000 on CIBIL after my settlement. SettleLoans filed a dispute under the Credit Information Companies Act and approached the RBI Ombudsman. In 25 days, CIBIL updated the balance to ₹0 with no negative flags.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -267,7 +161,7 @@ const jsonLdGraph = {
           "name": "What are the legal time limits for a bank to issue a No Dues Certificate under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs must release property papers and issue a No Dues Certificate within 30 days of settlement. If they delay without cause, they must pay you ₹5,000 per day."
+            "text": "Under RBI Circular RBI/2023-24/60 (13 September 2023), banks and NBFCs must return original property documents within 30 days of full repayment or settlement of a secured loan, and pay ₹5,000 per day for lender-caused delay. No RBI rule sets a deadline for a No Dues Certificate on an unsecured loan, so insist on a written settlement letter and a closure or NDC confirmation, and check your credit report."
           }
         },
         {
@@ -307,7 +201,7 @@ const jsonLdGraph = {
           "name": "What should I do if my bank refuses to issue a No Dues Certificate after receiving settlement funds?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Submit a complaint to the bank Principal Nodal Officer. If unresolved within 30 days, file an online complaint with the RBI Banking Ombudsman for an immediate NDC and ₹5,000 per day delay penalty."
+            "text": "Submit a complaint to the bank Principal Nodal Officer. If unresolved within 30 days, file an online complaint with the RBI Ombudsman at cms.rbi.org.in. The ₹5,000 per day compensation under RBI Circular RBI/2023-24/60 applies only to delayed return of property documents on secured loans."
           }
         },
         {
@@ -320,21 +214,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -427,7 +307,7 @@ export default function PermanentLoanAccountClosurePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -553,10 +433,10 @@ export default function PermanentLoanAccountClosurePage() {
               <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-amber-950">
                   <AlertTriangle className="w-4 h-4 text-amber-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory 30-Day NDC Timeline &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: 30-Day Property Document Return &amp; ₹5,000/Day Compensation</span>
                 </div>
                 <p className="leading-relaxed text-amber-900">
-                  Under RBI Circular RBI/2023-24/60, lenders must release property papers and give the final No Dues Certificate within 30 days of settlement. If a lender delays without valid cause, they must pay you ₹5,000 per day of delay.
+                  Under RBI Circular RBI/2023-24/60 (13 September 2023), lenders must return original property documents within 30 days of full repayment or settlement of a secured loan, and pay you ₹5,000 per day for lender-caused delay. The circular does not cover No Dues Certificates for unsecured loans, and no RBI rule sets an NDC deadline for them, so insist on a written settlement letter and closure confirmation and check your credit report.
                 </p>
               </div>
 
@@ -782,7 +662,7 @@ export default function PermanentLoanAccountClosurePage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Mandatory 30-Day NDC &amp; Property Release)</span>
+                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (30-Day Property Document Release)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -841,7 +721,7 @@ export default function PermanentLoanAccountClosurePage() {
                   Salary Account ECS Revocation
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Case Study
@@ -865,13 +745,13 @@ export default function PermanentLoanAccountClosurePage() {
                   Verify Authentic Settlement Letter
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement

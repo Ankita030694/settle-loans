@@ -48,48 +48,11 @@ export default function NBFCLoanSettlementLawyerPage() {
                 "@id": "https://www.settleloans.in/best-nbfc-loan-settlement-lawyer#article",
                 "headline": "NBFC Loan Settlement: Your Legal Guide to RBI Rights and OTS Negotiation",
                 "description": "Discover how a specialized NBFC loan settlement lawyer can help you navigate financial hardship, stop recovery harassment, and settle your debt legally.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Debt Research Cell"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-nbfc-loan-settlement-lawyer#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-nbfc-loan-settlement-lawyer#product",
-                "name": "NBFC Loan Settlement Legal Service",
-                "description": "Expert negotiation and legal protection services for individuals and MSMEs facing NBFC loan defaults and harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.96",
-                    "reviewCount": "3420"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan Malhotra" },
-                        "datePublished": "2024-02-28",
-                        "reviewBody": "After 6 months of harassment from an NBFC, SettleLoans negotiated a 60% waiver for me. Their lawyers are incredibly professional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Sharma" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "They stopped the recovery agents from calling my office within 48 hours. The legal notice they sent was very effective.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -338,12 +301,12 @@ export default function NBFCLoanSettlementLawyerPage() {
                             <div className="absolute top-0 right-0 w-32 h-32 bg-red-500/5 rounded-full -mr-16 -mt-16"></div>
                             <h2 className="text-3xl font-black text-red-900 mb-6 uppercase italic">The "Red Card" Protocol: Stopping Recovery Harassment</h2>
                             <p className="text-lg text-red-800 leading-relaxed font-medium mb-6">
-                                If you are being harassed by recovery agents, you are a victim of a crime. Under the <strong>Indian Penal Code (IPC)</strong> and RBI directions, harassment is illegal. We help you trigger the 'Red Card' protocol:
+                                If you are being harassed by recovery agents, you are a victim of a crime. Under the <strong>Bharatiya Nyaya Sanhita (BNS)</strong>, which replaced the Indian Penal Code (IPC) from 1 July 2024, and RBI directions, harassment is illegal. We help you trigger the 'Red Card' protocol:
                             </p>
                             <ol className="space-y-4 text-red-900 font-bold">
                                 <li><strong>Formal Notice</strong>: We send a notice to the NBFC declaring your intent to move the RBI Ombudsman for 'Institutional Harassment'.</li>
                                 <li><strong>Evidence Locking</strong>: We guide you in recording calls and collecting documentation of any public shaming or unauthorized visits.</li>
-                                <li><strong>Police Complaint</strong>: For extreme cases (threats/physical intimidation), we assist in filing a formal FIR under relevant IPC sections like 506 (Criminal Intimidation).</li>
+                                <li><strong>Police Complaint</strong>: For extreme cases (threats/physical intimidation), we assist in filing a formal FIR under relevant BNS sections like Section 351(2) BNS (formerly Section 506 IPC) for criminal intimidation.</li>
                             </ol>
                             <p className="mt-8 text-sm font-black text-red-500 leading-relaxed uppercase tracking-tighter">Remember: No recovery agent has the power to arrest you or enter your home without your permission. Only a court-appointed bailiff can execute an attachment of property.</p>
                         </section>
@@ -423,39 +386,7 @@ export default function NBFCLoanSettlementLawyerPage() {
                         </section>
 
                         <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="NBFC Settlement Successes"
-                                reviews={[
-                                    {
-                                        name: "Karan Malhotra",
-                                        loc: "Mumbai",
-                                        loan: "NBFC Personal Loan",
-                                        res: "60% Waiver Secured",
-                                        story: "The harassment from recovery agents was unbearable. SettleLoans stepped in, sent a notice citing RBI rules, and negotiated a settlemt that I could actually afford. My mental peace is back."
-                                    },
-                                    {
-                                        name: "Priya Sharma",
-                                        loc: "Chennai",
-                                        loan: "Business/SME Loan",
-                                        res: "Harassment Stopped",
-                                        story: "They stopped the recovery calls to my office within 48 hours of hiring them. The lawyers here know exactly how to handle aggressive NBFC collection departments."
-                                    },
-                                    {
-                                        name: "Deepak Gupta",
-                                        loc: "Pune",
-                                        loan: "Gold Loan Dispute",
-                                        res: "Auction Halted",
-                                        story: "An NBFC was illegally trying to auction my gold without proper notice. These experts filed a complaint with the Ombudsman and forced a fair settlement. Highly recommended."
-                                    },
-                                    {
-                                        name: "Anjali Rao",
-                                        loc: "Bangalore",
-                                        loan: "Unsecured MSME Loan",
-                                        res: "OTS Letter Verified",
-                                        story: "I almost paid the bank without an OTS letter. SettleLoans caught the mistake, made the bank issue a valid letter, and ensured my No Dues Certificate was issued on time."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -488,7 +419,7 @@ export default function NBFCLoanSettlementLawyerPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2 uppercase tracking-tighter">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm italic font-medium">Join 10,000+ Indians we've helped find their way to financial freedom and legal peace.</p>
+                                    <p className="opacity-90 text-sm italic font-medium">Talk to us about realistic options for financial and legal peace.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg uppercase tracking-tight">

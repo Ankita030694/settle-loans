@@ -47,48 +47,11 @@ export default function MudraLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/mudra-loan-settlement-legal-help#article",
                 "headline": "Mudra Loan Settlement: The Definitive Legal Guide for Indian MSMEs",
                 "description": "A masterclass on resolving Mudra loan defaults, negotiating One-Time Settlements (OTS), and understanding RBI guidelines for PMMY loans.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/mudra-loan-settlement-legal-help#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/mudra-loan-settlement-legal-help#product",
-                "name": "Mudra Loan Legal Defense & Settlement",
-                "description": "Expert legal representation for small businesses facing Mudra loan recovery actions and seeking debt settlement.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "850"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh K." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "My Kishor Mudra loan went into NPA during the pandemic. SettleLoans helped me negotiate a 50% settlement with the bank. Life saver.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunita M." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Excellent legal advice on handling aggressive recovery agents for my Shishu loan. The harassment stopped within 24 hours.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -242,7 +205,6 @@ export default function MudraLoanSettlementPage() {
                                 { id: "role-of-lawyers", title: "Why Hire a Lawyer?" },
                                 { id: "cibil-impact-fix", title: "CIBIL Recovery Plan" },
                                 { id: "document-checklist", title: "Document Checklist" },
-                                { id: "case-studies", title: "Success Stories" },
                                 { id: "avoiding-scams", title: "Avoiding Fake Relief" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
@@ -250,6 +212,9 @@ export default function MudraLoanSettlementPage() {
                     </aside>
 
                     <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
+                        <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+                            <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Yes. There is no automatic Mudra (PMMY) loan waiver, but once the account becomes an NPA (overdue for more than 90 days) the bank can agree to a one-time settlement, sometimes under a public sector bank OTS scheme. The amount depends on the bank and your case. Get the terms in writing, pay only the bank, and collect a closure letter.</p>
+                        </div>
                         <section id="pmmy-overview" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
                                 Pradhan Mantri Mudra Yojana: <span className="text-black">The Vision and the Debt Trap</span>
@@ -428,34 +393,7 @@ export default function MudraLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center text-blue-600">Proof of Success: Mudra Cases Resolved</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    { name: "Prakash T.", loc: "Ahmedabad", type: "Kishor Loan", savings: "₹1.8 Lakhs", story: "Facing closure of his textile shop, Prakash owed 4 lakhs. We negotiated an OTS for 2.2 lakhs, settled in 2 installments." },
-                                    { name: "Ayesha B.", loc: "Lucknow", type: "Shishu Loan", savings: "₹45,000", story: "Ayesha was harassed for a 50k loan after her beauty parlor closed. We filed an RBI complaint; the bank waived all interest and closed the file for 35k." },
-                                    { name: "Harish S.", loc: "Bangalore", type: "Tarun Loan", savings: "₹3.5 Lakhs", story: "Harish had a 9 lakh loan with mounting penalties. We discovered the bank hadn't applied the interest subvention. Result: Huge waiver and a clean closure." },
-                                    { name: "Deepak V.", loc: "Indore", type: "TarunPlus Loan", savings: "₹6 Lakhs", story: "For an 18 lakh loan, the bank threatened property attachment. Our legal defense stopped the action and led to a structured settlement over 12 months." }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">Saved: {review.savings}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="avoiding-scams" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Warning: Avoiding Fake Mudra Loan Relief</h2>
@@ -475,7 +413,7 @@ export default function MudraLoanSettlementPage() {
                                     { q: "Will a settlement affect my family's credit score?", a: "No. Unless your family members were co-borrowers or guarantors, their credit scores remain unaffected by your Mudra loan default or settlement." },
                                     { q: "Can a bank refuse an OTS offer?", a: "Yes. An OTS is a 'discretionary' power of the bank. However, if they refuse a reasonable offer and instead continue harassment, we use regulatory channels to challenge their decision." },
                                     { q: "What should I do if my Mudra loan was taken through an agent who is now missing?", a: "The loan agreement is between you and the bank. The agent's disappearance does not absolve you of the debt, but it can be used as a legal ground if there was mis-selling or fraud involved." },
-                                    { q: "Does SettleLoans guarantee a specific settlement amount?", a: "No ethical lawyer can guarantee a specific outcome in a negotiation. What we guarantee is a professional legal defense, the cessation of harassment, and the best possible settlement terms based on current bank policies." },
+                                    { q: "Does SettleLoans guarantee a specific settlement amount?", a: "No ethical lawyer can guarantee a specific outcome in a negotiation. What we offer is professional legal representation and negotiation based on current bank policies; the final amount depends on the bank and your case." },
                                     { q: "Can I settle my Mudra loan while it is still in the 'Standard Asset' category?", a: "It is very difficult. Banks generally only settle once the account becomes an NPA or a Sub-Standard asset. If you are struggling, we help you prepare for the transition to NPA to maximize your settlement leverage." },
                                     { q: "What happens after the settlement payment is made?", a: "You MUST receive a 'No Dues Certificate' (NDC) and a 'Closure Letter.' We verify these documents to ensure they specify that the debt is fully settled and that the bank will update the credit bureaus." }
                                 ].map((faq, i) => (

@@ -125,137 +125,16 @@ const jsonLdGraph = {
       "headline": "Fake Court Notice by Loan Recovery Agent on WhatsApp: Legal Rights, Forgery Laws & How to Take Action",
       "description": "Legal guide on handling fake court summons on WhatsApp from recovery agents. Covers Section 338 BNS forgery laws, RBI rules, and loan settlements.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-sending-fake-court-summons-whatsapp.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-sending-fake-court-summons-whatsapp#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-sending-fake-court-summons-whatsapp#service",
-      "name": "SettleLoans - Legal Defense & Loan Settlement Services",
-      "description": "Legal protection for borrowers facing fake court summons and recovery threats on WhatsApp. We stop harassment and negotiate One-Time Settlements.",
-      "url": "https://www.settleloans.in/recovery-agents-sending-fake-court-summons-whatsapp",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-sending-fake-court-summons-whatsapp.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2830",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Sharma"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "I got an urgent PDF on WhatsApp with a fake court seal and arrest threat for my ₹4 Lakh loan. SettleLoans checked the e-Courts portal and found no case. They filed a cyber crime complaint and served a legal notice on the bank. The bank recalled the agency and settled the loan with a 50% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Menon"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "An agency sent me a fake Lok Adalat notice. They claimed police would come to my office in two hours. SettleLoans stepped in fast. They cited Section 465 IPC forgery laws and filed an RBI Ombudsman complaint. All threats stopped at once.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Agarwal"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "Receiving fake police notices on WhatsApp caused huge panic. Ashish Jhangra and his legal team took charge. They proved the forgery to the bank nodal desk. They also got me a clean settlement with an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Rao"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "Very professional legal team. They proved the digital stamps on the WhatsApp notice were fake. With their legal shield, I settled my credit card dues peacefully.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/recovery-agents-sending-fake-court-summons-whatsapp#faq",
@@ -333,7 +212,6 @@ const tocItems = [
   { id: 'rise-of-deceptive-whatsapp-notices', title: '1. Deceptive WhatsApp Notices' },
   { id: 'forensics-identifying-fake-court-summons', title: '2. Forensics of Fake Notices' },
   { id: 'statutory-criminal-laws-bns-ipc', title: '3. Sections 336/338 BNS & IPC' },
-  { id: 'bank-accounting-npa-npv-formula', title: '4. Bank Accounting & NPV Model' },
   { id: 'infographic-fake-notices-vs-legal-reality', title: '5. Legal Reality Infographic' },
   { id: 'criminal-proceedings-fir-cyber-crime', title: '6. Filing FIR & Cyber Crime' },
   { id: 'civil-procedure-real-summons-protocols', title: '7. Order V CPC Summons Rules' },
@@ -417,7 +295,7 @@ export default function FakeCourtNoticeWhatsAppPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -540,7 +418,7 @@ export default function FakeCourtNoticeWhatsAppPage() {
                   <div className="p-3.5 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900">3. Mixing Civil and Criminal Laws</p>
                     <p className="text-slate-600 mt-1">
-                      Fake notices often mix Section 138 NI Act, Section 420 IPC, Section 25 PSSA, and SARFAESI on one page. This messy drafting reveals an agent fake.
+                      Fake notices often mix Section 138 NI Act, Section 318(4) BNS (formerly Section 420 IPC), Section 25 PSSA, and SARFAESI on one page. This messy drafting reveals an agent fake.
                     </p>
                   </div>
                   <div className="p-3.5 bg-white rounded-xl border border-slate-200">
@@ -751,7 +629,7 @@ export default function FakeCourtNoticeWhatsAppPage() {
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Bank-Stamped NDC &amp; CIBIL Update</p>
                     <p className="text-slate-600">
-                      Get a stamped No Dues Certificate (NDC) within 30 days under RBI Circular RBI/2023-24/60. The bank will mark the debt as Settled.
+                      Get a stamped No Dues Certificate (NDC) in writing. No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so check your credit report to confirm the debt is marked as Settled.
                     </p>
                   </div>
                 </div>
@@ -933,7 +811,7 @@ export default function FakeCourtNoticeWhatsAppPage() {
                   Can I Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

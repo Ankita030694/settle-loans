@@ -47,48 +47,11 @@ export default function DebtSettlementVsBankruptcyPage() {
         "@id": "https://www.settleloans.in/debt-settlement-vs-bankruptcy#article",
         "headline": "Debt Settlement vs Bankruptcy: Choosing Your Path to Financial Freedom in India",
         "description": "Exhaustive comparison of debt relief options in India, focusing on legal frameworks, CIBIL impacts, and practical outcomes.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-18",
-        "dateModified": "2024-03-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-18",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/debt-settlement-vs-bankruptcy#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/debt-settlement-vs-bankruptcy#product",
-        "name": "Debt Relief Advisory Services",
-        "description": "Expert advice on choosing between loan settlement and legal insolvency to resolve overwhelming debt professionally.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Varma" },
-            "datePublished": "2024-01-10",
-            "reviewBody": "The comparison was eye-opening. I chose settlement over bankruptcy because I wanted to maintain a window to rebuild my credit in the future.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kavita Reddy" },
-            "datePublished": "2024-02-25",
-            "reviewBody": "Professional guidance that helped me understand that bankruptcy is a much more severe path in India than I originally thought.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -247,7 +210,6 @@ export default function DebtSettlementVsBankruptcyPage() {
                 { id: "new-2025-laws", title: "New 2025 IBC Amendments" },
                 { id: "making-the-choice", title: "Making the Final Choice" },
                 { id: "professional-guidance", title: "Need for Expert Shield" },
-                { id: "success-stories", title: "Real Comparison Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -514,58 +476,7 @@ export default function DebtSettlementVsBankruptcyPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Comparison Stories: Success vs Stress</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rajesh Varma",
-                    loc: "Chennai",
-                    choice: "Settled over Bankruptcy",
-                    outcome: "Debt-free in 9 months",
-                    story: "I was considering bankruptcy for my ₹25 Lakh debt. But I realized I would lose my family home. SettleLoans showed me the path of settlement. We negotiated with four banks and settled for ₹11 Lakhs total. I kept my home and My CIBIL is already starting to recover."
-                  },
-                  {
-                    name: "Kavita Reddy",
-                    loc: "Delhi",
-                    choice: "Settlement Professional Help",
-                    outcome: "Stopped Legal Notice",
-                    story: "I had a legal notice for a credit card debt. I was terrified of going to court. The team here took over the case, replied to the legal notice, and negotiated a settlement in just 4 months. The peace of mind was worth every rupee."
-                  },
-                  {
-                    name: "Amit S.",
-                    loc: "Mumbai",
-                    choice: "Avoided Bankruptcy Record",
-                    outcome: "Privately resolved debt",
-                    story: "As a senior manager, a public insolvency record would have ended my career. SettleLoans handled everything privately. My employers never knew, and I am now debt-free with my job intact."
-                  },
-                  {
-                    name: "Deepak K.",
-                    loc: "Pune",
-                    choice: "Account-by-Account Success",
-                    outcome: "Managed cash flow",
-                    story: "Bankruptcy was too slow. I needed relief NOW. We settled my most high-interest loans first. Within 6 months, my monthly EMI burden dropped by 70%. It was the reset button I needed."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -587,7 +498,7 @@ export default function DebtSettlementVsBankruptcyPage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a professional consultancy offering debt relief advice. Information regarding bankruptcy and legal proceedings is for comparative purposes only. We are not a law firm or a court-appointed resolution professional.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans offers debt relief advice through its team, including in-house advocates. Information regarding bankruptcy and legal proceedings is for comparative purposes only. We are not a court-appointed resolution professional.</p>
             </div>
 
             {/* Mobile CTA */}

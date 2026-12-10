@@ -17,7 +17,6 @@ const tocItems = [
   { id: 'illegal-bank-charges', title: 'Illegal Bank Charges' },
   { id: 'calculate-true-cost', title: 'Calculate True Cost' },
   { id: 'file-ombudsman-complaint', title: 'File an Ombudsman Complaint' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' },
 ];
 
@@ -42,10 +41,10 @@ export default function ForeclosureChargesPage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Foreclosure and Part-Prepayment Charges on Personal Loans: RBI Rules",
-      "author": { "@type": "Organization", "name": "SettleLoans" },
-      "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" } },
-      "datePublished": "2024-05-15T08:00:00+08:00",
-      "dateModified": "2024-05-15T08:00:00+08:00"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-24",
+      "dateModified": "2026-10-27"
     },
     {
       "@context": "https://schema.org",
@@ -61,23 +60,6 @@ export default function ForeclosureChargesPage() {
         { "@type": "Question", "name": "How do I file a complaint if overcharged?", "acceptedAnswer": { "@type": "Answer", "text": "First, complain to the bank's grievance redressal officer. If not resolved within 30 days, you can file a complaint online on the RBI's Complaint Management System (CMS) portal." } },
         { "@type": "Question", "name": "Does pre-closing a personal loan affect my CIBIL score?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, pre-closing a loan positively impacts your CIBIL score in the long run as it reduces your overall debt burden, although there might be a temporary minor drop initially." } },
         { "@type": "Question", "name": "Should I foreclose my personal loan early?", "acceptedAnswer": { "@type": "Answer", "text": "If you have surplus funds and are on a high-interest loan, foreclosing can save you significant interest costs. However, check for legal penalties on fixed-rate loans and do a cost-benefit analysis first." } }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Legal Consultation for Illegal Foreclosure Charges",
-      "description": "Expert legal assistance to challenge illegal pre-closure and part-payment penalties levied by banks on personal loans.",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "184"
-      },
-      "review": [
-        { "@type": "Review", "author": { "@type": "Person", "name": "Vikram S." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "They helped me waive the 4% foreclosure charge my bank illegally applied on my floating rate loan." },
-        { "@type": "Review", "author": { "@type": "Person", "name": "Neha R." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Fantastic service! We successfully filed an RBI Ombudsman complaint with their guidance." },
-        { "@type": "Review", "author": { "@type": "Person", "name": "Amit K." }, "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "reviewBody": "Very knowledgeable about RBI guidelines. Saved me over Rs. 25,000 in illegal fees." },
-        { "@type": "Review", "author": { "@type": "Person", "name": "Pooja M." }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Quick and professional. They knew exactly how to handle the bank's delaying tactics." }
       ]
     }
   ];
@@ -302,50 +284,7 @@ export default function ForeclosureChargesPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Success Stories: Fighting Back Against Illegal Fees
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all duration-300">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      V
-                    </div>
-                    <div className="flex text-yellow-400">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"My bank tried to charge me Rs. 35,000 for foreclosing my floating rate personal loan, calling it a 'Documentation Fee.' After filing the RBI Ombudsman complaint, they not only waived the fee but also issued a formal apology."</p>
-                  <div className="flex gap-2 flex-wrap">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan Amount: ₹10 Lakhs</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Saved: ₹35,000</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all duration-300">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      N
-                    </div>
-                    <div className="flex text-yellow-400">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"I was trying to make a part-payment and they demanded 2%. Using the RBI guidelines cited by the experts, I escalated it to the Nodal officer and the illegal fees were removed instantly."</p>
-                  <div className="flex gap-2 flex-wrap">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Part-Payment: ₹3 Lakhs</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Saved: ₹6,000</span>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

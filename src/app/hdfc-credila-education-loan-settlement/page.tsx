@@ -120,88 +120,14 @@ const jsonLdGraph = {
       "headline": "HDFC Credila Education Loan Settlement: OTS Rules, Grace Period Interest & Legal Defense Guide",
       "description": "Strategic guide on negotiating One-Time Settlements with HDFC Credila, de-capitalizing compounded moratorium interest, safeguarding co-borrowers, and recovering title deeds.",
       "image": "https://www.settleloans.in/images/infographics/hdfc-credila-education-loan-settlement.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/hdfc-credila-education-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/hdfc-credila-education-loan-settlement#service",
-      "name": "SettleLoans - HDFC Credila Education Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted HDFC Credila education loans, de-capitalizing moratorium interest, and protecting co-borrowers under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/hdfc-credila-education-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/hdfc-credila-education-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rohan Deshmukh" },
-          "datePublished": "2026-07-12",
-          "reviewBody": "SettleLoans helped me remove ₹14 Lakhs of added interest on my US student loan. We settled a ₹56 Lakh balance for ₹24 Lakhs and got a clean No Dues Certificate.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Kavita Sundaram" },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Credila sent a SARFAESI notice on our home for a UK MBA loan. SettleLoans paused the action, settled the ₹32 Lakh loan for ₹17.5 Lakhs, and returned our property deeds.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Ananya Mukherjee" },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Credila issued a Section 25 notice after medical problems hit our family. SettleLoans defended us and secured a 52% debt waiver directly from the credit committee.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Siddharth Varma" },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Agents called my father at his office. SettleLoans used Section 60 CPC rules to stop the calls and settled our loan for 45% of total dues.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -284,26 +210,12 @@ const jsonLdGraph = {
           "name": "What is the penalty if HDFC Credila delays the No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, HDFC Credila must provide a No Dues Certificate and return property deeds within 30 days of payment. Delays beyond 30 days attract a fine of ₹5,000 per day paid directly to the borrower."
+            "text": "For a secured Credila loan, RBI Circular RBI/2023-24/60 requires the original property documents to be returned within 30 days of full repayment or settlement, with compensation of ₹5,000 per day for delay caused by the lender. The circular does not set a No Dues Certificate timeline and does not cover unsecured loans, so insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -362,7 +274,7 @@ export default function HdfcCredilaEducationLoanSettlementPage() {
     },
     {
       question: "What is the penalty if HDFC Credila delays the No Dues Certificate?",
-      answer: "Under RBI Circular RBI/2023-24/60, HDFC Credila must provide a No Dues Certificate and return property deeds within 30 days of payment. Delays beyond 30 days attract a fine of ₹5,000 per day paid directly to the borrower."
+      answer: "For a secured Credila loan, RBI Circular RBI/2023-24/60 requires the original property documents to be returned within 30 days of full repayment or settlement, with compensation of ₹5,000 per day for delay caused by the lender. The circular does not set a No Dues Certificate timeline and does not cover unsecured loans, so insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment."
     }
   ];
 
@@ -443,7 +355,7 @@ export default function HdfcCredilaEducationLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -521,7 +433,7 @@ export default function HdfcCredilaEducationLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day Deed &amp; NDC Release.</strong> Under RBI Circular RBI/2023-24/60, Credila must return original deeds within 30 days of payment. They must also clear CERSAI records and issue a ₹0 No Dues Certificate.</span>
+                  <span><strong>30-Day Deed Release (Secured Loans).</strong> Under RBI Circular RBI/2023-24/60, Credila must return original property documents within 30 days of full repayment or settlement. Also ask in writing for CERSAI charge removal and a ₹0 No Dues Certificate; the circular sets no NDC timeline.</span>
                 </li>
               </ul>
             </div>
@@ -875,7 +787,7 @@ export default function HdfcCredilaEducationLoanSettlementPage() {
                 <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
                   <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1F5EFF] font-black text-sm flex items-center justify-center border border-blue-200">6</span>
-                    Direct Account Remittance, Collateral Retrieval &amp; ₹0 NDC Mandate
+                    Direct Account Remittance, Collateral Retrieval &amp; ₹0 NDC Commitment
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
                     Pay the settlement sum directly to your Credila loan via RTGS or NEFT. Get your ₹0 No Dues Certificate. Get your property deeds back. Clear CERSAI records within 30 days.
@@ -1088,7 +1000,7 @@ export default function HdfcCredilaEducationLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Complaint Portal for Recovery Agent Misconduct.
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Complaint Portal for Recovery Agent Misconduct.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1267,7 +1179,7 @@ export default function HdfcCredilaEducationLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed Collateral &amp; NDC Release:</strong> Full support until original property deeds and ₹0 NDC certificates are delivered.
+                    <strong>Collateral &amp; NDC Follow-up:</strong> Full support until original property deeds and ₹0 NDC certificates are delivered.
                   </span>
                 </li>
               </ul>

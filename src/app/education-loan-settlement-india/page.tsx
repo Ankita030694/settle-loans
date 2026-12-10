@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "How to Settle Education Loan in India: Moratorium Expiry, Parent Liability & RBI Rules",
       "description": "An exhaustive technical and legal manual on how Indian graduates and parent co-applicants can negotiate One-Time Settlement (OTS) for defaulted student loans, handle NPA classification, and enforce RBI Fair Practice protections.",
       "image": "https://www.settleloans.in/images/infographics/education-loan-settlement-india.jpg",
-      "datePublished": "2026-08-22T11:35:14+05:30",
-      "dateModified": "2026-08-22T11:35:14+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/education-loan-settlement-india#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/education-loan-settlement-india#service",
-      "name": "SettleLoans - Education Loan Settlement & Co-Applicant Defense",
-      "description": "Specialized legal and financial advisory for negotiating One-Time Settlements (OTS) on defaulted education loans, shielding parent guarantors from coercive recovery, and securing official bank No Dues Certificates.",
-      "url": "https://www.settleloans.in/education-loan-settlement-india",
-      "image": "https://www.settleloans.in/images/infographics/education-loan-settlement-india.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "After graduating with an engineering degree, I remained unemployed for 14 months. The bank started sending recovery agents to my retired father's house for our ₹8.5 Lakh education loan. SettleLoans stepped in, halted all harassment using RBI guidelines, and structured an OTS sanction with a 54% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "My overseas master's education loan had swollen to ₹22 Lakh after compounding interest during the moratorium. With zero initial campus placement, we were on the verge of panic. SettleLoans evaluated the bank's NPA provisioning and secured a manageable settlement directly from the Stressed Assets Recovery Branch.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Raja"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "The bank threatened to auction our ancestral property over a ₹6 Lakh unsecured student loan covered under CGFSEL. The SettleLoans legal team clarified our statutory rights, proved the collateral clause was invalid for loans under ₹7.5 Lakh, and closed the loan via Lok Adalat with a clean ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Swaminathan"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Excellent guidance on parent co-applicant liability. They stopped the abusive collection agency calls targeting my mother, filed a formal hardship brief with the zonal credit committee, and delivered our official stamped settlement letter within two months.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -290,21 +184,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

@@ -43,15 +43,11 @@ export default function UserReviewsFAQ() {
                 "@id": "https://www.settleloans.in/faqs/user-reviews-popular-loan-settlement-platforms#article",
                 "headline": "User Reviews for Popular Loan Settlement Platforms in India",
                 "description": "Read verified success stories and critical feedback for India's leading debt settlement platforms.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Analytics Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2025-02-22",
-                "dateModified": "2025-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -61,18 +57,6 @@ export default function UserReviewsFAQ() {
                     { "@type": "Question", "name": "Does a 1-star review mean a platform is bad?", "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. In this industry, banks sometimes refuse settlements for certain cases. An honest company that documents rejections is often more trustworthy." } },
                     { "@type": "Question", "name": "How do I know if the success stories on a website are real?", "acceptedAnswer": { "@type": "Answer", "text": "Check if the story includes a video testimonial or a redacted bank sanction letter." } }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/user-reviews-popular-loan-settlement-platforms#service",
-                "name": "Loan Settlement Platform Comparison",
-                "description": "Expert analysis and user-driven ratings for India's debt resolution apps and services.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "3200"
-                }
             }
         ]
     };
@@ -126,20 +110,12 @@ export default function UserReviewsFAQ() {
                             items={[
                                 { id: "introduction", title: "The Power of Reviews" },
                                 { id: "trust-metrics", title: "Key Trust Metrics" },
-                                { id: "review-monitoring", title: "Review Monitoring Guide" },
-                                { id: "negotiation-impact", title: "Impact on Negotiations" },
-                                { id: "paltform-comparison", title: "Platform Comparison" },
                                 { id: "sentiment-analysis", title: "Borrower Sentiment 2024" },
                                 { id: "platform-evolution", title: "Evolution of Resolution" },
                                 { id: "success-patterns", title: "Success Patterns" },
                                 { id: "psychology-debt", title: "Psychology of Relief" },
                                 { id: "verification-guide", title: "How to Spot Real Reviews" },
                                 { id: "regional-impact", title: "Regional Feedbacks" },
-                                { id: "negotiator-quality", title: "Negotiator Competence" },
-                                { id: "transparency-audit", title: "The Transparency Audit" },
-                                { id: "long-term-impact", title: "Post-Settlement Life" },
-                                { id: "client-testimonials", title: "Direct Testimonials" },
-                                { id: "future-trends", title: "Review Industry Trends" },
                                 { id: "faqs", title: "Common Review FAQs" }
                             ]}
                         />
@@ -243,10 +219,10 @@ export default function UserReviewsFAQ() {
 
                         <section id="success-patterns" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                                Patterns of Success: Analyzing 5,000+ Case Reports
+                                Patterns of Success: What Tends to Work
                             </h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                By analyzing thousands of user reports, we can identify specific patterns that lead to a successful debt resolution. The most successful users are those who:
+                                In the cases we see, some patterns tend to lead to a successful debt resolution. The most successful users are those who:
                             </p>
                             <ul className="space-y-6 mb-12">
                                 <li className="flex gap-4 items-start bg-gray-50 p-6 rounded-2xl">
@@ -304,31 +280,7 @@ export default function UserReviewsFAQ() {
                             </ul>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Anil Deshmukh",
-                                    loc: "Nagpur",
-                                    loan: "Unsecured Debt: ₹15L",
-                                    res: "Direct Connection Success",
-                                    story: "I tried calling various numbers online but most were fake agents. Finally used the verified toll-free number for SettleLoans. They answered immediately and guided me through my 15L loan crisis. Having a verified contact and read their reviews first gave me confidence."
-                                },
-                                {
-                                    name: "Sunita Reddy",
-                                    loc: "Hyderabad",
-                                    loan: "Bank Loan: ₹6L",
-                                    res: "Legal Support",
-                                    story: "AMA Legal's hotline was a lifesaver when I received a notice. Spoke directly to a legal expert who explained the process. Their transparency and the reviews I read about their court appearances is what gave me confidence."
-                                },
-                                {
-                                    name: "Vikram Malhotra",
-                                    loc: "Pune",
-                                    loan: "Credit Card Cluster: ₹12L",
-                                    res: "Multiple Bank Success",
-                                    story: "I had 5 different credit cards. SettleLoans handled all 5 simultaneously. Their dashboard showed progress for each one. Reading other users' stories about multiple bank settlements is why I chose them."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="regional-impact" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -372,24 +324,7 @@ export default function UserReviewsFAQ() {
                             </div>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Rahul Khanna",
-                                    loc: "Gurugram",
-                                    loan: "Personal Loan - ₹8 Lakhs",
-                                    res: "Settled for ₹2.8 Lakhs",
-                                    story: "I read hundreds of reviews before choosing a platform. The transparency of the negotiators here made me feel safe. Seeing real sanction letters from other users was the final push I needed."
-                                },
-                                {
-                                    name: "Anjali Gupta",
-                                    loc: "Ahmedabad",
-                                    loan: "3 Credit Cards - ₹5.5 Lakhs",
-                                    res: "Settled for ₹2 Lakhs",
-                                    story: "Most review sites are fake, but the video testimonials here convinced me. My debt was settled exactly as per the timeline shared during my first call."
-                                }
-                            ]}
-                        />
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
 
@@ -398,11 +333,11 @@ export default function UserReviewsFAQ() {
 
                         {/* Bottom CTA */}
                         <section className="bg-[#1F5EFF] rounded-[10px] p-8 md:p-12 text-center text-white relative overflow-hidden shadow-2xl">
-                            <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+                            
                             <div className="relative z-10">
-                                <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Join 100,000+ Success Stories</h2>
+                                <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Start Your Debt-Free Journey</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                                    Become the next success story. Reach out through our verified channels and start your journey toward a life without debt today.
+                                    Reach out through our verified channels and start your journey toward a life without debt today.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Analyze My Eligibility Now

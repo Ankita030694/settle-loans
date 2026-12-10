@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/delhi-high-court-loc.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Delhi High Court LOC Ruling",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Delhi HC: No LOC for Mere Bank Loan Default | SettleLoans",
     description: "Delhi High Court rules banks cannot issue Lookout Circulars (LOC) solely for loan defaults. Understand your right to travel and remedies under Article 21.",
-    images: ["https://www.settleloans.in/images/delhi-high-court-loc.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,63 +41,11 @@ export default function LOCDelhiHighCourtPage() {
                 "@id": "https://www.settleloans.in/loc-cant-be-issues-for-mere-bank-loan-default-delhi-high-court#article",
                 "headline": "Lookout Circular (LOC) Cannot Be Issued for Mere Bank Loan Default: Delhi High Court Ruling",
                 "description": "Comprehensive guide on Delhi High Court judgments stating that banks cannot issue Lookout Circulars (LOC) solely for loan defaults. Understand your right to travel under Article 21.",
-                "image": "https://www.settleloans.in/images/delhi-high-court-loc.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/loc-cant-be-issues-for-mere-bank-loan-default-delhi-high-court" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loc-cant-be-issues-for-mere-bank-loan-default-delhi-high-court#product",
-                "name": "LOC Legal Defense & Debt Resolution",
-                "description": "Legal assistance for challenging illegal Lookout Circulars issued by banks and resolving outstanding loan defaults through strategic settlements.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1850"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans helped me quash an illegal LOC issued by a private bank. I was stopped at the airport, but their legal team moved the Delhi High Court immediately. Life-saving service.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Saxena" },
-                        "datePublished": "2024-03-15",
-                        "reviewBody": "Excellent understanding of LOC laws. They explained how mere default isn't enough for travel restrictions. Highly recommended for NRI borrowers.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sanjay Gupta" },
-                        "datePublished": "2024-04-05",
-                        "reviewBody": "I was facing harassment from recovery agents and an LOC threat. SettleLoans handled both. Professional and transparent.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Iyer" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Their expertise in Delhi High Court precedents regarding LOCs is unmatched. They saved my career by getting my travel clearance.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-04-25",
-                        "reviewBody": "Fast and effective. If you are stuck with an LOC due to loan issues, this is the team to go to.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -421,58 +369,7 @@ export default function LOCDelhiHighCourtPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">LOC Case Success History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh Kumar",
-                                        loc: "Delhi/Gurugram",
-                                        outcome: "LOC Quashed",
-                                        story: "The bank issued an LOC for a Rs. 5 Crore business loan default. SettleLoans filed a writ in the Delhi High Court, proving no criminal intent. The LOC was quashed within 3 weeks."
-                                    },
-                                    {
-                                        name: "Anita M.",
-                                        loc: "Noida",
-                                        outcome: "Travel Permission Granted",
-                                        story: "An NRI director was stopped at IGI airport. We obtained urgent interim relief from the Delhi HC, allowing her to return to her job in London while the case continued."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Faridabad",
-                                        outcome: "Bank Withdrew LOC",
-                                        story: "After we negotiated a 50% OTS for his personal loan, the bank was forced to withdraw the LOC request as part of the settlement agreement."
-                                    },
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "New Delhi",
-                                        outcome: "Fundamental Right Upheld",
-                                        story: "The bank claimed 'economic interest' for a Rs. 2 Crore default. The Court agreed with our argument that this was a routine commercial matter and quashed the LOC."
-                                    },
-                                    {
-                                        name: "Deepak G.",
-                                        loc: "Ghaziabad",
-                                        outcome: "Illegal Detention Resolved",
-                                        story: "A guarantor was detainted due to an LOC against the main borrower. We proved no personal liability, and the High Court ordered immediate removal of his name from the list."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">LOC & Travel Rights FAQs</h2>

@@ -50,35 +50,11 @@ export default function LegalNoticeForLoanRecoveryPage() {
                 "@id": "https://www.settleloans.in/legal-notice-for-loan-recovery#article",
                 "headline": "Legal Notice for Loan Recovery: The Definitive Defense Guide",
                 "description": "A technical breakdown of responding to loan recovery notices in India. Essential strategies for SARFAESI defense and criminal notice mitigation.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Taskforce" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-notice-for-loan-recovery#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/legal-notice-for-loan-recovery#product",
-                "name": "Legal Notice Drafting & Reply Service",
-                "description": "Expert legal drafting for replies to bank recovery notices, including challenge of NPA classification and SARFAESI stay applications.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "2180"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Suresh B." },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "Their reply to my 13(2) notice was so technical that the bank had to reset the whole process, giving me 6 months to arrange funds. Life-saving service.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -249,7 +225,6 @@ export default function LegalNoticeForLoanRecoveryPage() {
                                     { id: "procedural-errors", title: "Spotting Bank Mistakes" },
                                     { id: "statute-of-limitations", title: "The 3-Year Time Bar" },
                                     { id: "guarantor-rights", title: "Rights of the Guarantor" },
-                                    { id: "legal-costs", title: "Fighting Back: The Cost" },
                                     { id: "notice-checklist", title: "Post-Notice Checklist" },
                                     { id: "faqs", title: "Recovery Notice FAQ's" }
                                 ]}

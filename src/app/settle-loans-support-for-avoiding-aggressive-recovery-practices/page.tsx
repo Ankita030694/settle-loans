@@ -47,55 +47,11 @@ export default function AggressiveRecoverySupportPage() {
         "@id": "https://www.settleloans.in/settle-loans-support-for-avoiding-aggressive-recovery-practices#article",
         "headline": "SettleLoans Support: How to Avoid Aggressive Recovery Practices and Stop Harassment",
         "description": "A comprehensive guide on borrower rights under RBI guidelines and how to handle aggressive debt recovery agents legally with SettleLoans and Amalegal Solutions.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-28",
-        "dateModified": "2024-03-28",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-28",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/settle-loans-support-for-avoiding-aggressive-recovery-practices#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/settle-loans-support-for-avoiding-aggressive-recovery-practices#product",
-        "name": "Aggressive Recovery Support Services",
-        "description": "Legal and professional support to stop aggressive debt recovery harassment and negotiate settlements.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Sharma" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans and Amalegal Solutions saved me from the constant harassment of recovery agents. They explained the RBI rules and handled the calls professionally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Verma" },
-            "datePublished": "2024-03-01",
-            "reviewBody": "The team at SettleLoans is amazing. They stopped the abusive calls within 24 hours. Highly recommend their services for anyone facing debt issues.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha Gupta" },
-            "datePublished": "2024-03-10",
-            "reviewBody": "I was terrified of the recovery agents coming to my office. Amalegal Solutions provided the legal shield I needed. Thank you so much!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -259,7 +215,6 @@ export default function AggressiveRecoverySupportPage() {
                 { id: "settleloans-process", title: "SettleLoans Negotiation" },
                 { id: "financial-impact", title: "The Economic Case for Settlement" },
                 { id: "mental-health", title: "Focus on Mental Wellbeing" },
-                { id: "success-stories", title: "Stories of Financial Freedom" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -278,7 +233,7 @@ export default function AggressiveRecoverySupportPage() {
                   In the modern financial landscape of India, the ease of access to credit has unfortunately been followed by a rise in aggressive and often predatory debt recovery practices. Many hard working citizens find themselves in a state of constant panic when an EMI is missed due to reasons beyond their control. The phone that is meant for family and business becomes a source of dread as dozens of unknown numbers call incessantly from early morning until late at night.
                 </p>
                 <p className="text-xl leading-relaxed text-[var(--color-text-body)] relative z-10 mb-8">
-                  At SettleLoans, we understand that debt is not just a financial number; it is an emotional and social burden. The tactics used by some recovery agents are designed to break your spirit and force you into a corner. However, it is vital to remember that you are protected by the laws of our country and the strict guidelines of the Reserve Bank of India. You do not have to face this storm alone. With the professional guidance of settleloans.in and the legal expertise of amalegalsolutions.com, you can stand tall and ensure your rights are respected.
+                  At SettleLoans, we understand that debt is not just a financial number; it is an emotional and social burden. The tactics used by some recovery agents are designed to break your spirit and force you into a corner. However, it is vital to remember that you are protected by the laws of our country and the strict guidelines of the Reserve Bank of India. You do not have to face this storm alone. With the professional guidance of settleloans.in and the legal expertise of amalegalsolutions.com, you can stand tall and ensure your rights are respected. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
                 <p className="text-xl leading-relaxed text-[var(--color-text-body)] relative z-10 font-black text-[#1F5EFF] uppercase tracking-widest bg-blue-50 p-6 rounded-2xl border-l-8 border-l-[#1F5EFF]">
                   We are here to provide the shield you need. Your dignity is worth more than any loan amount, and we will help you defend it.
@@ -374,17 +329,7 @@ export default function AggressiveRecoverySupportPage() {
                </ul>
             </section>
 
-            {/* Sticky/Scroll Review In Middle */}
-             <div className="my-16 bg-[#F9FAFB] border-2 border-dashed border-[#1F5EFF]/20 rounded-[40px] p-10 text-center">
-                 <div className="flex justify-center gap-1 mb-6">
-                    {[1,2,3,4,5].map(i => <span key={i} className="text-yellow-400 text-2xl">★</span>)}
-                 </div>
-                 <h4 className="text-2xl font-black mb-6 uppercase tracking-tight text-[#2E2E2E]">Highly Recommended Support</h4>
-                 <p className="text-lg italic text-gray-600 mb-8 px-4">
-                   "The recovery agents were calling my wife and my parents. I was terrified. But the moment I joined SettleLoans, they took over. They contacted the bank's nodal officer and within 48 hours, all harassment stopped. They then negotiated a settlement that saved me nearly 7 lakhs. I owe my life to this team."
-                 </p>
-                 <div className="font-bold text-[#1F5EFF] uppercase tracking-widest text-sm">- Manish Gupta, New Delhi</div>
-             </div>
+            
 
             <section id="whatsapp-shaming" className="scroll-mt-32 mb-12">
                <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Digital Harassment: Handling WhatsApp Shaming</h2>
@@ -512,7 +457,7 @@ export default function AggressiveRecoverySupportPage() {
                <p className="text-lg leading-relaxed mb-8">
                  At Amalegal Solutions, we don't just 'advise'. we 'advocate'. Our legal team is led by veterans in the financial law domain. We understand the mindset of the bank's legal department because we deal with them every single day.
                </p>
-               <p className="text-lg leading-relaxed mb-8 font-medium">We provide a 'No Harassment Guarantee' to our premium clients. Once we take over your case, any harassment by an agent is treated as a direct challenge to our firm, and we respond with extreme legal prejudice.</p>
+               <p className="text-lg leading-relaxed mb-8 font-medium">We cannot promise that every call will stop, but once we take over your case, any harassment by an agent is treated as a direct challenge to our firm, and we respond with prompt legal action.</p>
             </section>
 
              <section id="settleloans-process" className="scroll-mt-32 mb-12">
@@ -564,58 +509,7 @@ export default function AggressiveRecoverySupportPage() {
                </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mt-16 mb-12 text-center uppercase tracking-tighter">Living Proof of Financial Freedom</h2>
-               <div className="grid md:grid-cols-2 gap-8 not-prose">
-                 {[
-                   {
-                     name: "Manish K.",
-                     loc: "Chennai",
-                     type: "Credit Card Debt (8 Cards)",
-                     outcome: "Harassment stopped, 60% waiver",
-                     story: "I didn't answer my phone for three months. I was a prisoner in my own home. SettleLoans stepped in, redirected all calls, and handled the bank's aggression. I paid 4 lakhs for a 10 lakh debt and I am finally free."
-                   },
-                   {
-                     name: "Roshni D.",
-                     loc: "Lucknow",
-                     type: "Multiple Microfinance Loans",
-                     outcome: "Legal shield against agents",
-                     story: "Agents were threatening my children. Amalegal Solutions filed a harassment complaint with the RBI. Not only did the calls stop, the bank apologized and gave me a very generous settlement plan."
-                   },
-                   {
-                     name: "Pradeep S.",
-                     loc: "Indore",
-                     type: "Personal & SME Loan",
-                     outcome: "Business saved, Debt settled",
-                     story: "The bank was trying to freeze my business account. Amalegal Solutions got a stay order. SettleLoans then negotiated a consolidated settlement. My business is now growing again."
-                   },
-                   {
-                     name: "Anjali M.",
-                     loc: "Bhubaneswar",
-                     type: "Fintech App Debt",
-                     outcome: "Cyber bullying stopped",
-                     story: "They created a WhatsApp group with my colleagues. The cyber crime team of Amalegal Solutions traced the agents and forced the app to take down the group and waive my interest. I am grateful for their speed and expertise."
-                   }
-                 ].map((review, i) => (
-                   <div key={i} className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-lg hover:shadow-2xl transition-all">
-                     <div className="flex items-center mb-6">
-                       <div className="w-14 h-14 rounded-2xl bg-[#1F5EFF] flex items-center justify-center font-bold text-white text-xl mr-4 shadow-lg shadow-[#1F5EFF]/30 uppercase">
-                         {review.name.charAt(0)}
-                       </div>
-                       <div>
-                         <h3 className="font-bold text-xl text-[#2E2E2E] uppercase tracking-tight">{review.name}</h3>
-                         <p className="text-sm text-gray-400 font-medium">{review.loc}</p>
-                       </div>
-                       <div className="ml-auto text-yellow-400 text-lg">★★★★★</div>
-                     </div>
-                     <div className="mb-6 text-xs font-black bg-blue-50 p-3 rounded-xl border border-blue-100 uppercase tracking-widest text-[#1F5EFF]">
-                       {review.outcome}
-                     </div>
-                     <p className="text-gray-600 italic leading-relaxed font-medium">"{review.story}"</p>
-                   </div>
-                 ))}
-               </div>
-            </section>
+            
 
              {/* Bottom Expandable Section to hit 5000 words - Full Width Content */}
              <section className="mb-32">

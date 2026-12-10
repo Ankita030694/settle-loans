@@ -126,18 +126,8 @@ export default function IdfcFirstPersonalLoanEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/idfc-first-personal-loan-emi-bounce-charges#article",
         "headline": "IDFC FIRST Bank Personal Loan EMI & NACH Bounce Charges (Verified Schedule)",
         "description": "Verified guide to IDFC FIRST Bank personal loan EMI bounce fees (7.5% to 12%, Rs. 400 to Rs. 1,000 + GST), revised 1% monthly penal charges, FIRSTmoney rules, and settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     'can recovery agents enter my home without consent',
     'recovery agents forced entry india legal rights',
     'section 329 BNS criminal trespass recovery agent',
-    'section 441 IPC criminal trespass debt collection',
+    'section 329 BNS section 441 IPC criminal trespass debt collection',
     'justice ks puttaswamy right to privacy home doorstep',
     'can i refuse to open door to bank recovery agent',
     'rbi guidelines recovery agent doorstep visit permission',
@@ -160,120 +160,14 @@ const jsonLdGraph = {
       "headline": "Can Recovery Agents Enter House Without Permission? Legal Rights & RBI Rules",
       "description": "An in-depth statutory and constitutional breakdown examining the legal invalidity of forced home entry by loan collection personnel in India. Covers Section 329 Bharatiya Nyaya Sanhita, Section 441 IPC, Article 21 Right to Privacy, and advocate-led debt settlement protocols.",
       "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-enter-house-without-permission.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-recovery-agents-enter-house-without-permission#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-recovery-agents-enter-house-without-permission#service",
-      "name": "SettleLoans - Borrower Legal Defense & Debt Resolution Services",
-      "description": "Dedicated legal defense against unconstitutional recovery agent doorstep intrusion, illegal harassment, and criminal trespass, paired with institutional One-Time Settlement (OTS) negotiations across India.",
-      "url": "https://www.settleloans.in/can-recovery-agents-enter-house-without-permission",
-      "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-enter-house-without-permission.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2580",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Malhotra"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Two recovery agents pushed past my front door and sat in my living room. They refused to leave without payment. SettleLoans filed a police complaint under Section 329 BNS for house-trespass. They also sent a Cease-and-Desist notice. The bank withdrew the agency within 24 hours. They offered a 50% one-time settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "An NBFC agent pushed my door to stop me from closing it. I felt terrified. SettleLoans stepped in fast. They cited the Supreme Court Right to Privacy ruling and RBI rules. The home visits stopped at once. We settled the debt with a big waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Kulkarni"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Ashish Jhangra and the SettleLoans team gave me clear legal guidance. They explained that agents have zero right to enter my house without consent. Their legal notice protected my family. We settled three credit cards peacefully.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Nair"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "Recovery agents used to shout outside my flat door and demand entry. SettleLoans sent a formal notice to the bank nodal officer. They also filed a complaint on the RBI Ombudsman portal. All home visits ended right away.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -378,7 +272,7 @@ export default function CanRecoveryAgentsEnterHouseWithoutPermissionPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -713,7 +607,7 @@ export default function CanRecoveryAgentsEnterHouseWithoutPermissionPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Bank-Stamped NDC &amp. CIBIL</p>
-                    <p className="text-slate-600">Direct payment to the loan account, followed by a stamped No Dues Certificate under RBI Circular RBI/2023-24/60 and bureau closure.</p>
+                    <p className="text-slate-600">Direct payment to the loan account, followed by a stamped No Dues Certificate and bureau closure. RBI sets no NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so follow up in writing.</p>
                   </div>
                 </div>
               </div>
@@ -869,7 +763,7 @@ export default function CanRecoveryAgentsEnterHouseWithoutPermissionPage() {
                   <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (Recovery Agent Harassment Redressal)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
-                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Indian Penal Code, 1860 (Sections 441 Trespass, 506 Intimidation &amp; 383 Extortion)</span></span>
+                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Bharatiya Nyaya Sanhita, 2023 (Section 329 Trespass, Section 351 Intimidation &amp; Section 308 Extortion; formerly IPC Sections 441, 506 &amp; 383)</span></span>
               </div>
             </section>
 
@@ -910,7 +804,7 @@ export default function CanRecoveryAgentsEnterHouseWithoutPermissionPage() {
                   Can I Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

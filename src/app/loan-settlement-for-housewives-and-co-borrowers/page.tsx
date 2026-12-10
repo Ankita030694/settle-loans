@@ -126,120 +126,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement for Non-Earning Co-Borrowers & Housewives: Legal Rights, Stridhan & Zero-Asset Defense",
       "description": "Protections for non-earning co-applicants, housewives, and personal guarantors under Indian banking law, Section 60 CPC Stridhan exemptions, RBI Fair Practices Code, and advocate-led OTS resolution.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-housewives-and-co-borrowers.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement-for-housewives-and-co-borrowers#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-settlement-for-housewives-and-co-borrowers#service",
-      "name": "SettleLoans - Non-Earning Co-Borrower Legal Defense & Debt Resolution",
-      "description": "Specialized legal representation for homemakers, housewives, and non-earning co-borrowers facing debt collection harassment, protecting Stridhan assets and securing institutional compromise settlements.",
-      "url": "https://www.settleloans.in/loan-settlement-for-housewives-and-co-borrowers",
-      "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-housewives-and-co-borrowers.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Sharma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I was a co-applicant on my husband's loan with no income. Agents visited our home and threatened my gold. SettleLoans cited Section 60 CPC and stopped the agents. They settled the debt at a 52% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Verma"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "I am a homemaker with no job. The recovery calls were non-stop. SettleLoans used the zero-asset defense for my case. They closed the loan and got me a bank No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "The bank sent me a demand notice as a co-borrower. SettleLoans protected my Stridhan right away. They set up an easy 4-part payment plan to close the loan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Deshmukh"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "Agents threatened to take our home items. SettleLoans used Supreme Court rulings and Section 60 CPC rules. They stopped the harassment and settled the loan for 45% of the principal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -314,26 +208,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory RBI timeline for issuing a No Dues Certificate after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue a No Dues Certificate within 30 days of payment. If the bank delays beyond 30 days, it must pay you ₹5,000 for each day of delay."
+            "text": "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires the bank to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -425,7 +305,7 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -499,7 +379,7 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Comprehensive Joint OTS Relief:</strong> Legal teams can help you settle for 45% to 65% of the principal. The bank then gives both borrowers an official No Dues Certificate.</span>
+                  <span><strong>Comprehensive Joint OTS Relief:</strong> Legal teams can help you negotiate a settlement; the amount depends on the lender and your case. Ask for a No Dues Certificate that covers both borrowers.</span>
                 </li>
               </ul>
             </div>
@@ -647,7 +527,7 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
                 An authentic settlement letter must come on official bank letterhead. It must list both borrowers and their PAN numbers. It should state the exact settlement amount and confirm full debt closure. Always pay directly into the official bank loan account.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, banks must issue a No Dues Certificate (NDC) within 30 days. They must also update credit bureaus. If the bank takes longer than 30 days, it must pay you ₹5,000 per day in compensation.
+                RBI does not set a deadline for a No Dues Certificate (NDC). For loans secured by property, <strong>RBI Circular RBI/2023-24/60</strong> requires the bank to return original property documents within 30 days of full repayment or settlement, or pay you ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation for both borrowers, and check both credit reports.
               </p>
             </section>
 
@@ -891,7 +771,7 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Are Recovery Agents Harassing Family Members?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Protect housewives and non-earning co-borrowers today. Get legal help to stop recovery calls and settle your debt for 45% to 65% less.
+                Protect housewives and non-earning co-borrowers today. Get legal help to stop recovery calls and negotiate a settlement of your debt.
               </p>
               <Link
                 href="/contact"

@@ -50,67 +50,14 @@ export default function BiharLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/bihar#service",
-        "name": "Bihar Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Patna, Gaya, and across Bihar.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Patna" },
-          { "@type": "City", "name": "Gaya" },
-          { "@type": "City", "name": "Muzaffarpur" },
-          { "@type": "City", "name": "Bhagalpur" },
-          { "@type": "City", "name": "Darbhanga" },
-          { "@type": "City", "name": "Arrah" },
-          { "@type": "City", "name": "Begusarai" },
-          { "@type": "City", "name": "Katihar" },
-          { "@type": "State", "name": "Bihar" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1540"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Kumar" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me settle my bank debt in Patna. The pressure from recovery agents vanished quickly. Very reliable service for Bihar residents.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha Singh" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Excellent legal support for loan settlement in Bihar. They used the Money Lenders Act to protect me from high interest rates. Highly recommend.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/bihar#article",
         "headline": "Strategic Loan Settlement in Bihar: Legal Protections and Guide",
         "description": "The most comprehensive guide for Bihar residents on legal debt resolution, featuring Bihar Money Lenders Act, Public Demands Recovery Act, BSLSA Lok Adalat procedures, and banking recovery defenses.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/bihar#webpage" }
       },
       {
@@ -236,7 +183,7 @@ export default function BiharLoanSettlementPage() {
                Mastering Loan Settlement <br className="hidden md:block"/> in Bihar: Guide
             </h1>
             <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
-              Empowering Patna, Gaya, and Bhagalpur with strategic debt resolution. Benefit from our deep understanding of the Bihar Money Lenders Act and achieve up to 70% waivers on your bank liabilities.
+              Empowering Patna, Gaya, and Bhagalpur with strategic debt resolution. Benefit from our deep understanding of the Bihar Money Lenders Act and negotiate a settlement on your bank liabilities; the final amount depends on your lender and case.
             </p>
             <div className="flex justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -285,7 +232,6 @@ export default function BiharLoanSettlementPage() {
                   { id: "strategic-settlement-process", title: "The Settlement Roadmap" },
                   { id: "harassment-prevention-bihar", title: "Stopping Recovery Harassment" },
                   { id: "district-specific-nuances", title: "Regional Debt Hubs in Bihar" },
-                  { id: "local-bihar-success", title: "Bihar Success Stories" },
                   { id: "rebuilding-credit-locally", title: "Credit Score Recovery" },
                   { id: "faqs-bihar-loans", title: "Bihar Loan FAQs" }
                 ]}
@@ -390,34 +336,7 @@ export default function BiharLoanSettlementPage() {
               <p>Even in the border districts like **Kishanganj** or **Raxaul**, where cross border trade influences the economy, we provide expert debt resolution. Every district in Bihar has its own 'Lead Bank' that sets the tone for recovery in that area. SettleLoans maintains a database of these regional variations, allowing us to predict the bank's behavior more accurately and secure better terms for you. Whether you are in the heart of Patna or a remote village in Saharsa, our professional legal representation is only a call away.</p>
             </section>
 
-            <section id="local-bihar-success" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Bihar Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have empowered thousands across Patna, Gaya, and Bhagalpur to reclaim their financial peace. Here are two real examples of how our intervention changed lives.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">R</div>
-                    <div>
-                      <h3 className="font-bold">Rahul K.</h3>
-                      <p className="text-xs text-gray-500">Patna, Bihar</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I had three credit cards with a total debt of 8 lakhs. After I lost my job in Patna, the interest alone was growing faster than I could imagine. SettleLoans stepped in and issued legal notices that stopped the harassment. They eventually negotiated a settlement of 3 lakhs across all cards. I am finally debt free and can focus on my new business."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">M</div>
-                    <div>
-                      <h4 className="font-bold">Manoj S.</h4>
-                      <p className="text-xs text-gray-500">Gaya, Bihar</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"My family was living in fear because of a home loan default. The bank was threatening to take our house in Gaya. SettleLoans identified procedural errors in the bank's SARFAESI notices and managed to stay the process. They then negotiated a reasonable compromise settlement that allowed us to keep our home. Their legal expertise is unmatched in Bihar."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">PROPERTY PROTECTED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="rebuilding-credit-locally" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">CIBIL Score Recovery for Bihar Borrowers</h2>

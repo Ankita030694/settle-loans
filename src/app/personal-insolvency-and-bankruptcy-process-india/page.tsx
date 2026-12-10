@@ -117,120 +117,14 @@ const jsonLdGraph = {
       "headline": "Personal Insolvency and Bankruptcy Process in India: IBC Debt Discharge & DRT Legal Guide",
       "description": "A definitive procedural and statutory guide examining Part III of the Insolvency and Bankruptcy Code (IBC) 2016, DRT individual insolvency petitions, Chapter II Fresh Start provisions, Section 96 statutory interim moratoriums, Resolution Professional repayment plans, and judicial debt discharge orders under Indian law.",
       "image": "https://www.settleloans.in/images/infographics/personal-insolvency-and-bankruptcy-process-india.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-insolvency-and-bankruptcy-process-india#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-insolvency-and-bankruptcy-process-india#service",
-      "name": "SettleLoans - Personal Insolvency, DRT Defense & Debt Discharge Advisory",
-      "description": "Specialized legal representation, insolvency petition drafting, and institutional debt negotiation services for individual borrowers, personal guarantors, and stressed professionals seeking statutory relief under IBC 2016 and RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/personal-insolvency-and-bankruptcy-process-india",
-      "image": "https://www.settleloans.in/images/infographics/personal-insolvency-and-bankruptcy-process-india.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anil K. Shrivastava"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I was facing multiple recovery suits totaling ₹42 Lakhs across three private banks after my consultancy firm collapsed. The recovery harassment had become unlivable. SettleLoans advocates analyzed my financial liabilities under Part III of the IBC and represented me before the Debt Recovery Tribunal. By invoking the statutory interim moratorium protections under Section 96, they immediately halted all creditor court actions and structured a comprehensive compromise resolution with a 54% debt haircut. Exceptional legal mastery.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-09",
-          "reviewBody": "As a personal guarantor to an MSME enterprise loan of ₹1.1 Crore, I received insolvency demand notices under Section 95 from a public sector bank. SettleLoans stepped in, filed a detailed defense disputing the unverified penal interest compounding, and conducted forensic reconciliation of the loan ledger. Their insolvency advocates negotiated a full and final One-Time Settlement approved by the bank credit committee, vacating all personal guarantee covenants.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Pratap Chauhan"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I accumulated ₹18 Lakhs in unsecured personal loans and credit cards during severe family medical crises. I was on the verge of bankruptcy. SettleLoans explained the exact legal distinctions between formal DRT insolvency petitions and RBI-governed compromise settlements. They represented me in structured negotiations with all four lenders, stopping recovery agent visits and securing authentic zero-balance No Dues Certificates with an aggregate 48% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Venkatesh"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "The legal team at SettleLoans is unmatched in banking jurisprudence and IBC personal insolvency laws. They provided complete clarity on the Fresh Start process, shielded my salary accounts from unlawful set-off attachments, and finalized a binding tripartite compromise order. I have reclaimed my financial freedom without losing my ancestral residence.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -318,21 +212,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -426,7 +306,7 @@ export default function PersonalInsolvencyAndBankruptcyProcessIndiaPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -842,16 +722,16 @@ export default function PersonalInsolvencyAndBankruptcyProcessIndiaPage() {
                 Whether a borrower achieves debt resolution through a judicially confirmed IBC Repayment Plan (Section 114), a formal Discharge Order (Section 138), or an advocate-negotiated Bank One-Time Settlement (OTS), securing unassailable closure documentation is vital.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all commercial banks and NBFCs are bound by strict post-settlement regulatory obligations:
+                Under <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023, Responsible Lending Conduct: Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans), banks and NBFCs have a specific obligation on secured loans:
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Mandatory 30-Day Document Release &amp; ₹5,000/Day Penalty</span>
+                  <span>30-Day Property Document Release &amp; ₹5,000/Day Compensation</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Lenders must return all original movable and immovable property title deeds, vacate registry charge liens, and issue an unambiguous zero-balance <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong> of receiving the full settlement remittance. Any unjustified delay mandates the lender to pay compensation at <strong>₹5,000 per calendar day</strong> of default to the borrower.
+                  Lenders must return all original movable and immovable property documents and remove registered charges within <strong>30 calendar days</strong> after the loan is repaid or settled. Delay attributable to the lender requires it to pay compensation of <strong>₹5,000 per calendar day</strong> to the borrower. The circular does not cover <strong>No Dues Certificates (NDC)</strong> for unsecured loans, and no RBI rule sets an NDC deadline for them, so insist on a written zero-balance NDC and check your credit report.
                 </p>
               </div>
 
@@ -1031,7 +911,7 @@ export default function PersonalInsolvencyAndBankruptcyProcessIndiaPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm sm:col-span-2"
                 >
-                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Responsible Lending &amp; 30-Day NDC Release Mandate)</span>
+                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Responsible Lending &amp; 30-Day Property Document Release)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
               </div>

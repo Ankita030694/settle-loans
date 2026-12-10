@@ -53,14 +53,10 @@ export default function LoanContractLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-loan-contract#article",
                 "headline": "Best Lawyer for Loan Contract: Drafting, Reviewing & Enforcing Loan Agreements in India",
                 "description": "Deep dive into the anatomy of a legally binding loan agreement in India, covering essential clauses, stamping, and registration requirements.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-11-09",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-contract#webpage" }
             },
             {
@@ -148,35 +144,6 @@ export default function LoanContractLawyerPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-contract#product",
-                "name": "Professional Loan Contract Drafting Services",
-                "description": "Legal drafting and review of personal and business loan agreements by expert Indian advocates.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1850"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "@id": "https://www.settleloans.in/best-lawyer-for-loan-contract#review1",
-                        "author": { "@type": "Person", "name": "Rajesh M." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Excellent drafting. They covered all scenarios for my business partner loan. The acceleration and dispute resolution clauses were very well defined.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "@id": "https://www.settleloans.in/best-lawyer-for-loan-contract#review2",
-                        "author": { "@type": "Person", "name": "Ananya K." },
-                        "datePublished": "2024-02-28",
-                        "reviewBody": "Their review of my mortgage agreement saved me from a predatory interest clause. Very professional and thorough.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -184,14 +151,12 @@ export default function LoanContractLawyerPage() {
     const tocItems = [
         { id: "introduction", title: "The Anatomy of a Loan Contract" },
         { id: "contract-act-essentials", title: "Indian Contract Act Compliance" },
-        { id: "core-clauses", title: "Core Financial Clauses" },
         { id: "risk-mitigation", title: "Risk Mitigation & Covenants" },
         { id: "stamping-registration", title: "Stamping & Registration" },
         { id: "enforcement-mechanisms", title: "Legal Enforcement in default" },
         { id: "arbitration-dispute", title: "Dispute Resolution Strategy" },
         { id: "limitation-period", title: "The 3-Year Limitation Law" },
         { id: "common-pitfalls", title: "Common Drafting Pitfalls" },
-        { id: "success-stories", title: "Case Studies & Outcomes" },
         { id: "contract-faq", title: "Loan Contract FAQs" }
     ];
 
@@ -472,58 +437,7 @@ export default function LoanContractLawyerPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Contract Protection</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh M.",
-                                        loc: "Mumbai",
-                                        type: "Business Loan",
-                                        outcome: "Full Protection Guaranteed",
-                                        story: "Excellent drafting. They covered all scenarios for my business partner loan. The acceleration and dispute resolution clauses were very well defined."
-                                    },
-                                    {
-                                        name: "Ananya K.",
-                                        loc: "Bangalore",
-                                        type: "Mortgage Review",
-                                        outcome: "Predatory Terms Removed",
-                                        story: "Their review of my mortgage agreement saved me from a predatory interest clause. Very professional and thorough."
-                                    },
-                                    {
-                                        name: "Karan S.",
-                                        loc: "Delhi",
-                                        type: "Personal Loan Drafting",
-                                        outcome: "Legally Enforceable",
-                                        story: "I needed a solid agreement for a family loan. SettleLoans provided a comprehensive document that covered all legal bases. Highly recommended."
-                                    },
-                                    {
-                                        name: "Meera R.",
-                                        loc: "Pune",
-                                        type: "Contract Litigation",
-                                        outcome: "Won Recovery Suit",
-                                        story: "When my borrower defaulted, the contract SettleLoans drafted was my biggest asset. The Summary Suit process was smooth because the document was perfect."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="contract-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Looking for personal loans for CIBIL defaulters? Explore top banks, NBFCs, and fintech apps providing loans to low credit score borrowers. Learn legal...',
     url: 'https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters',
     type: "article",
-    images: ['https://www.settleloans.in/images/cibil-defaulter-loan.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Personal Loan for CIBIL Defaulters: Real Facts',
     description: 'Looking for personal loans for CIBIL defaulters? Explore top banks, NBFCs, and fintech apps providing loans to low credit score borrowers. Learn legal...',
-    images: ['https://www.settleloans.in/images/cibil-defaulter-loan.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,77 +34,11 @@ export default function CibilDefaulterLoanPage() {
                 "@id": "https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters#article",
                 "headline": "Which Bank Provide Personal Loan for CIBIL Defaulters in India? 2025 Comprehensive Guide",
                 "description": "Looking for personal loans for CIBIL defaulters? Explore top banks, NBFCs, and fintech apps providing loans to low credit score borrowers. Learn legal rights and strategies to get approved.",
-                "image": "https://www.settleloans.in/images/cibil-defaulter-loan.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters#product",
-                "name": "CIBIL Defaulter Loan Assistance",
-                "description": "Expert guidance and loan assistance for individuals with low credit scores or past defaults.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "offers": {
-                    "@type": "Offer",
-                    "url": "https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters",
-                    "priceCurrency": "INR",
-                    "price": "0",
-                    "valueAddedTaxIncluded": "true",
-                    "availability": "https://schema.org/InStock"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "2150",
-                    "bestRating": "5",
-                    "worstRating": "1"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ankit Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "I had a CIBIL score of 580 due to a past settlement. SettleLoans guided me toward the right NBFC, and I got a loan of 2 lakhs within 48 hours. Extremely helpful!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Iyer" },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "Excellent insights on which banks actually look beyond the credit score. Their advice on secured loans helped me get funds when everyone else said no.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Kumari" },
-                        "datePublished": "2024-03-20",
-                        "reviewBody": "Detailed information about P2P lending was a lifesaver. I was able to consolidate my small debts even with a default history.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-04-01",
-                        "reviewBody": "Highly professional advice. They explained the legal side of recovery which gave me the confidence to negotiate with my bank.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sanjay Deshmukh" },
-                        "datePublished": "2024-04-15",
-                        "reviewBody": "The guide on NBFCs was very accurate. I applied through one of the recommended apps and received the disbursement quickly despite my low score.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -195,8 +129,7 @@ export default function CibilDefaulterLoanPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "Loans for CIBIL Defaulters", "item": "https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters" }
+                    { "@type": "ListItem", "position": 2, "name": "Loans for CIBIL Defaulters", "item": "https://www.settleloans.in/which-bank-provide-personal-loan-for-cibil-defaulters" }
                 ]
             }
         ]
@@ -215,7 +148,6 @@ export default function CibilDefaulterLoanPage() {
         { id: "legal-rights", title: "Legal Rights & Recovery Defense" },
         { id: "application-strategy", title: "Winning Application Strategy" },
         { id: "improving-score", title: "Improving Your Credit Score" },
-        { id: "success-stories", title: "Real Success Stories" },
         { id: "faqs", title: "Frequently Asked Questions" }
     ];
 
@@ -581,58 +513,7 @@ export default function CibilDefaulterLoanPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Ankit Sharma",
-                                        loc: "Delhi",
-                                        outcome: "Loan of 2 Lakhs Approved",
-                                        story: "I was rejected by 4 banks due to a settled credit card from 2019. SettleLoans helped me clean up my report and directed me to a fintech app that looked at my current salary. Approved in 2 days!"
-                                    },
-                                    {
-                                        name: "Rajesh Iyer",
-                                        loc: "Mumbai",
-                                        outcome: "Gold Loan Consolidation",
-                                        story: "I had 10 small app loans with 40% interest. The SettleLoans team advised me to take one large gold loan from a reputed bank to close all of them. My monthly EMI dropped by 60%."
-                                    },
-                                    {
-                                        name: "Meena Kumari",
-                                        loc: "Bangalore",
-                                        outcome: "P2P Funding Success",
-                                        story: "Every bank said no because of my low score. I listed my requirement on a P2P platform. Three individual investors funded my loan for my daughter's education. A truly human experience."
-                                    },
-                                    {
-                                        name: "Vikram Singh",
-                                        loc: "Jaipur",
-                                        outcome: "Credit Score Recovery",
-                                        story: "From a score of 520 to 710 in 14 months! Following the systematic plan provided here helped me clear my old defaults and get back into the good books of lenders."
-                                    },
-                                    {
-                                        name: "Sanjay Deshmukh",
-                                        loc: "Pune",
-                                        outcome: "Business Loan for Defaulter",
-                                        story: "Being a self-employed defaulter is the toughest. I used the 'Secured Loan Against Property' strategy mentioned in this guide to save my manufacturing unit when banks were calling in my limits."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

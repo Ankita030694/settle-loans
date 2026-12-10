@@ -49,48 +49,11 @@ export default function DRTLoanAssignmentPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-drt-loan-assignment-dispute-defence-in-drt#article",
                 "headline": "Defending Loan Assignment Disputes in DRT: A Comprehensive Legal Guide",
                 "description": "Navigate the complexities of loan assignments to ARCs. Learn how to challenge assignment deeds and protect your property in DRT.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-drt-loan-assignment-dispute-defence-in-drt#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-drt-loan-assignment-dispute-defence-in-drt#product",
-                "name": "DRT Legal Defence Service",
-                "description": "Specialized legal representation for borrowers facing ARC debt recovery in Debt Recovery Tribunals.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Alok Sharma" },
-                        "datePublished": "2023-11-15",
-                        "reviewBody": "SettleLoans helped us challenge an illegal loan assignment by our bank. Their knowledge of the SARFAESI Act is unparalleled.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Prabhu G." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Edelweiss ARC took over my 15-crore loan and issued a 13(2) notice within 7 days. SettleLoans found that the Assignment Deed was not registered in Maharashtra. We got a stay from the DRT, and eventually settled for 9 crores.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -251,7 +214,6 @@ export default function DRTLoanAssignmentPage() {
                                 { id: "counterclaim-strategies", title: "Strategic Counterclaims" },
                                 { id: "stay-order-process", title: "Seeking Interim Relief" },
                                 { id: "ots-with-arcs", title: "Negotiating with ARCs" },
-                                { id: "case-studies", title: "Success Stories" },
                                 { id: "faqs", title: "Expert FAQ" }
                             ]}
                         />
@@ -534,7 +496,7 @@ export default function DRTLoanAssignmentPage() {
                                 The ultimate goal of most initial DRT applications is to obtain a stay order. A stay order is a temporary injunction that prevents the ARC from proceeding with an auction or a physical takeover of your property. To get a stay, we must prove three things: a prima facie case (a strong legal point), balance of convenience (it's better to stall than to auction), and irreparable injury (if the house is sold, you can never get it back).
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                We use the procedural defects we've identified to convince the Presiding Officer that a stay is necessary until the matter is fully heard. For instance, if the ARC hasn't followed the 30-day sale notice rule, that's almost a guaranteed stay. Once a stay is granted, the pressure shifts from the borrower back to the ARC.
+                                We use the procedural defects we've identified to convince the Presiding Officer that a stay is necessary until the matter is fully heard. For instance, if the ARC hasn't followed the 30-day sale notice rule, that is a strong ground for a stay. Once a stay is granted, the pressure shifts from the borrower back to the ARC.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 A stay order is not a final victory, but it is a vital breather. It stops the clock and gives us time to either win the case on merits or negotiate a settlement on your terms. Without a stay, the ARC can auction your property in weeks, leaving you with very few remedies after the event.
@@ -561,58 +523,7 @@ export default function DRTLoanAssignmentPage() {
                             </p>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-5xl font-black text-center mb-16">Success Stories in Loan Assignment Defense</h2>
-                            <div className="grid md:grid-cols-2 gap-8">
-                                {[
-                                    {
-                                        name: "Prabhu G.",
-                                        loc: "Mumbai",
-                                        industry: "Manufacturing",
-                                        outcome: "Stay Granted & OTS Success",
-                                        story: "Edelweiss ARC took over my 15-crore loan and issued a 13(2) notice within 7 days. SettleLoans found that the Assignment Deed was not registered in Maharashtra. We got a stay from the DRT, and eventually settled for 9 crores."
-                                    },
-                                    {
-                                        name: "Meera Nair",
-                                        loc: "Kochi",
-                                        industry: "Hospitality",
-                                        outcome: "NPA Classification Challenge",
-                                        story: "My hotel was struggling, and the bank sold my loan to Phoenix ARC. SettleLoans proved the bank hadn't counted our COVID moratorium correctly. The DRT declared the NPA tag illegal, and the loan assignment was recalled."
-                                    },
-                                    {
-                                        name: "Sanjay T.",
-                                        loc: "Delhi",
-                                        industry: "Real Estate",
-                                        outcome: "Counterclaim Victory",
-                                        story: "The ARC was pushing for a possession notice. We filed a counterclaim for the bank's failure to release the phase-3 funding. The Tribunal ordered a joint hearing, and the ARC agreed to a very favorable restructuring."
-                                    },
-                                    {
-                                        name: "Anjali K.",
-                                        loc: "Bangalore",
-                                        industry: "IT Services",
-                                        outcome: "Stamp Duty Defense",
-                                        story: "The ARC tried to auction my apartment. We discovered they had paid stamp duty on the assignment in a different state with lower rates. The DRT stayed the auction immediately. We are now negotiating a realistic payment plan."
-                                    }
-                                ].map((caseStudy, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-lg transition-all border-t-8 border-t-[#1F5EFF]">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {caseStudy.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="text-xl font-bold">{caseStudy.name}</h3>
-                                                <p className="text-xs text-gray-400">{caseStudy.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-sm font-black text-green-600 uppercase tracking-tighter">
-                                            Result: {caseStudy.outcome}
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic">"{caseStudy.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="conclusion" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl font-black mb-6">Reclaiming Your Financial Dignity</h2>
@@ -705,7 +616,7 @@ export default function DRTLoanAssignmentPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Facing ARC Action?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to our team about finding your way to financial freedom.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

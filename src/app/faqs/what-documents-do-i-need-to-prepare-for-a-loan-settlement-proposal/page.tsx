@@ -55,21 +55,11 @@ export default function DocumentChecklistPage() {
                 "@id": "https://www.settleloans.in/faqs/what-documents-do-i-need-to-prepare-for-a-loan-settlement-proposal#article",
                 "headline": "What documents do I need to prepare for a loan settlement proposal?",
                 "description": "Master the art of hardship documentation. Learn how to curate a document trail that forces banks to accept your debt settlement offer.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Expert Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-15",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -156,37 +146,6 @@ export default function DocumentChecklistPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/what-documents-do-i-need-to-prepare-for-a-loan-settlement-proposal#service",
-                "name": "Settlement Documentation & Audit Service",
-                "description": "Professional assistance in drafting hardship letters and curating the perfect document trail to secure maximum loan waivers from Indian banks.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.98",
-                    "reviewCount": "1920"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Aditya Verma" },
-                        "datePublished": "2024-11-20",
-                        "reviewBody": "Their checklist was a lifesaver. I didn't realize how much proof I needed. They helped me organize my medical bills and job loss letters so the bank couldn't say no.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera Nair" },
-                        "datePublished": "2024-12-15",
-                        "reviewBody": "Professional and thorough. They even helped me draft the hardship letter which was the main reason HDFC agreed to my 50% waiver.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -267,9 +226,7 @@ export default function DocumentChecklistPage() {
                                 { id: "settlement-letter-audit", title: "08. Sanction Letter Audit" },
                                 { id: "closure-proofs", title: "09. Post-Closure Docs" },
                                 { id: "bank-specific-rules", title: "Lender-Specific Nuances" },
-                                { id: "expert-organizers", title: "Expert Document Toolkit" },
-                                { id: "faqs", title: "Documentation FAQs" },
-                                { id: "success-stories", title: "Success Case Studies" }
+                                { id: "faqs", title: "Documentation FAQs" }
                             ]}
                         />
                     </aside>
@@ -579,64 +536,8 @@ export default function DocumentChecklistPage() {
                             </div>
                         </section>
 
-                        <h2 id="success-stories" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Documentation Success</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose mb-16">
-                            {[
-                                {
-                                    name: "Aditya Verma",
-                                    loc: "Indore",
-                                    loan: "Personal Loan (Axis Bank)",
-                                    res: "Waiver Approved: 55%",
-                                    story: "Their checklist was a lifesaver. I didn't realize how much proof I needed. They helped me organize my medical bills and job loss letters so the bank couldn't say no. The audit passed in 3 days."
-                                },
-                                {
-                                    name: "Meera Nair",
-                                    loc: "Kochi",
-                                    loan: "Credit Card (HDFC Bank)",
-                                    res: "Target Amount Met: 100%",
-                                    story: "Professional and thorough. They even helped me draft the hardship letter which was the main reason HDFC agreed to my 50% waiver. The NDC was issued exactly 15 days after payment."
-                                },
-                                {
-                                    name: "Rahul Bajaj",
-                                    loc: "Jaipur",
-                                    loan: "Business OD (IDFC)",
-                                    res: "Liability Removed completely",
-                                    story: "My business was in losses for 2 years but I didn't have the right papers. SettleLoans showed me exactly how to present my P&L and GST filings. The bank officer finally spoke my language."
-                                },
-                                {
-                                    name: "Fatima Sheikh",
-                                    loc: "Mumbai",
-                                    loan: "Personal Loan (Kotak)",
-                                    res: "CIBIL Status: Settled (Success)",
-                                    story: "I had multiple bank accounts and was worried. They audited my statements and helped me prove my essential expenses. The settlement sanction came through without any tricky clauses."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faFileInvoice} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Disclaimer: Document requirements may vary from bank to bank. SettleLoans provides templates and guidance based on industry standards, but final acceptance of documents rests with the creditor's internal audit department.</p>

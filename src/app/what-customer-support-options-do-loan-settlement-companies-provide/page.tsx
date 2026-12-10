@@ -48,32 +48,11 @@ export default function SupportOptionsPage() {
         "@id": "https://www.settleloans.in/what-customer-support-options-do-loan-settlement-companies-provide#article",
         "headline": "What Customer Support Options Do Loan Settlement Companies Provide?",
         "description": "A detailed look at the support channels, legal defense, and personalized assistance offered by leading loan settlement providers in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-customer-support-options-do-loan-settlement-companies-provide#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-customer-support-options-do-loan-settlement-companies-provide#product",
-        "name": "Loan Settlement Support Services",
-        "description": "Professional support and legal defense for borrowers in distress.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1500"
-        }
       },
       {
         "@type": "FAQPage",
@@ -214,11 +193,9 @@ export default function SupportOptionsPage() {
                   { id: "harassment-protection", title: "Active Harassment Defense" },
                   { id: "digital-dashboard", title: "The Transparency Dashboard" },
                   { id: "legal-liaison", title: "Legal & Support Integration" },
-                  { id: "omnichannel-delivery", title: "Omnichannel Communication" },
                   { id: "ethical-standards", title: "Support Ethical Standards" },
                   { id: "empathetic-counseling", title: "Empathetic Financial Counseling" },
                   { id: "emergency-escalation", title: "Emergency Escalation Matrix" },
-                  { id: "reviews", title: "Client Success Stories" },
                   { id: "faqs", title: "Support FAQ" }
                 ]}
               />
@@ -383,7 +360,7 @@ export default function SupportOptionsPage() {
               <div className="grid md:grid-cols-2 gap-6 mb-12 text-left">
                 <div className="p-6 border border-[#DEDEDE] rounded-2xl group hover:border-[#1F5EFF] transition-colors shadow-sm">
                   <h3 className="text-lg font-bold mb-3 uppercase tracking-tight text-[#1F5EFF]">Zero-Guaranty Policy</h3>
-                  <p className="text-sm opacity-80 leading-relaxed mb-4">We are honest about the fact that settlements depend on bank approval and credit policy. We don't "guarantee" 100% success; we guarantee 100% effort and professional strategy based on historical data. This honesty is the foundation of our trust with our clients.</p>
+                  <p className="text-sm opacity-80 leading-relaxed mb-4">We are honest about the fact that settlements depend on bank approval and credit policy. We don't "guarantee" 100% success; we commit to full effort and a professional strategy. This honesty is the foundation of our trust with our clients.</p>
                 </div>
                 <div className="p-6 border border-[#DEDEDE] rounded-2xl group hover:border-[#1F5EFF] transition-colors shadow-sm">
                   <h4 className="text-lg font-bold mb-3 uppercase tracking-tight text-[#1F5EFF]">Privacy Integrity</h4>
@@ -440,35 +417,6 @@ export default function SupportOptionsPage() {
                  </div>
                </div>
             </section>
-
-            <div id="reviews" className="scroll-mt-32 mb-16">
-                 <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Client Success Stories</h2>
-                 <ReviewSnippets 
-                  reviews={[
-                    {
-                      name: "Vikram S.",
-                      loc: "Noida",
-                      loan: <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> + " Client",
-                      res: "Legal Support Excellence",
-                      story: "AMA Legal provided me with a dedicated lawyer who understood my Sarfaesi case. Their support wasn't just over the phone; they represented me professionally and stopped the auction. Truly a world class legal shield."
-                    },
-                    {
-                      name: "Priya K.",
-                      loc: "Pune",
-                      loan: "Credsettle Client",
-                      res: "Case Management Success",
-                      story: "Credsettle's case manager was like a friend throughout my journey. They handled all my WhatsApp queries instantly and kept me calm during the bank negotiations. Their transparency on fees was refreshing. Highly recommended."
-                    },
-                    {
-                      name: "Rahul M.",
-                      loc: "Kolkata",
-                      loan: "SettleLoans Client",
-                      res: "Harassment Relay Success",
-                      story: "The harassment protection from SettleLoans is incredible. They diverted all my recovery calls to their legal desk, giving me the peace of mind to focus on my new job. Their customer portal is so easy to use for tracking progress."
-                    }
-                  ]}
-                />
-            </div>
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

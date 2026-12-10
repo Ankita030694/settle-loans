@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "CRIF High Mark & Equifax Loan Settlement Dispute: Online Correction Guide",
       "description": "Comprehensive legal and operational blueprint for rectifying unupdated microfinance, fintech, and NBFC loan settlement records in CRIF High Mark and Equifax credit bureaus under CICRA 2005 and RBI Master Directions.",
       "image": "https://www.settleloans.in/images/infographics/crif-high-mark-equifax-loan-settlement-dispute.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/crif-high-mark-equifax-loan-settlement-dispute#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/crif-high-mark-equifax-loan-settlement-dispute#service",
-      "name": "SettleLoans - Credit Bureau Dispute Resolution & Debt Rectification",
-      "description": "Specialized legal and procedural advocacy for resolving post-settlement credit bureau reporting discrepancies across CRIF High Mark, Equifax, Experian, and CIBIL, ensuring ₹0 balance reflection and enforcement of statutory RBI compensation.",
-      "url": "https://www.settleloans.in/crif-high-mark-equifax-loan-settlement-dispute",
-      "image": "https://www.settleloans.in/images/infographics/crif-high-mark-equifax-loan-settlement-dispute.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I settled two personal loans in 2026 and got No Dues Certificates. CIBIL updated quickly. But CRIF High Mark still showed a ₹78,000 default. SettleLoans filed a dispute under CICRA Section 21. CRIF fixed the record to 'Settled' with ₹0 balance in 19 days. We also received delay payout from the lender.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "My microfinance loan was settled with an NBFC. Equifax still showed an overdue balance of ₹42,000. SettleLoans audited my papers and sent a dispute to Equifax. The record was fixed to 'Settled' with zero balance in under 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anand Vardhan"
-          },
-          "datePublished": "2026-06-21",
-          "reviewBody": "A consumer loan settled in 2025 remained wrong on CRIF and Equifax for months. SettleLoans sent a grievance under RBI Circular RBI/2023-24/72. Both bureaus cleared the overdue amount to ₹0 without court visits.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Sharma"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "SettleLoans resolved a complex multi-lender dispute on CRIF High Mark. Three loan apps reported wrong overdue amounts after a settlement. Their team fixed every record quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -319,21 +213,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -472,7 +352,7 @@ export default function CrifHighMarkEquifaxLoanSettlementDisputePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -833,7 +713,7 @@ export default function CrifHighMarkEquifaxLoanSettlementDisputePage() {
                     Getting Free Updated Credit Reports.
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    After 30 days, download fresh reports from CRIF and Equifax. Under RBI rules, bureaus must give you a free report showing ₹0 balance and &apos;Settled&apos. status.
+                    After 30 days, download fresh reports from CRIF and Equifax. Under RBI rules you can get one free full credit report a year from each bureau; check that it shows a ₹0 balance and &apos;Settled&apos. status.
                   </p>
                 </div>
               </div>
@@ -924,7 +804,7 @@ export default function CrifHighMarkEquifaxLoanSettlementDisputePage() {
                 The No Dues Certificate (NDC) must state your loan account number. It must confirm that all dues were paid, the balance is ₹0. And the lender holds no further claims.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, lenders must issue the NDC and update credit bureaus within 30 days. Delays entitle borrowers to ₹5,000 per day penalty.
+                There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 applies to secured loans: lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report once the lender updates it.
               </p>
             </section>
 
@@ -1058,7 +938,7 @@ export default function CrifHighMarkEquifaxLoanSettlementDisputePage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online CMS Grievance Redressal for Deficient Credit Reporting &amp. payout Enforcement
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online CMS Grievance Redressal for Deficient Credit Reporting &amp. payout Enforcement
                   </a>
                 </li>
               </ul>
@@ -1158,7 +1038,7 @@ export default function CrifHighMarkEquifaxLoanSettlementDisputePage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ debt settlement cases. He handles bureau dispute filings across CRIF High Mark, Equifax, Experian, and CIBIL. He focuses on CICRA 2005 disputes and borrower rights under RBI Master Directions.
+                Ashish has led debt settlement cases. He handles bureau dispute filings across CRIF High Mark, Equifax, Experian, and CIBIL. He focuses on CICRA 2005 disputes and borrower rights under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link

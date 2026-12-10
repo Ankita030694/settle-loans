@@ -44,21 +44,10 @@ export default function PersonalLoanSettlementCompanyPage() {
     "headline": pageTitle,
     "description": pageDescription,
     "image": `https://www.settleloans.in/images/og/${urlSlug}.jpg`,
-    "author": {
-      "@type": "Organization",
-      "name": "SettleLoans Financial Review Team",
-      "url": "https://www.settleloans.in"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "SettleLoans",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo.png"
-      }
-    },
-    "datePublished": new Date().toISOString(),
-    "dateModified": new Date().toISOString()
+    "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+    "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+    "datePublished": "2026-08-17",
+    "dateModified": "2026-09-19"
   };
 
   return (

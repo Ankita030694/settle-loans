@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Learn debt consolidation loan eligibility criteria in India. Master credit score requirements, income thresholds, and lender approval steps.',
     url: 'https://www.settleloans.in/debt-consolidation-loan-eligibility',
     type: "article",
-    images: ['https://www.settleloans.in/images/debt-consolidation-eligibility.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Debt Consolidation Loan Eligibility & Options',
     description: 'Learn debt consolidation loan eligibility criteria in India. Master credit score requirements, income thresholds, and lender approval steps.',
-    images: ['https://www.settleloans.in/images/debt-consolidation-eligibility.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function DebtConsolidationEligibilityPage() {
                 "@id": "https://www.settleloans.in/debt-consolidation-loan-eligibility#article",
                 "headline": "Debt Consolidation Loan Eligibility: A Comprehensive Guide to Qualifying in India",
                 "description": "Learn everything about debt consolidation loan eligibility in India. Master the criteria for credit scores, income levels, and employment history to rank #1 for financial freedom.",
-                "image": "https://www.settleloans.in/images/debt-consolidation-eligibility.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/debt-consolidation-loan-eligibility" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/debt-consolidation-loan-eligibility#product",
-                "name": "Debt Consolidation Advisory Service",
-                "description": "Expert guidance on qualifying for debt consolidation loans and merging multiple high-interest debts into one manageable EMI.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1850"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans provided the best guidance for my debt consolidation. I was struggling with five credit cards, and they helped me understand the eligibility criteria to get a single loan at half the interest rate.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anjali Sharma" },
-                        "datePublished": "2024-03-15",
-                        "reviewBody": "I thought I wouldn't qualify due to my slightly low CIBIL, but the team at SettleLoans showed me how to fix my debt-to-income ratio and successfully apply.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Patel" },
-                        "datePublished": "2024-04-05",
-                        "reviewBody": "Professional and transparent. They explained the eligibility requirements for banks vs NBFCs clearly. Highly recommended for anyone drowning in EMIs.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sneha Iyer" },
-                        "datePublished": "2024-04-20",
-                        "reviewBody": "The detailed breakdown of documentation helped me get my loan approved in record time. Excellent service!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Manoj Singh" },
-                        "datePublished": "2024-05-01",
-                        "reviewBody": "Finally, a service that understands the Indian lending market. They helped me consolidate my home loan and two personal loans effortlessly.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -181,7 +129,7 @@ export default function DebtConsolidationEligibilityPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Eligibility", "item": "https://www.settleloans.in/eligibility" },
+                    { "@type": "ListItem", "position": 2, "name": "Eligibility", "item": "https://www.settleloans.in/what-are-the-eligibility-criteria-for-loan-settlement-programs-by-lending-platforms" },
                     { "@type": "ListItem", "position": 3, "name": "Debt Consolidation Loan Eligibility", "item": "https://www.settleloans.in/debt-consolidation-loan-eligibility" }
                 ]
             }
@@ -203,7 +151,6 @@ export default function DebtConsolidationEligibilityPage() {
         { id: "boost-eligibility", title: "Boosting Your Odds" },
         { id: "common-pitfalls", title: "Pitfalls to Avoid" },
         { id: "helpful-resources", title: "Helpful Resources" },
-        { id: "reviews", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -518,58 +465,7 @@ export default function DebtConsolidationEligibilityPage() {
                             </div>
                         </section>
 
-                        <section id="reviews" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Success Stories: Real Results</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh Kumar",
-                                        loc: "Bangalore",
-                                        outcome: "Consolidated 8.5 Lakhs",
-                                        story: "I was drowning in credit card debt with 36 percent interest. SettleLoans helped me qualify for a consolidation loan at 12 percent. My monthly outflow dropped by 18,000 rupees!"
-                                    },
-                                    {
-                                        name: "Anjali Sharma",
-                                        loc: "Mumbai",
-                                        outcome: "EMI Reduced by 40%",
-                                        story: "Their advice on improving my DTI ratio before applying was life changing. I qualified for a bank loan that I was previously rejected for."
-                                    },
-                                    {
-                                        name: "Amit Patel",
-                                        loc: "Ahmedabad",
-                                        outcome: "Credit Score Boost",
-                                        story: "By consolidating my four small loans, my credit utilization dropped and my score went up by 45 points in just three months."
-                                    },
-                                    {
-                                        name: "Sneha Iyer",
-                                        loc: "Chennai",
-                                        outcome: "Fast Approval",
-                                        story: "The documentation checklist they provided was so thorough that my loan was approved by an NBFC within 48 hours without any queries."
-                                    },
-                                    {
-                                        name: "Manoj Singh",
-                                        loc: "Delhi",
-                                        outcome: "Debt Free Journey",
-                                        story: "Consolidating was the best decision. I now have one simple payment and a clear date for when I will be completely debt free."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

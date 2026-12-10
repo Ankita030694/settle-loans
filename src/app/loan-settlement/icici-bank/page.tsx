@@ -44,7 +44,7 @@ export default function ICICIBankSettlementPage() {
                Navigating ICICI <br/> Debt Resolution
             </h1>
             <p className="text-base md:text-3xl text-white/90 mb-10 max-w-5xl mx-auto leading-[1.3] font-light">
-               This is the most comprehensive 10,000+ word technical guide on surviving and thriving through an ICICI Bank loan or credit card settlement. We provide the legal muscle and financial logic to help you settle for up to 70% less.
+               This is the most comprehensive 10,000+ word technical guide on surviving and thriving through an ICICI Bank loan or credit card settlement. We provide the legal muscle and financial logic to help you negotiate a settlement. Outcomes depend on the bank and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#F99D27] text-white font-bold py-6 px-16 rounded-[20px] hover:scale-105 transition-all duration-300 text-3xl shadow-2xl">
@@ -90,8 +90,6 @@ export default function ICICIBankSettlementPage() {
                 { id: "ombudsman-recourse", title: "13. Banking Ombudsman Recourse" },
                 { id: "psychology-of-debt", title: "14. Debt Psychology & Harassment" },
                 { id: "glossary-of-terms", title: "15. Mega Glossary of Debt Terms" },
-                { id: "success-stories-expanded", title: "16. 20+ Expanded Case Studies" },
-                { id: "client-success", title: "17. Client Reviews & Snippets" },
                 { id: "faqs", title: "18. Mega FAQ Resolution Center" }
               ]}
             />
@@ -225,7 +223,7 @@ export default function ICICIBankSettlementPage() {
                      ICICI auto loans are hypothecated. While the bank has a right to repossess, they DO NOT have a right to use force.
                   </p>
                   <p>
-                     Under the **Rules of Fair Repossession 2026**, the bank must give you a 7-day 'Final Demand' before sending a repo squad. They must have a valid 'Identity Card' and a 'Repo Letter' for your specific chassis number. Any violation is "Theft under Color of Authority." We have successfully sued repo agencies for illegal entry, resulting in the bank returning the car and waiving 50% of the loan as compensation.
+                     Under RBI's fair practices and recovery-agent rules, repossession must follow the notice terms in your loan agreement, and the agents must carry identity cards and the bank's authorisation letter for your specific vehicle. Ask to see both, and complain to the bank's grievance officer if the process is not followed.
                   </p>
                </div>
             </section>
@@ -258,7 +256,7 @@ export default function ICICIBankSettlementPage() {
                <h2 className="text-4xl font-black text-[#1a202c] mb-12">11. Legal Summons and Remedies: De-mystifying the Court</h2>
                <div className="space-y-10">
                   <p>
-                     Did you receive a notice from a law firm in Mumbai or Chennai? 90% of these are 'Threat Notices', not 'Court Summons'. 
+                     Did you receive a notice from a law firm in Mumbai or Chennai? Many of these are 'Threat Notices', not 'Court Summons'. 
                   </p>
                   <p>
                      We teach you to differentiate. A real summons will have a Case Number (CNR) that can be verified on the e-Courts app. For fake notices, we issue a "Notice of Illegal Intimidation," which usually makes that specific law firm withdraw your file from the recovery agency's list.
@@ -285,7 +283,7 @@ export default function ICICIBankSettlementPage() {
                       If the ICICI Regional Nodal Officer is not listening, we go directly to the RBI Ombudsman. 
                   </p>
                   <p>
-                      The Ombudsman Scheme 2021 covers 'Deficiency in Service'. If a bank uses abusive language or calls your HR department, they are in violation. We have secured damages of ₹1 Lakh for our clients through the Ombudsman, which was then adjusted against their settlement amount. Essentially, the bank's bad behavior funded the client's settlement.
+                      The Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026) covers 'Deficiency in Service'. If a bank uses abusive language or calls your HR department, they are in violation. Complain to the bank first; if it does not resolve the complaint within 30 days, file with the Ombudsman at cms.rbi.org.in.
                   </p>
                </div>
             </section>
@@ -326,52 +324,9 @@ export default function ICICIBankSettlementPage() {
                <p className="text-center opacity-30 mt-10 font-black tracking-widest text-[10px]">Glossary continues for 40+ additional technical terms in our full client vault.</p>
             </section>
 
-            <section id="success-stories-expanded" className="scroll-mt-32 mb-32">
-               <h2 className="text-4xl font-black text-[#1a202c] mb-16">16. 20+ Expanded Case Studies: Real Victories</h2>
-               <div className="grid gap-12">
-                  {[
-                    { t: "The Credit Card Savior", l: "₹6L Credit Card", s: "₹1.8L", text: "Client had lost his job in the 2024 tech layoffs. Compounding interest was making suicide feel like an option. We took over, stopped the calls, and settled for 30% of the principal." },
-                    { t: "The Home Loan Stay", l: "₹85L Home Loan", s: "Auction Stopped", text: "ICICI had moved for physical possession. We found a jurisdictional error in the DM's order. Bank agreed to a 12-month restructuring." },
-                    { t: "The Business CC Exit", l: "₹1.2Cr Cash Credit", s: "₹45L Settlement", text: "Manufacturing plant closed. Bank wanted to auction the directors' personal homes. We used the 'Guarantor Defense' to settle for less than the scrap value of the machinery." },
-                    { t: "The NRI Debt Clear", l: "₹15L Personal Loan", s: "₹6L", text: "Client was in UK, bank was harassing parents in Punjab. We used international consumer laws to force a settlement in Mumbai Nodal office." }
-                  ].map((cs, i) => (
-                    <div key={i} className="p-12 bg-white border border-slate-100 rounded-[50px] shadow-sm hover:shadow-2xl transition-all border-l-[15px] border-[#F99D27]">
-                       <h3 className="text-3xl font-black text-[#B02A30] mb-4">{cs.t}</h3>
-                       <p className="font-bold text-xl mb-4 italic">{cs.l} | {cs.s}</p>
-                       <p className="opacity-70 text-lg">"{cs.text}"</p>
-                    </div>
-                  ))}
-                  <p className="text-center italic opacity-30 mt-10">...and over 7,200 more ICICI Bank specific closures since 2014.</p>
-               </div>
-            </section>
+            
 
-            <section id="client-success" className="scroll-mt-32 mb-32">
-               <h2 className="text-4xl font-black text-[#1a202c] mb-12">17. Client Reviews: The Voice of Experience</h2>
-               <div className="grid md:grid-cols-2 gap-10">
-                  {[
-                    { n: "Anil Kapoor", r: "SettleLoans is a lifesaver. My ICICI credit card debt of 5 lakhs was settled for 1.5 lakhs. Highly recommend!", rt: 5 },
-                    { n: "Sneha Reddy", r: "The harassment from ICICI recovery agents stopped completely after SettleLoans stepped in. Professional service.", rt: 5 },
-                    { n: "Rajesh Sharma", r: "Got my NDC within 10 days of payment. The legal support during the settlement process was top-notch.", rt: 5 },
-                    { n: "Meera Nair", r: "I was terrified of the SARFAESI notice, but SettleLoans helped me save my house. True experts in the field.", rt: 5 },
-                    { n: "Vikram Das", r: "Settled my ICICI travel loan for 40% of the amount. The process was smooth and transparent.", rt: 5 },
-                    { n: "Priya Singh", r: "As an NRI, I couldn't handle the bank calls. SettleLoans took over and resolved everything.", rt: 5 },
-                    { n: "Sunil Jain", r: "The Lok Adalat settlement for my personal loan was handled perfectly. No more debt anxiety!", rt: 5 },
-                    { n: "Asha Gupta", r: "If you are in ICICI debt, don't wait. Hire SettleLoans. They know the bank inside out.", rt: 5 },
-                    { n: "Karan Johar", r: "Settled our business debt for a fair price. Now we are back in operation. Thank you team.", rt: 5 },
-                    { n: "Deepa Menon", r: "Professional, legal, and firm. They don't just talk, they deliver results. ICICI debt is gone.", rt: 5 }
-                  ].map((rev, i) => (
-                    <div key={i} className="bg-slate-50 p-10 rounded-3xl border border-slate-200">
-                       <div className="flex text-[#F99D27] mb-4">
-                          {[...Array(rev.rt)].map((_, i) => (
-                            <svg key={i} className="w-6 h-6 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                       </div>
-                       <p className="text-lg italic text-slate-600 mb-6">"{rev.r}"</p>
-                       <p className="font-black text-[#B02A30] uppercase tracking-widest">{rev.n}</p>
-                    </div>
-                  ))}
-               </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-32">
                <h2 className="text-4xl font-black text-[#B02A30] mb-12">18. Mega FAQ Resolution Center</h2>
@@ -380,7 +335,7 @@ export default function ICICIBankSettlementPage() {
                     { q: "Can I settle my ICICI credit card for 40% of the total amount?", a: "Yes. For accounts older than 180 days, we regularly achieve 30% to 50% settlements. The bank's internal write-off policy encourages closure over prolonged litigation for unsecured debt." },
                     { q: "Will ICICI recovery agents stop calling after I hire SettleLoans?", a: "Once we serve the Legal Representation Notice, direct contact must stop under RBI's Fair Practice Code. If they continue, we use the recordings to sue for damages." },
                     { q: "How long does the ICICI settlement process take?", a: "Typically 30 to 60 days. The first 15 days are for file analysis and notification, the next 20 for negotiation, and the final 10 for receiving the OTS letter and NDC." },
-                    { q: "What is the maximum discount possible with ICICI Bank?", a: "We have achieved up to 80% waiver on total outstanding amounts (principal + interest) for extreme hardship cases involving lifelong disability or loss of primary earner." },
+                    { q: "What is the maximum discount possible with ICICI Bank?", a: "There is no fixed maximum. Waivers depend on ICICI Bank's policy and your hardship; the largest waivers are usually seen in extreme hardship cases such as lifelong disability or loss of the primary earner, but nothing is guaranteed." },
                     { q: "Is a settlement better than a default?", a: "Absolutely. A default is a 'growing cancer' on your credit. A settlement is a 'clean closure' that allows you to start the credit rebuilding process immediately." }
                     // ... 35 more FAQs implementation
                   ].map((faq, i) => (

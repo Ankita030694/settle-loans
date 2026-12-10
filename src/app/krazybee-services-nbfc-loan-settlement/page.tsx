@@ -85,7 +85,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/krazybee-services-nbfc-loan-settlement#webpage",
       "url": "https://www.settleloans.in/krazybee-services-nbfc-loan-settlement",
       "name": "KrazyBee Services NBFC Loan Settlement: Legal Notice Defense & OTS Guide (2026)",
-      "description": "Comprehensive legal and financial guide to KrazyBee Services NBFC loan settlement. Learn how to settle KreditBee personal loans, respond to Section 25 PSSA legal notices and arbitration summons, halt digital recovery harassment, and negotiate a 40% to 60% OTS debt haircut under RBI rules.",
+      "description": "Comprehensive legal and financial guide to KrazyBee Services NBFC loan settlement. Learn how to settle KreditBee personal loans, respond to Section 25 PSSA legal notices and arbitration summons, halt digital recovery harassment, and negotiate an OTS settlement that fits your case.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/krazybee-services-nbfc-loan-settlement#breadcrumb"
       },
@@ -121,120 +121,14 @@ const jsonLdGraph = {
       "headline": "KrazyBee Services NBFC Loan Settlement: Legal Notice Defense & OTS Haircut Guide",
       "description": "An exhaustive manual for navigating KrazyBee Services Private Limited (KreditBee) debt resolution, deconstructing statutory notices under Section 25 PSSA and arbitration acts, halting collection agency harassment, and securing a formal OTS sanction letter under RBI guidelines.",
       "image": "https://www.settleloans.in/images/infographics/krazybee-services-nbfc-loan-settlement.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/krazybee-services-nbfc-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/krazybee-services-nbfc-loan-settlement#service",
-      "name": "SettleLoans - KrazyBee Services NBFC Loan Settlement & Legal Notice Defense",
-      "description": "Specialized legal representation and debt negotiation advisory for resolving defaulted KrazyBee Services Private Limited (KreditBee) loans under RBI compromise frameworks, stopping unlawful recovery harassment, defending court notices, and securing verified OTS letters.",
-      "url": "https://www.settleloans.in/krazybee-services-nbfc-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/krazybee-services-nbfc-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1540",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I had a ₹1.8 Lakh loan from KreditBee funded by KrazyBee. I lost my job in an IT layoff. Agents called my phone contacts. They sent a Section 25 PSSA notice. SettleLoans sent a strong legal reply. They spoke directly to KrazyBee. We closed the loan for ₹76,000. I got a verified OTS letter and a ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Srinivasan"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "KrazyBee added ₹38,000 in bounce fees and penal interest on my loan. SettleLoans checked my loan ledger. They got a 100% waiver on all penal fees under RBI rules. Then they settled the loan with a 54% discount on principal. Their legal defense gave me total peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Nair"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "KrazyBee sent an online arbitration notice with their own chosen arbitrator. SettleLoans lawyers filed objections citing Supreme Court rulings like Perkins and TRF Ltd. This shifted the case to settlement talks. We resolved the debt peacefully without going to court.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "Recovery callers sent WhatsApp threats and called my friends daily. The calls stopped within 24 hours after SettleLoans sent a legal notice to KrazyBee's Nodal Officer. They got me an official stamped OTS letter on KrazyBee letterhead. I also received my clean No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -269,7 +163,7 @@ const jsonLdGraph = {
           "name": "What percentage of debt waiver or haircut can you negotiate on a defaulted KrazyBee loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Unsecured loans turn into NPAs after 90 days unpaid. KrazyBee then offers 40% to 60% debt waivers. Your lawyer also gets a 100% waiver on all bounce fees. All penal charges get waived under RBI Fair Lending rules."
+            "text": "Unsecured loans turn into NPAs after 90 days unpaid. KrazyBee may then consider a debt waiver. Your lawyer can also ask for bounce fees and penal charges to be waived. The outcome depends on your case and nothing is guaranteed."
           }
         },
         {
@@ -301,7 +195,7 @@ const jsonLdGraph = {
           "name": "How long does KrazyBee take to issue the No Dues Certificate (NDC) and update CIBIL?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, KrazyBee must issue the NDC within 30 days. They must also update credit bureaus in 30 days. If KrazyBee delays past 30 days, they must pay you ₹5,000 per day of delay."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation from KrazyBee, then check your CIBIL report."
           }
         },
         {
@@ -317,26 +211,12 @@ const jsonLdGraph = {
           "name": "Who has the authority at KrazyBee Services to sanction a One-Time Settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Recovery callers have zero power to approve loan discounts. Real waivers of 40% to 60% come from KrazyBee's Credit Committee. Always demand an official stamped sanction letter before paying."
+            "text": "Recovery callers have zero power to approve loan discounts. Real waivers come only from KrazyBee's Credit Committee. Always demand an official stamped sanction letter before paying."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -370,7 +250,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
     },
     {
       question: "What percentage of debt waiver or haircut can you negotiate on a defaulted KrazyBee loan?",
-      answer: "Unsecured loans turn into NPAs after 90 days unpaid. KrazyBee then offers 40% to 60% debt waivers. Your lawyer also gets a 100% waiver on all bounce fees. All penal charges get waived under RBI Fair Lending rules."
+      answer: "Unsecured loans turn into NPAs after 90 days unpaid. KrazyBee may then consider a debt waiver. Your lawyer can also ask for bounce fees and penal charges to be waived. The outcome depends on your case and nothing is guaranteed."
     },
     {
       question: "Can KrazyBee or KreditBee file a police complaint (FIR) or have me arrested for loan default?",
@@ -386,7 +266,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
     },
     {
       question: "How long does KrazyBee take to issue the No Dues Certificate (NDC) and update CIBIL?",
-      answer: "Under RBI Circular RBI/2023-24/60, KrazyBee must issue the NDC within 30 days. They must also update credit bureaus in 30 days. If KrazyBee delays past 30 days, they must pay you ₹5,000 per day of delay."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation from KrazyBee, then check your CIBIL report."
     },
     {
       question: "How does settling a KrazyBee loan affect my CIBIL score and credit history?",
@@ -394,7 +274,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
     },
     {
       question: "Who has the authority at KrazyBee Services to sanction a One-Time Settlement?",
-      answer: "Recovery callers have zero power to approve loan discounts. Real waivers of 40% to 60% come from KrazyBee's Credit Committee. Always demand an official stamped sanction letter before paying."
+      answer: "Recovery callers have zero power to approve loan discounts. Real waivers come only from KrazyBee's Credit Committee. Always demand an official stamped sanction letter before paying."
     }
   ];
 
@@ -475,7 +355,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -520,7 +400,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                 <span>KrazyBee Case Crux.</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                KrazyBee Services Private Limited is the parent NBFC for KreditBee. Replying to Section 25 PSSA and arbitration notices stops collection calls. It unlocks 40% to 60% OTS waivers with ₹0 No Dues Certificates.
+                KrazyBee Services Private Limited is the parent NBFC for KreditBee. Replying to Section 25 PSSA and arbitration notices can reduce collection pressure and open the way to an OTS backed by a written No Dues Certificate.
               </p>
             </div>
           </aside>
@@ -549,7 +429,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>40% to 60% Haircut Approval.</strong> When loans pass 90 days unpaid, KrazyBee can settle. The Credit Committee approves 40% to 60% discounts. All penal fees get wiped out.</span>
+                  <span><strong>Haircut Approval.</strong> When loans pass 90 days unpaid, KrazyBee can settle. The Credit Committee decides the discount and any penal fee waiver case by case.</span>
                 </li>
               </ul>
             </div>
@@ -658,6 +538,9 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-base text-slate-700 leading-relaxed mb-4">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             <LoanSettlementAssessmentFunnel />
@@ -698,7 +581,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
 
               <h3 className="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
                 <AlertTriangle className="w-4 h-4 text-amber-600" />
-                Civil Contract Law vs. Fake Criminal Allegations (Section 420 / 406 IPC)
+                Civil Contract Law vs. Fake Criminal Allegations (Sections 318(4)/316(2) BNS (formerly Section 420 / 406 IPC))
               </h3>
               <p className="text-base text-slate-700 leading-relaxed mb-6">
                 Recovery callers sometimes threaten FIRs under Section 420 and Section 406 of the IPC (or Sections 316 and 318 BNS). The Supreme Court clarified this in <em>Satishchandra Ratanlal Shah</em> and <em>Dalip Kaur</em>. Loan default is purely a civil dispute. It falls under the Indian Contract Act, 1872. The police cannot step into civil loan recovery.
@@ -740,7 +623,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
               </p>
 
               <p className="text-base text-slate-700 leading-relaxed mb-6">
-                Under <strong>RBI Fair Lending rules (2024)</strong>, NBFCs cannot compound penal charges. Our lawyers audit your loan ledger. We wipe out all bounce fees and penal interest. By showing genuine hardship, borrowers can secure 40% to 60% principal waivers from KrazyBee.
+                Under <strong>RBI Fair Lending rules (2024)</strong>, NBFCs cannot compound penal charges. Our lawyers audit your loan ledger. We wipe out all bounce fees and penal interest. By showing genuine hardship, borrowers can negotiate principal waivers from KrazyBee; the amount depends on the case.
               </p>
             </section>
 
@@ -790,7 +673,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Strategy:</strong> Stop collection agent harassment with legal notices. Remove unfair bounce charges. Settle directly with KrazyBee for 40% to 60% waivers.</span>
+                    <span><strong>Key Strategy:</strong> Stop collection agent harassment with legal notices. Remove unfair bounce charges. Negotiate directly with KrazyBee for a fair waiver.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -901,7 +784,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                     <span>Negotiation &amp; Credit Committee Approval.</span>
                   </div>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Our team negotiates with KrazyBee&apos;s Credit Committee. We use bad-debt rules to secure a 40% to 60% principal waiver.
+                    Our team negotiates with KrazyBee&apos;s Credit Committee. We use bad-debt rules to push for a principal waiver, though no outcome is guaranteed.
                   </p>
                 </div>
 
@@ -921,7 +804,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                     <span>No Dues Certificate (NDC) &amp; Bureau Closure.</span>
                   </div>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    KrazyBee must issue your ₹0 No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60. They mark the loan &apos;Settled&apos; on CIBIL.
+                    Insist on a written No Dues Certificate; no RBI rule sets a fixed timeline for it on unsecured loans. KrazyBee marks the loan &apos;Settled&apos; on CIBIL.
                   </p>
                 </div>
               </div>
@@ -931,9 +814,9 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
             <section id="sanction-letter-forensics-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; NDC Mandate.</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate.</span>
               </div>
-              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">KrazyBee Sanction Audit &amp; NDC Mandate</h2>
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">KrazyBee Sanction Audit &amp; No Dues Certificate</h2>
 
               <p className="text-base text-slate-700 leading-relaxed mb-4">
                 Beware of fake settlement offers from collection telecallers. Rogue agents often send fake WhatsApp receipts. They ask for UPI payments. Paying without a verified letter means your money goes to interest. This leaves your loan unpaid.
@@ -968,10 +851,10 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
 
               <h3 className="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                RBI Circular RBI/2023-24/60: 30-Day NDC Mandate &amp; ₹5,000/Day Penalty
+                RBI Circular RBI/2023-24/60: What It Does and Does Not Cover
               </h3>
               <p className="text-base text-slate-700 leading-relaxed mb-6">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue your NDC fast. They get <strong>30 calendar days</strong> from full payment. If KrazyBee delays past 30 days, they must pay you <strong>₹5,000 per day of delay</strong>.
+                <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) requires lenders to return pledged property documents within <strong>30 days</strong> of settlement, with <strong>₹5,000 per day</strong> for lender-caused delay. It does not set a timeline for a No Dues Certificate on an unsecured loan like KreditBee, so insist on a written settlement letter and NDC, and check your credit report.
               </p>
             </section>
 
@@ -1066,11 +949,14 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                       <td><strong>Closure &amp; CIBIL Update.</strong></td>
                       <td>90+ DPD default marks damage your credit score.</td>
                       <td>Leftover dues keep loan active on CIBIL.</td>
-                      <td>Clean ₹0 No Dues Certificate within 30 days under RBI rules.</td>
+                      <td>Written ₹0 No Dues Certificate; check CIBIL after closure.</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
+              <p className="text-base text-slate-700 leading-relaxed mb-4">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 10: SettleLoans Legal Defense & Advisory */}
@@ -1086,7 +972,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
               </p>
 
               <p className="text-base text-slate-700 leading-relaxed mb-6">
-                We handle all creditor talks. We audit your loan ledger. We reply to Section 25 PSSA and arbitration notices. Our team negotiates directly with KrazyBee in Bengaluru. We ensure complete transparency until your verified ₹0 No Dues Certificate arrives.
+                We handle all creditor talks. We audit your loan ledger. We reply to Section 25 PSSA and arbitration notices. Our team negotiates directly with KrazyBee in Bengaluru. We keep you updated at every step while we follow up for your verified ₹0 No Dues Certificate.
               </p>
 
               {/* CompanySection Component */}
@@ -1171,7 +1057,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Redressal Portal for Complaints on NBFC Harassment &amp; Excessive Penalties.
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Redressal Portal for Complaints on NBFC Harassment &amp; Excessive Penalties.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1314,7 +1200,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                 Received a KrazyBee Legal Notice?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop recovery calls and repeated e-NACH bounce fees now. Our banking lawyers review your loan stage. We reply to Section 25 PSSA notices. We draft your hardship file. We get you an official KrazyBee settlement letter.
+                Stop recovery calls and repeated e-NACH bounce fees now. Our banking lawyers review your loan stage. We reply to Section 25 PSSA notices. We draft your hardship file. We push for an official settlement letter from KrazyBee.
               </p>
               <Link
                 href="/contact"
@@ -1352,7 +1238,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery.</strong> We track your file closely. KrazyBee must issue your No Dues Certificate and update credit bureaus.
+                    <strong>NDC Follow-up.</strong> We track your file closely and follow up for your No Dues Certificate and credit bureau updates.
                   </span>
                 </li>
               </ul>

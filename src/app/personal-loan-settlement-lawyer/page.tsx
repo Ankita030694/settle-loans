@@ -41,19 +41,8 @@ export default function PersonalLoanSettlementLawyerPage() {
     "@type": "Article",
     "headline": "Expert Personal Loan Settlement Lawyer | Stop Recovery Harassment",
     "description": "Facing legal notices or bank recovery harassment? Hire a specialized personal loan settlement lawyer in India to negotiate your debt and protect your rights.",
-    "author": {
-      "@type": "Person",
-      "name": "Ashish Jhangra",
-      "url": "https://www.settleloans.in/authors/ashish-jhangra"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "SettleLoans",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo.png"
-      }
-    },
+    "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+    "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-lawyer"

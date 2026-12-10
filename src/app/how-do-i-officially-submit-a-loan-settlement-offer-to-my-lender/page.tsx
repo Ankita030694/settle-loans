@@ -48,47 +48,12 @@ export default function SubmitLoanSettlementOfferPage() {
         "@id": "https://www.settleloans.in/how-do-i-officially-submit-a-loan-settlement-offer-to-my-lender#article",
         "headline": "How to Officially Submit a Loan Settlement Offer to Your Lender: A Step-by-Step Guide",
         "description": "Master the art of bank negotiation and learn the exact steps to submit a professional loan settlement proposal in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21"
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-12-10"
       },
-      {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg"
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-do-i-officially-submit-a-loan-settlement-offer-to-my-lender#product",
-        "name": "Loan Settlement Consultation",
-        "description": "Expert assistance in drafting and submitting professional loan settlement offers to Indian banks and NBFCs.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh M." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "The template provided here worked perfectly. My bank finally took my request seriously when I submitted the formal letter.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/how-do-i-officially-submit-a-loan-settlement-offer-to-my-lender#faq",
@@ -229,13 +194,7 @@ export default function SubmitLoanSettlementOfferPage() {
                 { id: "negotiation-strategies", title: "Negotiation Mastery" },
                 { id: "the-settlement-letter", title: "Verifying the Offer" },
                 { id: "payment-and-closure", title: "Finalizing the Deal" },
-                { id: "post-settlement-steps", title: "Life After Settlement" },
                 { id: "legal-rights", title: "Your Legal Shield" },
-                { id: "fintech-vs-bank", title: "Different Lender Rules" },
-                { id: "common-mistakes", title: "Mistakes to Avoid" },
-                { id: "expert-tips", title: "Pro Negotiation Tips" },
-                { id: "success-stories", title: "Real Life Results" },
-                { id: "future-credit", title: "Rebuilding Your Score" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -406,44 +365,12 @@ export default function SubmitLoanSettlementOfferPage() {
                 </li>
                 <li className="flex items-start">
                   <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-teal-100 text-teal-600 flex items-center justify-center font-bold mr-4 mt-1">3</div>
-                  <div><strong>Fair Practice Code:</strong> Lenders must maintain human dignity during recovery. Verbal abuse or public shaming is a criminal offense under the IPC.</div>
+                  <div><strong>Fair Practice Code:</strong> Lenders must maintain human dignity during recovery. Verbal abuse or public shaming can be a criminal offense under the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC.</div>
                 </li>
               </ul>
             </section>
 
-            <ReviewSnippets 
-              title="Verified Settlement Submission Success"
-              reviews={[
-                {
-                  name: "Anil K.",
-                  loc: "Pune",
-                  loan: "Credit Card ¥3.5L",
-                  res: "Status: Settled for ¥1.2L",
-                  story: "I sent three letters and they didn't reply. Finally, I went to the nodal officer with my medical bills. They issued the letter in 10 days. SettleLoans' drafting advice was key."
-                },
-                {
-                  name: "Saritha V.",
-                  loc: "Kochi",
-                  loan: "Personal Loan ¥6L",
-                  res: "Status: Settled for ¥2.8L",
-                  story: "The bank wanted ¥5L. I stood firm and showed them my business loss statements. Negotiation took 3 months but it was worth it. I am finally debt free."
-                },
-                {
-                  name: "Rajiv M.",
-                  loc: "Ahmedabad",
-                  loan: "Kotak Personal Loan ¥4L",
-                  res: "Status: 55% Waiver Secured",
-                  story: "I didn't know I had to send a physical letter via Speed Post. Once I followed the guide here, the bank manager actually called me back. Settlement was closed in 45 days!"
-                },
-                {
-                  name: "Deepa R.",
-                  loc: "Hyderabad",
-                  loan: "Axis Credit Card ¥2.5L",
-                  res: "Status: Officially Closed",
-                  story: "I was paying recovery agents small amounts based on phone calls. This guide saved me from that trap. I waited for the formal letter and then paid. Forever grateful!"
-                }
-              ]}
-            />
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
 

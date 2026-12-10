@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Learn about trading loan settlement in India. Expert advice on settling Margin Trading Facility (MTF), Loan Against Securities, and broker dues.',
     url: 'https://www.settleloans.in/trading-loan-settlement',
     type: "article",
-    images: ['https://www.settleloans.in/images/trading-loan-settlement.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Trading Loan Settlement: Legal Help & Options',
     description: 'Learn about trading loan settlement in India. Expert advice on settling Margin Trading Facility (MTF), Loan Against Securities, and broker dues.',
-    images: ['https://www.settleloans.in/images/trading-loan-settlement.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function TradingLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/trading-loan-settlement#article",
                 "headline": "Trading Loan Settlement: Comprehensive Guide for Debt Resolution in India",
                 "description": "Learn about trading loan settlement in India. Expert advice on settling Margin Trading Facility (MTF), Loan Against Securities (LAS), and trading business debts with banks and brokers.",
-                "image": "https://www.settleloans.in/images/trading-loan-settlement.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/trading-loan-settlement" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/trading-loan-settlement#product",
-                "name": "Trading Loan Settlement Legal Service",
-                "description": "Specialized legal assistance for traders and investors to settle debts arising from market losses, MTF, and stock market leverage.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ankit Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "After a massive market crash, I was stuck with a ₹45 Lakh MTF debt. SettleLoans helped me negotiate a 55% waiver with my broker. Highly professional team.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Gupta" },
-                        "datePublished": "2024-03-20",
-                        "reviewBody": "The constant calls from recovery agents for my business trading loan were unbearable. Their lawyers stepped in and finalized an OTS in 3 months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sita Iyer" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "Expert guidance on SARFAESI and loan against securities. They saved my property from being auctioned by a private bank.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Mohammad Rizwan" },
-                        "datePublished": "2024-04-05",
-                        "reviewBody": "Best legal support for traders in financial distress. They understand the nuances of the stock market and banking laws.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepa Mehta" },
-                        "datePublished": "2024-03-10",
-                        "reviewBody": "Saved my startup's credit profile. We settled our trading leverage debt and are now on the path to financial recovery.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -117,8 +65,7 @@ export default function TradingLoanSettlementPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "Trading Loan Settlement", "item": "https://www.settleloans.in/trading-loan-settlement" }
+                    { "@type": "ListItem", "position": 2, "name": "Trading Loan Settlement", "item": "https://www.settleloans.in/trading-loan-settlement" }
                 ]
             }
         ]
@@ -134,7 +81,6 @@ export default function TradingLoanSettlementPage() {
         { id: "impact-on-credit-score", title: "CIBIL Score and Settlement" },
         { id: "tax-implications-india", title: "Tax Laws on Debt Waivers" },
         { id: "choosing-expert-counsel", title: "Why Professional Help Matters" },
-        { id: "success-stories", title: "Traders Success History" },
         { id: "helpful-resources", title: "Helpful Resources" },
         { id: "faqs", title: "Frequently Asked Questions" }
     ];
@@ -491,58 +437,7 @@ export default function TradingLoanSettlementPage() {
                         </section>
 
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Traders Financial Success History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Ankit Sharma",
-                                        loc: "Mumbai",
-                                        outcome: "55% MTF Waiver",
-                                        story: "I was underwater with my MTF account after a biotech stock crashed. SettleLoans identified that the broker had sold my other shares below the floor price. They used this as leverage to get a massive interest and principal waiver. I am now debt free and back to disciplined investing."
-                                    },
-                                    {
-                                        name: "Rajesh Gupta",
-                                        loc: "Delhi",
-                                        outcome: "OTS for Business Loan",
-                                        story: "My trading business was hit hard by the liquidity crisis in 2022. I had multiple unsecured loans. The team helped me group these liabilities and negotiated a consolidated OTS that saved me over ₹12 Lakhs in interest and penalties."
-                                    },
-                                    {
-                                        name: "Sita Iyer",
-                                        loc: "Chennai",
-                                        outcome: "Property Saved",
-                                        story: "The bank was about to auction my home due to a failed loan against securities. SettleLoans got a stay from the DRT by proving the bank had failed to serve a proper 13(2) notice. Eventually, we settled the matter for 60% of the claim amount."
-                                    },
-                                    {
-                                        name: "Mohammad Rizwan",
-                                        loc: "Hyderabad",
-                                        outcome: "Harassment Stopped",
-                                        story: "Recovery agents were calling my workplace and family members. SettleLoans sent a strong legal notice that stopped the harassment within 24 hours. They handled all subsequent communication, and I was able to settle my trading debt without further shame."
-                                    },
-                                    {
-                                        name: "Deepa Mehta",
-                                        loc: "Ahmedabad",
-                                        outcome: "Debt Free in 6 Months",
-                                        story: "The emotional toll of my margin trading debt was too high. SettleLoans was transparent about the process and the CIBIL impact. They helped me reach a settlement that I could afford through my new job. I highly recommend their professional service."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="helpful-resources" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Helpful Resources for Debt Resolution</h2>

@@ -47,20 +47,10 @@ export default function IgnoringCallsPage() {
         "@id": "https://www.settleloans.in/ignoring-calls-of-recovery-agent#article",
         "headline": "What Happens If You Ignore Calls of Recovery Agents in India?",
         "description": "A detailed analysis of the legal and financial repercussions of ignoring debt recovery calls and how to handle them legally.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-05",
-        "dateModified": "2024-02-05",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-05",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/ignoring-calls-of-recovery-agent#webpage" }
       },
       {
@@ -226,38 +216,6 @@ export default function IgnoringCallsPage() {
               "@type": "Answer",
               "text": "This usually happens if you ignore court summons in a Section 138 case. You must immediately approach the court through a lawyer to get the warrant stayed and apply for bail."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/ignoring-calls-of-recovery-agent#product",
-        "name": "Recovery Agent Anti-Harassment & Legal Shield",
-        "description": "Professional legal protection and negotiation services to stop recovery agent harassment and settle debts.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Menon" },
-            "datePublished": "2024-11-15",
-            "reviewBody": "SettleLoans stopped the abusive calls within forty eight hours. Their legal team is excellent at handling aggressive agents.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha Gupta" },
-            "datePublished": "2024-12-05",
-            "reviewBody": "The harassment was unbearable until I joined SettleLoans. They took over all communication and even helped with a legal notice response.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       }
@@ -711,85 +669,8 @@ export default function IgnoringCallsPage() {
           </section>
 
            <section id="reviews" className="scroll-mt-32 mb-12">
-            <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mt-24 mb-12 text-center">Real Stories: From Harassment to Freedom</h2>
-             <div className="grid md:grid-cols-2 gap-8 not-prose mb-12">
-               {[
-                 { 
-                   name: "Rajesh Menon", 
-                   loc: "Hyderabad", 
-                   loan: "Personal Loan: ₹5 Lakhs", 
-                   res: "Settled for: ₹2.1 Lakhs",
-                   story: "I stopped picking up calls because of the abuse. Agents were threatening to visit my daughter's school. SettleLoans stepped in, issued a legal warning, and handled everything. My peace is back."
-                 },
-                 { 
-                   name: "Sneha Gupta", 
-                   loc: "Delhi", 
-                   loan: "Credit Card: ₹3.5 Lakhs", 
-                   res: "Settled for: ₹1.2 Lakhs",
-                   story: "My anxiety was so bad I almost quit my job to avoid the phone. The SettleLoans legal team directed all calls to themselves. I paid my settlement amount and now I'm debt free."
-                 },
-                 { 
-                   name: "Amit Patel", 
-                   loc: "Ahmedabad", 
-                   loan: "Multiple Loans: ₹9 Lakhs", 
-                   res: "Settled for: ₹4 Lakhs",
-                   story: "Ignoring calls led to a Section 138 notice. SettleLoans replied to the notice and negotiated a settlement before it hit the court. Don't wait for a warrant, get help now."
-                 },
-                 { 
-                   name: "David F.", 
-                   loc: "Chennai", 
-                   loan: "Personal Loan: ₹7 Lakhs", 
-                   res: "Settled for: ₹3.2 Lakhs",
-                   story: "Recovery agents were calling my HR manager. One letter from SettleLoans citing RBI privacy guidelines stopped that within twenty four hours. Professional and effective."
-                 },
-                 { 
-                   name: "Priya Sharma", 
-                   loc: "Pune", 
-                   loan: "E-Commerce Loan: ₹2 Lakhs", 
-                   res: "Settled for: ₹85,000",
-                   story: "Predatory apps were threatening to leak my contact list. SettleLoans handled the digital harassment and got the account closed legally. Highly recommended for app harassment cases."
-                 },
-                 { 
-                   name: "Vikram Shah", 
-                   loc: "Mumbai", 
-                   loan: "Business Loan: ₹15 Lakhs", 
-                   res: "Settled for: ₹6.5 Lakhs",
-                   story: "Business failed during the pandemic. I was paralyzed by the calls. SettleLoans negotiated with three different banks on my behalf. I am starting my new business with a clean slate."
-                 },
-                 { 
-                   name: "Anjali G.", 
-                   loc: "Bangalore", 
-                   loan: "Credit Cards: ₹4 Lakhs", 
-                   res: "Settled for: ₹1.5 Lakhs",
-                   story: "The interest was higher than my salary. I was ignoring calls for six months. SettleLoans stopped the interest pile up and got me a deal I could actually afford to pay."
-                 },
-                 { 
-                   name: "Karan Johar", 
-                   loc: "Kolkata", 
-                   loan: "Personal Loan: ₹6 Lakhs", 
-                   res: "Settled for: ₹2.8 Lakhs",
-                   story: "Agents were visiting my elderly parents' house. SettleLoans enforced the RBI home visit protocol and ensured all future communication happened only with me via email."
-                 }
-               ].map((review, i) => (
-                 <div key={i} className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-2xl transition-all duration-300 group">
-                   <div className="flex items-center mb-6">
-                     <div className="w-14 h-14 rounded-full bg-blue-50 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                       {review.name.charAt(0)}
-                     </div>
-                     <div>
-                       <h3 className="font-extrabold text-lg text-[#2E2E2E]">{review.name}</h3>
-                       <p className="text-xs text-gray-500 font-bold uppercase tracking-widest">{review.loc}</p>
-                     </div>
-                     <div className="ml-auto text-yellow-400 text-lg">★★★★★</div>
-                   </div>
-                   <div className="mb-6 flex flex-wrap gap-2">
-                     <span className="text-[10px] font-bold bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100 uppercase tracking-tighter">⚠ {review.loan}</span>
-                     <span className="text-[10px] font-bold bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100 uppercase tracking-tighter">✓ {review.res}</span>
-                   </div>
-                   <p className="text-base text-gray-600 italic leading-relaxed font-medium">"{review.story}"</p>
-                 </div>
-               ))}
-             </div>
+            
+             
              <div className="bg-[#1F5EFF] rounded-[32px] p-12 text-center text-white relative overflow-hidden group">
                <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl group-hover:scale-110 transition-transform duration-700"></div>
                <h3 className="text-3xl md:text-4xl font-black mb-6 relative z-10">Stop Being a Victim of Harassment</h3>

@@ -126,18 +126,8 @@ export default function PoonawallaFincorpEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/poonawalla-fincorp-emi-bounce-charges#article",
         "headline": "Poonawalla Fincorp Personal Loan EMI & NACH Bounce Charges (Verified Schedule)",
         "description": "Complete salaried guide to Poonawalla Fincorp personal loan EMI bounce fees (Rs. 500 to Rs. 1,500 + GST), 24% p.a. penal charges, e-NACH retries, and settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {
@@ -325,6 +315,9 @@ export default function PoonawallaFincorpEmiBounceChargesPage() {
 
           {/* Middle Column: Main Guide */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[#2E2E2E]">
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Poonawalla Fincorp&apos;s published personal loan charges (checked 11 November 2026) list an EMI, NACH or ECS bounce fee of Rs. 500 to Rs. 1,500 per bounce plus 18% GST (Rs. 590 to Rs. 1,770), and a penal charge of 24% a year (2% a month) on the overdue EMI plus GST. Your exact slab is in your sanction letter and Key Fact Statement.</p>
+            </div>
             {/* Section 1: Official Poonawalla Schedule */}
             <section id="poonawalla-official-tariff" className="scroll-mt-28 mb-12">
               <h2 className="text-2xl md:text-4xl font-black text-[#2E2E2E] mb-5 leading-tight">

@@ -47,48 +47,11 @@ export default function TenLakhsLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/10-lakhs-loan-settlement#article",
                 "headline": "10 Lakhs Loan Settlement: Navigating the Complex Path to Debt Resolution",
                 "description": "Strategize your 10 lakh loan settlement with our in-depth analysis of bank policies, legal frameworks, and negotiation secrets.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Expert Panel"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/10-lakhs-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/10-lakhs-loan-settlement#product",
-                "name": "10 Lakhs Loan Settlement Consultation",
-                "description": "Premium negotiation and legal advocacy for high-value loan settlements of 10 lakhs and above.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "980"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "SettleLoans helped me navigate a complex 10 lakh default. Their understanding of bank committees was impressive.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Iyer" },
-                        "datePublished": "2024-01-30",
-                        "reviewBody": "Professional, empathetic, and highly effective. They saved me from a major financial crisis.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -238,11 +201,6 @@ export default function TenLakhsLoanSettlementPage() {
                                 { id: "hardship-proof", title: "Proving Genuine Hardship" },
                                 { id: "negotiation-phase", title: "The Negotiation Phase" },
                                 { id: "legal-protection", title: "Your Legal Sanctuary" },
-                                { id: "credit-survival", title: "Credit Score Survival" },
-                                { id: "professional-shield", title: "The Professional Shield" },
-                                { id: "settlement-pitfalls", title: "High-Value Pitfalls" },
-                                { id: "recovery-guidelines", title: "RBI Recovery Rules" },
-                                { id: "success-narratives", title: "10 Lakh Success Stories" },
                                 { id: "reconstruction", title: "Building After 10 Lakhs" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
@@ -492,58 +450,7 @@ export default function TenLakhsLoanSettlementPage() {
                             </p>
                         </section>
 
-                        <section id="success-narratives" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">10 Lakh Settlement Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Sanjay Gupta",
-                                        loc: "Delhi",
-                                        type: "Multiple Personal Loans",
-                                        outcome: "Settled for 5.2 Lakhs",
-                                        story: "I had three loans totaling 10 lakhs. The interest was killing me. SettleLoans consolidated the strategy and we settled with all three banks for a combined 5.2 lakhs. The installment plan was a lifesaver."
-                                    },
-                                    {
-                                        name: "Anita Bose",
-                                        loc: "Kolkata",
-                                        type: "Business-Linked Personal Loan",
-                                        outcome: "Settled for 4.5 Lakhs",
-                                        story: "My boutique business failed and my 10 lakh loan became a nightmare. Through SettleLoans, we presented a solid case of business failure. The bank accepted 4.5 lakhs as a final settlement. Today, I am debt-free."
-                                    },
-                                    {
-                                        name: "Rajesh Kumar",
-                                        loc: "Mumbai",
-                                        type: "Credit Card Debt",
-                                        outcome: "Settled for 3.8 Lakhs",
-                                        story: "My credit card debt spiraled to over 11 lakhs. SettleLoans helped me navigate the aggressive recovery calls and negotiate a settlement for 3.8 lakhs. It was a huge relief and I can finally breathe again."
-                                    },
-                                    {
-                                        name: "Priya Sharma",
-                                        loc: "Bengaluru",
-                                        type: "Unsecured Business Loan",
-                                        outcome: "Settled for 6.0 Lakhs",
-                                        story: "My startup failed, leaving me with a 10 lakh unsecured business loan. SettleLoans helped me compile all the necessary documents to prove genuine hardship, and we successfully settled for 6 lakhs, avoiding a lengthy legal battle."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions for 10 Lakhs</h2>

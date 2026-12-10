@@ -47,55 +47,11 @@ export default function DRTNoticeReplyPage() {
         "@id": "https://www.settleloans.in/drt-notice-reply#article",
         "headline": "DRT Notice Reply: A Comprehensive Guide to Defending Your Assets",
         "description": "Expert insights on drafting a DRT notice reply, understanding SARFAESI Act procedures, and protecting borrower rights in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2024-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/drt-notice-reply#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/drt-notice-reply#product",
-        "name": "DRT Legal Defense Services",
-        "description": "Professional support for responding to DRT summons and bank recovery notices.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun V." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me draft a solid reply to my DRT summons. Their understanding of bank procedures is unmatched.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "The team stopped the possession process for my home. Their DRT defense strategies actually work.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul S." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "Professional and transparent. They negotiated a settlement during the DRT hearing that saved me 40% of the dues.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -255,7 +211,6 @@ export default function DRTNoticeReplyPage() {
                 { id: "negotiation-strategy", title: "Settlement during DRT" },
                 { id: "mental-health", title: "Managing Legal Stress" },
                 { id: "settleloans-support", title: "How We Protect You" },
-                { id: "review-snippets", title: "Client Success Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -609,58 +564,7 @@ export default function DRTNoticeReplyPage() {
               </p>
             </section>
 
-            <section id="review-snippets" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">DRT Defense Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Arjun V.",
-                    loc: "Bangalore",
-                    type: "Home Loan Recovery",
-                    outcome: "Stay Granted & OTS Success",
-                    story: "The bank sent a 13(2) notice and I was paralyzed. SettleLoans identified that the bank hand't responded to my objections. The DRT judge granted a stay on the possession. Eventually, we settled for 50% of the total interest."
-                  },
-                  {
-                    name: "Rahul S.",
-                    loc: "Mumbai",
-                    type: "Business Loan Case",
-                    outcome: "5 Crore Case Settled",
-                    story: "My factory was at risk. The DRT summons was for 5 crores. The SettleLoans team found that the NPA classification was wrong by 4 days. The bank's legal department was forced to accept a settlement because their case was weak."
-                  },
-                  {
-                    name: "Meera K.",
-                    loc: "Chennai",
-                    type: "Personal Loan Case",
-                    outcome: "Ex-parte Order Set Aside",
-                    story: "I didn't know I could fight back. An ex-parte order was already passed. SettleLoans helped me set it aside and reopen the case. They gave me a second chance that saved my family's dignity."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Delhi",
-                    type: "Mortgage Dispute",
-                    outcome: "Auction Halted",
-                    story: "My house was being auctioned the next morning at 10 AM. SettleLoans worked overnight to file an urgent SA in the DRT. The auction was stopped, and now we are in regular OTS talks. They are real lifesavers."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -728,18 +632,6 @@ export default function DRTNoticeReplyPage() {
                 <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white text-center font-bold py-3 px-4 rounded-xl hover:bg-blue-700 transition-colors shadow-lg shadow-blue-200">
                   Contact Us For Free
                 </Link>
-                <div className="mt-6 pt-6 border-t border-gray-100">
-                  <div className="flex items-center gap-3">
-                    <div className="flex -space-x-2">
-                      {[1,2,3].map(i => (
-                        <div key={i} className="w-8 h-8 rounded-full border-2 border-white bg-gray-200 overflow-hidden">
-                           <div className="w-full h-full bg-blue-500 flex items-center justify-center text-[10px] text-white font-bold">U{i}</div>
-                        </div>
-                      ))}
-                    </div>
-                    <p className="text-[10px] text-gray-400 font-bold uppercase tracking-tighter">Joined by 12,500+ Borrowers</p>
-                  </div>
-                </div>
               </div>
 
               {/* Related Pages Sidebar Widget */}

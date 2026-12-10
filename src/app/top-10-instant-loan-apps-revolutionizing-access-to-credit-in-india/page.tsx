@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/top-loan-apps-india.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Top 10 Instant Loan Apps in India",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Top 10 Instant Loan Apps in India: Review | SettleLoans",
     description: "Guide to India's leading instant loan apps. Compare interest rates, loan limits, eligibility criteria, and safety tips before borrowing online.",
-    images: ["https://www.settleloans.in/images/top-loan-apps-india.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,63 +41,11 @@ export default function TopLoanAppsIndiaPage() {
                 "@id": "https://www.settleloans.in/top-10-instant-loan-apps-revolutionizing-access-to-credit-in-india#article",
                 "headline": "Top 10 Instant Loan Apps Revolutionizing Access to Credit in India",
                 "description": "Comprehensive guide to India's leading instant loan apps. Learn how digital lending is transforming credit access with our expert review of the top 10 platforms.",
-                "image": "https://www.settleloans.in/images/top-loan-apps-india.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/top-10-instant-loan-apps-revolutionizing-access-to-credit-in-india" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/top-10-instant-loan-apps-revolutionizing-access-to-credit-in-india#product",
-                "name": "Digital Lending Comparison Service",
-                "description": "Expert analysis and comparison of India's top 10 instant credit applications for borrowers.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ankit Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "This guide helped me find the right loan app for my emergency. The details on RBI registration were particularly helpful for my peace of mind.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Megha Patel" },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "I was confused by so many apps in the market. SettleLoans provided a clear breakdown that made my choice simple and safe.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Verma" },
-                        "datePublished": "2024-03-20",
-                        "reviewBody": "Excellent depth of information. Most sites only give superficial details, but here I found real insights into how these apps operate.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sita Iyer" },
-                        "datePublished": "2024-04-01",
-                        "reviewBody": "The FAQ section answered all my technical questions about interest rates and processing fees. Highly recommended for first-time borrowers.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepak Singh" },
-                        "datePublished": "2024-04-15",
-                        "reviewBody": "Very detailed comparison. It is good to see a resource that prioritizes safety and RBI guidelines over just listing apps.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -188,7 +136,7 @@ export default function TopLoanAppsIndiaPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.settleloans.in/guides" },
+                    { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.settleloans.in/all-queries" },
                     { "@type": "ListItem", "position": 3, "name": "Top 10 Instant Loan Apps", "item": "https://www.settleloans.in/top-10-instant-loan-apps-revolutionizing-access-to-credit-in-india" }
                 ]
             }
@@ -203,7 +151,6 @@ export default function TopLoanAppsIndiaPage() {
         { id: "safety-and-regulations", title: "Safety & RBI Guidelines" },
         { id: "impact-banking", title: "Impact on Traditional Banks" },
         { id: "future-trends", title: "Future of Digital Lending" },
-        { id: "success-stories", title: "User Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -565,58 +512,7 @@ export default function TopLoanAppsIndiaPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">User Success Stories & Reviews</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "Bangalore",
-                                        outcome: "Emergency Medical Fund",
-                                        story: "I needed 2 Lakhs urgently for my father's surgery. Traditional banks were asking for too much paperwork. I applied through Moneyview and the amount was in my account within 4 hours. It was a lifesaver."
-                                    },
-                                    {
-                                        name: "Anjali M.",
-                                        loc: "Mumbai",
-                                        outcome: "Home Office Setup",
-                                        story: "Starting my freelance journey required a good laptop and setup. Navi provided me with a 50,000 loan with zero processing fee. The paperless process was incredibly smooth."
-                                    },
-                                    {
-                                        name: "Rohit K.",
-                                        loc: "Delhi",
-                                        outcome: "Debt Consolidation",
-                                        story: "I had several small credit card debts with high interest. I used a loan from Bajaj Finserv to pay them all off and now I have just one manageable EMI at a lower rate."
-                                    },
-                                    {
-                                        name: "Pooja R.",
-                                        loc: "Pune",
-                                        outcome: "Skill Upgradation",
-                                        story: "I wanted to take a data science course but didn't have the full fee. KreditBee's micro-loan allowed me to enroll and start my learning journey immediately. The repayment terms were very fair."
-                                    },
-                                    {
-                                        name: "Suresh G.",
-                                        loc: "Hyderabad",
-                                        outcome: "Business Liquidity",
-                                        story: "As a small shop owner, I often face cash flow issues. SmartCoin has been my reliable partner for quick short-term credit to restock my inventory during peak seasons."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Instant Loan Apps: Frequently Asked Questions</h2>

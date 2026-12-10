@@ -50,66 +50,14 @@ export default function UttarPradeshLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/uttar-pradesh#service",
-        "name": "Uttar Pradesh Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Lucknow, Kanpur, Noida, and across UP.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Lucknow" },
-          { "@type": "City", "name": "Kanpur" },
-          { "@type": "City", "name": "Noida" },
-          { "@type": "City", "name": "Ghaziabad" },
-          { "@type": "City", "name": "Agra" },
-          { "@type": "City", "name": "Varanasi" },
-          { "@type": "City", "name": "Prayagraj" },
-          { "@type": "State", "name": "Uttar Pradesh" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans helped me settle my personal loan in Lucknow with a 65% waiver. The team was very professional and stopped the recovery calls.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priyanka Singh" },
-            "datePublished": "2024-01-12",
-            "reviewBody": "Excellent service in Noida. They handled my credit card settlement through Lok Adalat efficiently. Highly recommended for debt relief.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/uttar-pradesh#article",
         "headline": "Strategic Loan Settlement Guide for Uttar Pradesh Borrowers",
         "description": "A comprehensive analysis of loan settlement laws, procedures, and legal help available in Uttar Pradesh, including UP Regulation of Money Lending Act and Lok Adalats.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/uttar-pradesh#webpage" }
       },
       {
@@ -266,7 +214,6 @@ export default function UttarPradeshLoanSettlementPage() {
                   { id: "drt-lucknow", title: "DRT Lucknow & Allahabad" },
                   { id: "anti-harassment-up", title: "Anti-Harassment Shield" },
                   { id: "process-roadmap", title: "5-Step Roadmap" },
-                  { id: "up-success-stories", title: "UP Success Stories" },
                   { id: "rebuilding-credit", title: "CIBIL Recovery in UP" },
                   { id: "bank-office-insights", title: "Bank Zonal Insights" },
                   { id: "our-commitment", title: "Our Commitment" },
@@ -344,34 +291,7 @@ export default function UttarPradeshLoanSettlementPage() {
               <p>The fourth step is **Settlement Verification**. We never ask you to pay the bank until we have a formal, authenticated settlement letter on the bank's letterhead. We check for clauses that might leave you liable in the future. The final step is **Execution and No Dues**. Once the payment is made, we ensure that the bank issues a final 'No Dues Certificate' and updates the credit bureaus. This completes your journey from a debt victim to a debt-free citizen.</p>
             </section>
 
-            <section id="up-success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Uttar Pradesh Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have helped over 1,800+ individuals and families across Uttar Pradesh reclaim their lives. Here are a few stories of resilience.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">R</div>
-                    <div>
-                      <h3 className="font-bold">Rajesh Kumar</h3>
-                      <p className="text-xs text-gray-500">Lucknow, UP</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I had a personal loan of 8 lakhs and lost my job in the auto sector. SettleLoans helped me get a 65% waiver. They stopped the agents from coming to my house in Hazratganj. I am finally debt free."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹5.2 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">P</div>
-                    <div>
-                      <h4 className="font-bold">Priyanka Singh</h4>
-                      <p className="text-xs text-gray-500">Noida, UP</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"My credit card bills were over 5 lakhs and I was paying 20k only in interest every month. SettleLoans negotiated through the Lok Adalat. I settled the whole thing for 1.5 lakhs. Best decision ever."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: ACCOUNT CLOSED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="rebuilding-credit" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">CIBIL Score Recovery in Uttar Pradesh: Life After Settlement</h2>
@@ -464,10 +384,6 @@ export default function UttarPradeshLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>
                        <span className="text-xs font-bold">Local Legal Presence in Lucknow</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF]">✓</span>
-                       <span className="text-xs font-bold">1800+ UP Case Success Stories</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>

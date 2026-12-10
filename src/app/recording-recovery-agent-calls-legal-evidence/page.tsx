@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "How to Record Recovery Agent Calls for Court Evidence: Legal Admissibility, Section 65B Certificate & Harassment Protection",
       "description": "An exhaustive manual for distressed borrowers on recording abusive collection calls, archiving home surveillance video, drafting statutory Section 65B certificates, and using digital proof in court cases.",
       "image": "https://www.settleloans.in/images/infographics/recording-recovery-agent-calls-legal-evidence.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recording-recovery-agent-calls-legal-evidence#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recording-recovery-agent-calls-legal-evidence#service",
-      "name": "SettleLoans - Digital Evidence Authentication & Debt Settlement Advisory",
-      "description": "Strategic legal advisory providing electronic evidence forensics, Section 65B/63 BSA certification, criminal harassment defense, and structured One-Time Settlement (OTS) talks.",
-      "url": "https://www.settleloans.in/recording-recovery-agent-calls-legal-evidence",
-      "image": "https://www.settleloans.in/images/infographics/recording-recovery-agent-calls-legal-evidence.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2460",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Sen"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "A third-party recovery agency was calling my office desk and issuing death threats for a defaulted unsecured credit line. SettleLoans guided me on recording the calls with timestamps, drafted a flawless Section 65B affidavit, and filed a criminal complaint under Section 506 IPC. The bank recalled the agency immediately and settled for 52% of principal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavitha Ranganathan"
-          },
-          "datePublished": "2026-07-09",
-          "reviewBody": "Recovery agents barged into my apartment building and shouted obscenities at my elderly mother. We extracted our apartment CCTV video and WhatsApp threats. SettleLoans advocates authenticated the footage under Section 63 BSA and submitted an emergency petition to the District Magistrate. The harassment stopped within 24 hours.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitava Ghosh"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "I recorded 14 abusive recovery calls but was worried they would not hold up in court. Ashish Jhangra and his team converted the audio files into court-admissible electronic exhibits with device hash verification. The bank legal team dropped all legal notices and granted an official No Dues Certificate upon settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "The detailed instructions on exporting WhatsApp chats with full media and preserving device metadata gave us overwhelming leverage against a predatory fintech lender. Outstanding legal precision and complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -312,21 +206,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -420,7 +300,7 @@ export default function RecordingRecoveryAgentCallsLegalEvidencePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -717,7 +597,7 @@ export default function RecordingRecoveryAgentCallsLegalEvidencePage() {
                 8. Escalation to RBI Ombudsman &amp; Remittance Safeguards
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under the RBI Integrated Ombudsman Scheme, 2021, commercial banks and NBFCs face stringent scrutiny. Submitting time-stamped call recordings alongside customer service complaints forces internal grievance cells to halt recovery activity.</p>
+                Under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026), commercial banks and NBFCs face stringent scrutiny. Submitting time-stamped call recordings alongside customer service complaints forces internal grievance cells to halt recovery activity.</p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Once the lender agrees to transition from hostile recovery to an amicable One-Time Settlement (OTS), borrowers must ensure rigorous adherence to settlement remittance protocols:
               </p>
@@ -738,7 +618,7 @@ export default function RecordingRecoveryAgentCallsLegalEvidencePage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">3. Stamped NDC &amp; CIBIL Update</p>
-                    <p className="text-slate-600">Obtain the stamped No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60, and ensure CIBIL reflects the settled closure.</p>
+                    <p className="text-slate-600">Obtain a stamped No Dues Certificate in writing (no RBI rule sets a deadline for unsecured loans; RBI Circular RBI/2023-24/60 covers only property documents on secured loans), and ensure CIBIL reflects the settled closure.</p>
                   </div>
                 </div>
               </div>
@@ -781,7 +661,7 @@ export default function RecordingRecoveryAgentCallsLegalEvidencePage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Integrated Ombudsman</td>
-                      <td>RBI Ombudsman Scheme, 2021</td>
+                      <td>RBI Integrated Ombudsman Scheme, 2026</td>
                       <td>Recommended for rapid disposal</td>
                       <td>Institutional penalty &amp; relief</td>
                       <td>Direct regulatory pressure on bank management</td>
@@ -918,7 +798,7 @@ export default function RecordingRecoveryAgentCallsLegalEvidencePage() {
                   Police Complaint Against Recovery Agents
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

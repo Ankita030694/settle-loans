@@ -54,37 +54,11 @@ export default function SettleDebtForLessPage() {
         "@id": "https://www.settleloans.in/faqs/how-to-settle-debt-for-less#article",
         "headline": "How to Settle Debt for Less in India: The 2024-25 Masterclass",
         "description": "Expert advice on negotiating with Indian banks to settle debts for significantly lower amounts while staying legally protected.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Debt Recovery Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/how-to-settle-debt-for-less#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/how-to-settle-debt-for-less#service",
-        "name": "How to Settle Debt Guide",
-        "description": "Expert advice on negotiating with Indian banks to settle debts for significantly lower amounts.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1560"
-        }
       },
       {
         "@type": "FAQPage",
@@ -95,7 +69,7 @@ export default function SettleDebtForLessPage() {
             "name": "Can I really settle my debt for less than I owe?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, it is possible. Banks often agree to settle for 30% to 60% of the total outstanding amount if they believe the borrower is in genuine financial distress and cannot pay the full amount."
+              "text": "Yes, it is possible. Banks often agree to settle for 30% to 60% of the total outstanding amount if they believe the borrower is in genuine financial distress and cannot pay the full amount. The amount depends on the lender and your case, and nothing is guaranteed."
             }
           },
           {
@@ -368,7 +342,7 @@ export default function SettleDebtForLessPage() {
                    </div>
                    <div className="flex gap-4">
                       <span className="text-[#1F5EFF] text-2xl font-black">03</span>
-                      <p className="text-sm">We guarantee that every settlement letter is authentic and the NDC is final.</p>
+                      <p className="text-sm">We verify that every settlement letter is authentic and check that the NDC is final.</p>
                    </div>
                    <div className="flex gap-4">
                       <span className="text-[#1F5EFF] text-2xl font-black">04</span>

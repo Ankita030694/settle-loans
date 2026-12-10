@@ -124,18 +124,8 @@ export default function SbiPersonalLoanEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/sbi-personal-loan-emi-bounce-charges#article",
         "headline": "SBI Personal Loan & Xpress Credit EMI Bounce Charges (Verified Schedule)",
         "description": "Complete salaried guide to State Bank of India (SBI) Xpress Credit personal loan SI/NACH bounce fees (Rs. 250 + GST), tiered penal charges, salary holds, and settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

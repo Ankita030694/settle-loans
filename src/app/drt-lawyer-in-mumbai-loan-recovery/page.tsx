@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Expert DRT lawyers in Mumbai for debt recovery defense. Representing borrowers in DRT Mumbai & Vashi for SARFAESI stays and DRAT appeals.',
     url: 'https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery',
     type: "article",
-    images: ['https://www.settleloans.in/images/mumbai-drt-lawyer.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'DRT Lawyer in Mumbai for Loan Recovery Defense',
     description: 'Expert DRT lawyers in Mumbai for debt recovery defense. Representing borrowers in DRT Mumbai & Vashi for SARFAESI stays and DRAT appeals.',
-    images: ['https://www.settleloans.in/images/mumbai-drt-lawyer.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,35 +34,11 @@ export default function MumbaiDrtLawyerPage() {
                 "@id": "https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery#article",
                 "headline": "Best DRT Lawyer in Mumbai for Loan Recovery Defense & SARFAESI Cases",
                 "description": "Expert DRT lawyers in Mumbai for debt recovery defense. We represent borrowers in DRT 1, 2, and 3 Mumbai and Vashi. Specialized in SARFAESI stays and DRAT appeals.",
-                "image": "https://www.settleloans.in/images/mumbai-drt-lawyer.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery#product",
-                "name": "Mumbai DRT Legal Defense Service",
-                "description": "Comprehensive legal representation in Mumbai Debt Recovery Tribunals for NPA borrowers and businesses.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Mehta" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans helped us get an interim stay in DRT 2 Mumbai within 3 days. Their understanding of Mumbai's property valuation nuances is exceptional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -81,8 +57,7 @@ export default function MumbaiDrtLawyerPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "DRT Lawyer Mumbai", "item": "https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery" }
+                    { "@type": "ListItem", "position": 2, "name": "DRT Lawyer Mumbai", "item": "https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery" }
                 ]
             }
         ]
@@ -98,7 +73,6 @@ export default function MumbaiDrtLawyerPage() {
         { id: "property-valuation-disputes", title: "Valuation Disputes" },
         { id: "stay-order-strategies", title: "How to Get Stay Orders" },
         { id: "ots-negotiation", title: "OTS Strategies in Mumbai" },
-        { id: "success-stories", title: "Mumbai Case Success" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -379,52 +353,7 @@ export default function MumbaiDrtLawyerPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Mumbai Case Success History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram Mehta",
-                                        loc: "Colaba, Mumbai",
-                                        outcome: "Auction Stayed",
-                                        story: "An ARC tried to auction a Nariman Point office based on an old evaluation. SettleLoans identified the jurisdictional error between DRT 1 and 2 and secured a stay within 48 hours."
-                                    },
-                                    {
-                                        name: "Sunil G.",
-                                        loc: "Thane",
-                                        outcome: "60% Debt Waiver",
-                                        story: "The bank had misused personal guarantees. We challenged the 13(2) notice in DRT 3 Mumbai, leading to a massive settlement and recovery of the property."
-                                    },
-                                    {
-                                        name: "Priya R.",
-                                        loc: "Vashi, Navi Mumbai",
-                                        outcome: "Illegal Possession Halted",
-                                        story: "The bank obtained a Section 14 order without proper BMC disclosure. We filed a technical stay in DRT 3 and successfully reversed the possession notice."
-                                    },
-                                    {
-                                        name: "Ramesh K.",
-                                        loc: "Andheri, Mumbai",
-                                        outcome: "OTS Secured",
-                                        story: "The bank was charging penal interest compounding. Our forensic audit identified a ₹12 Lakh error, forcing the bank to settle for 50% of the principal."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">DRT Mumbai & Loan Recovery FAQs</h2>

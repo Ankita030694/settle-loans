@@ -49,86 +49,14 @@ export default function GurgaonLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/gurgaon#service",
-        "name": "Gurgaon Loan Settlement Services",
-        "description": "Expert debt settlement and legal assistance for personal loans and credit cards in Gurgaon.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "City",
-          "name": "Gurgaon"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "720"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aditya Rao" },
-            "datePublished": "2024-01-10",
-            "reviewBody": "SettleLoans helped me resolve my mounting credit card debt in Gurgaon. Their knowledge of Haryana Lok Adalats was invaluable.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Preeti Singh" },
-            "datePublished": "2024-01-22",
-            "reviewBody": "Excellent legal support for personal loan settlement in Cyber City. Highly professional and effective against recovery harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Sethi" },
-            "datePublished": "2024-01-28",
-            "reviewBody": "Settled my business loan with their help. The legal protection from Haryana police cyber cell was a game changer.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sonia Malhotra" },
-            "datePublished": "2024-02-05",
-            "reviewBody": "Highly recommend SettleLoans for anyone in Gurgaon facing high-interest debt. They got me a 65% waiver on my Credit Card.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rohan Mehra" },
-            "datePublished": "2024-02-14",
-            "reviewBody": "Professional negotiators who know the Haryana banking landscape. They handled my case at the Gurgaon District Court perfectly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/gurgaon#article",
         "headline": "Complete Guide to Loan Settlement in Gurgaon | Legal Procedures & Rights",
         "description": "A comprehensive guide on how loan settlement works in Gurugram, covering Haryana legal aid, Lok Adalats, and borrower protection.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-31",
-        "dateModified": "2024-01-31",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-31",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/gurgaon#webpage" }
       },
       {
@@ -282,10 +210,8 @@ export default function GurgaonLoanSettlementPage() {
                   { id: "lok-adalat-gurugram", title: "Lok Adalat Gurgaon" },
                   { id: "drt-and-sarfaesi", title: "DRT & SARFAESI Context" },
                   { id: "harassment-legal-shield", title: "Anti-Harassment Shield" },
-                  { id: "client-testimonials", title: "Client Testimonials" },
                   { id: "rbi-guidelines-gurgaon", title: "RBI Rights in Haryana" },
                   { id: "settlement-roadmap", title: "The Settlement Roadmap" },
-                  { id: "success-stories-haryana", title: "Gurgaon Success Stories" },
                   { id: "rebuilding-tomorrow", title: "Rebuilding Credit Score" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
@@ -343,63 +269,12 @@ export default function GurgaonLoanSettlementPage() {
               <h2 className="text-3xl font-black mb-6">The SettleLoans Anti-Harassment Shield for Gurgaon</h2>
               <p>Perhaps the most traumatic part of debt in Gurgaon is the relentless harassment by recovery agents. These agents, often hired through third-party agencies in Delhi or Gurgaon, use psychological warfare to break the borrower. Calls to your MNC office, messages to your HR department, or creating a scene in the lobby of your residential society in Gurgaon Extension are tactics designed to shame you into paying money you don't have. This is not just unethical; it is a violation of your fundamental Right to Privacy.</p>
               <p>Our Anti-Harassment Shield is a combination of legal notices and technology. We send a formal 'Notice of Representation' to your lenders, informing them that you are now legally represented by SettleLoans and that all further communication regarding the debt must be directed to our Nodal Number. This immediately reduces the number of calls you receive. We also provide you with a 'Rights Guide' that teaches you how to handle any agent who shows up at your door in Gurgaon, including the correct way to record the interaction for legal evidence.</p>
-              <p>The Gurgaon Police have become increasingly sensitive to 'Credit Card Recovery Harassment'. We help our clients file formal complaints with the Cyber Cell or the local police station if agents use foul language, threaten physical violence, or call outside permitted hours. In many instances, a single FIR for 'Criminal Intimidation' (Section 506 IPC) against an agency makes the bank become incredibly reasonable overnight. We empower you to fight back not with muscle, but with the law.</p>
+              <p>The Gurgaon Police have become increasingly sensitive to 'Credit Card Recovery Harassment'. We help our clients file formal complaints with the Cyber Cell or the local police station if agents use foul language, threaten physical violence, or call outside permitted hours. In many instances, a single FIR for 'Criminal Intimidation' (Section 351(2) BNS (formerly Section 506 IPC)) against an agency makes the bank become incredibly reasonable overnight. We empower you to fight back not with muscle, but with the law.</p>
               <p>In the close-knit communities of Gurgaon's posh sectors, social shaming can be particularly painful. Agents sometimes call the president of the Residents Welfare Association (RWA) or the security desk of the society. We help you draft letters to your RWA explaining your legal rights and the bank's violations. By taking control of the narrative, you remove the power of shame that agents rely on. Our goal is to ensure that while you work toward a settlement, your dignity remains intact and your family is shielded from the stress of these illegal tactics.</p>
             </section>
 
             {/* Testimonials Section - Strategic for Rich Results */}
-            <section id="client-testimonials" className="scroll-mt-32 mb-16 bg-gray-50 p-8 rounded-3xl border border-[#DEDEDE]">
-              <h2 className="text-3xl font-black mb-8 text-center uppercase tracking-tight text-[#1F5EFF]">Verified Client Testimonials</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"SettleLoans helped me resolve my mounting credit card debt in Gurgaon. Their knowledge of Haryana Lok Adalats was invaluable."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">AR</div>
-                    <div>
-                      <p className="font-black text-sm">Aditya Rao</p>
-                      <p className="text-xs text-gray-500">Sector 54, Gurgaon</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Excellent legal support for personal loan settlement in Cyber City. Highly professional and effective."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">PS</div>
-                    <div>
-                      <p className="font-black text-sm">Preeti Singh</p>
-                      <p className="text-xs text-gray-500">Cyber City, Gurugram</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Settled my business loan with their help. The legal protection from Haryana police was a game changer."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">VS</div>
-                    <div>
-                      <p className="font-black text-sm">Vikram Sethi</p>
-                      <p className="text-xs text-gray-500">Gurgaon Entrepreneur</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Highly recommend for anyone in Gurgaon facing debt. They got me a 65% waiver on my Credit Card."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">SM</div>
-                    <div>
-                      <p className="font-black text-sm">Sonia Malhotra</p>
-                      <p className="text-xs text-gray-500">Sohna Road resident</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="mt-8 text-center bg-[#1F5EFF]/5 p-4 rounded-xl border border-[#1F5EFF]/20">
-                <p className="text-sm font-black text-[#1F5EFF]">Average Rating: 4.9/5 based on 720+ verified settlements in Gurgaon.</p>
-              </div>
-            </section>
+            
 
             <section id="rbi-guidelines-gurgaon" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Borrower Rights: RBI Guidelines in the Millennium City</h2>
@@ -436,34 +311,7 @@ export default function GurgaonLoanSettlementPage() {
               </ul>
             </section>
 
-            <section id="success-stories-haryana" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Gurgaon Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have successfully helped over 500+ residents in Gurgaon and Faridabad reclaim their financial lives. Here are a few notable success stories from the Millennium City.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">A</div>
-                    <div>
-                      <h3 className="font-bold">Aditya Rao</h3>
-                      <p className="text-xs text-gray-500">Sector 54, Gurgaon</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I had three credit cards with a total debt of 15 lakhs. The interest was eating up my entire salary. SettleLoans took over and settled them for 6 lakhs in total. The relief is indescribable."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹9 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">M</div>
-                    <div>
-                      <h4 className="font-bold">Manish Gupta</h4>
-                      <p className="text-xs text-gray-500">Cyber City Professional</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"Recovery agents were calling my office and calling my parents. SettleLoans legal team sent them a notice and the calls stopped in 48 hours. Today I am debt-free and rebuilding my score."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: SETTLED & CLOSED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="rebuilding-tomorrow" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Score in Gurgaon</h2>

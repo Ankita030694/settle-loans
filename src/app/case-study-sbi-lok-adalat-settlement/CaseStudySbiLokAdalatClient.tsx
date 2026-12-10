@@ -813,7 +813,7 @@ export default function CaseStudySbiLokAdalatClient() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   SBI Personal Loan Settlement Guide
@@ -867,7 +867,7 @@ export default function CaseStudySbiLokAdalatClient() {
                   No Dues Certificate After Settlement
                 </Link>
                 <Link
-                  href="/case-study-hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Loan Settlement Case Study

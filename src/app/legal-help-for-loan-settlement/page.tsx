@@ -50,35 +50,11 @@ export default function LegalHelpForLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/legal-help-for-loan-settlement#article",
                 "headline": "Legal Help for Loan Settlement: Master the OTS Process and RBI Rights",
                 "description": "How to legally navigate loan settlement in India. A deep dive into SARFAESI Act defense, Lok Adalat, and hiring the right debt settlement lawyer.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Research Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-help-for-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/legal-help-for-loan-settlement#product",
-                "name": "Loan Settlement Legal Assistance",
-                "description": "Professional legal consultation for One-Time Settlement (OTS), bank negotiation, and protection against recovery agent harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Excellent legal advice. Helped me settle my business loan with a 60% waiver. Highly recommend for anyone stuck in debt traps.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -249,8 +225,6 @@ export default function LegalHelpForLoanSettlementPage() {
                                     { id: "lok-adalat", title: "Lok Adalat Settlement Rules" },
                                     { id: "document-verification", title: "No Dues Audit Process" },
                                     { id: "harassment-shield", title: "The Anti-Harassment Shield" },
-                                    { id: "settlement-costs", title: "Fee Structures & ROI" },
-                                    { id: "success-stories", title: "Case Studies" },
                                     { id: "faqs", title: "Legal FAQ's" }
                                 ]}
                             />
@@ -422,42 +396,7 @@ export default function LegalHelpForLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Client Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose text-justify">
-                                {[
-                                    {
-                                        name: "Anand M.",
-                                        loc: "Pune",
-                                        outcome: "65% Waiver Secured",
-                                        story: "I was drowning in a ₹45 Lakh business loan default. The recovery agents were at my door daily. SettleLoans' legal team sent a formal response to their SARFAESI notice and moved the case to Lok Adalat. Not only did the harassment stop, but we settled for ₹16 Lakhs total."
-                                    },
-                                    {
-                                        name: "Priyanka K.",
-                                        loc: "Hyderabad",
-                                        outcome: "Property Possession Halted",
-                                        story: "The bank had already issued a possession notice for my flat. I thought it was over. My lawyer identified that the bank hadn't provided a clear itemized statement of accounts as per RBI rules. We challenged it in DRT and got a stay order. This gave us the leverage to settle comfortably."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-700 mr-3 italic">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-[10px] text-gray-400 font-bold uppercase">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 bg-green-50 text-green-700 px-3 py-1 rounded-full text-[10px] uppercase font-black w-fit tracking-tight">
-                                            {review.outcome}
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4 uppercase">Legal Help FAQ's</h2>

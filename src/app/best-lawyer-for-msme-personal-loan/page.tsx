@@ -17,13 +17,13 @@ export const metadata: Metadata = {
     description: 'Expert MSME legal counsel for business loan disputes, payment recovery under MSMED Act 2006, and SARFAESI defense for small business owners in India.',
     url: 'https://www.settleloans.in/best-lawyer-for-msme-personal-loan',
     type: "article",
-    images: ['https://www.settleloans.in/images/msme-loan-defense.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for MSME Personal Loan Disputes & Relief',
     description: 'Expert MSME legal counsel for business loan disputes, payment recovery under MSMED Act 2006, and SARFAESI defense for small business owners in India.',
-    images: ['https://www.settleloans.in/images/msme-loan-defense.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -36,42 +36,11 @@ export default function MSMELoanLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-msme-personal-loan#article",
                 "headline": "Best Lawyer for MSME Personal Loan Disputes & Recovery (2025 Guide)",
                 "description": "Expert MSME legal counsel for business loan disputes, payment recovery under MSMED Act 2006, and SARFAESI defense for small business owners in India.",
-                "image": "https://www.settleloans.in/images/msme-loan-defense.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-msme-personal-loan" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-msme-personal-loan#product",
-                "name": "MSME Legal Defense & Recovery Service",
-                "description": "Expert legal services for MSMEs including payment recovery, business loan settlement, and SARFAESI defense.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Sethi" },
-                        "datePublished": "2024-01-22",
-                        "reviewBody": "SettleLoans helped us recover our 40-lakh pending payment using the MSME Facilitation Council. Their expertise in MSMED Act is unmatched.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera Exports" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Excellent defense against a SARFAESI notice on our factory premises. We managed to get a fair restructuring plan.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -117,7 +86,6 @@ export default function MSMELoanLawyerPage() {
         { id: "director-liability", title: "Director Liability" },
         { id: "budget-2025", title: "2025 Budget Impact" },
         { id: "restructuring", title: "Loan Restructuring" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -362,42 +330,7 @@ export default function MSMELoanLawyerPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Indotech Pvt Ltd",
-                                        loc: "Pune",
-                                        outcome: "₹1.4 Cr Recovered",
-                                        story: "An MNC was withholding our payments for 8 months. SettleLoans used the MSME Facilitation Council to not only get our 1.4 Cr but also forced the buyer to pay 22 Lakhs in penal interest."
-                                    },
-                                    {
-                                        name: "Suresh Textile Mill",
-                                        loc: "Surat",
-                                        outcome: "Auction Halted",
-                                        story: "The bank tried to auction our mill during a temporary slump. SettleLoans found 3 technical errors in the possession notice and got a High Court stay, eventually leading to a 5-year restructuring."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-20">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12">Expert MSME Legal FAQ</h2>
@@ -441,7 +374,7 @@ export default function MSMELoanLawyerPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Get a transparent assessment of your options from our team.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

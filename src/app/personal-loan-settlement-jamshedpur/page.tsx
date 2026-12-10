@@ -108,12 +108,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Personal Loan Settlement in Jamshedpur",
           "item": "https://www.settleloans.in/personal-loan-settlement-jamshedpur"
         }
@@ -125,140 +119,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement in Jamshedpur: Legal OTS Guide for Industrial Workers & MSMEs",
       "description": "An authoritative legal roadmap for steel plant employees, automotive engineers, and Adityapur MSME vendors facing personal loan and credit card defaults in Jamshedpur and Tatanagar.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-jamshedpur.jpg",
-      "datePublished": "2026-09-05T12:00:00+05:30",
-      "dateModified": "2026-09-05T12:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-jamshedpur#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-jamshedpur#service",
-      "name": "SettleLoans - Loan Settlement Services in Jamshedpur",
-      "description": "Specialized advocate-led debt settlement, legal notice defense, and RBI OTS negotiation for personal loans, credit card balances, and unsecured business credit lines across Jamshedpur, Tatanagar, and Adityapur.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-jamshedpur",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-jamshedpur.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Sakchi Commercial Hub, Straight Mile Road",
-        "addressLocality": "Jamshedpur",
-        "addressRegion": "Jharkhand",
-        "postalCode": "831001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Sharma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I work as a mechanical supervisor in a Tata Steel vendor unit in Jamshedpur. When overtime stopped, I defaulted on my ₹13 Lakhs personal loan across two banks. Recovery agents harassed my family in Kadma. SettleLoans advocates issued legal cease-and-desist notices, invoked Section 60 CPC wage protections, and negotiated a 55% OTS waiver. I received my authentic No Dues Certificate within three weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sengupta"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Our auto-ancillary machining unit in Adityapur faced severe payment delays from OEM buyers, leaving me with ₹24 Lakhs in credit card and personal credit lines. SettleLoans represented our case before bank zonal recovery committees using audited balance sheets. They secured a 58% compromise settlement with structured instalments, protecting our machinery and enterprise assets.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Verma"
-          },
-          "datePublished": "2026-06-21",
-          "reviewBody": "I received Section 138 NI Act summons from the Sakchi Civil Court for bounced cheques on a personal loan. SettleLoans advocates represented me, secured bail smoothly, and moved the case to the National Lok Adalat organized by DLSA East Singhbhum. The debt was settled at a 50% discount and all court cases were permanently dismissed.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikram Soren"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "Unregistered recovery agents kept showing up at my residence in Bistupur and calling my relatives. SettleLoans stepped in immediately, filed a formal complaint with the Banking Ombudsman, and took over all bank communications. They closed my ₹9 Lakhs loan for ₹4.1 Lakhs and cleared my account record.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-jamshedpur#faq",
@@ -357,7 +227,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
     { id: 'infographic-resolution-blueprint', title: '5. Jamshedpur Debt Resolution Blueprint' },
     { id: 'tailored-resolution-strategies', title: '6. Strategies for Steel Staff & MSME Vendors' },
     { id: 'legal-defense-lok-adalat', title: '7. Sec 138, Sec 25 PSSA & Lok Adalat Defense' },
-    { id: 'sanction-letter-forensics-ndc', title: '8. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc', title: '8. Sanction Letter Forensics & Written NDC' },
     { id: 'cibil-score-rehabilitation-matrix', title: '9. CIBIL Trajectory & Score Rehabilitation' },
     { id: 'company-resolution-section', title: '10. Why Jamshedpur Trusts SettleLoans' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -485,7 +355,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -563,7 +433,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Guaranteed ₹0 NDC Closure:</strong> Every negotiated settlement guarantees a bank sanction letter and an RBI-mandated zero-balance No Dues Certificate within 30 days.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -609,7 +479,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
                 Understanding the judicial hierarchy of East Singhbhum is essential for resolving debt disputes. In Jamshedpur, bank litigation begins before the District and Sessions Court at Sakchi. Lenders frequently file complaints under Section 138 of the Negotiable Instruments Act for bounced cheques, or Section 25 of the Payment and Settlement Systems Act for failed electronic mandates. These matters are heard by Judicial Magistrate First Class benches at Sakchi Civil Court.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Summary civil suits under Order 37 of the Code of Civil Procedure are also instituted in Sakchi for debt recovery. However, when unpaid debt exceeds twenty lakh rupees, legal jurisdiction transfers entirely to the Debts Recovery Tribunal (DRT) in Ranchi under the Recovery of Debts and Bankruptcy Act. Constitutional writ petitions and Section 482 CrPC quashing petitions against unlawful harassment are heard by the High Court of Jharkhand at Ranchi.
+                Summary civil suits under Order 37 of the Code of Civil Procedure are also instituted in Sakchi for debt recovery. However, when unpaid debt exceeds twenty lakh rupees, legal jurisdiction transfers entirely to the Debts Recovery Tribunal (DRT) in Ranchi under the Recovery of Debts and Bankruptcy Act. Constitutional writ petitions and Section 528 BNSS (formerly Section 482 CrPC) quashing petitions against unlawful harassment are heard by the High Court of Jharkhand at Ranchi.
               </p>
 
               {/* Comprehensive Jharkhand Court Matrix Table */}
@@ -649,8 +519,8 @@ export default function PersonalLoanSettlementJamshedpurPage() {
                     <tr>
                       <td className="font-bold text-slate-900">High Court of Jharkhand</td>
                       <td>Doranda Bench, Ranchi</td>
-                      <td>Writ Petitions, Section 482 CrPC Quashing</td>
-                      <td>Constitution of India, CrPC 1973</td>
+                      <td>Writ Petitions, Section 528 BNSS (formerly Section 482 CrPC) Quashing</td>
+                      <td>Constitution of India, BNSS 2023 (formerly CrPC 1973)</td>
                       <td>Enforce fundamental rights against illegal coercion and unlawful police summons.</td>
                     </tr>
                     <tr>
@@ -847,13 +717,13 @@ export default function PersonalLoanSettlementJamshedpurPage() {
                 <span>8. Sanction Letter Forensics &amp; Zero-Balance Compliance</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                OTS Sanction Letter Forensics &amp; Zero-Balance NDC Mandate
+                OTS Sanction Letter Forensics &amp; Written Zero-Balance NDC
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Settling a loan without legal verification carries serious financial risks. Unscrupulous recovery agents sometimes issue fake compromise letters on forged letterheads, taking payments that banks later dispute. SettleLoans verifies every settlement document before advising client disbursement.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Our advocates ensure the settlement letter originates from the bank official loan portal, displays valid reference numbers, and bears the authorized signature of a Chief Manager or Zonal Head. The letter must state that the agreed sum constitutes full settlement and that all legal cases will be dismissed. Payments are made directly to the loan account via RTGS or NEFT. Under RBI directives, lenders must issue the zero-balance No Dues Certificate within thirty days, subject to a ₹5,000 daily penalty for non-compliance.
+                Our advocates ensure the settlement letter originates from the bank official loan portal, displays valid reference numbers, and bears the authorized signature of a Chief Manager or Zonal Head. The letter must state that the agreed sum constitutes full settlement and that all legal cases will be dismissed. Payments are made directly to the loan account via RTGS or NEFT. No RBI rule sets a No Dues Certificate deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so the letter itself should commit to issuing the zero-balance NDC.
               </p>
             </section>
 
@@ -1138,7 +1008,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Guaranteed ₹0 NDC Issuance:</strong> We monitor compliance until the bank issues your No Dues Certificate.</span>
+                  <span><strong>NDC Follow-Up:</strong> We monitor compliance until the bank issues your No Dues Certificate.</span>
                 </li>
               </ul>
             </div>

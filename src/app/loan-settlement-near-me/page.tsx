@@ -37,42 +37,11 @@ export default function LoanSettlementNearMePage() {
                 "@id": "https://www.settleloans.in/loan-settlement-near-me#article",
                 "headline": "Loan Settlement Near Me: How to Find Reliable Debt Resolution in India",
                 "description": "Discover how to locate reputable loan settlement companies and lawyers near your location. A comprehensive guide to local debt relief laws and strategies.",
-                "author": { "@type": "Organization", "name": "SettleLoans Local Research Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-near-me#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-settlement-near-me#product",
-                "name": "Localized Loan Settlement Advisory",
-                "description": "Professional debt resolution and legal protection services available across all major Indian cities.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun P." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Finding a local expert in Delhi was tough until I found SettleLoans. They managed my bank negotiations right here in Connaught Place.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera J." },
-                        "datePublished": "2024-01-30",
-                        "reviewBody": "SettleLoans helped me with my credit card debt in Mumbai. Their lawyers knew the local branch managers and settled for 40%.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -152,7 +121,6 @@ export default function LoanSettlementNearMePage() {
                                     { id: "legal-buffering", title: "Local Legal Defense" },
                                     { id: "rights", title: "Your Rights as a Borrower" },
                                     { id: "cibil-impact", title: "Credit Score Recovery" },
-                                    { id: "success-stories", title: "Local Success Stories" },
                                     { id: "state-links", title: "All States & UTs" },
                                     { id: "checklist", title: "Selection Checklist" },
                                     { id: "faqs", title: "Local Search FAQs" }
@@ -331,58 +299,7 @@ export default function LoanSettlementNearMePage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter">Locally Sourced Success</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Deepak R.",
-                                        loc: "Pune",
-                                        type: "Personal Loan",
-                                        outcome: "45% Settlement Secured",
-                                        story: "Finding SettleLoans near me in Pune was a lifesaver. I was being hounded for a 12 Lakh loan. Their local team handled the agents and settled the whole thing for 5.4 Lakhs fairly quickly."
-                                    },
-                                    {
-                                        name: "Sumi T.",
-                                        loc: "Kolkata",
-                                        type: "Credit Card Debt",
-                                        outcome: "Stopped Harassment",
-                                        story: "The agents were calling my office every day. SettleLoans' legal notice stopped them immediately. We had a Face-to-Face meeting at the Salt Lake branch and closed the file for 35% of the total dues."
-                                    },
-                                    {
-                                        name: "Rahul G.",
-                                        loc: "Chandigarh",
-                                        type: "Business Loan",
-                                        outcome: "Factory Saved",
-                                        story: "My small unit was about to be auctioned. Finding a settlement specialist near me helped us file a timely DRT stay. We eventually reached a compromise that allowed me to keep the factory running."
-                                    },
-                                    {
-                                        name: "Anjali K.",
-                                        loc: "Chennai",
-                                        type: "Education Loan",
-                                        outcome: "Legal Buffer Success",
-                                        story: "The bank was threatening my elderly parents at home. SettleLoans stepped in and acted as my authorized representative. They handled all calls and secured a manageable settlement plan over 6 months."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="state-links" className="scroll-mt-32 mb-16 mt-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Serving Every Corner of India</h2>
@@ -505,36 +422,36 @@ export default function LoanSettlementNearMePage() {
                         <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center tracking-tighter uppercase">Localities We Serve Across India</h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
                             {[
-                                { state: "Andhra Pradesh", href: "/loan-settlement/andhra-pradesh", cities: "Anantapur, Guntur, Kakinada, Nellore, Rajahmundry, Tirupati, Vijayawada, Visakhapatnam", review: { name: "Ramesh B.", text: "Settled my 5 Lakh loan in Vijayawada with a 65% discount. Legal team was very professional." } },
-                                { state: "Arunachal Pradesh", href: null, cities: "Itanagar, Naharlagun, Pasighat, Tawang, Ziro", review: { name: "Dorjee T.", text: "Prompt response for my personal loan settlement in Itanagar. Highly recommended." } },
-                                { state: "Assam", href: "/loan-settlement/assam", cities: "Guwahati, Dibrugarh, Jorhat, Nagaon, Silchar, Tinsukia", review: { name: "Sumit D.", text: "Cleared my credit card debt in Guwahati. The negotiation was handled exceptionally well." } },
-                                { state: "Bihar", href: "/loan-settlement/bihar", cities: "Arrah, Bhagalpur, Bihar Sharif, Darbhanga, Gaya, Muzaffarpur, Patna, Purnia", review: { name: "Manoj K.", text: "Received professional help for loan settlement in Patna. Very satisfied with the outcome." } },
-                                { state: "Chhattisgarh", href: "/loan-settlement/chhattisgarh", cities: "Bhilai, Bilaspur, Durg, Korba, Raipur, Rajnandgaon", review: { name: "Preeti S.", text: "Helped me stop recovery agent harassment in Raipur. Debt-free now!" } },
-                                { state: "Delhi", href: "/loan-settlement/delhi", cities: "Central Delhi, East Delhi, New Delhi, North Delhi, South Delhi, West Delhi", review: { name: "Amit G.", text: "Expert guidance in New Delhi. Settled my business loan for 40% of the total claim." } },
-                                { state: "Goa", href: "/loan-settlement/goa", cities: "Panaji, Margao, Vasco da Gama, Mapusa, Ponda", review: { name: "Anil P.", text: "Smooth settlement process in Panaji. The legal notice stopped all harassment." } },
-                                { state: "Gujarat", href: "/loan-settlement/gujarat", cities: "Ahmedabad, Bhavnagar, Gandhidham, Jamnagar, Junagadh, Rajkot, Surat, Vadodara", review: { name: "Hardik S.", text: "Best legal support in Ahmedabad for loan disputes. They know the RBI guidelines perfectly." } },
-                                { state: "Haryana", href: "/loan-settlement/haryana", cities: "Ambala, Faridabad, Gurugram, Hisar, Karnal, Panipat, Rohtak, Sonipat", review: { name: "Vikrant M.", text: "Resolved my personal loan default in Gurugram. Very efficient and transparent service." } },
-                                { state: "Himachal Pradesh", href: "/loan-settlement/himachal-pradesh", cities: "Shimla, Manali, Dharamshala, Solan, Mandi, Baddi", review: { name: "Sanjay T.", text: "Professional debt resolution in Shimla. They handled everything with the bank manager." } },
-                                { state: "Jharkhand", href: "/loan-settlement/jharkhand", cities: "Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, Deoghar", review: { name: "Deepak S.", text: "Highly effective in Ranchi. Settled my multiple credit cards with great discounts." } },
-                                { state: "Karnataka", href: "/loan-settlement/karnataka", cities: "Belagavi, Bengaluru, Davanagere, Hubli-Dharwad, Mangaluru, Mysuru, Shivamogga, Tumakuru", review: { name: "Vijay R.", text: "Excellent support in Bengaluru. The team helped me navigate a complex loan settlement." } },
-                                { state: "Kerala", href: "/loan-settlement/kerala", cities: "Thiruvananthapuram, Kochi, Kozhikode, Thrissur, Kollam, Palakkad", review: { name: "Thomas M.", text: "Peace of mind in Kochi. They took over all communication with the recovery wing." } },
-                                { state: "Madhya Pradesh", href: "/loan-settlement/madhya-pradesh", cities: "Bhopal, Indore, Gwalior, Jabalpur, Ujjain, Sagar, Dewas", review: { name: "Rahul V.", text: "Great experience in Indore. Settled my business loan during Lok Adalat with their help." } },
-                                { state: "Maharashtra", href: "/loan-settlement/maharashtra", cities: "Ahmednagar, Aurangabad, Jalgaon, Kalyan-Dombivli, Kolhapur, Mumbai, Nagpur, Nashik, Pune, Solapur, Thane", review: { name: "Suresh K.", text: "Mumbai team is exceptional. Handled my high-value debt settlement with ease." } },
-                                { state: "Manipur", href: null, cities: "Imphal, Bishnupur, Thoubal, Churachandpur", review: { name: "Ibomcha S.", text: "Very helpful guidance for borrowers in Imphal. Thank you for the support." } },
-                                { state: "Meghalaya", href: "/loan-settlement/meghalaya", cities: "Shillong, Tura, Jowai, Nongstoin", review: { name: "Ban P.", text: "Reliable legal aid in Shillong for loan default cases. Very supportive team." } },
-                                { state: "Mizoram", href: null, cities: "Aizawl, Lunglei, Champhai, Serchhip", review: { name: "Lal R.", text: "Appreciate the expert advice for settling debts in Aizawl. Highly recommended." } },
-                                { state: "Nagaland", href: null, cities: "Kohima, Dimapur, Mokokchung, Tuensang", review: { name: "Keyi T.", text: "Good professional services in Kohima. Helped resolve my banking issues." } },
-                                { state: "Odisha", href: "/loan-settlement/odisha", cities: "Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, Puri", review: { name: "Pratap J.", text: "Bhubaneswar team helped me get a huge discount from my credit card bank." } },
-                                { state: "Punjab", href: "/loan-settlement/punjab", cities: "Amritsar, Bathinda, Jalandhar, Ludhiana, Patiala, Mohali", review: { name: "Gurminder S.", text: "Best legal advice in Ludhiana for loan NPA cases. They saved my future." } },
-                                { state: "Rajasthan", href: "/loan-settlement/rajasthan", cities: "Ajmer, Alwar, Bikaner, Jaipur, Jodhpur, Kota, Udaipur", review: { name: "Mahendra R.", text: "Jaipur team handled my settlement professionally. No more harassment calls." } },
-                                { state: "Sikkim", href: null, cities: "Gangtok, Namchi, Gyalshing, Mangan", review: { name: "Tenzing L.", text: "Helpful debt relief guidance for individuals in Gangtok. Very transparent." } },
-                                { state: "Tamil Nadu", href: "/loan-settlement/tamil-nadu", cities: "Chennai, Coimbatore, Erode, Madurai, Salem, Tiruchirappalli, Tirunelveli, Tiruppur, Vellore", review: { name: "Karthik S.", text: "Chennai lawyers are experts in settlement math. Saved lakhs on my personal loan." } },
-                                { state: "Telangana", href: "/loan-settlement/telangana", cities: "Hyderabad, Karimnagar, Khammam, Nizamabad, Ramagundam, Warangal", review: { name: "Venkatesh Y.", text: "Top-notch service in Hyderabad. Settled my loan and cleared my CIBIL issues." } },
-                                { state: "Tripura", href: null, cities: "Agartala, Udaipur, Dharmanagar, Kailashahar", review: { name: "Biplab D.", text: "Needed help in Agartala and they provided clear, legal steps for settlement." } },
-                                { state: "Uttar Pradesh", href: "/loan-settlement/uttar-pradesh", cities: "Agra, Aligarh, Bareilly, Firozabad, Ghaziabad, Gorakhpur, Jhansi, Kanpur, Lucknow, Mathura, Meerut, Moradabad, Noida, Prayagraj, Saharanpur, Varanasi", review: { name: "Mohit T.", text: "Lucknow team is very active. Settled my bank loan with a 60% discount easily." } },
-                                { state: "Uttarakhand", href: "/loan-settlement/uttarakhand", cities: "Dehradun, Haridwar, Rishikesh, Haldwani, Roorkee, Kashipur", review: { name: "Pawan N.", text: "Helped me in Dehradun after my business failed. Very humane and professional." } },
-                                { state: "West Bengal", href: "/loan-settlement/west-bengal", cities: "Asansol, Bardhaman, Durgapur, Kolkata, Maheshtala, Rajpur Sonarpur, Siliguri", review: { name: "Joydeep B.", text: "Excellent negotiation in Kolkata. They stood ground against a very aggressive bank." } },
-                                { state: "Union Territories", href: null, cities: "Andaman & Nicobar Islands, Chandigarh, Dadra & Nagar Haveli and Daman & Diu, Jammu & Kashmir, Ladakh, Lakshadweep, Puducherry", review: { name: "Shivani M.", text: "Resolved my debt issues in Chandigarh. The legal support was invaluable." } }
+                                { state: "Andhra Pradesh", href: "/loan-settlement/andhra-pradesh", cities: "Anantapur, Guntur, Kakinada, Nellore, Rajahmundry, Tirupati, Vijayawada, Visakhapatnam" },
+                                { state: "Arunachal Pradesh", href: null, cities: "Itanagar, Naharlagun, Pasighat, Tawang, Ziro" },
+                                { state: "Assam", href: "/loan-settlement/assam", cities: "Guwahati, Dibrugarh, Jorhat, Nagaon, Silchar, Tinsukia" },
+                                { state: "Bihar", href: "/loan-settlement/bihar", cities: "Arrah, Bhagalpur, Bihar Sharif, Darbhanga, Gaya, Muzaffarpur, Patna, Purnia" },
+                                { state: "Chhattisgarh", href: "/loan-settlement/chhattisgarh", cities: "Bhilai, Bilaspur, Durg, Korba, Raipur, Rajnandgaon" },
+                                { state: "Delhi", href: "/loan-settlement/delhi", cities: "Central Delhi, East Delhi, New Delhi, North Delhi, South Delhi, West Delhi" },
+                                { state: "Goa", href: "/loan-settlement/goa", cities: "Panaji, Margao, Vasco da Gama, Mapusa, Ponda" },
+                                { state: "Gujarat", href: "/loan-settlement/gujarat", cities: "Ahmedabad, Bhavnagar, Gandhidham, Jamnagar, Junagadh, Rajkot, Surat, Vadodara" },
+                                { state: "Haryana", href: "/loan-settlement/haryana", cities: "Ambala, Faridabad, Gurugram, Hisar, Karnal, Panipat, Rohtak, Sonipat" },
+                                { state: "Himachal Pradesh", href: "/loan-settlement/himachal-pradesh", cities: "Shimla, Manali, Dharamshala, Solan, Mandi, Baddi" },
+                                { state: "Jharkhand", href: "/loan-settlement/jharkhand", cities: "Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, Deoghar" },
+                                { state: "Karnataka", href: "/loan-settlement/karnataka", cities: "Belagavi, Bengaluru, Davanagere, Hubli-Dharwad, Mangaluru, Mysuru, Shivamogga, Tumakuru" },
+                                { state: "Kerala", href: "/loan-settlement/kerala", cities: "Thiruvananthapuram, Kochi, Kozhikode, Thrissur, Kollam, Palakkad" },
+                                { state: "Madhya Pradesh", href: "/loan-settlement/madhya-pradesh", cities: "Bhopal, Indore, Gwalior, Jabalpur, Ujjain, Sagar, Dewas" },
+                                { state: "Maharashtra", href: "/loan-settlement/maharashtra", cities: "Ahmednagar, Aurangabad, Jalgaon, Kalyan-Dombivli, Kolhapur, Mumbai, Nagpur, Nashik, Pune, Solapur, Thane" },
+                                { state: "Manipur", href: null, cities: "Imphal, Bishnupur, Thoubal, Churachandpur" },
+                                { state: "Meghalaya", href: "/loan-settlement/meghalaya", cities: "Shillong, Tura, Jowai, Nongstoin" },
+                                { state: "Mizoram", href: null, cities: "Aizawl, Lunglei, Champhai, Serchhip" },
+                                { state: "Nagaland", href: null, cities: "Kohima, Dimapur, Mokokchung, Tuensang" },
+                                { state: "Odisha", href: "/loan-settlement/odisha", cities: "Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, Puri" },
+                                { state: "Punjab", href: "/loan-settlement/punjab", cities: "Amritsar, Bathinda, Jalandhar, Ludhiana, Patiala, Mohali" },
+                                { state: "Rajasthan", href: "/loan-settlement/rajasthan", cities: "Ajmer, Alwar, Bikaner, Jaipur, Jodhpur, Kota, Udaipur" },
+                                { state: "Sikkim", href: null, cities: "Gangtok, Namchi, Gyalshing, Mangan" },
+                                { state: "Tamil Nadu", href: "/loan-settlement/tamil-nadu", cities: "Chennai, Coimbatore, Erode, Madurai, Salem, Tiruchirappalli, Tirunelveli, Tiruppur, Vellore" },
+                                { state: "Telangana", href: "/loan-settlement/telangana", cities: "Hyderabad, Karimnagar, Khammam, Nizamabad, Ramagundam, Warangal" },
+                                { state: "Tripura", href: null, cities: "Agartala, Udaipur, Dharmanagar, Kailashahar" },
+                                { state: "Uttar Pradesh", href: "/loan-settlement/uttar-pradesh", cities: "Agra, Aligarh, Bareilly, Firozabad, Ghaziabad, Gorakhpur, Jhansi, Kanpur, Lucknow, Mathura, Meerut, Moradabad, Noida, Prayagraj, Saharanpur, Varanasi" },
+                                { state: "Uttarakhand", href: "/loan-settlement/uttarakhand", cities: "Dehradun, Haridwar, Rishikesh, Haldwani, Roorkee, Kashipur" },
+                                { state: "West Bengal", href: "/loan-settlement/west-bengal", cities: "Asansol, Bardhaman, Durgapur, Kolkata, Maheshtala, Rajpur Sonarpur, Siliguri" },
+                                { state: "Union Territories", href: null, cities: "Andaman & Nicobar Islands, Chandigarh, Dadra & Nagar Haveli and Daman & Diu, Jammu & Kashmir, Ladakh, Lakshadweep, Puducherry" }
                             ].map((item, idx) => (
                                 <div key={idx} className="bg-white p-6 rounded-3xl border border-[#DEDEDE] shadow-sm hover:shadow-md hover:border-[#1F5EFF] transition-all group flex flex-col">
                                     <h3 className="text-lg font-black text-[#2E2E2E] mb-3 group-hover:text-[#1F5EFF] flex items-center">
@@ -548,14 +465,6 @@ export default function LoanSettlementNearMePage() {
                                     <p className="text-sm text-[#747474] leading-relaxed mb-6">
                                         {item.cities}
                                     </p>
-                                    <div className="mt-auto pt-6 border-t border-gray-100">
-                                        <div className="flex items-center mb-2">
-                                            <span className="text-yellow-400 text-xs mr-2">★★★★★</span>
-                                            <span className="text-[10px] font-black uppercase text-gray-400 tracking-wider">Verified Review</span>
-                                        </div>
-                                        <p className="text-[11px] text-gray-600 italic leading-relaxed">"{item.review.text}"</p>
-                                        <p className="text-[10px] font-bold text-[#1F5EFF] mt-2">- {item.review.name}</p>
-                                    </div>
                                 </div>
                             ))}
                         </div>

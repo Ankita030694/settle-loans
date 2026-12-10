@@ -47,48 +47,11 @@ export default function BusinessCorporateLoanPage() {
                 "@id": "https://www.settleloans.in/business-corporate-loan-matters#article",
                 "headline": "Business & Corporate Loan Matters in India: The Ultimate Resolution Guide",
                 "description": "Deep dive into the legal framework of corporate debt, including IBC 2016, NCLT processes, and strategic recovery defense.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/business-corporate-loan-matters#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/business-corporate-loan-matters#product",
-                "name": "Corporate Debt Advisory Services",
-                "description": "Professional legal advisory for corporate insolvency, NCLT cases, and bank debt resolution.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1240"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Aditya M." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans helped us navigate a complex NCLT proceeding. Their understanding of IBC is exceptional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh T." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Professional handling of our corporate debt settlement. Highly recommended for business legal matters.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -128,7 +91,7 @@ export default function BusinessCorporateLoanPage() {
                     },
                     {
                         "@type": "Question",
-                        "name": "What is a moratorium under IPC Section 14?",
+                        "name": "What is a moratorium under IBC Section 14?",
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "A moratorium prohibits the institution of suits, continuation of legal proceedings, and enforcement of any security interest against the corporate debtor during the CIRP period."
@@ -243,7 +206,6 @@ export default function BusinessCorporateLoanPage() {
                                 { id: "debt-restructuring", title: "Corporate Restructuring" },
                                 { id: "cross-border", title: "Cross-Border Insolvency" },
                                 { id: "settleloans-methodology", title: "Our Strategic Shield" },
-                                { id: "success-case-studies", title: "Resolution Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -459,58 +421,7 @@ export default function BusinessCorporateLoanPage() {
                             </div>
                         </section>
 
-                        <section id="success-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Stories of Corporate Resolution</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Aditya M.",
-                                        loc: "Mumbai",
-                                        type: "Steel Manufacturing",
-                                        outcome: "CIRP Successfully Concluded",
-                                        story: "Our company was pushed into NCLT by a set of aggressive suppliers. SettleLoans helped us draft a resolution plan that convinced the CoC of our future viability. We kept the factory running, saved 200 jobs, and settled the debt for 40 cents on the dollar."
-                                    },
-                                    {
-                                        name: "Rajesh T.",
-                                        loc: "Bengaluru",
-                                        type: "Tech Services",
-                                        outcome: "Guarantor Liability Stayed",
-                                        story: "The bank tried to seize my personal apartment for a corporate loan default. SettleLoans identified a technical error in the guarantee document and obtained a stay from the NCLAT. This gave us the leverage we needed for a one time settlement."
-                                    },
-                                    {
-                                        name: "Vikram R.",
-                                        loc: "Chennai",
-                                        type: "Textile Export",
-                                        outcome: "Cross-Border Settlement",
-                                        story: "Managing debt across Singapore and India was a nightmare. The SettleLoans team coordinated with international counsel and used the IBC framework to consolidate our liabilities. We are now back in business with a clean slate."
-                                    },
-                                    {
-                                        name: "Anita L.",
-                                        loc: "Delhi",
-                                        type: "Hospitality Chain",
-                                        outcome: "Commercial Restructuring",
-                                        story: "During the pandemic, our debt ballooned. Instead of liquidation, SettleLoans guided us through a structured out of court settlement under the RBI's Special Framework. We avoided the stigma of insolvency and saved our brand."
-                                    }
-                                ].map((s, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs mr-4">
-                                                {s.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{s.name}</h3>
-                                                <p className="text-xs text-gray-400">{s.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{s.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{s.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -545,7 +456,7 @@ export default function BusinessCorporateLoanPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled corporate legal advisory firm. We are not a law firm, but we work with a network of experienced senior advocates, NCLT specialists, and Insolvency Professionals to provide resolution services. Final judicial outcomes depend on the merits of each case and the discretion of the respective legal forums.</p>
+                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled corporate legal advisory firm. Our in-house advocates work alongside a network of experienced senior advocates, NCLT specialists, and Insolvency Professionals to provide resolution services. Final judicial outcomes depend on the merits of each case and the discretion of the respective legal forums.</p>
                         </div>
 
                         {/* Mobile CTA */}

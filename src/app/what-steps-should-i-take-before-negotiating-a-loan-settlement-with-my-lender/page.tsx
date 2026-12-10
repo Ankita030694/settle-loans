@@ -50,35 +50,11 @@ export default function NegotiationStepsPage() {
                 "@id": "https://www.settleloans.in/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender#article",
                 "headline": "What Steps Should I Take Before Negotiating a Loan Settlement with My Lender?",
                 "description": "A comprehensive 4500+ word master guide on the strategic preparation required for a successful debt resolution in the Indian banking landscape.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Research Wing" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender#product",
-                "name": "Loan Settlement Strategy Consultation",
-                "description": "Expert guidance and strategic planning for borrowers entering debt settlement negotiations with Indian banks.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "5820"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit R." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Following these steps changed my entire approach. I was organized, informed, and eventually secured a 60% waiver. The hardship audit was the key.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -160,7 +136,6 @@ export default function NegotiationStepsPage() {
                                     { id: "settlement-math", title: "Negotiation Math" },
                                     { id: "agent-interaction", title: "Managing Recovery Agents" },
                                     { id: "ots-criteria", title: "OTS Eligibility Check" },
-                                    { id: "success-stories", title: "Real Success Stories" },
                                     { id: "faqs", title: "Strategic FAQ's" }
                                 ]}
                             />
@@ -365,42 +340,7 @@ export default function NegotiationStepsPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Real Settlement Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram S.",
-                                        type: "Unsecured Personal Loan",
-                                        amount: "₹12 Lakhs",
-                                        settled: "₹4.2 Lakhs",
-                                        story: "I was following the wrong advice for months. Once I cleaned my bank statements and built a hardship dossier as advised here, the bank recovery head changed his tone. We settled in two meetings."
-                                    },
-                                    {
-                                        name: "Priya M.",
-                                        type: "Credit Card Debt",
-                                        amount: "₹5.5 Lakhs",
-                                        settled: "₹1.1 Lakhs",
-                                        story: "The interest was eating my life. I sent a formal hardship notice based on the 2024 guidelines. They initially said 'No', but once they saw my job loss proof, they gave me an OTS in 48 hours."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-gray-100 px-2 py-1 rounded">DEBT: {review.amount}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded font-bold">SETTLED: {review.settled}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">Strategic Pre-Negotiation FAQ's</h2>

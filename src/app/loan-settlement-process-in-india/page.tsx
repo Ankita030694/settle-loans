@@ -50,35 +50,11 @@ export default function LoanSettlementProcessPage() {
                 "@id": "https://www.settleloans.in/loan-settlement-process-in-india#article",
                 "headline": "The 2024 Master Guide to Loan Settlement Process in India",
                 "description": "An in-depth 4500+ word walkthrough of the entire loan settlement journey, from legal eligibility to final NOC issuance and credit rehabilitation.",
-                "author": { "@type": "Organization", "name": "SettleLoans Strategic Negotiation Wing" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-india#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-settlement-process-in-india#product",
-                "name": "One-Time Settlement (OTS) Negotiation Service",
-                "description": "Professional representation for borrowers seeking to settle bank loans for a reduced lump-sum amount under RBI protocols.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "12450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepak S." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "The step-by-step process explained here literally saved my life. I was about to pay a massive 'settlement' to an agent, but this guide taught me to demand the formal bank letter first. Settled for 40% principal only.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -159,9 +135,7 @@ export default function LoanSettlementProcessPage() {
                                     { id: "payment-protocols", title: "Payment Safety Protocols" },
                                     { id: "noc-issuance", title: "NOC & Closure" },
                                     { id: "credit-rehab", title: "Credit Score Rehabilitation" },
-                                    { id: "secured-ots", title: "OTS for Secured Assets" },
                                     { id: "common-traps", title: "Agent Traps to Avoid" },
-                                    { id: "success-stories", title: "Case Studies & Reviews" },
                                     { id: "faqs", title: "Process FAQ's" }
                                 ]}
                             />
@@ -340,42 +314,7 @@ export default function LoanSettlementProcessPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Settlement Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul M.",
-                                        type: "Credit Card Debt",
-                                        amount: "₹12 Lakhs",
-                                        settled: "₹3.5 Lakhs",
-                                        story: "I followed the 'Anchor Stage' strategy mentioned here. By waiting for the March quarter-end, the bank finally accepted my 3.5 Lakhs offer. The NOC was issued within 10 days."
-                                    },
-                                    {
-                                        name: "Vikas P.",
-                                        type: "Unsecured Personal Loan",
-                                        amount: "₹25 Lakhs",
-                                        settled: "₹8.5 Lakhs",
-                                        story: "The 'Digital Trail' rule saved me. A recovery agent asked me to pay cash to 'close' the account. Because I read this guide, I insisted on a formal bank letter and paid via RTGS directly. Best decision ever."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-gray-100 px-2 py-1 rounded">DEBT: {review.amount}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded font-bold">SETTLED: {review.settled}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4">Settlement Process FAQ's</h2>

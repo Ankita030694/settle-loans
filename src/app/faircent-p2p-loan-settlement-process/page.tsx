@@ -85,7 +85,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/faircent-p2p-loan-settlement-process#webpage",
       "url": "https://www.settleloans.in/faircent-p2p-loan-settlement-process",
       "name": "Faircent & P2P Loan Settlement: Process, RBI Rules & Haircut (2026)",
-      "description": "Comprehensive guide to Faircent and P2P loan settlement in India. Learn how to settle Peer-to-Peer personal loans across Faircent, LenDenClub, and LiquiLoans under RBI Master Directions, stop recovery harassment, defend Section 25 PSSA notices, and negotiate a 40%–65% OTS debt haircut with official No Dues Certificates.",
+      "description": "Comprehensive guide to Faircent and P2P loan settlement in India. Learn how to settle Peer-to-Peer personal loans across Faircent, LenDenClub, and LiquiLoans under RBI Master Directions, stop recovery harassment, defend Section 25 PSSA notices, and negotiate an OTS settlement backed by a written No Dues Certificate.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/faircent-p2p-loan-settlement-process#breadcrumb"
       },
@@ -121,120 +121,14 @@ const jsonLdGraph = {
       "headline": "Faircent & P2P Loan Settlement: Process, RBI Directives, Legal Defense & Haircut Guide",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Faircent, LenDenClub, and Indian P2P NBFC platforms under RBI Master Directions, navigating Trustee Escrow mechanics, halting NACH bounce fees, and defending against recovery agent harassment.",
       "image": "https://www.settleloans.in/images/infographics/faircent-p2p-loan-settlement-process.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/faircent-p2p-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/faircent-p2p-loan-settlement-process#service",
-      "name": "SettleLoans - Faircent & P2P Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial talks advisory for settling defaulted Faircent, LenDenClub, LiquiLoans, and other NBFC-P2P personal loans under RBI Master Directions with maximum debt waivers and complete anti-harassment protection.",
-      "url": "https://www.settleloans.in/faircent-p2p-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/faircent-p2p-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Malhotra"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I had a Faircent personal loan of ₹6.8 Lakhs funded across dozens of person retail lenders. When my business hit a cash crunch, recovery agents started calling my relatives and threatening police action. SettleLoans stepped in, invoked RBI P2P Master Directions against third-party harassment, stopped unauthorized NACH presentations, and negotiated a direct OTS of ₹2.9 Lakhs via the platform's Trustee Escrow. Received an authentic stamped No Dues Certificate and clean closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sneha Kulkarni"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Defaulted on a LenDenClub loan of ₹4.2 Lakhs due to medical emergencies. The platform was accumulating ₹850 bounce penalties twice every week and sent an aggressive Section 25 PSSA legal notice. SettleLoans audited the ledger, eliminated 100% of the predatory penalties, responded formally to the advocate notice, and secured a 58% principal debt haircut. Outstanding legal defense!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Verma"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Received a unilateral arbitration notice from a P2P platform's advocate in Gurugram demanding ₹8.5 Lakhs on a ₹4.5 Lakhs principal. SettleLoans challenged the unilateral arbitrator appointment under Supreme Court precedents and represented my case before the platform's stressed assets team. They finalized a one-time settlement for ₹2.1 Lakhs with all legal cases permanently withdrawn.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "SettleLoans handled my LiquiLoans and Faircent multi-app defaults with complete professionalism. They stopped all tele-caller harassment by issuing formal legal notices under the RBI Fair Practices Code, structured a consolidated settlement proposal, and ensured our credit bureau records were updated from default to settled status.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -309,7 +203,7 @@ const jsonLdGraph = {
           "name": "Who issues the No Dues Certificate (NDC) for a settled P2P loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The No Dues Certificate (NDC) or Closure Letter is issued directly by the RBI-registered NBFC-P2P platform (e.g., Faircent / Fairassets Technologies India Pvt Ltd, LenDenClub / Innofin Solutions Pvt Ltd) acting on behalf of the underlying person lender syndicate. Under RBI Circular RBI/2023-24/60, the platform is legally obligated to release the NDC and update credit bureau records within 30 calendar days of receiving the full settlement payoff."
+            "text": "The No Dues Certificate (NDC) or Closure Letter is issued directly by the RBI-registered NBFC-P2P platform (e.g., Faircent / Fairassets Technologies India Pvt Ltd, LenDenClub / Innofin Solutions Pvt Ltd) acting on behalf of the underlying person lender syndicate. No RBI rule sets a fixed timeline for an NDC on an unsecured P2P loan (RBI Circular RBI/2023-24/60 only covers the return of pledged property documents). Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report."
           }
         },
         {
@@ -322,21 +216,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -350,7 +230,7 @@ export default function FaircentP2PLoanSettlementPage() {
     { id: 'p2p-recovery-agent-rules-anti-harassment', title: '6. Recovery Practices & RBI Harassment Protections' },
     { id: 'step-by-step-p2p-settlement-roadmap', title: '7. Step-by-Step P2P Settlement Roadmap' },
     { id: 'p2p-legal-notices-arbitration-lok-adalat', title: '8. Section 25 Notices, Arbitration & Lok Adalat' },
-    { id: 'p2p-sanction-letter-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'p2p-sanction-letter-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-restoration-after-p2p-settlement', title: '10. CIBIL Score Trajectory & recovery' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -391,7 +271,7 @@ export default function FaircentP2PLoanSettlementPage() {
     },
     {
       question: "Who issues the No Dues Certificate (NDC) for a settled P2P loan?",
-      answer: "The No Dues Certificate (NDC) or Closure Letter is issued directly by the RBI-registered NBFC-P2P platform (e.g., Faircent / Fairassets Technologies India Pvt Ltd, LenDenClub / Innofin Solutions Pvt Ltd) acting on behalf of the underlying person lender syndicate. Under RBI Circular RBI/2023-24/60, the platform is legally obligated to release the NDC and update credit bureau records within 30 calendar days of receiving the full settlement payoff."
+      answer: "The No Dues Certificate (NDC) or Closure Letter is issued directly by the RBI-registered NBFC-P2P platform (e.g., Faircent / Fairassets Technologies India Pvt Ltd, LenDenClub / Innofin Solutions Pvt Ltd) acting on behalf of the underlying person lender syndicate. No RBI rule sets a fixed timeline for an NDC on an unsecured P2P loan (RBI Circular RBI/2023-24/60 only covers the return of pledged property documents). Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report."
     },
     {
       question: "Can P2P platforms offer First-Loss Default Guarantees (FLDG) to compensate investors?",
@@ -478,7 +358,7 @@ export default function FaircentP2PLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -548,7 +428,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Realistic 40%–65% Haircut Potential:</strong> Because retail investors face prohibitive litigation expenses in local civil courts, the Net Present Value (NPV) recovery calculation strongly supports large debt discounts over protracted legal disputes.</span>
+                  <span><strong>Haircut Potential:</strong> Because retail investors face prohibitive litigation expenses in local civil courts, the Net Present Value (NPV) recovery calculation strongly supports debt discounts over protracted legal disputes. The actual waiver depends on the lender and your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -556,7 +436,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Binding ₹0 No Dues Certificate:</strong> Under RBI Circular RBI/2023-24/60, P2P platforms must deliver an authentic stamped No Dues Certificate and update credit bureaus within 30 days of receiving the settlement payoff.</span>
+                  <span><strong>Written No Dues Certificate:</strong> No RBI rule sets an NDC timeline for unsecured P2P loans. Insist on a stamped No Dues Certificate and settlement letter, then check that credit bureaus update.</span>
                 </li>
               </ul>
             </div>
@@ -652,7 +532,7 @@ export default function FaircentP2PLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The structural challenge for P2P platforms lies in legal enforceability. A ₹5 Lakh loan is fragmented among 50 separate retail investors across different states. so, filing person civil recovery suits under Order 37 CPC in local courts is financially unviable. The legal fees, advocate retainers, court fees, and service expenses rapidly exceed the recoverable principal. Recognizing this legal friction, P2P platforms and lender committees routinely accept large OTS haircuts to recover liquid capital quickly.
+                The structural challenge for P2P platforms lies in legal enforceability. A ₹5 Lakh loan is fragmented among 50 separate retail investors across different states. so, filing person civil recovery suits under Order 37 CPC in local courts is financially unviable. The legal fees, advocate retainers, court fees, and service expenses rapidly exceed the recoverable principal. Recognizing this legal friction, P2P platforms and lender committees often accept OTS haircuts to recover liquid capital quickly. The ranges above are indicative only; outcomes depend on the lender and your case, and nothing is guaranteed.
               </p>
             </section>
 
@@ -718,7 +598,7 @@ export default function FaircentP2PLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                An experienced banking advocate can present a documented hardship brief showing insolvency, job loss, or illness. When presented with this proof, the platform&apos;s algorithm recognizes that litigation yields lower net returns than an immediate cash compromise. This economic reality allows distressed borrowers to negotiate legitimate principal haircuts ranging from 40% to 65% of total ledger exposure. The liability is then settled in a single consolidated escrow remittance.
+                An experienced banking advocate can present a documented hardship brief showing insolvency, job loss, or illness. When presented with this proof, the platform&apos;s algorithm recognizes that litigation yields lower net returns than an immediate cash compromise. This economic reality allows distressed borrowers to negotiate legitimate principal haircuts; the size depends on the lender and the case. The liability is then settled in a single consolidated escrow remittance.
               </p>
             </section>
 
@@ -768,7 +648,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Strategy:</strong> Revoke automated NACH debit presentations, halt third-party agency harassment under RBI Fair Practices Code, and negotiate directly with P2P Stressed Asset Desks for 40%–65% debt waivers.</span>
+                    <span><strong>Key Strategy:</strong> Revoke automated NACH debit presentations, halt third-party agency harassment under RBI Fair Practices Code, and negotiate directly with P2P Stressed Asset Desks for a fair debt waiver.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -855,7 +735,7 @@ export default function FaircentP2PLoanSettlementPage() {
                     <h5 className="font-bold text-slate-900 text-base">Advocate-Led Escrow Haircut talks</h5>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Experienced debt settlement counsel engages directly with the platform&apos;s legal and credit recovery executives. By showing the prohibitive costs of multi-party civil litigation and leveraging NPV recovery models, counsel negotiates a 40% to 65% debt reduction alongside a 100% waiver of all accumulated penalties.
+                    Experienced debt settlement counsel engages directly with the platform&apos;s legal and credit recovery executives. By showing the prohibitive costs of multi-party civil litigation and leveraging NPV recovery models, counsel negotiates for a debt reduction and a waiver of accumulated penalties, though no outcome is guaranteed.
                   </p>
                 </div>
 
@@ -921,7 +801,7 @@ export default function FaircentP2PLoanSettlementPage() {
                     <span>National Lok Adalat Amicable Settlement</span>
                   </h4>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    P2P platforms frequently refer delinquent accounts to National Lok Adalat sessions organized under the Legal Services Authorities Act, 1987. Lok Adalat is an amicable, non-adversarial dispute resolution forum presided over by a retired judicial officer. Lok Adalat awards carry the statutory finality of a civil court decree under Section 21 of the Act, with zero court fees, guaranteed principal waivers, and complete termination of all legal claims.
+                    P2P platforms frequently refer delinquent accounts to National Lok Adalat sessions organized under the Legal Services Authorities Act, 1987. Lok Adalat is an amicable, non-adversarial dispute resolution forum presided over by a retired judicial officer. Lok Adalat awards carry the statutory finality of a civil court decree under Section 21 of the Act, with zero court fees and termination of the legal claims it settles. Any waiver depends on what both sides agree.
                   </p>
                 </div>
               </div>
@@ -931,7 +811,7 @@ export default function FaircentP2PLoanSettlementPage() {
             <section id="p2p-sanction-letter-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Authenticating OTS Sanction Letters & Enforcing NDCs
@@ -940,7 +820,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 A critical danger in the loan settlement ecosystem involves informal, verbal, or WhatsApp &quot;settlement promises&quot; extended by third-party recovery agency callers. Borrowers who transfer funds based on casual WhatsApp messages frequently discover that the money was credited as a partial installment payment, leaving the remaining loan active and compounding fresh default charges.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee complete legal immunity, every settlement must be backed by an authentic, stamped One-Time Settlement Sanction Letter. This letter must be issued on the official letterhead of the RBI-registered NBFC-P2P entity (such as Fairassets Technologies India Pvt Ltd or Innofin Solutions Pvt Ltd). The sanction document must explicitly detail:
+                To protect yourself legally, every settlement must be backed by an authentic, stamped One-Time Settlement Sanction Letter. This letter must be issued on the official letterhead of the RBI-registered NBFC-P2P entity (such as Fairassets Technologies India Pvt Ltd or Innofin Solutions Pvt Ltd). The sanction document must explicitly detail:
               </p>
               <ul className="space-y-2 mb-6 text-slate-700 text-base">
                 <li className="flex items-start gap-2.5">
@@ -961,7 +841,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 </li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Following full payment, the platform is statutorily bound under RBI Circular RBI/2023-24/60 to issue a formal No Dues Certificate (NDC) within 30 calendar days. If the lender delays issuing the NDC or updating credit bureaus without lawful cause, statutory penalties apply. The borrower is entitled to direct relief of ₹5,000 per day of delay under Reserve Bank of India consumer protection mandates.
+                Following full payment, insist on a formal No Dues Certificate (NDC) or closure letter. No RBI rule sets a fixed NDC timeline for an unsecured P2P loan; RBI Circular RBI/2023-24/60 (13 Sep 2023) applies to the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Check your credit report to confirm the closure is reported.
               </p>
             </section>
 
@@ -1261,7 +1141,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking of your request for a formal No Dues Certificate and credit bureau updates.
                   </span>
                 </li>
               </ul>

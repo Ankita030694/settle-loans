@@ -48,32 +48,11 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                 "@id": "https://www.settleloans.in/recovery-agents-calling-family-members-law#article",
                 "headline": "Can Recovery Agents Legally Call Your Family? Exploring the DPDP Act",
                 "description": "Understanding the absolute ban on third-party harassment in debt recovery. How to protect your parents, siblings, and colleagues from illegal bank calls.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Privacy Desk"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agents-calling-family-members-law#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/recovery-agents-calling-family-members-law#product",
-                "name": "Family Privacy Guard",
-                "description": "Legal service to stop bank recovery agents from contacting your family members, relatives, or employers.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.97",
-                    "reviewCount": "6200"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -92,7 +71,7 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                         "name": "What should I do if a bank calls my father/mother for my loan?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Specifically inform the bank in writing that this is a violation of the RBI Fair Practices Code. If calls continue, file an FIR for criminal intimidation (Section 503 IPC) and a complaint with the RBI Banking Ombudsman."
+                            "text": "Specifically inform the bank in writing that this is a violation of the RBI Fair Practices Code. If calls continue, file an FIR for criminal intimidation (Section 351(1) BNS (formerly Section 503 IPC)) and a complaint with the RBI Banking Ombudsman."
                         }
                     },
                     {
@@ -140,7 +119,7 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                         "name": "What is the penalty for a bank that harasses family members?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "The RBI can impose heavy monetary penalties on the bank, and in extreme cases, suspend their recovery registration. Individually, the agents can face jail time under IPC Sections 506 and 509."
+                            "text": "The RBI can impose heavy monetary penalties on the bank, and in extreme cases, suspend their recovery registration. Individually, the agents can face jail time under Sections 351(2) and 79 BNS (formerly IPC Sections 506 and 509)."
                         }
                     },
                     {
@@ -222,7 +201,6 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                                     { id: "legal-recourse-against-shaming", title: "Recourse Against Shaming" },
                                     { id: "ipc-503-506-intimidation", title: "Intimidation Laws" },
                                     { id: "evidence-collection-for-privacy", title: "Evidence Collection" },
-                                    { id: "success-stories-privacy-wins", title: "Privacy Victories" },
                                     { id: "privacy-legal-faqs", title: "Privacy FAQs" }
                                 ]}
                             />
@@ -231,6 +209,9 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
 
                     {/* Middle Column: Content */}
                     <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[#2E2E2E] text-left">
+                        <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+                            <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> No, not to pressure or shame you. RBI rules bar lenders and their recovery agents from harassing borrowers or their family members, and circular RBI/2022-23/108 allows recovery calls only between 8 am and 7 pm. Threats to relatives can be criminal intimidation under Section 351 BNS (formerly Sections 503/506 IPC). Complain to the lender, then the RBI Ombudsman.</p>
+                        </div>
 
                         <section id="ban-on-third-party-contact" className="scroll-mt-32 mb-20 animate-in fade-in slide-in-from-bottom-4 duration-1000">
                             <h2 className="text-4xl md:text-5xl font-black text-[#2E2E2E] mb-10 leading-[1.1] uppercase tracking-tighter decoration-[#1F5EFF] underline underline-offset-8">
@@ -258,7 +239,7 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                                 RBI Privacy Circulars: The Mandate
                             </h2>
                             <p className="mb-8 leading-relaxed font-medium">
-                                The RBI has issued several Master Directions (most notably in 2022 and the upcoming 2026 revisions) that explicitly redefine borrower privacy.
+                                The RBI has issued several Master Directions (most notably circular RBI/2022-23/108 of 12 August 2022, and final amendment directions issued on 6 August 2026 that take effect on 1 January 2027) that explicitly redefine borrower privacy.
                             </p>
                             <div className="space-y-6 text-sm font-bold uppercase tracking-tighter">
                                 <div className="p-8 bg-white/50 border-l-8 border-blue-500 rounded-2xl">
@@ -357,14 +338,14 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
 
                         <section id="ipc-503-506-intimidation" className="scroll-mt-32 mb-20 p-12 bg-white border-4 border-gray-900 rounded-[64px] shadow-3xl relative mt-20">
                             <div className="absolute top-0 right-0 bg-[#1F5EFF] text-white px-8 py-3 rounded-bl-[32px] font-black uppercase text-xs tracking-widest italic leading-none">
-                                Legal Codes: IPC 503 & 506
+                                Legal Codes: Sections 351(1) & 351(2) BNS (formerly IPC 503 & 506)
                             </div>
                             <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-8 mt-6 uppercase tracking-tighter italic leading-tight">Criminal Intimidation</h2>
                             <p className="text-xl leading-relaxed font-bold italic border-b border-gray-100 pb-8 mb-8 text-red-600">
                                 "Whoever threatens another with any injury to his person, reputation or property... with intent to cause alarm."
                             </p>
                             <p className="mb-0 text-sm leading-relaxed font-medium uppercase tracking-tighter opacity-80">
-                                When an agent tells your mother their son will 'go to jail' or 'face police', it is criminal intimidation under IPC 503. The punishment under Section 506 is imprisonment up to 2 years. Ensure your family knows that these are hollow threats; loan default is civil, intimidation is criminal.
+                                When an agent tells your mother their son will 'go to jail' or 'face police', it is criminal intimidation under Section 351(1) BNS (formerly Section 503 IPC). The punishment under Section 351(2) BNS (formerly Section 506 IPC) is imprisonment up to 2 years. Ensure your family knows that these are hollow threats; loan default is civil, intimidation is criminal.
                             </p>
                         </section>
 
@@ -388,44 +369,7 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories-privacy-wins" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Stories of Privacy Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "Mumbai",
-                                        type: "Third-Party Calling",
-                                        outcome: "Interests Waived",
-                                        story: "Recovery agents called my HR department thrice. I sent a legal notice citing the DPDP Act and the Puttaswamy judgment. The bank's legal team settled the entire loan on principal-only basis and removed all penal interest to stop me from filing a defamation suit."
-                                    },
-                                    {
-                                        name: "Meera N.",
-                                        loc: "Kochi",
-                                        type: "Family Harassment",
-                                        outcome: "FIR Registered",
-                                        story: "The bank called my 70-year-old father's neighbor. I recorded the neighbor's statement and filed an FIR for criminal intimidation. The local police summoned the recovery manager. The bank apologized and settled my 2L card for just 50K."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="privacy-legal-faqs" className="scroll-mt-32 mb-12 mt-20">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-widest decoration-[#1F5EFF] underline underline-offset-8 leading-none italic">Privacy Protection FAQs</h2>

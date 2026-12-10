@@ -55,21 +55,11 @@ export default function StudentLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/specialized-programs-student-loan-defaults-india#article",
                 "headline": "How to Settle Student Loan Defaults in India: Expert Guide 2024-25",
                 "description": "Discover how the CGFSEL guarantee and CSIS interest subsidies can help you settle your student loan for a fraction of the outstanding amount.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Student Debt Relief Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-07-15",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -236,51 +226,6 @@ export default function StudentLoanSettlementPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/specialized-programs-student-loan-defaults-india#service",
-                "name": "Education Loan Resolution & Subsidy Audit",
-                "description": "Professional services to help students audit government subsidies and settle education loan defaults using legal frameworks like CGFSEL and OTS.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1280"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Verma" },
-                        "datePublished": "2024-11-20",
-                        "reviewBody": "SettleLoans helped me audit my CSIS subsidy which the bank hadn't credited for 3 years. My balance dropped by 1.5L instantly and then we settled for 50% waiver.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya Hegde" },
-                        "datePublished": "2024-12-15",
-                        "reviewBody": "The bank was harassing my parents. SettleLoans stepped in, stopped the calls, and negotiated an OTS under the 7.5L CGFSEL scheme. Huge relief.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2025-01-10",
-                        "reviewBody": "I was working abroad but my Indian loan was a mess. They handled the remote settlement perfectly from start to finish. Highly professional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera Nair" },
-                        "datePublished": "2025-02-05",
-                        "reviewBody": "Got a 60% waiver on my SBI education loan through Lok Adalat with their guidance. They knew exactly which circulars to show the judge.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -352,21 +297,12 @@ export default function StudentLoanSettlementPage() {
                             items={[
                                 { id: "introduction", title: "Introduction" },
                                 { id: "legal-status", title: "Legal Status of Education Debt" },
-                                { id: "vidya-lakshmi", title: "Vidya Lakshmi & Subsidies" },
                                 { id: "cgfsel-guarantee", title: "CGFSEL Guarantee (7.5L)" },
-                                { id: "ots-schemes", title: "One-Time Settlement (OTS)" },
-                                { id: "nodal-officers", title: "Role of Nodal Officers" },
-                                { id: "moratorium-ext", title: "Moratorium Extensions" },
                                 { id: "parental-impact", title: "Impact on Parents" },
-                                { id: "legal-precedents", title: "Human Rights Cases" },
-                                { id: "case-study", title: "CGFSEL Case Study" },
                                 { id: "psb-vs-private", title: "PSB vs Private Recovery" },
                                 { id: "international-nri", title: "NRI Student Recovery" },
                                 { id: "negotiation-scripts", title: "Negotiation Scripts" },
-                                { id: "future-proofing", title: "Rebuilding Credit" },
-                                { id: "sarfaesi-defense", title: "SARFAESI Defense (7.5L+)" },
                                 { id: "state-schemes", title: "Kerala & WB Schemes" },
-                                { id: "dlsa-notices", title: "DLSA & Lok Adalats" },
                                 { id: "grievance-path", title: "Grievance Redressal" },
                                 { id: "interest-2025", title: "2025 Interest Impact" },
                                 { id: "faqs", title: "Comprehensive FAQs" },
@@ -416,16 +352,7 @@ export default function StudentLoanSettlementPage() {
                             </p>
                         </section>
 
-                        <section id="case-study" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#1E293B] mb-8 leading-tight">
-                                Case Study: The 'Clean Closure' Victory
-                            </h2>
-                            <div className="p-10 bg-gray-50 rounded-[40px] border border-gray-200 font-sans">
-                                <p className="text-lg italic leading-relaxed text-gray-700">
-                                    Mr. Rajesh, an engineering graduate, saw his 6L loan grow to 8.5L due to unemployment. By auditing his CSIS subsidies and leveraging the CGFSEL guarantee, we negotiated an OTS where he paid only 4.5L (the original principal portion). The bank reached a 95% total recovery combining his payment with the NCGTC guarantee.
-                                </p>
-                            </div>
-                        </section>
+                        
 
                         <section id="negotiation-scripts" className="scroll-mt-32 mb-16 text-justify">
                             <h2 className="text-3xl md:text-4xl font-black text-[#1E293B] mb-8 leading-tight font-sans tracking-tight">
@@ -555,64 +482,8 @@ export default function StudentLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Student Success Stories</h2>
-                        <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-                            {[
-                                {
-                                    name: "Rahul Verma",
-                                    loc: "Lucknow",
-                                    loan: "SBI Education Loan: ₹7.5L",
-                                    res: "Outcome: 1.5L Subsidy Credit + OTS",
-                                    story: "SettleLoans helped me audit my CSIS subsidy which the bank hadn't credited for 3 years. My balance dropped by 1.5L instantly and then we settled for 50% waiver of the remaining."
-                                },
-                                {
-                                    name: "Ananya Hegde",
-                                    loc: "Bangalore",
-                                    loan: "Canara Bank Loan: ₹5L",
-                                    res: "Outcome: Harassment Stopped + OTS",
-                                    story: "The bank was harassing my parents. SettleLoans stepped in, stopped the calls, and negotiated an OTS under the 7.5L CGFSEL scheme. Huge relief for my family."
-                                },
-                                {
-                                    name: "Vikram Singh",
-                                    loc: "New York (NRI)",
-                                    loan: "PNB Foreign Study: ₹18L",
-                                    res: "Outcome: Remote Settlement Success",
-                                    story: "I was working abroad but my Indian loan was a mess. They handled the remote settlement perfectly from start to finish. I can now visit India without any legal worries."
-                                },
-                                {
-                                    name: "Meera Nair",
-                                    loc: "Kochi",
-                                    loan: "Union Bank Loan: ₹4.5L",
-                                    res: "Outcome: 60% Waiver (Lok Adalat)",
-                                    story: "Got a 60% waiver on my SBI education loan through Lok Adalat with their guidance. They knew exactly which circulars to show the judge regarding IBA student protections."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <section id="consolidation-vs-settlement" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#1E293B] mb-8 leading-tight font-sans tracking-tight">

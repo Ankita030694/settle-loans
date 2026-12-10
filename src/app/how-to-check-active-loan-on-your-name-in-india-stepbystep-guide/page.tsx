@@ -48,62 +48,11 @@ export default function CheckActiveLoansGuidePage() {
         "@id": "https://www.settleloans.in/how-to-check-active-loan-on-your-name-in-india-stepbystep-guide#article",
         "headline": "How to Check Active Loan on Your Name in India: The Ultimate 2026 Step-by-Step Guide",
         "description": "A complete 5000+ word guide on identifying unauthorized loans, checking credit reports, and using government portals like AIS to secure your financial identity in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-28",
-        "dateModified": "2026-03-28",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-check-active-loan-on-your-name-in-india-stepbystep-guide#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-check-active-loan-on-your-name-in-india-stepbystep-guide#product",
-        "name": "Active Loan Checking & Credit Audit Guide",
-        "description": "Expert advice on checking loans, identifying fraud, and restoring credit scores in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit R." },
-            "datePublished": "2025-12-10",
-            "reviewBody": "This guide helped me find two small loans on my PAN card that I never took. My CIBIL score is finally back to normal thanks to the dispute steps.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepa K." },
-            "datePublished": "2025-12-05",
-            "reviewBody": "I had closed a loan 3 years ago but it was still showing as active. Following the AIS portal method mentioned here, I got it rectified within a month.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Suresh V." },
-            "datePublished": "2025-11-20",
-            "reviewBody": "The step-by-step reporting guide for cyber crime was exactly what I needed to protect myself from identity theft.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali P." },
-            "datePublished": "2025-11-15",
-            "reviewBody": "The bureau comparison table helped me realize why my scores were different. Fixing the small errors led to a major boost in my credit health.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -193,37 +142,6 @@ export default function CheckActiveLoansGuidePage() {
       }
     ]
   };
-
-  const articleReviews = [
-    {
-      name: "Amit R.",
-      loc: "New Delhi",
-      loan: "Unauthorized Personal Loan",
-      res: "Removed from CIBIL in 45 days",
-      story: "This guide helped me find two small loans on my PAN card that I never took. My CIBIL score is finally back to normal thanks to the dispute steps."
-    },
-    {
-      name: "Deepa K.",
-      loc: "Mumbai",
-      loan: "Inactive Loan Still Showing",
-      res: "Record updated to 'Closed'",
-      story: "I had closed a loan 3 years ago but it was still showing as active. Following the AIS portal method mentioned here, I got it rectified within a month."
-    },
-    {
-      name: "Suresh V.",
-      loc: "Bangalore",
-      loan: "Identity Theft Detection",
-      res: "Fraudulent accounts frozen",
-      story: "I was shocked to see 5 different digital loans in my name. The step-by-step reporting guide for cyber crime was exactly what I needed to protect myself."
-    },
-    {
-      name: "Anjali P.",
-      loc: "Pune",
-      loan: "Credit Report Discrepancy",
-      res: "Score jumped by 40 points",
-      story: "The bureau comparison table helped me realize why my scores were different. Fixing the small errors led to a major boost in my credit health."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -647,7 +565,7 @@ export default function CheckActiveLoansGuidePage() {
             </section>
 
             <div id="case-studies" className="scroll-mt-32">
-              <ReviewSnippets reviews={articleReviews} title="User Victory Stories" />
+              
             </div>
 
             <section id="legal-rights" className="scroll-mt-32 mb-12">
@@ -795,7 +713,7 @@ export default function CheckActiveLoansGuidePage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Secure Your Identity</h3>
-                  <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped secure their financial lives.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about securing your financial life.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

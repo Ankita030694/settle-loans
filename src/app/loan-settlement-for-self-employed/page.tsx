@@ -47,48 +47,11 @@ export default function LoanSettlementSelfEmployedPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-self-employed#article",
         "headline": "Loan Settlement for Self-Employed in India: Reclaim Your Financial Future",
         "description": "Learn how business owners and entrepreneurs can settle their bank loans and credit card debts legally after business losses or financial crisis.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-15",
-        "dateModified": "2024-03-15",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-self-employed#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-self-employed#product",
-        "name": "Business Debt Settlement Services",
-        "description": "Professional debt negotiation and legal settlement for self-employed individuals in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit K." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "As a shop owner, the pandemic ruined my business. SettleLoans helped me settle three business loans and saved me from constant harassment. Truly professional.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepika S." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Highly recommended for consultants and small business owners. They handled my credit card settlement with such transparency.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -245,14 +208,7 @@ export default function LoanSettlementSelfEmployedPage() {
                 { id: "legal-protections", title: "Your Legal Protections" },
                 { id: "rbi-guidelines", title: "RBI & Recovery Agents" },
                 { id: "negotiation-tactics", title: "Expert Negotiation Tactics" },
-                { id: "secured-vs-unsecured", title: "Secured vs Unsecured Debt" },
-                { id: "alternatives", title: "Better Alternatives" },
-                { id: "psychological-impact", title: "Managing Business Stress" },
-                { id: "msme-benefits", title: "Benefits for MSMEs" },
-                { id: "case-studies", title: "Real Success Stories" },
-                { id: "rebuilding-life", title: "Rebuilding After Debt" },
                 { id: "why-settleloans", title: "How We Support You" },
-                { id: "final-thoughts", title: "Your New Chapter" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -502,7 +458,7 @@ export default function LoanSettlementSelfEmployedPage() {
                 </ul>
               </div>
               <p className="mb-6">
-                If an agent violates any of these, you can file a complaint with the Banking Ombudsman and also a police FIR for harassment under Section 506 and 509 of the IPC. At SettleLoans, we provide you with a 'Legal Response Letter' that you can show to any agent who visits you. This usually stops the harassment immediately.
+                If an agent violates any of these, you can file a complaint with the Banking Ombudsman and also a police FIR for harassment under Sections 351(2) and 79 BNS (formerly Section 506 and 509 of the IPC). At SettleLoans, we provide you with a 'Legal Response Letter' that you can show to any agent who visits you. This usually stops the harassment immediately.
               </p>
             </section>
 
@@ -532,44 +488,7 @@ export default function LoanSettlementSelfEmployedPage() {
               </div>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Business Revival</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rajesh V.",
-                    loc: "Mumbai",
-                    type: "MSME Business Loan",
-                    outcome: "Settled for 50% waiver",
-                    story: "My textile wholesale business crashed due to delayed payments. I owed 45 lakhs. SettleLoans showed the bank my unpaid buyer receipts and negotiated a settlement that allowed me to pay 22 lakhs and close everything. I am now rebuilding slowly."
-                  },
-                  {
-                    name: "Sandeep M.",
-                    loc: "Hyderabad",
-                    type: "Personal Loans + CC",
-                    outcome: "Debt Free in 6 Months",
-                    story: "I had 12 credit cards maxed out for my startup. The interest was 2 lakhs a month. SettleLoans consolidated the case and got me a single settlement plan that saved me 60% of the total amount. I can finally breathe."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="why-settleloans" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">How SettleLoans Acts as Your Professional Buffer</h2>
@@ -647,7 +566,7 @@ export default function LoanSettlementSelfEmployedPage() {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
-                    Stop the harassment and save up to 70% on your total dues today.
+                    Stop the harassment and start negotiating a settlement you can afford today.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Talk to an Expert

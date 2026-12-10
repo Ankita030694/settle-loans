@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Expert legal defense for home loan cheque bounce cases under Section 138 NI Act. We represent borrowers facing EMI defaults, security cheque misuse, and...',
     url: 'https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case',
     type: "article",
-    images: ['https://www.settleloans.in/images/home-loan-check-bounce.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for Home Loan Cheque Bounce Case (138)',
     description: 'Expert legal defense for home loan cheque bounce cases under Section 138 NI Act. We represent borrowers facing EMI defaults, security cheque misuse, and...',
-    images: ['https://www.settleloans.in/images/home-loan-check-bounce.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,35 +34,11 @@ export default function HomeLoanCheckBouncePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case#article",
                 "headline": "Best Lawyer for Home Loan Check Bounce Case | Section 138 NI Act Defense",
                 "description": "Expert legal defense for home loan cheque bounce cases under Section 138 NI Act. We represent borrowers facing EMI defaults, security cheque misuse, and builder fraud cases.",
-                "image": "https://www.settleloans.in/images/home-loan-check-bounce.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case#product",
-                "name": "Home Loan Section 138 Legal Defense",
-                "description": "Criminal and civil legal representation for borrowers facing cheque bounce proceedings from banks and NBFCs.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1120"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sanjay Kapoor" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans successfully argued that my cheque was a 'security cheque' and not for a current liability. The Section 138 case was quashed on merit.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -81,8 +57,7 @@ export default function HomeLoanCheckBouncePage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "Home Loan Check Bounce Lawyer", "item": "https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case" }
+                    { "@type": "ListItem", "position": 2, "name": "Home Loan Check Bounce Lawyer", "item": "https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case" }
                 ]
             }
         ]
@@ -98,7 +73,6 @@ export default function HomeLoanCheckBouncePage() {
         { id: "blank-cheque-misuse", title: "Blank Cheque Misuse" },
         { id: "mortgage-vs-check-bounce", title: "Civil vs Criminal Conflict" },
         { id: "how-to-reply-notice", title: "Replying to Notice" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Important FAQs" }
     ];
 
@@ -333,52 +307,7 @@ export default function HomeLoanCheckBouncePage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Home Loan Check Bounce Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Sanjay Kapoor",
-                                        loc: "Gurgaon",
-                                        outcome: "Case Quashed",
-                                        story: "The bank filled a ₹45 Lakhs cheque for a ₹3 Lakhs default on a home loan. We proved the 'Security' nature of the cheque in the High Court, and the case was quashed."
-                                    },
-                                    {
-                                        name: "Anjali S.",
-                                        loc: "Bangalore",
-                                        outcome: "Acquittal",
-                                        story: "The bank served the legal notice on an old address despite having the new one on record. The Bangalore Magistrate acquitted the borrower on grounds of non-service of notice."
-                                    },
-                                    {
-                                        name: "Manish P.",
-                                        loc: "Mumbai",
-                                        outcome: "Settlement at 30%",
-                                        story: "By challenging the 'Ink Age' of the blank cheque, we created enough legal doubt to force a settlement where the bank waived 70% of the interest."
-                                    },
-                                    {
-                                        name: "Rajesh V.",
-                                        loc: "Noida",
-                                        outcome: "Bail & Stay",
-                                        story: "In a builder delay case, we got an interim stay on the Section 138 trial by linking it to the pending RERA case against the builder and the bank."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.charAt(0)}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Home Loan Check Bounce FAQs</h2>

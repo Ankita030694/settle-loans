@@ -49,48 +49,11 @@ export default function DRTLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-loan-settlement-by-drt#article",
                 "headline": "Best Lawyer for Loan Settlement by DRT: Your Guide to Tribunal Defense",
                 "description": "Professional insights into the DRT process, legal remedies for borrowers, and strategies for achieving favorable settlements in the Debt Recovery Tribunal.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-11-09",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-settlement-by-drt#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-settlement-by-drt#product",
-                "name": "DRT Legal Defense Consultation",
-                "description": "Professional legal defense and settlement negotiation for DRT and SARFAESI matters.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1180"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Excellent defense in the DRT. Their lawyer managed to get a stay on our property auction and negotiated a brilliant OTS.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priyanka Mehta" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "Navigating DRT was impossible without them. They understood the technicalities of SARFAESI and helped us settle.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -246,7 +209,6 @@ export default function DRTLoanSettlementPage() {
                                 { id: "valuation-disputes", title: "Disputing Property Price" },
                                 { id: "drat-appeals", title: "Appeals to DRAT" },
                                 { id: "strategic-litigation", title: "Litigation Strategy" },
-                                { id: "case-studies-drt", title: "DRT Case Victories" },
                                 { id: "lawyer-selection", title: "Hiring a DRT Expert" },
                                 { id: "final-call-to-action-drt", title: "Activate Your Shield" },
                                 { id: "faqs-drt", title: "Legal Insights (FAQs)" }
@@ -412,64 +374,7 @@ export default function DRTLoanSettlementPage() {
                             </p>
                         </section>
 
-                        <section id="case-studies-drt" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">DRT Case Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul M.",
-                                        loc: "New Delhi",
-                                        type: "Commercial Property",
-                                        outcome: "Auction Halted - 40% Waiver",
-                                        story: "The bank tried to auction my office for 5 Crores while market value was 8 Crores. My DRT lawyer challenged the valuation and got an injunction. The bank eventually accepted an OTS for the principal amount plus minimal interest."
-                                    },
-                                    {
-                                        name: "Suresh P.",
-                                        loc: "Ahmedabad",
-                                        type: "Residential Villa",
-                                        outcome: "Possession Restored",
-                                        story: "The bank had taken physical possession through a DM order. We challenged the technical procedure in the DRT and proved they hadn't served the notice correctly. The tribunal ordered the bank to return the keys to me."
-                                    },
-                                    {
-                                        name: "Anjali G.",
-                                        loc: "Hyderabad",
-                                        type: "Industrial Unit",
-                                        outcome: "OTS Success after 3 years",
-                                        story: "We fought the bank in the DRT for 3 years, challenging their every move. Finally, the bank realized their recovery was going nowhere and offered a brilliant settlement just to close the file."
-                                    },
-                                    {
-                                        name: "Kartik S.",
-                                        loc: "Jaipur",
-                                        type: "Educational Institution",
-                                        outcome: "Account Regularized",
-                                        story: "By identifying a major error in the bank's interest calculation, we proved the account was never an NPA. The DRT directed the bank to regularize the loan and remove the default tag."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase font-bold text-blue-700">
-                                            {review.outcome}
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="lawyer-selection" className="scroll-mt-32 mb-12">
                             <h2 className="text-2xl md:text-3xl font-black text-[#2E2E2E] mt-16 mb-8">What to Look for in a DRT Lawyer</h2>
@@ -525,7 +430,7 @@ export default function DRTLoanSettlementPage() {
                                     Get Your Free Legal Analysis Now
                                 </Link>
                                 <p className="mt-6 text-sm opacity-70 relative z-10 italic">
-                                    Trusted by 25,000+ borrowers across India. 100% Secure.
+                                    Confidential and secure.
                                 </p>
                             </div>
                         </section>

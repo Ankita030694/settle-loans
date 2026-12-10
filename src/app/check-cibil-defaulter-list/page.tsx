@@ -40,35 +40,13 @@ const jsonLdGraph = {
       "headline": "How to Check My Name in CIBIL Defaulter List? Myth vs Reality & Credit Report Recovery Guide",
       "description": "An exhaustive legal and credit scoring breakdown explaining why a public CIBIL defaulter list does not exist in India, how credit bureaus record DPD and Written-Off accounts, and how to verify your credit report.",
       "image": "https://www.settleloans.in/images/infographics/check-cibil-defaulter-list.jpg",
-      "datePublished": "2026-08-22T10:00:00+05:30",
-      "dateModified": "2026-08-22T10:00:00+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/check-cibil-defaulter-list",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.settleloans.in/check-cibil-defaulter-list#breadcrumb",
@@ -82,12 +60,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Check CIBIL Defaulter List",
           "item": "https://www.settleloans.in/check-cibil-defaulter-list"
         }
@@ -167,91 +139,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Under Indian credit reporting standards, payment history and negative status tags remain on the credit record for up to 7 years. However, its adverse scoring impact diminishes significantly within 18 to 24 months if you establish disciplined repayment habits through secured credit lines and maintain credit utilization below 30%."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/check-cibil-defaulter-list#service",
-      "name": "SettleLoans - CIBIL Dispute Resolution & Debt Settlement Advisory",
-      "description": "Authoritative legal advisory, CIBIL forensic dispute resolution, bank OTS negotiation, and credit score reconstruction for distressed borrowers across India.",
-      "url": "https://www.settleloans.in/check-cibil-defaulter-list",
-      "image": "https://www.settleloans.in/images/infographics/check-cibil-defaulter-list.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish K. Mehra"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "I lived in fear for months after recovery agents threatened that my name was published on a public CIBIL blacklist. SettleLoans educated me on CICRA laws, pulled my CIR report, and helped negotiate an official OTS on my personal loan. My score has already rebounded by 80 points!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Venkatesh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "My credit report erroneously showed an active default on an old credit card that was closed three years ago. SettleLoans advocates drafted a forensic CICRA Section 21 dispute, submitted proof to the bank nodal officer, and had the record corrected in 24 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshpande"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "The detailed breakdown of DPD strings and written-off codes gave me absolute clarity. With their legal guidance, I settled an overdue NBFC loan with zero recovery harassment and received a genuine No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amrita Bhattacharya"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Exceptional clarity on RBI wilful defaulter norms versus genuine retail defaults. SettleLoans provided immediate psychological relief and a practical roadmap to rebuild my creditworthiness back to prime status.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
           }
         }
       ]

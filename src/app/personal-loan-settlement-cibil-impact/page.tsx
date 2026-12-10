@@ -75,107 +75,14 @@ const jsonLdGraph = {
       "headline": "Does Personal Loan Settlement Affect CIBIL Score? Complete Credit Impact & Recovery Guide",
       "description": "An exhaustive analysis of how personal loan settlement affects your CIBIL score, comparing Settled vs. Closed status, credit report retention timelines, RBI compromise settlement directives, and a step-by-step recovery roadmap to reach 750+.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-cibil-impact.jpg",
-      "datePublished": "2026-08-19T09:00:00+05:30",
-      "dateModified": "2026-08-19T09:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-cibil-impact#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-cibil-impact#product",
-      "name": "Personal Loan Debt Settlement & CIBIL Resolution Assistance",
-      "description": "Comprehensive legal advisory, bank OTS negotiation, harassment defense, and CIBIL credit recovery strategies for distressed personal loan borrowers across India.",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-cibil-impact.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "I was terrified that settling my ₹8.5 Lakh personal loan with HDFC would ruin my life. SettleLoans negotiated an authentic OTS at ₹3.8 Lakhs, secured the official No Dues Certificate, and guided me on rebuilding my score. In 14 months, my CIBIL moved from 580 to 742 using their secured card blueprint.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Nair"
-          },
-          "datePublished": "2026-07-02",
-          "reviewBody": "After losing my job, multiple NBFC apps were threatening legal notices. SettleLoans stepped in with advocate representations, halted the recovery harassment under RBI fair practice codes, and closed all accounts with formal settlement letters. My CIBIL now shows Settled with zero pending arrears.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anand R. Deshmukh"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "The bank had mistakenly tagged my settled account as 'Written Off' with active overdue balance. SettleLoans filed a forensic CIBIL dispute and escalated it to the RBI Ombudsman. The record was rectified to 'Settled' with ₹0 balance within 28 days. Outstanding legal service!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Iyer"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "Transparent, highly professional, and deeply knowledgeable about Indian credit bureau laws. They explained the exact CIBIL score drop beforehand so there were no surprises, and helped me save ₹6 Lakhs on my total debt burden.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -242,7 +149,7 @@ const jsonLdGraph = {
           "name": "What should I do if the bank continues to show an overdue balance after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If a bank erroneously continues reporting an overdue balance after issuing an OTS sanction letter and NDC, you should immediately raise an online CIBIL Dispute Resolution request attaching your Settlement Sanction Letter, payment receipts, and No Dues Certificate. If the bank fails to resolve it within 30 days, you can escalate the matter directly to the RBI Banking Ombudsman under the Integrated Ombudsman Scheme, 2021."
+            "text": "If a bank erroneously continues reporting an overdue balance after issuing an OTS sanction letter and NDC, you should immediately raise an online CIBIL Dispute Resolution request attaching your Settlement Sanction Letter, payment receipts, and No Dues Certificate. If the bank fails to resolve it within 30 days, you can escalate the matter to the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2026 at cms.rbi.org.in."
           }
         },
         {
@@ -255,21 +162,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

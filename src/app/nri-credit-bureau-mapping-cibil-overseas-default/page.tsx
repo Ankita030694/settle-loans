@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "Will Indian Loan Default Affect Overseas Credit Score? NRI CIBIL Mapping, Visa Realities & Remote Settlement",
       "description": "An exhaustive statutory, regulatory, and legal guide examining cross-border credit bureau reporting frameworks between India and major expat destinations including the United States, United Kingdom, Canada, and the United Arab Emirates. Clarifies data sovereignty protections under CICRA 2005, foreign credit bureau isolation, immigration and visa renewal impacts, and advocate-led remote loan settlement procedures.",
       "image": "https://www.settleloans.in/images/infographics/nri-credit-bureau-mapping-cibil-overseas-default.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/nri-credit-bureau-mapping-cibil-overseas-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/nri-credit-bureau-mapping-cibil-overseas-default#service",
-      "name": "SettleLoans - NRI Debt Resolution & Cross-Border Credit Advisory",
-      "description": "Specialized legal representation, banking defense, and remote loan compromise advisory for Non-Resident Indians (NRIs) managing defaulted personal loans, home loans, credit cards, or business borrowings across Indian financial institutions.",
-      "url": "https://www.settleloans.in/nri-credit-bureau-mapping-cibil-overseas-default",
-      "image": "https://www.settleloans.in/images/infographics/nri-credit-bureau-mapping-cibil-overseas-default.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Venkatraman"
-          },
-          "datePublished": "2026-04-18",
-          "reviewBody": "Living in San Jose on an H-1B visa, I was terrified when recovery agents started calling my parents in Bangalore claiming my unpaid ICICI credit card and personal loan default of ₹18 Lakhs would be reported to US Equifax and cancel my Green Card application. SettleLoans advocates clarified the legal separation under CICRA and US FCRA, stepped in via Special Power of Attorney, and negotiated a structured one-time settlement for ₹5.4 Lakhs directly with ICICI zonal office. My US credit score remained completely untouched at 790.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "Relocated to London under a Skilled Worker visa while having an active HDFC business loan dispute in India of ₹32 Lakhs. Third-party recovery callers threatened to notify UK border authorities. SettleLoans took over legal representation, issued formal cease-and-desist notices to stop family harassment, and concluded an OTS of ₹10.2 Lakhs without requiring me to travel to India. Their cross-border legal knowledge is unmatched.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Chhabra"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "Working as an engineer in Dubai, I defaulted on an Axis Bank personal loan of ₹14 Lakhs after a medical emergency. Unscrupulous collection agencies claimed Al Etihad Credit Bureau (AECB) in the UAE would seize my salary. SettleLoans reviewed the bilateral frameworks, explained UAE data privacy laws, and secured an official settlement letter from Axis Bank for ₹4.1 Lakhs. I received my No Dues Certificate within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Based in Toronto, Canada, I had an old education loan and credit card liability of ₹11 Lakhs with State Bank of India. SettleLoans represented me through an Indian consulate-attested SPA, stopped constant calls to my elderly mother in Kolkata, and settled the account for ₹3.5 Lakhs. SettleLoans provided total peace of mind for an expat managing distant legal burdens.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -258,7 +152,7 @@ const jsonLdGraph = {
           "name": "Can a loan default in India impact my foreign visa renewal, Green Card, or PR application?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pure financial default on an unsecured personal loan or credit card in India is strictly a civil contract breach and has zero impact on foreign visa renewals, US H-1B stamping, US Green Card applications, UK Skilled Worker visas, Canadian Express Entry PR, or UAE residence visas. Foreign immigration authorities evaluate criminal background checks (police clearance certificates) and public health/morality grounds, not overseas civil debt disputes. An impact can only arise if a competent criminal court in India has issued a Non-Bailable Warrant (NBW) or formal Look Out Circular (LOC) in cases of proven criminal fraud, cheating under IPC Section 420, or wilful evasion of court summons under Section 138 of the Negotiable Instruments Act."
+            "text": "Pure financial default on an unsecured personal loan or credit card in India is strictly a civil contract breach and has zero impact on foreign visa renewals, US H-1B stamping, US Green Card applications, UK Skilled Worker visas, Canadian Express Entry PR, or UAE residence visas. Foreign immigration authorities evaluate criminal background checks (police clearance certificates) and public health/morality grounds, not overseas civil debt disputes. An impact can only arise if a competent criminal court in India has issued a Non-Bailable Warrant (NBW) or formal Look Out Circular (LOC) in cases of proven criminal fraud, cheating under Section 318(4) BNS (formerly IPC Section 420), or wilful evasion of court summons under Section 138 of the Negotiable Instruments Act."
           }
         },
         {
@@ -319,21 +213,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -1040,7 +920,7 @@ export default function NriCreditBureauMappingPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/case-study-nri-loan-settlement-from-dubai"
+                  href="/nri-personal-loan-settlement-india"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Dubai NRI Settlement Case Study
@@ -1070,7 +950,7 @@ export default function NriCreditBureauMappingPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

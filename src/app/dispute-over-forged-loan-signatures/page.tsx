@@ -47,48 +47,11 @@ export default function ForgedLoanSignaturesPage() {
                 "@id": "https://www.settleloans.in/dispute-over-forged-loan-signatures#article",
                 "headline": "Fighting Forged Loan Signatures: A Legal Masterclass for Fraud Victims",
                 "description": "Step-by-step legal procedure to challenge forged loan documents, identify fraudsters, and exonerate yourself from illegal debt in India.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/dispute-over-forged-loan-signatures#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/dispute-over-forged-loan-signatures#product",
-                "name": "Loan Fraud Legal Assistance",
-                "description": "Specialized legal services to contest forged loan signatures and clear fraudulent debt from credit reports.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "620"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anil M." },
-                        "datePublished": "2024-01-22",
-                        "reviewBody": "Found a 2 lakh loan on my CIBIL I never took. SettleLoans proved the signature was forged. The loan was cancelled and my score restored.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Kavita S." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "A local agent forged my documents for a commission. SettleLoans handled the FIR and the bank's internal forensic team perfectly.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -243,7 +206,6 @@ export default function ForgedLoanSignaturesPage() {
                                 { id: "digital-forgery-threat", title: "Digital Loan Fraud" },
                                 { id: "preventative-measures", title: "Preventing ID Theft" },
                                 { id: "legal-representation", title: "Why Legal Help Matters" },
-                                { id: "case-studies", title: "Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -329,9 +291,9 @@ export default function ForgedLoanSignaturesPage() {
                             </p>
                             <div className="grid md:grid-cols-2 gap-6 mb-8">
                                 <div className="bg-gray-50 p-6 rounded-xl border border-gray-200">
-                                    <h3 className="text-lg font-bold text-gray-900 mb-2">Section 463/467/468 IPC</h3>
+                                    <h3 className="text-lg font-bold text-gray-900 mb-2">Section 463/467/468 IPC (Offences Before 1 July 2024)</h3>
                                     <p className="text-sm text-gray-800 leading-relaxed">
-                                        Classical sections for forgery, forgery of valuable security, and forgery for cheating. These carry penalties of up to life imprisonment in extreme cases.
+                                        Classical sections for forgery, forgery of valuable security, and forgery for cheating. These carry penalties of up to life imprisonment in extreme cases. Offences committed before 1 July 2024 are still tried under the IPC; later offences fall under the corresponding provisions of the BNS.
                                     </p>
                                 </div>
                                 <div className="bg-blue-50 p-6 rounded-xl border border-blue-100">
@@ -360,7 +322,7 @@ export default function ForgedLoanSignaturesPage() {
                                 Winning with the RBI Ombudsman
                             </h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                The Integrated Ombudsman Scheme, 2021, is a faster route than the courts. The Ombudsman has the power to order the bank to 'Cease Collection' and 'Reinstate Credit Status.' To win here, we draft a precision-engineered complaint that highlights the bank's violation of the 'Master Circular on Frauds.'
+                                The Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026) is a faster route than the courts. The Ombudsman has the power to order the bank to 'Cease Collection' and 'Reinstate Credit Status.' To win here, we draft a precision-engineered complaint that highlights the bank's violation of the 'Master Circular on Frauds.'
                             </p>
                         </section>
 
@@ -418,34 +380,7 @@ export default function ForgedLoanSignaturesPage() {
                             </p>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center text-red-600">Identity Restored: Forgery Victims Vindicated</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    { name: "Anil M.", loc: "Pune", type: "Loan Cancellation", outcome: "2L Debt Voided", story: "Found a 2 lakh loan on my CIBIL I never took. SettleLoans proved the signature was forged. The loan was cancelled and my score restored." },
-                                    { name: "Kavita S.", loc: "Delhi", type: "Fraud Case", outcome: "FIR & Exoneration", story: "A local agent forged my documents for a commission. SettleLoans handled the FIR and the bank's internal forensic team perfectly." },
-                                    { name: "Meera P.", loc: "Mumbai", type: "Digital Forgery", outcome: "App Loan Deleted", story: "My identity was stolen for an app loan. SettleLoans tracked the IP addresses and proved it wasn't me. Complete victory." },
-                                    { name: "Sanjeev R.", loc: "Indore", type: "Bank Negligence", outcome: "Apology & Waiver", story: "The bank manager colluded with an agent. SettleLoans' legal notice forced an internal audit. The debt was waived entirely." }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center font-bold text-red-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-red-50 p-2 rounded border border-red-100 uppercase tracking-tighter">
-                                            <span className="block text-red-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Forged Loan Signatures: Your Questions Answered</h2>

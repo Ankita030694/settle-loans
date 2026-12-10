@@ -150,7 +150,7 @@ My client hereby formally calls upon your client to furnish within 7 days: (a) A
 5. WILLINGNESS FOR AMICABLE DISPUTE RESOLUTION / OTS:
 My client has suffered genuine involuntary financial hardship due to [medical emergency / job loss / business downturn], which was duly communicated to your client. My client remains willing to resolve the underlying civil dispute through a structured One-Time Settlement (OTS) or via the upcoming National Lok Adalat under Section 147 of the NI Act.
 
-Should your client proceed to institute frivolous criminal proceedings under Section 138 or Section 420 IPC, my client shall defend the same with full vigor, claim exemplary costs, and initiate counter-proceedings against your client's officials for perjury and wrongful prosecution.
+Should your client proceed to institute frivolous criminal proceedings under Section 138 or Section 318(4) BNS (formerly Section 420 IPC), my client shall defend the same with full vigor, claim exemplary costs, and initiate counter-proceedings against your client's officials for perjury and wrongful prosecution.
 
 Yours faithfully,
 
@@ -321,12 +321,12 @@ SettleLoans Legal Advisory Network`;
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Reviewed by SettleLoans Legal Advisory Board</span>
+              <span>Reviewed by SettleLoans team</span>
             </div>
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 20, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -413,7 +413,7 @@ SettleLoans Legal Advisory Network`;
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed Court Bail:</strong> When summons are issued, appearing through an advocate guarantees same-day bail on personal bond. Never ignore summons to avoid bailable/non-bailable warrants.
+                    <strong>Court Bail:</strong> Section 138 is a bailable offence, so when summons are issued, appearing through an advocate lets you seek bail at the first appearance. Never ignore summons to avoid bailable/non-bailable warrants.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -739,7 +739,7 @@ SettleLoans Legal Advisory Network`;
                     Stage 3: What if You Missed Summons? Bailable Warrants &amp; Recall
                   </h3>
                   <p className="text-sm text-slate-700 leading-relaxed">
-                    If summons were delivered to an old address or you failed to appear, the court may issue a <strong>Bailable Warrant (BW)</strong> or, upon repeated non-appearance, a <strong>Non-Bailable Warrant (NBW)</strong>. This does not mean you go to jail. Your advocate immediately files an Application for Recall/Cancellation of Warrant under Section 70(2) CrPC along with proof of non-receipt or medical reasons, and the Magistrate recalls the warrant.
+                    If summons were delivered to an old address or you failed to appear, the court may issue a <strong>Bailable Warrant (BW)</strong> or, upon repeated non-appearance, a <strong>Non-Bailable Warrant (NBW)</strong>. This does not mean you go to jail. Your advocate immediately files an Application for Recall/Cancellation of Warrant under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 70(2) CrPC) along with proof of non-receipt or medical reasons, and the Magistrate recalls the warrant.
                   </p>
                 </div>
               </div>
@@ -803,10 +803,10 @@ SettleLoans Legal Advisory Network`;
                     <strong>Hardship Portfolio Presentation:</strong> Our senior financial negotiators present your documented financial distress (job loss certificates, income drop, medical expenses) to the bank&apos;s Stressed Assets Resolution Committee (SARC).
                   </li>
                   <li>
-                    <strong>Substantial Compromise Sanction:</strong> We negotiate a realistic One-Time Settlement (OTS) sanction letter directly on official bank letterhead, securing waivers between 40% and 70% of total claimed dues, with complete waiver of penal charges.
+                    <strong>Substantial Compromise Sanction:</strong> We negotiate a realistic One-Time Settlement (OTS) sanction letter directly on official bank letterhead, seeking a waiver of part of the claimed dues and of penal charges; the amount depends on the lender and your case.
                   </li>
                   <li>
-                    <strong>Lok Adalat / Court Compounding Application:</strong> Upon payment of the agreed settlement sum, our empaneled advocates file a joint compounding application under Section 147 NI Act / Section 320 CrPC before the Magistrate or Lok Adalat Bench.
+                    <strong>Lok Adalat / Court Compounding Application:</strong> Upon payment of the agreed settlement sum, our empaneled advocates file a joint compounding application under Section 147 NI Act (with the corresponding BNSS compounding provision, formerly Section 320 CrPC) before the Magistrate or Lok Adalat Bench.
                   </li>
                   <li>
                     <strong>Judicial Acquittal &amp; No Dues Certificate:</strong> The Magistrate passes a formal judicial order compounding the offence, resulting in complete acquittal of all criminal charges, followed by the bank issuing an unconditional <strong>No Dues Certificate (NDC)</strong>.
@@ -885,7 +885,7 @@ SettleLoans Legal Advisory Network`;
                     <thead>
                       <tr>
                         <th>Action Area</th>
-                        <th>Lawful Judicial Process (NI Act / CrPC)</th>
+                        <th>Lawful Judicial Process (NI Act / BNSS)</th>
                         <th>Unlawful Collection Agent Tactic</th>
                         <th>Legal Violation / Remedy</th>
                       </tr>
@@ -895,19 +895,19 @@ SettleLoans Legal Advisory Network`;
                         <td><strong>Arrest Powers</strong></td>
                         <td>Only Magistrate can issue warrants; police cannot arrest on notice</td>
                         <td>Threatening immediate police arrest or doorstep jail van</td>
-                        <td>Criminal Intimidation (Section 503/506 IPC)</td>
+                        <td>Criminal Intimidation (Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC))</td>
                       </tr>
                       <tr>
                         <td><strong>Notice Delivery</strong></td>
                         <td>Written registered post/speed post to official residential address</td>
                         <td>WhatsApp fake summons with forged police seals</td>
-                        <td>Forgery &amp; Impersonation (Section 463/419 IPC)</td>
+                        <td>Forgery &amp; Impersonation (BNS forgery provisions, formerly Section 463 IPC; Section 319(2) BNS, formerly Section 419 IPC)</td>
                       </tr>
                       <tr>
                         <td><strong>Workplace Intrusion</strong></td>
                         <td>Court summons served through registered post or court bailiff</td>
                         <td>Recovery agents visiting office or calling HR department</td>
-                        <td>RBI Fair Practices Code &amp; Trespass (Sec 441 IPC)</td>
+                        <td>RBI Fair Practices Code &amp; Trespass (Section 329(1) BNS (formerly Sec 441 IPC))</td>
                       </tr>
                       <tr>
                         <td><strong>Interim Settlement</strong></td>
@@ -1161,7 +1161,7 @@ SettleLoans Legal Advisory Network`;
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Representation:</strong> Empaneled advocates represent you in magistrate courts, Lok Adalat, and notice responses.
+                    <strong>Legal Representation:</strong> Empaneled advocates represent you in magistrate courts, Lok Adalat, and notice responses.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

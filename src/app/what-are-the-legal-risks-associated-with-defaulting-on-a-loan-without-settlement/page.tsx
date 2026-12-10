@@ -47,20 +47,10 @@ export default function LegalRisksLoanDefaultPage() {
         "@id": "https://www.settleloans.in/what-are-the-legal-risks-associated-with-defaulting-on-a-loan-without-settlement#article",
         "headline": "What Are the Legal Risks Associated With Defaulting on a Loan Without Settlement?",
         "description": "Deep dive into the legal and financial consequences of loan default in India and the importance of professional settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-legal-risks-associated-with-defaulting-on-a-loan-without-settlement#webpage" }
       },
       {
@@ -148,95 +138,6 @@ export default function LegalRisksLoanDefaultPage() {
                 }
               }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-the-legal-risks-associated-with-defaulting-on-a-loan-without-settlement#product",
-        "name": "SettleLoans Legal Protection & Settlement Negotiation Services",
-        "description": "Professional debt settlement and legal protection services for individuals facing loan recovery harassment, legal notices, and court cases.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "198"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Rajesh S."
-            },
-            "datePublished": "2024-03-01",
-            "reviewBody": "I was terrified of the court summons. SettleLoans stepped in, handled the bank's lawyers, and closed my case for a fraction of the amount. I finally have my life back.",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            }
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Anjali M."
-            },
-            "datePublished": "2024-02-20",
-            "reviewBody": "The bank filed a Section 138 case against me. I didn't know what to do. The team at SettleLoans negotiated a settlement and got the case withdrawn legally. Truly professional.",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            }
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Vikram K."
-            },
-            "datePublished": "2024-02-10",
-            "reviewBody": "My warehouse was being auctioned under SARFAESI. SettleLoans identified legal lapses and forced the bank to the table for a settlement. Saved my business asset.",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            }
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Sunitha P."
-            },
-            "datePublished": "2024-01-25",
-            "reviewBody": "Fast loan apps were harassing my contacts. SettleLoans filed an RBI complaint and sent legal notices. The apps stopped immediately and settled for the principal amount.",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            }
-          }
-        ]
       }
     ]
   };
@@ -311,8 +212,6 @@ export default function LegalRisksLoanDefaultPage() {
                 { id: "loan-assignment-arc", title: "Sale of Debt to ARC" },
                 { id: "why-professional-help", title: "Why Settle Professionally?" },
                 { id: "borrower-rights", title: "Your Rights under RBI" },
-                { id: "practical-scenarios", title: "Real Life Case Scenarios" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Common Legal Questions" }
               ]}
             />
@@ -539,7 +438,7 @@ export default function LegalRisksLoanDefaultPage() {
                   One of the most persistent myths in the Indian debt landscape is that the police will show up at your house and arrest you if you don&apos;t pay your loan. Let us be very clear: **In India, loan default is primarily a civil matter, not a criminal one.** In a landmark judgment, the Supreme Court has ruled that poverty or an inability to pay a debt is not a crime. You cannot be imprisoned for failing to repay a loan due to genuine financial distress.
                 </p>
                 <p className="mb-6 leading-relaxed">
-                  The police cannot interfere in a loan dispute unless there is an element of &quot;Criminal Intent&quot;. For example, if you provided fake salary slips to get the loan, or if you took the loan and immediately fled the country, that is fraud and cheating (Section 420 IPC), and the police will get involved. If you divert business loan funds to personal use, that is &quot;Criminal Breach of Trust&quot; (Section 406 IPC).
+                  The police cannot interfere in a loan dispute unless there is an element of &quot;Criminal Intent&quot;. For example, if you provided fake salary slips to get the loan, or if you took the loan and immediately fled the country, that is fraud and cheating (Section 318(4) BNS (formerly Section 420 IPC)), and the police will get involved. If you divert business loan funds to personal use, that is &quot;Criminal Breach of Trust&quot; (Section 316(2) BNS (formerly Section 406 IPC)).
                 </p>
                 <p className="mb-6 leading-relaxed">
                   The only other way to face jail time is through the criminal proceedings under Section 138 of the NI Act (Cheque Bounce) as discussed earlier, or if you show &quot;Contempt of Court&quot; by violating a direct order to disclose your assets. Even in these cases, the goal of the court is usually to ensure payment, not to punish with imprisonment.
@@ -579,7 +478,7 @@ export default function LegalRisksLoanDefaultPage() {
                   The rise of &quot;Instant Loan Apps&quot; in India has created a unique set of legal risks. Many of these apps operate in a grey area of the law, using aggressive data scraping techniques to gain access to your contacts, gallery, and location. When a default occurs, they use this data to harass you and your social circle.
                 </p>
                 <p className="mb-6 leading-relaxed">
-                  However, the RBI has recently issued strict &quot;Digital Lending Guidelines&quot; to curb these practices. Any app that is not linked to a regulated NBFC or Bank is illegal. If an app is harassing you by calling your contacts or sending morphed images, they are committing a crime under the Information Technology Act and the Indian Penal Code. You have the right to file a complaint with the Cyber Cell and the RBI.
+                  However, the RBI has recently issued strict &quot;Digital Lending Guidelines&quot; to curb these practices. Any app that is not linked to a regulated NBFC or Bank is illegal. If an app is harassing you by calling your contacts or sending morphed images, they may be committing offences under the Information Technology Act and the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024. You have the right to file a complaint with the Cyber Cell and the RBI.
                 </p>
                 <p className="mb-6 leading-relaxed">
                   Even for legal digital lenders, the recovery process must be fair. They cannot use your personal data for recovery purposes. If you have multiple app loans, do not try to take a new loan to pay an old one. This &quot;Debt Trap&quot; leads to a total financial collapse. The legal way out is to consolidated these debts and negotiate a settlement with the underlying NBFC that funded the app.
@@ -613,7 +512,7 @@ export default function LegalRisksLoanDefaultPage() {
                   Negotiating with a bank is not like bargaining in a market. It is a technical, legal, and bureaucratic process. If you go to the bank and say &quot;I cannot pay, please settle,&quot; the bank sees that as a sign of weakness. They will likely push you to pay more, or worse, they will use that admission to build a stronger legal case against you for &quot;Wilful Default.&quot;
                 </p>
                 <p className="mb-6 leading-relaxed">
-                  Professional settlement services like SettleLoans provide you with three critical advantages: Leverage, Expertise, and Distance. We know the &quot;Floor Price&quot; of each bank. We know which bank is likely to settle for 30% and which one will not go below 50%. We have established relationships with the nodal officers and the legal departments of most major lenders in India.
+                  Professional settlement services like SettleLoans provide you with three critical advantages: Leverage, Expertise, and Distance. We understand how banks set their &quot;Floor Price&quot; and how different lenders typically approach settlement, though every final figure is the lender&apos;s decision. Our team regularly negotiates with the collection and legal departments of major lenders in India.
                 </p>
                 <p className="mb-6 leading-relaxed">
                   By having a professional represent you, you create a &quot;Strategic Distance&quot; from the emotion of the debt. Our consultants speak the language of the bank. We don&apos;t just ask for a waiver; we provide a &quot;Hardship Dossier&quot; that complies with the bank&apos;s internal auditing requirements for a write-off. We make it easy for the bank officer to say &quot;Yes&quot; to a settlement because we provide them with the legal justification they need for their superiors.
@@ -644,97 +543,9 @@ export default function LegalRisksLoanDefaultPage() {
               </div>
             </section>
 
-            <section id="practical-scenarios" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                Practical Scenarios: <span className="text-black">Real-World Case Studies</span>
-              </h2>
-              <div className="prose prose-lg max-w-none">
-                <div className="space-y-12">
-                  <div className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
-                    <div className="bg-[#1F5EFF] p-4 text-white font-bold">Scenario 1: Personal Loan & Credit Card Spiral</div>
-                    <div className="p-6">
-                      <p className="text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">The Situation</p>
-                      <p className="mb-4">Mr. Sharma, a software engineer, lost his job and defaulted on three personal loans totaling Rs. 15 Lakh. Within 6 months, agents were calling his family members, and he received a legal notice for a cheque bounce.</p>
-                      <p className="text-sm font-medium text-[#1F5EFF] mb-2 uppercase tracking-wide">The Solution</p>
-                      <p>Instead of hiding, Sharma partnered with SettleLoans. We replied to the legal notices with a documented proof of job loss. We negotiated with all three banks simultaneously. The result? Two loans were settled for 45% of the principal, and the cheque bounce case was withdrawn after a lump-sum payment was made.</p>
-                    </div>
-                  </div>
+            
 
-                  <div className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
-                    <div className="bg-[#1A1A1A] p-4 text-white font-bold">Scenario 2: Business Loan & DRT Threat</div>
-                    <div className="p-6">
-                      <p className="text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">The Situation</p>
-                      <p className="mb-4">A small apparel manufacturer took a business loan of Rs. 40 Lakh against their warehouse. The business failed, and the bank initiated DRT proceedings under SARFAESI. The family was on the verge of losing their main business asset.</p>
-                      <p className="text-sm font-medium text-[#1F5EFF] mb-2 uppercase tracking-wide">The Solution</p>
-                      <p>We entered the case at the DRT stage. We identified procedural lapses in the bank&apos;s 13(2) notice and filed a Securitization Application. While the legal battle was on, we proposed an OTS of Rs. 28 Lakh. Seeing the legal risk of their auction being stayed, the bank accepted the settlement, allowing the manufacturers to sell the warehouse privately at a better price and clear all debts.</p>
-                    </div>
-                  </div>
-
-                  <div className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm">
-                    <div className="bg-teal-600 p-4 text-white font-bold">Scenario 3: Digital App Harassment</div>
-                    <div className="p-6">
-                      <p className="text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">The Situation</p>
-                      <p className="mb-4">Anjali, a young student, took 5 small loans from instant apps (totaling Rs. 50,000). The apps gained access to her contacts and began sending morphed photos to her friends as &quot;recovery&quot;.</p>
-                      <p className="text-sm font-medium text-[#1F5EFF] mb-2 uppercase tracking-wide">The Solution</p>
-                      <p>This is a criminal offense by the lender. We helped Anjali file a cyber cell complaint and an RBI ombudsman report. We then sent formal notices to the apps. Faced with legal action from the regulator, the apps stopped the harassment and eventually agreed to close the loans for just the principal amount without any penalties.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rajesh S.",
-                    loc: "Mumbai, Maharashtra",
-                    type: "Personal Loan Case",
-                    outcome: "Settled 15 Lakhs @ 60% Off",
-                    story: "I was terrified of the court summons. SettleLoans stepped in, handled the bank's lawyers, and closed my case for a fraction of the amount. I finally have my life back."
-                  },
-                  {
-                    name: "Anjali M.",
-                    loc: "Bangalore, Karnataka",
-                    type: "Credit Card Debt",
-                    outcome: "Criminal Case Withdrawn",
-                    story: "The bank filed a Section 138 case against me. I didn't know what to do. The team at SettleLoans negotiated a settlement and got the case withdrawn legally. Truly professional."
-                  },
-                  {
-                    name: "Vikram K.",
-                    loc: "Delhi, NCR",
-                    type: "Business Loan Default",
-                    outcome: "DRT Action Stayed",
-                    story: "My warehouse was being auctioned under SARFAESI. SettleLoans identified legal lapses and forced the bank to the table for a settlement. Saved my business asset."
-                  },
-                  {
-                    name: "Sunitha P.",
-                    loc: "Chennai, Tamil Nadu",
-                    type: "Digital App Harassment",
-                    outcome: "Harassment Stopped",
-                    story: "Fast loan apps were harassing my contacts. SettleLoans filed an RBI complaint and sent legal notices. The apps stopped immediately and settled for the principal amount."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -775,7 +586,7 @@ export default function LegalRisksLoanDefaultPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the 10,000+ Indians we&apos;ve helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Get professional help to find your way to financial freedom.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

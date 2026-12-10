@@ -47,48 +47,11 @@ export default function RecoveryAgentCallingAfter7PMPage() {
         "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#article",
         "headline": "Recovery Agent Calling After 7 PM: RBI Rules and How to Stop Harassment",
         "description": "A deep dive into the legal protections for borrowers when recovery agents violate RBI contact timing regulations.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-22",
-        "dateModified": "2024-03-22",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-28",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#product",
-        "name": "Loan Recovery Protection Services",
-        "description": "Legal assistance and negotiation services to protect borrowers from recovery agent harassment and illegal timings.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram K." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "They were calling me at 11 PM every single night. SettleLoans sent one notice and the calls stopped instantly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita V." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I didn't know agents weren't allowed to call after 7 PM. SettleLoans educated me and shielded me from these bullies.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -244,11 +207,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
                 { id: "ombudsman-recourse", title: "RBI Ombudsman Steps" },
                 { id: "nocturnal-anxiety", title: "Protecting Mental Peace" },
                 { id: "settleloans-shield", title: "The SettleLoans Shield" },
-                { id: "case-studies", title: "Real Life Victories" },
                 { id: "long-term-relief", title: "Long-Term Debt Relief" },
-                { id: "future-of-recovery", title: "Future Recovery Norms" },
-                { id: "proactive-defense", title: "Proactive Defense Tips" },
-                { id: "concluding-guidance", title: "Final Expert Advice" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -324,7 +283,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
                 Late-night calls are a psychological tactic. Recovery agencies know that you are more vulnerable at night. You are likely tired, more emotional, and perhaps embarrassed because your family is around. By calling at 9:00 PM or 10:00 PM, they are attempting to break your spirit and force you into making irrational financial decisions, like taking another high-interest loan to pay off the current one.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                The 7:00 PM rule is a barrier against psychological warfare. It ensures that no matter how much debt you have, you are guaranteed a window of peace every single day. This window is essential for your long-term ability to earn and eventually repay your debts. A borrower who is systematically deprived of sleep and evening peace is a borrower who will eventually collapse, which helps no one.
+                The 7:00 PM rule is a barrier against psychological warfare. It ensures that no matter how much debt you have, you are entitled to a window of peace every single day. This window is essential for your long-term ability to earn and eventually repay your debts. A borrower who is systematically deprived of sleep and evening peace is a borrower who will eventually collapse, which helps no one.
               </p>
             </section>
 
@@ -346,12 +305,12 @@ export default function RecoveryAgentCallingAfter7PMPage() {
                 </ul>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                If an agent calls at 11:00 PM and uses foul language, they are committing multiple offenses simultaneously. They are violating RBI timing rules, IPC sections on verbal abuse, and potentially IT Act sections on digital harassment. This "stacking" of offenses makes your legal position very strong.
+                If an agent calls at 11:00 PM and uses foul language, they are committing multiple offenses simultaneously. They are violating RBI timing rules, BNS (formerly IPC) sections on verbal abuse, and potentially IT Act sections on digital harassment. This "stacking" of offenses makes your legal position very strong.
               </p>
             </section>
 
             <section id="legal-protections" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Your Legal Protections: The Constitution and the IPC</h2>
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Your Legal Protections: The Constitution and the BNS (formerly IPC)</h2>
               <p className="mb-6">
                 Your protection against night-time harassment doesn't just come from the RBI. It is rooted in the highest laws of the land.
               </p>
@@ -363,14 +322,14 @@ export default function RecoveryAgentCallingAfter7PMPage() {
                   </p>
                 </div>
                 <div className="bg-emerald-50/50 p-6 rounded-xl border border-emerald-100">
-                  <h3 className="text-xl font-bold text-emerald-800 mb-3">Section 503 IPC</h3>
+                  <h3 className="text-xl font-bold text-emerald-800 mb-3">Section 351(1) BNS (formerly Section 503 IPC)</h3>
                   <p className="text-sm text-emerald-900/80 leading-relaxed">
                     Criminal Intimidation occurs when someone threatens another with injury to their person, reputation, or property. Threatening night calls are almost always classified as criminal intimidation.
                   </p>
                 </div>
               </div>
               <p className="mb-6">
-                Furthermore, under Section 504 of the Indian Penal Code, intentional insult with intent to provoke breach of the peace is a punishable offense. If an agent calls you after hours and insults you, they are technically committing a crime for which they can be arrested.
+                Furthermore, under Section 352 of the Bharatiya Nyaya Sanhita (formerly Section 504 of the Indian Penal Code), intentional insult with intent to provoke breach of the peace is a punishable offense. If an agent calls you after hours and insults you, they are technically committing a crime for which they can be arrested.
               </p>
             </section>
 
@@ -487,54 +446,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
               </div>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Stories of Borrowers Who Fought Back</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Suresh P.",
-                    loc: "Chennai",
-                    outcome: "1.5 Lakh Fine on Bank",
-                    story: "I was getting calls at 2 AM from a credit card company. SettleLoans helped me document these for three weeks. We went to the Ombudsman, and the bank was ordered to credit 1.5 lakhs to my account as compensation and close my loan balance."
-                  },
-                  {
-                    name: "Kavita R.",
-                    loc: "Pune",
-                    outcome: "70% Settlement Granted",
-                    story: "The agents visited my house at 8:30 PM. I recorded them on my doorbell cam. SettleLoans used that video to pressure the bank. The bank's legal team was so scared of a harassment lawsuit that they agreed to settle for just 30% of the principal."
-                  },
-                  {
-                    name: "Mohit D.",
-                    loc: "Ahmedabad",
-                    outcome: "App-Harassment Stopped",
-                    story: "A loan app was auto-calling me every 15 minutes at night. SettleLoans helped me file a complaint with the Cyber Cell and the RBI. The app was eventually removed from the Play Store and I never received a call again."
-                  },
-                  {
-                    name: "Rajesh S.",
-                    loc: "Kolkata",
-                    outcome: "Nightly Peace Restored",
-                    story: "Every dinner was ruined by calls. Once I hired SettleLoans and sent their notice to the bank, the calls shifted to daylight hours and were much more polite. I finally felt like a human being again."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="long-term-relief" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">From Stopping Calls to Stopping Debt</h2>
@@ -670,7 +582,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
               Don't Let Late-Night Calls <br /> Ruin Your Peace.
             </h2>
             <p className="text-lg md:text-xl mb-12 opacity-90 max-w-2xl mx-auto">
-              Our legal shield has protected over 15,000 families from illegal recovery harassment. We stop the calls, protect your privacy, and settle your debt legally.
+              Our legal team helps borrowers stop illegal recovery harassment. We stop the calls, protect your privacy, and settle your debt legally.
             </p>
             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
               Get Your Free Consultation Now

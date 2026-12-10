@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Company in Coimbatore: Advocate-Led Debt Relief in Tamil Nadu",
       "description": "A strategic manual for personal loan borrowers, textile entrepreneurs, and professionals in Coimbatore, Tirupur, and Salem to negotiate structured OTS waivers, halt recovery harassment, and rebuild credit stability under RBI guidelines.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-coimbatore.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-coimbatore#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-coimbatore#service",
-      "name": "SettleLoans - Loan Settlement Company in Coimbatore",
-      "description": "Premier advocate-led loan settlement consultancy in Coimbatore, Tirupur, and Salem providing bank OTS negotiation, civil defense against recovery harassment, and legal debt compromise services.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-coimbatore",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-coimbatore.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Avinashi Road, Peelamedu",
-        "addressLocality": "Coimbatore",
-        "addressRegion": "Tamil Nadu",
-        "postalCode": "641004",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "870",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "R. Soundararajan, Peelamedu"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I run a workshop in Coimbatore. Export delays caused cash troubles on ₹42 Lakhs in debt. SettleLoans assigned senior banking lawyers. They sent legal notices and stopped recovery calls. They negotiated a 52% OTS waiver with bank SARB desks. I received my No Dues Certificate in 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "M. Karthi, Tirupur Garments Hub"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Our garment unit in Tirupur faced high cotton prices. SettleLoans represented us in Lok Adalat. They checked bank charges and removed false fines. We secured a 56% principal waiver with full legal safety.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "S. Nithya, IT Professional, Saravanampatti"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Medical bills pushed my card and loan debt to ₹18 Lakhs. SettleLoans created a clear OTS plan. They removed all penal fees and cut my total debt to ₹7.8 Lakhs. The entire process was confidential.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "K. Venkatachalam, Kurichi Industrial Estate"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My foundry unit in Kurichi faced slow client payments. SettleLoans managed talks with our banks. They stopped recovery visits to my unit and delivered verified bank sanction letters.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -242,7 +136,7 @@ const jsonLdGraph = {
           "name": "How does personal loan settlement work in Coimbatore and Western Tamil Nadu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Personal loan settlement is a legal compromise under RBI rules. Distressed borrowers submit hardship files to bank SARB units. Banks waive penal fees. They approve a 40% to 60% lump-sum payment. Borrowers then receive a formal sanction letter and NDC."
+            "text": "Personal loan settlement is a legal compromise under RBI rules. Distressed borrowers submit hardship files to bank SARB units. Banks often waive penal fees and may approve a reduced lump-sum payment; the amount depends on the case. Borrowers then receive a formal sanction letter and NDC."
           }
         },
         {
@@ -258,7 +152,7 @@ const jsonLdGraph = {
           "name": "What percentage of loan waiver can borrowers in Coimbatore expect during a One-Time Settlement (OTS)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Borrowers can secure a 40% to 60% waiver on unsecured loans. Accounts must be overdue past 90 days. Banks also waive 100% of penal interest and late fees."
+            "text": "Many settlements on unsecured loans fall in the 40% to 60% waiver range, but nothing is guaranteed. Accounts must usually be overdue past 90 days. Banks often also waive penal interest and late fees."
           }
         },
         {
@@ -298,7 +192,7 @@ const jsonLdGraph = {
           "name": "How long does a bank take to issue the No Dues Certificate (NDC) in Tamil Nadu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue NDCs within 30 days. Unjustified delays cost banks ₹5,000 per day in payout."
+            "text": "No RBI rule sets a fixed NDC timeline for unsecured loans. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check your credit report."
           }
         },
         {
@@ -311,21 +205,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -338,7 +218,7 @@ export default function CoimbatoreLoanSettlementPage() {
     { id: 'infographic-coimbatore-settlement-blueprint', title: '5. Coimbatore Debt Resolution Infographic' },
     { id: 'npv-recovery-math-for-banks', title: '6. Bank Accounting & NPV Recovery Math' },
     { id: 'step-by-step-coimbatore-ots-roadmap', title: '7. Step-by-Step OTS Negotiation Process' },
-    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-rehabilitation-western-tn', title: '9. CIBIL Score & Financial Recovery' },
     { id: 'comparative-resolution-matrix', title: '10. Legal Avenues Comparative Matrix' },
     { id: 'company-resolution-section', title: '11. SettleLoans Coimbatore Legal Advocacy' },
@@ -348,7 +228,7 @@ export default function CoimbatoreLoanSettlementPage() {
   const faqs = [
     {
       question: "How does personal loan settlement work in Coimbatore and Western Tamil Nadu?",
-      answer: "Personal loan settlement is a legal compromise under RBI rules. Distressed borrowers submit hardship files to bank SARB units. Banks waive penal fees. They approve a 40% to 60% lump-sum payment. Borrowers then receive a formal sanction letter and NDC."
+      answer: "Personal loan settlement is a legal compromise under RBI rules. Distressed borrowers submit hardship files to bank SARB units. Banks often waive penal fees and may approve a reduced lump-sum payment; the amount depends on the case. Borrowers then receive a formal sanction letter and NDC."
     },
     {
       question: "Can recovery agents visit my textile unit, factory, or office in Coimbatore?",
@@ -356,7 +236,7 @@ export default function CoimbatoreLoanSettlementPage() {
     },
     {
       question: "What percentage of loan waiver can borrowers in Coimbatore expect during a One-Time Settlement (OTS)?",
-      answer: "Borrowers can secure a 40% to 60% waiver on unsecured loans. Accounts must be overdue past 90 days. Banks also waive 100% of penal interest and late fees."
+      answer: "Many settlements on unsecured loans fall in the 40% to 60% waiver range, but nothing is guaranteed. Accounts must usually be overdue past 90 days. Banks often also waive penal interest and late fees."
     },
     {
       question: "How does SettleLoans defend against Section 138 NI Act and Section 25 PSSA summons in Coimbatore courts?",
@@ -376,7 +256,7 @@ export default function CoimbatoreLoanSettlementPage() {
     },
     {
       question: "How long does a bank take to issue the No Dues Certificate (NDC) in Tamil Nadu?",
-      answer: "Under RBI Circular RBI/2023-24/60, banks must issue NDCs within 30 days. Unjustified delays cost banks ₹5,000 per day in compensation."
+      answer: "No RBI rule sets a fixed NDC timeline for unsecured loans. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check your credit report."
     },
     {
       question: "How can I rebuild my CIBIL score after settling a loan in Coimbatore?",
@@ -461,7 +341,7 @@ export default function CoimbatoreLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -506,7 +386,7 @@ export default function CoimbatoreLoanSettlementPage() {
                 <span>Coimbatore Debt Case Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Unsecured loans hold no charge over factory machines or homes. This applies across Coimbatore, Tirupur, and Salem. Under RBI rules, borrowers can stop agent harassment. They can defend legal notices and secure 40% to 60% OTS waivers.
+                Unsecured loans hold no charge over factory machines or homes. This applies across Coimbatore, Tirupur, and Salem. Under RBI rules, borrowers can stop agent harassment. They can defend legal notices and negotiate OTS waivers.
               </p>
             </div>
           </aside>
@@ -535,11 +415,11 @@ export default function CoimbatoreLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>40% to 60% Haircuts:</strong> Banks write off debt to avoid long court suits.</span>
+                  <span><strong>Negotiated Haircuts:</strong> Banks often write off part of the debt to avoid long court suits; the amount depends on your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC:</strong> Banks must deliver closure letters within 30 days under RBI rules.</span>
+                  <span><strong>Written ₹0 NDC:</strong> No RBI rule sets a closure letter timeline for unsecured loans, so insist on one in writing and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -558,7 +438,7 @@ export default function CoimbatoreLoanSettlementPage() {
                 Yarn price swings and slow client payments cause cash stress. Borrowers often struggle to pay monthly EMIs. Debts can quickly pile up across multiple banks.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Hiring a debt settlement lawyer gives you a legal shield. You do not have to face agent harassment. We use RBI rules to win 40% to 60% waivers from bank committees.
+                Hiring a debt settlement lawyer gives you a legal shield. You do not have to face agent harassment. We use RBI rules to negotiate waivers with bank committees.
               </p>
             </section>
 
@@ -617,6 +497,9 @@ export default function CoimbatoreLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Under Section 60(1)(c) CPC, livelihood tools cannot be seized in court cases. This protects workshop tools and textile looms across Western Tamil Nadu.
@@ -719,7 +602,7 @@ export default function CoimbatoreLoanSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Protocol:</strong> Protect assets. Stop recovery visits. Reply to court notices. Secure 40% to 60% OTS waivers under RBI rules.</span>
+                    <span><strong>Key Protocol:</strong> Protect assets. Stop recovery visits. Reply to court notices. Negotiate OTS waivers under RBI rules.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Consult Coimbatore Debt Advocate &rarr;
@@ -810,7 +693,7 @@ export default function CoimbatoreLoanSettlementPage() {
                     Principal Haircut Negotiation &amp; 100% Fee Waiver
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    We waive 100% of penal fees under RBI fair lending codes. We negotiate a 40% to 60% principal cut.
+                    We seek a waiver of penal fees under RBI fair lending codes and negotiate a principal cut. Outcomes depend on your case.
                   </p>
                 </div>
 
@@ -821,7 +704,7 @@ export default function CoimbatoreLoanSettlementPage() {
                     Sanction Letter Forensic Audit &amp; ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    We check the bank&apos;s stamped sanction letter before payment. We ensure NDC delivery within 30 days.
+                    We check the bank&apos;s stamped sanction letter before payment and follow up for your written NDC.
                   </p>
                 </div>
               </div>
@@ -838,7 +721,7 @@ export default function CoimbatoreLoanSettlementPage() {
                 Some recovery agents issue fake settlement letters to take cash. SettleLoans audits every sanction letter. We confirm official bank letterheads, authorized signatures. And complete waiver clauses.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, lenders must issue the No Dues Certificate within 30 days. If they delay, they must pay ₹5,000 per day to the borrower.
+                No RBI rule sets a fixed No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (13 Sep 2023) requires pledged property documents to be returned within 30 days, with ₹5,000 per day for lender-caused delay.
               </p>
             </section>
 
@@ -911,6 +794,9 @@ export default function CoimbatoreLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 11: SettleLoans Legal Defense & Representation */}
@@ -921,7 +807,7 @@ export default function CoimbatoreLoanSettlementPage() {
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Why Borrowers in Coimbatore &amp; Kongu Region Trust SettleLoans</h2>
               <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg">
-                SettleLoans gives you legal debt resolution across Coimbatore, Tirupur, and Salem. We stop agent harassment. We defend court summons. We protect assets under CPC Section 60(1)(c). We negotiate 40% to 60% debt waivers under RBI rules.
+                SettleLoans gives you legal debt resolution across Coimbatore, Tirupur, and Salem. We stop agent harassment. We defend court summons. We protect assets under CPC Section 60(1)(c). We negotiate debt waivers under RBI rules.
               </p>
 
               {/* Placement of Reusable CompanySection */}
@@ -1127,7 +1013,7 @@ export default function CoimbatoreLoanSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-25-lakh-multiple-bank-settlement"
+                  href="/multiple-personal-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Multiple Bank Debt Resolution Case Study
@@ -1161,7 +1047,7 @@ export default function CoimbatoreLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,500 clients in Tamil Nadu. He leads debt settlement and NPA legal defense under RBI rules.
+                Ashish leads debt settlement and NPA legal defense under RBI rules.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1192,7 +1078,7 @@ export default function CoimbatoreLoanSettlementPage() {
                 Facing Loan Default in Coimbatore or Tirupur?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop recovery calls to your home or office. Our banking lawyers protect your rights. We defend court notices. We negotiate 40% to 60% OTS settlements with bank desks.
+                Stop recovery calls to your home or office. Our banking lawyers protect your rights. We defend court notices. We negotiate OTS settlements with bank desks.
               </p>
               <Link
                 href="/contact"

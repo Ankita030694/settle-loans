@@ -47,76 +47,11 @@ export default function SarfaesiNoticePage() {
         "@id": "https://www.settleloans.in/how-to-reply-to-sarfaesi-act-section-13-2-notice-to-save-property-from-auction#article",
         "headline": "SARFAESI Act Section 13(2) Demand Notice: How to Reply and Save Your House from Auction",
         "description": "Explains the critical importance of drafting a legal reply under Section 13(3A) to buy time, and how to approach the DRT for a stay order before the bank takes physical possession.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-05-15",
-        "dateModified": "2024-05-15",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-reply-to-sarfaesi-act-section-13-2-notice-to-save-property-from-auction#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-reply-to-sarfaesi-act-section-13-2-notice-to-save-property-from-auction#product",
-        "name": "DRT Legal Representation & SARFAESI Defense",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert DRT lawyers to draft watertight SARFAESI 13(2) replies and secure stay orders against property auctions.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Sharma" },
-            "datePublished": "2024-04-10",
-            "reviewBody": "Received a 13(2) notice and was terrified. The lawyers drafted an exceptional 13(3A) reply that forced the bank to pause the auction process, buying me crucial months to arrange funds.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anita Desai" },
-            "datePublished": "2024-03-25",
-            "reviewBody": "SettleLoans helped me get a DRT stay order on my home loan auction just a week before physical possession. Their knowledge of the SARFAESI act saved my family's house.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-02-14",
-            "reviewBody": "The format for the 13(2) reply was incredibly detailed. It challenged the NPA classification date and forced the bank to restructure my LAP instead of auctioning.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera Menon" },
-            "datePublished": "2024-01-30",
-            "reviewBody": "Excellent legal guidance. I didn't know I had the right to object under Section 13(3A). We filed the objection within 60 days and got a temporary stay from the DRT.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan Malhotra" },
-            "datePublished": "2023-12-05",
-            "reviewBody": "Highly recommend their DRT lawyers. They handled the 60 days notice period flawlessly and negotiated a one-time settlement before the auction could proceed.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -260,7 +195,6 @@ export default function SarfaesiNoticePage() {
                   { id: "stopping-auction", title: "How to Stop Property Auction" },
                   { id: "drt-stay-order", title: "Approaching the DRT for a Stay Order" },
                   { id: "legal-mistakes", title: "Critical Mistakes to Avoid" },
-                  { id: "success-cases", title: "Real Success Stories" },
                   { id: "cmm-section-14-process", title: "The Role of CMM / DM (Section 14)" },
                   { id: "negotiating-with-arc", title: "Dealing with ARCs" },
                   { id: "impact-co-borrowers", title: "Impact on Co-Borrowers & Guarantors" },
@@ -422,66 +356,7 @@ export default function SarfaesiNoticePage() {
               </div>
             </section>
 
-            <section id="success-cases" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Real Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      M
-                    </div>
-                    <div className="flex gap-1">
-                      {[1, 2, 3, 4, 5].map((i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-6 text-sm">"The bank issued a 13(2) notice on my LAP. The SettleLoans legal team filed a 13(3A) objection pointing out NPA date calculation errors. The bank was forced to withdraw the notice and restructure my loan."</p>
-                  <div className="flex flex-col gap-2">
-                    <div className="flex justify-between text-xs font-bold">
-                      <span className="text-gray-500">Loan Status</span>
-                      <span className="text-red-500 bg-red-50 px-2 py-1 rounded-full uppercase">Possession Notice</span>
-                    </div>
-                    <div className="flex justify-between text-xs font-bold">
-                      <span className="text-gray-500">Resolution</span>
-                      <span className="text-green-600 bg-green-50 px-2 py-1 rounded-full uppercase">Loan Restructured</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      R
-                    </div>
-                    <div className="flex gap-1">
-                      {[1, 2, 3, 4, 5].map((i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-6 text-sm">"I was 5 days away from a property auction. The DRT lawyers found a critical flaw in how the bank published the sale notice. We got an emergency stay order from the DRT, saving my home."</p>
-                  <div className="flex flex-col gap-2">
-                    <div className="flex justify-between text-xs font-bold">
-                      <span className="text-gray-500">Loan Status</span>
-                      <span className="text-red-500 bg-red-50 px-2 py-1 rounded-full uppercase">Auction Scheduled</span>
-                    </div>
-                    <div className="flex justify-between text-xs font-bold">
-                      <span className="text-gray-500">Resolution</span>
-                      <span className="text-green-600 bg-green-50 px-2 py-1 rounded-full uppercase">DRT Stay Order</span>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             <section id="cmm-section-14-process" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">

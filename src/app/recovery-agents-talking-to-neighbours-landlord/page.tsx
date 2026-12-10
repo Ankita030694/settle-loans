@@ -131,120 +131,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agents Talking to Neighbours & Landlord? Supreme Court Privacy Protections, Criminal Defamation & Society Trespass Injunctions",
       "description": "Legal guide on stopping recovery agent harassment at your home. Covers Supreme Court privacy rules, Section 356 BNS defamation, and loan settlements.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-talking-to-neighbours-landlord.jpg",
-      "datePublished": "2026-08-31T10:30:00+05:30",
-      "dateModified": "2026-08-31T10:30:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-talking-to-neighbours-landlord#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-talking-to-neighbours-landlord#service",
-      "name": "SettleLoans - Residential Harassment Defense & Debt Resolution Advisory",
-      "description": "Legal protection for borrowers facing recovery agent harassment at home. We stop neighbour shaming and negotiate One-Time Settlements.",
-      "url": "https://www.settleloans.in/recovery-agents-talking-to-neighbours-landlord",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-talking-to-neighbours-landlord.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2480",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Mehta"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "Recovery agents visited my flat in Bengaluru. They yelled in the hall. They told my landlord about my debt. SettleLoans sent a swift legal notice under Section 356 BNS. They also filed an RBI Ombudsman complaint. The bank withdrew the team at once. They settled my loan with a 58% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Chawla"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "Agents asked my building guard about my loans. They knocked on doors nearby. SettleLoans sent an RWA notice to the bank. All visits stopped in 24 hours. We closed the account with an official zero-balance NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sameer Joshi"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "A bank agent called my landlord in Pune. He claimed the flat would be locked. SettleLoans sent a legal letter to my landlord. They explained Privity of Contract. They also served notice on the bank. They settled my 14-lakh debt for 5.2 lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Devendra Rathore"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "Fintech collectors yelled in my apartment corridor. SettleLoans filed a police complaint under Section 329 BNS. The bank stopped all home visits at once. They offered a low-cost OTS plan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -319,7 +213,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory RBI deadline for issuing a No Dues Certificate after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue an NDC within 30 days of full payment. Any delay costs the bank ₹5,000 per day in penalty paid to the debtor."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured loan, so insist on a written settlement letter, ask for the NDC in writing after full payment, and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires the lender to return original property documents within 30 days of full repayment or settlement, with ₹5,000 per day compensation for delay the lender causes."
           }
         },
         {
@@ -332,21 +226,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -438,7 +318,7 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -793,9 +673,9 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>No Dues Certificate &amp; RBI Circular RBI/2023-24/60</span>
                 </div>
-                <p className="leading-relaxed text-emerald-900">Under <strong>RBI Circular RBI/2023-24/60</strong>, all banks and NBFCs must deliver an official <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong>. They must also update credit bureaus to zero. Unjustified delays incur a penalty of <strong>₹5,000 per day</strong> paid to the debtor.</p>
+                <p className="leading-relaxed text-emerald-900">For unsecured loans there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC)</strong>, so insist on a written settlement letter and NDC, and check that credit bureaus show zero. For secured loans, <strong>RBI Circular RBI/2023-24/60</strong> requires original property documents to be returned within <strong>30 days</strong>, with compensation of <strong>₹5,000 per day</strong> for delay the lender causes.</p>
               </div>
 
               <h3 className="text-base sm:text-lg font-bold text-slate-900 pt-2">
@@ -837,7 +717,7 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman.</td>
-                      <td>RBI Integrated Ombudsman Scheme 2021.</td>
+                      <td>RBI Integrated Ombudsman Scheme 2026.</td>
                       <td>Orders an immediate stop to third-party contact.</td>
                       <td>30 to 45 days.</td>
                       <td>Regulatory order forcing bank compliance.</td>
@@ -970,25 +850,25 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
                   Loan Default &amp; Jail Rights
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Loan Settlement
                 </Link>
                 <Link
-                  href="/kotak-bank-personal-loan-settlement"
+                  href="/loan-settlement/kotak-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Kotak Bank Loan Settlement

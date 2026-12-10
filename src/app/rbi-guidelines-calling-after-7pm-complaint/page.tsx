@@ -108,7 +108,7 @@ const faqsList = [
   },
   {
     name: "What compensation can borrowers claim under the RBI Integrated Ombudsman Scheme?",
-    answer: "Under the RBI Integrated Ombudsman Scheme, 2021, the Ombudsman can award up to ₹20 lakhs for direct financial loss resulting from service deficiencies and up to ₹1 lakh for mental agony, harassment, and loss of time."
+    answer: "Complaints filed from 1 July 2026 fall under the Reserve Bank - Integrated Ombudsman Scheme, 2026, so check that scheme for the current compensation limits. Under the 2021 scheme, which still covers complaints filed before that date, the Ombudsman could award up to ₹20 lakhs for direct financial loss and up to ₹1 lakh for mental agony, harassment, and loss of time."
   },
   {
     name: "Can recovery agents call my workplace or employer after 7:00 PM?",
@@ -164,138 +164,16 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Calling After 7 PM: RBI Rules & Legal Remedies",
       "description": "Legal analysis of RBI calling hours directives, Section 351 BNS criminal provisions, timestamped evidence standards under BSA 2023, and debt settlement.",
       "image": "https://www.settleloans.in/images/infographics/rbi-guidelines-calling-after-7pm-complaint.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm-complaint#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm-complaint#service",
-      "name": "SettleLoans - Harassment Defense & Debt Resolution Services",
-      "description": "Legal representation against aggressive recovery agents. We stop illegal after-hours calling, enforce RBI regulatory compliance, and negotiate formal One-Time Settlements.",
-      "url": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm-complaint",
-      "image": "https://www.settleloans.in/images/infographics/rbi-guidelines-calling-after-7pm-complaint.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2460",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Malhotra"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "A private bank recovery agency was relentlessly calling me at 8:30 PM and 9:15 PM regarding an overdue personal loan, shouting and threatening doorstep visits. SettleLoans helped me document the timestamped call logs and served a formal advocate notice to the bank's Principal Nodal Officer. The illegal calls stopped that very night, and we resolved the balance at a 55% waiver via an official OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Deshmukh"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Recovery callers were harassing me past 8:00 PM and using abusive language over credit card dues. Ashish Jhangra and his legal team prepared an escalation under the RBI Integrated Ombudsman Scheme citing Section 351 BNS. The bank immediately apologized in writing, removed the external agency, and issued an authentic No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Sengupta"
-          },
-          "datePublished": "2026-06-30",
-          "reviewBody": "I was receiving automated IVR calls and aggressive recovery messages on WhatsApp between 7:30 PM and 10:00 PM. SettleLoans guided me on preserving digital call detail records under the BSA 2023. Their advocate notice cited the RBI Outsourcing Circular, stopping all harassment in 48 hours and facilitating a smooth debt resolution.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Radhakrishnan"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "Debt recovery agents repeatedly ignored my requests to respect family dinner hours, calling up to 9:00 PM. SettleLoans filed a detailed complaint with the Banking Ombudsman and sent a cease-and-desist letter. The bank offered an immediate settlement with full penal interest waiver. Outstanding legal service.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm-complaint#faq",
@@ -399,7 +277,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -623,7 +501,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
                 If a lender fails to resolve an after-hours harassment complaint within 30 days, borrowers can escalate the matter under the Reserve Bank – Integrated Ombudsman Scheme (RB-IOS), 2021 via the CMS portal at <code>cms.rbi.org.in</code>. File under &quot;Deficiency in Service – Violation of Recovery Agent Guidelines.&quot;
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Upload your initial PNO grievance, proof of non-resolution, call log screenshots, telecom CDR, and advocate notice. Under Clause 15 of RB-IOS 2021, the Ombudsman can award compensation up to ₹20 lakhs for direct loss and up to ₹1 lakh for mental harassment. Lenders facing an Ombudsman inquiry usually move quickly to offer a clean settlement.
+                Upload your initial PNO grievance, proof of non-resolution, call log screenshots, telecom CDR, and advocate notice. The Ombudsman can award compensation under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026); for complaints filed before that date, Clause 15 of RB-IOS 2021 allowed up to ₹20 lakhs for direct loss and up to ₹1 lakh for mental harassment. Lenders facing an Ombudsman inquiry usually move quickly to offer a clean settlement.
               </p>
             </section>
 
@@ -802,7 +680,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
                   RBI Rules for Recovery Agents
                 </Link>
                 <Link
-                  href="/recovery-agent-calling-late-night-rbi-violation"
+                  href="/rbi-guidelines-calling-after-7pm"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Late Night Recovery Calls Defense
@@ -838,7 +716,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
                   Legal Notice for Loan Harassment
                 </Link>
                 <Link
-                  href="/can-recovery-agents-visit-home-on-sunday-or-holidays"
+                  href="/recovery-agent-home-visit-rules"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Can Agents Visit on Sunday or Holidays?

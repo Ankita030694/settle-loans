@@ -115,120 +115,14 @@ const jsonLdGraph = {
       "headline": "Bailable & Non-Bailable Warrant for Cheque Bounce Loan Default: How to Cancel Warrant & Settle Under Section 138 NI Act",
       "description": "An exhaustive judicial, procedural, and strategic legal guide for borrowers who have received a Bailable Warrant (BW) or Non-Bailable Warrant (NBW) from a Judicial Magistrate for loan cheque bounces under Section 138 of the Negotiable Instruments Act. Details urgent warrant recall applications under Section 70(2) CrPC / BNSS, bail protocols, and out-of-court compounding settlements under Section 147 NI Act.",
       "image": "https://www.settleloans.in/images/infographics/bailable-non-bailable-warrant-cheque-bounce-loan.jpg",
-      "datePublished": "2026-08-27T10:00:00+05:30",
-      "dateModified": "2026-08-27T10:00:00+05:30",
+      "datePublished": "2026-08-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bailable-non-bailable-warrant-cheque-bounce-loan#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bailable-non-bailable-warrant-cheque-bounce-loan#service",
-      "name": "SettleLoans - Cheque Bounce Criminal Defense & Warrant Recall Advisory",
-      "description": "Specialized criminal litigation defense, Section 138 NI Act warrant recall, magistrate court bail assistance, and out-of-court debt settlement advisory for borrowers facing bailable and non-bailable arrest warrants across Indian courts.",
-      "url": "https://www.settleloans.in/bailable-non-bailable-warrant-cheque-bounce-loan",
-      "image": "https://www.settleloans.in/images/infographics/bailable-non-bailable-warrant-cheque-bounce-loan.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Venkatesh Raman"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I defaulted on an HDFC business overdraft and relocated for work. Because I missed the court summons, the Metropolitan Magistrate in Mumbai issued a Non-Bailable Warrant (NBW) against me. I was terrified of being arrested at my new job. SettleLoans advocates filed an urgent Section 70(2) recall application within 48 hours, appeared on my behalf, cancelled the warrant, and structured an out-of-court Section 147 compounding settlement for ₹6.2 Lakhs against an outstanding claim of ₹18 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Malhotra"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "A local police sub-inspector arrived at my elderly parents' house with a Bailable Warrant for a ₹7 Lakh personal loan cheque bounce. SettleLoans criminal defense counsel handled everything seamlessly: they prepared the surety bail bonds, filed the cancellation petition before the Tis Hazari Court in Delhi, had the warrant recalled without police harassment, and closed the loan account through a formal OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anil Deshmukh"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Bajaj Finance filed three separate Section 138 complaints for security cheques after my factory closed. When summons went to my old address, an NBW was issued by the Pune Magistrate. SettleLoans consolidated the cases, filed appearance applications, secured bail on personal bond, and negotiated a 60% compromise settlement directly with the NBFC legal team.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Subramanian"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "I received an intimation from the local police station regarding a cheque bounce bailable warrant issued by the court in Bengaluru. SettleLoans stepped in on day one. Their advocate accompanied me to court, furnished the bail undertaking, got the warrant cancelled, and negotiated a full and final settlement that extinguished the Section 138 case permanently.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -255,7 +149,7 @@ const jsonLdGraph = {
           "name": "Can the local police arrest me immediately if an NBW is issued in a Section 138 case?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, legally a police officer possessing an active Non-Bailable Warrant has the statutory power to execute the arrest and produce you before the nearest Magistrate within 24 hours. However, under landmark Supreme Court guidelines (such as Inder Mohan Goswami v. State of Uttaranchal), courts are instructed not to issue NBWs indiscriminately in quasi-criminal commercial complaints. An experienced advocate can file an urgent recall application under Section 70(2) CrPC before the police execute the warrant, preventing physical custody."
+            "text": "Yes, legally a police officer possessing an active Non-Bailable Warrant has the statutory power to execute the arrest and produce you before the nearest Magistrate within 24 hours. However, under landmark Supreme Court guidelines (such as Inder Mohan Goswami v. State of Uttaranchal), courts are instructed not to issue NBWs indiscriminately in quasi-criminal commercial complaints. An experienced advocate can file an urgent recall application under Section 70(2) CrPC (now the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita, BNSS) before the police execute the warrant, preventing physical custody."
           }
         },
         {
@@ -308,21 +202,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -416,7 +296,7 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -556,7 +436,7 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
                 <div className="p-4 rounded-xl border border-slate-200 bg-slate-50 space-y-2">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs sm:text-sm">
                     <ShieldCheck className="w-4 h-4 text-purple-600" />
-                    <span>Section 82 &amp; 83 CrPC: Proclamation &amp; Attachment Danger</span>
+                    <span>Sections 82 &amp; 83 CrPC (now the corresponding BNSS provisions): Proclamation &amp; Attachment Danger</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
                     If an NBW remains unexecuted because the accused is evading, the court can initiate Section 82 proceedings declaring the borrower a &quot;Proclaimed Person&quot; (PO) and issue Section 83 orders attaching moveable bank accounts and immovable properties. Immediate legal intervention prevents this severe escalation.
@@ -696,7 +576,7 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Because prosecuting a Section 138 trial to its absolute conclusion yields zero guaranteed cash if the borrower is genuinely insolvent, the discounted Net Present Value of an immediate, advocate-negotiated cash settlement is mathematically far superior for the bank. This financial reality gives seasoned debt defense advocates immense leverage to negotiate substantial 40% to 70% principal waivers while simultaneously securing the full withdrawal of criminal complaints.
+                Because prosecuting a Section 138 trial to its absolute conclusion yields zero guaranteed cash if the borrower is genuinely insolvent, the discounted Net Present Value of an immediate, advocate-negotiated cash settlement is mathematically far superior for the bank. This financial reality gives seasoned debt defense advocates immense leverage to negotiate principal waivers (the amount depends on the bank and your case, and nothing is guaranteed) while simultaneously seeking the full withdrawal of criminal complaints.
               </p>
             </section>
 
@@ -878,7 +758,7 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
                     2. Delivery of RBI No Dues Certificate (NDC) Within Mandatory 30 Days
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under <strong>RBI Master Circular RBI/2023-24/60 (Responsible Lending Conduct)</strong>, all commercial banks and NBFCs are statutorily mandated to issue an official <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> and return all original security cheques or property title deeds within <strong>30 calendar days</strong> of receiving settlement funds. Failure to adhere to this timeline renders the lender liable to pay statutory compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                    <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct, 13 September 2023)</strong> requires lenders to return original property documents within <strong>30 calendar days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover <strong>No Dues Certificates (NDC)</strong> or security cheques on unsecured loans, so insist on a written settlement letter confirming closure and the return of your security cheques, and check your credit report afterwards.
                   </p>
                 </div>
 
@@ -1063,7 +943,7 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
                   Can You Go to Jail for Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Reality Check
@@ -1099,13 +979,13 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Case Study
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

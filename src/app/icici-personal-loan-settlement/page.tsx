@@ -80,7 +80,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "ICICI Personal Loan Settlement",
-          "item": "https://www.settleloans.in/icici-personal-loan-settlement"
+          "item": "https://www.settleloans.in/loan-settlement/icici-bank"
         }
       ]
     },
@@ -90,120 +90,14 @@ const jsonLdGraph = {
       "headline": "ICICI Personal Loan Settlement: OTS Rules, Haircut Formula & Process",
       "description": "A comprehensive guide on negotiating One-Time Settlements (OTS) with ICICI Bank for personal loans and credit cards, navigating internal provisioning policies, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/icici-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-21T15:02:17+05:30",
-      "dateModified": "2026-08-21T15:02:17+05:30",
+      "datePublished": "2026-08-21",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/icici-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/icici-personal-loan-settlement#service",
-      "name": "SettleLoans - ICICI Bank Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial talks advisory for settling defaulted ICICI Bank personal loans, Insta EMI credit, and credit cards under RBI compromise frameworks with maximum debt waivers.",
-      "url": "https://www.settleloans.in/icici-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/icici-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sengupta"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "I had an unsecured ICICI personal loan of ₹7.8 Lakhs after suffering sudden job retrenchment in Bengaluru. ICICI's recovery agency began making repeated calls to my former manager. SettleLoans served an immediate legal notice under RBI Fair Practices guidelines, escalated my hardship to the ICICI Regional Stressed Assets Desk, and closed the entire debt for ₹3.2 Lakhs in a structured one-time settlement with an official stamped sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Deshmukh"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "My ICICI Insta Personal Loan and Sapphiro credit card outstanding had spiraled to ₹11.5 Lakhs due to high compounding finance charges after medical emergency hospitalizations. SettleLoans audited my NPA provisioning stage, compiled an unassailable hardship file, and secured a 56% principal waiver directly from the ICICI Credit Committee. Fully legitimate and stress-free resolution.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Pandey"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "After defaulting for over 180 days, ICICI issued a legal notice under Section 25 of the PSS Act for NACH bounce. SettleLoans drafted a thorough legal reply, represented me during the pre-litigation conciliation meeting, and settled the ₹5.4 Lakhs balance for ₹2.2 Lakhs paid directly into my ICICI loan account. Got my ₹0 NDC in 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Chawla"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Professional legal team that understands ICICI Bank's internal approval hierarchy. They stopped unauthorized recovery calls within 48 hours and negotiated directly with the Principal Nodal Officer and SARB desk. Successfully settled my personal loan with a 50% discount and clean closure records.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -286,26 +180,12 @@ const jsonLdGraph = {
           "name": "How long does ICICI Bank take to issue the No Dues Certificate (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, ICICI Bank is legally mandated to issue a formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records within 30 calendar days of receiving the final settlement tranche. If the bank fails to issue the certificate within 30 days due to operational lapses, it is legally obligated to pay mandatory statutory relief of ₹5,000 for each day of delay directly to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 only requires banks to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for bank-caused delay. Insist on a written settlement letter and a written NDC / Loan Closure Certificate commitment from ICICI Bank, and check your credit report after payment."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

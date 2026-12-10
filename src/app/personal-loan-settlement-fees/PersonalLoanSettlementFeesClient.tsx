@@ -95,7 +95,7 @@ export default function PersonalLoanSettlementFeesClient() {
     { id: 'pricing-models-breakdown', title: '2. Standard Pricing Models' },
     { id: 'savings-vs-debt-fee-model', title: '3. % Savings vs. % Debt Model' },
     { id: 'upfront-fee-scam-warnings', title: '4. Upfront Fee Scams & Red Flags' },
-    { id: 'fee-calculation-case-studies', title: '5. Real Math & Case Studies' },
+    { id: 'fee-calculation-case-studies', title: '5. Illustrative Fee Calculations' },
     { id: 'legal-protections-rbi-norms', title: '6. Legal Protections & RBI Norms' },
     { id: 'diy-vs-professional-settlement', title: '7. DIY vs. Professional Settlement' },
     { id: 'settleloans-fee-charter', title: '8. SettleLoans Ethical Fee Charter' },
@@ -197,7 +197,7 @@ export default function PersonalLoanSettlementFeesClient() {
       question: "Can I settle my loan on my own without paying any settlement company fees?",
       answer: (
         <p>
-          Yes, you have the legal right to negotiate directly with your lender or participate in National Lok Adalats organized by the National Legal Services Authority (NALSA) for ₹0 advisory fees. However, distressed borrowers typically engage legal settlement advocates when facing aggressive recovery agent harassment, court summons under Section 138 of the NI Act or Section 25 of the PSS Act, or when multi-bank negotiations require specialized legal leverage to secure deep 50%–70% waivers.
+          Yes, you have the legal right to negotiate directly with your lender or participate in National Lok Adalats organized by the National Legal Services Authority (NALSA) for ₹0 advisory fees. However, distressed borrowers typically engage legal settlement advocates when facing aggressive recovery agent harassment, court summons under Section 138 of the NI Act or Section 25 of the PSS Act, or when multi-bank negotiations require specialized legal leverage to negotiate larger waivers.
         </p>
       )
     },
@@ -205,7 +205,7 @@ export default function PersonalLoanSettlementFeesClient() {
       question: "How does SettleLoans structure its fees for debt settlement and legal protection?",
       answer: (
         <p>
-          SettleLoans follows a transparent, advocate-backed pricing model. We charge a nominal legal retainer to initiate immediate anti-harassment representation and formal legal notices under the RBI Fair Practices Code. Our primary success fee is linked directly to performance and is payable only after you receive an official, verified OTS Sanction Letter directly from the bank with a guaranteed ₹0 No Dues Certificate commitment.
+          SettleLoans follows a transparent, advocate-backed pricing model. We charge a nominal legal retainer to initiate immediate anti-harassment representation and formal legal notices under the RBI Fair Practices Code. Our primary success fee is linked directly to performance and is payable only after you receive an official, verified OTS Sanction Letter directly from the bank with a written ₹0 No Dues Certificate commitment.
         </p>
       )
     }
@@ -770,7 +770,7 @@ export default function PersonalLoanSettlementFeesClient() {
                     </div>
                     <h4 className="text-sm font-black text-slate-900 mb-1">Net Savings</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Borrower retains <strong>80%+ of total discount</strong> with full legal immunity &amp; ₹0 NDC guarantee.
+                      Borrower retains <strong>80%+ of total discount</strong> after a 10%–20% success fee, with a written ₹0 NDC commitment in the settlement letter.
                     </p>
                   </div>
                 </div>
@@ -821,12 +821,11 @@ export default function PersonalLoanSettlementFeesClient() {
 
             {/* Section 5: Real-World Case Studies & Calculation Worksheets */}
             <section id="fee-calculation-case-studies" className="scroll-mt-28 mb-14">
-              <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">
-                5. Real-World Case Studies: How Settlement Fee Math Works in Practice
-              </h2>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
-                To eliminate ambiguity, examine these three verified settlement case studies handled by SettleLoans empanelled advocates across different loan categories:
+                The three examples below are illustrative fee calculations, not client results. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
               </p>
+              
+              
 
               <div className="space-y-6 my-6">
                 {/* Case Study 1 */}
@@ -834,10 +833,10 @@ export default function PersonalLoanSettlementFeesClient() {
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-slate-100">
                     <h3 className="font-bold text-slate-900 text-base flex items-center gap-2">
                       <CreditCard className="w-5 h-5 text-[#1F5EFF]" />
-                      Case Study A: Single Personal Loan (HDFC Bank)
+                      Illustrative Example A: Single Personal Loan (HDFC Bank)
                     </h3>
                     <span className="text-xs font-semibold py-1 px-2.5 rounded-full bg-emerald-100 text-emerald-800">
-                      60% Haircut Achieved
+                      Assumes 60% Haircut
                     </span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-slate-700 mb-3">
@@ -859,7 +858,7 @@ export default function PersonalLoanSettlementFeesClient() {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    <strong>Net Financial Outcome:</strong> The borrower liquidated a ₹6.5 Lakh liability for ₹2.6 Lakhs paid to the bank + ₹69,030 total legal fees (inclusive of 18% GST). Net borrower savings totaled <strong>₹3,20,970</strong> (82.3% of total discount retained).
+                    <strong>Net Financial Outcome:</strong> In this example, a ₹6.5 Lakh liability is settled for ₹2.6 Lakhs paid to the bank + ₹69,030 total legal fees (inclusive of 18% GST). Net borrower savings come to <strong>₹3,20,970</strong> (82.3% of total discount retained).
                   </p>
                 </div>
 
@@ -868,10 +867,10 @@ export default function PersonalLoanSettlementFeesClient() {
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-slate-100">
                     <h3 className="font-bold text-slate-900 text-base flex items-center gap-2">
                       <Receipt className="w-5 h-5 text-[#1F5EFF]" />
-                      Case Study B: Multi-Card &amp; NBFC Stressed Portfolio (3 Lenders)
+                      Illustrative Example B: Multi-Card &amp; NBFC Stressed Portfolio (3 Lenders)
                     </h3>
                     <span className="text-xs font-semibold py-1 px-2.5 rounded-full bg-emerald-100 text-emerald-800">
-                      59% Portfolio Reduction
+                      Assumes 59% Reduction
                     </span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-slate-700 mb-3">
@@ -893,7 +892,7 @@ export default function PersonalLoanSettlementFeesClient() {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    <strong>Net Financial Outcome:</strong> Across SBI Card, RBL Bank, and Bajaj Finance, the borrower saved ₹8.40 Lakhs. Total fees paid were ₹1,18,944 (incl. GST). The borrower resolved three active recovery cycles while preserving <strong>₹7,21,056</strong> in clear wealth.
+                    <strong>Net Financial Outcome:</strong> In this example, across SBI Card, RBL Bank, and Bajaj Finance, the borrower saves ₹8.40 Lakhs. Total fees are ₹1,18,944 (incl. GST), leaving <strong>₹7,21,056</strong> in net savings.
                   </p>
                 </div>
 
@@ -902,10 +901,10 @@ export default function PersonalLoanSettlementFeesClient() {
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-slate-100">
                     <h3 className="font-bold text-slate-900 text-base flex items-center gap-2">
                       <Scale className="w-5 h-5 text-[#1F5EFF]" />
-                      Case Study C: Jumbo Unsecured Business/Personal Loan (Sec 138 Notice)
+                      Illustrative Example C: Jumbo Unsecured Business/Personal Loan (Sec 138 Notice)
                     </h3>
                     <span className="text-xs font-semibold py-1 px-2.5 rounded-full bg-emerald-100 text-emerald-800">
-                      Court Notice Quashed
+                      Assumes Lok Adalat Settlement
                     </span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-slate-700 mb-3">
@@ -927,7 +926,7 @@ export default function PersonalLoanSettlementFeesClient() {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    <strong>Net Financial Outcome:</strong> Criminal proceedings under Section 138 of the Negotiable Instruments Act were formally withdrawn before the Magistrate Court upon Lok Adalat settlement award, saving the client <strong>₹14,87,600 net</strong>.
+                    <strong>Net Financial Outcome:</strong> In this example, the Section 138 complaint is withdrawn before the Magistrate Court after a Lok Adalat settlement award, and the borrower&apos;s net saving is <strong>₹14,87,600</strong>.
                   </p>
                 </div>
               </div>

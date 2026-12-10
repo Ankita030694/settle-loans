@@ -82,14 +82,8 @@ const jsonLdGraph = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Services & Legal Guides',
-          item: 'https://www.settleloans.in/services',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
           name: 'Debt Settlement Services in Pune',
-          item: 'https://www.settleloans.in/personal-loan-settlement-pune',
+          item: "https://www.settleloans.in/loan-settlement/pune",
         },
       ],
     },
@@ -100,49 +94,16 @@ const jsonLdGraph = {
       description:
         'An authoritative legal and financial manual for distressed borrowers across Pune, Hinjewadi, Magarpatta, Kharadi, and PCMC. Learn Shivajinagar & Pimpri court jurisdiction dynamics, Section 138/25 defense, PDLSA Lok Adalat settlement mechanics, and how seasoned Pune advocates negotiate 40% to 70% debt waivers under RBI rules.',
       image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-pune.jpg',
-      datePublished: '2026-08-24T11:57:02+05:30',
-      dateModified: '2026-08-24T11:57:02+05:30',
+      datePublished: "2026-08-24",
+      dateModified: "2026-10-27",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/personal-loan-settlement-pune#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: 'https://www.settleloans.in/logo/logo.svg',
-      contactPoint: [
-        {
-          '@type': 'ContactPoint',
-          telephone: '+91-99999-99999',
-          contactType: 'customer service',
-          areaServed: 'IN',
-          availableLanguage: ['en', 'hi', 'mr'],
-        },
-      ],
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       '@type': 'FAQPage',
       '@id': 'https://www.settleloans.in/personal-loan-settlement-pune#faq',
@@ -208,105 +169,7 @@ const jsonLdGraph = {
           name: 'What must be verified in the bank OTS Sanction Letter before making payment?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Before transferring any settlement funds, you must verify five essential components: (1) The letter must be printed on official bank letterhead with an authorized signatory’s physical or digital signature and branch stamp; (2) Your loan account number, PAN, and full name must be accurately detailed; (3) The exact negotiated settlement amount and installment schedule must match your agreement; (4) The letter must explicitly stipulate that payment fully extinguishes all outstanding claims; and (5) The bank must guarantee issuance of a ₹0 No Dues Certificate (NDC) within 30 calendar days.',
-          },
-        },
-      ],
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/personal-loan-settlement-pune#service',
-      name: 'SettleLoans - Debt Settlement Services in Pune & Legal Debt Defense',
-      description:
-        'Premier debt settlement advisory, legal defense, and PDLSA Lok Adalat representation for salaried IT/Auto professionals and entrepreneurs facing loan defaults across Pune and PCMC.',
-      url: 'https://www.settleloans.in/personal-loan-settlement-pune',
-      image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-pune.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Senapati Bapat Road, Shivajinagar',
-        addressLocality: 'Pune',
-        addressRegion: 'Maharashtra',
-        postalCode: '411016',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1850',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Rahul Patil',
-          },
-          datePublished: '2026-06-22',
-          reviewBody:
-            'Working as a Tech Lead at Hinjewadi Phase 2, I accumulated ₹14 Lakhs across three bank loans after an urgent family medical emergency. Recovery agents began calling my office landline. SettleLoans stepped in within 24 hours, issued Cease-and-Desist notices, and negotiated directly with the bank’s Pune Zonal Committee. Settled the total debt with a 62% waiver and obtained my stamped ₹0 NDC.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Sachin Kulkarni',
-          },
-          datePublished: '2026-07-11',
-          reviewBody:
-            'Our automotive ancillary unit in Bhosari MIDC suffered heavy supply chain delays, leaving me unable to service a ₹9.5 Lakh NBFC personal loan. SettleLoans advocates represented my case at the Pimpri Court, stopped recovery harassment at my workshop, and structured an OTS at 55% waiver with structured installments.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Snehal Shinde',
-          },
-          datePublished: '2026-07-30',
-          reviewBody:
-            'Received a Section 138 cheque bounce summons from Shivajinagar Court for an HDFC personal loan default after leaving my Magarpatta tech job. SettleLoans arranged legal representation for bail on day one, referred the matter to PDLSA Lok Adalat, and achieved a binding civil decree with a 60% haircut. Complete peace of mind.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Nikhil Deshpande',
-          },
-          datePublished: '2026-08-16',
-          reviewBody:
-            'Living in Wakad, I was trapped in multiple fintech personal loans totaling ₹7.8 Lakhs. The endless harassment from recovery apps was unbearable. SettleLoans consolidated all four creditor accounts, drafted comprehensive hardship dockets, and settled every single loan for under 40% of the book balance with authentic bank closure certificates.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
+            text: 'Before transferring any settlement funds, you must verify five essential components: (1) The letter must be printed on official bank letterhead with an authorized signatory’s physical or digital signature and branch stamp; (2) Your loan account number, PAN, and full name must be accurately detailed; (3) The exact negotiated settlement amount and installment schedule must match your agreement; (4) The letter must explicitly stipulate that payment fully extinguishes all outstanding claims; and (5) The letter should commit to issuing a ₹0 No Dues Certificate (NDC) by a stated date.',
           },
         },
       ],

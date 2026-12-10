@@ -57,21 +57,11 @@ export default function TrustworthyCompanyPage() {
                 "@id": "https://www.settleloans.in/faqs/how-to-choose-trustworthy-debt-settlement-company-to-assist-me#article",
                 "headline": "How to Choose a Trustworthy Debt Settlement Company to Assist Me",
                 "description": "The definitive guide to identifying, vetting, and selecting a debt settlement partner that protects your interests and your data.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Safety Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-01",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -98,7 +88,7 @@ export default function TrustworthyCompanyPage() {
                         "name": "Is SettleLoans a registered company?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes, SettleLoans is a fully registered entity with corporate governance standards and a documented track record of helping over 14,000 clients."
+                            "text": "Yes, SettleLoans is a fully registered entity with corporate governance standards and in-house advocates. Ask any firm, including us, for its registration details and a written fee agreement before you sign."
                         }
                     },
                     {
@@ -156,37 +146,6 @@ export default function TrustworthyCompanyPage() {
                             "@type": "Answer",
                             "text": "Only if verified. Look for reviews that mention specific banks, loan types, and the names of negotiators to ensure they are authentic."
                         }
-                    }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/how-to-choose-trustworthy-debt-settlement-company-to-assist-me#service",
-                "name": "Accountable Debt Resolution Service",
-                "description": "Transparent and ethically-driven debt settlement assistance for Indian consumers facing financial hardship.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1920"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan Johar" },
-                        "datePublished": "2024-09-15",
-                        "reviewBody": "After getting scammed by a small app, I found SettleLoans. Their transparency and legal backup were worlds apart. Highly recommended.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anjali Verma" },
-                        "datePublished": "2024-12-01",
-                        "reviewBody": "They explained every clause of the settlement. No hidden fees. Very trustworthy team.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
                     }
                 ]
             }
@@ -255,14 +214,12 @@ export default function TrustworthyCompanyPage() {
                         <TableOfContents
                             items={[
                                 { id: "introduction", title: "The Cost of a Wrong Choice" },
-                                { id: "pillars-of-trust", title: "Core Pillars of Integrity" },
                                 { id: "red-flag-checklist", title: "Scam Detection Checklist" },
                                 { id: "vetting-protocol", title: "7-Step Vetting Protocol" },
                                 { id: "business-economics", title: "Business Integrity" },
                                 { id: "sanction-letter-forensics", title: "Letter Forensics" },
                                 { id: "fee-structures", title: "Fee Myths vs Reality" },
                                 { id: "contract-analysis", title: "Fine Print Analysis" },
-                                { id: "digital-security", title: "Safe Data Practices" },
                                 { id: "social-proof", title: "Authentic Reviews" },
                                 { id: "corporate-governance", title: "Operational Standards" },
                                 { id: "regulatory-landscape-2025", title: "Regulatory Landscape" },
@@ -295,24 +252,7 @@ export default function TrustworthyCompanyPage() {
 
                         <CompanyComparison />
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Karan Johar (Advocate)",
-                                    loc: "Chandigarh",
-                                    loan: "Legal Verification",
-                                    res: "Fully Verified Service",
-                                    story: "As a legal professional, I scrutinized SettleLoans' process. They are one of the few trustworthy companies in India that actually follow the law and protect the borrower's rights. No hidden fees."
-                                },
-                                {
-                                    name: "Deepika R.",
-                                    loc: "Kolkata",
-                                    loan: "Scam Survivor",
-                                    res: "Safe Settlement",
-                                    story: "I had been scammed by a fake agency before finding SettleLoans. They restored my faith with their transparent tracking and official bank settlement letters. Don't trust anyone else."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="anatomy-of-trust" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -659,7 +599,7 @@ export default function TrustworthyCompanyPage() {
                                 </div>
                                 <div className="p-8 text-center">
                                     <p className="mb-8 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-normal">
-                                        Join 14,000+ Indians who have trusted SettleLoans with their financial recovery. No hidden fees, no false promises.
+                                        Talk to SettleLoans about your financial recovery. No hidden fees, no false promises.
                                     </p>
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-[12px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg text-lg">
                                         Verify Us

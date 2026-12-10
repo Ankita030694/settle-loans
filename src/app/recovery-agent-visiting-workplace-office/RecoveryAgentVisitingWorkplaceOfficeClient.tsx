@@ -126,7 +126,7 @@ I am writing to proactively bring to your attention a confidential matter regard
 Due to an unfair billing and commercial dispute currently being handled by my legal counsel, an unauthorized third-party recovery agency has engaged in unlawful intimidation tactics, including attempting to contact my workplace.
 
 Please be advised of the following facts:
-1. This is strictly a personal civil dispute currently undergoing formal legal representation and dispute resolution under RBI Banking Ombudsman guidelines.
+1. This is strictly a personal civil dispute currently undergoing formal legal representation and dispute resolution under RBI guidelines.
 2. The Reserve Bank of India (RBI Master Directions on Outsourcing of Financial Services, 2022/2023) and the Supreme Court of India strictly prohibit recovery agents from visiting a borrower's workplace, contacting employers, or disclosing personal financial data to colleagues.
 3. My legal counsel has already started formal legal cease-and-desist cases against the lender's Principal Nodal Officer for violation of privacy under Article 21 and illegal workplace intrusion.
 
@@ -154,14 +154,14 @@ On [Date] at about [Time], an agent identifying as representing your institution
 This conduct constitutes an egregious violation of:
 1. RBI Master Directions on Outsourcing of Financial Services & Fair Practices Code: Strict prohibition against contacting borrowers at their place of work without explicit consent or disclosing debt status to employers/third parties.
 2. Supreme Court of India Landmark Judgments (ICICI Bank v. Shanti Devi Sharma): Strict condemnation of strong-arm recovery tactics and harassment at work.
-3. Indian Penal Code / Bharatiya Nyaya Sanhita: Criminal Trespass (Sec 441/447 IPC), Criminal Intimidation (Sec 503/506 IPC), and Defamation (Sec 499/500 IPC).
+3. Indian Penal Code / Bharatiya Nyaya Sanhita: Criminal Trespass (Sec 441/447 IPC), Criminal Intimidation (Sec 503/506 IPC), and Defamation (Sections 356(1)/356(2) BNS (formerly Sec 499/500 IPC)).
 
 DEMANDS FOR IMMEDIATE REDRESSAL:
 1. Immediately withdraw and blacklist the third-party recovery agency assigned to my file.
 2. Provide a written undertaking that no field agent shall contact my employer, colleagues, or visit my workplace.
 3. Conduct all future notice solely in writing via registered email or through my designated legal counsel at SettleLoans.
 
-Failing receipt of a formal confirmation within 48 hours, I shall escalate this matter to the RBI Banking Ombudsman (CMS Portal), file a Police Complaint / FIR for criminal intimidation, and institute civil cases for damages to my professional reputation.
+Failing receipt of a formal confirmation within 48 hours, I shall escalate this matter to the RBI Ombudsman (CMS Portal), file a Police Complaint / FIR for criminal intimidation, and institute civil cases for damages to my professional reputation.
 
 Yours faithfully,
 [Your Full Name]
@@ -181,7 +181,7 @@ Yours faithfully,
       question: "Can recovery agents talk to my HR department, manager, or colleagues about my loan?",
       answer: (
         <p>
-          <strong>No, absolutely not. Disclosing debt details to third parties is illegal.</strong> Under RBI regulations, the Banking Codes and Standards Board of India (BCSBI) guidelines, and the landmark Supreme Court judgment on privacy (<em>K.S. Puttaswamy v. Union of India</em>), lenders and their agents are bound by strict customer confidentiality. Calling office landlines or emailing HR departments about personal financial arrears constitutes actionable <strong>civil defamation (Section 499/500 IPC)</strong>. It is also a major regulatory violation that attracts heavy monetary penalties against the lending bank.
+          <strong>No, absolutely not. Disclosing debt details to third parties is illegal.</strong> Under RBI regulations, the Banking Codes and Standards Board of India (BCSBI) guidelines, and the landmark Supreme Court judgment on privacy (<em>K.S. Puttaswamy v. Union of India</em>), lenders and their agents are bound by strict customer confidentiality. Calling office landlines or emailing HR departments about personal financial arrears constitutes actionable <strong>civil defamation (Sections 356(1)/356(2) BNS (formerly Section 499/500 IPC))</strong>. It is also a major regulatory violation that attracts heavy monetary penalties against the lending bank.
         </p>
       )
     },
@@ -221,7 +221,7 @@ Yours faithfully,
       question: "How do I file a complaint with the RBI Banking Ombudsman against workplace recovery harassment?",
       answer: (
         <p>
-          First, submit a formal written complaint to the bank&apos;s <strong>Principal Nodal Officer (PNO)</strong> via registered email, citing the date, time, and agent details. If the bank fails to provide a satisfactory resolution within 30 days, file an online complaint on the <strong>RBI Complaint Management System (CMS portal: cms.rbi.org.in)</strong> under the <em>Reserve Bank - Integrated Ombudsman Scheme, 2021</em>. The Ombudsman has the power to award relief up to ₹20 Lakhs for financial loss and up to ₹1 Lakh for mental harassment and loss of time.
+          First, submit a formal written complaint to the bank&apos;s <strong>Principal Nodal Officer (PNO)</strong> via registered email, citing the date, time, and agent details. If the bank fails to provide a satisfactory resolution within 30 days, file an online complaint on the <strong>RBI Complaint Management System (CMS portal: cms.rbi.org.in)</strong> under the <em>Reserve Bank - Integrated Ombudsman Scheme, 2026</em>, in force since 1 July 2026 (the 2021 scheme now applies only to complaints filed before that date). The Ombudsman can pass an award against the bank.
         </p>
       )
     },
@@ -237,7 +237,7 @@ Yours faithfully,
       question: "Can I settle my loan through One-Time Settlement (OTS) to stop workplace recovery pressure permanently?",
       answer: (
         <p>
-          <strong>Yes. A formal One-Time Settlement (OTS) is the most definitive, permanent legal solution.</strong> Through SettleLoans, experienced financial negotiators represent your genuine financial hardship to the bank&apos;s stressed asset committee, securing a large waiver (often 40% to 70% of total dues). Once the OTS sanction letter is issued and the compromise amount paid, the bank recalls all collection agencies and issues an official <strong>No Dues Certificate (NDC)</strong>, permanently closing the account.
+          <strong>Yes. A formal One-Time Settlement (OTS) is the most definitive, permanent legal solution.</strong> Through SettleLoans, experienced financial negotiators represent your genuine financial hardship to the bank&apos;s stressed asset committee, seeking a waiver of part of the total dues (the amount depends on the lender and your case). Once the OTS sanction letter is issued and the compromise amount paid, the bank recalls all collection agencies and issues an official <strong>No Dues Certificate (NDC)</strong>, permanently closing the account.
         </p>
       )
     },
@@ -245,7 +245,7 @@ Yours faithfully,
       question: "Will filing a harassment complaint against recovery agents damage my chances of settling the loan?",
       answer: (
         <p>
-          <strong>No, in fact it dramatically strengthens your negotiating leverage.</strong> When you legally document clear violations of RBI Fair Practices Code, trespass, and privacy breaches, the bank recognizes that continued unlawful pressure exposes them to Ombudsman penalties and consumer court litigation. This motivates the bank&apos;s recovery division to approve a swift, favorable One-Time Settlement on terms you can afford.
+          <strong>No, in fact it dramatically strengthens your negotiating leverage.</strong> When you legally document clear violations of RBI Fair Practices Code, trespass, and privacy breaches, the bank recognizes that continued unlawful pressure exposes them to Ombudsman penalties and consumer court litigation. This can motivate the bank&apos;s recovery division to consider a One-Time Settlement on terms you can afford.
         </p>
       )
     }
@@ -331,12 +331,12 @@ Yours faithfully,
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Reviewed by SettleLoans Legal Advisory Board</span>
+              <span>Reviewed by SettleLoans team</span>
             </div>
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 20, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -395,6 +395,11 @@ Yours faithfully,
           {/* Middle Column (Main Editorial Content) */}
           <main className="w-full min-w-0 font-sans text-slate-800 blog-content">
             
+            {/* Quick answer */}
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> RBI circular RBI/2022-23/108 (12 August 2022) bars recovery agents from intimidation, public humiliation and calls before 8 am or after 7 pm; amended RBI directions take effect on 1 January 2027. If agents visit your office, complain in writing to the lender, and if it is not resolved within 30 days, file with the RBI Ombudsman at cms.rbi.org.in.</p>
+            </div>
+
             {/* Key Takeaways Box (Top) */}
             <div className="bg-blue-50 border-l-8 border-[#1F5EFF] rounded-r-2xl p-6 md:p-8 mb-10 shadow-sm">
               <div className="flex items-center gap-2 text-[#1F5EFF] font-black text-sm uppercase tracking-wider mb-3">
@@ -429,7 +434,7 @@ Yours faithfully,
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Immediate Advocate Intervention:</strong> A formal legal notice issued to the bank&apos;s Principal Nodal Officer forces the bank to recall third-party collection agencies within 48 hours to avoid massive RBI Ombudsman penalties.
+                    <strong>Advocate Intervention:</strong> A formal legal notice to the bank&apos;s Principal Nodal Officer asks the bank to withdraw third-party collection agents from your workplace; if harassment continues, the complaint can be escalated to the RBI Ombudsman.
                   </span>
                 </li>
               </ul>
@@ -523,19 +528,19 @@ Yours faithfully,
                         <td className="font-bold text-slate-900">Credentials &amp; ID</td>
                         <td>Must present Bank ID, Agency ID &amp; IIBF DRA Certificate.</td>
                         <td className="text-rose-600 font-semibold">Refusing identification; claiming to be &quot;Police&quot; or &quot;Court Bailiff&quot;.</td>
-                        <td>Section 419 IPC (Impersonation)</td>
+                        <td>Section 319(2) BNS (formerly Section 419 IPC) (Impersonation)</td>
                       </tr>
                       <tr>
                         <td className="font-bold text-slate-900">Behavior &amp; Language</td>
                         <td>Polite, civil, and professional notice of balance.</td>
                         <td className="text-rose-600 font-semibold">Shouting, abusive slurs, blocking doorway, or creating scene.</td>
-                        <td>Sec 503/506 IPC (Intimidation)</td>
+                        <td>Sections 351(1)/351(2) BNS (formerly Sec 503/506 IPC) (Intimidation)</td>
                       </tr>
                       <tr>
                         <td className="font-bold text-slate-900">Payment Collection</td>
                         <td>Official bank payment links, DD, or account transfers only.</td>
                         <td className="text-rose-600 font-semibold">Demanding personal cash payment or spot UPI transfers.</td>
-                        <td>Sec 383 IPC (Extortion)</td>
+                        <td>Section 308(1) BNS (formerly Sec 383 IPC) (Extortion)</td>
                       </tr>
                     </tbody>
                   </table>
@@ -765,7 +770,7 @@ Yours faithfully,
                     </h4>
                   </div>
                   <p className="text-sm text-slate-600 leading-relaxed ml-10">
-                    Politely inform the agent that the interaction is being recorded for legal submission. Take photos of their identity cards and preserve visitor logbook timestamps as evidence for the RBI Banking Ombudsman.
+                    Politely inform the agent that the interaction is being recorded for legal submission. Take photos of their identity cards and preserve visitor logbook timestamps as evidence for the RBI Ombudsman.
                   </p>
                 </div>
 
@@ -879,8 +884,8 @@ Yours faithfully,
                         <td>48 to 72 Hours</td>
                       </tr>
                       <tr>
-                        <td className="font-bold text-[#1F5EFF]">RBI Banking Ombudsman (RB-IOS 2021)</td>
-                        <td>Statutory appellate regulator; awards up to ₹20L relief + ₹1L damages.</td>
+                        <td className="font-bold text-[#1F5EFF]">RBI Ombudsman (RB-IOS 2026)</td>
+                        <td>RBI grievance redressal after the bank&apos;s 30-day window; can pass awards against the lender.</td>
                         <td><a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">cms.rbi.org.in</a></td>
                         <td>30 Days</td>
                       </tr>
@@ -1001,7 +1006,7 @@ Yours faithfully,
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    RBI Complaint Management System (CMS)  -  Integrated Ombudsman Scheme, 2021
+                    RBI Complaint Management System (CMS)  -  Integrated Ombudsman Scheme, 2026
                   </a>
                 </li>
                 <li className="flex items-center gap-2">
@@ -1183,7 +1188,7 @@ Yours faithfully,
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal advocate representations served to banks under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal advocate representations served to banks under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

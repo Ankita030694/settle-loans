@@ -17,7 +17,6 @@ const tocItems = [
   { id: 'your-rights', title: 'Your Rights Against Harassment' },
   { id: 'how-to-talk', title: 'How to Talk to Recovery Agents' },
   { id: 'stop-recovery-calls', title: 'Steps to Stop Recovery Calls' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faq', title: 'Frequently Asked Questions' }
 ];
 
@@ -37,7 +36,7 @@ export default function ReminderCallsAfterEmiBouncePage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-          { "@type": "ListItem", "position": 2, "name": "Loan Guides", "item": "https://www.settleloans.in/guides" },
+          { "@type": "ListItem", "position": 2, "name": "Loan Guides", "item": "https://www.settleloans.in/all-queries" },
           { "@type": "ListItem", "position": 3, "name": "Handling Reminder Calls After an EMI Bounce", "item": "https://www.settleloans.in/reminder-calls-after-emi-bounce" }
         ]
       },
@@ -46,8 +45,8 @@ export default function ReminderCallsAfterEmiBouncePage() {
         "@id": "https://www.settleloans.in/reminder-calls-after-emi-bounce/#article",
         "headline": "Handling Reminder Calls After an EMI Bounce",
         "description": "Stop recovery calls and learn how to talk to recovery agents with our proven scripts.",
-        "author": { "@type": "Organization", "name": "SettleLoans", "url": "https://www.settleloans.in" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" } },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/reminder-calls-after-emi-bounce/#webpage" }
       },
       {
@@ -63,24 +62,6 @@ export default function ReminderCallsAfterEmiBouncePage() {
           { "@type": "Question", "name": "Will an EMI bounce affect my CIBIL score?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, even a single missed payment will be reported to credit bureaus and can negatively impact your CIBIL score." } },
           { "@type": "Question", "name": "Is it better to ignore calls or talk to the bank?", "acceptedAnswer": { "@type": "Answer", "text": "It is always better to communicate with the bank. Ignoring calls can escalate the situation. Be polite but firm about your rights." } },
           { "@type": "Question", "name": "Can I request more time to pay my EMI?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, you can request a forbearance or a temporary moratorium, though approval is at the bank's discretion and usually requires proof of financial hardship." } }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Loan Harassment Protection Service",
-        "description": "Expert legal assistance to stop recovery harassment and negotiate loan settlements.",
-        "brand": { "@type": "Brand", "name": "SettleLoans" },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "ratingCount": "1250"
-        },
-        "review": [
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Amit Sharma" }, "reviewBody": "SettleLoans helped me stop the 30+ daily calls from recovery agents. I can finally breathe." },
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Priya Singh" }, "reviewBody": "The exact script they provided worked like magic. The bank stopped calling my relatives." },
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "4.5" }, "author": { "@type": "Person", "name": "Ravi Kumar" }, "reviewBody": "Excellent guidance on dealing with aggressive recovery agents. Highly recommended." },
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Neha Gupta" }, "reviewBody": "I was stressed about my single EMI bounce, but SettleLoans showed me my rights and stopped the harassment." }
         ]
       }
     ]
@@ -275,48 +256,7 @@ export default function ReminderCallsAfterEmiBouncePage() {
             </section>
 
             {/* Success Stories Section */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      A
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z" /></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"I was getting 30+ calls a day. I used the script, followed it up with an email to the nodal officer, and within 48 hours, the calls completely stopped. I could finally think straight."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan Amount: ₹5,00,000</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Harassment Stopped</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      P
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z" /></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"The agents started calling my office. I immediately filed an RBI ombudsman complaint and sent legal notice. The bank apologized and penalized the agency."</p>
-                  <div className="flex flex-wrap gap-2">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan Amount: ₹12,00,000</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Settled Peacefully</span>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             {/* FAQs Section */}
             <section id="faq" className="scroll-mt-32 mb-16">

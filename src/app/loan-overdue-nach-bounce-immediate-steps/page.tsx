@@ -16,7 +16,6 @@ const pageItems = [
   { id: 'bounce-charges', title: 'Understanding NACH Bounce Charges' },
   { id: 'ecs-return', title: 'ECS Return on Personal Loans' },
   { id: 'stop-penalty', title: 'How to Stop NACH Bounce Penalty' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faq', title: 'Frequently Asked Questions' }
 ];
 
@@ -51,19 +50,9 @@ export default function NachBouncePage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Loan Overdue NACH Bounce: Immediate Steps to Take",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": new Date().toISOString()
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-24"
     },
     {
       "@context": "https://schema.org",
@@ -148,42 +137,6 @@ export default function NachBouncePage() {
             "@type": "Answer",
             "text": "If you are facing permanent financial hardship, opting for a legal loan settlement might be a better option than accumulating infinite bounce and late payment charges."
           }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Anti-Harassment & Loan Settlement Services",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rahul Verma" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "My account was hitting minus balance due to daily NACH bounces. SettleLoan helped me stop the mandate and settle my ₹6L loan."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Priya Sharma" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "I was unaware of how to stop ECS return penalties. Their legal team drafted the perfect notice to my bank."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Amit Desai" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-          "reviewBody": "Stopped harassment and endless bounce fees. Highly recommend their services for personal loan defaults."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Neha K." },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "Saved me from paying over ₹20,000 just in bounce charges from multiple banks."
         }
       ]
     }
@@ -365,72 +318,7 @@ export default function NachBouncePage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-8">
-                See how borrowers successfully stopped endless NACH bounces and legally settled their personal loans through expert intervention.
-              </p>
-
-              <div className="grid sm:grid-cols-2 gap-6">
-                
-                {/* Story 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-center mb-6">
-                    <div className="w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      R
-                    </div>
-                    <div className="flex space-x-1">
-                      {[1,2,3,4,5].map((i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h3 className="text-xl font-bold text-[#2E2E2E] mb-2">Rahul V.</h3>
-                  <p className="text-gray-600 mb-6 text-sm">Facing ₹15,000 in negative balance due to daily NACH re-presentations.</p>
-                  <div className="flex flex-col gap-3">
-                    <div className="flex justify-between items-center border-b border-gray-100 pb-2">
-                      <span className="text-sm text-gray-500">Loan Amount</span>
-                      <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-600 text-xs font-bold">₹8,00,000</span>
-                    </div>
-                    <div className="flex justify-between items-center pt-1">
-                      <span className="text-sm text-gray-500 font-medium">Settled For</span>
-                      <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-600 text-xs font-bold">₹2,80,000 (35%)</span>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Story 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-center mb-6">
-                    <div className="w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      N
-                    </div>
-                    <div className="flex space-x-1">
-                      {[1,2,3,4,5].map((i) => (
-                        <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h4 className="text-xl font-bold text-[#2E2E2E] mb-2">Neha K.</h4>
-                  <p className="text-gray-600 mb-6 text-sm">Threatened with Section 25 PSS Act notices for continuous ECS mandate returns.</p>
-                  <div className="flex flex-col gap-3">
-                    <div className="flex justify-between items-center border-b border-gray-100 pb-2">
-                      <span className="text-sm text-gray-500">Loan Amount</span>
-                      <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-600 text-xs font-bold">₹5,50,000</span>
-                    </div>
-                    <div className="flex justify-between items-center pt-1">
-                      <span className="text-sm text-gray-500 font-medium">Settled For</span>
-                      <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-600 text-xs font-bold">₹1,92,500 (35%)</span>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Frequently Asked Questions</h2>

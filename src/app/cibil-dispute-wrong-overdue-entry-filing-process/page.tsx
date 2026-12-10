@@ -47,21 +47,11 @@ export default function CibilDisputePage() {
         "@id": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry-filing-process/#article",
         "isPartOf": { "@id": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry-filing-process/#webpage" },
         "headline": "CIBIL Dispute: Wrong Overdue Entry Filing Process",
-        "datePublished": "2024-05-20T08:00:00+05:30",
-        "dateModified": "2024-05-20T08:00:00+05:30",
+        "datePublished": "2026-07-25",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry-filing-process/#webpage" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        }
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -117,47 +107,6 @@ export default function CibilDisputePage() {
             "acceptedAnswer": { "@type": "Answer", "text": "A Control Number (CN) is a 9-digit unique number generated when a CIBIL report is pulled. You need it to file a dispute." }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "name": "Credit Correction & Dispute Resolution Services",
-        "description": "Expert assistance to remove false overdue entries and fix wrong CIBIL data reported by banks.",
-        "brand": { "@type": "Brand", "name": "SettleLoan" },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1845"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Verma" },
-            "datePublished": "2024-04-12",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Bank falsely reported an active overdue on my closed loan. Followed this process and got it removed in 28 days. Score jumped 60 points!"
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Singh" },
-            "datePublished": "2024-03-05",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Excellent guidance. The RBI escalation template worked perfectly when the bank initially ignored my CIBIL dispute."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Patel" },
-            "datePublished": "2024-02-18",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "reviewBody": "Very detailed breakdown of how to identify wrong CIBIL data. Managed to clear two erroneous entries."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Neha Sharma" },
-            "datePublished": "2024-01-22",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "The step-by-step numbered guide made the online dispute filing process a breeze. Thanks for the help."
-          }
-        ]
       }
     ]
   };
@@ -171,7 +120,6 @@ export default function CibilDisputePage() {
     { id: 'step-by-step', title: 'How to File CIBIL Dispute Online' },
     { id: 'dispute-timeline', title: 'Dispute Timeline & Expectations' },
     { id: 'escalation', title: 'Escalating to the RBI' },
-    { id: 'success-stories', title: 'Dispute Success Stories' },
     { id: 'faqs', title: 'Frequently Asked Questions' }
   ];
 
@@ -457,66 +405,7 @@ export default function CibilDisputePage() {
             </section>
 
             {/* Review Cards Grid */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
-                Dispute Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RV
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[1, 2, 3, 4, 5].map((i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                          <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h3 className="font-bold text-[#2E2E2E] text-xl mb-3">Score Jumped 60 Points!</h3>
-                  <p className="text-gray-600 mb-6 line-clamp-3">
-                    "The bank falsely reported an active overdue on my closed auto loan. Followed this process and got it removed in 28 days. Life saver!"
-                  </p>
-                  <div className="flex gap-3">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wide">
-                      False DPD: 90 Days
-                    </span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase tracking-wide">
-                      Status: Corrected
-                    </span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex justify-between items-start mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      PS
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[1, 2, 3, 4, 5].map((i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                          <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                        </svg>
-                      ))}
-                    </div>
-                  </div>
-                  <h4 className="font-bold text-[#2E2E2E] text-xl mb-3">RBI Escalation Worked</h4>
-                  <p className="text-gray-600 mb-6 line-clamp-3">
-                    "My bank ignored my initial CIBIL dispute. Taking it to the RBI Ombudsman using this guide forced them to rectify the wrong data instantly."
-                  </p>
-                  <div className="flex gap-3">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wide">
-                      Error: Written-Off
-                    </span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase tracking-wide">
-                      Status: Settled
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

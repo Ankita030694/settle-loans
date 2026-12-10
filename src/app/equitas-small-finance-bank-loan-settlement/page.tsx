@@ -83,7 +83,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/equitas-small-finance-bank-loan-settlement#webpage",
       "url": "https://www.settleloans.in/equitas-small-finance-bank-loan-settlement",
       "name": "Equitas Small Finance Bank Loan Settlement: Process, OTS Rules & Haircut (2026)",
-      "description": "Exhaustive legal guide to Equitas Small Finance Bank loan settlement. Settle unsecured personal and micro-business loans, stop NACH bounce charges, halt recovery agent harassment, defend Section 25 PSSA notices, and negotiate up to 60% OTS haircut under RBI guidelines.",
+      "description": "Exhaustive legal guide to Equitas Small Finance Bank loan settlement. Settle unsecured personal and micro-business loans, stop NACH bounce charges, halt recovery agent harassment, defend Section 25 PSSA notices, and negotiate an OTS under RBI guidelines.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/equitas-small-finance-bank-loan-settlement#breadcrumb"
       },
@@ -119,96 +119,14 @@ const jsonLdGraph = {
       "headline": "Equitas Small Finance Bank Loan Settlement: Process, OTS Rules & Haircut Guide",
       "description": "An in-depth legal and financial manual on negotiating One-Time Settlements (OTS) with Equitas Small Finance Bank, navigating NPA provisioning, eliminating predatory bounce penalties, defending statutory notices, and securing an authentic ₹0 No Dues Certificate.",
       "image": "https://www.settleloans.in/images/infographics/equitas-small-finance-bank-loan-settlement.jpg",
-      "datePublished": "2026-09-03T10:00:00+05:30",
-      "dateModified": "2026-09-03T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/equitas-small-finance-bank-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/equitas-small-finance-bank-loan-settlement#service",
-      "name": "SettleLoans - Equitas Small Finance Bank Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Equitas Small Finance Bank unsecured personal loans, micro-business loans (MBL), and commercial lines under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/equitas-small-finance-bank-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/equitas-small-finance-bank-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1720",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "M. Senthil Kumar"
-          },
-          "datePublished": "2026-06-24",
-          "reviewBody": "I ran a retail shop in Chennai. I had an Equitas loan of ₹11.8 Lakhs. Market issues hit my sales hard. My account turned into an NPA. Recovery agents came to my shop daily. NACH bounce fees reached ₹35,000. SettleLoans stepped in fast. They stopped the mandate sweeps at once. They sent a legal notice to halt harassment. Then they spoke to the Equitas Stressed Assets team in Chennai. They settled my loan for ₹5.1 Lakhs. I got the stamped letter and my ₹0 NDC cleanly."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "My Equitas unsecured personal loan was ₹6.5 Lakhs. Medical costs caused my default. The bank added ₹90,000 in late fees in five months. SettleLoans checked my loan files. They used RBI fair lending rules to remove all penal fees. They settled the core principal with a 54% waiver. All talks went through official bank channels."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Rao"
-          },
-          "datePublished": "2026-05-15",
-          "reviewBody": "I got a Section 25 PSSA notice from Equitas Bank. They also sent a private arbitration notice. I was worried about court actions. SettleLoans wrote a strong legal reply. They showed my genuine trade loss. They stopped the one-sided arbitrator under Supreme Court rules. They represented me at the National Lok Adalat. My ₹8.4 Lakh debt was settled for ₹3.8 Lakhs."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Girish Patel"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Equitas collection agents called my elderly parents. They threatened police action. SettleLoans reported these violations to the Equitas Principal Nodal Officer. All third-party calls stopped at once. SettleLoans then secured an official 50% OTS discount. I received a stamped sanction letter and a full ₹0 No Dues Certificate."
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -235,7 +153,7 @@ const jsonLdGraph = {
           "name": "What percentage of debt waiver or haircut can you realistically negotiate with Equitas SFB?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On unsecured personal loans and micro-business credit, Equitas SFB offers 40% to 60% debt waivers. The exact discount depends on loan aging and asset status. Older defaults past 180 to 365 days carry higher balance sheet reserves. These accounts get the largest principal cuts along with a complete waiver of penal charges."
+            "text": "On unsecured personal loans and micro-business credit, Equitas SFB may offer debt waivers that often fall between 40% and 60%, though nothing is guaranteed. The exact discount depends on loan aging and asset status. Older defaults past 180 to 365 days carry higher balance sheet reserves. These accounts get the largest principal cuts along with a complete waiver of penal charges."
           }
         },
         {
@@ -291,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does Equitas Small Finance Bank take to issue the No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Equitas SFB must issue the No Dues Certificate within 30 days of full settlement payment. The bank must also update credit bureau records in this timeframe. If the bank delays without a valid reason, it must pay the borrower ₹5,000 per day of delay."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation from Equitas SFB, then check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -324,7 +228,7 @@ export default function EquitasSmallFinanceBankLoanSettlementPage() {
     { id: 'recovery-agent-rules-anti-harassment', title: '6. Recovery Practices & RBI Harassment Defense' },
     { id: 'step-by-step-equitas-settlement', title: '7. Step-by-Step SFB Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 Notices, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-rehabilitation', title: '10. CIBIL Score Trajectory & Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -341,7 +245,7 @@ export default function EquitasSmallFinanceBankLoanSettlementPage() {
     },
     {
       question: "What percentage of debt waiver or haircut can you realistically negotiate with Equitas SFB?",
-      answer: "On unsecured personal loans and micro-business credit, Equitas SFB offers 40% to 60% debt waivers. The exact discount depends on loan aging and asset status. Older defaults past 180 to 365 days carry higher balance sheet reserves. These accounts get the largest principal cuts along with a complete waiver of penal charges."
+      answer: "On unsecured personal loans and micro-business credit, Equitas SFB may offer debt waivers that often fall between 40% and 60%, though nothing is guaranteed. The exact discount depends on loan aging and asset status. Older defaults past 180 to 365 days carry higher balance sheet reserves. These accounts get the largest principal cuts along with a complete waiver of penal charges."
     },
     {
       question: "How do you handle aggressive Equitas SFB recovery agents and stop workplace or home harassment?",
@@ -369,7 +273,7 @@ export default function EquitasSmallFinanceBankLoanSettlementPage() {
     },
     {
       question: "How long does Equitas Small Finance Bank take to issue the No Dues Certificate (NDC) post-settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, Equitas SFB must issue the No Dues Certificate within 30 days of full settlement payment. The bank must also update credit bureau records in this timeframe. If the bank delays without a valid reason, it must pay the borrower ₹5,000 per day of delay."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation from Equitas SFB, then check your credit report."
     }
   ];
 
@@ -450,7 +354,7 @@ export default function EquitasSmallFinanceBankLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -494,7 +398,7 @@ export default function EquitasSmallFinanceBankLoanSettlementPage() {
                 <ShieldAlert className="w-4 h-4 text-[#1F5EFF]" />
                 <span>Equitas SFB Crux</span>
               </div>
-              <p className="text-[11px] leading-relaxed text-blue-800"> Equitas loans past 90 days of default turn into NPA status. This follows RBI IRACP rules. Legal help stops field recovery visits. It stops repeated NACH bounce fees. It secures 40% to 60% principal waivers with zero penal fees. </p>
+              <p className="text-[11px] leading-relaxed text-blue-800"> Equitas loans past 90 days of default turn into NPA status. This follows RBI IRACP rules. Legal help stops field recovery visits. It stops repeated NACH bounce fees. It supports negotiation for principal and penal fee waivers; the amount depends on the case. </p>
             </div>
           </aside>
 
@@ -510,9 +414,9 @@ export default function EquitasSmallFinanceBankLoanSettlementPage() {
               <ul className="space-y-2.5 text-sm text-slate-700">
                 <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>legal Compromise Rights.</strong> Loan default is a civil matter under the Indian Contract Act, 1872. Insolvent borrowers have the legal right to ask for an OTS under RBI Master Directions.</span> </li>
                 <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Halting adding NACH Charges.</strong> Canceling e-mandates under NPCI rules stops repeated bounce fees. Legal counsel demands a 100% waiver of all bounce charges under RBI Fair Lending Practice rules.</span> </li>
-                <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Realistic 40% to 60% Principal Haircuts.</strong> Loans past 90 days enter NPA status. Equitas SFB applies recovery checks that justify deep debt waivers on core principal dues.</span> </li>
+                <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Principal Haircuts.</strong> Loans past 90 days enter NPA status. Equitas SFB applies recovery checks that can justify debt waivers on core principal dues; the size depends on your case.</span> </li>
                 <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Defending legal Summons.</strong> Advocates answer Section 25 PSSA and arbitration notices promptly. They convert disputes into binding settlement awards through National Lok Adalats.</span> </li>
-                <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Mandatory 30-Day ₹0 NDC Giving.</strong> Under RBI Circular RBI/2023-24/60, Equitas SFB must issue a No Dues Certificate within 30 days. Delays attract a penalty of ₹5,000 per day.</span> </li>
+                <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Written No Dues Certificate.</strong> No RBI rule sets an NDC timeline for unsecured loans. Insist on a written No Dues Certificate and settlement letter, then check your credit report.</span> </li>
               </ul>
             </div>
             
@@ -549,7 +453,7 @@ Job loss, business drop, or medical bills can cause default. Adding bounce fees 
 
 During early SMA stages (DPD 1 to 90), Equitas SFB focuses on collections. Branch staff and agents make phone calls. Once a loan crosses 90 days unpaid, it becomes a Substandard NPA. The bank must stop booking unpaid interest as income. It must also set aside cash reserves against the bad loan.
 
-When a loan becomes Doubtful or gets written off, Equitas SFB covers the full loan value in loss reserves. Recovering cash via an OTS gives the bank a fast recovery gain. It cleans bad loan assets from their balance sheet. This gives the bank strong reason to grant a 40% to 60% debt waiver. </p>
+When a loan becomes Doubtful or gets written off, Equitas SFB covers the full loan value in loss reserves. Recovering cash via an OTS gives the bank a fast recovery gain. It cleans bad loan assets from their balance sheet. This gives the bank strong reason to consider a debt waiver. </p>
             </section>
 
             <LoanSettlementAssessmentFunnel />
@@ -640,6 +544,9 @@ Unsecured personal loans and micro-business credit lack physical collateral. Equ
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 5: High-Impact Resolution Blueprint (Infographic Banner) */}
@@ -688,7 +595,7 @@ Unsecured personal loans and micro-business credit lack physical collateral. Equ
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Key Strategy:</strong> Revoke NACH mandate presentations, halt third-party recovery harassment, and negotiate directly with Equitas SFB Credit Committees for 40%–60% debt waivers.</span>
+                    <span><strong>Key Strategy:</strong> Revoke NACH mandate presentations, halt third-party recovery harassment, and negotiate directly with Equitas SFB Credit Committees for a fair debt waiver.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Hardship Evaluation &rarr;
@@ -757,7 +664,7 @@ Borrowers facing collection abuse should record phone calls, text messages. and 
                     Managing Counter-Demands &amp; Credit Committee Escalation
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Equitas SFB will first counter with small 10% to 20% discounts. Your banking lawyer demonstrates that settlement funds come from third-party family aid. This moves the Credit Committee toward the target 40% to 60% principal waiver.
+                    Equitas SFB will first counter with small 10% to 20% discounts. Your banking lawyer demonstrates that settlement funds come from third-party family aid. This can move the Credit Committee toward a larger principal waiver, though no outcome is guaranteed.
                   </p>
                 </div>
 
@@ -777,7 +684,7 @@ Borrowers facing collection abuse should record phone calls, text messages. and 
                     Direct Bank Remittance &amp; Securing ₹0 No Dues Certificate
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the settlement amount directly into your Equitas SFB loan account via NEFT/RTGS. Under RBI Circular RBI/2023-24/60, the bank must issue a ₹0 No Dues Certificate (NDC) and update credit bureaus within 30 days.
+                    Pay the settlement amount directly into your Equitas SFB loan account via NEFT/RTGS. Insist on a written ₹0 No Dues Certificate (NDC); no RBI rule sets a fixed timeline for it on unsecured loans, so check that credit bureaus update.
                   </p>
                 </div>
               </div>
@@ -800,7 +707,7 @@ Borrowers facing collection abuse should record phone calls, text messages. and 
                 Equitas SFB may also send notices appointing a private arbitrator. Under Supreme Court rulings in Perkins Eastman and TRF Ltd, one-sided arbitrator appointments without mutual consent are invalid. Legal counsel can challenge the arbitrator under Section 12 and 14 of the Arbitration Act, 1996, moving the dispute back to settlement talks.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Equitas SFB also takes part in quarterly National Lok Adalats held by the District Legal Services Authority (DLSA). Bank officers at Lok Adalat carry settlement authority offering 40% to 60% debt cuts. A Lok Adalat settlement award acts as a binding Civil Court Decree with zero appeal, permanently ending the debt dispute.
+                Equitas SFB also takes part in quarterly National Lok Adalats held by the District Legal Services Authority (DLSA). Bank officers at Lok Adalat carry settlement authority to agree debt cuts. A Lok Adalat settlement award acts as a binding Civil Court Decree with zero appeal, permanently ending the debt dispute.
               </p>
 
               <div className="overflow-x-auto my-6">
@@ -846,20 +753,23 @@ Borrowers facing collection abuse should record phone calls, text messages. and 
                   </tbody>
                 </table>
               </div>
+              <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Authenticating Equitas SFB Settlement Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg"> A big risk in debt recovery is rogue collection agents giving fake verbal settlement promises. If a borrower pays cash without an official bank letter, Equitas SFB treats the money as part-payment. It adjusts the cash against penal fees, keeping the default active.
 
 Borrowers must verify that the OTS sanction letter is issued on official Equitas Small Finance Bank letterhead. It must show the CIN number, Chennai head office address, reference number, officer signature. and branch seal.
 
-The letter must clearly state that paying the settlement amount closes all loan liability. Under RBI Circular RBI/2023-24/60, Equitas SFB must issue the No Dues Certificate (NDC) within 30 days. Failure to do so requires the bank to pay ₹5,000 per day of delay directly to the borrower. </p>
+The letter must clearly state that paying the settlement amount closes all loan liability. No RBI rule sets a fixed No Dues Certificate timeline for an unsecured loan; RBI Circular RBI/2023-24/60 (13 Sep 2023) only covers the return of pledged property documents within 30 days. Insist on a written closure letter and check your credit report. </p>
             </section>
 
             {/* Section 10: CIBIL Score Trajectory & Rehabilitation */}
@@ -885,7 +795,7 @@ Borrowers can rebuild their CIBIL score back to 750+ within 18 to 24 months. Tak
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Why Distressed Equitas SFB Borrowers Trust SettleLoans
               </h2>
-              <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg"> Settling a defaulted loan with Equitas Small Finance Bank requires legal and financial expertise. SettleLoans halts recovery agent harassment with legal cease-and-desist notices. We reply to Section 25 PSSA notices, contest one-sided arbitration. and negotiate directly with Equitas SFB Stressed Assets Desks. Our team secures 40% to 60% debt waivers and authentic ₹0 No Dues Certificates. </p>
+              <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg"> Settling a defaulted loan with Equitas Small Finance Bank requires legal and financial expertise. SettleLoans halts recovery agent harassment with legal cease-and-desist notices. We reply to Section 25 PSSA notices, contest one-sided arbitration. and negotiate directly with Equitas SFB Stressed Assets Desks. Our team seeks fair debt waivers and authentic ₹0 No Dues Certificates; outcomes depend on your case. </p>
 
               {/* Placement of Reusable CompanySection */}
               <div className="my-8">
@@ -934,7 +844,7 @@ Borrowers can rebuild their CIBIL score back to 750+ within 18 to 24 months. Tak
                 <li className="flex items-start gap-2"> <ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Reserve Bank of India (RBI):</strong> Master Direction on Compromise Settlements and Technical Write-offs (DOR.STR.REC.20/21.04.048/2023-24) </a> </li>
                 <li className="flex items-start gap-2"> <ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>RBI Master Circular:</strong> Fair Practices Code for Scheduled bank Banks & Guidelines on Recovery Agents </a> </li>
                 <li className="flex items-start gap-2"> <ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.equitasbank.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Equitas Small Finance Bank Limited:</strong> Customer Grievance Redressal Policy, Fair Practice Code & Principal Nodal Officer Matrix </a> </li>
-                <li className="flex items-start gap-2"> <ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Bank harassment, Excessive Bounce Fees & NDC Delays </a> </li>
+                <li className="flex items-start gap-2"> <ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Bank harassment, Excessive Bounce Fees & NDC Delays </a> </li>
                 <li className="flex items-start gap-2"> <ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://nalsa.gov.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>National Legal Services Authority (NALSA):</strong> Legal Services Authorities Act, 1987. National Lok Adalat settlement Framework </a> </li>
               </ul>
             </div>
@@ -1079,7 +989,7 @@ Borrowers can rebuild their CIBIL score back to 750+ within 18 to 24 months. Tak
                 <li className="flex items-start gap-2.5"> <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span> <strong>Direct Bank help:</strong> We bypass outsourced collection agencies to negotiate directly with Equitas SFB Stressed Assets Desks and Credit Committees. </span> </li>
                 <li className="flex items-start gap-2.5"> <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span> <strong>Anti-harassment Enforcement:</strong> Immediate issuance of legal cease-and-desist notices to stop unlawful shop/home visits and third-party calling under RBI directives. </span> </li>
                 <li className="flex items-start gap-2.5"> <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span> <strong>100% Stamped Check:</strong> Every settlement sanction letter is rigorously audited on official corporate letterhead before payment is approved. </span> </li>
-                <li className="flex items-start gap-2.5"> <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span> <strong>Guaranteed ₹0 NDC Tracking:</strong> End-to-end legal oversight until your official No Dues Certificate is delivered and credit bureau records are updated. </span> </li>
+                <li className="flex items-start gap-2.5"> <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span> <strong>NDC Tracking:</strong> End-to-end legal follow-up on your official No Dues Certificate and credit bureau records. </span> </li>
               </ul>
             </div>
           </aside>

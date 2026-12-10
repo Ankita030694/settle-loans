@@ -105,23 +105,11 @@ const jsonLdGraph = {
       "headline": "HDFC Salary Account Auto-Debit & Personal Loan Default Guide",
       "description": "Comprehensive legal and banking guide for salaried employees holding both an HDFC Corporate Salary Account and an HDFC Bank Personal Loan. Covers Standing Instruction sweeps, Hold Balance liens, Section 171 Contract Act vs Section 60 CPC protections, lawful HR payroll migration, and structured One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/hdfc-personal-loan-settlement.jpg",
-      "datePublished": "2026-11-11T10:00:00+05:30",
-      "dateModified": "2026-11-11T10:00:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/hdfc-salary-account-auto-debit-personal-loan-default",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

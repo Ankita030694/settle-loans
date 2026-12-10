@@ -47,48 +47,11 @@ export default function NonClosureSettledLoanPage() {
                 "@id": "https://www.settleloans.in/legal-help-for-non-closure-of-settled-loan#article",
                 "headline": "Solving Non-Closure of Settled Loans: A Legal Masterclass for Indian Borrowers",
                 "description": "Expert insights into the legal process of closing settled loan accounts, handling bank delays, and using the RBI Ombudsman for relief.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-help-for-non-closure-of-settled-loan#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/legal-help-for-non-closure-of-settled-loan#product",
-                "name": "Loan Closure Legal Assistance",
-                "description": "Professional legal services to ensure banks close settled loan accounts and issue No Dues Certificates.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1120"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "After settling my loan, the bank didn't update CIBIL for 6 months. SettleLoans' legal team helped me file an RBI complaint and got it resolved in 30 days.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-03-02",
-                        "reviewBody": "I was denied a home loan because of an old 'settled' account showing as 'active.' Their legal notice to the bank fixed it. Highly recommended.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -244,7 +207,6 @@ export default function NonClosureSettledLoanPage() {
                                 { id: "cibil-dispute-resolution", title: "Resolving CIBIL Errors" },
                                 { id: "documenting-everything", title: "Creating a Paper Trail" },
                                 { id: "professional-audit", title: "How SettleLoans Audits Records" },
-                                { id: "success-stories", title: "Cases Resolved" },
                                 { id: "future-protections", title: "Preventing Future Issues" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
@@ -444,58 +406,7 @@ export default function NonClosureSettledLoanPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Justice Delivered: Real Client Wins</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Amit G.",
-                                        loc: "Delhi",
-                                        type: "Credit Card Settlement",
-                                        outcome: "CIBIL Updated in 48 Hours",
-                                        story: "The bank showed my settled card as 'active default' for 2 years. SettleLoans issued a final legal notice citing RBI penalties, and the status was fixed in 2 days."
-                                    },
-                                    {
-                                        name: "Meera R.",
-                                        loc: "Pune",
-                                        type: "Personal Loan NOC",
-                                        outcome: "₹50,000 Compensation",
-                                        story: "The bank lost my file and refused to issue an NOC. We filed an Ombudsman complaint with SettleLoans' help and they were ordered to pay me for the harassment."
-                                    },
-                                    {
-                                        name: "Rahul T.",
-                                        loc: "Chennai",
-                                        type: "Business Loan Closure",
-                                        outcome: "Clean Exit After 4 Years",
-                                        story: "For 4 years, I couldn't get fresh funding because of an old loan. SettleLoans' lawyer found the error was at the branch level and got it cleared through the Nodal Officer."
-                                    },
-                                    {
-                                        name: "Sneha L.",
-                                        loc: "Kolkata",
-                                        type: "Digital App Loan",
-                                        outcome: "App Harassment Stopped",
-                                        story: "An online lender kept calling even after settlement. SettleLoans' cease and desist letter worked like magic. No more calls, and my score is rising."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="future-protections" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Preventing Future Non-Closure Issues</h2>
@@ -546,7 +457,7 @@ export default function NonClosureSettledLoanPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Claim Your NOC Now</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped reclaim their financial dignity.</p>
+                                    <p className="opacity-90 text-sm">Get help reclaiming your financial dignity.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

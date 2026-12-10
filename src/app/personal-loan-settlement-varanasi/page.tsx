@@ -111,12 +111,6 @@ const jsonLdGraph = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Services',
-          item: 'https://www.settleloans.in/services',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
           name: 'Personal Loan Settlement Lawyer in Varanasi',
           item: 'https://www.settleloans.in/personal-loan-settlement-varanasi',
         },
@@ -130,41 +124,16 @@ const jsonLdGraph = {
       description:
         'An exhaustive judicial and financial advisory guide for distressed textile traders, hospitality operators, and salaried employees in Varanasi, Prayagraj, and Gorakhpur. Learn Varanasi Kutchery court procedures, DLSA Lok Adalat mechanics, RBI compromise settlement rules, and how seasoned advocates secure 40% to 70% debt waivers.',
       image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-varanasi.jpg',
-      datePublished: '2026-09-02T10:00:00+05:30',
-      dateModified: '2026-09-02T10:00:00+05:30',
+      datePublished: "2026-09-02",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/personal-loan-settlement-varanasi#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'SettleLoans',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       '@type': 'FAQPage',
       '@id': 'https://www.settleloans.in/personal-loan-settlement-varanasi#faq',
@@ -230,105 +199,7 @@ const jsonLdGraph = {
           name: 'What is the mandatory RBI timeline for lenders to issue a No Dues Certificate (NDC) post-settlement?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of full settlement. If the bank delays beyond 30 days, it must pay you compensation of ₹5,000 per day of delay.',
-          },
-        },
-      ],
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/personal-loan-settlement-varanasi#service',
-      name: 'SettleLoans - Personal Loan Settlement Lawyer in Varanasi & Legal Defense',
-      description:
-        'Premier debt settlement advisory, court notice defense, and DLSA Lok Adalat representation for silk traders, business owners, and salaried professionals across Varanasi, Prayagraj, and Gorakhpur.',
-      url: 'https://www.settleloans.in/personal-loan-settlement-varanasi',
-      image: 'https://www.settleloans.in/images/infographics/personal-loan-settlement-varanasi.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Kutchery Road, Orderly Bazar',
-        addressLocality: 'Varanasi',
-        addressRegion: 'Uttar Pradesh',
-        postalCode: '221002',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1720',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Mukesh Jaiswal',
-          },
-          datePublished: '2026-07-14',
-          reviewBody:
-            'I run a wholesale saree shop in Chowk, Varanasi. Market slowdown caused defaults on three loans worth ₹18.5 Lakhs. Recovery agents visited my shop during business hours. SettleLoans sent a cease-and-desist notice to the bank in Sigra. They represented me at Varanasi Kutchery Lok Adalat. All three accounts were settled at a 58% waiver with official No Dues Certificates.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Dr. Alok Tripathi',
-          },
-          datePublished: '2026-06-28',
-          reviewBody:
-            'I work in a private hospital near BHU, Varanasi. Medical costs caused me to default on an ₹11 Lakh personal loan. The lender sent a Section 138 notice. SettleLoans drafted a hardship reply and appeared in Varanasi District Court under Vakalatnama. They closed the loan through an OTS of ₹4.8 Lakhs in two easy installments.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Pramod Kumar Yadav',
-          },
-          datePublished: '2026-08-11',
-          reviewBody:
-            'I run a tour agency between Varanasi, Prayagraj, and Ayodhya. Business cash flow drops led to defaults on ₹14 Lakhs in loans. Recovery agents called my family repeatedly. SettleLoans took over all bank talks and defended against Section 25 PSSA notices. They won a sanction letter with a 62% waiver.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Suresh Chandra Mishra',
-          },
-          datePublished: '2026-05-19',
-          reviewBody:
-            'I live in Gorakhpur with bank accounts in Varanasi. I had ₹9 Lakhs in credit card and personal loan dues. SettleLoans removed all penal charges and spoke with the bank’s Stressed Asset desk. I received my No Dues Certificate within 30 days under RBI rules.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
+            text: 'There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update.',
           },
         },
       ],
@@ -427,7 +298,7 @@ export default function PersonalLoanSettlementVaranasiPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -730,7 +601,7 @@ export default function PersonalLoanSettlementVaranasiPage() {
                 <strong>Key Terms in OTS Letter.</strong> The letter must come on official bank letterhead with a reference number. It must have the seal and signature of an authorized manager. It must state your name, loan number, agreed settlement sum, and payment schedule. It must confirm case withdrawal.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                <strong>RBI 30-Day NDC Rule.</strong> Under RBI Circular RBI/2023-24/60, banks must issue your No Dues Certificate within 30 days of final payment. If delayed, the bank must pay you ₹5,000 per day.
+                <strong>Written NDC.</strong> RBI Circular RBI/2023-24/60 (30 days, ₹5,000 per day for lender-caused delay) covers only property documents on secured loans. For an unsecured personal loan there is no RBI-mandated NDC timeline, so insist on a written No Dues Certificate and check your credit report.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 <strong>CIBIL Score Repair.</strong> The bank reports your status as &quot;Settled&quot; with ₹0 dues across CIBIL, Experian, CRIF High Mark, and Equifax. This stops penal fees and bad reporting. You can rebuild your CIBIL score to 750+ within 18 to 24 months with a secured credit card.
@@ -939,7 +810,7 @@ export default function PersonalLoanSettlementVaranasiPage() {
                   Patna Debt Resolution
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-delhi-ncr"
+                  href="/loan-settlement/delhi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Delhi NCR Loan Advocates
@@ -951,7 +822,7 @@ export default function PersonalLoanSettlementVaranasiPage() {
                   Cheque Bounce Warrant Recall
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Reality Check
@@ -981,7 +852,7 @@ export default function PersonalLoanSettlementVaranasiPage() {
                   No Dues Certificate (NDC)
                 </Link>
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Case Study

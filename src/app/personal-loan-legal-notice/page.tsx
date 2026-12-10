@@ -88,107 +88,14 @@ const jsonLdGraph = {
       "headline": "Legal Notice for Personal Loan Default: Real Consequences, Reply Format & Legal Protection",
       "description": "An authoritative, forensic guide on handling bank legal notices for personal loan defaults in India. Learn the difference between civil default and criminal liability, Section 138 NI Act vs. Section 25 PSS Act, how to reply within 15 days, and how to negotiate a One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-lawyer.jpg",
-      "datePublished": "2026-08-19T09:00:00+05:30",
-      "dateModified": "2026-08-19T09:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-legal-notice#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/personal-loan-legal-notice#product",
-      "name": "Personal Loan Legal Notice Defense & Settlement Services",
-      "description": "Expert advocate legal notice reply drafting, Section 138/25 defense, anti-harassment injunctions, and RBI-compliant One-Time Settlement (OTS) negotiations for distressed borrowers across India.",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-lawyer.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Krishnamurthy"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "I received a Section 138 cheque bounce notice from an NBFC demanding ₹7.2 Lakhs with threats of immediate arrest. SettleLoans advocates drafted a forensic legal reply within 8 days, proved my medical crisis, and represented me at Lok Adalat. The entire loan was settled for ₹2.9 Lakhs with full court withdrawal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Malhotra"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Recovery agents were sending fake advocate notices on WhatsApp claiming police FIR under Section 420. SettleLoans verified the notice as fraudulent, sent a strict legal counter-notice to the bank's Nodal Officer, and halted all harassment immediately. We later closed the loan through official OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arjun Venkatesh"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "When an arbitration notice arrived for my personal loan default in Bengaluru, I was panicking about property attachment. SettleLoans filed objections against the unilateral arbitrator and mediated an authentic One-Time Settlement directly with the bank. Received my No Dues Certificate within 3 weeks!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Rajpal"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Highly professional legal representation. Their advocates drafted an airtight reply to an HDFC Bank legal notice, stopping Section 25 PSS proceedings and structuring an affordable 3-installment settlement. Can't thank the SettleLoans team enough.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -215,7 +122,7 @@ const jsonLdGraph = {
           "name": "How do I know if a legal notice is fake or sent by recovery agents?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A genuine legal notice is sent via Registered Post AD / Speed Post or formal advocate email, contains the advocate's Bar Council enrollment number, specific loan account details, exact principal/interest breakdown, and a formal demand under specific statutory provisions. Fake notices sent by collection agencies typically arrive via informal WhatsApp messages, lack Bar Council credentials, contain fabricated police stamps or 'Arrest Warrant' headers, demand cash payment to personal UPI IDs, or threaten non-existent criminal sections like Section 420 IPC without any court order."
+            "text": "A genuine legal notice is sent via Registered Post AD / Speed Post or formal advocate email, contains the advocate's Bar Council enrollment number, specific loan account details, exact principal/interest breakdown, and a formal demand under specific statutory provisions. Fake notices sent by collection agencies typically arrive via informal WhatsApp messages, lack Bar Council credentials, contain fabricated police stamps or 'Arrest Warrant' headers, demand cash payment to personal UPI IDs, or threaten non-existent criminal sections like Section 318(4) BNS (formerly Section 420 IPC) without any court order."
           }
         },
         {
@@ -276,21 +183,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

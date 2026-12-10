@@ -48,32 +48,11 @@ export default function BankLegalNoticeGuidePage() {
                 "@id": "https://www.settleloans.in/bank-sent-legal-notice-for-loan-what-to-do#article",
                 "headline": "Bank Sent Legal Notice for Loan Default? Here is Your Defensive Roadmap",
                 "description": "A deep dive into the legal implications of a bank notice, immediate actions required, and how to defend against aggressive recovery practices.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Desk"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-sent-legal-notice-for-loan-what-to-do#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-sent-legal-notice-for-loan-what-to-do#product",
-                "name": "Legal Notice Response Strategy",
-                "description": "Professional drafting of legal replies to bank notices and representation in Debt Recovery Tribunals (DRT).",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.95",
-                    "reviewCount": "6800"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -444,39 +423,7 @@ export default function BankLegalNoticeGuidePage() {
                         </section>
 
                         <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Legal Notice Victories"
-                                reviews={[
-                                    {
-                                        name: "Aman Kapoor",
-                                        loc: "New Delhi",
-                                        loan: "Business Loan Notice",
-                                        res: "60-Day Extension",
-                                        story: "The bank sent an immediate seizure notice. We identified a technical error in their 13(2) declaration. The court stayed the action, giving me 6 months to restructure my business finances."
-                                    },
-                                    {
-                                        name: "Deepika Nair",
-                                        loc: "Bangalore",
-                                        loan: "Personal Loan Default",
-                                        res: "40% Principal Waiver",
-                                        story: "I was terrified of the recovery calls. SettleLoans drafted a strong legal reply that mentioned the Ombudsman. The bank immediately called to offer a respectful OTS at a 40% discount."
-                                    },
-                                    {
-                                        name: "Sameer Shah",
-                                        loc: "Mumbai",
-                                        loan: "Cheque Bounce Case",
-                                        res: "Criminal Case Quashed",
-                                        story: "The bank filed a 138 case for a loan I already settled. We produced the settlement letter and current statement. The court dismissed the case with costs to the bank for harassment."
-                                    },
-                                    {
-                                        name: "Pooja Varma",
-                                        loc: "Chennai",
-                                        loan: "SARFAESI Action",
-                                        res: "Auction Halted",
-                                        story: "My property was being auctioned without a 30-day notice. We approached the DRT and halted the sale. Today, I have a clear settlement plan with the bank."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -545,7 +492,7 @@ export default function BankLegalNoticeGuidePage() {
                             <div className="bg-white rounded-[32px] p-8 border border-gray-100 shadow-sm text-left">
                                 <div className="text-xs font-black uppercase tracking-[0.2em] text-[#1F5EFF] mb-6 border-b border-blue-50 pb-4">Legal Hub</div>
                                 <nav className="space-y-4">
-                                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">RBI Guidelines 2026</Link>
+                                    <Link href="/rbi-rules-for-recovery-agents" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">RBI Guidelines 2026</Link>
                                     <Link href="/best-nbfc-loan-settlement-lawyer" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">NBFC Notice Help</Link>
                                     <Link href="/loan-agreement-drafting-review" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Agreement Defense</Link>
                                     <Link href="/legal-notice-for-loan-recovery" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Recovery Secrets</Link>

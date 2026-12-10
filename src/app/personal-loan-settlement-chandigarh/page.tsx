@@ -108,14 +108,8 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Loan Settlement Company in Chandigarh",
-          "item": "https://www.settleloans.in/personal-loan-settlement-chandigarh"
+          "item": "https://www.settleloans.in/loan-settlement/chandigarh"
         }
       ]
     },
@@ -125,140 +119,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Company in Chandigarh: Discreet High-Ticket & NRI Debt Relief",
       "description": "An authoritative legal and financial roadmap for high-income professionals, entrepreneurs, and NRIs facing personal loan and credit card defaults in Chandigarh, Mohali, and Panchkula. Master RBI OTS rules, court defense, and NPA recovery formulas.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-chandigarh.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-chandigarh#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer service",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi", "pa"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-chandigarh#service",
-      "name": "SettleLoans - Loan Settlement Company in Chandigarh",
-      "description": "Specialized advocate-led debt settlement, legal notice defense, and RBI OTS negotiation for high-ticket personal loans, unsecured business credit, and NRI debts across Chandigarh, Mohali, and Panchkula.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-chandigarh",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-chandigarh.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Sector 17 / Sector 34A",
-        "addressLocality": "Chandigarh",
-        "addressRegion": "Chandigarh (UT)",
-        "postalCode": "160017",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh Sodhi"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I had accumulated ₹38 Lakhs across two high-ticket personal loans and premium credit cards after a supply-chain business setback in Mohali Phase 8B. Recovery callers were disturbing my family and threatening legal action. SettleLoans stepped in with Senior Advocate representation, halted all unauthorized visits, and negotiated an authorized One-Time Settlement with 54% debt reduction. The formal stamped sanction letters and ₹0 No Dues Certificates were delivered on schedule.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurmeet Kaur Dhillon"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "As an NRI residing in Brampton, Canada, I had an unsecured liability of ₹24 Lakhs with an Indian private bank in Chandigarh Sector 34. Managing recovery harassment remotely was impossible. SettleLoans executed a consular Special Power of Attorney, defended my matter before the bank Zonal Stressed Assets Desk, and concluded a 50% compromise settlement without requiring my travel to India.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Aggarwal"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Received Section 25 PSSA summons and a Section 138 notice from District Courts Sector 43 Chandigarh for bounced EMI mandates on an ₹18 Lakhs personal loan. The legal team at SettleLoans filed formal hardship representations, attended conciliation hearings, and structured a comprehensive Lok Adalat settlement with a 48% principal haircut and immediate dismissal of all court proceedings.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Col. Manmohan Verma (Retd.)"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Exceptional professionalism and absolute discretion for my family in Sector 8 Panchkula. They handled an aggressive recovery agency from Delhi regarding a ₹16 Lakhs personal credit line, enforced RBI Fair Practices Code, and obtained an authentic stamped OTS letter from the bank headquarters with complete waiver of penal charges.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-chandigarh#faq",
@@ -324,7 +194,7 @@ const jsonLdGraph = {
           "name": "How long does it take to receive the No Dues Certificate (NDC) after completing a settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, commercial banks and NBFCs must issue an official ₹0 No Dues Certificate and update credit bureau records within 30 calendar days of payment. Unjustified delays obligate the lender to pay statutory compensation of ₹5,000 per day directly to the borrower."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan; timing depends on the lender. RBI Circular RBI/2023-24/60 only requires banks and NBFCs to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter and closure/NDC confirmation, and check your credit report after payment."
           }
         }
       ]
@@ -342,7 +212,7 @@ export default function PersonalLoanSettlementChandigarh() {
     { id: 'high-ticket-negotiation-protocols', title: '6. High-Ticket Debt Negotiation Strategy' },
     { id: 'nri-cross-border-debt-representation', title: '7. NRI Cross-Border Representation Protocols' },
     { id: 'legal-notice-defense-lok-adalat', title: '8. Legal Notice Defense & Lok Adalat Conciliation' },
-    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter Forensics & ₹0 NDC Commitment' },
     { id: 'cibil-score-rehabilitation-matrix', title: '10. CIBIL Trajectory & Credit Restoration' },
     { id: 'company-resolution-section', title: '11. Why SettleLoans for Chandigarh & NRIs' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -379,7 +249,7 @@ export default function PersonalLoanSettlementChandigarh() {
     },
     {
       question: "How long does it take to receive the No Dues Certificate (NDC) after completing a settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, commercial banks and NBFCs must issue an official ₹0 No Dues Certificate and update credit bureau records within 30 calendar days of payment. Unjustified delays obligate the lender to pay statutory compensation of ₹5,000 per day directly to the borrower."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan; timing depends on the lender. RBI Circular RBI/2023-24/60 only requires banks and NBFCs to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter and closure/NDC confirmation, and check your credit report after payment."
     }
   ];
 
@@ -462,7 +332,7 @@ export default function PersonalLoanSettlementChandigarh() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -540,7 +410,7 @@ export default function PersonalLoanSettlementChandigarh() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory ₹0 NDC Mandate:</strong> Settlements conclude with an official stamped OTS letter, court disposal decree, and guaranteed No Dues Certificate under RBI Circular RBI/2023-24/60.</span>
+                  <span><strong>Written ₹0 NDC:</strong> Settlements should conclude with an official stamped OTS letter, a court disposal decree where a case is pending, and a written No Dues Certificate. No RBI rule sets an NDC timeline for unsecured loans, so insist on it in writing.</span>
                 </li>
               </ul>
             </div>
@@ -631,8 +501,8 @@ export default function PersonalLoanSettlementChandigarh() {
                     <tr>
                       <td className="font-bold text-slate-900">High Court</td>
                       <td>Sector 1</td>
-                      <td>Writ petitions, Sec 482 CrPC quashing</td>
-                      <td>Constitution of India, CrPC</td>
+                      <td>Writ petitions, Section 528 BNSS (formerly Sec 482 CrPC) quashing</td>
+                      <td>Constitution of India, BNSS (formerly CrPC)</td>
                       <td>Protection against coercive steps and illegal LOCs.</td>
                     </tr>
                   </tbody>
@@ -814,13 +684,13 @@ export default function PersonalLoanSettlementChandigarh() {
                 <span>9. Sanction Letter Forensics &amp; NDC</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Authenticating OTS Sanction Letters &amp; Enforcing Statutory ₹0 No Dues Certificates
+                Authenticating OTS Sanction Letters &amp; Securing Written ₹0 No Dues Certificates
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 To prevent fraud from rogue collection agents issuing fake settlement letters, all OTS sanction letters undergo rigorous forensic scrutiny. We verify official bank letterhead, corporate identification numbers, authorized signatory credentials, unambiguous full and final debt discharge clauses, and explicit terms mandating the withdrawal of all pending court litigation.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Payments are remitted directly into the borrower&apos;s verified loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, lenders must issue an official ₹0 No Dues Certificate and update all credit bureaus within 30 calendar days of payment, subject to a mandatory penalty of ₹5,000 per day of default payable to the borrower.
+                Payments are remitted directly into the borrower&apos;s verified loan account via RTGS/NEFT. Then follow up in writing for an official ₹0 No Dues Certificate and check that all credit bureaus are updated. No RBI rule fixes an NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans).
               </p>
             </section>
 
@@ -1165,7 +1035,7 @@ export default function PersonalLoanSettlementChandigarh() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

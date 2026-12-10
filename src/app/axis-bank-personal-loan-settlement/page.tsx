@@ -80,7 +80,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "Axis Bank Personal Loan Settlement",
-          "item": "https://www.settleloans.in/axis-bank-personal-loan-settlement"
+          "item": "https://www.settleloans.in/loan-settlement/axis-bank"
         }
       ]
     },
@@ -90,120 +90,14 @@ const jsonLdGraph = {
       "headline": "Axis Bank Personal Loan Settlement: SARB Process, OTS Rules & Haircut Matrix",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Axis Bank for personal loans and Burgundy credit cards, navigating internal SARB provisioning policies, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/axis-bank-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/axis-bank-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/axis-bank-personal-loan-settlement#service",
-      "name": "SettleLoans - Axis Bank Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial talks advisory for settling defaulted Axis Bank personal loans, Burgundy credit cards, and instant digital credit lines under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/axis-bank-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/axis-bank-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1920",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Somani"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I had an outstanding Axis Bank personal loan and Burgundy credit card balance totaling ₹11.5 Lakhs after my startup operations halted. Collection agencies were relentlessly calling my family. SettleLoans took over notices, replied to the bank's Section 25 PSSA notice, and negotiated a structured one-time settlement of ₹4.8 Lakhs directly with the Axis Bank SARB zonal committee. I received the official stamped sanction letter and zero-balance NDC within four weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "Following a sudden medical crisis, my Axis Bank 24x7 Instant Loan EMIs bounced. Axis Bank placed a lien on my savings account under Section 171. The legal advocates at SettleLoans protected my remaining funds, audited the NPA classification timeline, and secured a 54% principal waiver directly through the Stressed Asset Resolution Branch. The transparency and legal protection were incredible.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Prateek Deshmukh"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "Defaulted on an Axis Bank ₹7.2 Lakhs personal loan after a tech company layoff. SettleLoans represented me in discussions with the Axis Bank Central Settlement Desk. They eliminated all accumulated penal interest and late fees, arriving at a fair settlement of ₹3.1 Lakhs paid in two convenient monthly tranches. No harassment, completely professional.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Shalini Nair"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "SettleLoans provided immediate relief when Axis Bank recovery agents showed up at my residential society. Their advocates issued an instant cease-and-desist under RBI Recovery Agent Master Directions and escalated to the Principal Nodal Officer. We finalized a compromise settlement at a 58% discount with a clean bank closure letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -286,26 +180,12 @@ const jsonLdGraph = {
           "name": "What is the timeline for Axis Bank to issue the No Dues Certificate (NDC) under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated lenders including Axis Bank are mandated to issue a formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau databases within 30 calendar days of receiving the full settlement amount. If the bank fails to issue the certificate within 30 days without lawful justification, it is statutorily liable to pay relief of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) or Loan Closure Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask Axis Bank for the NDC in writing after the final payment, and check your credit report to confirm closure."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

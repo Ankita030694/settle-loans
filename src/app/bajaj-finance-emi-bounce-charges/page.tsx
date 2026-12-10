@@ -126,18 +126,8 @@ export default function BajajFinanceEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/bajaj-finance-emi-bounce-charges#article",
         "headline": "Bajaj Finance Personal Loan EMI & NACH Bounce Charges: Per Bounce, Per Day & Per Month Math",
         "description": "Verified guide to Bajaj Finance (Bajaj Finserv) personal loan EMI bounce fees (Rs. 700 to Rs. 1,200), up to 36% p.a. daily penal charges, bounce SMS alerts, and settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

@@ -97,23 +97,11 @@ const jsonLdGraph = {
       "headline": "Appraisal or Increment Ahead: Restructure or Settle Your Loan?",
       "description": "Quantitative corporate compensation and debt guide for Indian salaried employees ahead of March to June appraisal cycles. Calculates exact net post-tax and post-PF take-home gains from 7% to 25% CTC hikes to decide objectively between pre-NPA personal loan restructuring and ₹3L+ One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg",
-      "datePublished": "2026-11-11T12:45:00+05:30",
-      "dateModified": "2026-11-11T12:45:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
       "mainEntityOfPage": "https://www.settleloans.in/appraisal-or-increment-restructure-or-settle-personal-loan",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

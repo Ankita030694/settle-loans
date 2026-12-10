@@ -189,7 +189,7 @@ export default function SbiPersonalLoanSettlementClient() {
       question: "How long does SBI take to issue the No Dues Certificate (NDC) after settlement?",
       answer: (
         <p>
-          Under <strong>RBI Circular RBI/2023-24/60</strong>, all regulated lenders including SBI must follow strict closure timelines. They are legally mandated to complete full account closure and issue an official <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong> of receiving the final payment. If SBI delays issuance beyond 30 days due to operational lapses, it faces penalties. The bank is legally required to pay statutory relief of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+          For an unsecured personal loan there is <strong>no RBI-mandated timeline</strong> for SBI to issue an official <strong>No Dues Certificate (NDC)</strong>. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final payment, and check your credit report. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
         </p>
       )
     }
@@ -258,7 +258,7 @@ export default function SbiPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on an SBI personal loan, Xpress Credit, or pension loan? Learn State Bank of India&apos;s PSU-specific OTS policies, Rin Samadhan guidelines, SARB escalation, Lok Adalat compromise mandates, and how to negotiate a legal debt waiver up to 65%.
+            Defaulted on an SBI personal loan, Xpress Credit, or pension loan? Learn State Bank of India&apos;s PSU-specific OTS policies, Rin Samadhan guidelines, SARB escalation, Lok Adalat compromise mandates, and how a legal debt waiver is negotiated.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -269,7 +269,7 @@ export default function SbiPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -334,7 +334,7 @@ export default function SbiPersonalLoanSettlementClient() {
                 <span>SBI Quick Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                SBI operates under strict CVC audit rules. Compromise settlements must follow the Rin Samadhan scheme or Lok Adalat conciliation to secure 40%–65% debt waivers with absolute legal finality.
+                SBI operates under strict CVC audit rules. Compromise settlements must follow the Rin Samadhan scheme or Lok Adalat conciliation to secure debt waivers with legal finality; the amount depends on the lender and your case.
               </p>
             </div>
           </aside>
@@ -512,7 +512,7 @@ export default function SbiPersonalLoanSettlementClient() {
                 <div className="flex items-start gap-3">
                   <ShieldAlert className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
                   <div className="text-xs sm:text-sm text-red-900 leading-relaxed">
-                    <strong>Statutory Immunity Under Section 60 CPC:</strong> Public Provident Fund (PPF), statutory government pensions, and provident fund balances are completely immune from attachment or set-off under <em>Section 60 of the Code of Civil Procedure, 1908</em> and the <em>Pensions Act, 1871</em>. Any unlawful debit of pension funds by SBI constitutes a regulatory breach actionable before the Banking Ombudsman.
+                    <strong>Statutory Immunity Under Section 60 CPC:</strong> Public Provident Fund (PPF), statutory government pensions, and provident fund balances are completely immune from attachment or set-off under <em>Section 60 of the Code of Civil Procedure, 1908</em> and the <em>Pensions Act, 1871</em>. Any unlawful debit of pension funds by SBI constitutes a regulatory breach actionable before the RBI Ombudsman.
                   </div>
                 </div>
               </div>
@@ -709,7 +709,7 @@ export default function SbiPersonalLoanSettlementClient() {
                     5. Direct Loan Account Remittance &amp; Securing ₹0 NDC
                   </h3>
                   <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                    Remit the compromise amount directly into your designated SBI Loan Account Number via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, SBI must issue your formal No Dues Certificate within 30 calendar days.
+                    Remit the compromise amount directly into your designated SBI Loan Account Number via RTGS/NEFT. There is no RBI-mandated NDC timeline for unsecured loans, so ask SBI in writing for your formal No Dues Certificate and check your credit report.
                   </p>
                 </div>
               </div>
@@ -756,14 +756,14 @@ export default function SbiPersonalLoanSettlementClient() {
                     <tr>
                       <td className="font-bold text-slate-900">Direct Account Routing</td>
                       <td>Payment routed strictly into designated SBI loan account.</td>
-                      <td>Guarantees immediate ledger balance reduction.</td>
+                      <td>Ensures the payment is reflected in the loan ledger.</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-3 text-base">
-                under <strong>RBI Circular RBI/2023-24/60</strong>, SBI is legally required to complete full loan closure and issue an official <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong>. For every day of operational delay beyond 30 days, SBI must pay statutory relief of <strong>₹5,00,000 / ₹5,000 per day</strong> directly to the borrower.
+                SBI should also commit in writing to issuing an official <strong>No Dues Certificate (NDC)</strong> after the final payment, because there is no RBI-mandated NDC timeline for unsecured loans (<strong>RBI Circular RBI/2023-24/60</strong> covers only the return of original property documents on secured loans, with ₹5,000 per day compensation for lender-caused delay).
               </p>
             </section>
 
@@ -904,7 +904,7 @@ export default function SbiPersonalLoanSettlementClient() {
                   Bank OTS Policy
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Loan Settlement
@@ -984,7 +984,7 @@ export default function SbiPersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-3">
-                Ashish has led over 1,200+ successful bank compromise talks across State Bank of India, HDFC Bank, and ICICI, specializing in PSU banking NPA haircuts, SARB conciliation, and borrower legal defense.
+                Ashish has led bank compromise talks across State Bank of India, HDFC Bank, and ICICI, specializing in PSU banking NPA haircuts, SARB conciliation, and borrower legal defense.
               </p>
               <div className="pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1014,7 +1014,7 @@ export default function SbiPersonalLoanSettlementClient() {
                 Defaulted on an SBI Personal Loan?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-4">
-                Stop bank harassment and legal threats today. Let our seasoned advocates audit your NPA bucket, file your formal Rin Samadhan petition, and secure an official stamped SBI settlement letter.
+                Stop bank harassment and legal threats today. Let our seasoned advocates audit your NPA bucket, file your formal Rin Samadhan petition, and seek a signed, stamped settlement letter from SBI.
               </p>
               <Link
                 href="/contact"
@@ -1052,7 +1052,7 @@ export default function SbiPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> End-to-end tracking until your formal closure certificate is issued.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your closure certificate request after the final payment.
                   </span>
                 </li>
               </ul>

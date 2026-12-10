@@ -117,120 +117,14 @@ const jsonLdGraph = {
       "headline": "SMA Account Classification & Loan Settlement Window: How to Leverage the Pre-90-Day Period Before Formal NPA Declaration",
       "description": "A comprehensive regulatory, accounting, and legal analysis of the Reserve Bank of India Special Mention Account (SMA) supervisory framework. Details the Days-Past-Due (DPD) thresholds for SMA-0, SMA-1, and SMA-2, CRILC reporting mechanics, bank provisioning economics, and advocate-led negotiation strategies to secure deep penal interest waivers and compromise settlements before non-performing asset classification and SARFAESI enforcement.",
       "image": "https://www.settleloans.in/images/infographics/sma-account-classification-loan-settlement-window.jpg",
-      "datePublished": "2026-09-02T10:00:00+05:30",
-      "dateModified": "2026-09-02T10:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/sma-account-classification-loan-settlement-window#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/sma-account-classification-loan-settlement-window#service",
-      "name": "SettleLoans - Pre-NPA & SMA Debt Resolution Legal Advisory",
-      "description": "Specialized legal representation and debt resolution advisory for borrowers managing overdue loans in SMA-0, SMA-1, and SMA-2 stages across commercial banks and NBFCs in India.",
-      "url": "https://www.settleloans.in/sma-account-classification-loan-settlement-window",
-      "image": "https://www.settleloans.in/images/infographics/sma-account-classification-loan-settlement-window.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Singhania"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "My business credit line of ₹42 Lakhs with HDFC Bank was 72 days overdue in SMA-2. The branch manager threatened an immediate NPA tag and SARFAESI action. SettleLoans stepped in. They sent a formal restructuring plan under RBI rules. They secured a 65% penal interest waiver and a 3-month closure plan. We stopped the NPA tag and saved our credit standing.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "After hospital bills, my loans of ₹18 Lakhs with ICICI Bank slipped into SMA-1 at 45 DPD. Recovery agents began calling with threats. SettleLoans sent a formal Notice of Representation. They cited RBI Fair Lending rules to stop the calls. They also secured a pre-NPA waiver that cut my total debt.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anirudh Malhotra"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "Our MSME term loan of ₹30 Lakhs with Axis Bank was at Day 84 in SMA-2. We faced an NPA tag at Day 90. SettleLoans ran a fast financial audit. They proved our cash flow crunch. They secured a pre-NPA One-Time Settlement of ₹11 Lakhs from the zonal committee in 5 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep Deshmukh"
-          },
-          "datePublished": "2026-08-15",
-          "reviewBody": "State Bank of India sent a pre-NPA warning for our ₹55 Lakh facility at Day 65 in SMA-2. The SettleLoans team met SBI zonal officers. They filed a strong dossier under RBI rules. They negotiated a structured deal that saved our factory from asset seizure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -310,21 +204,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -416,7 +296,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -612,7 +492,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
                       <td className="font-semibold text-slate-900">SMA-2.</td>
                       <td>61 to 90 Days Overdue.</td>
                       <td>Overdraft excess or unrenewed limits for 61–90 days.</td>
-                      <td>High bank urgency. zonal review. best window for 50%–70% OTS waivers.</td>
+                      <td>High bank urgency. zonal review. good window to open OTS talks.</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Formal NPA.</td>
@@ -735,7 +615,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stage 3: SMA-2 (61–90 DPD) - Prime Window</span>
-                  <span>Bank urgency peaks before Day 90; advocates secure 50%–70% waivers and structured OTS deals.</span>
+                  <span>Bank urgency peaks before Day 90; advocates negotiate structured OTS deals.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stage 4: Formal NPA (91+ DPD)</span>
@@ -830,10 +710,10 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
                 <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-sm space-y-1.5">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs sm:text-sm">
                     <Gavel className="w-4 h-4 text-amber-600" />
-                    <span>Mandatory Legal Forbearance &amp; NDC Timeline</span>
+                    <span>Legal Forbearance &amp; NDC Commitment</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    The sanction must stop SARFAESI or Section 138 actions, return original title deeds. And promise a No Dues Certificate within 30 days under RBI rules.
+                    The sanction must stop SARFAESI or Section 138 actions, return original title deeds. And commit in writing to issue a No Dues Certificate.
                   </p>
                 </div>
               </div>
@@ -856,16 +736,16 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
                 Paying the agreed settlement sum fulfills your financial duty. But the legal process ends only when the bank issues a formal No Dues Certificate (NDC) and updates credit bureaus to ₹0 balance.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct)</strong>, all banks and NBFCs must follow strict settlement timelines:
+                Under <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct, 13 Sep 2023)</strong>, banks and NBFCs must follow this timeline for pledged property documents:
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Mandatory 30-Day NDC Delivery &amp; ₹5,000/Day Statutory Delay Penalty</span>
+                  <span>30-Day Return of Property Documents &amp; ₹5,000/Day Compensation</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Lenders must issue a <strong>No Dues Certificate (NDC)</strong>, return all original property deeds or vehicle NOCs. And update credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong>. If the bank delays without cause, it must pay payout of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  Lenders must return all original movable or immovable property documents within <strong>30 days</strong> of full repayment or settlement. If the delay is caused by the lender, it must pay <strong>₹5,000 per day of delay</strong> to the borrower. The circular does not set a timeline for a <strong>No Dues Certificate (NDC)</strong> on an unsecured loan, so insist on one in writing and check that CIBIL, Experian, Equifax and CRIF High Mark update.
                 </p>
               </div>
 
@@ -1078,7 +958,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

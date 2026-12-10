@@ -115,143 +115,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement in Trichy: Legal Debt Relief & OTS Guide",
       "description": "Comprehensive legal and financial manual for fabricators, engineering contractors, and salaried professionals in Trichy and Thanjavur to settle bank debt under RBI guidelines.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-trichy.jpg",
-      "datePublished": "2026-09-05T10:00:00+05:30",
-      "dateModified": "2026-09-05T10:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-trichy#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer support",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Tamil", "Hindi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-trichy#service",
-      "name": "SettleLoans - Debt Settlement Services in Trichy Tiruchirappalli",
-      "description": "Advocate-led debt settlement and loan compromise advisory in Trichy and Thanjavur, specializing in BHEL ancillary fabricator loans, personal overdrafts, and credit card debt resolution.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-trichy",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-trichy.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Collector Office Road, Cantonment",
-        "addressLocality": "Tiruchirappalli",
-        "addressRegion": "Tamil Nadu",
-        "postalCode": "620001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "S. Balasubramanian, Thuvakudi Industrial Estate"
-          },
-          "datePublished": "2026-04-14",
-          "reviewBody": "Our fabrication workshop in Thuvakudi faced acute distress when public sector project payments got delayed. We accumulated ₹38 Lakhs in unsecured business and personal credit lines. SettleLoans assigned senior banking advocates who issued formal notices to bank nodal officers. They halted recovery calls and negotiated a 54% OTS waiver directly with the zonal committee. We received our stamped No Dues Certificate in 28 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "M. Ramanathan, Thiruverumbur Engineering Cluster"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "Sharp steel price increases and cancelled purchase orders left our boiler component ancillary unit unable to service multiple bank overdrafts. SettleLoans represented us in pre-litigation talks before the Trichy District Legal Services Authority. They removed inflated penal charges and secured a 50% principal waiver with complete legal safety under RBI guidelines.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "K. Vasanth, Navalpattu ELCOT IT Park"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Emergency hospital bills forced me into high-interest personal loans and credit cards totaling ₹16 Lakhs. When recovery agents began threatening visits to my office campus, SettleLoans stepped in immediately. Their advocates issued legal cease-and-desist notices that ended the harassment within 24 hours. They negotiated an affordable 58% overall waiver with full documentation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "P. Sundaram, Thanjavur Transport & Agro Operator"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "A private bank sent legal notices under Section 138 regarding bounced security cheques for our commercial equipment loan. SettleLoans filed formal replies in the Trichy court and redirected the matter into Lok Adalat. We settled the debt at a 52% discount without any court penalties or business disruption.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-trichy#faq",
@@ -317,7 +190,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue the No Dues Certificate in Tamil Nadu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must deliver the official No Dues Certificate and return security cheques within 30 days of settlement payment. Unjustified delays obligate the lender to pay compensation of ₹5,000 per day."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -342,7 +215,7 @@ export default function TrichyLoanSettlementPage() {
     { id: 'infographic-trichy-settlement-blueprint', title: '5. Trichy Debt Resolution Infographic' },
     { id: 'npv-recovery-math-for-banks', title: '6. Bank Accounting & NPV Recovery Math' },
     { id: 'step-by-step-trichy-ots-roadmap', title: '7. Step-by-Step OTS Negotiation Process' },
-    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & Written NDC' },
     { id: 'cibil-rehabilitation-central-tn', title: '9. CIBIL Score & Financial Recovery' },
     { id: 'comparative-resolution-matrix', title: '10. Legal Avenues Comparative Matrix' },
     { id: 'company-resolution-section', title: '11. SettleLoans Central TN Advocacy' },
@@ -380,7 +253,7 @@ export default function TrichyLoanSettlementPage() {
     },
     {
       question: "What is the mandatory timeline for banks to issue the No Dues Certificate in Tamil Nadu?",
-      answer: "Under RBI Circular RBI/2023-24/60, lenders must deliver the official No Dues Certificate and return security cheques within 30 days of settlement payment. Unjustified delays obligate the lender to pay compensation of ₹5,000 per day."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     },
     {
       question: "How can a borrower rebuild credit scores after settling a personal loan in Trichy?",
@@ -467,7 +340,7 @@ export default function TrichyLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -545,7 +418,7 @@ export default function TrichyLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory Regulatory Closure:</strong> RBI circulars require lenders to issue stamped No Dues Certificates and clear credit bureau entries within 30 days.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -858,7 +731,7 @@ export default function TrichyLoanSettlementPage() {
                 Forensic verification of the bank sanction letter is critical to ensure permanent debt relief. Rogue collection agents often promise verbal settlements or issue forged letters to divert payments into unauthorized accounts. SettleLoans audits every settlement letter, verifying official bank letterheads, authorized officer signatures, loan account numbers, exact compromise amounts, and explicit clauses confirming full debt extinguishment.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                After settlement funds are deposited directly into the borrower loan account, RBI Circular RBI/2023-24/60 requires lenders to issue the official No Dues Certificate (NDC) and return all security cheques within thirty calendar days. Failure to deliver the NDC within this statutory window entitles the borrower to mandatory compensation of ₹5,000 for each day of delay.
+                After settlement funds are deposited directly into the borrower loan account, insist on a written No Dues Certificate (NDC) and the return of all security cheques. RBI Circular RBI/2023-24/60 (thirty days, ₹5,000 per day for lender-caused delay) covers only the return of property documents on secured loans; for unsecured personal loans there is no RBI-mandated NDC timeline, so check your credit report after the next bureau update.
               </p>
             </section>
 
@@ -1116,7 +989,7 @@ export default function TrichyLoanSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-25-lakh-multiple-bank-settlement"
+                  href="/multiple-personal-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Multiple Bank Debt Resolution Case Study
@@ -1150,7 +1023,7 @@ export default function TrichyLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,500 clients in Tamil Nadu. He leads debt settlement and NPA legal defense under RBI rules.
+                Ashish has guided clients across Tamil Nadu. He leads debt settlement and NPA legal defense under RBI rules.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link

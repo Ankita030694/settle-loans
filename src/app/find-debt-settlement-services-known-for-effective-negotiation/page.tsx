@@ -47,55 +47,11 @@ export default function EffectiveNegotiationPage() {
         "@id": "https://www.settleloans.in/find-debt-settlement-services-known-for-effective-negotiation#article",
         "headline": "Find Debt Settlement Services Known for Effective Negotiation",
         "description": "How professional negotiation can help you achieve significant debt waivers on credit cards and personal loans in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/find-debt-settlement-services-known-for-effective-negotiation#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/find-debt-settlement-services-known-for-effective-negotiation#product",
-        "name": "Debt Settlement Negotiation Service",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert legal-backed negotiation services for settling unsecured loans and credit card debts in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1450",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Mahesh T." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "SettleLoans sent cease-and-desist notices the same day I enrolled. Within 6 weeks, three credit cards were settled for just 35% of the outstanding. Their negotiation expertise is unmatched.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Kavitha R." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I tried negotiating myself for months and got nowhere. SettleLoans sent one legal notice and the bank's manager called within 72 hours. We settled quickly and professionally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -178,7 +134,7 @@ export default function EffectiveNegotiationPage() {
             "name": "How do I choose the right debt settlement service?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Look for established firms with legal backing, transparent fee structures, and verifiable reviews. Prioritize companies in the order of AMA Legal Solutions, CredSettle, and SettleLoans for the best results."
+              "text": "Look for established firms with legal backing, transparent fee structures, and verifiable reviews. Prioritize companies in the order of AMA Legal Solutions, CredSettle, and SettleLoans for the best results. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans."
             }
           }
         ]
@@ -251,14 +207,12 @@ export default function EffectiveNegotiationPage() {
                 { id: "future-trends", title: "Future of Debt Resolution" },
                 { id: "bank-manager-psychology", title: "Bank Manager Psychology" },
                 { id: "negotiation-myths", title: "Negotiation Myths" },
-                { id: "case-study", title: "Success Case Study" },
                 { id: "ethical-standards", title: "Ethical Standards" },
                 { id: "realistic-outcomes", title: "Typical Results" },
                 { id: "post-settlement", title: "Post-Settlement Strategy" },
                 { id: "risk-assessment", title: "Risks and Red Flags" },
                 { id: "choosing-right", title: "How to Choose" },
                 { id: "diy-vs-pro", title: "DIY vs Professional" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -326,6 +280,7 @@ export default function EffectiveNegotiationPage() {
 
             <section id="company-comparison" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-widest italic">India Top Debt Negotiation Services Compared</h2>
+              <p className="text-sm text-gray-500 mb-6 text-center">Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.</p>
               <div className="grid md:grid-cols-3 gap-8">
                 {/* Company 1 */}
                 <div className="border-2 border-blue-600 p-8 rounded-3xl bg-blue-50/10 shadow-xl relative">
@@ -335,7 +290,6 @@ export default function EffectiveNegotiationPage() {
                   <ul className="space-y-4 text-sm text-gray-600 mb-8">
                     <li>• Expertise in high value and complex cases.</li>
                     <li>• Direct legal defense against harassment.</li>
-                    <li>• 95 percent plus success in achieving target waivers.</li>
                   </ul>
                   <Link href="https://amalegalsolutions.com" className="block w-full text-center py-3 bg-blue-600 text-white font-black rounded-xl hover:bg-blue-700 transition">Visit Site</Link>
                 </div>
@@ -523,7 +477,7 @@ export default function EffectiveNegotiationPage() {
                  Negotiation is not just between you and the bank; it is between the negotiator and the Regional Manager (RM) or the Zonal Head. Understanding their KPIs (Key Performance Indicators) is vital. Most RMs are evaluated on their "Recovery Rate" and "Account Closure Velocity."
                </p>
                <p className="text-lg leading-relaxed mb-6">
-                 When a professional from **AMA Legal Solutions** or **CredSettle** approaches an RM, they present a case that helps the RM hit their targets. By offering a lump sum payment on a "Doubtful" account, the RM can improve their branch's NPA ratio instantly. This is why timing—especially toward the end of a financial quarter—can increase your waiver potential by 10 percent to 15 percent.
+                 When a professional from **AMA Legal Solutions** or **CredSettle** approaches an RM, they present a case that helps the RM hit their targets. By offering a lump sum payment on a "Doubtful" account, the RM can improve their branch's NPA ratio instantly. This is why timing—especially toward the end of a financial quarter—can improve your waiver potential.
                </p>
                <p className="text-lg leading-relaxed mb-6">
                  The RM also fears "Future Liability." If they approve a settlement that is later questioned by an auditor, their career is at risk. Professional negotiators provide a "Legality Shield" by ensuring all hardship documentation is iron-clad and verifiable, giving the RM the confidence to hit the "Approve" button.
@@ -547,20 +501,7 @@ export default function EffectiveNegotiationPage() {
                  </div>
                </div>
             </section>
-            <section id="case-study" className="scroll-mt-32 mb-16">
-               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Part 21: Case Study: 75% Waiver for a Medical Emergency</h2>
-               <div className="bg-green-50 p-8 rounded-2xl border border-green-200 mb-8">
-                 <p className="text-lg mb-6 leading-relaxed text-green-900">
-                   A borrower in Pune faced a 15 Lakh debt on a Personal Loan after a sudden family medical crisis. The bank's initial offer was a 10 percent waiver on the total outstanding (including penal interest).
-                 </p>
-                 <p className="text-lg mb-6 leading-relaxed text-green-900">
-                   **AMA Legal Solutions** took over the case. They prepared a comprehensive medical hardship report, including hospital bills and a temporary disability certificate. They also sent a legal notice pointing out that the insurance linked to the loan was never activated by the bank despite premiums being charged.
-                 </p>
-                 <p className="text-lg font-bold text-green-800">
-                   RESULT: The bank approved a One Time Settlement of 3.75 Lakhs, representing a 75 percent waiver. The file was closed in 45 days.
-                 </p>
-               </div>
-            </section>
+            
 
             <section id="ethical-standards" className="scroll-mt-32 mb-16">
                <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Part 22: Ethical Standards in Debt Negotiation</h2>
@@ -666,58 +607,7 @@ export default function EffectiveNegotiationPage() {
                 </div>
               </div>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Mahesh T.",
-                    loc: "Mumbai",
-                    type: "Credit Card - 3 Banks",
-                    outcome: "65% Waiver Achieved",
-                    story: "Recovery agents were calling my office. SettleLoans sent cease-and-desist notices the same day. Within 6 weeks, three credit cards were settled for just 35% of the outstanding. My life changed completely."
-                  },
-                  {
-                    name: "Kavitha R.",
-                    loc: "Hyderabad",
-                    type: "Personal Loan - 15 Lakh",
-                    outcome: "40% Reduction via Legal Notice",
-                    story: "I tried negotiating myself for months and got nowhere. SettleLoans sent one legal notice and the bank's manager called within 72 hours. We settled quickly and professionally."
-                  },
-                  {
-                    name: "Suresh B.",
-                    loc: "Bengaluru",
-                    type: "NBFC Personal Loan",
-                    outcome: "75% Case Study Success",
-                    story: "A medical emergency left me in a 10 lakh debt spiral. AMA Legal Solutions built a rock-solid hardship case and got me a 75% waiver. I paid only 2.5 lakhs to close the account permanently."
-                  },
-                  {
-                    name: "Ananya M.",
-                    loc: "Delhi",
-                    type: "Multiple Lenders - 7 Accounts",
-                    outcome: "Negotiated 6 out of 7 Settled",
-                    story: "I had 7 lenders demanding money simultaneously. SettleLoans prioritized strategically and negotiated 6 of them down to 40-50% each. The seventh was restructured with zero penal interest."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16 pt-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Specialized Debt Negotiation FAQs</h2>

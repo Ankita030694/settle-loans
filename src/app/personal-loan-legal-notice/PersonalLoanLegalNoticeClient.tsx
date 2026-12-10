@@ -163,7 +163,7 @@ export default function PersonalLoanLegalNoticeClient() {
       question: "Can recovery agents harass me or visit my house after a legal notice is issued?",
       answer: (
         <p>
-          <strong>No. Under RBI Master Directives on Fair Practices Code and Supreme Court rulings (ICICI Bank v. Prakash Kaur), all coercive recovery tactics are strictly illegal.</strong> Agents cannot call you before 8:00 AM or after 7:00 PM, contact your family members, friends, or employers, use threatening or vulgar language, or stage unannounced public spectacles at your residence. Once your advocate serves a formal reply to the bank, all communications must legally be directed through your legal counsel. Continued harassment can be escalated immediately to the RBI Banking Ombudsman and Police Cyber Crime Cell.
+          <strong>No. Under RBI Master Directives on Fair Practices Code and Supreme Court rulings (ICICI Bank v. Prakash Kaur), all coercive recovery tactics are strictly illegal.</strong> Agents cannot call you before 8:00 AM or after 7:00 PM, contact your family members, friends, or employers, use threatening or vulgar language, or stage unannounced public spectacles at your residence. Once your advocate serves a formal reply to the bank, all communications must legally be directed through your legal counsel. Continued harassment can be escalated to the RBI Ombudsman and Police Cyber Crime Cell.
         </p>
       )
     },
@@ -278,7 +278,7 @@ export default function PersonalLoanLegalNoticeClient() {
             <div className="hidden sm:block text-slate-600">•</div>
             <div className="flex items-center gap-1.5 text-slate-300">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 19, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -351,7 +351,7 @@ export default function PersonalLoanLegalNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Cheque &amp; NACH Bounces (Section 138 &amp; 25):</strong> Bounced security cheques (Section 138 NI Act) or failed NACH mandates (Section 25 PSS Act) are compoundable, bailable summary proceedings. Appearing in court with an advocate guarantees immediate bail.
+                    <strong>Cheque &amp; NACH Bounces (Section 138 &amp; 25):</strong> Bounced security cheques (Section 138 NI Act) or failed NACH mandates (Section 25 PSS Act) are compoundable, bailable summary proceedings. Appearing in court with an advocate lets you seek bail promptly.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -363,7 +363,7 @@ export default function PersonalLoanLegalNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Beware Fake Notices:</strong> Over 60% of WhatsApp legal notices with &quot;Police Arrest Warrants&quot; are forged by third-party recovery agencies. A genuine notice requires a Bar Council enrollment number and physical postal dispatch.
+                    <strong>Beware Fake Notices:</strong> Many WhatsApp legal notices with &quot;Police Arrest Warrants&quot; are forged by third-party recovery agencies. A genuine notice requires a Bar Council enrollment number and physical postal dispatch.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -428,7 +428,7 @@ export default function PersonalLoanLegalNoticeClient() {
                     3. Criminal Fraud / Cheating (Section 420 IPC / Section 318 BNS) — Myth vs. Fact
                   </h3>
                   <p className="text-sm text-rose-800 leading-relaxed">
-                    Recovery agents frequently send fake notices alleging &quot;Section 420 / 406 IPC Cheating &amp; Criminal Breach of Trust&quot;. For criminal cheating to stand in court, the prosecution must establish that the borrower harboured <em>fraudulent intent at the very moment of taking the loan</em> (e.g., submitting fake salary slips, forged PAN cards, or fictitious employer details). If you serviced several initial EMIs and defaulted later due to legitimate job loss, salary cuts, or medical crisis, courts routinely dismiss criminal complaints as an abuse of judicial process.
+                    Recovery agents frequently send fake notices alleging &quot;Sections 318(4)/316(2) BNS (formerly Section 420 / 406 IPC) Cheating &amp; Criminal Breach of Trust&quot;. For criminal cheating to stand in court, the prosecution must establish that the borrower harboured <em>fraudulent intent at the very moment of taking the loan</em> (e.g., submitting fake salary slips, forged PAN cards, or fictitious employer details). If you serviced several initial EMIs and defaulted later due to legitimate job loss, salary cuts, or medical crisis, courts routinely dismiss criminal complaints as an abuse of judicial process.
                   </p>
                 </div>
               </div>
@@ -771,7 +771,7 @@ export default function PersonalLoanLegalNoticeClient() {
                       Step 3: Engage an Advocate to Draft a Formal Legal Reply
                     </h4>
                     <p className="text-sm text-slate-600 leading-relaxed">
-                      Never write an emotional or informal letter yourself. An empanelled debt settlement advocate will draft a formal reply that legally refutes criminal allegations (Section 420 IPC), challenges unverified penal interest rates, cites Supreme Court debtor protection rulings, and proposes a realistic OTS framework.
+                      Never write an emotional or informal letter yourself. An empanelled debt settlement advocate will draft a formal reply that legally refutes criminal allegations (Section 318(4) BNS (formerly Section 420 IPC)), challenges unverified penal interest rates, cites Supreme Court debtor protection rulings, and proposes a realistic OTS framework.
                     </p>
                   </div>
                 </div>
@@ -992,7 +992,7 @@ export default function PersonalLoanLegalNoticeClient() {
                     1. RBI Master Direction on Fair Practices Code (FPC)
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Under RBI circulars, banks and NBFC recovery agents are strictly prohibited from: calling borrowers before 8:00 AM or after 7:00 PM; contacting friends, family, or workplace colleagues; making anonymous threats; or visiting residences without prior written appointment. Violation invites strict regulatory action under the <strong>Integrated Ombudsman Scheme, 2021</strong>.
+                    Under RBI circulars, banks and NBFC recovery agents are strictly prohibited from: calling borrowers before 8:00 AM or after 7:00 PM; contacting friends, family, or workplace colleagues; making anonymous threats; or visiting residences without prior written appointment. Violations can be escalated under the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026</strong> (in force since 1 July 2026), after first complaining to the lender.
                   </p>
                 </div>
 
@@ -1043,7 +1043,7 @@ export default function PersonalLoanLegalNoticeClient() {
                     <strong>Challenging Usurious Penal Interest &amp; Hidden Charges:</strong> Cite the RBI Master Direction on &apos;Fair Lending Practice - Penal Charges in Loan Accounts&apos; (2024), demanding a certified loan account ledger and disputing unverified compound penal charges.
                   </li>
                   <li>
-                    <strong>Formal Notice of Harassment &amp; Ombudsman Warning:</strong> Record any illegal phone calls, abusive language, or privacy violations by recovery agents, placing the bank on notice of impending complaints to the RBI Banking Ombudsman and Police Cyber Cell.
+                    <strong>Formal Notice of Harassment &amp; Ombudsman Warning:</strong> Record any illegal phone calls, abusive language, or privacy violations by recovery agents, placing the bank on notice of impending complaints to the RBI Ombudsman and Police Cyber Cell.
                   </li>
                   <li>
                     <strong>Formal Proposal for One-Time Settlement (OTS):</strong> Formally invite the bank&apos;s Competent Authority to enter into good-faith compromise settlement negotiations to close the loan account amicably.
@@ -1284,7 +1284,7 @@ export default function PersonalLoanLegalNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Representation:</strong> Experienced advocates represent you across all legal notice and court proceedings.
+                    <strong>Legal Representation:</strong> Experienced advocates represent you across all legal notice and court proceedings.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1296,7 +1296,7 @@ export default function PersonalLoanLegalNoticeClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Official Bank Sanctions:</strong> All settlement letters negotiated directly with bank authorities with ₹0 NDC guarantee.
+                    <strong>Direct Bank Negotiation:</strong> Settlement letters negotiated directly with bank authorities, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

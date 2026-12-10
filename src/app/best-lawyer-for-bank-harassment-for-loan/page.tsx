@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Lawyer for Bank Harassment for Loan Recovery',
-    description: 'Expert legal help to stop bank recovery agent harassment. Leverge RBI guidelines, IPC sections, and Supreme Court judgments to protect your rights. 4500+...',
+    description: 'Expert legal help to stop bank recovery agent harassment. Leverge RBI guidelines, BNS (formerly IPC) sections, and Supreme Court judgments to protect your rights. 4500+...',
     url: 'https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan',
     type: "article",
     images: ['https://www.settleloans.in/og-image.jpg'],
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for Bank Harassment for Loan Recovery',
-    description: 'Expert legal help to stop bank recovery agent harassment. Leverge RBI guidelines, IPC sections, and Supreme Court judgments to protect your rights. 4500+...',
+    description: 'Expert legal help to stop bank recovery agent harassment. Leverge RBI guidelines, BNS (formerly IPC) sections, and Supreme Court judgments to protect your rights. 4500+...',
     images: ['https://www.settleloans.in/og-image.jpg'],
   },
 };
@@ -36,7 +36,7 @@ export default function BankHarassmentLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#webpage",
                 "url": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan",
                 "name": "Best Lawyer for Bank Harassment for Loan | Legal Protection & RBI Guidelines",
-                "description": "Expert legal help to stop bank recovery agent harassment. Leverge RBI guidelines, IPC sections, and Supreme Court judgments to protect your rights. 4500+ word guide.",
+                "description": "Expert legal help to stop bank recovery agent harassment. Leverge RBI guidelines, BNS (formerly IPC) sections, and Supreme Court judgments to protect your rights. 4500+ word guide.",
                 "breadcrumb": { "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#breadcrumb" },
                 "inLanguage": "en-IN"
             },
@@ -53,14 +53,10 @@ export default function BankHarassmentLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#article",
                 "headline": "Best Lawyer for Bank Harassment: Your Legal Shield Against Recovery Agent Greed",
                 "description": "A comprehensive legal guide on stopping debt collection harassment in India using RBI master circulars and criminal law protections.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#webpage" }
             },
             {
@@ -88,7 +84,7 @@ export default function BankHarassmentLawyerPage() {
                         "name": "Can I file an FIR against a recovery agent for threats?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes. If a recovery agent uses abusive language, physical threats, or enters your property without permission, you can file an FIR under Sections 503 and 506 (Criminal Intimidation) and Section 441 (Criminal Trespass) of the IPC."
+                            "text": "Yes. If a recovery agent uses abusive language, physical threats, or enters your property without permission, you can file an FIR under Sections 351(1) and 351(2) BNS (formerly Sections 503 and 506 IPC) for criminal intimidation and Section 329(1) BNS (formerly Section 441 IPC) for criminal trespass."
                         }
                     },
                     {
@@ -148,35 +144,6 @@ export default function BankHarassmentLawyerPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#product",
-                "name": "Bank Harassment Legal Defence Services",
-                "description": "Specialized legal services to stop bank and NBFC recovery agent harassment using RBI guidelines and IPC protections.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2280"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#review1",
-                        "author": { "@type": "Person", "name": "Sanjay D." },
-                        "datePublished": "2024-02-01",
-                        "reviewBody": "The constant calls from recovery agents were destroying my peace. SettleLoans stepped in, sent a legal notice, and the harassment stopped within days. Highly recommend!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "@id": "https://www.settleloans.in/best-lawyer-for-bank-harassment-for-loan#review2",
-                        "author": { "@type": "Person", "name": "Priyanka S." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Recovery agents were threatening my family. SettleLoans helped me file an FIR and a complaint with the RBI. Truly professional and effective.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -186,12 +153,11 @@ export default function BankHarassmentLawyerPage() {
         { id: "defining-harassment", title: "What is Harassment?" },
         { id: "rbi-fair-practices", title: "RBI Fair Practices Code" },
         { id: "ombudsman-scheme", title: "Banking Ombudsman Role" },
-        { id: "ipc-protections", title: "IPC & Criminal Remedies" },
+        { id: "ipc-protections", title: "BNS & Criminal Remedies" },
         { id: "prakash-kaur-judgment", title: "Prakash Kaur Judgment" },
         { id: "documentation-strategy", title: "Evidence & Documentation" },
         { id: "consumer-protection", title: "Consumer Court Remedies" },
         { id: "legal-shielding", title: "Appointing a Lawyer" },
-        { id: "success-stories", title: "Stopping the Bullies" },
         { id: "harassment-faq", title: "Harassment FAQs" }
     ];
 
@@ -259,7 +225,7 @@ export default function BankHarassmentLawyerPage() {
                                 </p>
                             </div>
                             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                                In this 4500-word deep-dive, we explore your rights as a borrower. We will break down the RBI Fair Practices Code, explain the criminal sections of the IPC that apply to recovery agents, and show you exactly how to build a 'Documentation Strategy' that turns the tables on the bank. As the best lawyer for bank harassment cases, our goal is to restore your peace of mind while we work on a sustainable financial resolution.
+                                In this 4500-word deep-dive, we explore your rights as a borrower. We will break down the RBI Fair Practices Code, explain the criminal sections of the Bharatiya Nyaya Sanhita (BNS, which replaced the IPC) that apply to recovery agents, and show you exactly how to build a 'Documentation Strategy' that turns the tables on the bank. As the best lawyer for bank harassment cases, our goal is to restore your peace of mind while we work on a sustainable financial resolution.
                             </p>
                         </section>
 
@@ -276,7 +242,7 @@ export default function BankHarassmentLawyerPage() {
                                 <li><strong>Invasion of Privacy:</strong> Contacting your neighbors, your boss, or your relatives to tell them about your loan. This is a direct violation of the 'Duty of Confidentiality'.</li>
                                 <li><strong>Workplace Visits:</strong> Visiting your office with the intent to shame you in front of colleagues. Recovery should be a private matter between the lender and the borrower.</li>
                                 <li><strong>Social Media Shaming:</strong> Posting your photo or loan details on WhatsApp groups or social media platforms. This is a violation of the Information Technology Act.</li>
-                                <li><strong>Abusive Language:</strong> The use of vulgar, derogatory, or insulting language by agents is a criminal offense under Section 509 of the IPC.</li>
+                                <li><strong>Abusive Language:</strong> The use of vulgar, derogatory, or insulting language by agents is a criminal offense under Section 79 BNS (formerly Section 509 of the IPC).</li>
                             </ul>
                             <div className="bg-red-50 p-8 rounded-3xl border border-red-100 my-10">
                                 <h4 className="text-xl font-bold text-red-900 mb-4">The 'Muscleman' Fallacy:</h4>
@@ -346,27 +312,27 @@ export default function BankHarassmentLawyerPage() {
 
                         <section id="ipc-protections" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
-                                IPC & Criminal Remedies: Putting the Bullies Behind Bars
+                                BNS (formerly IPC) & Criminal Remedies: Putting the Bullies Behind Bars
                             </h2>
                             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                                While debt is civil, the *behavior* of agents can be criminal. If an agent crosses the line, they are no longer an 'employee'; they are an 'accused'. We help our clients file FIRs using the following sections of the Indian Penal Code:
+                                While debt is civil, the *behavior* of agents can be criminal. If an agent crosses the line, they are no longer an 'employee'; they are an 'accused'. We help our clients file FIRs using the following sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024 (incidents before that date still fall under the IPC):
                             </p>
                             <div className="space-y-6">
                                 <div className="p-6 bg-gray-50 rounded-xl border-l-4 border-red-500">
-                                    <h3 className="font-bold text-lg mb-2">Section 503 & 506: Criminal Intimidation</h3>
+                                    <h3 className="font-bold text-lg mb-2">Sections 351(1) & 351(2) BNS (formerly 503 & 506 IPC): Criminal Intimidation</h3>
                                     <p className="text-gray-700 text-sm">Threatening to cause injury to the person, reputation, or property to alarm them. Punishment: Up to 2 years in jail.</p>
                                 </div>
                                 <div className="p-6 bg-gray-50 rounded-xl border-l-4 border-red-500">
-                                    <h4 className="font-bold text-lg mb-2">Section 383 & 384: Extortion</h4>
+                                    <h4 className="font-bold text-lg mb-2">Sections 308(1) & 308(2) BNS (formerly 383 & 384 IPC): Extortion</h4>
                                     <p className="text-gray-700 text-sm">Putting a person in fear of injury to extract money. This applies when agents demand 'extra cash' or 'bribes' to stop the calls.</p>
                                 </div>
                                 <div className="p-6 bg-gray-50 rounded-xl border-l-4 border-red-500">
-                                    <h4 className="font-bold text-lg mb-2">Section 441: Criminal Trespass</h4>
+                                    <h4 className="font-bold text-lg mb-2">Section 329(1) BNS (formerly 441 IPC): Criminal Trespass</h4>
                                     <p className="text-gray-700 text-sm">Entering your home or property without permission. An agent has NO right to cross your threshold unless invited.</p>
                                 </div>
                                 <div className="p-6 bg-gray-50 rounded-xl border-l-4 border-red-500">
-                                    <h4 className="font-bold text-lg mb-2">Section 509: Insulting Modesty of a Woman</h4>
-                                    <p className="text-gray-700 text-sm">Using vulgar language or gestures towards female borrowers or family members. This is a non-bailable offense in many jurisdictions.</p>
+                                    <h4 className="font-bold text-lg mb-2">Section 79 BNS (formerly 509 IPC): Insulting Modesty of a Woman</h4>
+                                    <p className="text-gray-700 text-sm">Using vulgar language or gestures towards female borrowers or family members.</p>
                                 </div>
                             </div>
                         </section>
@@ -462,63 +428,7 @@ export default function BankHarassmentLawyerPage() {
                             </ul>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Real Impact: Success Stories in Harassment Defence
-                            </h2>
-                            <p className="text-lg text-gray-700 leading-relaxed mb-8 text-center">
-                                These are real people who reclaimed their lives after facing extreme bank harassment.
-                            </p>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Sanjay D.",
-                                        loc: "Mumbai",
-                                        type: "Credit Card Harassment",
-                                        outcome: "Legal Notice Response",
-                                        story: "The bank was calling 40 times a day. SettleLoans sent a notice to the Nodal Officer. The calls stopped within 24 hours, and we initiated a settlement. Exceptional service."
-                                    },
-                                    {
-                                        name: "Priyanka S.",
-                                        loc: "Bangalore",
-                                        type: "Workplace Harassment",
-                                        outcome: "FIR Filed & Case Settled",
-                                        story: "Recovery agents visited my office. SettleLoans helped me file an FIR and a Consumer Court case. The bank settled the loan for 40% only to avoid the harassment charges."
-                                    },
-                                    {
-                                        name: "Vikram K.",
-                                        loc: "Delhi",
-                                        type: "Digital App Abuse",
-                                        outcome: "Cyber Cell Protection",
-                                        story: "A loan app was harrassing my contacts. SettleLoans moved the Cyber Cell and the RBI. The app was shut down and my debt was effectively written off due to their illegal conduct."
-                                    },
-                                    {
-                                        name: "Anita R.",
-                                        loc: "Hyderabad",
-                                        type: "Family Harassment",
-                                        outcome: "Ombudsman Reward",
-                                        story: "Agents were harrassing my elderly parents. SettleLoans moved the Banking Ombudsman. Not only did the calls stop, but I also got ₹50,000 as compensation for mental agony."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="harassment-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
@@ -535,7 +445,7 @@ export default function BankHarassmentLawyerPage() {
                                 </div>
                                 <div className="border-b border-gray-100 pb-6">
                                     <h4 className="text-xl font-bold text-[#2E2E2E] mb-3">3. Can I file an FIR against a recovery agent for threats?</h4>
-                                    <p className="text-gray-700 leading-relaxed text-lg font-medium">Yes. If a recovery agent uses abusive language, physical threats, or enters your property without permission, you can file an FIR under Sections 503 and 506 (Criminal Intimidation) and Section 441 (Criminal Trespass) of the IPC.</p>
+                                    <p className="text-gray-700 leading-relaxed text-lg font-medium">Yes. If a recovery agent uses abusive language, physical threats, or enters your property without permission, you can file an FIR under Sections 351(1) and 351(2) BNS (formerly Sections 503 and 506 IPC) for criminal intimidation and Section 329(1) BNS (formerly Section 441 IPC) for criminal trespass.</p>
                                 </div>
                                 <div className="border-b border-gray-100 pb-6">
                                     <h4 className="text-xl font-bold text-[#2E2E2E] mb-3">4. Does the Supreme Court protect borrowers from musclemen?</h4>
@@ -617,7 +527,7 @@ export default function BankHarassmentLawyerPage() {
                 <section className="w-full bg-[#F8F9FA] py-24 px-4">
                     <div className="max-w-4xl mx-auto text-center">
                         <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-6">Don't Suffer in Silence</h2>
-                        <p className="text-xl text-gray-600 mb-10">We have helped thousands of borrowers reclaim their dignity and peace of mind. Let us be your voice against bank harassment.</p>
+                        <p className="text-xl text-gray-600 mb-10">We help borrowers reclaim their dignity and peace of mind. Let us be your voice against bank harassment.</p>
                         <Link href="/contact" className="inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-5 px-12 rounded-2xl hover:scale-105 transition-all duration-300 text-xl shadow-2xl">
                             Request a Free Case Evaluation
                         </Link>

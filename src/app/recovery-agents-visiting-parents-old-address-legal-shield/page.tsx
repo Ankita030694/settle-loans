@@ -162,138 +162,16 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Visiting Parents House for Son Loan: Supreme Court Privacy Shield & Legal Remedies",
       "description": "Comprehensive guide on protecting parents from bank recovery agents. Learn about Section 329 BNS, Privity of Contract, and legal debt settlement.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-visiting-parents-old-address-legal-shield.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-visiting-parents-old-address-legal-shield#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-visiting-parents-old-address-legal-shield#service",
-      "name": "SettleLoans - Parental Legal Defense & Loan Resolution Services",
-      "description": "Legal defense for parents facing recovery agents. We stop home harassment and negotiate One-Time Settlement (OTS) terms.",
-      "url": "https://www.settleloans.in/recovery-agents-visiting-parents-old-address-legal-shield",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-visiting-parents-old-address-legal-shield.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2460",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Verma"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I moved to Bengaluru for my job. Soon, recovery agents visited my aging parents in Kanpur. They shouted outside and threatened to seize furniture for my personal loan. SettleLoans sent a fast cease-and-desist notice and updated my address. The visits stopped at once. They then negotiated a 55% OTS settlement with an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Two agents banged loudly on my 72-year-old father's door in Madurai. They claimed parents must pay an adult son's credit card bill. Ashish Jhangra and his team drafted a police notice under Section 329 BNS. The bank manager called my father to apologize in writing and removed the agency.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Nambiar"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "I live in Dubai and faced business losses. Recovery agents began threatening my widowed mother in Kochi. SettleLoans stepped in as our legal team in India. They cited the Puttaswamy privacy ruling and the Senior Citizens Act. All harassment stopped in 48 hours. We settled both personal loans peacefully.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anurag Kashyap"
-          },
-          "datePublished": "2026-08-18",
-          "reviewBody": "SettleLoans brought peace back to our family. Their advice on Privity of Contract and Section 329 BNS helped my parents block agent entry. A formal legal notice stopped all visits to our family home. SettleLoans then closed my debt with a bank-stamped OTS agreement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/recovery-agents-visiting-parents-old-address-legal-shield#faq",
@@ -805,7 +683,7 @@ export default function RecoveryAgentsVisitingParentsOldAddressPage() {
                   Can Recovery Agents Take Furniture or Gold?
                 </Link>
                 <Link
-                  href="/can-recovery-agents-visit-home-on-sunday-or-holidays"
+                  href="/recovery-agent-home-visit-rules"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Can Recovery Agents Visit on Sunday or Holidays?

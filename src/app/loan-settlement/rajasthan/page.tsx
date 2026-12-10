@@ -50,60 +50,14 @@ export default function RajasthanLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/rajasthan#service",
-        "name": "Rajasthan Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Rajasthan.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "State",
-          "name": "Rajasthan"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1640"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Sharma" },
-            "datePublished": "2024-01-25",
-            "reviewBody": "SettleLoans helped me settle my bank debts in Jaipur. The legal team was very supportive during the Lok Adalat session at the district court.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita Kanwar" },
-            "datePublished": "2023-12-20",
-            "reviewBody": "The constant calls from recovery agents stopped immediately after I joined SettleLoans. Their team in Rajasthan is very professional and efficient.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/rajasthan#article",
         "headline": "Complete Guide to Loan Settlement in Rajasthan | Laws and Procedures",
         "description": "A comprehensive guide on how loan settlement works in Rajasthan, covering RSLSA rules, legal help, Lok Adalats, and state debt relief schemes like Samadhan 2024.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/rajasthan#webpage" }
       },
       {
@@ -268,7 +222,6 @@ export default function RajasthanLoanSettlementPage() {
                   { id: "informal-debt-cycles", title: "Managing Informal Debt Cycles" },
                   { id: "settlement-roadmap-rj", title: "Rajasthan Settlement Roadmap" },
                   { id: "cibil-recovery-rj", title: "CIBIL Recovery in Rajasthan" },
-                  { id: "success-stories-rj", title: "Rajasthan Success Stories" },
                   { id: "faqs", title: "FAQs" }
                 ]}
               />
@@ -340,7 +293,7 @@ export default function RajasthanLoanSettlementPage() {
               <h2 className="text-3xl font-black mb-6">Banking Trends and NPA Recovery in Rajasthan 2024 and 2025</h2>
               <p>The banking sector in Rajasthan is undergoing a significant shift. While national players like State Bank of India (SBI) and other public sector banking giants have always had a strong presence, local institutions like Au Small Finance Bank, headquartered in Jaipur, have grown rapidly. This institutional diversity means that different lenders have different approaches to managing their non performing assets (NPAs). In 2024 and 2025, we have seen an increased focus by banks on recovering smaller retail loans through one time settlement schemes.</p>
               <p>Banks are under constant pressure from regulators and shareholders to reduce their NPA ratios. This institutional pressure often works in favor of the borrower who is willing to come forward with a serious settlement offer. We use our extensive database of past settlements to understand the internal guidelines of different banks operating in Rajasthan. This data allows us to know the likely waiver percentage a bank will accept for a particular type of loan, whether it is a credit card debt in Jodhpur or a business loan in Udaipur.</p>
-              <p>By positioning your settlement as a way for the bank to recover a guaranteed amount immediately rather than a doubtful amount after years of litigation, we create a win win scenario. Our expertise in the local banking landscape of Rajasthan ensures that your proposal is handled by the right decision makers within the bank's hierarchy, leading to faster approvals and deeper waivers.</p>
+              <p>By positioning your settlement as a way for the bank to recover a guaranteed amount immediately rather than a doubtful amount after years of litigation, we create a win win scenario. Our expertise in the local banking landscape of Rajasthan ensures that your proposal is handled by the right decision makers within the bank's hierarchy, which can lead to faster approvals and better waivers, though nothing is guaranteed.</p>
             </section>
 
             <section id="harassment-shield-rajasthan" className="scroll-mt-32 mb-16">
@@ -394,34 +347,7 @@ export default function RajasthanLoanSettlementPage() {
               <p>The final stage is 'Formal Closure and Legal Protection.' We ensure that every settlement reached is documented in a formal Full and Final Settlement (FFS) letter issued by the bank's regional or zonal office. We advise our clients on how to make the payment securely and then follow up to ensure they receive the No Dues Certificate and that their CIBIL record is updated. This meticulous attention to detail ensures that the debt is gone for good and cannot resurface in the future.</p>
             </section>
 
-            <section id="success-stories-rj" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Rajasthan Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have successfully helped over 1600+ families across Rajasthan reclaim their financial lives. Here are a few notable success stories from the region.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">R</div>
-                    <div>
-                      <h3 className="font-bold">Rajesh Sharma</h3>
-                      <p className="text-xs text-gray-500">Jaipur, Rajasthan</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I was caught in a cycle of multiple credit card payments in Jaipur. SettleLoans took over my cases and negotiated a massive 65% waiver. The constant calls stopped immediately, and I can finally sleep at night."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹9.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">H</div>
-                    <div>
-                      <h4 className="font-bold">Harsh Vardhan</h4>
-                      <p className="text-xs text-gray-500">Jodhpur, Rajasthan</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"The pressure from recovery agents for my business loan was affecting my health. SettleLoans provided the legal shield I needed and settled the debt for a very manageable amount. Highly professional team."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery-rj" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Health in Rajasthan Post Settlement</h2>
@@ -496,10 +422,6 @@ export default function RajasthanLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>
                        <span className="text-xs font-bold">Expertise in RSLSA Procedures</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF]">✓</span>
-                       <span className="text-xs font-bold">1600+ Rajasthan Success Stories</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>

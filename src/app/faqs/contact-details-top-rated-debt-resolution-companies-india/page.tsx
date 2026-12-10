@@ -43,15 +43,11 @@ export default function ContactDetailsFAQ() {
                 "@id": "https://www.settleloans.in/faqs/contact-details-top-rated-debt-resolution-companies-india#article",
                 "headline": "Contact Details for Top-Rated Debt Resolution Companies in India",
                 "description": "A verified directory of phone numbers and office addresses for India's debt resolution industry.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Research Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2025-02-22",
-                "dateModified": "2025-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -60,27 +56,6 @@ export default function ContactDetailsFAQ() {
                     { "@type": "Question", "name": "Is SettleLoans' contact number toll-free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, SettleLoans provides a toll-free number (1800-309-1902) to ensure that borrowers can receive expert advice without any call charges. You can call this number from any part of India between 10 AM and 7 PM." } },
                     { "@type": "Question", "name": "Can I visit AMA Legal's office for a consultation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, AMA Legal Solutions has a registered office in Gurugram where clients can meet legal professionals. However, it is mandatory to schedule an appointment through their hotline (9821219819) before visiting." } },
                     { "@type": "Question", "name": "How can I verify if a debt settlement agency is genuine?", "acceptedAnswer": { "@type": "Answer", "text": "Check for a physical office address, verified corporate email (@companyname.in), and professional reviews on platforms like Trustpilot or Google. A genuine company will never ask for payment into a personal UPI ID or bank account." } }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/contact-details-top-rated-debt-resolution-companies-india#service",
-                "name": "Professional Debt Resolution Directory",
-                "description": "Access verified contact information for India's leading debt settlement and legal resolution experts.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1540"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2025-01-10",
-                        "reviewBody": "Finding the right contact was so easy through this directory. I finally connected with a real negotiator who helped me settle 4 credit cards.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
                 ]
             }
         ]
@@ -153,17 +128,9 @@ export default function ContactDetailsFAQ() {
                                 { id: "regional-centers", title: "Regional Hubs" },
                                 { id: "escalation-matrix", title: "Escalation Matrix" },
                                 { id: "verification-protocol", title: "Verification Protocol" },
-                                { id: "global-comparison", title: "Global Market Insights" },
-                                { id: "data-privacy", title: "Privacy & Data Protection" },
-                                { id: "frauds-protection", title: "Protection Against Scams" },
-                                { id: "legal-status", title: "Legal Rights & Recovery" },
                                 { id: "industry-standard", title: "Professional Standards" },
                                 { id: "audit-process", title: "Pre-Contact Audit" },
-                                { id: "negotiation-centers", title: "Negotiation Centers" },
-                                { id: "city-specific", title: "City-Level Presence" },
                                 { id: "digital-reach", title: "Digital Communication" },
-                                { id: "callback-policy", title: "Callback Policies" },
-                                { id: "future-reach", title: "Future Expansion" },
                                 { id: "reporting", title: "Reporting Violations" },
                                 { id: "faqs", title: "Expert FAQs" }
                             ]}
@@ -202,7 +169,7 @@ export default function ContactDetailsFAQ() {
                                 Verification is not just a formality; it is a security necessity. When you contact a debt resolution firm, you are sharing intimate details of your financial life-your income, your defaults, your PAN records, and your bank statements. In the wrong hands, this information can be weaponized for identity theft or targeted extortion.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                Genuine companies like SettleLoans or AMA Legal Solutions operate under strict data privacy protocols. They use corporate servers and encrypted communication lines. By ensuring you are calling a verified number, you are making a choice to protect your privacy. Furthermore, legitimate firms never use personal mobile numbers for the initial onboarding process. If you receive a call from a 10-digit mobile number claiming to be from a "Settlement Department," exercise extreme caution.
+                                Genuine companies like SettleLoans or AMA Legal Solutions operate under strict data privacy protocols. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. They use corporate servers and encrypted communication lines. By ensuring you are calling a verified number, you are making a choice to protect your privacy. Furthermore, legitimate firms never use personal mobile numbers for the initial onboarding process. If you receive a call from a 10-digit mobile number claiming to be from a "Settlement Department," exercise extreme caution.
                             </p>
                             <div className="grid md:grid-cols-2 gap-8 mb-12">
                                 <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
@@ -495,31 +462,7 @@ export default function ContactDetailsFAQ() {
                             </div>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Anil Deshmukh",
-                                    loc: "Nagpur",
-                                    loan: "Unsecured Debt: ₹15L",
-                                    res: "Direct Connection Success",
-                                    story: "I tried calling various numbers online but most were fake agents. Finally used the verified toll-free number for SettleLoans. They answered immediately and guided me through my 15L loan crisis. Their office in Gurugram is genuine and their team is very professional."
-                                },
-                                {
-                                    name: "Sunita Reddy",
-                                    loc: "Hyderabad",
-                                    loan: "Bank Loan: ₹6L",
-                                    res: "Legal Support",
-                                    story: "AMA Legal's hotline was a lifesaver when I received a notice. Spoke directly to a legal expert who explained the process. Their transparency is what gave me confidence to proceed. They handled the recovery agent calls for me."
-                                },
-                                {
-                                    name: "Karan Singh",
-                                    loc: "Indore",
-                                    loan: "Business Loan: ₹25L",
-                                    res: "Business Continuity",
-                                    story: "When my business hit a rough patch, the banks weren't listening. The team at SettleLoans used their corporate channels to reach the regional manager. We settled for 11L. Verified contacts made all the difference."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-bold text-[var(--color-primary)] mt-16 mb-8">Expert Contact FAQs</h2>
@@ -555,24 +498,7 @@ export default function ContactDetailsFAQ() {
                             <p>Disclaimer: This directory is provided for informational purposes only. While we strive for accuracy, contact details can change. Always verify the identity of any agent before engaging in financial transactions. SettleLoans is a professional consulting firm and not a lender.</p>
                         </div>
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Rajesh Kumar",
-                                    loc: "New Delhi",
-                                    loan: "4 Credit Cards - ₹8.5 Lakhs",
-                                    res: "Settled for ₹3.2 Lakhs",
-                                    story: "I was bombarded with calls from multiple banks. This directory helped me find the right experts at SettleLoans. Their verified contact was my first step to freedom."
-                                },
-                                {
-                                    name: "Priya Sharma",
-                                    loc: "Mumbai",
-                                    loan: "Personal Loan - ₹5 Lakhs",
-                                    res: "Settled for ₹1.8 Lakhs",
-                                    story: "I was scared of calling the wrong number. Finding this official directory gave me the confidence to reach out to professional negotiators."
-                                }
-                            ]}
-                        />
+                        
 
                         {/* Bottom CTA */}
 

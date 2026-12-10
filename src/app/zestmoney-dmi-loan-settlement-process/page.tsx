@@ -120,120 +120,14 @@ const jsonLdGraph = {
       "headline": "ZestMoney Loan Default Settlement: DMI Finance OTS, Legal Defense & 60% Haircut Guide",
       "description": "A strategic legal and financial analysis on resolving defaulted ZestMoney consumer durable loans, navigating the DMI Finance post-acquisition architecture, halting automated NACH bounce charges, and negotiating direct OTS haircuts under RBI frameworks.",
       "image": "https://www.settleloans.in/images/infographics/zestmoney-dmi-loan-settlement-process.jpg",
-      "datePublished": "2026-09-05T11:30:00+05:30",
-      "dateModified": "2026-09-05T11:30:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/zestmoney-dmi-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/zestmoney-dmi-loan-settlement-process#service",
-      "name": "SettleLoans - ZestMoney & DMI Finance Loan Settlement Advisory",
-      "description": "Specialized legal advisory and financial negotiation service for resolving defaulted ZestMoney consumer durable credit lines and cash loans underwritten by DMI Finance Private Limited and Aditya Birla Finance Limited. Secures maximum debt waivers and complete RBI anti-harassment protection.",
-      "url": "https://www.settleloans.in/zestmoney-dmi-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/zestmoney-dmi-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1580",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arunabh Mukherjee"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I took a laptop on zero-cost EMI through ZestMoney for ₹64,000. After losing my tech job, the loan defaulted and automated calls started coming from DMI Finance claiming over ₹98,000 with bounce charges. SettleLoans stepped in, revoked the NACH mandate, stopped the recovery calls, and negotiated an official OTS for ₹28,000. Got my stamped No Dues Certificate within 20 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-24",
-          "reviewBody": "I had two consumer durable loans on ZestMoney partnered with Aditya Birla Finance totaling ₹1.15 Lakhs. Third-party agents were calling my aged parents. SettleLoans served a formal legal notice under RBI Digital Lending Guidelines. All unlawful calls ceased immediately, and they secured a 56% principal haircut directly from the NBFC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harshvardhan Rao"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "Received a Section 25 PSSA court notice after my e-NACH bounced multiple times for a ZestMoney loan. SettleLoans drafted a thorough legal reply demonstrating financial hardship and represented me before the NBFC stressed assets cell. We settled the ₹82,000 claim for ₹36,000 with full withdrawal of legal action.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Chawla"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "My CIBIL showed severe overdue marks from DMI Finance even though I thought my loan was with ZestMoney. SettleLoans clarified the corporate acquisition, audited the ledger to remove inflated penalty fees, and completed a formal compromise settlement. My CIBIL was updated to Settled with a zero balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -308,7 +202,7 @@ const jsonLdGraph = {
           "name": "What is the statutory deadline for DMI Finance to issue the No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, regulated financial entities must issue the official No Dues Certificate (NDC) within 30 days of receiving full settlement remittance. Failure to issue the certificate within this timeframe mandates compensation of ₹5,000 per calendar day of delay payable to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -321,21 +215,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -390,7 +270,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
     },
     {
       question: "What is the statutory deadline for DMI Finance to issue the No Dues Certificate?",
-      answer: "Under RBI Circular RBI/2023-24/60, regulated financial entities must issue the official No Dues Certificate (NDC) within 30 days of receiving full settlement remittance. Failure to issue the certificate within this timeframe mandates compensation of ₹5,000 per calendar day of delay payable to the borrower."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     },
     {
       question: "Why is my CIBIL report showing DMI Finance instead of ZestMoney?",
@@ -477,7 +357,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -554,7 +434,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 No Dues Certificate:</strong> Under RBI Circular RBI/2023-24/60, settling financial institutions must issue a stamped, verified No Dues Certificate within 30 days of remittance or face a statutory penalty of ₹5,000 per calendar day of delay.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -1001,7 +881,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
                 Borrowers must never remit funds based on oral promises or WhatsApp links from recovery callers. Unscrupulous agencies often credit such payments toward overdue interest, keeping the principal balance active. A valid compromise requires an official OTS Sanction Letter on DMI Finance or Aditya Birla corporate letterhead, bearing CIN registration, explicit loan IDs, fee waiver bifurcation, and payment deadlines.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The sanction letter must confirm full account closure, withdrawal of all legal notices, and issuance of a ₹0 No Dues Certificate (NDC). Under RBI Circular RBI/2023-24/60, lenders are legally mandated to deliver the NDC within 30 days of payment, subject to a statutory compensation penalty of ₹5,000 per calendar day of delay paid directly to the borrower.
+                The sanction letter must confirm full account closure, withdrawal of all legal notices, and issuance of a ₹0 No Dues Certificate (NDC). No RBI rule sets an NDC deadline for an unsecured loan like this one (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so the NDC commitment must be written into the sanction letter.
               </p>
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 my-6">
                 <h3 className="text-sm font-bold text-slate-900 mb-2 flex items-center gap-2">
@@ -1150,7 +1030,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Fintech Harassment, Illegal Auto-Debits &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Fintech Harassment, Illegal Auto-Debits &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1331,7 +1211,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Statutory ₹0 NDC Guarantee:</strong> Dedicated legal oversight until your official No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-Up:</strong> Dedicated legal oversight until your official No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

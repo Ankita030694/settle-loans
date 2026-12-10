@@ -48,48 +48,11 @@ export default function AverageTimeframePage() {
         "@id": "https://www.settleloans.in/what-is-the-average-timeframe-for-completing-a-loan-settlement-process#article",
         "headline": "What is the Average Timeframe for Completing a Loan Settlement Process?",
         "description": "A detailed analysis of the stages and duration of the loan settlement process in the Indian banking system.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-is-the-average-timeframe-for-completing-a-loan-settlement-process#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-is-the-average-timeframe-for-completing-a-loan-settlement-process#product",
-        "name": "Loan Settlement Consultation",
-        "description": "Expert advice on managing and negotiating loan settlements in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anil K." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "The timeline SettleLoans gave me was spot on. I knew exactly what to expect at each stage. Their professional approach saved me months of stress.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera P." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "Understanding the 6-month window was a game changer. I stopped panicking when the calls didn't stop immediately. SettleLoans is a lifesaver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -250,12 +213,7 @@ export default function AverageTimeframePage() {
                 { id: "communication-strategy", title: "Communication Strategy" },
                 { id: "rebuilding-timeline", title: "Credit Rebuilding" },
                 { id: "factors", title: "Speed Factors & Delays" },
-                { id: "nbfc-timelines", title: "NBFC vs Bank Timelines" },
-                { id: "speed-tactics", title: "How to Move Faster" },
                 { id: "professional-role", title: "Why Experts are Faster" },
-                { id: "reviews", title: "Client Success Stories" },
-                { id: "case-studies", title: "Real Life Timelines" },
-                { id: "post-settlement", title: "Life After Settlement" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -486,72 +444,9 @@ export default function AverageTimeframePage() {
               </ul>
             </section>
 
-            <ReviewSnippets 
-              reviews={[
-                {
-                  name: "Arjun V.",
-                  loc: "Bangalore",
-                  loan: "Personal Loan (8 Lakhs)",
-                  res: "Settled in 120 Days",
-                  story: "I was worried this would drag on for years. SettleLoans managed the timeline perfectly. From NPA to NDC, it took exactly 4 months. Their knowledge of bank internal timelines is incredible."
-                },
-                {
-                  name: "Sumanth G.",
-                  loc: "Hyderabad",
-                  loan: "Multiple Credit Cards",
-                  res: "Settled in 95 Days",
-                  story: "I had 3 cards and was drowning. They initiated all settlements together and we closed the last one in just under 100 days. Fast, professional, and very transparent about the time it takes."
-                },
-                {
-                  name: "Meenakshi R.",
-                  loc: "Chennai",
-                  loan: "NBFC Business Loan",
-                  res: "Settled in 75 Days",
-                  story: "The speed of the process was my main concern. They bypass the call centers and talk to the heads. The settlement letter arrived in 3 weeks! Truly life-saving service."
-                }
-              ]} 
-            />
+            
 
-            <section id="case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Real Life Timelines</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  { 
-                    type: "Personal Loan (Major Bank)", 
-                    timeline: "145 Days", 
-                    status: "Completed",
-                    details: "Borrower lost job in January. Account became NPA in April. Settlement agreed in May. Final NDC in June."
-                  },
-                  { 
-                    type: "Credit Card (Multiple Cards)", 
-                    timeline: "190 Days", 
-                    status: "Completed",
-                    details: "Complex case involving 4 banks. Managed sequentially over 6 months to ensure liquidity was maintained."
-                  },
-                  { 
-                    type: "NBFC Personal Loan", 
-                    timeline: "85 Days", 
-                    status: "Completed",
-                    details: "Fast-track negotiation. NBFC accepted a 45% settlement amount within 3 weeks of NPA status."
-                  },
-                  { 
-                    type: "Business Loan Dispute", 
-                    timeline: "320 Days", 
-                    status: "Completed",
-                    details: "Involved legal notices. Took longer but saved over ₹12 Lakhs through persistent legal mediation."
-                  }
-                ].map((caseStudy, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <h3 className="font-black text-[#2E2E2E] mb-2">{caseStudy.type}</h3>
-                    <div className="flex items-center gap-2 mb-4">
-                      <span className="text-xs font-mono bg-blue-50 text-blue-700 px-2 py-1 rounded">Total Time: {caseStudy.timeline}</span>
-                      <span className="text-xs font-mono bg-green-50 text-green-700 px-2 py-1 rounded">Status: {caseStudy.status}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 leading-relaxed italic">{caseStudy.details}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="legal-framework" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">

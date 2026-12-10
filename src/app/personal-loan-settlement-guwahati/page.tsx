@@ -124,136 +124,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Company in Guwahati Assam: Gauhati High Court Defense, SARB & 40%–70% OTS Resolution",
       "description": "An authoritative legal and financial guide for salaried individuals, merchants, and entrepreneurs in Guwahati and Assam managing severe loan defaults, PSU bank SARB recovery actions, and Kamrup Metro court proceedings.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-guwahati.jpg",
-      "datePublished": "2026-09-02T10:00:00+05:30",
-      "dateModified": "2026-09-02T10:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-guwahati#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-guwahati#service",
-      "name": "SettleLoans Guwahati - Legal Debt Relief & Bank OTS Advisory",
-      "description": "Specialized legal representation, recovery agent anti-harassment defense, and bank OTS settlement negotiations for personal loans, business credit facilities, and credit cards across Guwahati and Assam.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-guwahati",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-guwahati.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "GS Road, Christian Basti",
-        "addressLocality": "Guwahati",
-        "addressRegion": "Assam",
-        "postalCode": "781005",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Bhaskar Jyoti Kalita"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Supply chain disruptions hit my trading unit in Panbazar. My SBI loan and card debt rose to ₹14.5 Lakhs. SettleLoans audited unfair penal fees. They negotiated with SBI SARB Guwahati. They closed my debt with an official OTS at ₹6.1 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anamika Goswami"
-          },
-          "datePublished": "2026-06-27",
-          "reviewBody": "A sudden medical emergency caused default on ₹18 Lakhs across HDFC and Axis Bank. SettleLoans sent formal legal notices. They stopped recovery visits in Beltola. They secured a compromise of ₹6.8 Lakhs in two installments.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ratan Agarwal"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "I am a Fancy Bazar merchant facing ₹26 Lakhs in overdraft debt. I got a Section 138 summons from Kamrup Metro Court. SettleLoans advocates secured bail. They settled the whole debt via ASLSA Lok Adalat for ₹9.2 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pranjal Barman"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "I work as an Assam government employee in Dispur. I had ₹9.8 Lakhs in NBFC and personal loans. SettleLoans used Section 60 CPC protections. They halted salary attachment threats and secured a 62% OTS waiver at ₹3.7 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-guwahati#faq",
@@ -431,7 +311,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -509,7 +389,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>RBI No Dues Certificate in 30 Days.</strong> Final settlement grants a ₹0 NDC within 30 days and updates credit bureaus to ₹0 balance.</span>
+                  <span><strong>Written ₹0 No Dues Certificate.</strong> Insist on a written ₹0 NDC after final settlement and check that credit bureaus show a ₹0 balance; no RBI rule sets an NDC timeline for unsecured loans.</span>
                 </li>
               </ul>
             </div>
@@ -702,7 +582,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stage 5: Remittance &amp; ₹0 NDC Delivery.</span>
-                  <span>Direct payment into loan accounts. Delivery of RBI No Dues Certificate within 30 days and CIBIL clean-up.</span>
+                  <span>Direct payment into loan accounts. Written No Dues Certificate follow-up and CIBIL clean-up.</span>
                 </div>
               </div>
             </section>
@@ -808,16 +688,16 @@ export default function PersonalLoanSettlementGuwahatiPage() {
             <section id="remittance-ndc-cibil-restoration" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Settlement Remittance &amp; ₹0 NDC in Assam</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, banks must issue the <strong>No Dues Certificate (NDC)</strong> in 30 days. Lenders must pay <strong>₹5,000 per day of delay</strong> if they fail to issue it on time.
+                Insist that the bank issues the <strong>No Dues Certificate (NDC)</strong> in writing. <strong>RBI Circular RBI/2023-24/60</strong> covers only the return of property documents on secured loans (within 30 days, with <strong>₹5,000 per day of delay</strong> payable for lender-caused delay); it sets no NDC timeline for unsecured loans.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Statutory 30-Day NDC Mandate &amp; ₹5,000/Day Penalty</span>
+                  <span>30-Day Document Return Rule (Secured Loans)</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Banks must return all pledged documents and deliver closure letters in 30 days.
+                  Banks must return all pledged property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. Closure letters for unsecured loans have no fixed RBI timeline.
                 </p>
               </div>
 
@@ -1024,7 +904,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
                   Bank OTS Policy Guidelines
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Loan Settlement Process
@@ -1060,7 +940,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Case Study
@@ -1072,7 +952,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
                   Stop Recovery Harassment
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Clean-Up

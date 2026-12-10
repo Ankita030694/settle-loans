@@ -47,62 +47,11 @@ export default function LoanSettlementGoodOptionPage() {
                 "@id": "https://www.settleloans.in/is-loan-settlement-a-good-option-for-borrowers#article",
                 "headline": "Is Loan Settlement a Good Option for Borrowers? The Ultimate 2024 Guide",
                 "description": "Deep dive into the world of loan settlement. Learn when it's a lifeline and when it's a risk.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-12",
-                "dateModified": "2024-03-12",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-12",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/is-loan-settlement-a-good-option-for-borrowers#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/is-loan-settlement-a-good-option-for-borrowers#product",
-                "name": "Professional Loan Settlement Service",
-                "description": "Expert assistance in negotiating with banks for a reduced lump-sum payment to close your debts.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anil Sharma" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "SettleLoans helped me settle my 12 lakh debt for just 4 lakhs. It was the best decision for my family's peace of mind.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera R." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "I was drowning in credit card debt. SettleLoans gave me a clear path out without the judgment I expected.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Pankaj T." },
-                        "datePublished": "2024-03-10",
-                        "reviewBody": "Settlement was my only way out of legal threats. SettleLoans handled the bank's lawyers perfectly and closed all cases.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sarita L." },
-                        "datePublished": "2024-03-12",
-                        "reviewBody": "They helped me understand that a settlement is a fresh start, not a failure. Now living debt-free and rebuilding my score.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -235,7 +184,6 @@ export default function LoanSettlementGoodOptionPage() {
                 <div className="w-full mx-auto px-4 md:px-8 lg:px-12 py-16 flex flex-col lg:flex-row gap-12 relative">
                     <aside className="hidden lg:block w-1/5 min-w-[240px] relative">
                         <TableOfContents items={[
-                            { id: "intro", title: "Introduction" },
                             { id: "what-is-settlement", title: "Understanding Settlement" },
                             { id: "pros-and-cons", title: "Pros & Cons" },
                             { id: "psychological-battles", title: "Psychological Battles" },
@@ -248,7 +196,6 @@ export default function LoanSettlementGoodOptionPage() {
                             { id: "tax-implications", title: "Tax Considerations" },
                             { id: "step-by-step", title: "Settlement Process" },
                             { id: "common-mistakes", title: "5 Fatal Mistakes" },
-                            { id: "success-stories", title: "Borrower Success Stories" },
                             { id: "rebuilding", title: "Rebuilding Life" },
                             { id: "faqs", title: "FAQ" }
                         ]} />
@@ -506,54 +453,7 @@ export default function LoanSettlementGoodOptionPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Borrower Settlement Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 pb-2">
-                                {[
-                                    {
-                                        name: "Anil Sharma",
-                                        loc: "Ahmedabad",
-                                        outcome: "65% Waiver Success",
-                                        story: "SettleLoans helped me settle my 12 lakh debt for just 4 lakhs. It was the best decision for my family's peace of mind and financial future."
-                                    },
-                                    {
-                                        name: "Meera R.",
-                                        loc: "Delhi",
-                                        outcome: "Credit Card Success",
-                                        story: "I was drowning in credit card debt. SettleLoans gave me a clear path out without the judgment I expected. Truly professional team."
-                                    },
-                                    {
-                                        name: "Pankaj T.",
-                                        loc: "Mumbai",
-                                        outcome: "Legal Cases Closed",
-                                        story: "Settlement was my only way out of legal threats. SettleLoans handled the bank's lawyers perfectly and closed all cases in record time."
-                                    },
-                                    {
-                                        name: "Sarita L.",
-                                        loc: "Pune",
-                                        outcome: "Debt-Free Restart",
-                                        story: "They helped me understand that a settlement is a fresh start, not a failure. Now living debt-free and rebuilding my score with their help."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="legal-deep-dive" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">The Legal Deep Dive: Section 138 vs Section 25</h2>

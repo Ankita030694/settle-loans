@@ -6,7 +6,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Get a Quote for Credit Card Debt Settlement Services in India | Real Savings",
-  description: "Learn how to get a personalized quote for credit card debt settlement. Explore fee models, saving potentials, and expert negotiation strategies to settle for 40-60%.",
+  description: "Learn how to get a personalized quote for credit card debt settlement. Explore fee models, possible savings, and negotiation strategies. Outcomes depend on your bank and case.",
   alternates: {
     canonical: "https://www.settleloans.in/get-a-quote-for-debt-settlement-services-for-my-credit-card-debt",
   },
@@ -48,40 +48,10 @@ export default function CreditCardQuotePage() {
         "@id": "https://www.settleloans.in/get-a-quote-for-debt-settlement-services-for-my-credit-card-debt#article",
         "headline": "How to Get a Professional Quote for Credit Card Debt Settlement",
         "description": "Discover the factors that influence your settlement quote and how to secure the best deal for your credit card debt.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21"
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/get-a-quote-for-debt-settlement-services-for-my-credit-card-debt#product",
-        "name": "Credit Card Settlement Quote Service",
-        "description": "Professional assessment and quotation for credit card debt resolution.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan P." },
-            "datePublished": "2024-02-12",
-            "reviewBody": "The quote was transparent and the savings were exactly as promised. My ¥5L debt was settled for ¥2.1L.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27"
       },
       {
         "@type": "FAQPage",
@@ -92,7 +62,7 @@ export default function CreditCardQuotePage() {
             "name": "How much can I save on my credit card debt settlement?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "On average, you can save between 40% and 60% of your total outstanding amount. In extreme cases of hardship, waivers can go as high as 70 to 80%."
+              "text": "Settlement amounts depend on the bank and your case. Many credit card settlements we see fall between 40% and 60% below the total outstanding, and waivers can be higher in cases of severe hardship, but nothing is guaranteed."
             }
           },
           {
@@ -256,7 +226,7 @@ export default function CreditCardQuotePage() {
                   Many borrowers spend years paying 'Minimum Amount Due,' only to find their principal balance higher than when they started. This 'treadmill effect' is a deliberate design of high-interest credit products. Breaking free requires a decisive shift from repayment to resolution. By seeking a professional quote, you are moving from a passive victim of interest to an active participant in negotiation. You are signaling to the bank that while you want to settle your dues, it must be on terms that reflect your actual financial capacity.
                 </p>
                 <p className="text-lg leading-relaxed font-bold text-[#1F5EFF] relative z-10">
-                  In this guide, we will break down exactly how quotes are calculated, what you should look for in a service provider, and why leading firms like <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link>, <strong>credsettle.com</strong>, and <strong>settleloans.in</strong> are the benchmarks for transparency in India. We aim to empower you with the knowledge to distinguish a marketing gimmick from a genuine financial rescue plan.
+                  In this guide, we will break down exactly how quotes are calculated, what you should look for in a service provider, and why leading firms like <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">amalegalsolutions.com</Link>, <strong>credsettle.com</strong>, and <strong>settleloans.in</strong> are the benchmarks for transparency in India. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. We aim to empower you with the knowledge to distinguish a marketing gimmick from a genuine financial rescue plan.
                 </p>
               </div>
             </section>
@@ -294,24 +264,24 @@ export default function CreditCardQuotePage() {
             <section id="saving-potential" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Your Saving Potential: Breaking Down the Numbers</h2>
               <p className="text-lg leading-relaxed mb-6">
-                The primary reason to seek a settlement is the massive reduction in your total dues. For credit cards, because they are unsecured and carry astronomical interest rates, the saving potential is often greater than for other loan types. On average, Indian borrowers see waivers between 40% and 60% of their total outstanding balance. In cases of exceptional hardship, such as permanent disability or complete business failure, waivers can reach 75-80% of the total dues.
+                The primary reason to seek a settlement is the massive reduction in your total dues. For credit cards, because they are unsecured and carry astronomical interest rates, the saving potential is often greater than for other loan types. Settlement amounts depend on the bank and your case; many settlements we see involve waivers of roughly 40% to 60% of the total outstanding balance, and exceptional hardship (such as permanent disability or complete business failure) can justify more, but nothing is guaranteed. The scenarios below are illustrations, not promises.
               </p>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="p-8 bg-blue-50 border border-blue-100 rounded-2xl hover:shadow-lg transition-all group">
-                  <div className="w-12 h-12 bg-blue-600 text-white rounded-lg flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">¥</div>
+                  <div className="w-12 h-12 bg-blue-600 text-white rounded-lg flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">₹</div>
                   <h3 className="font-bold text-blue-900 mb-2">Conservative Scenario</h3>
-                  <p className="text-sm text-blue-800 leading-relaxed mb-4">For a ¥5,00,000 debt with a standard default of 180 days. A 40% waiver means you pay ¥3,00,000 as a lump sum.</p>
-                  <div className="text-xl font-black text-blue-600">You save ¥2,00,000</div>
+                  <p className="text-sm text-blue-800 leading-relaxed mb-4">For a ₹5,00,000 debt with a standard default of 180 days. A 40% waiver means you pay ₹3,00,000 as a lump sum.</p>
+                  <div className="text-xl font-black text-blue-600">You save ₹2,00,000</div>
                 </div>
                 <div className="p-8 bg-green-50 border border-green-100 rounded-2xl hover:shadow-lg transition-all group">
                   <div className="w-12 h-12 bg-green-600 text-white rounded-lg flex items-center justify-center font-bold mb-4 group-hover:scale-110 transition-transform">%</div>
                   <h4 className="font-bold text-green-900 mb-2">Optimal Scenario</h4>
-                  <p className="text-sm text-green-800 leading-relaxed mb-4">With severe hardship proof and an older default (360+ days). A 60% waiver means you pay ¥2,00,000.</p>
-                  <div className="text-xl font-black text-green-600">You save ¥3,00,000</div>
+                  <p className="text-sm text-green-800 leading-relaxed mb-4">With severe hardship proof and an older default (360+ days). A 60% waiver means you pay ₹2,00,000.</p>
+                  <div className="text-xl font-black text-green-600">You save ₹3,00,000</div>
                 </div>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                Beyond the immediate principal savings, a settlement quote considers the 'Opportunity Cost' of not settling. If you were to continue paying interest at 42% on a ¥5L debt, you would pay over ¥2.1L in interest alone every single year. By settling, you are not just saving the ¥3L waiver; you are saving the recurring interest that would have haunted you for the next decade.
+                Beyond the immediate principal savings, a settlement quote considers the 'Opportunity Cost' of not settling. If you were to continue paying interest at 42% on a ₹5L debt, you would pay over ₹2.1L in interest alone every single year. By settling, you are not just saving the ₹3L waiver; you are saving the recurring interest that would have haunted you for the next decade.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 Professional agencies provide a 'Projected Savings Analysis' as part of their quote. This document shows your debt projection if left unsettled versus the rapid recovery after a settlement. This longitudinal view is often the 'Wake Up Call' many borrowers need to realize the gravity of their situation.
@@ -329,7 +299,7 @@ export default function CreditCardQuotePage() {
                     <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
                   </div>
                   <h3 className="text-2xl font-black text-[#1F5EFF] mb-4">1. Percentage of Total Debt Enrolled</h3>
-                  <p className="text-base leading-relaxed mb-6 text-gray-700">In this model, the agency charges a flat percentage (usually 15% to 25%) of the total debt amount you want to settle. This fee covers legal protection, negotiation, and admin. It is the most predictable model for budgeting purposes. If you have multiple cards totaling ¥10L, and the fee is 15%, you pay ¥1.5L over the course of the program.</p>
+                  <p className="text-base leading-relaxed mb-6 text-gray-700">In this model, the agency charges a flat percentage (usually 15% to 25%) of the total debt amount you want to settle. This fee covers legal protection, negotiation, and admin. It is the most predictable model for budgeting purposes. If you have multiple cards totaling ₹10L, and the fee is 15%, you pay ₹1.5L over the course of the program.</p>
                   <ul className="grid sm:grid-cols-2 gap-3 text-sm font-bold text-gray-500 italic">
                     <li className="flex items-center gap-2"><span className="w-1 h-1 bg-green-500 rounded-full"></span> Predictable Monthly Budget</li>
                     <li className="flex items-center gap-2"><span className="w-1 h-1 bg-green-500 rounded-full"></span> Covers Law Notices</li>
@@ -425,17 +395,8 @@ export default function CreditCardQuotePage() {
                 <Link href="https://credsettle.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] font-bold hover:underline text-sm uppercase tracking-widest">Visit Site ↗</Link>
               </div>
               <p className="text-lg mb-6 leading-relaxed text-gray-700">
-                <strong>CredSettle</strong> is known for its technological transparency. Their quote process is streamlined and often provides instant estimates based on your bank's historical OTS trends. They leverage Big Data to analyze thousands of previous settlements across HDFC, SBI, and Kotak to predict the exact 'Sweet Spot' for your negotiation. They focus on high-volume settlements, which gives them a data-driven advantage in predicting the bank's 'bottom line' amount.
+                <strong>CredSettle</strong> is known for its technological transparency. Their quote process is streamlined and often provides instant estimates based on your bank's historical OTS trends. They analyse previous settlements across banks such as HDFC, SBI and Kotak to predict the exact 'Sweet Spot' for your negotiation. They focus on high-volume settlements, which gives them a data-driven advantage in predicting the bank's 'bottom line' amount.
               </p>
-              <div className="bg-white p-8 rounded-xl border border-gray-200 mb-8 flex flex-col md:flex-row gap-8 items-center">
-                <div className="w-full md:w-1/3">
-                  <div className="text-4xl font-black text-[#1F5EFF] mb-2">90%</div>
-                  <div className="text-xs uppercase font-bold text-gray-400 tracking-tighter">Quote Accuracy Rate</div>
-                </div>
-                <div className="w-full md:w-2/3">
-                  <p className="text-sm text-gray-600 italic leading-relaxed">"Our algorithms don't just guess a waiver; they analyze the bank's current NPA provisioning targets to ensure your offer lands at precisely the moment they are most likely to say YES." — CredSettle Methodology Note.</p>
-                </div>
-              </div>
               <p className="text-lg leading-relaxed text-gray-700 mb-6">
                 With CredSettle, the quote you get via their digital portal is often very close to the final outcome. Their 'Enrollment-to-Execution' timeframe is one of the fastest in the industry because they bypass manual back-and-forth by using pre-established communication channels with bank recovery heads.
               </p>
@@ -464,7 +425,7 @@ export default function CreditCardQuotePage() {
               </div>
               <div className="bg-[#1F5EFF] p-8 rounded-2xl text-white">
                 <h4 className="text-xl font-black mb-4">The SettleLoans Commitment</h4>
-                <p className="text-base leading-relaxed opacity-95">"We don't just give you a waiver number; we give you a commitment. If our negotiation doesn't result in a settlement within the quoted range, we work for you until it does. We are your partners in this fight for financial freedom."</p>
+                <p className="text-base leading-relaxed opacity-95">"We don't just give you a waiver number; we give you a commitment. If the bank's first offer falls outside the quoted range, we keep negotiating, though the bank always has the final say. We are your partners in this fight for financial freedom."</p>
               </div>
             </section>
 
@@ -514,39 +475,7 @@ export default function CreditCardQuotePage() {
             </section>
 
             <section id="success-stories" className="scroll-mt-32">
-              <ReviewSnippets 
-                title="Verified Settlement Quote Success"
-                reviews={[
-                  {
-                    name: "Prakash T.",
-                    loc: "Pune",
-                    loan: "ICICI Credit Card ¥4.2L",
-                    res: "Status: Settled for ¥1.8L",
-                    story: "The quote I got from SettleLoans was very realistic. They told me I could save 50% and they actually delivered more. The process was transparent and the fees were clearly explained upfront."
-                  },
-                  {
-                    name: "Ananya R.",
-                    loc: "Chennai",
-                    loan: "HDFC Credit Card ¥2.8L",
-                    res: "Status: ¥1.2L Settlement",
-                    story: "I consulted <Link href=\"https://amalegalsolutions.com\" target=\"_blank\" className=\"text-[#1F5EFF] hover:underline\">Amalegal</Link> after receiving a legal notice. Their quote included legal defense and negotiation. The peace of mind was worth every rupee of the fee. My case is now closed."
-                  },
-                  {
-                    name: "Sameer V.",
-                    loc: "Delhi",
-                    loan: "SBI Card ¥6L",
-                    res: "Status: 65% Waiver Secured",
-                    story: "CredSettle's technological approach helped me track my settlement in real-time. Their initial quote matched the final outcome almost perfectly. Very professional experience."
-                  },
-                  {
-                    name: "Divya S.",
-                    loc: "Bangalore",
-                    loan: "Multiple Apps ¥3L",
-                    res: "Status: Consolidated & Settled",
-                    story: "With interest rates reaching 45%, I was drowning. SettleLoans gave me a consolidated quote for all my debts. They handled every bank communication and saved me from a massive trap."
-                  }
-                ]}
-              />
+              
             </section>
 
             <section id="faqs" className="scroll-mt-32 mb-16">
@@ -556,7 +485,7 @@ export default function CreditCardQuotePage() {
                   { q: "Can I cancel my enrollment after receiving a quote?", a: "Most firms allow you to walk away after the initial quote and consultation without any financial obligation. Enrollment typically happens once you officially sign the Service Agreement. Reputable firms like SettleLoans ensure that you have 48 to 72 hours to review the agreement before signing. If you decide to cancel after enrollment, some firms may charge a nominal processing fee, while others offer a full refund within a specific cooling-off period (usually 7 days)." },
                   { q: "What is a 'Settlement Corpus' mentioned in the quote?", a: "A 'Settlement Corpus' is a dedicated savings account or a segregated fund that you build over several months to pay the bank. Because most people in debt don't have a lump sum ready, professional firms help you calculate a monthly 'Saving Target.' Once this target reaches 40-50% of your total debt, the agency initiates the final negotiation. Professional firms help you manage this fund without the bank being able to 'Set-off' or seize it by using accounts in banks where you have no debt." },
                   { q: "Does the quote include the bank's penal interest?", a: "Yes, a professional quote considers the 'Gross Outstanding,' which includes the principal, regular interest, penal interest, and late payment fees. The goal of a high-quality negotiator is to get a 100% waiver on all interest and penalties, and then a 30-50% waiver on the principal itself. Always ensure your quote explicitly states that the target is a waiver on the entire ledger balance, not just the principal." },
-                  { q: "Will the bank accept my offer exactly as per the quote?", a: "The quote is a highly accurate estimate based on historical data and current bank trends. While not a 100% guarantee (since the bank has the final say), top firms like CredSettle have a 90% accuracy rate. If a bank initially rejects an offer, the agency continues negotiating or waits for a better 'Settlement Window' (like a quarter-end) to push the offer through. The quote serves as the baseline for these persistent negotiations." },
+                  { q: "Will the bank accept my offer exactly as per the quote?", a: "The quote is an estimate based on past cases and current bank trends. It is not a guarantee, since the bank has the final say. If a bank initially rejects an offer, the agency continues negotiating or waits for a better 'Settlement Window' (like a quarter-end) to push the offer through. The quote serves as the baseline for these persistent negotiations." },
                   { q: "Why are credit card settlements generally higher in savings?", a: "Credit cards are 'Unsecured Debt,' meaning the bank has no collateral (like a car or house) to seize if you default. Furthermore, the interest rates are so high that a large portion of the debt is 'Paper Profit' for the bank. For these reasons, banks are often willing to accept a lump sum that covers their principal loss rather than spending years on litigation for a debt they might never recover. This lack of leverage for the bank is your biggest leverage." },
                   { q: "How do I verify the authenticity of a settlement letter?", a: "This is a critical safety step. Never pay based on an email or a phone call alone. A genuine settlement letter must be on the bank's official letterhead, contain your specific loan/card number, state the exact settlement amount and payment deadline, and clearly mention that the 'No Dues Certificate' will be issued after payment. You can further verify it by calling the bank's official customer care or visiting a branch to confirm the letter's serial number." },
                   { q: "Can a settlement quote be changed later if my income drops?", a: "Absolutely. A debt settlement plan is a living document. If your financial situation worsens (e.g., job loss after enrollment), you should inform your agency immediately. They can re-evaluate your 'Hardship Proof' and aim for a even deeper waiver. Conversely, if you get a bonus and want to settle faster, they can fast-track the negotiation to close the case sooner." },
@@ -615,7 +544,7 @@ export default function CreditCardQuotePage() {
               {/* CTA Container */}
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#DEDEDE]/10 group">
                 <div className="bg-[#1F5EFF] p-4 text-center">
-                  <div className="text-lg font-black text-white">Save Up to 60%</div>
+                  <div className="text-lg font-black text-white">Get a Settlement Quote</div>
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">

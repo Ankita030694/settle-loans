@@ -132,120 +132,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agents Calling Before 8 AM or After 7 PM? RBI Timing Violations, Legal Penalties & Ombudsman Restraining Guide",
       "description": "An exhaustive guide examining RBI Master Directions on debt collection hours, the 8:00 AM to 7:00 PM mandatory operational window, criminal remedies for sleep deprivation under the Bharatiya Nyaya Sanhita, Banking Ombudsman injunctions, and NPV-backed debt settlement formulas.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agent-calling-late-night-rbi-violation.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agent-calling-late-night-rbi-violation#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agent-calling-late-night-rbi-violation#service",
-      "name": "SettleLoans - Debt Recovery Harassment Defense & Legal Advisory",
-      "description": "Specialized legal representation and institutional debt settlement services for borrowers suffering from unlawful collection practices, predatory timing violations, and recovery agent harassment.",
-      "url": "https://www.settleloans.in/recovery-agent-calling-late-night-rbi-violation",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agent-calling-late-night-rbi-violation.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "A recovery agency called me late at night. The stress was terrible. SettleLoans sent a legal notice to the bank. They also filed an RBI Ombudsman case. All calls stopped in 24 hours. They settled my loan for a 58% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Saxena"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "A loan app called my elderly parents at midnight. SettleLoans cited the Supreme Court ruling on Right to Sleep. The bank admitted the breach. They waived all penal charges and gave an official closure letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "I got threats and calls at 11 PM for money. SettleLoans filed a case under Section 351 BNS. They got an RBI Ombudsman restraining order. The bank stopped the agency and gave me a No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "When agents called before 7 AM, SettleLoans stepped in. They proved the violations and protected my family. They settled my loan at a 58% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -328,26 +222,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for receiving a No Dues Certificate after OTS payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue an NDC within 30 days of settlement payment. Delays incur a penalty of ₹5,000 per day."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -439,7 +319,7 @@ export default function RecoveryAgentCallingLateNightPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -484,7 +364,7 @@ export default function RecoveryAgentCallingLateNightPage() {
                 <span>Executive Case Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Debt calls before 8:00 AM or after 7:00 PM break RBI rules. They also break your Right to Sleep under Article 21. Call logs help lawyers get fast Ombudsman orders and 45%–65% OTS waivers.
+                Debt calls before 8:00 AM or after 7:00 PM break RBI rules. They also break your Right to Sleep under Article 21. Call logs strengthen Ombudsman complaints and settlement talks, though outcomes depend on your case.
               </p>
             </div>
           </aside>
@@ -860,10 +740,10 @@ export default function RecoveryAgentCallingLateNightPage() {
               <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-amber-950">
                   <AlertTriangle className="w-4 h-4 text-amber-600" />
-                  <span>The Statutory ₹5,000/Day Delay Penalty on No Dues Certificates</span>
+                  <span>No Dues Certificates: What RBI Circular RBI/2023-24/60 Covers</span>
                 </div>
                 <p className="leading-relaxed text-amber-800">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue an NDC in 30 days. They must update credit scores. Lenders pay ₹5,000 per day for any delay.
+                  <strong>RBI Circular RBI/2023-24/60</strong> only covers returning property documents on secured loans (30 days, ₹5,000 per day for lender-caused delay). There is no RBI-mandated NDC timeline for unsecured loans, so insist on a written NDC and check your credit report.
                 </p>
               </div>
             </section>

@@ -49,48 +49,11 @@ export default function LoanDefaultNoticePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-loan-default#article",
                 "headline": "Received a Bank Notice for Loan Default? Your Complete Defense Guide",
                 "description": "Understand your rights under the SARFAESI Act. Learn how to reply to Section 13(2) notices and stop property auctions with legal aid.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-loan-default#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-loan-default#product",
-                "name": "Legal Defense for Bank Notices",
-                "description": "Expert legal representation for borrowers facing SARFAESI recovery actions and loan default notices.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2023-12-10",
-                        "reviewBody": "Recieving a 13(2) notice was terrifying. SettleLoans guided me through the representation process and saved my shop from auction.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh K." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -249,8 +212,6 @@ export default function LoanDefaultNoticePage() {
                                 { id: "stay-order-strategies", title: "Getting a Stay Order" },
                                 { id: "lawyer-defense-role", title: "Expert Lawyer's Role" },
                                 { id: "negotiating-ots", title: "Negotiating Settlements" },
-                                { id: "legal-remedies-guarantors", title: "Rights of Guarantors" },
-                                { id: "success-stories", title: "Client Success Stories" },
                                 { id: "faqs", title: "Notice FAQ" }
                             ]}
                         />
@@ -526,57 +487,7 @@ export default function LoanDefaultNoticePage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-5xl font-black text-center mb-16">Real Relief: Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-8">
-                                {[
-                                    {
-                                        name: "Rajesh K.",
-                                        loc: "Pune",
-                                        notice: "13(2) Demand Notice",
-                                        result: "Stay & Restructuring",
-                                        bio: "My small tool-making unit was hit by a strike. SettleLoans challenged the bank's NPA date and got a stay on the 13(4) notice. We eventually got the loan restructured with lower EMI."
-                                    },
-                                    {
-                                        name: "Suman Rao",
-                                        loc: "Hyderabad",
-                                        notice: "Auction Notice",
-                                        result: "Auction Set Aside",
-                                        bio: "The bank was auctioning my apartment without a 30-day notice. SettleLoans moved the DRT on 24-hour notice and got the auction set aside. I had time to sell a smaller asset and clear the dues."
-                                    },
-                                    {
-                                        name: "Tariq Ali",
-                                        loc: "Delhi",
-                                        notice: "Section 14 Order",
-                                        result: "Settlement via Lok Adalat",
-                                        bio: "The DM order was issued, and I was about to be evicted. SettleLoans found a flaw in the bank's affidavit. We used that pressure to push the bank into Lok Adalat and settled for 60% of the total claim."
-                                    },
-                                    {
-                                        name: "Anita Deshmukh",
-                                        loc: "Ahmedabad",
-                                        notice: "Default Notice (Guarantor)",
-                                        result: "Liability Discharge",
-                                        bio: "As a guarantor, I received a 13(2) for my brother's business. SettleLoans proved the bank hadn't exhausted its remedies against the owner's collateral first. My personal home was saved."
-                                    }
-                                ].map((story, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-lg transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {story.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="text-xl font-bold">{story.name}</h3>
-                                                <p className="text-xs text-gray-400">{story.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="text-xs font-black text-blue-600 mb-4 uppercase">{story.notice}</div>
-                                        <p className="text-sm text-gray-700 italic mb-4">"{story.bio}"</p>
-                                        <div className="text-sm font-bold text-green-600">Result: {story.result}</div>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="conclusion" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl font-black mb-6">Take Action Today: Your Home, Your Business, Your Future.</h2>

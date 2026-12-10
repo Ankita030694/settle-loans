@@ -130,120 +130,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement for Salaried vs Self-Employed: Rules, Hardship Documentation & Haircut Optimization Blueprint",
       "description": "Comprehensive comparative legal guide detailing how commercial bank credit committees assess insolvency for salaried employees versus self-employed business owners. Explains Form 16, salary reductions, Section 60 CPC wage caps, ITR audit filings, GST cancellations, and NPA write-down formulas.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg",
-      "datePublished": "2026-08-26T10:30:00+05:30",
-      "dateModified": "2026-08-26T10:30:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement-for-salaried-vs-self-employed#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-settlement-for-salaried-vs-self-employed#service",
-      "name": "SettleLoans - Salaried & Self-Employed Debt Resolution Advisory",
-      "description": "Expert legal representation and structured debt settlement negotiation for salaried professionals and self-employed entrepreneurs facing unsecured loan default and recovery distress.",
-      "url": "https://www.settleloans.in/loan-settlement-for-salaried-vs-self-employed",
-      "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sengupta"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "As a senior IT salaried manager facing a 40% salary reduction and multiple personal loans totaling ₹18 Lakhs across HDFC and ICICI, I was terrified of salary account attachment. SettleLoans built an unassailable hardship dossier with my modified employment contract and Form 16, invoking Section 60 CPC. They negotiated a 52% principal settlement with complete legal closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Mehra"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "My manufacturing partnership collapsed, leaving ₹35 Lakhs in unsecured business loans. Banks refused to listen and threatened DRT action. SettleLoans compiled our audited balance sheets, GST surrender certificates, and debt-to-asset insolvency reports. The bank credit committee approved a 62% haircut under an official OTS sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Divya Narang"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "I work in corporate marketing and defaulted on ₹8 Lakhs in credit cards after extensive medical expenses. SettleLoans clearly explained the difference between salaried debt resolution and business insolvency. They stopped recovery calls at my office and secured a single-tranche settlement at 48% of the principal ledger.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Gopinath"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "As a self-employed retail distributor, proving revenue loss to Axis Bank was difficult without structured guidance. SettleLoans advocates drafted a forensic insolvency dossier linking my supplier defaults and ITR losses. They delivered a formal No Dues Certificate within 30 days of settlement payment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -318,7 +212,7 @@ const jsonLdGraph = {
           "name": "How long after full settlement payment does the bank issue a No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are statutory mandated to deliver a formal No Dues Certificate (NDC) and update credit bureau records to ₹0 balance within 30 calendar days of receiving the final settlement tranche. Any unjustified delay incurs a mandatory compensation penalty of ₹5,000 per day payable to the borrower."
+            "text": "No RBI rule sets a timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the balance shows zero."
           }
         },
         {
@@ -331,21 +225,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -357,7 +237,7 @@ const tocItems = [
   { id: 'comparative-visual-roadmap', title: '5. Salaried vs Self-Employed Roadmap' },
   { id: 'negotiation-haircut-benchmarks', title: '6. Haircut Benchmarks: 45%–60% vs 50%–70%' },
   { id: 'legal-coercion-countermeasures', title: '7. Legal Threats: Salary Freezes vs DRT' },
-  { id: 'sanction-forensics-rbi-ndc', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc', title: '8. Sanction Forensics & ₹0 NDC Checks' },
   { id: 'comparative-matrix-breakdown', title: '9. Comparative Strategy & Protocol Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Resolution Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -439,7 +319,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -785,7 +665,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
                     <span>Salaried Defense: Illegal Salary Account Freezes &amp; Workplace Intimidation</span>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Banks hosting a salaried borrower&apos;s payroll account frequently place unauthorized debit freezes or balance sweeps. Advocates immediately invoke Section 60 CPC wage exemptions, submit formal branch objections, instruct HR to divert future salary credits to an unaffected institution, and escalate arbitrary set-off violations to the RBI Banking Ombudsman under the Integrated Ombudsman Scheme, 2021.
+                    Banks hosting a salaried borrower&apos;s payroll account frequently place unauthorized debit freezes or balance sweeps. Advocates immediately invoke Section 60 CPC wage exemptions, submit formal branch objections, instruct HR to divert future salary credits to an unaffected institution, and escalate arbitrary set-off violations to the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (after first complaining to the bank and waiting 30 days).
                   </p>
                 </div>
 
@@ -808,7 +688,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
             {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
             <section id="sanction-forensics-rbi-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Sanction Letter Forensics, Direct Remittance, RBI ₹0 NDC Mandate &amp; CIBIL Trajectory
+                8. Sanction Letter Forensics, Direct Remittance, ₹0 NDC Checks &amp; CIBIL Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A critical vulnerability during loan settlement is falling prey to fraudulent settlement offers issued by third-party recovery agencies attempting to meet recovery quotas. Disbursing funds against an unverified WhatsApp letter or informal email will result in the payment being credited as a regular overdue adjustment rather than a full debt extinguishment.
@@ -830,10 +710,10 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Does and Does Not Cover</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Master Circular RBI/2023-24/60</strong>, all regulated commercial banks and NBFCs are legally mandated to deliver a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> and update all credit information bureaus (CIBIL, Experian, Equifax, CRIF High Mark) to <strong>₹0 outstanding balance</strong> within <strong>30 calendar days</strong> of receiving the final settlement payment. Any unjustified delay beyond 30 days makes the lender liable to pay statutory compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within <strong>30 days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover No Dues Certificates for unsecured personal loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report to confirm the balance shows <strong>₹0 outstanding</strong>.
                 </p>
               </div>
 
@@ -1034,19 +914,19 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
                   Stop Recovery Agent Harassment
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement

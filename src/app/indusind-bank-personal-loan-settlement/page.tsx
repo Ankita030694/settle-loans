@@ -113,7 +113,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "IndusInd Bank Personal Loan Settlement",
-          "item": "https://www.settleloans.in/indusind-bank-personal-loan-settlement"
+          "item": "https://www.settleloans.in/loan-settlement/indusind-bank"
         }
       ]
     },
@@ -123,120 +123,14 @@ const jsonLdGraph = {
       "headline": "IndusInd Bank Personal Loan Settlement: OTS Process, Haircut & Legal Guide",
       "description": "An analytical, step-by-step guide to settling defaulted IndusInd Bank personal loans and credit cards, understanding NPA write-off mechanics, replying to Section 25 PSSA notices, and securing an official bank-stamped No Dues Certificate under RBI rules.",
       "image": "https://www.settleloans.in/images/infographics/indusind-bank-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/indusind-bank-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/indusind-bank-personal-loan-settlement#service",
-      "name": "SettleLoans - IndusInd Bank Personal Loan Settlement & Legal Defense",
-      "description": "Expert legal representation and financial negotiation services for settling delinquent IndusInd Bank personal loans, credit cards, and digital credit lines under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/indusind-bank-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/indusind-bank-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Varma"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "My IndusInd Bank personal loan of ₹9.5 Lakhs went into default after my distribution business suffered major losses. Third-party recovery agents began making persistent phone calls. SettleLoans stepped in, issued a formal legal cease-and-desist under RBI Recovery Agent Master Directions, and escalated my case to the IndusInd Stressed Assets desk. They secured an official OTS sanction letter for ₹4.1 Lakhs, representing a 57% principal haircut paid in two tranches. The ₹0 NDC arrived within four weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Singhal"
-          },
-          "datePublished": "2026-07-16",
-          "reviewBody": "IndusInd Bank placed a general lien on my savings account under Section 171 and sent a Section 25 PSSA notice following unpaid loan EMIs. The advocates at SettleLoans protected my remaining operational capital, drafted a comprehensive legal reply establishing genuine medical distress, and negotiated a single-shot settlement at a 52% discount directly with the Zonal Nodal Officer.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Tewari"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Defaulted on an IndusInd Bank credit card and personal loan totaling ₹6.8 Lakhs after an abrupt corporate layoff. SettleLoans represented me in discussions with the IndusInd Central Settlement Committee. They eliminated all penal levies and compound interest, arriving at a final compromise settlement of ₹2.8 Lakhs with a genuine bank closure confirmation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Menon"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "SettleLoans represented me when IndusInd Bank referred my defaulted personal loan to a National Lok Adalat conciliation bench. Their legal counsel finalized an enforceable settlement decree with a 55% debt waiver and verified the sanction letter before I deposited any money. Truly professional and transparent.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -316,29 +210,15 @@ const jsonLdGraph = {
         },
         {
           "@type": "Question",
-          "name": "What is the statutory deadline for IndusInd Bank to issue a No Dues Certificate?",
+          "name": "Is there a statutory deadline for IndusInd Bank to issue a No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, IndusInd Bank is legally obligated to release a formal No Dues Certificate (NDC) / Loan Closure Letter and update credit bureau records within 30 calendar days of receiving the final settlement tranche. Failure to deliver the closure document within 30 days without lawful justification renders the bank liable to pay statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "No. RBI rules set no fixed deadline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 only requires banks to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for bank-caused delay. Insist on a written settlement letter and a written NDC / Loan Closure Letter commitment from IndusInd Bank, and check your credit report after payment."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -350,7 +230,7 @@ const tocItems = [
   { id: 'indusind-settlement-visual-roadmap', title: '5. IndusInd Settlement Visual Roadmap' },
   { id: 'direct-negotiation-strategy-nodal-desks', title: '6. Direct Negotiation with IndusInd Stressed Asset Desks' },
   { id: 'sanction-letter-forensics-authenticity', title: '7. Sanction Letter Forensics & Trap Avoidance' },
-  { id: 'remittance-rbi-ndc-mandate-cibil-recovery', title: '8. Loan Remittance, RBI ₹0 NDC & Credit Recovery' },
+  { id: 'remittance-rbi-ndc-mandate-cibil-recovery', title: '8. Loan Remittance, Written ₹0 NDC & Credit Recovery' },
   { id: 'indusind-settlement-comparative-matrix', title: '9. Comprehensive Resolution Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -436,7 +316,7 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -530,7 +410,7 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory ₹0 NDC Mandate:</strong> Under RBI Circular RBI/2023-24/60, IndusInd Bank is legally mandated to deliver a No Dues Certificate within 30 days of settlement payment under a ₹5,000 daily penalty rule.</span>
+                  <span><strong>Written ₹0 NDC:</strong> No RBI rule sets an NDC timeline for unsecured loans, so insist on a written settlement letter and a closure/NDC confirmation from IndusInd Bank, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -760,7 +640,7 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Step 5: Sanction &amp; ₹0 NDC</span>
-                  <span>Verify stamped OTS sanction letter; remit via direct loan account RTGS; secure statutory No Dues Certificate.</span>
+                  <span>Verify stamped OTS sanction letter; remit via direct loan account RTGS; secure a written No Dues Certificate.</span>
                 </div>
               </div>
             </section>
@@ -866,18 +746,18 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
             {/* Section 8: Loan Remittance, RBI ₹0 NDC & Credit Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil-recovery" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Loan Remittance, RBI ₹0 No Dues Certificate Mandate &amp; CIBIL Trajectory
+                8. Loan Remittance, Written ₹0 No Dues Certificate &amp; CIBIL Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Following the successful deposit of the agreed settlement sum, the final phase of debt extinguishment commences. Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable / Immovable Property Documents and Issuance of NDC), all regulated banking entities, including IndusInd Bank, are statutorily obligated to deliver an official <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and update credit information bureaus within <strong>30 calendar days</strong> of receiving the final settlement tranche.
+                Following the successful deposit of the agreed settlement sum, the final phase of debt extinguishment commences. Ask IndusInd Bank for an official <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and check that credit information bureaus are updated. <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable / Immovable Property Documents on Repayment/Settlement of Personal Loans) applies to secured loans: original property documents must be returned within <strong>30 days</strong> of full repayment or settlement. It sets no NDC timeline for unsecured loans.
               </p>
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Statutory Delay Compensation Mandate</span>
+                  <span>What the ₹5,000 Per Day Rule Covers</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  If IndusInd Bank fails to issue the No Dues Certificate or update closure records with credit bureaus within the mandatory 30-day window without lawful justification, the bank is legally required to pay statutory compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+                  The <strong>₹5,000 per day</strong> compensation under RBI Circular RBI/2023-24/60 applies when a lender delays returning original property documents on a secured loan beyond 30 days for reasons attributable to it. It does not apply to No Dues Certificates on unsecured personal loans: if your NDC is delayed, complain to IndusInd Bank in writing and, if unresolved after 30 days, to the RBI Ombudsman at cms.rbi.org.in.
                 </p>
               </div>
               
@@ -1031,7 +911,7 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme, 2026</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -1063,37 +943,37 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/kotak-bank-personal-loan-settlement"
+                  href="/loan-settlement/kotak-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Kotak Bank Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

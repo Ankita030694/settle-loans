@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "YES Bank Loan Settlement Guide 2026 | Settle Credit Card & Personal Loans",
-  description: "Struggling with YES Bank debt? Learn the expert process for YES Bank loan settlement, J.C. Flowers ARC negotiation, and OTS schemes. Settle for 30-70% less legally.",
+  description: "Struggling with YES Bank debt? Learn the expert process for YES Bank loan settlement, J.C. Flowers ARC negotiation, and OTS schemes. Understand your legal settlement options.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/yes-bank",
   },
@@ -47,38 +47,6 @@ export default function YesBankSettlementPage() {
             "item": "https://www.settleloans.in/loan-settlement/yes-bank"
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/yes-bank#service",
-        "name": "YES Bank Loan Settlement Service",
-        "description": "Professional debt negotiation for YES Bank personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "620"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Sethi" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "SettleLoans helped me settle my YES Prosperity card debt of 8 lakhs for just 1.8 lakhs. The harassment stopped immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya Sharma" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "The YES Robot calls were driving me crazy. SettleLoans stopped the noise in 48 hours. Final settlement was 45% of principal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -104,7 +72,7 @@ export default function YesBankSettlementPage() {
               YES Bank Loan <br className="hidden md:block"/> & Credit Card Settlement
             </h1>
             <p className="text-base md:text-2xl text-white/90 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Reclaim your financial freedom. We help you negotiate with YES Bank and J.C. Flowers ARC to settle your debts for up to 75% less while providing complete legal protection.
+              Reclaim your financial freedom. We help you negotiate with YES Bank and J.C. Flowers ARC to settle your debts while providing complete legal protection. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#C4261D] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -162,7 +130,6 @@ export default function YesBankSettlementPage() {
                 { id: "psychology", title: "11. Psychology of Recovery" },
                 { id: "lok-adalat", title: "12. Lok Adalat Procedures" },
                 { id: "obstacles", title: "13. Common Success Traps" },
-                { id: "reviews", title: "14. Client Success Stories" },
                 { id: "faqs", title: "15. Technical FAQ Desk" }
               ]}
             />
@@ -198,7 +165,7 @@ export default function YesBankSettlementPage() {
                         Banks are governed by strict CAR (Capital Adequacy Ratio) norms and provisioning requirements. ARCs, however, operate on a "Cash Recovery" model. They purchased your debt at a significant discount (often 15% to 25% of the book value). This means that even if you settle for 40% of your total outstanding, the ARC still makes a healthy profit. By understanding the J.C. Flowers "Entry Price," we can negotiate settlements that would have been impossible with the bank's internal committees. The ARC is not interested in your loyalty or your future banking relationship; they are interested in the "Time Value of Money." A lakh in their bank today is worth more than five lakhs promised through a decade of litigation.
                     </p>
                     <p>
-                        We specialize in "Triple-Verification Recovery." First, we verify the Assignment Agreement between YES Bank and J.C. Flowers. This is crucial because any error in the assignment process can be used as a legal defense to stay recovery proceedings. Second, we verify the current "NAV" (Net Asset Value) assigned to your specific loan batch. Third, we use this data to pitch a settlement that matches the ARC's internal RoE (Return on Equity) targets, often resulting in waivers of up to 80% on the total interest and penalties.
+                        We specialize in "Triple-Verification Recovery." First, we verify the Assignment Agreement between YES Bank and J.C. Flowers. This is crucial because any error in the assignment process can be used as a legal defense to stay recovery proceedings. Second, we verify the current "NAV" (Net Asset Value) assigned to your specific loan batch. Third, we use this data to pitch a settlement that matches the ARC's internal RoE (Return on Equity) targets, which can lead to larger waivers on interest and penalties.
                     </p>
                     <p>
                         Furthermore, the "Assignment of Debt" process under the SARFAESI Act gives the ARC the same rights as the original lender, but it also binds them to the same liabilities. Any harassment or procedural error committed by the bank before the transfer remains a liability for the ARC. We audit your entire history with YES Bank to find these "Leverage Points": illegal calls, unauthorized home visits, or billing errors: that we can use to trade for a higher discount from the J.C. Flowers management.
@@ -251,7 +218,7 @@ export default function YesBankSettlementPage() {
                         Personal loans at YES Bank are typically unsecured and follow a strict "Linear Recovery Path." This path starts with internal reminders, moves to third-party tele-calling, progresses to field visits, and eventually leads to a "Write-off" followed by transfer to an ARC or legal action. The speed of this transition has increased in 2026, with accounts moving to the "Stressed Assets" category faster than ever before.
                     </p>
                     <p>
-                        The "Sweet Spot" for settlement in 2026 is between the 180-day and 365-day mark of default. This is when the bank has "Provisioned" for the loss in its balance sheet, but the file has not yet been offloaded to a third-party for pennies on the rupee. At this stage, the bank's internal "Recovery Units" are eager to meet their quarterly targets and are most open to "Lump-Sum OTS" (One-Time Settlement) offers. During this window, we can often secure waivers that include 100% of the interest and up to 40% of the initial principal.
+                        The "Sweet Spot" for settlement in 2026 is between the 180-day and 365-day mark of default. This is when the bank has "Provisioned" for the loss in its balance sheet, but the file has not yet been offloaded to a third-party for pennies on the rupee. At this stage, the bank's internal "Recovery Units" are eager to meet their quarterly targets and are most open to "Lump-Sum OTS" (One-Time Settlement) offers. During this window, we can often negotiate waivers of interest and part of the principal, though nothing is guaranteed.
                     </p>
                     <p>
                         We use the "Future Value of Litigation" argument. We demonstrate to the bank that pursuing a case against a borrower with zero tangible assets is a "Sunk Cost." We provide evidence of your genuine financial distress, proving that a settlement of 40% today is worth more to the bank than 100% promised in a court decree 10 years from now. We also highlight the "Administrative Overhead" of maintaining a defaulted file on their books, which costs the bank thousands of rupees every month in auditing and reporting fees.
@@ -317,7 +284,7 @@ export default function YesBankSettlementPage() {
                         SettleLoans provides every client with a "750 Score Blueprint" post-settlement. This involves a multi-phase approach to credit repair:
                     </p>
                     <ul className="list-disc pl-10 space-y-6 lg:text-2xl">
-                        <li><strong>The 45-Day Verification:</strong> Ensuring YES Bank (or J.C. Flowers ARC) reports the "Zero Balance" to CIBIL, Experian, and Equifax within the statutory 45 days. We file technical disputes with the bureaus if the bank fails to update the status, using your NDC as primary evidence.</li>
+                        <li><strong>The 45-Day Verification:</strong> Ensuring YES Bank (or J.C. Flowers ARC) reports the "Zero Balance" to CIBIL, Experian, and Equifax. We file technical disputes with the bureaus if the bank fails to update the status, using your NDC as primary evidence.</li>
                         <li><strong>The Secured Card Bridge:</strong> We recommend using a small, FD-backed credit card (Secured Card) to create a fresh "Positive Payment History." By spending only 10% of the limit and paying in full every month, you prove to the credit algorithms that your "Default Risk" has been neutralized.</li>
                         <li><strong>The Consumer Durable Entry:</strong> Taking a small mobile or laptop loan after 6 to 12 months can act as a powerful catalyst. Successfully repaying a new installment loan proves to the system that you are credit-worthy again, even with a past settlement on record.</li>
                         <li><strong>The Technical Dispute Clean-up:</strong> Often, banks leave old "Overdue" amounts even after settlement. We audit your report every 6 months to identify and remove these data errors, ensuring your report is as clean as mathematically possible.</li>
@@ -376,63 +343,7 @@ export default function YesBankSettlementPage() {
                 </div>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mb-32">
-                <h3 className="text-4xl font-black text-[#1a202c] mb-12">14. YES Bank Client Success Stories & Review Snippets</h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  {[
-                    {
-                      name: "Vikram Sethi",
-                      location: "Gurgaon",
-                      text: "My YES Prosperity card was at 8 lakhs. SettleLoans identified a J.C. Flowers transition error and got it settled for 1.8 lakhs inclusive of all taxes. Their knowledge of the internal 'Cut-off' dates was the deciding factor. Before them, I was being hounded by both the bank and the ARC simultaneously, but they managed the tripartite communication perfectly.",
-                      rating: 5,
-                      savings: "₹6.2 Lakhs"
-                    },
-                    {
-                      name: "Ananya Sharma",
-                      location: "Hyderabad",
-                      text: "The YES Robot calls were driving me crazy: three calls an hour. SettleLoans issued a formal notice and stopped the noise in 48 hours. Final settlement was 45% of principal. They handled everything with the Nodal Officer directly, and I didn't have to talk to a single agent again. The psychological relief was worth every penny.",
-                      rating: 5,
-                      savings: "₹2.4 Lakhs"
-                    },
-                    {
-                      name: "Manish Gupta",
-                      location: "Chennai",
-                      text: "Settled a 15 lakh business loan after my factory was hit by the slowdown. They used the MSME restructuring logic to get a 65% waiver from YES Bank. The legal team's defense against the SARFAESI notice gave us the breathing room we needed to negotiate on our terms. Highly recommended for business debt resolution.",
-                      rating: 5,
-                      savings: "₹9.7 Lakhs"
-                    },
-                    {
-                      name: "Pooja Hegde",
-                      location: "Mumbai",
-                      text: "Highly professional handling of my YES First settlement. They ensured my J.C. Flowers NDC was technically perfect, including the CIBIL reporting verification. I am now rebuilding my score with their 'Secured Card Bridge' strategy and already seeing improvement. Their post-settlement support is what sets them apart from regular lawyers.",
-                      rating: 5,
-                      savings: "₹1.9 Lakhs"
-                    }
-                  ].map((review, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[40px] border border-slate-100 shadow-xl hover:shadow-2xl transition-all group overflow-hidden relative">
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-[#00518F]/5 rounded-bl-[80px] -mr-8 -mt-8 group-hover:bg-[#C4261D]/5 transition-colors"></div>
-                      <div className="flex gap-1 mb-6">
-                        {[...Array(review.rating)].map((_, i) => (
-                          <svg key={i} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                      <p className="text-lg opacity-80 leading-relaxed mb-8 font-light italic">"{review.text}"</p>
-                      <div className="flex justify-between items-end">
-                        <div>
-                          <h4 className="font-black text-[#1a202c] leading-tight">{review.name}</h4>
-                          <p className="text-sm opacity-50 uppercase tracking-widest">{review.location}</p>
-                        </div>
-                        <div className="text-right">
-                          <span className="block text-[10px] font-black uppercase tracking-widest text-[#C4261D]">Savings</span>
-                          <span className="text-xl font-black text-[#00518F]">{review.savings}</span>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-32">
                 <h3 className="text-4xl font-black text-[#00518F] mb-12">15. Technical FAQ Desk: Expert Answers for YES Bank Customers</h3>
@@ -449,7 +360,7 @@ export default function YesBankSettlementPage() {
                     { q: "Do I need to visit the YES Bank branch for settlement?", a: "In 2026, most settlements are handled through centralized recovery hubs or with the ARC directly. There is almost never a need to visit a physical branch. SettleLoans manages the entire digital and physical correspondence on your behalf, so you don't have to face the potential intimidation or 'Social Scolding' that sometimes happens at bank branches." },
                     { q: "What if the recovery agent visits my home after I start the settlement process?", a: "Once you are an active client of SettleLoans, any home visit without prior judicial permission is a violation of the RBI codes and your Right to Privacy. You can simply show them our 'Engagement Letter' and provide them with our legal team's contact number. This usually stops the visits immediately, as agents know that violating these rules can lead to their agency losing its contract with the bank." },
                     { q: "What is the 'YES Robot' and how does it affect my settlement?", a: "YES Robot is an AI engine that determines your likelihood of paying. It tracks your digital activity to see if you have funds. If you engage with it improperly, it will increase the recovery pressure. We help you navigate this by managing all communication, ensuring the 'Robot' categorizes your file as a 'Legal Hardship' case which requires manual, more flexible negotiation." },
-                    { q: "Is a settlement with J.C. Flowers as good as a settlement with YES Bank?", a: "Technically, it is better. J.C. Flowers is the legal successor of the debt. A settlement with them, backed by an NDC, is recognized by the RBI and all credit bureaus. It provides the same level of legal finality as a direct settlement with the bank, but usually at a 20% to 30% lower cost due to the ARC's lower entry price for the debt." },
+                    { q: "Is a settlement with J.C. Flowers as good as a settlement with YES Bank?", a: "Technically, it is better. J.C. Flowers is the legal successor of the debt. A settlement with them, backed by an NDC, is recognized by the RBI and all credit bureaus. It provides the same level of legal finality as a direct settlement with the bank, and sometimes at a lower cost because of the ARC's lower entry price for the debt." },
                     { q: "Can I settle my YES Bank credit card debt for only 20% of the total?", a: "While 20% is rare, it is possible in cases of extreme medical or financial catastrophe (e.g., permanent disability or total business loss). For standard hardship cases, 30% to 40% (meaning a 60% to 70% waiver) is the realistic target. We analyze your specific 'Hardship Tier' to give you an honest estimate of the savings we can achieve." },
                     { q: "What is the 'Regional Settlement Committee'?", a: "The RSC is the internal body at YES Bank that approves waivers above a certain threshold. They meet periodically to review 'Stressed Asset' files. SettleLoans prepares a 'Committee Pack' for your case, featuring all the technical and legal arguments needed for the RSC to approve a high-discount settlement." },
                     { q: "Will the bank still sue me if I am in the process of settlement?", a: "If the settlement is being negotiated professionally, banks typically put legal actions on 'Hold' or 'Abeyance.' However, we monitor the court registers to ensure no 'Ex-Parte' orders are passed while we are talking to the settlement managers. This dual-track approach keeps your legal interests protected while we work on the financial resolution." }

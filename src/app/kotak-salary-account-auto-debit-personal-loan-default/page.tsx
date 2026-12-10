@@ -101,23 +101,11 @@ const jsonLdGraph = {
       "headline": "Kotak Salary Account Auto-Debit & Personal Loan Default",
       "description": "Comprehensive legal and banking handbook for salaried borrowers holding a Kotak Corporate Salary Account (Everyday, Ace, Platina, or upgraded Kotak811 Salary) and a Kotak Mahindra Bank Personal Loan. Covers CRN linkage, Rs. 750 bounce charges, 8% p.a. penal charges, Section 60 CPC subsistence limits, HR payroll transition, and One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/kotak-bank-personal-loan-settlement.jpg",
-      "datePublished": "2026-11-11T10:45:00+05:30",
-      "dateModified": "2026-11-11T10:45:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/kotak-salary-account-auto-debit-personal-loan-default",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -656,7 +644,7 @@ export default function KotakSalaryAccountAutoDebitDefaultPage() {
                   <li><strong>Complete Waiver of ₹750 Bounce &amp; 8% Penal Dues:</strong> Confirm full and final extinguishment of all residual principal, interest, bounce fees, and penal charges upon timely payment.</li>
                   <li><strong>CRN Hold Withdrawal &amp; Legal Closure:</strong> Confirm all linked CRN holds/liens on your Kotak savings/salary account and any Section 25 PSSA or arbitration notices stand withdrawn upon settlement closure.</li>
                   <li><strong>Direct Loan-Account Payment Only:</strong> Remit funds from your external bank directly to the Kotak Personal Loan account number, never via your held Kotak salary account.</li>
-                  <li><strong>30-Day NDC &amp; Bureau Audit:</strong> Obtain your stamped No Dues Certificate within 30 days and verify `Rs. 0` balance on CIBIL after 45 to 60 days.</li>
+                  <li><strong>NDC &amp; Bureau Audit:</strong> Insist on a stamped No Dues Certificate in writing (no RBI rule fixes a deadline for it on unsecured loans) and verify `Rs. 0` balance on CIBIL after 45 to 60 days.</li>
                 </ol>
               </div>
             </section>

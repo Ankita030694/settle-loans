@@ -41,11 +41,11 @@ export default function AlternativesToSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/what-alternatives-exist-to-loan-settlement-services-for-debt-relief-online#article",
                 "headline": "What alternatives exist to loan settlement services for debt relief online?",
                 "description": "Discover high-authority alternatives to settling debt, including RBI restructuring, professional consolidation, and credit counseling.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": { "@type": "Organization", "name": "SettleLoans Financial Analysis Team" },
-                "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" } },
-                "datePublished": "2024-02-22",
-                "dateModified": "2024-02-22"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-22",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -55,18 +55,6 @@ export default function AlternativesToSettlementPage() {
                     { "@type": "Question", "name": "What is RBI debt restructuring?", "acceptedAnswer": { "@type": "Answer", "text": "It is a formal process where banks modify loan terms (EMI, tenure) to help borrowers during temporary financial hardship without a settlement tag." } },
                     { "@type": "Question", "name": "Can I use credit counseling to avoid settlement?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Counselors help you create a budget and negotiate lower interest rates with lenders, often avoiding the need for a legal settlement." } }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/what-alternatives-exist-to-loan-settlement-services-for-debt-relief-online#service",
-                "name": "Strategic Debt Relief Consultation",
-                "description": "Professional evaluation of all debt resolution options, including consolidation, restructuring, and settlement.",
-                "brand": { "@type": "Brand", "name": "SettleLoans" },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1120"
-                }
             }
         ]
     };
@@ -124,7 +112,6 @@ export default function AlternativesToSettlementPage() {
                                 { id: "introduction", title: "The Debt Ecosystem" },
                                 { id: "consolidation", title: "Debt Consolidation Loans" },
                                 { id: "restructuring", title: "RBI Debt Restructuring" },
-                                { id: "credit-counseling", title: "Credit Counseling" },
                                 { id: "snowball-avalanche", title: "Repayment Mathematics" },
                                 { id: "asset-monetization", title: "Asset Monetization" },
                                 { id: "p2p-refinancing", title: "P2P Refinancing" },
@@ -137,8 +124,7 @@ export default function AlternativesToSettlementPage() {
                                 { id: "universal-checklist", title: "Universal Checklist" },
                                 { id: "hardship-portfolio", title: "Hardship Portfolio" },
                                 { id: "universal-checklist", title: "Universal Checklist" },
-                                { id: "faqs", title: "Strategic FAQs" },
-                                { id: "reviews", title: "Success Stories" }
+                                { id: "faqs", title: "Strategic FAQs" }
                             ]}
                         />
                     </aside>
@@ -607,13 +593,7 @@ export default function AlternativesToSettlementPage() {
                             </div>
                         </section>
 
-                        <ReviewSnippets
-                            reviews={[
-                                { name: "Rahul Sharma", loc: "Bangalore", loan: "HDFC Personal Loan: ₹6L", res: "Debt Management Plan (DMP)", story: "I was looking for alternatives to settlement because I didn't want to hit my CIBIL too hard. SettleLoans helped me structured a Debt Management Plan that consolidated my payments and lowered the interest rate." },
-                                { name: "Priya Singh", loc: "Mumbai", loan: "Multiple Credit Cards: ₹8L", res: "Refinanced with Lower APR", story: "I tried doing it myself but the banks weren't listening. SettleLoans analyzed all my options-from debt consolidation to DMP-and finally helped me choose the one that saved me most on interest." }
-                            ]}
-                            title="Alternative Resolution Stories"
-                        />
+                        
 
                         <section className="bg-[#2E2E2E] rounded-[40px] p-10 md:p-16 text-center text-[#DEDEDE] relative overflow-hidden shadow-2xl">
                             <div className="absolute top-0 left-0 w-full h-full bg-[#1F5EFF]/5 pointer-events-none"></div>

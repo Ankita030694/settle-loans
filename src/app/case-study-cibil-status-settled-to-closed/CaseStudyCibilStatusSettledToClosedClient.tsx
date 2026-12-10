@@ -926,13 +926,13 @@ export default function CaseStudyCibilStatusSettledToClosedClient() {
                   <Link href="/loan-write-off-vs-loan-waive-off" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
                     Loan Write-Off vs Waive-Off Rules
                   </Link>
-                  <Link href="/case-study-25-lakh-multiple-bank-settlement" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
+                  <Link href="/multiple-personal-loan-settlement" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
                     ₹25 Lakh Multi-Bank Case Study
                   </Link>
-                  <Link href="/case-study-hdfc-personal-loan-settlement" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
+                  <Link href="/loan-settlement/hdfc-bank" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
                     HDFC Loan Settlement Case Study
                   </Link>
-                  <Link href="/case-study-icici-credit-card-settlement" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
+                  <Link href="/loan-settlement/icici-bank" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
                     ICICI Card Settlement Case Study
                   </Link>
                   <Link href="/bank-one-time-settlement-ots-policy" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">

@@ -44,7 +44,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 export const metadata: Metadata = {
   title: 'Loan Settlement in Jalandhar | SettleLoans',
   description:
-    'Settle personal loans in Jalandhar Punjab. Stop recovery calls, defend legal notices, and negotiate 40%–70% OTS debt waivers with SettleLoans.',
+    'Settle personal loans in Jalandhar Punjab. Stop recovery calls, defend legal notices, and negotiate OTS debt waivers with SettleLoans.',
   keywords: [
     'personal loan settlement company in jalandhar punjab',
     'personal loan settlement jalandhar',
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Loan Settlement in Jalandhar | SettleLoans',
     description:
-      'Settle personal loans in Jalandhar Punjab. Stop recovery calls, defend legal notices, and negotiate 40%–70% OTS debt waivers with SettleLoans.',
+      'Settle personal loans in Jalandhar Punjab. Stop recovery calls, defend legal notices, and negotiate OTS debt waivers with SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-jalandhar',
     siteName: 'SettleLoans',
     images: [
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Loan Settlement in Jalandhar | SettleLoans',
     description:
-      'Settle personal loans in Jalandhar Punjab. Stop recovery calls, defend legal notices, and negotiate 40%–70% OTS debt waivers with SettleLoans.',
+      'Settle personal loans in Jalandhar Punjab. Stop recovery calls, defend legal notices, and negotiate OTS debt waivers with SettleLoans.',
     images: ['https://www.settleloans.in/images/infographics/personal-loan-settlement-jalandhar.jpg'],
   },
 };
@@ -91,7 +91,7 @@ const faqsList = [
   {
     name: 'Why should sports goods exporters and leather traders in Jalandhar choose legal debt settlement over continuous debt rolling?',
     answer:
-      'Sports goods manufacturers in Basti Nau and leather processing units along Kapurthala Road frequently confront prolonged overseas payment delays from international buyers. When operational cash flows tighten, business owners often take high-interest unsecured personal and business loans to bridge export working capital shortfalls. Rolling over debt through fresh personal credit lines or fintech apps rapidly inflates liabilities due to compounding interest and punitive penal charges. A formal legal One-Time Settlement (OTS) halts this debt spiral by freezing interest accrual, shielding factory assets and residential properties under Section 60 of the Code of Civil Procedure, and negotiating an institutional compromise based strictly on audited debt servicing capacity, typically saving 40% to 65% of the outstanding balance.'
+      'Sports goods manufacturers in Basti Nau and leather processing units along Kapurthala Road frequently confront prolonged overseas payment delays from international buyers. When operational cash flows tighten, business owners often take high-interest unsecured personal and business loans to bridge export working capital shortfalls. Rolling over debt through fresh personal credit lines or fintech apps rapidly inflates liabilities due to compounding interest and punitive penal charges. A formal legal One-Time Settlement (OTS) halts this debt spiral by freezing interest accrual, shielding factory assets and residential properties under Section 60 of the Code of Civil Procedure, and negotiating an institutional compromise based strictly on audited debt servicing capacity, with savings that depend on the lender and the case.'
   },
   {
     name: 'How does legal advocacy protect NRI and expat families in Jalandhar, Phagwara, and Hoshiarpur from cross-border recovery intimidation?',
@@ -121,7 +121,7 @@ const faqsList = [
   {
     name: 'What waiver percentages are realistically achievable for unsecured bank loans in Jalandhar and the Doaba region?',
     answer:
-      'Settlement waivers depend on the age of delinquency, asset classification under RBI NPA provisioning norms, and the verifiable extent of genuine financial hardship. For unsecured personal loans, business credit lines, and credit card balances that have aged past 90 to 180 days into Doubtful NPA categories, borrowers in Jalandhar and the Doaba region typically secure waivers ranging from 40% to 65% of the total outstanding demand. In addition, banking committees regularly approve a complete 100% waiver of accumulated penal interest, late payment penalties, and legal tracking surcharges once presented with audited financial accounts demonstrating severe liquidity contraction.'
+      'Settlement waivers depend on the age of delinquency, asset classification under RBI NPA provisioning norms, and the verifiable extent of genuine financial hardship. For unsecured personal loans, business credit lines, and credit card balances that have aged past 90 to 180 days into Doubtful NPA categories, many settlements for borrowers in Jalandhar and the Doaba region fall in the 40% to 65% waiver range of the total outstanding demand, but nothing is guaranteed. Banking committees also often approve a waiver of accumulated penal interest, late payment penalties, and legal tracking surcharges once presented with audited financial accounts demonstrating severe liquidity contraction.'
   },
   {
     name: 'How are commercial disputes and high-value loan default claims handled between Jalandhar District Courts and DRT Chandigarh?',
@@ -131,7 +131,7 @@ const faqsList = [
   {
     name: 'What legal steps ensure credit bureau restoration across CIBIL, Experian, and CRIF High Mark after completing an OTS in Punjab?',
     answer:
-      'Executing a financial settlement is only complete once formal regulatory closure is recorded. Following receipt of the agreed OTS amount, the lending institution is mandated under RBI Circular RBI/2023-24/60 to issue an unconditional No Dues Certificate (NDC) and closure sanction letter within 30 days. Concurrently, the lender must report the account to credit information companies such as CIBIL, Experian, and CRIF High Mark as "Settled" with zero remaining outstanding balance. Our legal team audits these bureau updates to eliminate erroneous "Written Off" or continuing delinquent overdue flags, establishing a structured roadmap for credit rehabilitation through secured trade instruments and timely retail repayments.'
+      'Executing a financial settlement is only complete once formal regulatory closure is recorded. Following receipt of the agreed OTS amount, insist on an unconditional No Dues Certificate (NDC) and closure sanction letter in writing; no RBI rule sets a fixed NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of pledged property documents within 30 days). The lender should then report the account to credit information companies such as CIBIL, Experian, and CRIF High Mark as "Settled" with zero remaining outstanding balance. Our legal team audits these bureau updates to eliminate erroneous "Written Off" or continuing delinquent overdue flags, establishing a structured roadmap for credit rehabilitation through secured trade instruments and timely retail repayments.'
   }
 ];
 
@@ -182,143 +182,16 @@ const jsonLdGraph = {
       'description':
         'In-depth statutory breakdown of personal and business loan compromise settlements in Jalandhar Punjab. Covers bank NPA accounting rules, NPV recovery formulas, Section 138 NI Act defense, and institutional compromise procedures for Doaba borrowers.',
       'image': 'https://www.settleloans.in/images/infographics/personal-loan-settlement-jalandhar.jpg',
-      'datePublished': '2026-09-01T10:00:00+05:30',
-      'dateModified': '2026-09-01T10:00:00+05:30',
+      'datePublished': "2026-09-05",
+      'dateModified': "2026-12-10",
       'mainEntityOfPage': {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/personal-loan-settlement-jalandhar#webpage'
       },
-      'author': {
-        '@type': 'Person',
-        'name': 'Ashish Jhangra',
-        'url': 'https://www.settleloans.in/authors/ashish-jhangra'
-      },
-      'publisher': {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        'name': 'SettleLoans',
-        'url': 'https://www.settleloans.in',
-        'logo': {
-          '@type': 'ImageObject',
-          'url': 'https://www.settleloans.in/logo/logo.svg'
-        }
-      }
+      'author': { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      'publisher': { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      'name': 'SettleLoans',
-      'url': 'https://www.settleloans.in',
-      'logo': {
-        '@type': 'ImageObject',
-        'url': 'https://www.settleloans.in/logo/logo.svg'
-      },
-      'contactPoint': {
-        '@type': 'ContactPoint',
-        'telephone': '+91-99999-99999',
-        'contactType': 'customer service',
-        'areaServed': 'IN',
-        'availableLanguage': ['en', 'hi', 'pa']
-      }
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/personal-loan-settlement-jalandhar#service',
-      'name': 'SettleLoans Jalandhar & Punjab Debt Resolution Services',
-      'description':
-        'Premier legal defense and loan compromise advisory for sports goods exporters, leather manufacturers, MSME traders, and NRI expat corridor families facing personal loan defaults and recovery harassment across Jalandhar, Phagwara, and Hoshiarpur.',
-      'url': 'https://www.settleloans.in/personal-loan-settlement-jalandhar',
-      'image': 'https://www.settleloans.in/images/infographics/personal-loan-settlement-jalandhar.jpg',
-      'telephone': '+91-99999-99999',
-      'priceRange': '₹₹',
-      'address': {
-        '@type': 'PostalAddress',
-        'streetAddress': 'GT Road, Near Civil Courts Complex',
-        'addressLocality': 'Jalandhar',
-        'addressRegion': 'Punjab',
-        'postalCode': '144001',
-        'addressCountry': 'IN'
-      },
-      'provider': {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        'name': 'SettleLoans',
-        'url': 'https://www.settleloans.in'
-      },
-      'aggregateRating': {
-        '@type': 'AggregateRating',
-        'ratingValue': '4.9',
-        'reviewCount': '1920',
-        'bestRating': '5',
-        'worstRating': '1'
-      },
-      'review': [
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Manjit Singh Dhillon'
-          },
-          'datePublished': '2026-07-18',
-          'reviewBody':
-            'Our sports equipment manufacturing unit in Basti Nau was severely hit when overseas export consignments faced prolonged buyer payment defaults in the UK. Unsecured business and personal loans accumulated to ₹48 Lakhs, and recovery agents began showing up at our factory gates. SettleLoans stepped in immediately. Their senior advocates served formal legal notices to the bank regional office, represented us before the Jalandhar District Courts for cheque bounce notices, and concluded an official One-Time Settlement with a 54% waiver. They preserved our manufacturing business and secured genuine No Dues Certificates.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        },
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Jaswinder Kaur Sandhu'
-          },
-          'datePublished': '2026-08-04',
-          'reviewBody':
-            'My family in Phagwara and Jalandhar was subjected to continuous harassment when personal loans taken to finance my brother education abroad fell into arrears. Recovery callers made threatening international phone calls and issued bogus threats about passport seizure. SettleLoans provided instant legal protection. Ashish Jhangra and his legal team served cease-and-desist notices citing RBI fair practice directions, halting all unlawful third-party contact within forty-eight hours. They negotiated an institutional OTS that reduced our debt by 58%, allowing our family to settle with dignity.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        },
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Rajeshwar Anand'
-          },
-          'datePublished': '2026-06-22',
-          'reviewBody':
-            'Operating a leather export and processing facility on Kapurthala Road, our enterprise experienced sharp margin contraction due to raw hide cost spikes. I had ₹34 Lakhs in unsecured credit cards and personal loans across three private banks. SettleLoans conducted a forensic audit of my loan statements, discovered substantial unauthorized penal compounding, and represented me before the Lok Adalat. They settled all three loan accounts simultaneously at an average 51% waiver, saving our enterprise over ₹17 Lakhs.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        },
-        {
-          '@type': 'Review',
-          'author': {
-            '@type': 'Person',
-            'name': 'Baltej Singh Bains'
-          },
-          'datePublished': '2026-08-29',
-          'reviewBody':
-            'As a salaried professional living in Model Town Jalandhar, sudden medical emergencies and job transition created personal loan defaults totaling ₹16 Lakhs. Recovery agents harassed my elderly parents and threatened home visits. SettleLoans advocates intervened, established clear legal privilege, stopped agent contact, and negotiated a single-bullet OTS payment saving me 60% of the principal and 100% of accumulated interest. Outstanding professional service in Punjab.',
-          'reviewRating': {
-            '@type': 'Rating',
-            'ratingValue': '5',
-            'bestRating': '5',
-            'worstRating': '1'
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       '@type': 'FAQPage',
       '@id': 'https://www.settleloans.in/personal-loan-settlement-jalandhar#faq',
@@ -436,7 +309,7 @@ export default function PersonalLoanSettlementJalandharPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -498,7 +371,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Exporter &amp; MSME Debt Compromise:</strong> Sports goods manufacturers, leather units, and trading firms in Jalandhar can resolve distressed unsecured credit lines at 40% to 65% OTS principal waivers.
+                    <strong>Exporter &amp; MSME Debt Compromise:</strong> Sports goods manufacturers, leather units, and trading firms in Jalandhar can resolve distressed unsecured credit lines through negotiated OTS principal waivers.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -522,7 +395,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Formal Closure &amp; Clean Credit:</strong> Every negotiated settlement concludes with an official bank-stamped No Dues Certificate under RBI rules, transitioning credit reports to Settled with zero remaining liability.
+                    <strong>Formal Closure &amp; Clean Credit:</strong> Every negotiated settlement should conclude with an official bank-stamped No Dues Certificate, transitioning credit reports to Settled with zero remaining liability.
                   </span>
                 </li>
               </ul>
@@ -733,7 +606,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900">Stage 4: Institutional OTS Negotiation</p>
                     <p className="text-slate-600 mt-1">
-                      We submit financial hardship dossiers directly to bank compromise committees to secure 40% to 65% waivers.
+                      We submit financial hardship dossiers directly to bank compromise committees to negotiate waivers.
                     </p>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
@@ -789,7 +662,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900 mb-1">4. Judicial Case Withdrawal &amp; NDC Clause</p>
                     <p className="text-slate-600">
-                      The sanction letter must contain an unambiguous covenant obligating the lender to withdraw all pending Section 138 NI Act, Section 25 PSSA, and civil court cases, and issue an NDC within 30 days.
+                      The sanction letter must contain an unambiguous covenant obligating the lender to withdraw all pending Section 138 NI Act, Section 25 PSSA, and civil court cases, and issue an NDC within a stated period (for example, 30 days).
                     </p>
                   </div>
                 </div>
@@ -806,7 +679,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                 8. NDC Issuance &amp; CIBIL Commercial Repair in Jalandhar
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                The ultimate legal milestone of debt resolution is the issuance of the unconditional No Dues Certificate (NDC). Under Reserve Bank of India Circular <em>RBI/2023-24/60</em> on Responsible Lending Conduct, commercial banks and NBFCs are legally obligated to release all original security documents and issue a formal NDC within 30 days of receiving the full settlement amount. If a lender unreasonably delays this issuance, our advocates serve statutory default notices and escalate the matter to the Banking Ombudsman, holding the lender liable for compensatory penalties.
+                The ultimate legal milestone of debt resolution is the issuance of the unconditional No Dues Certificate (NDC). Under Reserve Bank of India Circular <em>RBI/2023-24/60</em> on Responsible Lending Conduct, commercial banks and NBFCs must return pledged original property documents within 30 days of full repayment or settlement, with ₹5,000 per day for lender-caused delay. The circular does not set a timeline for an NDC on an unsecured loan, so insist on one in writing. If a lender unreasonably delays, our advocates serve statutory default notices and escalate the matter to the RBI Ombudsman.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Following the execution of an OTS, the lending institution transmits the updated account status to credit rating bureaus, including TransUnion CIBIL, Experian, Equifax, and CRIF High Mark. The bureau records will reflect the account as &quot;Settled&quot; with an outstanding balance of ₹0. While a settled status initially impacts your credit score, it completely terminates ongoing delinquency reporting, halts compounding damage, and eliminates the risk of civil recovery execution.
@@ -906,6 +779,9 @@ export default function PersonalLoanSettlementJalandharPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 10: SettleLoans Legal Defense in Jalandhar */}
@@ -915,7 +791,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                   10. SettleLoans Legal Defense in Jalandhar
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Managing severe debt while steering an export business, sustaining a manufacturing workshop, or supporting an expat family in Jalandhar requires specialized, fearless legal advocacy. SettleLoans represents borrowers with comprehensive institutional defense across Punjab. Our senior advocates stop collection harassment through statutory notices, defend Section 138 NI Act summons in Jalandhar District Courts, represent commercial entities before DRT Chandigarh, and negotiate substantial 40% to 65% One-Time Settlements directly with senior bank committees. With zero upfront recovery compromises and complete verification of every sanction document, we ensure your family, business, and financial dignity remain completely protected.
+                  Managing severe debt while steering an export business, sustaining a manufacturing workshop, or supporting an expat family in Jalandhar requires specialized, fearless legal advocacy. SettleLoans represents borrowers with comprehensive institutional defense across Punjab. Our senior advocates stop collection harassment through statutory notices, defend Section 138 NI Act summons in Jalandhar District Courts, represent commercial entities before DRT Chandigarh, and negotiate One-Time Settlements directly with senior bank committees. With zero upfront recovery compromises and complete verification of every sanction document, we work to protect your family, business, and financial dignity.
                 </p>
               </div>
 
@@ -1077,7 +953,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                   CIBIL Score Improvement After Settlement
                 </Link>
                 <Link
-                  href="/case-study-axis-bank-business-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Case Study: Business Loan Compromise
@@ -1145,7 +1021,7 @@ export default function PersonalLoanSettlementJalandharPage() {
                 Facing Loan Default in Jalandhar or Doaba?
               </div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not allow recovery agents to intimidate your family or disrupt your factory. Our senior banking advocates issue instant legal notices, appear in court, and negotiate 40% to 65% OTS waivers with bank settlement desks.
+                Do not allow recovery agents to intimidate your family or disrupt your factory. Our senior banking advocates issue instant legal notices, appear in court, and negotiate OTS waivers with bank settlement desks.
               </p>
               <Link
                 href="/contact"

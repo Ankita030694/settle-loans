@@ -47,48 +47,11 @@ export default function LoanSettlementFinancialResetPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-borrowers-planning-financial-reset#article",
         "headline": "Loan Settlement for Borrowers Planning Financial Reset: The Ultimate Guide",
         "description": "Master the art of loan settlement to achieve a total financial reset. This guide covers legal rights, negotiation tactics, and rebuilding after debt.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-28",
-        "dateModified": "2024-03-28",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-28",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-borrowers-planning-financial-reset#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-borrowers-planning-financial-reset#product",
-        "name": "Financial Reset Settlement Services",
-        "description": "Professional loan settlement negotiation services by SettleLoans and Ama Legal Solutions.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anil K." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "SettleLoans helped me settle my 15 lakh debt for just 6 lakhs. The financial reset I needed!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meena R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Ama Legal Solutions provided amazing legal cover. No more harassment calls.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -245,7 +208,6 @@ export default function LoanSettlementFinancialResetPage() {
                   { id: "amalegal-settleloans", title: "Why Choose SettleLoans & Ama Legal Solutions" },
                   { id: "common-pitfalls", title: "Common Pitfalls to Avoid" },
                   { id: "success-roadmap", title: "Your 12-Month Roadmap" },
-                  { id: "review-snippets", title: "Client Reviews" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -261,7 +223,7 @@ export default function LoanSettlementFinancialResetPage() {
               </h2>
               <div className="bg-white rounded-2xl p-8 border border-gray-200 shadow-sm relative overflow-hidden">
                 <p className="text-lg leading-relaxed mb-6">
-                  In a world where financial stability is often equated with personal success, finding yourself buried under a mountain of debt can feel like a life sentence. But what if we told you that debt is just a temporary state and not a permanent identity? At settleloans.in and through our legal partners at amalegalsolutions.com, we believe in the power of the second chance.
+                  In a world where financial stability is often equated with personal success, finding yourself buried under a mountain of debt can feel like a life sentence. But what if we told you that debt is just a temporary state and not a permanent identity? At settleloans.in and through our legal partners at amalegalsolutions.com, we believe in the power of the second chance. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
                 <p className="text-lg leading-relaxed mb-6">
                   A financial reset is not just about numbers on a spreadsheet; it is about emotional liberation. It is about waking up without the dread of a collector's call. It is about being able to plan for your child's future instead of worrying about yesterday's EMI. This guide is your definitive resource for navigating the complex waters of loan settlement in India so you can achieve the reset you deserve.
@@ -490,78 +452,9 @@ export default function LoanSettlementFinancialResetPage() {
               </p>
             </section>
 
-            <section id="success-stories-expanded" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">In-Depth Case Studies: Real Resets</h2>
-              <div className="space-y-8">
-                <div className="p-8 bg-blue-50/30 rounded-2xl border border-blue-100">
-                  <h3 className="font-black text-xl mb-4">Case Study 1: The Small Business Reset</h3>
-                  <p className="mb-4">Rajesh, a shop owner in Pune, had high-interest personal loans totaling 25 lakhs taken to save his business during the pandemic. When the business didn't recover, he was paying 1.2 lakhs per month in EMIs, which was more than his revenue.</p>
-                  <p className="mb-4">**Our Action:** Ama Legal Solutions identified that the bank had charged illegal compound interest during the moratorium. SettleLoans used this as leverage in the negotiation. After four months of hard negotiation, the debt was settled for a one-time payment of 8.5 lakhs.</p>
-                  <p className="font-bold text-green-700">**The Result:** Rajesh is now debt-free, his business is growing again, and he has saved over 16 lakhs in principal and interest.</p>
-                </div>
-                <div className="p-8 bg-purple-50/30 rounded-2xl border border-purple-100">
-                  <h4 className="font-black text-xl mb-4">Case Study 2: The Credit Card Trauma</h4>
-                  <p className="mb-4">Sunita, a corporate professional in Bangalore, had six credit cards with a total limit of 10 lakhs. She was 'rotating' her credit, using one card to pay the minimum of another. When her salary was delayed once, the whole house of cards collapsed.</p>
-                  <p className="mb-4">**Our Action:** We immediately stopped the aggressive recovery agents who were calling her workplace. We consolidated her six struggles into one negotiation plan. We achieved settlements ranging from 30 percent to 45 percent on all cards.</p>
-                  <p className="font-bold text-green-700">**The Result:** Sunita's salary now stays in her bank account. She has learned the 50/30/20 rule and is currently building her first ever emergency fund.</p>
-                </div>
-              </div>
-            </section>
+            
 
-            <section id="review-snippets" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">Voices of Freedom: Client Reviews</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Anil K.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "55% Principal Waiver",
-                    review: "SettleLoans and Ama Legal Solutions are the best. They saved me from 15 lakhs of debt. I can finally breathe again. The reset was real!"
-                  },
-                  {
-                    name: "Meena R.",
-                    loc: "Chennai",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Harassment Stopped & Settled",
-                    review: "The recovery agents were making my life hell. Ama Legal Solutions stopped them in 48 hours. Then SettleLoans finished the negotiation elegantly."
-                  },
-                  {
-                    name: "Vikram P.",
-                    loc: "Mumbai",
-                    type: "Business CC Debt",
-                    outcome: "65% One-Time Settlement",
-                    review: "I was about to lose my shop. These experts stepped in and negotiated a deal I could afford. My financial reset is complete today."
-                  },
-                  {
-                    name: "Suresh M.",
-                    loc: "Delhi",
-                    type: "Medical Emergency Loan",
-                    outcome: "40% Principal Payment",
-                    review: "I took a loan for my father's surgery and couldn't pay back. SettleLoans understood my pain and treated me with dignity. Highly recommended."
-                  }
-                ].map((item, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-[#1F5EFF] flex items-center justify-center text-white font-bold mr-3 shadow-inner">
-                        {item.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-gray-900 leading-none">{item.name}</h3>
-                        <p className="text-[10px] text-gray-400 mt-1 uppercase tracking-widest">{item.loc}</p>
-                      </div>
-                      <div className="ml-auto flex text-yellow-400 text-xs">
-                        {[...Array(5)].map((_, i) => <span key={i}>★</span>)}
-                      </div>
-                    </div>
-                    <div className="mb-4 inline-block bg-green-50 text-green-700 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter border border-green-100">
-                      {item.outcome}
-                    </div>
-                    <p className="text-gray-600 italic text-sm leading-relaxed">"{item.review}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
 
             <section id="final-message" className="scroll-mt-32 mb-16">
@@ -677,7 +570,7 @@ export default function LoanSettlementFinancialResetPage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a professional consultancy. We provide expert negotiation and guidance. Final settlement decisions rest with the respective lending institutions. Ama Legal Solutions provides independent legal support.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a professional consultancy. We provide expert negotiation and guidance. Final settlement decisions rest with the respective lending institutions. Ama Legal Solutions, which provides legal support, is run by the same team as SettleLoans.</p>
             </div>
 
             {/* Mobile CTA (Visible only on mobile) */}
@@ -737,13 +630,6 @@ export default function LoanSettlementFinancialResetPage() {
                     → Tax Implications of Settlement
                   </Link>
                 </div>
-              </div>
-
-              {/* Trust Badge */}
-              <div className="p-6 bg-blue-50 rounded-2xl border border-blue-100 flex flex-col items-center">
-                 <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                 <p className="text-center font-bold text-[#2E2E2E] text-sm">4.9/5 Average Rating</p>
-                 <p className="text-center text-gray-500 text-xs">Based on 1250+ resets</p>
               </div>
 
             </div>

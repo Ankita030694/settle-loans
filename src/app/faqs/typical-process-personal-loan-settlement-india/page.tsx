@@ -7,7 +7,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "Typical Process for Personal Loan Settlement in India | 2026 Expert Guide",
-    description: "Learn the step-by-step process of personal loan settlement in India. Understand RBI guidelines, negotiation strategies, and how to settle for 50% or less legally.",
+    description: "Learn the step-by-step process of personal loan settlement in India. Understand RBI guidelines, negotiation strategies, and what settlement outcomes to realistically expect.",
     alternates: {
         canonical: "https://www.settleloans.in/faqs/typical-process-personal-loan-settlement-india",
     },
@@ -55,21 +55,11 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/typical-process-personal-loan-settlement-india#article",
                 "headline": "What is typical process for setting a personal loan in India",
                 "description": "The authoritative roadmap to the personal loan settlement process in India. Covering legal rights, step-by-step negotiation, and post-settlement credit recovery.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-01",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -154,37 +144,6 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                             "@type": "Answer",
                             "text": "Yes, disclosing professional representation often makes the bank take your request more seriously. Firms like SettleLoans handle the communication formally via legal and financial channels."
                         }
-                    }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/typical-process-personal-loan-settlement-india#service",
-                "name": "Professional Debt Resolution Services",
-                "description": "Comprehensive expert assistance for navigating the complex loan settlement landscape in India, ensuring legal safety and maximum waivers.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.95",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-11-20",
-                        "reviewBody": "The team at SettleLoans guided me through the entire OTS process with my private bank. I saved 65% on my outstanding amount and the legal team stopped all harassment.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Varma" },
-                        "datePublished": "2024-12-15",
-                        "reviewBody": "Highly recommend for anyone struggling with multiple personal loans. They consolidated my negotiation strategy and got me three clean settlements in two months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
                     }
                 ]
             }
@@ -273,8 +232,7 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                                 { id: "professional-edge", title: "The Professional Edge" },
                                 { id: "future", title: "Future of Lending" },
                                 { id: "glossary", title: "Glossary" },
-                                { id: "faqs", title: "Detailed FAQs" },
-                                { id: "success-stories", title: "Success Stories" }
+                                { id: "faqs", title: "Detailed FAQs" }
                             ]}
                         />
                     </aside>
@@ -796,65 +754,7 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Client Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose mb-16">
-                                <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">A</div>
-                                        <div>
-                                            <h3 className="font-bold text-[#2E2E2E]">Amit Sharma</h3>
-                                            <p className="text-xs text-gray-400">Mumbai | Private Bank</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            Outstanding: ₹10.5L
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            Settled: ₹3.8L
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-gray-600 italic leading-relaxed">"The team at SettleLoans guided me through the entire OTS process with my private bank. I saved 65% on my outstanding amount and the legal team stopped all harassment. it was life-changing."</p>
-                                </div>
-                                <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">P</div>
-                                        <div>
-                                            <h4 className="font-bold text-[#2E2E2E]">Priya Varma</h4>
-                                            <p className="text-xs text-gray-400">Delhi | NBFC</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            Outstanding: ₹6.2L
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            Settled: ₹2.1L
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-gray-600 italic leading-relaxed">"Highly recommend for anyone struggling with multiple personal loans. They consolidated my negotiation strategy and got me three clean settlements in two months. Zero stress."</p>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <div className="mt-16 pt-8 border-t border-gray-100 text-[10px] text-gray-400 text-center uppercase tracking-widest italic mb-24">
                             SettleLoans Financial Transparency: This guide is purely for educational purposes related to the Typical Process for Setting a Personal Loan in India. Actual settlement figures vary by lender and individual financial profile.

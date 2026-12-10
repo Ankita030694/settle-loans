@@ -20,7 +20,6 @@ const tocItems = [
   { id: 'surrendering-vehicle', title: 'Voluntary Surrender vs. Forced Seizure' },
   { id: 'impact-on-cibil', title: 'Impact on Your CIBIL Score' },
   { id: 'stop-repossession', title: 'How to Stop Car Repossession' },
-  { id: 'success-stories', title: 'Success Stories' },
   { id: 'faq', title: 'Frequently Asked Questions' },
 ];
 
@@ -45,20 +44,10 @@ export default function Page() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Stop Illegal Vehicle Seizure by Repo Agents",
-      "author": { "@type": "Organization", "name": "SettleLoans" },
-      "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" } },
-      "datePublished": "2024-05-15T08:00:00+08:00",
-      "dateModified": "2024-05-15T08:00:00+08:00"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Legal Assistance for Vehicle Seizure",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "218"
-      }
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-25",
+      "dateModified": "2026-10-27"
     },
     {
       "@context": "https://schema.org",
@@ -338,50 +327,7 @@ export default function Page() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                
-                {/* Story 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RK
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279-7.416-3.967-7.417 3.967 1.481-8.279-6.064-5.828 8.332-1.151z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"Goons stopped my car in traffic and threatened my family. The legal experts intervened, filed a police complaint, and forced the bank to back down and restructure my loan."</p>
-                  <div className="flex gap-3 text-sm font-bold">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700">Loan: ₹12L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700">Saved Vehicle</span>
-                  </div>
-                </div>
-
-                {/* Story 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SM
-                    </div>
-                    <div className="flex gap-1 text-yellow-400">
-                      {[1,2,3,4,5].map(i => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279-7.416-3.967-7.417 3.967 1.481-8.279-6.064-5.828 8.332-1.151z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <p className="text-gray-700 mb-6 italic">"They took my car from the parking lot without any notice. With legal help, we dragged the bank to consumer court. They had to return the car and pay compensation."</p>
-                  <div className="flex gap-3 text-sm font-bold">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700">Loan: ₹8.5L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700">Returned + Comp</span>
-                  </div>
-                </div>
-
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faq" className="scroll-mt-32 mb-16">

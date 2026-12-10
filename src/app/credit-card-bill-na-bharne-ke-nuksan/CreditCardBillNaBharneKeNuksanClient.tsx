@@ -183,7 +183,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
       question: "Credit card settlement ke baad No Dues Certificate (NDC) kab milta hai?",
       answer: (
         <p>
-          RBI Circular RBI/2023-24/60 ke anusar, full settlement payment jama hone ke <strong>30 calendar days</strong> ke andar bank ko formal No Dues Certificate (NDC) issue karna aur credit bureaus ko update karna anivarya hai. Yadi bank 30 din mein NDC deliver nahi karta, toh borrower ko per day <strong>₹5,000</strong> ka statutory compensation claim karne ka adhikar hai.
+          Credit card ya unsecured loan settlement ke baad No Dues Certificate (NDC) issue karne ki <strong>koi RBI-mandated timeline nahi hai</strong>. Payment se pehle written settlement letter lein, final payment ke baad written closure confirmation ya NDC maangein, aur apni credit report check karein. RBI Circular RBI/2023-24/60 (30 din, lender ki wajah se deri par ₹5,000 per day compensation) sirf secured loans ke original property documents wapas karne par lagu hota hai, NDC par nahi.
         </p>
       )
     }
@@ -263,7 +263,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -369,7 +369,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                   <span>Statutory Civil Reality: Supreme Court Jurisprudence</span>
                 </div>
                 <p className="text-xs sm:text-sm text-amber-950 leading-relaxed">
-                  Under established judicial precedents from the Hon&apos;ble Supreme Court of India, genuine inability to repay an unsecured financial debt does not constitute criminal breach of trust (Section 405/406 IPC) or cheating (Section 415/420 IPC). In the absence of established fraudulent intent at the inception of credit facility issuance, non-payment of credit card bills remains exclusively an actionable civil claim for recovery.
+                  Under established judicial precedents from the Hon&apos;ble Supreme Court of India, genuine inability to repay an unsecured financial debt does not constitute criminal breach of trust (Section 316(2) BNS, formerly Section 406 IPC) or cheating (Section 318(4) BNS, formerly Section 420 IPC). In the absence of established fraudulent intent at the inception of credit facility issuance, non-payment of credit card bills remains exclusively an actionable civil claim for recovery.
                 </p>
               </div>
             </section>
@@ -663,7 +663,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                If recovery agents violate these statutory directives, borrowers can initiate immediate legal recourse: (1) Serving a formal legal Cease-and-Desist Notice drafted by banking advocates to the bank&apos;s Managing Director and Principal Nodal Officer; (2) Filing an official grievance on the RBI Integrated Ombudsman portal (cms.rbi.org.in); and (3) Filing an administrative complaint under Section 503/506 IPC if criminal intimidation occurs.
+                If recovery agents violate these statutory directives, borrowers can initiate immediate legal recourse: (1) Serving a formal legal Cease-and-Desist Notice drafted by banking advocates to the bank&apos;s Managing Director and Principal Nodal Officer; (2) Filing an official grievance on the RBI Integrated Ombudsman portal (cms.rbi.org.in); and (3) Filing an administrative complaint under Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC) if criminal intimidation occurs.
               </p>
             </section>
 
@@ -730,7 +730,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 <span>8. Debt Haircut Valuation &amp; Negotiation</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                How One-Time Settlement (OTS) Works: Unlocking 60%–70% Debt Haircuts Under RBI Frameworks
+                How One-Time Settlement (OTS) Works: Negotiating Debt Haircuts Under RBI Frameworks
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A One-Time Settlement (OTS) is a legally binding compromise resolution executed under the Reserve Bank of India&apos;s <em>Framework for Compromise Settlements and Technical Write-offs</em> (RBI/2023-24/40). When a credit card balance transitions into a Doubtful Asset or Technical Write-off on the bank&apos;s balance sheet, the bank&apos;s internal Credit Risk Committee evaluates the asset through a Net Present Value (NPV) recovery lens.
@@ -778,7 +778,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 <span>9. Forensic Settlement Validation</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Sanction Letter Forensics: Essential Checkpoints &amp; Guaranteed ₹0 NDC Delivery
+                Sanction Letter Forensics: Essential Checkpoints &amp; ₹0 NDC Follow-up
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Thousands of borrowers fall victim to collection agency scams where recovery tele-callers make verbal settlement promises, accept partial payments, and credit the money as regular interest payments without closing the account. To ensure complete legal closure, every settlement must satisfy rigorous forensic standards:
@@ -818,10 +818,10 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 <div className="p-4 rounded-xl border border-slate-200 bg-white shadow-sm">
                   <h4 className="font-bold text-slate-900 text-sm mb-1.5 flex items-center gap-2">
                     <Check className="w-4 h-4 text-[#1F5EFF]" />
-                    <span>30-Day Mandatory NDC Delivery</span>
+                    <span>Written NDC Confirmation</span>
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under <strong>RBI Circular RBI/2023-24/60</strong>, the bank is statutorily bound to deliver a formal No Dues Certificate (NDC) within 30 calendar days of payment, subject to a ₹5,000 per day compensation penalty for non-compliance.
+                    For credit cards and other unsecured loans, there is no RBI-mandated timeline for a No Dues Certificate (NDC). Ask for a written closure confirmation or NDC after the final payment and check your credit report. (<strong>RBI Circular RBI/2023-24/60</strong> covers only the return of original property documents on secured loans.)
                   </p>
                 </div>
               </div>
@@ -936,7 +936,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Official Portal for Filing Recovery Agent Harassment Complaints
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Official Portal for Filing Recovery Agent Harassment Complaints
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1053,7 +1053,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has advised on over 1,500+ successful unsecured credit card and personal loan compromise settlements across HDFC Bank, SBI Cards, ICICI Bank, Axis Bank, and Kotak Mahindra Bank. He specializes in credit card debt restructuring, anti-harassment defense, and borrower representation under RBI Master Directions.
+                Ashish has advised on unsecured credit card and personal loan compromise settlements across HDFC Bank, SBI Cards, ICICI Bank, Axis Bank, and Kotak Mahindra Bank. He specializes in credit card debt restructuring, anti-harassment defense, and borrower representation under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1083,7 +1083,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 Trapped in 42% Card Interest?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Halt aggressive recovery tele-calling and exponential finance charges immediately. Let our seasoned banking advocates audit your card statements, defend legal notices, negotiate directly with the bank credit committee, and secure up to 60%–70% debt waivers with authentic stamped sanction letters.
+                Halt aggressive recovery tele-calling and exponential finance charges immediately. Let our seasoned banking advocates audit your card statements, defend legal notices, negotiate directly with the bank credit committee, and seek debt waivers backed by authentic stamped sanction letters. Outcomes depend on the lender and your case.
               </p>
               <Link
                 href="/contact"
@@ -1121,7 +1121,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is delivered and credit bureau records update to ₹0.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking of your No Dues Certificate request and credit bureau update to ₹0 after the final payment.
                   </span>
                 </li>
               </ul>

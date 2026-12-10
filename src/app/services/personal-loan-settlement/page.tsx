@@ -40,46 +40,8 @@ export default function PersonalLoanSettlementPage() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Services",
-            "item": "https://www.settleloans.in/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
             "name": "Personal Loan Settlement",
             "item": "https://www.settleloans.in/services/personal-loan-settlement"
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/services/personal-loan-settlement#service",
-        "name": "Personal Loan Settlement",
-        "description": "Professional negotiation service to settle unsecured personal loans for a reduced lump sum amount.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karthik Nair" },
-            "datePublished": "2024-01-10",
-            "reviewBody": "My personal loan of 15 lakhs was settling for 6.5 lakhs. Best service for handling bank managers.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepa Francis" },
-            "datePublished": "2023-12-15",
-            "reviewBody": "Saved me from a legal notice. Highly professional team.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       },
@@ -89,20 +51,10 @@ export default function PersonalLoanSettlementPage() {
         "headline": "Personal Loan Debt Relief & Settlement: The Complete Guide",
         "description": "A comprehensive guide on how to settle personal loans in India, including RBI guidelines, legal risks like Section 138, and the settlement process.",
         "image": "https://www.settleloans.in/hero/settlement.png",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans团队"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-01",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/services/personal-loan-settlement#webpage" }
       },
       {
@@ -195,17 +147,12 @@ export default function PersonalLoanSettlementPage() {
         <aside className="hidden lg:block w-1/5 min-w-[240px] relative">
           <TableOfContents 
             items={[
-               { id: "introduction", title: "Introduction" },
-               { id: "the-trap-explained", title: "The Debt Trap" },
                { id: "rbi-guidelines", title: "RBI Guidelines" },
-               { id: "settlement-process", title: "Settlement Process" },
                { id: "settlement-vs-bankruptcy", title: "Settlement vs Insolvency" },
                { id: "scams-to-avoid", title: "Common Scams" },
                { id: "diy-vs-professional", title: "DIY vs Professional" },
-               { id: "consequences-benefits", title: "Pros & Cons" },
                { id: "life-after-settlement", title: "Rebuilding Life" },
                { id: "tax-implications", title: "Tax Implications" },
-               { id: "success-stories", title: "Success Stories" },
                { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -503,7 +450,7 @@ export default function PersonalLoanSettlementPage() {
                  <div className="bg-emerald-50 rounded-t-xl p-4 border-b border-emerald-100 font-bold text-center text-emerald-800">WHY SETTLE</div>
                  <div className="bg-white border border-emerald-100 rounded-b-xl p-6 shadow-sm h-full">
                    <ul className="space-y-4">
-                     {["Immediate end to daily harassment calls", "Avoid Criminal Charges (Sec 138) and Court Visits", "Save 30-50% on the total outstanding debt", "Closure of the loan account in 2-3 months", "Regain focus on career and family"].map((item, i) => (
+                     {["Immediate end to daily harassment calls", "Avoid Criminal Charges (Sec 138) and Court Visits", "Negotiate a lower settlement amount (it depends on your case and is never guaranteed)", "Closure of the loan account in 2-3 months", "Regain focus on career and family"].map((item, i) => (
                        <li key={i} className="flex items-start text-sm text-gray-700">
                          <span className="text-emerald-500 mr-2 font-bold mt-0.5">
                            <FontAwesomeIcon icon={faCheck} className="w-4 h-4" />
@@ -553,64 +500,8 @@ export default function PersonalLoanSettlementPage() {
              </div>
           </div>
 
-          <h2 id="reviews" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Client Success Stories</h2>
-          <div className="grid md:grid-cols-2 gap-6 not-prose">
-            {[
-              { 
-                name: "Karthik Nair", 
-                loc: "Chennai", 
-                loan: "HDFC Personal Loan: ₹15L", 
-                res: "Settled: ₹6.5L", 
-                story: "After my business loss, I couldn't pay the EMI of 35k. The harassment was unbearable. They threatened to visit my new workplace. SettleLoans stepped in and handled the legal notices. They dragged the negotiation for 4 months but finally closed it for 6.5L. I can finally sleep."
-              },
-              { 
-                name: "Deepa Francis", 
-                loc: "Kerala", 
-                loan: "ICICI Personal Loan: ₹8L", 
-                res: "Settled: ₹3.2L", 
-                story: "I was terrified of the arbitration notice. I thought I would go to jail. The team explained my rights and replied to the notice. They negotiated a deal where I paid in 3 installments. Highly professional and empathetic team."
-              },
-               { 
-                name: "Rohan Gupta", 
-                loc: "Noida", 
-                loan: "Axis Bank Loan: ₹12L", 
-                res: "Settled: ₹5.8L", 
-                story: "I had a medical emergency that wiped out my savings. The bank was refusing to listen. SettleLoans helped me document my medical hardship properly. The rigorous documentation forced the bank to accept my OTS offer."
-              },
-               { 
-                name: "Ananya Roy", 
-                loc: "Kolkata", 
-                loan: "Bajaj Finance: ₹5L", 
-                res: "Settled: ₹2.1L", 
-                story: "The recovery agents were very aggressive. SettleLoans set up call forwarding for me. The peace of mind was worth every penny. I settled specifically to stop the calls and it worked instantly."
-              }
-            ].map((review, i) => (
-              <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                <div className="flex items-center mb-4">
-                   <div className="w-10 h-10 rounded-full bg-[var(--color-section-light)] flex items-center justify-center font-bold text-[var(--color-primary)] mr-3">{review.name.charAt(0)}</div>
-                   <div><h3 className="font-bold text-[var(--color-text-hero)]">{review.name}</h3><p className="text-xs text-[var(--color-text-muted)]">{review.loc}</p></div>
-                   <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                   </div>
-                </div>
-                 <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                  <span className="block text-red-600 mb-1 flex items-center">
-                    <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                    {review.loan}
-                  </span>
-                  <span className="block text-green-600 font-bold flex items-center">
-                    <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                    {review.res}
-                  </span>
-                </div>
-                <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-              </div>
-            ))}
-          </div>
+          
+          
 
 
           <h2 id="tax-implications" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Tax Implications of Loan Waiver</h2>

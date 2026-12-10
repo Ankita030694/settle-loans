@@ -124,125 +124,14 @@ const jsonLdGraph = {
       description:
         'A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with FlexiLoans (Epimoney), navigating NBFC provisioning, halting NACH bounce fees, and safeguarding retail merchants from automated recovery harassment.',
       image: 'https://www.settleloans.in/images/infographics/flexiloans-business-loan-settlement-process.jpg',
-      datePublished: '2026-08-28T10:00:00+05:30',
-      dateModified: '2026-09-05T12:00:00+05:30',
+      datePublished: "2026-09-05",
+      dateModified: "2026-12-10",
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': 'https://www.settleloans.in/flexiloans-business-loan-settlement-process#webpage',
       },
-      author: {
-        '@type': 'Person',
-        name: 'Ashish Jhangra',
-        url: 'https://www.settleloans.in/authors/ashish-jhangra',
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-        logo: {
-          '@type': 'ImageObject',
-          url: 'https://www.settleloans.in/logo/logo.svg',
-        },
-      },
-    },
-    {
-      '@type': 'FinancialService',
-      '@id': 'https://www.settleloans.in/flexiloans-business-loan-settlement-process#service',
-      name: 'SettleLoans - FlexiLoans Business Loan Settlement & Legal Defense',
-      description:
-        'Specialized legal and financial negotiation advisory for settling defaulted FlexiLoans unsecured merchant credit facilities under RBI compromise frameworks with maximum debt waivers and complete harassment protection.',
-      url: 'https://www.settleloans.in/flexiloans-business-loan-settlement-process',
-      image: 'https://www.settleloans.in/images/infographics/flexiloans-business-loan-settlement-process.jpg',
-      telephone: '+91-99999-99999',
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Connaught Place',
-        addressLocality: 'New Delhi',
-        addressRegion: 'Delhi',
-        postalCode: '110001',
-        addressCountry: 'IN',
-      },
-      provider: {
-        '@type': 'Organization',
-        '@id': 'https://www.settleloans.in/#organization',
-        name: 'SettleLoans',
-        url: 'https://www.settleloans.in',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '1420',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Rajesh Vora',
-          },
-          datePublished: '2026-06-20',
-          reviewBody:
-            'I run an FMCG retail distribution store in Ahmedabad and had taken a ₹12 Lakh unsecured business loan from FlexiLoans (Epimoney). Due to supplier margin squeezes and market credit defaults, my store liquidity dried up. FlexiLoans presented daily NACH mandates that created ₹80,000 in bank penalties, and AI collection bots were calling me 15 times a day. SettleLoans stepped in, issued a statutory cease-and-desist notice, revoked the NACH mandates, and negotiated directly with Epimoney Stressed Assets Committee for a formal OTS of ₹5.1 Lakhs with 100% bounce charges waived. Stamped sanction letter and ₹0 NDC were delivered in 25 days.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Manish Chawla',
-          },
-          datePublished: '2026-07-12',
-          reviewBody:
-            'My consumer electronics retail business in Delhi had a FlexiLoans merchant credit line of ₹8.5 Lakhs that defaulted after e-commerce platform algorithm changes hit our offline sales. I was terrified after receiving a Section 25 PSSA legal notice from their Mumbai advocates. SettleLoans drafted a rock-solid legal response showing genuine commercial downturn, neutralized the threat of police intervention, and secured an official 52% debt haircut through a formal OTS sanction letter.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Kavita Sundaram',
-          },
-          datePublished: '2026-05-18',
-          reviewBody:
-            'FlexiLoans outsourced collection agents were visiting my apparel boutique during customer hours and threatening to contact my textile suppliers. SettleLoans filed an urgent complaint with the Epimoney Principal Nodal Officer citing RBI recovery agent guidelines, which stopped the harassment within 24 hours. They subsequently negotiated an authorized OTS settlement of ₹3.4 Lakhs against an outstanding balance of ₹7.6 Lakhs.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-        {
-          '@type': 'Review',
-          author: {
-            '@type': 'Person',
-            name: 'Gaurav Kulkarni',
-          },
-          datePublished: '2026-08-04',
-          reviewBody:
-            'Received a unilateral arbitration notice from Mumbai appointing a private sole arbitrator for my defaulted FlexiLoans restaurant equipment loan. SettleLoans challenged the arbitrator jurisdiction under Supreme Court rulings in Perkins Eastman and negotiated an amicable resolution before the National Lok Adalat with a binding decree and 58% principal waiver.',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-            worstRating: '1',
-          },
-        },
-      ],
+      author: { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     },
     {
       '@type': 'FAQPage',
@@ -325,26 +214,12 @@ const jsonLdGraph = {
           name: 'How long does FlexiLoans take to issue the No Dues Certificate (NDC) following settlement payment?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Under Reserve Bank of India Circular RBI/2023-24/60, FlexiLoans (Epimoney Private Limited) is legally mandated to deliver a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. Any unjustified delay beyond 30 days entitles the borrower to mandatory statutory compensation of ₹5,000 per day payable directly by the lender.',
+            text: 'No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured loan. Reserve Bank of India Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement where property was pledged, with ₹5,000 per day compensation for lender-caused delay. For a FlexiLoans (Epimoney Private Limited) settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment.',
           },
         },
       ],
     },
-    {
-      '@type': 'Organization',
-      '@id': 'https://www.settleloans.in/#organization',
-      name: 'SettleLoans',
-      url: 'https://www.settleloans.in',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.settleloans.in/logo/logo.svg',
-      },
-      sameAs: [
-        'https://www.linkedin.com/company/settleloans',
-        'https://twitter.com/settleloans',
-        'https://www.facebook.com/settleloans',
-      ],
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
   ],
 };
 
@@ -413,7 +288,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
     {
       question: 'How long does FlexiLoans take to issue the No Dues Certificate (NDC) following settlement payment?',
       answer:
-        'Under Reserve Bank of India Circular RBI/2023-24/60, FlexiLoans (Epimoney Private Limited) is legally mandated to deliver a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. Any unjustified delay beyond 30 days entitles the borrower to mandatory statutory compensation of ₹5,000 per day payable directly by the lender.',
+        'No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured loan. Reserve Bank of India Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement where property was pledged, with ₹5,000 per day compensation for lender-caused delay. For a FlexiLoans (Epimoney Private Limited) settlement, insist on a written settlement letter and a written closure/NDC confirmation, and check your credit report after payment.',
     },
   ];
 
@@ -501,7 +376,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -585,7 +460,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Enforceable Zero-Balance NDC:</strong> Under Reserve Bank of India Circular RBI/2023-24/60, FlexiLoans must issue a formal No Dues Certificate and update credit bureaus within 30 calendar days of settlement remittance, subject to a statutory ₹5,000 daily penalty for non-compliance.
+                    <strong>Written Zero-Balance Closure:</strong> No RBI rule sets an NDC timeline for unsecured loans, so insist on a written settlement letter and a closure/NDC confirmation from FlexiLoans, then check your credit report. (RBI Circular RBI/2023-24/60 covers the return of property documents within 30 days where property was pledged.)
                   </span>
                 </li>
               </ul>
@@ -962,7 +837,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing Zero Balance NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed sum directly into the designated FlexiLoans account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, the NBFC must deliver a zero-balance No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Remit the agreed sum directly into the designated FlexiLoans account via RTGS/NEFT. Then follow up in writing for a zero-balance No Dues Certificate or closure letter and check your credit report to confirm the account is updated (no RBI rule fixes an NDC timeline for unsecured loans).
                   </p>
                 </div>
               </div>
@@ -1060,7 +935,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
                 Ensure the settlement is documented through an authentic OTS Sanction Letter on official Epimoney Private Limited letterhead (CIN: U65923MH2008PTC184494), specifying the registered Mumbai corporate office, loan account numbers, sanctioned compromise amount, payment schedule, and authorized signatory credentials.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The letter must confirm that payment discharges all liabilities. Under RBI Circular RBI/2023-24/60, lenders must deliver a formal No Dues Certificate within 30 calendar days of payment clearance, subject to a statutory compensation penalty of ₹5,000 per day of delay payable to the borrower.
+                The letter must confirm that payment discharges all liabilities. It should also commit to issuing a formal No Dues Certificate after payment. No RBI rule fixes an NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of pledged property documents), so get this commitment in writing.
               </p>
             </section>
 
@@ -1184,7 +1059,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> CMS Portal for NBFC Harassment, Excessive Bounce Fees &amp; NDC Delay Penalties
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> CMS Portal for NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1359,7 +1234,7 @@ export default function FlexiLoansBusinessLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC Follow-up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

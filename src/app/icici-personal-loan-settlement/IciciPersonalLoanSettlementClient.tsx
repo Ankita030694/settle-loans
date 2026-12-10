@@ -184,7 +184,7 @@ export default function IciciPersonalLoanSettlementClient() {
       question: "How long does ICICI Bank take to issue the No Dues Certificate?",
       answer: (
         <p>
-          Under <strong>RBI Circular RBI/2023-24/60</strong>, ICICI Bank must issue the ₹0 No Dues Certificate within <strong>30 calendar days</strong> of settlement payment. Delays mandate statutory relief of <strong>₹5,000 per day</strong> to the borrower.
+          For an unsecured personal loan there is <strong>no RBI-mandated timeline</strong> for ICICI Bank to issue the ₹0 No Dues Certificate. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final payment, and check your credit report. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
         </p>
       )
     }
@@ -248,7 +248,7 @@ export default function IciciPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on an ICICI Bank personal loan or credit card? Learn ICICI&apos;s internal OTS provisioning rules, how to stop collection harassment, and how to negotiate up to a 60% legal debt waiver.
+            Defaulted on an ICICI Bank personal loan or credit card? Learn ICICI&apos;s internal OTS provisioning rules, how to stop collection harassment, and how a legal debt waiver is negotiated.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -259,7 +259,7 @@ export default function IciciPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -323,7 +323,7 @@ export default function IciciPersonalLoanSettlementClient() {
                 <span>ICICI Quick Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                ICICI accounts past 90 days default enter NPA status. Direct talks with Central SARB bypass collection markups, securing 40%–65% debt waivers.
+                ICICI accounts past 90 days default enter NPA status. Direct talks with Central SARB bypass collection markups and can support a larger debt waiver, depending on your case.
               </p>
             </div>
           </aside>
@@ -628,7 +628,7 @@ export default function IciciPersonalLoanSettlementClient() {
                     Submitting the Formal Proposal
                   </h3>
                   <p className="text-slate-600 text-xs leading-relaxed">
-                    Submit a formal OTS petition citing RBI directives, detailing hardship events, and anchoring an opening offer at 25%–35% of ledger dues to secure 40%–55% final approvals.
+                    Submit a formal OTS petition citing RBI directives, detailing hardship events, and anchoring an opening offer at 25%–35% of ledger dues to negotiate toward a final approval.
                   </p>
                 </div>
 
@@ -658,7 +658,7 @@ export default function IciciPersonalLoanSettlementClient() {
                     Remittance &amp; ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-xs leading-relaxed">
-                    Remit funds directly into your ICICI loan account. Under RBI Circular RBI/2023-24/60, the bank must deliver your ₹0 No Dues Certificate and update bureaus within 30 days.
+                    Remit funds directly into your ICICI loan account. There is no RBI-mandated NDC timeline for unsecured loans, so get a written closure confirmation or ₹0 No Dues Certificate from ICICI Bank and check your credit report.
                   </p>
                 </div>
               </div>
@@ -745,7 +745,7 @@ export default function IciciPersonalLoanSettlementClient() {
                 To guarantee legal validity, verify that the sanction letter is printed on official ICICI Bank stationery featuring corporate watermarks, retail asset branch details, and the signature and employee code of an authorized officer.
               </p>
               <p className="text-slate-700 leading-relaxed mb-3 text-sm md:text-base">
-                The letter must explicitly stipulate that the agreed sum constitutes full and final satisfaction of all claims, permanently extinguishing residual dues. Under <strong>RBI Circular RBI/2023-24/60</strong>, ICICI Bank must issue the ₹0 No Dues Certificate within 30 calendar days, with statutory relief of ₹5,000 per day payable for operational delays.
+                The letter must explicitly stipulate that the agreed sum constitutes full and final satisfaction of all claims, permanently extinguishing residual dues. It should also commit to issuing a ₹0 No Dues Certificate after the final payment, because there is no RBI-mandated NDC timeline for unsecured loans (<strong>RBI Circular RBI/2023-24/60</strong> covers only the return of original property documents on secured loans).
               </p>
             </section>
 
@@ -880,7 +880,7 @@ export default function IciciPersonalLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 transition-colors"
                   >
-                    <strong>RBI Integrated Ombudsman (2021):</strong> Portal for Dispute Redressal
+                    <strong>RBI Integrated Ombudsman Scheme (2026, in force from 1 July 2026):</strong> Portal for Dispute Redressal
                   </a>
                 </li>
                 <li className="flex items-start gap-1.5">
@@ -935,13 +935,13 @@ export default function IciciPersonalLoanSettlementClient() {
                   Lok Adalat Notice
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1 px-2.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-[11px] font-semibold transition-all border border-slate-200"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1 px-2.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-[11px] font-semibold transition-all border border-slate-200"
                 >
                   SBI Loan Settlement
@@ -990,7 +990,7 @@ export default function IciciPersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-[11px] text-slate-600 leading-relaxed mb-2.5">
-                Ashish has led 1,200+ bank compromise talks across ICICI, HDFC, and SBI under RBI Master Directions.
+                Ashish has led bank compromise talks across ICICI, HDFC, and SBI under RBI Master Directions.
               </p>
               <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold">
                 <Link
@@ -1056,7 +1056,7 @@ export default function IciciPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-1.5">
                   <Check className="w-3 h-3 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> End-to-end tracking until your No Dues Certificate is delivered.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your No Dues Certificate request after the final payment.
                   </span>
                 </li>
               </ul>

@@ -50,35 +50,11 @@ export default function EmiNotPaidPage() {
                 "@id": "https://www.settleloans.in/what-happens-if-loan-emi-not-paid#article",
                 "headline": "What Happens if Loan EMI Not Paid? A Complete Legal and Financial Breakdown",
                 "description": "An exhaustive 4500+ word audit of everything that happens from the first day of default to the final legal resolution in the Indian banking system.",
-                "author": { "@type": "Organization", "name": "SettleLoans Financial Intelligence Unit" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-happens-if-loan-emi-not-paid#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/what-happens-if-loan-emi-not-paid#product",
-                "name": "EMI Default Legal Assistance",
-                "description": "Professional legal and strategy support for borrowers facing loan EMI defaults and recovery harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "8450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh K." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "I was terrified after my third missed EMI. This guide helped me understand my rights against harassment and the legal timelines. I managed to restructure my loan instead of losing my collateral.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -160,7 +136,6 @@ export default function EmiNotPaidPage() {
                                     { id: "remedies", title: "Pre-Default Remedies" },
                                     { id: "secured-vs-unsecured", title: "Secured vs Unsecured Default" },
                                     { id: "settlement-link", title: "The Road to Settlement" },
-                                    { id: "success-stories", title: "Recovery Case Studies" },
                                     { id: "faqs", title: "Urgent FAQ's" }
                                 ]}
                             />
@@ -354,41 +329,7 @@ export default function EmiNotPaidPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter">Default to Recovery: Real Cases</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Sandeep V.",
-                                        type: "Unsecured Personal Loan",
-                                        amount: "₹18 Lakhs",
-                                        status: "NPA (120 Days)",
-                                        story: "Sandeep lost his IT job. After 4 months of default, the debt with penalties was 21 Lakhs. We helped him represent a hardship case. He settled for 6 Lakhs as a one-time payment using his PF withdrawal."
-                                    },
-                                    {
-                                        name: "Anjali D.",
-                                        type: "Business Loan (Mortgaged)",
-                                        amount: "₹85 Lakhs",
-                                        status: "Sec 13(2) Notice",
-                                        story: "Anjali's business suffered post-pandemic. The bank issued a possession notice. We found an error in their NPA date calculation. Using that leverage, we negotiated an 18-month EMI extension instead of a seizure."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-red-50 text-red-700 px-2 py-1 rounded">STAGE: {review.status}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4">Urgent Defaulter FAQ's</h2>

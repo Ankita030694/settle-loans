@@ -53,20 +53,10 @@ export default function EligibilityCheckerPage() {
         "@id": "https://www.settleloans.in/faqs/eligibility-checker-for-loan-settlement#article",
         "headline": "Loan Settlement Eligibility Checker: Do You Qualify?",
         "description": "A comprehensive guide and checklist to determine if you are eligible for a one-time loan settlement with banks in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-20",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/eligibility-checker-for-loan-settlement#webpage" }
       },
       {
@@ -88,31 +78,6 @@ export default function EligibilityCheckerPage() {
               "@type": "Answer",
               "text": "Yes. If your current salary cannot cover the EMIs and your living expenses, you are eligible. We prove this with a cash flow statement."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/eligibility-checker-for-loan-settlement#service",
-        "name": "Loan Settlement Eligibility Assessment",
-        "description": "Detailed assessment tool to check qualification for bank loan settlement.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1120"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Suresh Raina" },
-            "datePublished": "2024-01-05",
-            "reviewBody": "Clear and concise eligibility criteria. Helped me realize I was a perfect candidate for settlement due to my job loss.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       }
@@ -548,7 +513,7 @@ export default function EligibilityCheckerPage() {
                <div className="bg-white p-5 rounded-lg border-l-4 border-red-500 shadow-sm">
                   <h4 className="font-bold text-gray-900">3. Fraudulent Documents</h4>
                   <p className="text-sm text-gray-600 mt-1">
-                     If your original loan application contained fake salary slips, forged IT returns, or fake address proof, settlement is off the table. You may face fraud charges under IPC sections.
+                     If your original loan application contained fake salary slips, forged IT returns, or fake address proof, settlement is off the table. You may face fraud charges under the cheating and forgery provisions of the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC from 1 July 2024.
                   </p>
                </div>
                <div className="bg-white p-5 rounded-lg border-l-4 border-red-500 shadow-sm">

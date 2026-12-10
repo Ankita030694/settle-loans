@@ -193,7 +193,7 @@ export default function PersonalLoanSettlementVsClosureClient() {
       question: "What should I do if my bank reports 'Written Off' instead of 'Settled' after I paid the OTS?",
       answer: (
         <p>
-          This is an actionable reporting violation. You should first raise an online <strong>CIBIL Dispute</strong> attaching your OTS Sanction Letter, bank payment UTR receipt, and No Dues Certificate. If the lending bank fails to rectify the bureau status to &quot;Settled&quot; with a ₹0 balance within 30 days, file an immediate complaint with the <strong>RBI Banking Ombudsman</strong> under the Reserve Bank - Integrated Ombudsman Scheme, 2021.
+          This is an actionable reporting violation. You should first raise an online <strong>CIBIL Dispute</strong> attaching your OTS Sanction Letter, bank payment UTR receipt, and No Dues Certificate. If the lending bank fails to rectify the bureau status to &quot;Settled&quot; with a ₹0 balance within 30 days, file a complaint with the <strong>RBI Ombudsman</strong> on cms.rbi.org.in under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026).
         </p>
       )
     }
@@ -289,7 +289,7 @@ export default function PersonalLoanSettlementVsClosureClient() {
             <div className="hidden sm:block text-white/30">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-[#1F5EFF]" />
-              <span>Updated: August 19, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -797,7 +797,7 @@ export default function PersonalLoanSettlementVsClosureClient() {
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
                   <span>
-                    <strong>Key Takeaway:</strong> Controlled score drop &bull; 100% Legal Protection &bull; Option to Convert Settled to Closed later.
+                    <strong>Key Takeaway:</strong> Controlled score drop &bull; Legal Protection &bull; Option to Convert Settled to Closed later.
                   </span>
                 </div>
                 <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
@@ -1197,7 +1197,7 @@ export default function PersonalLoanSettlementVsClosureClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal legal representations served to banks under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal legal representations served to banks under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1209,7 +1209,7 @@ export default function PersonalLoanSettlementVsClosureClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

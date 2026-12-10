@@ -124,120 +124,14 @@ const jsonLdGraph = {
       "headline": "DRT Loan Settlement Process in India: High-Ticket Legal Procedure, OA Defense & DRT-Supervised OTS Guide",
       "description": "An exhaustive legal guide on navigating Debt Recovery Tribunal (DRT) cases in India for loans over ₹20 Lakhs. Explains Section 19 RDB Act claims, SARFAESI parallel actions, interim stay applications, banking NPA provisioning formulas, and securing binding Consent Orders.",
       "image": "https://www.settleloans.in/images/infographics/drt-loan-settlement-process.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/drt-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/drt-loan-settlement-process#service",
-      "name": "SettleLoans - DRT Legal Defense & High-Value Loan Settlement Advisory",
-      "description": "Specialized legal representation and institutional talks services for borrowers facing Debt Recovery Tribunal (DRT) summons, Original Applications (OA), SARFAESI possession notices, and high-value loan recovery suits exceeding ₹20 Lakhs across India.",
-      "url": "https://www.settleloans.in/drt-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/drt-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajendra Prasad Singhania"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "State Bank of India filed an Original Application (OA) before DRT-1 Delhi claiming ₹1.45 Crores after my manufacturing plant faced severe supply chain collapse. The bank simultaneously issued a Section 13(4) SARFAESI physical possession notice. The senior advocates at SettleLoans filed a Securitisation Application along with an urgent interim stay petition. They audited the bank ledgers, identified illegal penal compounding, and negotiated directly with the Stressed Asset Resolution Branch. The DRT approved a formal Consent Order settling the entire debt for ₹68 Lakhs with a 120-day repayment schedule.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Kulkarni"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Bank of Baroda started recovery cases before DRT Mumbai demanding ₹48 Lakhs on an unsecured business credit line. I was terrified of ex-parte attachment orders against my residential flat. SettleLoans advocates entered an immediate vakalatnama, submitted a robust Written Statement citing RBI prudential norms, and established genuine economic distress. The Presiding Officer directed both parties to explore conciliation, resulting in a sanctioned OTS of ₹22 Lakhs and a complete quashing of the OA.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Reddy"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Received a DRT summons from Canara Bank in Bengaluru for ₹82 Lakhs. SettleLoans represented us before the tribunal, proved that the bank failed to credit earlier margin money deposits, and halted the Recovery Officer from issuing asset attachment warrants. Their strategic handling forced the Zonal Head to approve a 52% principal waiver through an official DRT compromise order.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Naveen Chhabra"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Punjab National Bank approached DRT Chandigarh after our trading firm suffered heavy inventory losses. The bank was threatening immediate auction of mortgaged commercial premises. SettleLoans advocates filed a Section 17 SA, challenged the circle valuation report, and secured an interim stay. Within ninety days, we executed an OTS settlement for ₹34 Lakhs against an outstanding claim of ₹71 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -309,10 +203,10 @@ const jsonLdGraph = {
         },
         {
           "@type": "Question",
-          "name": "What is the statutory timeline for the bank to issue a No Dues Certificate after DRT settlement?",
+          "name": "What is the timeline for the bank to return documents and issue a No Dues Certificate after DRT settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all scheduled commercial banks and NBFCs must deliver the original property title documents and issue a formal No Dues Certificate (NDC) within 30 calendar days of receiving the final settlement tranche. Any unjustified delay mandates the bank to pay ₹5,000 per day in statutory relief."
+            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs must return original property documents within 30 days of full repayment or settlement, and pay ₹5,000 per day for delay caused by the lender. The circular does not set a timeline for a No Dues Certificate (NDC), so make a written NDC or closure letter part of the settlement terms and check your credit report afterwards."
           }
         },
         {
@@ -325,21 +219,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -433,7 +313,7 @@ export default function DRTLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -511,7 +391,7 @@ export default function DRTLoanSettlementProcessPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Judicially Binding Consent Orders:</strong> An advocate-negotiated One Time Settlement (OTS) endorsed by the Presiding Officer permanently extinguishes lender claims and guarantees delivery of title deeds with zero remaining liability.</span>
+                  <span><strong>Judicially Binding Consent Orders:</strong> An advocate-negotiated One Time Settlement (OTS) recorded by the Presiding Officer binds both sides to its terms, including closure of the lender's claims and return of title deeds.</span>
                 </li>
               </ul>
             </div>
@@ -850,10 +730,10 @@ export default function DRTLoanSettlementProcessPage() {
             {/* Section 8: Remittance, ₹0 NDC & Credit Recovery */}
             <section id="remittance-rbi-ndc-cibil-recovery" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Loan Remittance, RBI ₹0 NDC Mandate & CIBIL Repair
+                8. Loan Remittance, Document Return, ₹0 NDC & CIBIL Repair
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Following the execution of the DRT Consent Order and completion of the agreed settlement remittance, the final imperative is securing unassailable closure records and managing credit score recovery. Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all regulated lending institutions must adhere to strict post-settlement timelines.
+                Following the execution of the DRT Consent Order and completion of the agreed settlement remittance, the final imperative is securing unassailable closure records and managing credit score recovery. Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans, 13 September 2023), regulated lenders must follow strict timelines for returning property documents.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
@@ -862,7 +742,7 @@ export default function DRTLoanSettlementProcessPage() {
                   <span>Mandatory 30-Day Document Return &amp; ₹5,000/Day Penalty</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Banks are legally obligated to return all original movable and immovable property title deeds and issue an official No Dues Certificate (NDC) within <strong>30 calendar days</strong> of receiving full settlement remittance. Failure to release documents within this period obligates the bank to compensate the borrower at a statutory rate of <strong>₹5,000 per day of delay</strong>.
+                  Banks are legally obligated to return all original movable and immovable property documents within <strong>30 days</strong> of full repayment or settlement. A delay caused by the bank obliges it to compensate the borrower at <strong>₹5,000 per day of delay</strong>. The circular does not set a No Dues Certificate (NDC) timeline, so get the NDC commitment in writing.
                 </p>
               </div>
 
@@ -1027,7 +907,7 @@ export default function DRTLoanSettlementProcessPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm sm:col-span-2"
                 >
-                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Release of Property Documents &amp; NDC Mandate)</span>
+                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Release of Property Documents on Repayment/Settlement)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
               </div>

@@ -55,21 +55,11 @@ export default function SecuredVsUnsecuredPage() {
                 "@id": "https://www.settleloans.in/faqs/settling-secured-vs-unsecured-loans-india#article",
                 "headline": "Can I settle a secured loan like a home loan or only unsecured loan?",
                 "description": "Deep dive into the feasibility of settling secured debts like home loans and LAP versus unsecured debts like credit cards. Learn about the role of the SARFAESI Act.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Credit Research"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-20",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -154,30 +144,6 @@ export default function SecuredVsUnsecuredPage() {
                             "@type": "Answer",
                             "text": "Always prioritize settling unsecured loans (Credit Cards/Personal Loans) first if you have limited funds. This stops the high-interest growth. For secured loans, focus on 'regularization' (paying back EMIs) instead of settlement to save your asset."
                         }
-                    }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/settling-secured-vs-unsecured-loans-india#service",
-                "name": "Collateral Debt Advisory",
-                "description": "Strategic advisory for borrowers facing defaults on both secured (Property/Vehicle) and unsecured (Credit Card/PL) debts in India.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.95",
-                    "reviewCount": "1520"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikash Malhotra" },
-                        "datePublished": "2024-10-05",
-                        "reviewBody": "SettleLoans helped me realize that I should regularize my Home Loan while settling my Credit Cards. Their advice on secured vs unsecured balance saved my house.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
                     }
                 ]
             }
@@ -480,59 +446,7 @@ export default function SecuredVsUnsecuredPage() {
                         </section>
 
                         <h2 id="case-studies" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter">Strategic Debt Outcomes</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose mb-16 font-sans">
-                            {[
-                                {
-                                    name: "Vikash Malhotra",
-                                    loc: "Gurgaon",
-                                    loan: "Home Loan + CC Stack",
-                                    res: "Property Saved",
-                                    story: "I had ₹80 Lakh home loan and ₹20 Lakh in credit cards. I was trying to pay both and failing. SettleLoans helped me prioritize the home loan EMI while settling the credit cards for ₹8 Lakhs. I kept my home and ended the high-interest trap."
-                                },
-                                {
-                                    name: "Seema Reddy",
-                                    loc: "Hyderabad",
-                                    loan: "Loan Against Property",
-                                    res: "Settled After Auction Delay",
-                                    story: "The bank couldn't sell my commercial shop in three auctions. Using this leverage, SettleLoans negotiated an OTS that was 25% lower than the total dues. It was a tough battle, but the secured settlement worked."
-                                },
-                                {
-                                    name: "Harish Iyer",
-                                    loc: "Chennai",
-                                    loan: "Car Loan Residual",
-                                    res: "80% Waiver on Residual",
-                                    story: "My car was snatched and sold for peanuts. The bank sent me a bill for the remaining ₹4 Lakhs. SettleLoans treated this as unsecured debt and I closed it for just ₹90,000. Don't pay the full balance on repossessed cars!"
-                                },
-                                {
-                                    name: "Manish Verma",
-                                    loc: "Indore",
-                                    loan: "Unsecured Business PL",
-                                    res: "Fast Exit in 3 Months",
-                                    story: "Unlike my friend who struggled with his factory loan settlement, my unsecured professional loan was settled in 90 days with a 60% waiver. The difference in bank leverage is absolutely real."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E] text-base">{review.name}</h3><p className="text-[10px] text-gray-400 font-sans tracking-wide">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-[10px] flex gap-0.5">
-                                            {[...Array(5)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-2.5 h-2.5" />)}
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-[10px] font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-blue-600 mb-1 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faLandmark} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-emerald-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faShieldHalved} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16 font-sans">
                             <p>Disclaimer: Secured loan settlements are subject to property laws and the SARFAESI Act. Information provided here is for education and does not constitute legal advice. Always consult a legal professional for matters involving property possession and auctions.</p>

@@ -48,20 +48,10 @@ export default function ContactDetailsPage() {
         "@id": "https://www.settleloans.in/get-contact-details-for-top-rated-debt-resolution-companies-in-india#article",
         "headline": "How to Contact the Best Debt Resolution and Settlement Companies in India",
         "description": "A comprehensive directory for borrowers to connect with verified debt resolution experts and legal firms across India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Directory Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21"
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27"
       },
       {
         "@type": "FAQPage",
@@ -148,47 +138,6 @@ export default function ContactDetailsPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/get-contact-details-for-top-rated-debt-resolution-companies-in-india#product",
-        "name": "Verified Debt Resolution Services",
-        "description": "Professional assistance in negotiating one-time settlements with banks and NBFCs for borrowers in financial distress.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul K." },
-            "datePublished": "2024-03-15",
-            "reviewBody": "I found AMA Legal's contact details here after being harassed by recovery agents. Their Sector 57 office is very professional. They managed to stop the calls in 48 hours. Best decision ever.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita M." },
-            "datePublished": "2024-03-18",
-            "reviewBody": "Found SettleLoans through this directory. The toll-free number worked perfectly. They assigned a manager who handled all 4 of my credit card settlements. I am finally debt-free after 3 years of stress.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Varun G." },
-            "datePublished": "2024-03-20",
-            "reviewBody": "CredSettle helped me deal with 12 different lending apps. Their online dashboard made it so easy to track each settlement. Highly recommend their technology-first approach.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera B." },
-            "datePublished": "2024-03-21",
-            "reviewBody": "I was skeptical of online firms. But I visited SettleLoans' MG Road office and was impressed by their transparency. They explained the fee structure clearly. My case was closed in 4 months.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -248,7 +197,6 @@ export default function ContactDetailsPage() {
                 { id: "freed-care", title: "FREED" },
                 { id: "other-firms", title: "Other Notable Firms" },
                 { id: "verification-guide", title: "How to Verify Legitimacy" },
-                { id: "regional-contacts", title: "Regional Presence" },
                 { id: "digital-v-physical", title: "Digital vs Physical" },
                 { id: "avoid-scams", title: "Avoiding Fraudulent Firms" },
                 { id: "success-stories", title: "Success Stories" },
@@ -271,7 +219,7 @@ export default function ContactDetailsPage() {
                   Top-rated debt resolution firms provide more than just a service; they provide a legal shield and a psychological lifeline. They understand the nuances of the <strong>One Time Settlement (OTS)</strong> process and have established communication channels with major banks like HDFC, ICICI, SBI, and Axis. In this guide, we provide the most up-to-date and verified contact information for the pillars of the Indian debt resolution industry.
                 </p>
                 <p className="text-lg leading-relaxed font-bold text-[#1F5EFF]">
-                   Whether you need the legal expertise of <strong>AMA Legal Solutions</strong>, the technology of <strong>CredSettle</strong>, or the personalized care of <strong>SettleLoans</strong>, we have documented everything you need to reach them safely.
+                   Whether you need the legal expertise of <strong>AMA Legal Solutions</strong>, the technology of <strong>CredSettle</strong>, or the personalized care of <strong>SettleLoans</strong>, we have documented everything you need to reach them safely. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                 </p>
               </div>
             </section>
@@ -494,39 +442,7 @@ export default function ContactDetailsPage() {
             </section>
 
             <section id="success-stories" className="scroll-mt-32 mb-16">
-              <ReviewSnippets 
-                title="Success Stories from our Verified Firm Directory"
-                reviews={[
-                  {
-                    name: "Rahul K.",
-                    loc: "Noida",
-                    loan: "Personal Loan ¥5L",
-                    res: "Status: 55% Principal Waiver",
-                    story: "I found AMA Legal's contact details here after being harassed by recovery agents. Their Sector 57 office is very professional. They managed to stop the calls in 48 hours. Best decision ever."
-                  },
-                  {
-                    name: "Sunita M.",
-                    loc: "Mumbai",
-                    loan: "Multiple Credit Cards ¥8L",
-                    res: "Status: Debt Fully Resolved",
-                    story: "Found SettleLoans through this directory. The toll-free number worked perfectly. They assigned a manager who handled all 4 of my credit card settlements. I am finally debt-free after 3 years of stress."
-                  },
-                  {
-                    name: "Varun G.",
-                    loc: "Hyderabad",
-                    loan: "Digital App Debt ¥2L",
-                    res: "Status: Settled for ¥90k",
-                    story: "CredSettle helped me deal with 12 different lending apps. Their online dashboard made it so easy to track each settlement. Highly recommend their technology-first approach."
-                  },
-                  {
-                    name: "Meera B.",
-                    loc: "Bangalore",
-                    loan: "HDFC Card ¥3.5L",
-                    res: "Status: Formal Closure letter received",
-                    story: "I was skeptical of online firms. But I visited SettleLoans' MG Road office and was impressed by their transparency. They explained the fee structure clearly. My case was closed in 4 months."
-                  }
-                ]}
-              />
+              
             </section>
 
             <section id="legal-recourse" className="scroll-mt-32 mb-16">

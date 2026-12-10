@@ -38,7 +38,6 @@ const CompanyLoanMattersPage = () => {
         { id: 'debt-restructuring', title: 'Corporate Debt Restructuring' },
         { id: 'ots-companies', title: 'OTS for Corporations' },
         { id: 'why-hire-corporate-lawyer', title: 'Expert Corporate Counsel' },
-        { id: 'success-stories', title: 'Case Studies' },
         { id: 'faqs', title: 'Frequently Asked Questions' }
     ];
 
@@ -85,33 +84,6 @@ const CompanyLoanMattersPage = () => {
         }
     ];
 
-    const reviews = [
-        {
-            name: "Manufacturing Corp Ltd",
-            loc: "Mumbai",
-            outcome: "Section 7 Petition Dismissed",
-            story: "We were facing a ₹15 crore claim from a private bank. The lawyer identified significant errors in the interest calculation and proved that the NPA classification was premature. The NCLT dismissed the petition, saving our company from insolvency."
-        },
-        {
-            name: "Prakash T.",
-            loc: "Delhi",
-            outcome: "Personal Guarantee Shielded",
-            story: "The bank tried to attach my personal residence for a corporate loan. Our legal team successfully argued that the invocation of the guarantee was technically flawed under the latest IBC amendments. My home is safe."
-        },
-        {
-            name: "Tech Solutions Pvt Ltd",
-            loc: "Bangalore",
-            outcome: "Successful 12A Settlement",
-            story: "The company was already in CIRP. The lawyers negotiated a brilliant OTS with the CoC, obtaining 92% approval. We moved for withdrawal under Section 12A and regained control of our business within 4 months."
-        },
-        {
-            name: "Infrastructure Dev Group",
-            loc: "Hyderabad",
-            outcome: "Restructuring Approved",
-            story: "We had a consortium loan issues. SettleLoans' legal panel helped us present a viable resolution plan to the lenders outside NCLT. We got a 3-year extension on repayment and a 2% interest cut."
-        }
-    ];
-
     return (
         <div className="flex flex-col min-h-screen">
             <main className="flex-grow w-full bg-white selection:bg-[#1F5EFF] selection:text-white" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
@@ -134,22 +106,9 @@ const CompanyLoanMattersPage = () => {
                             "mainEntity": {
                                 "@type": "Article",
                                 "headline": "Comprehensive Legal Guide to Corporate Loan Defense and NCLT Matters",
-                                "author": { "@type": "Organization", "name": "SettleLoans Legal Panel" },
-                                "publisher": {
-                                    "@type": "Organization",
-                                    "name": "SettleLoans",
-                                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                                },
-                                "datePublished": "2024-03-03"
-                            },
-                            "about": {
-                                "@type": "Product",
-                                "name": "Corporate Loan Legal Defense",
-                                "aggregateRating": {
-                                    "@type": "AggregateRating",
-                                    "ratingValue": "4.9",
-                                    "reviewCount": "1240"
-                                }
+                                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                                "datePublished": "2026-03-03"
                             }
                         })
                     }}
@@ -380,7 +339,7 @@ const CompanyLoanMattersPage = () => {
                             <div className="bg-[#1F5EFF]/5 border border-[#1F5EFF]/20 p-8 rounded-3xl mb-10">
                                 <h3 className="text-xl font-bold mb-4">Strategic OTS Implementation</h3>
                                 <p className="mb-4">We help companies source 'Settlement Funding' through Asset Reconstruction Companies (ARCs) or private equity players. When a company doesn't have the cash to pay the OTS, we find partners who can fund the exit in exchange for a stake or a structured buy-out. This is high-level corporate lawyering that goes beyond just filing papers in court. We ensure that the OTS is 'Non-Discretionary' and follows the bank's published policy to prevent any future vigilantism or audits.</p>
-                                <p className="font-bold text-[#1F5EFF]">A well-structured corporate OTS can save up to 60% of the principal and 100% of the interest and penalties. It is the ultimate legal 'Hard Reset' for any business entity.</p>
+                                <p className="font-bold text-[#1F5EFF]">A well-structured corporate OTS can reduce the amount payable, including interest and penalties; the outcome depends on the lenders and your case, and nothing is guaranteed. It is the ultimate legal 'Hard Reset' for any business entity.</p>
                             </div>
                             <p className="mb-6">
                                 We also manage the 'After-math' of an OTS. This includes getting the 'No Dues Certificate' (NDC) from the bank, ensuring that the charge on the properties is vacated in the Registrar of Companies (ROC) via Form CHG-4, and updating the CIBIL records of the company and its directors. Without these final steps, the OTS is incomplete and can haunt the company in future credit applications.
@@ -420,29 +379,7 @@ const CompanyLoanMattersPage = () => {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mb-12 text-center underline decoration-[#1F5EFF] underline-offset-8">Corporate Freedom Chronicles</h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                                {reviews.map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mb-8">Corporate Loan Hardship FAQ</h2>
@@ -470,7 +407,7 @@ const CompanyLoanMattersPage = () => {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to our team about finding your way to financial freedom.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

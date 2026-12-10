@@ -78,87 +78,14 @@ export default function AppLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/app-loan-settlement#service",
-        "name": "Loan App Settlement Services",
-        "description": "Expert legal negotiation and settlement services for instant personal loan apps like KreditBee, MoneyView, Navi, and protection against illegal loan app harassment.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1560"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Digital Lending Debt Relief",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Legal App Settlement (OTS)"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Cyber Crime Complaint Assistance"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Anti-Harassment Protection"
-              }
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-03-15",
-            "reviewBody": "KreditBee agents were harassing my parents. SettleLoans legal team stepped in and stopped the calls in 48 hours. Settled my 50k loan for 22k.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aditi Sharma" },
-            "datePublished": "2024-02-20",
-            "reviewBody": "I was trapped in a fake Chinese loan app cycle. They morphed my photos. SettleLoans helped me file a cyber crime complaint and handle the threats. They saved my reputation.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/app-loan-settlement#article",
         "headline": "How to Settle Debt with Instant Loan Apps in India",
         "description": "Comprehensive guide on dealing with instant loan apps. Learn the difference between legal vs illegal apps, how to stop harassment, and the settlement process for major players like KreditBee and Navi.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-24",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/app-loan-settlement#webpage" }
       },
       {
@@ -318,7 +245,6 @@ export default function AppLoanSettlementPage() {
               { id: "life-after-settlement", title: "Rebuilding Credit Score" },
               { id: "email-templates", title: "Email Templates" },
               { id: "app-list", title: "Apps We Handle" },
-              { id: "reviews", title: "Success Stories" },
               { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -327,6 +253,10 @@ export default function AppLoanSettlementPage() {
         {/* Middle Column: CONTENT */}
         <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
           
+          <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+            <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Loans from RBI-regulated apps such as KreditBee or MoneyView, which lend through registered NBFCs or banks, can be settled by negotiating a one-time payment, usually after default. Get the offer in writing from the lender before paying. Illegal apps without an RBI-regulated lender should be reported to the cyber police. No settlement amount is guaranteed.</p>
+          </div>
+
           {/* Introduction */}
           <section id="introduction" className="mb-16">
             <h2 className="text-3xl font-black text-[#2E2E2E] mb-6">The Double-Edged Sword of Instant Loans</h2>
@@ -405,7 +335,7 @@ export default function AppLoanSettlementPage() {
               <FontAwesomeIcon icon={faGavel} className="mr-4 w-10 h-10" /> RBI Digital Lending Guidelines
             </h2>
             <p className="mb-6 leading-relaxed">
-              In September 2022, the RBI issued comprehensive guidelines to regulate digital lending. 90% of borrowers are unaware of these rights, which recovery agents exploit. SettleLoans uses these exact guidelines to force lenders to the negotiating table.
+              In September 2022, the RBI issued comprehensive guidelines to regulate digital lending. Many borrowers are unaware of these rights, which recovery agents exploit. SettleLoans uses these exact guidelines to force lenders to the negotiating table.
             </p>
             <div className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm mb-6">
               <div className="grid divide-y md:divide-y-0 md:divide-x divide-gray-200 md:grid-cols-2">
@@ -710,51 +640,7 @@ Regards,<br/>
           </section>
 
           {/* Testimonials */}
-          <section id="reviews" className="scroll-mt-32 text-center mb-16">
-             <h2 className="text-3xl font-black text-[#2E2E2E] mb-8">Client Success Stories</h2>
-             <div className="grid md:grid-cols-2 gap-6 text-left">
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">V</div>
-                      <div>
-                         <h3 className="font-bold">Vikram Singh</h3>
-                         <p className="text-xs text-gray-500">Settled Bajaj Finance & KreditBee</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"I had 4 loan apps and my salary was gone in EMIs. KreditBee agents were calling my parents. SettleLoans legal team stepped in and stopped the calls in 48 hours. They combined my loans and settled my 50k loan for 22k. Highly recommended."</p>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center font-bold text-red-600 mr-3">A</div>
-                      <div>
-                         <h4 className="font-bold">Aditi Sharma</h4>
-                         <p className="text-xs text-gray-500">Victim of Chinese Loan App</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"I was trapped in a fake Chinese loan app cycle. They morphed my photos and threatened to send them to my boss. I was suicidal. SettleLoans helped me file a cyber crime complaint and handle the threats. They saved my reputation and my life."</p>
-                </div>
-                 <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center font-bold text-green-600 mr-3">R</div>
-                      <div>
-                         <h4 className="font-bold">Rahul Verma</h4>
-                         <p className="text-xs text-gray-500">Settled MoneyView Loan</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"MoneyView was sending legal notices to my old home address. I was very scared. The team explained that it was just an arbitration notice. They replied to the notice legally and negotiated a 40% waiver. Professional service."</p>
-                </div>
-                 <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center font-bold text-yellow-600 mr-3">S</div>
-                      <div>
-                         <h4 className="font-bold">Sneha Gupta</h4>
-                         <p className="text-xs text-gray-500">Settled Kissht Loan</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"I lost my job and couldn't pay Kissht EMI. The late fees were double the principal! SettleLoans removed all the late fees and I paid only the principal amount to close the loan. Thank you!"</p>
-                </div>
-             </div>
-          </section>
+          
 
           {/* FAQs */}
           <h2 id="faqs" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">

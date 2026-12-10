@@ -48,53 +48,13 @@ export default function LoanWriteOffVsSettlementPage() {
         "@id": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement#article",
         "headline": "Loan Write-Off vs Loan Settlement: A Comprehensive Guide for Indian Borrowers",
         "description": "An in-depth analysis of how loan write-offs and settlements affect your financial future, credit score, and legal standing in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Editorial Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement#webpage" }
       },
-      {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg",
-        "sameAs": [
-          "https://www.facebook.com/settleloans",
-          "https://www.twitter.com/settleloans",
-          "https://www.linkedin.com/company/settleloans"
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement#product",
-        "name": "Debt Resolution Consultancy",
-        "description": "Professional guidance on navigating loan write-offs and achieving successful debt settlements.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit R." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "I was confused between write-off and settlement. This guide helped me understand my legal position perfectly.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement#faq",
@@ -251,7 +211,6 @@ export default function LoanWriteOffVsSettlementPage() {
                 { id: "recovery-process", title: "The Recovery Journey" },
                 { id: "rebuilding-credit", title: "Rebuilding After Default" },
                 { id: "expert-tips", title: "Expert Tips for Resolution" },
-                { id: "success-stories", title: "Success Stories" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -544,39 +503,7 @@ export default function LoanWriteOffVsSettlementPage() {
               </div>
             </section>
 
-            <ReviewSnippets 
-              title="Debt Resolution Success Stories"
-              reviews={[
-                {
-                  name: "Rahul M.",
-                  loc: "Mumbai",
-                  loan: "Credit Card ¥3.5L (Written-off)",
-                  res: "Status: Settled & Score Rebuilding",
-                  story: "My credit card was written off 4 years ago, and it was blocking my home loan. SettleLoans negotiated with the bank, changed the status to settled, and now my CIBIL score is finally moving up."
-                },
-                {
-                  name: "Sandeep G.",
-                  loc: "Pune",
-                  loan: "3 Personal Loans ¥6.2L",
-                  res: "Status: Debt Free via Settlement",
-                  story: "I thought a write-off meant I didn't have to pay, but the legal notices never stopped. SettleLoans helped me understand the difference and negotiated a lump-sum deal I could actually afford. Peace of mind at last!"
-                },
-                {
-                  name: "Meera D.",
-                  loc: "Hyderabad",
-                  loan: "Private Bank Loan ¥2.8L",
-                  res: "Status: Technical Write-off Resolved",
-                  story: "The bank had technically written off my loan but still sent agents. SettleLoans stepped in, verified the legal status, and helped me reach a fair settlement. Their guidance was absolutely crucial."
-                },
-                {
-                  name: "Anil K.",
-                  loc: "Gurgaon",
-                  loan: "Car Loan Default ¥5.5L",
-                  res: "Status: Successfully Settled",
-                  story: "Between a write-off and a settlement, I chose settlement thanks to this guide. The process was transparent, and I now have my No Dues Certificate. Don't leave your debt in write-off status!"
-                }
-              ]}
-            />
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Frequently Asked Questions</h2>
@@ -620,7 +547,7 @@ export default function LoanWriteOffVsSettlementPage() {
                   },
                   { 
                     q: "Does SettleLoans guarantee a settlement?", 
-                    a: "While we cannot guarantee an outcome as it depends on the bank's policy, our success rate is over 90% for genuine cases of financial hardship." 
+                    a: "While we cannot guarantee an outcome as it depends on the bank's policy, we work to negotiate the best terms available for genuine cases of financial hardship." 
                   }
                 ].map((faq, i) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">

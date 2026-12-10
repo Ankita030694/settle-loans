@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "SMFG India Credit Loan Settlement: OTS Rules, Legal Defense & Haircut Guide",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with SMFG India Credit Co. Ltd. (formerly Fullerton India), managing SARB collection escalations, stopping NACH debit penalties, and protecting against unlawful recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/smfg-india-credit-loan-settlement.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/smfg-india-credit-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/smfg-india-credit-loan-settlement#service",
-      "name": "SettleLoans - SMFG India Credit Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted SMFG India Credit (formerly Fullerton India) personal loans, business installment facilities, and retail credit lines under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/smfg-india-credit-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/smfg-india-credit-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1740",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeev Malhotra"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "I had an SMFG India Credit unsecured personal loan of ₹11.8 Lakhs originally disbursed under Fullerton India. After a severe medical emergency and job displacement, my account entered NPA and the SARB recovery wing was calling my family repeatedly. SettleLoans stepped in, issued a formal cease-and-desist notice, and negotiated directly with SMFG's Zonal Stressed Assets Committee. They secured an official stamped OTS letter for ₹4.9 Lakhs (a 58% haircut) and delivered my ₹0 No Dues Certificate within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sneha Kulkarni"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "SMFG India Credit debited multiple NACH bounce charges every single week after my boutique business faced cash-flow distress. SettleLoans assisted me in legally revoking the auto-debit mandate, audited the inflated loan ledger to eliminate all penal interest, and negotiated an authorized 52% debt reduction through an authentic OTS sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Choudhury"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Received a Section 25 PSSA notice and a unilateral sole arbitration notice from SMFG India Credit's advocate desk in Chennai. SettleLoans formulated an airtight legal reply demonstrating involuntary hardship, challenged the unilateral arbitrator appointment under Supreme Court rulings, and settled the ₹8.4 Lakhs liability for ₹3.6 Lakhs in a single lump sum.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Vardhan"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Outstanding professional support against hostile field agents. SettleLoans escalated the recovery misconduct directly to the Principal Nodal Officer of SMFG India Credit, stopped all home visits, and finalized a 55% OTS haircut on my business installment facility.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does SMFG India Credit take to deliver the No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, SMFG India Credit is statutorily mandated to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement remittance. If the lender fails to issue the closure certificate within 30 days without lawful justification, it is legally obligated to pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires SMFG India Credit to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -393,7 +273,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
     },
     {
       question: "How long does SMFG India Credit take to deliver the No Dues Certificate (NDC) post-settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, SMFG India Credit is statutorily mandated to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement remittance. If the lender fails to issue the closure certificate within 30 days without lawful justification, it is legally obligated to pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires SMFG India Credit to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     }
   ];
 
@@ -476,7 +356,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -914,7 +794,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Deposit the agreed settlement amount directly into your designated SMFG India Credit loan account via RTGS/NEFT. Under RBI Circular RBI/2023-24/60, SMFG is legally required to deliver a formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Deposit the agreed settlement amount directly into your designated SMFG India Credit loan account via RTGS/NEFT. Then follow up in writing for the No Dues Certificate and credit bureau update. RBI sets no NDC deadline; for property-backed loans, RBI Circular RBI/2023-24/60 requires SMFG to return original property documents within 30 days.
                   </p>
                 </div>
               </div>
@@ -1003,7 +883,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
                 Borrowers must verify that the OTS sanction letter is printed on official SMFG India Credit Company Limited letterhead containing the Corporate Identification Number (CIN: U65191TN1994PLC079235), registered office address in Chennai, unique settlement proposal reference number, authorized signatory name, employee code, and official company stamp.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The sanction letter must explicitly confirm that upon payment of the agreed sum, the account is fully discharged with zero further financial liability. Under RBI Circular RBI/2023-24/60, SMFG India Credit must deliver the formal No Dues Certificate (NDC) and cancel all security mandates within 30 calendar days, or pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower.
+                The sanction letter must explicitly confirm that upon payment of the agreed sum, the account is fully discharged with zero further financial liability. RBI sets no deadline for a No Dues Certificate (NDC). For secured loans, RBI Circular RBI/2023-24/60 requires SMFG India Credit to return original property documents and remove registered charges within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes.
               </p>
             </section>
 
@@ -1126,7 +1006,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1245,7 +1125,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ successful debt compromise negotiations across SMFG India Credit, Aditya Birla Capital, Bajaj Finance, HDFC Bank, and ICICI Bank. He specializes in corporate NBFC dispute resolution, Section 25 PSSA defense, and borrower advocacy under RBI Master Directions.
+                Ashish has led successful debt compromise negotiations across SMFG India Credit, Aditya Birla Capital, Bajaj Finance, HDFC Bank, and ICICI Bank. He specializes in corporate NBFC dispute resolution, Section 25 PSSA defense, and borrower advocacy under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1313,7 +1193,7 @@ export default function SmfgIndiaCreditLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>NDC follow-up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

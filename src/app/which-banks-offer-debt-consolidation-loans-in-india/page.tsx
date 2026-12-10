@@ -47,20 +47,10 @@ export default function DebtConsolidationBanksPage() {
         "@id": "https://www.settleloans.in/which-banks-offer-debt-consolidation-loans-in-india#article",
         "headline": "Which Banks Offer Debt Consolidation Loans in India? Top Picks for 2026",
         "description": "A comprehensive analysis of Indian banking institutions that provide debt consolidation loans, including interest rates and eligibility criteria.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-19",
-        "dateModified": "2026-02-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/which-banks-offer-debt-consolidation-loans-in-india#webpage" }
       },
       {
@@ -150,7 +140,6 @@ export default function DebtConsolidationBanksPage() {
                  { id: "how-it-works", title: "How the Process Works" },
                  { id: "secured-consolidation", title: "Secured Consolidation" },
                  { id: "settlement-alt", title: "Consolidation vs Settlement" },
-                 { id: "success-stories", title: "Client Stories" },
                  { id: "faqs", title: "Market FAQs" }
               ]}
             />
@@ -159,6 +148,9 @@ export default function DebtConsolidationBanksPage() {
 
         {/* Middle Column: Main Content */}
         <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
+          <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+            <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> HDFC Bank, SBI, ICICI Bank and Axis Bank all offer personal loans you can use to repay several debts, often under a personal loan or balance transfer label rather than as a &apos;debt consolidation loan&apos;. NBFCs such as Bajaj Finserv may accept lower scores. Approval needs stable income and a good credit record, and rates vary by lender and profile.</p>
+          </div>
           
           <section id="intro" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -375,48 +367,7 @@ export default function DebtConsolidationBanksPage() {
             </div>
           </section>
 
-          <section id="success-stories" className="scroll-mt-32 mb-16">
-            <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center">
-              Winning Against <span className="text-[#1F5EFF]">Interest</span>
-            </h2>
-            <div className="grid md:grid-cols-2 gap-8 text-left">
-              {[
-                { 
-                  name: "Vikram Malhotra", 
-                  loc: "Mumbai", 
-                  status: "Settled ₹12 Lakhs", 
-                  savings: "₹18,000 monthly EMI reduction",
-                  story: "I had 4 credit cards and 2 personal loans. My total monthly EMI was ₹62,000. HDFC Bank approved a consolidation loan for ₹12 Lakhs at 11% interest. My new EMI is ₹24,000. I am finally breathing again."
-                },
-                { 
-                  name: "Pooja Reddy", 
-                  loc: "Hyderabad", 
-                  status: "Settled ₹8 Lakhs", 
-                  savings: "₹4 Lakhs saved in total interest",
-                  story: "I had multiple app-based loans with interest rates above 30%. SettleLoans helped me prepare my documentation and I secured a consolidation loan from SBI. The interest savings are enough to fund my daughter's education."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-8 rounded-[40px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-xl mr-4">
-                      {review.name.charAt(0)}
-                    </div>
-                    <div>
-                      <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                      <p className="text-xs text-[#747474] font-bold uppercase tracking-wider">{review.loc}</p>
-                    </div>
-                  </div>
-                  <div className="mb-6">
-                    <div className="text-sm font-black text-emerald-600 bg-emerald-50 px-4 py-2 rounded-lg inline-block border border-emerald-100">
-                      {review.status}
-                    </div>
-                    <p className="mt-2 text-xs font-bold text-[#1F5EFF]">{review.savings}</p>
-                  </div>
-                  <p className="text-[#2E2E2E] italic leading-relaxed text-sm opacity-80 leading-loose">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
-          </section>
+          
 
           <section id="faqs" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Market FAQs 2026</h2>

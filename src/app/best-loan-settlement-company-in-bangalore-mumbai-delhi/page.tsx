@@ -53,20 +53,10 @@ export default function BestSettlementCompanyPage() {
         "@id": "https://www.settleloans.in/best-loan-settlement-company-in-bangalore-mumbai-delhi#article",
         "headline": "Choosing the Best Loan Settlement Company in Bangalore, Mumbai & Delhi: A Complete 2026 Guide",
         "description": "How to navigate the debt crisis in India's top metros with the help of professional loan settlement experts.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-04-18",
-        "dateModified": "2024-04-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-18",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-loan-settlement-company-in-bangalore-mumbai-delhi#webpage" }
       },
       {
@@ -218,7 +208,6 @@ export default function BestSettlementCompanyPage() {
                   { id: "debt-psychology-metros", title: "Psychology of Metro Debt" },
                   { id: "consumer-protection-rights", title: "Consumer Protection Rights" },
                   { id: "spotting-scams", title: "How to Spot Scams" },
-                  { id: "banking-policies-2026", title: "2026 Banking Policies" },
                   { id: "mediators-role", title: "Role of Mediators" },
                   { id: "the-process", title: "Step-by-Step Guide" },
                   { id: "cibil-recovery", title: "CIBIL Recovery in Metros" },

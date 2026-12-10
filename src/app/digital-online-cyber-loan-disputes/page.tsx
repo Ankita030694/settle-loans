@@ -47,48 +47,11 @@ export default function DigitalLoanDisputePage() {
                 "@id": "https://www.settleloans.in/digital-online-cyber-loan-disputes#article",
                 "headline": "Digital Online & Cyber Loan Disputes in India: Stop Harassment & Protect Your Rights",
                 "description": "Navigate the legal landscape of digital lending in India. Learn about RBI Digital Lending Guidelines 2025 and how to combat loan app harassment.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Cyber Law Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/digital-online-cyber-loan-disputes#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/digital-online-cyber-loan-disputes#product",
-                "name": "Digital Loan Defense Services",
-                "description": "Legal protection and advisory against illegal digital lending apps and recovery harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1580"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepak K." },
-                        "datePublished": "2024-01-25",
-                        "reviewBody": "SettleLoans stopped the harassing calls from a fake loan app within 24 hours. Their cyber law expertise is top notch.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Megha R." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "I was terrified by the threats to my contacts. SettleLoans guided me through the cybercrime complaint and saved my reputation.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -243,7 +206,6 @@ export default function DigitalLoanDisputePage() {
                                 { id: "grievance-redressal", title: "Grievance Redressal" },
                                 { id: "cleaning-scars", title: "Cleaning Digital Scars" },
                                 { id: "settleloans-methodology", title: "Our Strategic Shield" },
-                                { id: "success-case-studies", title: "Resolution Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -343,7 +305,7 @@ export default function DigitalLoanDisputePage() {
                         <section id="harassment-defense" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Cyber-Harassment Defense: Stopping the Threats</h2>
                             <p className="mb-6 text-lg leading-relaxed">
-                                When a digital loan turns into a nightmare, the recovery agents don't just call you; they weaponize your digital identity. They might send abusive WhatsApp messages, create fake legal notices from the RBI, or even threaten to post your pictures on social media. This is criminal intimidation under Section 503 of the Indian Penal Code and extortion under Section 384. You must treat this as a crime, not just a debt dispute.
+                                When a digital loan turns into a nightmare, the recovery agents don't just call you; they weaponize your digital identity. They might send abusive WhatsApp messages, create fake legal notices from the RBI, or even threaten to post your pictures on social media. This is criminal intimidation under Section 351(1) of the Bharatiya Nyaya Sanhita (formerly Section 503 of the Indian Penal Code) and extortion under Section 384. You must treat this as a crime, not just a debt dispute.
                             </p>
                             <div className="bg-emerald-50 p-8 rounded-2xl border border-emerald-100 mb-8">
                                 <h3 className="text-xl font-bold text-emerald-800 mb-4">The SOS Strategy for Victims</h3>
@@ -436,58 +398,7 @@ export default function DigitalLoanDisputePage() {
                             </div>
                         </section>
 
-                        <section id="success-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Stories of Digital Victory</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Deepak K.",
-                                        loc: "Pune",
-                                        type: "Illegal Loan App",
-                                        outcome: "Harassment Stopped in 24h",
-                                        story: "I took a 5,000 loan from an app that started calling my sister with nasty messages. SettleLoans filed an immediate cybercrime complaint and sent a notice to the app's cloud provider. The calls stopped the next morning, and I never paid a penny more."
-                                    },
-                                    {
-                                        name: "Megha R.",
-                                        loc: "Lucknow",
-                                        type: "Predatory Fintech",
-                                        outcome: "Settled for Principal Only",
-                                        story: "A 'reputable' app was charging me 60% interest. SettleLoans identified that they hadn't provided a KFS as per 2025 norms. We forced them to accept only the principal amount as a final settlement. I am now free."
-                                    },
-                                    {
-                                        name: "Saurabh V.",
-                                        loc: "Kolkata",
-                                        type: "Data Harassment",
-                                        outcome: "CIBIL Records Corrected",
-                                        story: "An app I never even took a loan from reported a default on my credit record. SettleLoans spent 3 months fighting this with the Ombudsman. Today my score is back to 780 and the fake record is deleted."
-                                    },
-                                    {
-                                        name: "Anjali P.",
-                                        loc: "Hyderabad",
-                                        type: "Photo Threats",
-                                        outcome: "Police Case Registered",
-                                        story: "The app threatened to post my morphed photos. I was suicidal. SettleLoans held my hand, took me to the cyber cell, and filed the FIR. The police raided a local call center. I feel safe again."
-                                    }
-                                ].map((s, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all border-l-8 border-l-[#1F5EFF]">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs mr-4">
-                                                {s.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{s.name}</h3>
-                                                <p className="text-xs text-gray-400">{s.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{s.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{s.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -522,7 +433,7 @@ export default function DigitalLoanDisputePage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled digital lending advisory firm. We are not a law firm, but we work with a network of cyber law specialists and consumer advocates to provide resolution services. Final legal outcomes depend on the facts of each case and the cooperation of law enforcement agencies.</p>
+                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a tech enabled digital lending advisory firm. Our in-house advocates work with cyber law specialists and consumer advocates to provide resolution services. Final legal outcomes depend on the facts of each case and the cooperation of law enforcement agencies.</p>
                         </div>
 
                         {/* Mobile CTA */}

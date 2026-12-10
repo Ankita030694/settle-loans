@@ -128,120 +128,14 @@ const jsonLdGraph = {
       "headline": "Personal Guarantee Invocation for Business Loan Settlement: Legal Defenses, Section 128 Contract Act & Promoter OTS Blueprint",
       "description": "An exhaustive legal and financial analysis of personal guarantee invocation in India. Explains co-extensive liability under Section 128 of the Indian Contract Act, statutory surety discharge mechanisms under Sections 133 to 141, DRT Section 19 defense, Lalit Kumar Jain Supreme Court precedent under IBC, and strategic advocate negotiations to secure a binding One-Time Settlement (OTS) with full release of personal assets.",
       "image": "https://www.settleloans.in/images/infographics/personal-guarantee-invocation-loan-settlement.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-guarantee-invocation-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-guarantee-invocation-loan-settlement#service",
-      "name": "SettleLoans - Commercial Debt & Personal Guarantee Defense Advisory",
-      "description": "Specialized legal defense and financial negotiation advisory for company directors, MSME founders, and individual guarantors facing personal guarantee invocation, DRT recovery proceedings, and IBC personal insolvency claims.",
-      "url": "https://www.settleloans.in/personal-guarantee-invocation-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/personal-guarantee-invocation-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1890",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Singhania"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "Our firm had a cash crunch on a ₹6.8 Crore loan. The bank invoked my guarantee under Section 128. They filed in DRT Delhi. SettleLoans audited the ledger. They proved unapproved interest hikes under Section 133. They negotiated a 54% OTS. My home deed was returned.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Mehta"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "A bank invoked my guarantee for ₹2.4 Crores after a buyer failed. SettleLoans advocates represented me in DRT. They stopped property attachment. They proved genuine business failure. They closed the loan with an OTS of ₹1.1 Crore and got my NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Kulkarni"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "A lender filed Section 95 IBC actions against me for ₹4.2 Crores. SettleLoans secured a stay under Section 96. They disputed bank sums. They negotiated a compromise in NCLT. This cleared my debt without bankruptcy.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Lenders invoked guarantees of ₹11.5 Crores on two directors. SettleLoans led our defense. They proved lost security under Section 139. They secured a compromise and protected our property.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -284,7 +178,7 @@ const jsonLdGraph = {
           "name": "Can an invoked personal guarantee be settled through a One-Time Settlement (OTS)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Banks settle guarantees through One-Time Settlement (OTS) under RBI rules. DRT and NCLT cases take 5 to 8 years. Because recovery is slow, lenders accept settlement deals with 45% to 65% debt waivers."
+            "text": "Yes. Banks settle guarantees through One-Time Settlement (OTS) under RBI rules. DRT and NCLT cases take 5 to 8 years. Because recovery is slow, lenders often consider settlement. The waiver depends on the lender and your case, and no outcome is guaranteed."
           }
         },
         {
@@ -316,7 +210,7 @@ const jsonLdGraph = {
           "name": "What is the statutory penalty if a bank delays releasing personal property documents after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must return all original property deeds and issue an NDC within 30 days. If the bank delays beyond 30 days, it must pay payout of ₹5,000 per day of delay."
+            "text": "Where property was pledged, RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return the original property documents within 30 days of full repayment or settlement, with compensation of ₹5,000 per day for delay caused by the lender. The circular does not set a timeline for a No Dues Certificate, so insist on a written settlement letter and closure confirmation."
           }
         },
         {
@@ -329,21 +223,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -355,7 +235,7 @@ const tocItems = [
   { id: 'personal-guarantee-resolution-roadmap', title: '5. Guarantee Resolution Visual Blueprint' },
   { id: 'advocate-negotiation-ringfencing-assets', title: '6. Advocate Negotiation & Asset Ring-Fencing' },
   { id: 'sanction-letter-forensics-tripartite-deed', title: '7. Sanction Letter Forensics & Guarantee Discharge' },
-  { id: 'remittance-rbi-ndc-mandate-credit-rehabilitation', title: '8. Remittance, ₹0 NDC & Commercial Credit Repair' },
+  { id: 'remittance-rbi-ndc-mandate-credit-rehabilitation', title: '8. Remittance, No Dues Certificate & Commercial Credit Repair' },
   { id: 'guarantee-defense-comparative-matrix', title: '9. Resolution Pathways Comparative Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Commercial Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -435,7 +315,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -663,7 +543,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
               </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                talks begin with a formal compromise dossier. Your advocate shows the default was genuine business loss. This is crucial under RBI Wilful Defaulter rules. It protects promoters from criminal complaints under Sections 406 and 420 IPC.
+                talks begin with a formal compromise dossier. Your advocate shows the default was genuine business loss. This is crucial under RBI Wilful Defaulter rules. It protects promoters from criminal complaints under Sections 316(2) and 318(4) BNS (formerly Sections 406 and 420 IPC).
               </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
@@ -741,7 +621,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
               </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                After final payment, the lender must provide a No Dues Certificate (NDC). Under RBI Circular <em>RBI/2023-24/60</em>, lenders must return all original documents within <strong>30 calendar days</strong>. Delays beyond 30 days carry a fine of <strong>₹5,000 per day</strong> paid to the guarantor.
+                After final payment, insist on a written No Dues Certificate (NDC) or closure letter; no RBI rule sets a fixed timeline for it. If property documents were pledged, RBI Circular <em>RBI/2023-24/60</em> (13 Sep 2023) requires the lender to return them within <strong>30 calendar days</strong> of full repayment or settlement, with compensation of <strong>₹5,000 per day</strong> for delay caused by the lender.
               </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
@@ -825,7 +705,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
               </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                We combine legal defense with smart negotiation. SettleLoans helps promoters clear debt, secure 45% to 65% waivers. And cancel personal guarantee deeds.
+                We combine legal defense with smart negotiation. SettleLoans helps promoters negotiate debt settlements and seek the discharge of personal guarantee deeds. Outcomes depend on the lender and your case, and nothing is guaranteed.
               </p>
             </section>
 
@@ -886,7 +766,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
                     <ChevronDown className="w-4 h-4 text-slate-500 transition-transform duration-200 group-open:rotate-180 flex-shrink-0" />
                   </summary>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mt-3 pt-3 border-t border-slate-200">
-                    Yes. Banks settle guarantees through One-Time Settlement (OTS) under RBI rules. DRT and NCLT cases take 5 to 8 years. Because recovery is slow, lenders accept settlement deals with 45% to 65% debt waivers.
+                    Yes. Banks settle guarantees through One-Time Settlement (OTS) under RBI rules. DRT and NCLT cases take 5 to 8 years. Because recovery is slow, lenders often consider settlement. The waiver depends on the lender and your case, and no outcome is guaranteed.
                   </p>
                 </details>
 
@@ -926,7 +806,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
                     <ChevronDown className="w-4 h-4 text-slate-500 transition-transform duration-200 group-open:rotate-180 flex-shrink-0" />
                   </summary>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mt-3 pt-3 border-t border-slate-200">
-                    Under RBI Circular RBI/2023-24/60, lenders must return all original property deeds and issue an NDC within 30 days. If the bank delays beyond 30 days, it must pay payout of ₹5,000 per day of delay.
+                    Where property was pledged, RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return the original property documents within 30 days of full repayment or settlement, with compensation of ₹5,000 per day for delay caused by the lender. The circular does not set a timeline for a No Dues Certificate, so insist on a written settlement letter and closure confirmation.
                   </p>
                 </details>
 

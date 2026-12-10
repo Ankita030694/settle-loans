@@ -121,120 +121,14 @@ const jsonLdGraph = {
       "headline": "Kissht App Loan Settlement: Stop Harassment, RBI Digital Lending Guidelines & OTS Process",
       "description": "Comprehensive legal and strategic guide on settling Kissht and Ring app loans, navigating Si Creva Capital NBFC policies, stopping third-party recovery harassment, and obtaining a valid No Dues Certificate.",
       "image": "https://www.settleloans.in/images/infographics/kissht-loan-settlement-process.jpg",
-      "datePublished": "2026-08-25T12:00:00+05:30",
-      "dateModified": "2026-08-25T12:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/kissht-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/kissht-loan-settlement-process#service",
-      "name": "SettleLoans - Kissht & Ring App Loan Settlement & Legal Defense",
-      "description": "Specialized fintech debt settlement and legal defense advisory for resolving defaulted Kissht and Ring app credit lines under RBI digital lending directives with maximum OTS haircuts and complete anti-harassment protection.",
-      "url": "https://www.settleloans.in/kissht-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/kissht-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rahul Verma"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "After losing my sales job, my Kissht credit line of ₹85,000 defaulted. Recovery callers were bombarding my WhatsApp contacts and threatening to visit my relatives. SettleLoans stepped in immediately, issued a legal cease-and-desist notice to Si Creva Capital, stopped all harassment within 24 hours, and settled the entire debt for ₹38,000 with an authentic stamped NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sneha Kulkarni"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "Kissht presented multiple NACH debits in a single month, racking up over ₹18,000 in bounce fees and penal interest. SettleLoans revoked the auto-debit mandates, eliminated 100% of the penalty charges under RBI guidelines, and negotiated a clean 55% principal waiver directly with the NBFC nodal desk.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Raja"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Received a Section 25 PSSA legal notice from a collection lawyer in Mumbai demanding ₹1.2 Lakhs for my defaulted Ring/Kissht account. SettleLoans drafted a rock-solid reply highlighting financial hardship and regulatory violations, leading to a formal OTS sanction of ₹52,000 with complete withdrawal of legal proceedings.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Outstanding debt resolution service. They shielded me from relentless IVR calls and agent threats while handling all negotiations with Si Creva Capital. The formal OTS letter arrived within three weeks, and my credit bureau record was updated to Settled with zero balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -309,26 +203,12 @@ const jsonLdGraph = {
           "name": "How long does it take for Kissht to issue the No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, regulated financial entities must issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the NDC within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask Kissht for the NDC in writing after full payment, and check your credit report to confirm the account is closed."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -383,7 +263,7 @@ export default function KisshtLoanSettlementProcessPage() {
     },
     {
       question: "How long does it take for Kissht to issue the No Dues Certificate (NDC) post-settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, regulated financial entities must issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of receiving full settlement payment. If the lender fails to deliver the NDC within 30 days without lawful justification, it is statutorily liable to pay compensation of ₹5,000 per day of delay to the borrower."
+      answer: "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask Kissht for the NDC in writing after full payment, and check your credit report to confirm the account is closed."
     }
   ];
 
@@ -466,7 +346,7 @@ export default function KisshtLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -544,7 +424,7 @@ export default function KisshtLoanSettlementProcessPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Binding ₹0 No Dues Certificate:</strong> Under RBI Circular RBI/2023-24/60, the NBFC must deliver a formal stamped No Dues Certificate within 30 calendar days of settlement, backed by a ₹5,000/day statutory penalty for delay.</span>
+                  <span><strong>Written ₹0 No Dues Certificate:</strong> There is no RBI-mandated NDC timeline for unsecured loans, so insist on a written settlement letter and a stamped No Dues Certificate, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -918,7 +798,7 @@ export default function KisshtLoanSettlementProcessPage() {
                     Direct Account Payment &amp; Enforcing ₹0 NDC Issuance
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement sum directly into your designated loan account through official banking channels. Under RBI Circular RBI/2023-24/60, the lender must issue a formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Remit the agreed settlement sum directly into your designated loan account through official banking channels. Then ask in writing for a formal No Dues Certificate (there is no RBI-mandated NDC timeline for unsecured loans) and check your credit report to confirm the account is closed.
                   </p>
                 </div>
               </div>
@@ -1007,7 +887,7 @@ export default function KisshtLoanSettlementProcessPage() {
                 Borrowers must verify that their OTS sanction letter is printed on official corporate letterhead of Si Creva Capital Services Private Limited (or its co-lending NBFC partner), featuring the Corporate Identification Number (CIN: U65923MH2015PTC266425), official registered office address in Mumbai, unique settlement reference number, authorized signatory name, and corporate seal.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The letter must explicitly declare that upon payment of the agreed settlement sum, the loan account is fully discharged with zero remaining balance. Under RBI Circular RBI/2023-24/60, the NBFC must issue the formal No Dues Certificate (NDC) and cancel all security mandates within 30 calendar days, or pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower.
+                The letter must explicitly declare that upon payment of the agreed settlement sum, the loan account is fully discharged with zero remaining balance. It should also commit to issuing a formal No Dues Certificate (NDC) and cancelling all security mandates after payment. There is no RBI-mandated NDC timeline for unsecured loans, so get this commitment in writing and check your credit report afterwards.
               </p>
             </section>
 
@@ -1130,7 +1010,7 @@ export default function KisshtLoanSettlementProcessPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Recovery Harassment &amp; DLA Violations
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026:</strong> Online Portal for Complaints on Recovery Harassment &amp; DLA Violations
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1179,7 +1059,7 @@ export default function KisshtLoanSettlementProcessPage() {
                   Navi App Loan Settlement
                 </Link>
                 <Link
-                  href="/case-study-multiple-app-loan-settlement"
+                  href="/app-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Case Study: Multiple App Loan Settlement
@@ -1311,7 +1191,7 @@ export default function KisshtLoanSettlementProcessPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
+                    <strong>₹0 NDC Follow-Up:</strong> End-to-end legal tracking until your formal No Dues Certificate is issued and credit bureaus are updated.
                   </span>
                 </li>
               </ul>

@@ -20,7 +20,7 @@ export default function LoanSettlementPage() {
         "@id": "https://www.settleloans.in/loan-settlement#webpage",
         "url": "https://www.settleloans.in/loan-settlement",
         "name": "Loan Settlement Services in India | Legal Debt Negotiation - SettleLoans",
-        "description": "Don't let debt take over your life. SettleLoans provides professional loan settlement and anti-harassment services across India. Settle credit cards & personal loans for 40-70% less.",
+        "description": "Don't let debt take over your life. SettleLoans provides professional loan settlement and anti-harassment services across India. Settle credit cards & personal loans legally, with amounts that depend on your lender and case.",
         "breadcrumb": { "@id": "https://www.settleloans.in/loan-settlement#breadcrumb" },
         "inLanguage": "en-IN"
       },
@@ -43,60 +43,14 @@ export default function LoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement#service",
-        "name": "Loan Settlement Services",
-        "description": "Expert legal and financial negotiation services for settling unsecured loans and credit card debts.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun Deshmukh" },
-            "datePublished": "2023-11-15",
-            "reviewBody": "Settled my credit card debt of ₹8.5 Lakhs for just ₹3.2 Lakhs. SettleLoans legal team stopped the harassment immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera Krishnan" },
-            "datePublished": "2023-12-02",
-            "reviewBody": "Professional and empathetic. They helped me close my personal loan during a medical emergency. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement#article",
         "headline": "Complete Guide to Loan Settlement in India",
         "description": "A comprehensive guide on how loan settlement works in India, its benefits, risks, and how SettleLoans can help you get out of debt.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-24",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement#webpage" }
       },
       {
@@ -266,7 +220,6 @@ export default function LoanSettlementPage() {
                { id: "benefits-risks", title: "Benefits vs Risks" },
                { id: "documents-required", title: "Documents Required" },
                { id: "rbi-guidelines", title: "RBI Guidelines" },
-               { id: "reviews", title: "Success Stories" },
                { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -575,7 +528,7 @@ export default function LoanSettlementPage() {
                 <h3 className="text-xl font-bold text-emerald-800 mb-4">Benefits</h3>
                 <ul className="space-y-3 text-emerald-900/80 text-sm">
                   <li>• <strong>Instant Relief:</strong> Stops harassment immediately.</li>
-                  <li>• <strong>Massive Savings:</strong> Save up to 50% on principal.</li>
+                  <li>• <strong>Potential Savings:</strong> A negotiated settlement can reduce what you pay, though the amount depends on the lender and your case.</li>
                   <li>• <strong>Legal Closure:</strong> Ends fear of court cases.</li>
                   <li>• <strong>Mental Peace:</strong> Regain control of life.</li>
                 </ul>
@@ -623,59 +576,7 @@ export default function LoanSettlementPage() {
           </section>
 
           {/* Section 15: Reviews (Original) */}
-          <section id="reviews" className="scroll-mt-32 mb-12">
-            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Stories of Hope</h2>
-             <div className="grid md:grid-cols-2 gap-6 not-prose">
-              {[
-                { 
-                  name: "Arjun Deshmukh", 
-                  loc: "Mumbai", 
-                  loan: "Credit Card Debt: ₹8.5 Lakhs", 
-                  res: "Settled for: ₹3.2 Lakhs",
-                  story: "I lost my hospitality job during the pandemic. My 3 credit cards maxed out. SettleLoans took over. It took 8 months, but they closed everything for just 3 lakhs."
-                },
-                { 
-                  name: "Meera Krishnan", 
-                  loc: "Bangalore", 
-                  loan: "Personal Loan: ₹12 Lakhs", 
-                  res: "Settled for: ₹5.5 Lakhs",
-                  story: "I had a medical emergency that wiped my savings. SettleLoans fought for me. Their legal team stopped the harassment. Professional, empathetic, and effective."
-                },
-                { 
-                  name: "Vikram Singh", 
-                  loc: "Delhi", 
-                  loan: "Multiple Loans: ₹22 Lakhs", 
-                  res: "Settled for: ₹9 Lakhs",
-                  story: "I was in a debt trap. SettleLoans consolidated the communication. Today I am debt free and rebuilding my life."
-                },
-                { 
-                  name: "Anjali Pifara", 
-                  loc: "Pune", 
-                  loan: "Credit Card: ₹4 Lakhs", 
-                  res: "Settled for: ₹1.8 Lakhs",
-                  story: "The interest was higher than my salary. The team held my hand through the worst months. Thank you for giving me a second chance."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[var(--color-section-light)] flex items-center justify-center font-bold text-[var(--color-primary)] mr-3">
-                      {review.name.charAt(0)}
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[var(--color-text-hero)]">{review.name}</h3>
-                      <p className="text-xs text-[var(--color-text-muted)]">{review.loc}</p>
-                    </div>
-                    <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                  </div>
-                  <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                    <span className="block text-red-600">⚠ {review.loan}</span>
-                    <span className="block text-green-600 font-bold">✓ {review.res}</span>
-                  </div>
-                  <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
-          </section>
+          
 
           {/* Section 16: FAQs (Merged) */}
           <section id="faqs" className="scroll-mt-32 mb-12">

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/vehicle-repossession-laws.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Vehicle Repossession Laws India",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Vehicle Repossession Laws in India | SettleLoans",
     description: "Facing vehicle seizure or recovery harassment? Understand Supreme Court repossession judgments, RBI borrower rules, and emergency legal protections.",
-    images: ["https://www.settleloans.in/images/vehicle-repossession-laws.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,25 +41,10 @@ export default function VehicleRepossessionLawsPage() {
         "@id": "https://www.settleloans.in/vehicle-repossession-laws-india#article",
         "headline": "Vehicle Repossession Laws & Borrower Legal Rights in India",
         "description": "Comprehensive legal analysis of vehicle repossession laws, landmark Supreme Court rulings, RBI guidelines, and defense against illegal recovery seizure in India.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-09-30",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/vehicle-repossession-laws-india" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/vehicle-repossession-laws-india#product",
-        "name": "Emergency Vehicle Repossession Legal Defense",
-        "description": "Urgent legal protection against unauthorized vehicle towing, forceful repossession, and recovery agent harassment under Indian banking laws.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1650"
-        }
       },
       {
         "@type": "BreadcrumbList",

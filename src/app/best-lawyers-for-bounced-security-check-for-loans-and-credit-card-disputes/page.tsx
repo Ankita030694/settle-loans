@@ -49,48 +49,11 @@ export default function BouncedSecurityCheckPage() {
                 "@id": "https://www.settleloans.in/best-lawyers-for-bounced-security-check-for-loans-and-credit-card-disputes#article",
                 "headline": "Defending Section 138: The Security Cheque vs Debt Cheque Strategy",
                 "description": "A comprehensive guide on defending cheque bounce cases in 2025, focusing on the legally enforceable debt requirement and NI Act amendments.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyers-for-bounced-security-check-for-loans-and-credit-card-disputes#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyers-for-bounced-security-check-for-loans-and-credit-card-disputes#product",
-                "name": "Legal Defence for Section 138 Cheque Bounce Cases",
-                "description": "Specialized legal services for defending against cheque bounce complaints initiated by banks, NBFCs, and credit card companies.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Aditya K." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans saved me from a criminal case. They proved the credit card cheque was a security instrument, not for a debt. Huge relief!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepa R." },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "Excellent understanding of the NI Act. They handled my bank's 138 notice with surgical precision.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -190,7 +153,6 @@ export default function BouncedSecurityCheckPage() {
         { id: "signature-challenges", title: "Signature & Forgery" },
         { id: "settlement-leverage", title: "Settlement Leverage" },
         { id: "defence-strategies", title: "Advanced Strategies" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -331,7 +293,7 @@ export default function BouncedSecurityCheckPage() {
                                 </div>
                             </div>
                             <p className="text-lg leading-relaxed mb-6">
-                                We also look at the "Authorisation of the Complainant". A bank is a corporate entity and must be represented by an "Authorized Representative" (AR). If the AR does not have a valid Power of Attorney or Board Resolution specifically for that court, the complaint is incompetent. In many bulk-filing credit card cases, the bank's AR isn't even an employee but an outsourced lawyer. We use this to get the case quashed under Section 482 of the CrPC.
+                                We also look at the "Authorisation of the Complainant". A bank is a corporate entity and must be represented by an "Authorized Representative" (AR). If the AR does not have a valid Power of Attorney or Board Resolution specifically for that court, the complaint is incompetent. In many bulk-filing credit card cases, the bank's AR isn't even an employee but an outsourced lawyer. We use this to get the case quashed under Section 528 BNSS (formerly Section 482 of the CrPC).
                             </p>
                         </section>
 
@@ -479,62 +441,7 @@ export default function BouncedSecurityCheckPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Success Stories: Financial Freedom Revived</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Aditya K.",
-                                        loc: "Mumbai",
-                                        type: "Credit Card Cheque",
-                                        outcome: "Case Quashed - 0 Liability",
-                                        story: "SettleLoans saved me from a criminal case. They proved the credit card cheque was a security instrument, not for a debt. Their forensic audit of the bank statement was the turning point. Huge relief!"
-                                    },
-                                    {
-                                        name: "Deepa R.",
-                                        loc: "Delhi",
-                                        type: "Home Loan Security Cheque",
-                                        outcome: "Acquitted - Prosecution Blocked",
-                                        story: "Excellent understanding of the NI Act. They handled my bank's 138 notice with surgical precision. They proved the bank filled the cheque amount without my authorization. Highly recommended!"
-                                    },
-                                    {
-                                        name: "Suresh M.",
-                                        loc: "Bangalore",
-                                        type: "Business Loan Cheque",
-                                        outcome: "65% Debt Waiver & Settlement",
-                                        story: "I was facing 3 parallel 138 cases. SettleLoans used technical flaws in the bank's notices to force a settlement. I paid only the principal and the criminal cases were withdrawn. My life is back on track."
-                                    },
-                                    {
-                                        name: "Rahul G.",
-                                        loc: "Hyderabad",
-                                        type: "Personal Loan Cheque",
-                                        outcome: "Technical Quashing in HC",
-                                        story: "The bank's notice period was wrong by just 2 days. SettleLoans caught this minute detail and got the entire prosecution quashed in the High Court. Their attention to detail is unmatched."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                                {[...Array(5)].map((_, j) => (
-                                                    <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                                ))}
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

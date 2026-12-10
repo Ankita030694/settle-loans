@@ -115,7 +115,7 @@ const faqsData = [
   },
   {
     question: "What is the legal timeline for banks to issue a No Dues Certificate post-settlement?",
-    answer: "Under RBI Circular RBI/2023-24/60, lenders must issue an authentic zero-balance No Dues Certificate and update credit bureaus within thirty calendar days of settlement payment. If the lender delays beyond thirty days, it is legally obligated to compensate the borrower ₹5,000 per day of delay."
+    answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. Insist on a written settlement letter, ask for the authentic zero-balance NDC in writing after payment, and check your credit report. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans (within 30 days, with ₹5,000 per day for lender-caused delay), not NDCs."
   }
 ];
 
@@ -152,12 +152,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Personal Loan Settlement Advocates in Gwalior",
           "item": "https://www.settleloans.in/personal-loan-settlement-gwalior"
         }
@@ -169,41 +163,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Advocates in Gwalior: MP High Court Bench Defense & Bank OTS",
       "description": "Comprehensive legal defense, MP High Court Bench safeguards, and bank OTS settlement advisory for salaried employees and traders across Gwalior, Morena, and Bhind.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-gwalior.jpg",
-      "datePublished": "2026-09-05T12:00:00+05:30",
-      "dateModified": "2026-09-05T12:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-gwalior#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-gwalior#faq",
@@ -215,99 +184,6 @@ const jsonLdGraph = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-gwalior#service",
-      "name": "SettleLoans - Personal Loan Settlement Advocates in Gwalior & Legal Defense",
-      "description": "Premier debt settlement advisory, court notice defense, and DLSA Lok Adalat legal representation for salaried professionals and traders across Gwalior, Morena, and Bhind.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-gwalior",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-gwalior.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "City Centre, Near MP High Court Bench",
-        "addressLocality": "Gwalior",
-        "addressRegion": "Madhya Pradesh",
-        "postalCode": "474011",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Rakesh Shrivastava"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "As a faculty member in Gwalior, medical treatment for my family led to severe default on two unsecured personal loans totaling ₹16 Lakhs. Recovery agents began making threatening phone calls to my department. SettleLoans issued immediate Cease-and-Desist notices under RBI guidelines to the bank Zonal office in City Centre. They defended the matter before the CJM Court and negotiated an authentic 60% OTS waiver with a verified zero-balance No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manoj Agarwal"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "My wholesale textile business in Maharaj Bada suffered severe cash flow bottlenecks, resulting in unpaid NBFC credit lines of ₹22 Lakhs. Private collection agents threatened to disrupt my shop. SettleLoans audited the accounts, stripped away unlawful penal charges, and represented me before the DLSA Gwalior Lok Adalat. We secured an official 62% principal write-off and complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Virendra Singh Tomar"
-          },
-          "datePublished": "2026-06-27",
-          "reviewBody": "I operate an agro-transport enterprise in Morena. When diesel price spikes caused loan defaults, an NBFC sent an aggressive Section 25 PSSA notice. The advocates at SettleLoans filed a detailed hardship reply and represented me at the Morena District Court, transforming a hostile recovery attempt into an amicable Lok Adalat settlement with a 58% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sandeep Kushwah"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "Living in Bhind and working across Gwalior, fintech digital lending apps harassed my family and contacts over overdue personal loans. SettleLoans stepped in with statutory legal shields under RBI Master Directions. They centralized negotiations with the lenders and achieved an official settlement with thirty-day NDC compliance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
     }
   ]
 };
@@ -411,7 +287,7 @@ export default function Page() {
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-3.5 h-3.5 text-blue-400" />
-                <span>Updated: September 2026</span>
+                <span>Updated: 10 December 2026</span>
               </span>
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
@@ -489,7 +365,7 @@ export default function Page() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                    <span><strong>Mandatory ₹0 NDC within 30 Days:</strong> Under RBI Circular RBI/2023-24/60, lenders must deliver an authentic zero-balance No Dues Certificate within thirty days, subject to ₹5,000 daily delay fines.</span>
+                    <span><strong>Written ₹0 NDC:</strong> There is no RBI-mandated NDC timeline for unsecured personal loans, so insist on an authentic zero-balance No Dues Certificate in writing and check your credit report.</span>
                   </li>
                 </ul>
               </div>
@@ -772,7 +648,7 @@ export default function Page() {
                     <div>
                       <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; Mandatory NDC Delivery</h3>
                       <p className="text-sm text-slate-600 leading-relaxed">
-                        We audit the official bank sanction letter for legal accuracy prior to payment via RTGS, ensuring delivery of the zero-balance No Dues Certificate within thirty calendar days.
+                        We audit the official bank sanction letter for legal accuracy prior to payment via RTGS, and follow up in writing for the zero-balance No Dues Certificate.
                       </p>
                     </div>
                   </div>
@@ -792,7 +668,7 @@ export default function Page() {
                   Borrowers must never make settlement payments on verbal assurances. A valid OTS Sanction Letter must arrive on official bank letterhead, displaying emblems, officer codes, waiver terms, and payment schedules remitted solely to the loan account. Counsel audits every sanction letter before advising clients to remit funds via RTGS.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                  Under RBI Circular RBI/2023-24/60, lenders must deliver a zero-balance No Dues Certificate within thirty calendar days of settlement completion. If the bank fails to issue the certificate within this timeframe, it must pay ₹5,000 per day of delay to the borrower.
+                  There is no RBI-mandated timeline for a zero-balance No Dues Certificate on an unsecured personal loan, so ask for it in writing after settlement and check your credit report. RBI Circular RBI/2023-24/60 applies to the return of property documents on secured loans.
                 </p>
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                   Post-settlement, credit bureaus record the account as &apos;Settled&apos; with zero balance. While credit scores drop initially, borrowers in Gwalior can rebuild their CIBIL score back above 750 within eighteen to twenty-four months through disciplined financial habits and secured credit facilities.
@@ -960,7 +836,7 @@ export default function Page() {
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   <Link
-                    href="/sbi-personal-loan-settlement"
+                    href="/loan-settlement/sbi"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     SBI Personal Loan Settlement
@@ -978,25 +854,25 @@ export default function Page() {
                     Bank of Baroda Settlement
                   </Link>
                   <Link
-                    href="/hdfc-personal-loan-settlement"
+                    href="/loan-settlement/hdfc-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     HDFC Loan Settlement
                   </Link>
                   <Link
-                    href="/icici-personal-loan-settlement"
+                    href="/loan-settlement/icici-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     ICICI Loan Settlement
                   </Link>
                   <Link
-                    href="/axis-bank-personal-loan-settlement"
+                    href="/loan-settlement/axis-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Axis Bank Loan Settlement
                   </Link>
                   <Link
-                    href="/bajaj-finance-personal-loan-settlement"
+                    href="/loan-settlement/bajaj-finance"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Bajaj Finance Settlement

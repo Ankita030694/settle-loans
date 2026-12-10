@@ -21,7 +21,6 @@ export default function Page() {
     { title: 'Impact of Default on Credit Score', id: 'credit-impact' },
     { title: 'What Happens to the Guarantor?', id: 'guarantor-impact' },
     { title: 'Legal Actions Beyond Repossession', id: 'legal-actions' },
-    { title: 'Success Stories', id: 'success-stories' },
     { title: 'Frequently Asked Questions', id: 'faqs' },
   ];
 
@@ -67,18 +66,8 @@ export default function Page() {
               "@type": "Article",
               "headline": "Overdue Payment Consequences for Auto Loans",
               "description": "A comprehensive guide on the timeline, consequences, and recovery process of a vehicle loan late payment.",
-              "author": {
-                "@type": "Organization",
-                "name": "SettleLoans"
-              },
-              "publisher": {
-                "@type": "Organization",
-                "name": "SettleLoans",
-                "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://www.settleloans.in/logo/logo.svg"
-                }
-              },
+              "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+              "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
               "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.settleloans.in/overdue-payment-for-auto-loan"
@@ -167,52 +156,6 @@ export default function Page() {
                     "@type": "Answer",
                     "text": "It's rare because the loan is secured by the car. However, if the car's value has severely depreciated, the bank might agree to a settlement to avoid auction costs."
                   }
-                }
-              ]
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "Product",
-              "name": "Auto Loan Dispute & Restructuring Services",
-              "description": "Expert consulting to help you manage auto loan overdue recovery and stop vehicle repossession.",
-              "brand": {
-                "@type": "Brand",
-                "name": "SettleLoan"
-              },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "bestRating": "5",
-                "ratingCount": "184"
-              },
-              "review": [
-                {
-                  "@type": "Review",
-                  "author": { "@type": "Person", "name": "Rahul S." },
-                  "datePublished": "2023-11-12",
-                  "reviewBody": "I had a 3-month overdue car loan and recovery agents were threatening me. I used restructuring strategies and got my EMI reduced. Kept my car!",
-                  "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-                },
-                {
-                  "@type": "Review",
-                  "author": { "@type": "Person", "name": "Priya M." },
-                  "datePublished": "2024-02-05",
-                  "reviewBody": "My vehicle loan late payment led to a repossession notice. We negotiated a temporary moratorium due to my medical emergency and stopped the seizure.",
-                  "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-                },
-                {
-                  "@type": "Review",
-                  "author": { "@type": "Person", "name": "Amit K." },
-                  "datePublished": "2024-05-22",
-                  "reviewBody": "I couldn't afford my SUV anymore. I did a voluntary surrender and negotiated away all the crazy penal interest and parking charges.",
-                  "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5" }
-                },
-                {
-                  "@type": "Review",
-                  "author": { "@type": "Person", "name": "Neha D." },
-                  "datePublished": "2024-07-10",
-                  "reviewBody": "Agents tried to seize my car at 9 PM. I knew my rights, filed a formal complaint, and the bank backed off, offering a restructuring plan instead.",
-                  "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
                 }
               ]
             }
@@ -455,40 +398,7 @@ export default function Page() {
                 </div>
               </section>
 
-              <section id="success-stories" className="scroll-mt-32 mb-16">
-                <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories</h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  {[
-                    { name: "Rahul S.", review: "I had a 3-month overdue car loan and recovery agents were threatening me. I used restructuring strategies and got my EMI reduced. Kept my car!", stars: 5, loan: "₹8,00,000", settled: "₹5,50,000" },
-                    { name: "Priya M.", review: "My vehicle loan late payment led to a repossession notice. We negotiated a temporary moratorium due to my medical emergency and stopped the seizure.", stars: 5, loan: "₹12,00,000", settled: "Moratorium Granted" },
-                    { name: "Amit K.", review: "I couldn't afford my SUV anymore. I did a voluntary surrender and negotiated away all the crazy penal interest and parking charges.", stars: 4, loan: "₹15,00,000", settled: "Clean Exit" },
-                    { name: "Neha D.", review: "Agents tried to seize my car at 9 PM. I knew my rights, filed a formal complaint, and the bank backed off, offering a restructuring plan instead.", stars: 5, loan: "₹6,50,000", settled: "Restructured" }
-                  ].map((story, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                      <div className="flex items-center gap-4 mb-6">
-                        <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                          {story.name.charAt(0)}
-                        </div>
-                        <div>
-                          <h3 className="font-bold text-[#2E2E2E]">{story.name}</h3>
-                          <div className="flex gap-1 mt-1">
-                            {[...Array(story.stars)].map((_, idx) => (
-                              <svg key={idx} className="w-4 h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
-                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                              </svg>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                      <p className="text-gray-600 mb-6 italic">"{story.review}"</p>
-                      <div className="flex flex-wrap gap-3">
-                        <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Loan: {story.loan}</span>
-                        <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Outcome: {story.settled}</span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              
 
               <section id="faqs" className="scroll-mt-32 mb-16">
                 <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Frequently Asked Questions</h2>

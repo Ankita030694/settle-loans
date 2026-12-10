@@ -134,120 +134,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agents Calling from Unknown Virtual Numbers: VoIP Tracking, DoT Chakshu Complaints & Bank Accountability",
       "description": "An exhaustive analysis on how recovery agencies exploit VoIP auto-dialers, virtual series (+91 140 / +91 160 headers), and disappearing WhatsApp messages to bypass Truecaller blocking, and the exact statutory mechanisms to preserve digital evidence, file DoT Chakshu grievances, invoke RBI Master Directions, and negotiate 55% One-Time Settlements.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-calling-from-unknown-virtual-numbers.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-calling-from-unknown-virtual-numbers#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-calling-from-unknown-virtual-numbers#service",
-      "name": "SettleLoans - Digital Debt Harassment Defense & Loan Settlement Advisory",
-      "description": "Specialized legal defense and financial dispute resolution for borrowers facing aggressive digital collection harassment, automated robocalls, spoofed virtual numbers, and unauthorized WhatsApp outreach.",
-      "url": "https://www.settleloans.in/recovery-agents-calling-from-unknown-virtual-numbers",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-calling-from-unknown-virtual-numbers.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "A private bank recovery agency bombarded my phone with over 60 calls daily using rotating virtual numbers. Truecaller could not block them. They also sent threatening WhatsApp messages set on disappearing mode. SettleLoans saved the digital logs. They filed a Chakshu portal complaint. They also sent a legal notice to the bank MD. The calls stopped in 24 hours. We settled the loan at a 58% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-30",
-          "reviewBody": "Unknown numbers pretending to be court bailiffs were spamming my family via WhatsApp bots. SettleLoans stepped in right away. They found the NBFC behind the virtual numbers under Section 66D IT Act. They filed a case with the RBI Ombudsman. harassment stopped completely. We got a clean closure letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Prateek Varshney"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "Auto-dialers were calling my phone every 8 minutes from cloud telephony numbers. SettleLoans guided me through logging the DoT TCCCPR grievance. They served a legal notice holding the bank vicariously liable. Their technical and legal advice was superb.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Rao"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "I was overwhelmed by anonymous WhatsApp threats demanding instant UPI transfers. The legal team at SettleLoans verified the claims and stopped the extortion attempt. They negotiated a structured settlement directly through the bank's official portal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -327,29 +221,15 @@ const jsonLdGraph = {
         },
         {
           "@type": "Question",
-          "name": "What is the mandatory RBI timeline for issuing a No Dues Certificate after completing a settlement?",
+          "name": "Is there an RBI timeline for issuing a No Dues Certificate after completing a settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate (NDC) within 30 days of settlement payment. They must also update CIBIL and other bureaus to show zero balance. Delays beyond 30 days incur a penalty of ₹5,000 per day payable to the debtor."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on an unsecured loan. RBI Circular RBI/2023-24/60 only requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter and a written closure/NDC confirmation, and check that CIBIL and other bureaus show a zero balance."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -361,7 +241,7 @@ const tocItems = [
   { id: 'digital-harassment-defense-roadmap', title: '5. Harassment Defense Visual Roadmap' },
   { id: 'evidence-preservation-cdr-dot-chakshu-protocol', title: '6. CDR Preservation & DoT Chakshu Filing' },
   { id: 'converting-digital-harassment-into-ots', title: '7. Converting Harassment into 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & Written ₹0 NDC' },
   { id: 'comparative-digital-defense-matrix', title: '9. Comparative Legal Defense Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Digital Defense Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -441,7 +321,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -767,7 +647,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Forensics & Written NDC */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics &amp; NDC for Spoofed Calls</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Debtors must be careful when receiving settlement offers over WhatsApp or phone calls. Rogue agents often share fake settlement letters to meet monthly targets. Never pay any money until your legal counsel verifies the sanction letter.</p>
@@ -788,9 +668,9 @@ export default function RecoveryAgentsVirtualNumbersPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Covers (and What It Does Not)</span>
                 </div>
-                <p className="leading-relaxed text-emerald-900">Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue an official <strong>No Dues Certificate (NDC)</strong> within <strong>30 days</strong> of settlement payment. They must also update CIBIL, Experian, Equifax. and CRIF to show zero balance. Any delay beyond 30 days incurs a legal penalty of <strong>₹5,000 per day</strong>.</p>
+                <p className="leading-relaxed text-emerald-900"><strong>RBI Circular RBI/2023-24/60</strong> requires lenders to return original property documents on secured loans within <strong>30 days</strong> of full repayment or settlement, with <strong>₹5,000 per day</strong> compensation for delay caused by the lender. It sets no timeline for an official <strong>No Dues Certificate (NDC)</strong> on unsecured loans, so insist on a written NDC and check that CIBIL, Experian, Equifax and CRIF show a zero balance.</p>
               </div>
 
               <h3 className="text-base sm:text-lg font-bold text-slate-900 pt-2">
@@ -832,7 +712,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman.</td>
-                      <td>RBI Integrated Ombudsman Scheme, 2021.</td>
+                      <td>RBI Integrated Ombudsman Scheme, 2026.</td>
                       <td>Enforces Fair Practices Code against the bank.</td>
                       <td>30 – 45 Days.</td>
                       <td>Orders bank to stop misconduct with payout.</td>
@@ -981,19 +861,19 @@ export default function RecoveryAgentsVirtualNumbersPage() {
                   Loan Default &amp; Jail Rights
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement

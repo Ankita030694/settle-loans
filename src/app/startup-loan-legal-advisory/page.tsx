@@ -47,48 +47,11 @@ export default function StartupLoanLegalAdvisoryPage() {
                 "@id": "https://www.settleloans.in/startup-loan-legal-advisory#article",
                 "headline": "Startup Loan Legal Advisory: Empowering India's Entrepreneurs",
                 "description": "A deep dive into the legal complexities of startup financing in India, including government schemes, compliance, and legal protections.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/startup-loan-legal-advisory#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/startup-loan-legal-advisory#product",
-                "name": "Startup Funding Legal Advisory",
-                "description": "Specialized legal services for startups to manage debt, equity, and compliance for sustainable growth.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "950"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepak M." },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "As a first time founder, the legal complexities of debt funding were scary. SettleLoans provided the clarity we needed.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Kavita S." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "Their understanding of the CGSS and Startup India benefits helped us secure a collateral free loan without legal risks.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -248,7 +211,6 @@ export default function StartupLoanLegalAdvisoryPage() {
                                 { id: "fast-track-insolvency", title: "Fast Track Insolvency" },
                                 { id: "re-pivoting-strategy", title: "Re-pivoting Legalities" },
                                 { id: "settleloans-for-startups", title: "Our Advisory Approach" },
-                                { id: "founder-testimonials", title: "Founder Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -577,58 +539,7 @@ export default function StartupLoanLegalAdvisoryPage() {
                             </div>
                         </section>
 
-                        <section id="founder-testimonials" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Founders Who Scaled with Us</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Deepak M.",
-                                        loc: "Mumbai",
-                                        type: "SaaS Vertical",
-                                        outcome: "Seed Round & Compliance",
-                                        story: "We were raising our first $500k from overseas. The FEMA rules were terrifying. SettleLoans handled everything, from valuation to the final RBI filings. They gave us the confidence to focus on the product."
-                                    },
-                                    {
-                                        name: "Kavita S.",
-                                        loc: "Delhi",
-                                        type: "D2C Brand",
-                                        outcome: "CGSS Loan Success",
-                                        story: "I wanted a collateral free loan but the local bank was hesitant. SettleLoans helped us bridge the gap with the right legal representation and DPIIT documents. My manufacturing unit is live today!"
-                                    },
-                                    {
-                                        name: "Vikram R.",
-                                        loc: "Bangalore",
-                                        type: "Fintech Startup",
-                                        outcome: "Venture Debt Review",
-                                        story: "We were offered a venture debt facility with very aggressive warrants. SettleLoans identified the risks and helped us negotiate a deal that protected our cap table. A truly essential partner for any founder."
-                                    },
-                                    {
-                                        name: "Ananya P.",
-                                        loc: "Hyderabad",
-                                        type: "Healthcare Tech",
-                                        outcome: "Fast Track Pivot",
-                                        story: "We had to pivot our business model during a funding crisis. SettleLoans managed our existing lenders during the transition, ensuring no legal notices were filed while we found our new product-market fit."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

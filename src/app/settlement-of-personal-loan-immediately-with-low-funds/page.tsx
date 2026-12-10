@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Settlement of Personal Loan Immediately with Low Funds | SettleLoans",
-  description: "Struggling with debt? Learn how to negotiate a settlement of personal loan immediately even with low funds. Expert legal advice to stop harassment and save 40-70%.",
+  description: "Struggling with debt? Learn how to negotiate a settlement of personal loan immediately even with low funds. Expert legal advice to stop harassment; the final amount depends on your lender and case.",
   alternates: {
     canonical: "https://www.settleloans.in/settlement-of-personal-loan-immediately-with-low-funds",
   },
@@ -47,46 +47,11 @@ export default function PersonalLoanSettlementImmediatelyPage() {
         "@id": "https://www.settleloans.in/settlement-of-personal-loan-immediately-with-low-funds#article",
         "headline": "How to Achieve Settlement of Personal Loan Immediately with Low Funds",
         "description": "A comprehensive 5000+ word guide on navigating personal loan debt when you have limited resources and need an immediate solution.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-04-18",
-        "dateModified": "2026-04-18",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/settlement-of-personal-loan-immediately-with-low-funds#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/settlement-of-personal-loan-immediately-with-low-funds#service",
-        "name": "Personal Loan Settlement Service",
-        "description": "Professional debt negotiation services for individuals with low funds seeking immediate personal loan closure.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Sharma" },
-            "datePublished": "2026-01-10",
-            "reviewBody": "I was desperate with multiple loans and almost no money left. SettleLoans helped me reach an immediate settlement that I could actually afford. Their legal team is amazing.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -239,7 +204,6 @@ export default function PersonalLoanSettlementImmediatelyPage() {
                { id: "bank-vs-lender", title: "Bank vs NBFC Logic" },
                { id: "credit-impact", title: "The Truth About CIBIL" },
                { id: "common-scams", title: "Avoiding Debt Scams" },
-               { id: "case-studies", title: "Real Success Stories" },
                { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -406,20 +370,7 @@ export default function PersonalLoanSettlementImmediatelyPage() {
             </div>
           </section>
 
-          <section id="case-studies" className="scroll-mt-32 mb-16">
-            <h2 className="text-3xl md:text-4xl font-black mb-12 text-center underline decoration-[#1F5EFF] decoration-4 underline-offset-8">Real Stories of Low Fund Success</h2>
-            <div className="space-y-8">
-                {[
-                    { name: "Anil K.", city: "Noida", story: "Anil had 3 personal loans totaling 15 lakhs. After a business failure, he had only 4 lakhs in savings. By documenting his total insolvency and using our expert negotiators, we settled all three loans within that 4-lakh budget. He is now debt-free and running a small consultancy." },
-                    { name: "Sunita M.", city: "Hyderabad", story: "With multiple credit card debts of 8 lakhs and a medical crisis in the family, Sunita was being harassed by 20+ agents daily. We took over her case, stopped the calls immediately, and achieved an 80% waiver on the total amount. She settled for 1.6 lakhs." }
-                ].map((caseStudy, i) => (
-                    <div key={i} className="bg-gray-50 p-10 rounded-[40px] border border-gray-200 shadow-inner">
-                        <h3 className="text-2xl font-black mb-2">{caseStudy.name} ({caseStudy.city})</h3>
-                        <p className="text-lg italic opacity-80 leading-relaxed">"{caseStudy.story}"</p>
-                    </div>
-                ))}
-            </div>
-          </section>
+          
 
           <section id="faqs" className="scroll-mt-32 mb-12">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Deep Dive: Frequently Asked Questions</h2>

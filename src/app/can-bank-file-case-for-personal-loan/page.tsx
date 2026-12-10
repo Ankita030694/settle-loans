@@ -48,32 +48,11 @@ export default function PersonalLoanCaseGuidePage() {
                 "@id": "https://www.settleloans.in/can-bank-file-case-for-personal-loan#article",
                 "headline": "Personal Loan Default: Can the Bank Really File a Case Against You?",
                 "description": "Understanding the boundary between civil recovery and criminal liability in personal loan defaults in India.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Analysis"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-bank-file-case-for-personal-loan#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/can-bank-file-case-for-personal-loan#product",
-                "name": "Personal Loan Legal Representation",
-                "description": "Expert legal defense and negotiation services for personal loan default cases in Civil Courts and DRT.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.97",
-                    "reviewCount": "5400"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -324,7 +303,7 @@ export default function PersonalLoanCaseGuidePage() {
                                 <li className="flex items-center gap-3"><span className="w-2 h-2 bg-red-500 rounded-full"></span> You diverted the loan money to buy luxury items instead of the declared purpose.</li>
                                 <li className="flex items-center gap-3"><span className="w-2 h-2 bg-red-500 rounded-full"></span> You disposed of your assets just to avoid repayment.</li>
                             </ul>
-                            <p className="mt-8 text-sm italic font-medium text-red-600">Wilful default can lead to Look Out Circulars (LOC), prevention from traveling abroad, and criminal charges under IPC Sec 406 (Criminal Breach of Trust) and Sec 420 (Cheating).</p>
+                            <p className="mt-8 text-sm italic font-medium text-red-600">Wilful default can lead to Look Out Circulars (LOC), prevention from traveling abroad, and criminal charges under Section 316(2) BNS (formerly Section 406 IPC) for criminal breach of trust and Section 318(4) BNS (formerly Section 420 IPC) for cheating.</p>
                         </section>
 
                         <section id="limitation-period-defense" className="scroll-mt-32 mb-20">
@@ -382,39 +361,7 @@ export default function PersonalLoanCaseGuidePage() {
                         </section>
 
                         <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Litigation Defeated"
-                                reviews={[
-                                    {
-                                        name: "Naveen Juneja",
-                                        loc: "Chandigarh",
-                                        loan: "Unsecured Personal Loan",
-                                        res: "Case Withdrawn",
-                                        story: "The bank filed a Summary Suit for ₹8 lakhs. We identified that they never served the legal notice properly. The court rejected their suit, and the bank eventually settled for ₹3 lakhs outside court."
-                                    },
-                                    {
-                                        name: "Meera Krishnan",
-                                        loc: "Cochin",
-                                        loan: "Instant App Loan",
-                                        res: "Stop-Harassment Order",
-                                        story: "The loan app was threatening my contacts. We filed a petition and obtained an injunction. The court ordered the police to register an FIR against the recovery agency's directors."
-                                    },
-                                    {
-                                        name: "Rahul Deshmukh",
-                                        loc: "Pune",
-                                        loan: "Large Private Bank PL",
-                                        res: "50% Waiver in Lok Adalat",
-                                        story: "My case was in the DRT. SettleLoans helped me prepare my hardship presentation for the Lok Adalat. I settled the entire ₹15 lakh debt for ₹7.5 lakhs with a 6-month payment plan."
-                                    },
-                                    {
-                                        name: "Suresh Gupta",
-                                        loc: "Lucknow",
-                                        loan: "Expired Credit Card Debt",
-                                        res: "Limitation Act Victory",
-                                        story: "A bank sued me for an 8-year-old credit card debt. We proved the case was time-barred under the Limitation Act. The judge dismissed the case with costs awarded to me for the mental agony."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -438,7 +385,7 @@ export default function PersonalLoanCaseGuidePage() {
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
                             <p className="text-gray-400 text-sm italic font-black uppercase tracking-tighter leading-relaxed">
-                                Disclaimer: SettleLoans provides regulatory research and legal strategy support. We are not a law firm. Personal loan cases are subject to the specific jurisdiction of local courts and individual loan agreements. Always seek professional legal advice for your specific situation.
+                                Disclaimer: SettleLoans provides regulatory research and legal strategy support, with in-house advocates who handle legal matters. Personal loan cases are subject to the specific jurisdiction of local courts and individual loan agreements. Always seek professional legal advice for your specific situation.
                             </p>
                         </div>
 
@@ -484,7 +431,7 @@ export default function PersonalLoanCaseGuidePage() {
                                 <div className="text-xs font-black uppercase tracking-[0.2em] text-[#1F5EFF] mb-6 border-b border-blue-50 pb-4">Litigation Hub</div>
                                 <nav className="space-y-4">
                                     <Link href="/bank-sent-legal-notice-for-loan-what-to-do" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Legal Notice Guide</Link>
-                                    <Link href="/rbi-new-recovery-guidelines-july-2026" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">RBI Recovery Rules</Link>
+                                    <Link href="/rbi-rules-for-recovery-agents" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">RBI Recovery Rules</Link>
                                     <Link href="/best-nbfc-loan-settlement-lawyer" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">NBFC Lawyer</Link>
                                     <Link href="/working-capital-loan-legal-help" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Business Loan Case</Link>
                                     <Link href="/legal-help-for-non-closure-of-settled-loan" className="block text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">Non-Closure Rights</Link>

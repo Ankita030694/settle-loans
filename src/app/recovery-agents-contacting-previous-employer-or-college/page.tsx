@@ -128,120 +128,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agents Contacting Previous Employer or College? DPDP Act 2023 Violations, RBI Third-Party Bans & Defamation Remedies",
       "description": "An in-depth legal analysis on addressing predatory debt collection stalking, unauthorized scraping of LinkedIn and alumni directories, DPDP Act 2023 statutory penalties, RBI Fair Practices Code enforcement, and advocate OTS negotiation strategies.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-contacting-previous-employer-or-college.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-contacting-previous-employer-or-college#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-contacting-previous-employer-or-college#service",
-      "name": "SettleLoans - Data Privacy Harassment Defense & Debt Resolution Advisory",
-      "description": "Specialized legal defense and institutional debt resolution for borrowers facing unlawful cyber stalking, unauthorized reference scraping, and defamatory third-party collection practices across India.",
-      "url": "https://www.settleloans.in/recovery-agents-contacting-previous-employer-or-college",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-contacting-previous-employer-or-college.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "A recovery agency scraped my LinkedIn and messaged my former boss about an old loan. SettleLoans advocates served a notice under the DPDP Act 2023 and criminal defamation laws. Within 48 hours, the bank recalled the agency, sent an apology. And finalized a 55% OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Mukherjee"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Recovery agents tracked down my college portal and called my department head. SettleLoans filed an urgent complaint with the RBI Ombudsman. They also notified the lender's Data Protection Officer. All harassment stopped at once.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arjun Venkatesh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "An NBFC agency called my previous HR team from four years ago. SettleLoans issued a cease-and-desist notice citing Section 43A IT Act and BNS defamation rules. They closed my loan with a valid No Dues Certificate at a 50% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Joshi"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "SettleLoans stopped an agency that was scraping old resumes and messaging my past mentors. Their legal team enforced RBI Fair Practices rules and resolved my debt smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -316,26 +210,12 @@ const jsonLdGraph = {
           "name": "What timeline does the RBI mandate for issuing a No Dues Certificate after loan settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate (NDC) within 30 days of final settlement. They must also update credit bureaus to a ₹0 balance. Missing this deadline incurs a ₹5,000 daily penalty paid to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -427,7 +307,7 @@ export default function RecoveryAgentsContactingPreviousEmployerOrCollegePage() 
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -864,10 +744,10 @@ export default function RecoveryAgentsContactingPreviousEmployerOrCollegePage() 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>Written NDC: What RBI Circular RBI/2023-24/60 Does and Does Not Cover</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue a <strong>No Dues Certificate (NDC)</strong> and update credit bureaus to a <strong>₹0 balance</strong> within <strong>30 calendar days</strong> of final payment. Missing this deadline costs the bank <strong>₹5,000 per day</strong> paid to the borrower.
+                  <strong>RBI Circular RBI/2023-24/60</strong> requires lenders to return original property documents within <strong>30 calendar days</strong> of settling a secured loan, with <strong>₹5,000 per day</strong> of compensation for lender-caused delay. It does not cover the <strong>No Dues Certificate (NDC)</strong>: for unsecured loans there is no RBI-mandated NDC timeline, so insist on a written NDC and check that your credit report is updated.
                 </p>
               </div>
 
@@ -914,15 +794,15 @@ export default function RecoveryAgentsContactingPreviousEmployerOrCollegePage() 
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman.</td>
-                      <td>RBI Integrated Ombudsman Scheme 2021.</td>
+                      <td>RBI Integrated Ombudsman Scheme 2026.</td>
                       <td>Orders immediate stop to third-party contact.</td>
                       <td>30 – 45 Days.</td>
                       <td>Binding order forcing bank compliance and payout.</td>
                     </tr>
                     <tr>
-                      <td className="font-semibold text-slate-900">Advocate-Led 55% OTS.</td>
+                      <td className="font-semibold text-slate-900">Advocate-Led OTS.</td>
                       <td>Consensual Compromise Settlement Agreement.</td>
-                      <td>100% Workplace &amp. Network Ceasefire Guaranteed.</td>
+                      <td>Recovery contact ends once the settlement is completed.</td>
                       <td>15 – 30 Days.</td>
                       <td>Complete debt closure with official ₹0 NDC and file closure.</td>
                     </tr>
@@ -1063,13 +943,13 @@ export default function RecoveryAgentsContactingPreviousEmployerOrCollegePage() 
                   Loan Default &amp; Jail Rights
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Loan Settlement

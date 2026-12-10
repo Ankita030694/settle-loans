@@ -47,20 +47,10 @@ export default function DebtSettlementTruthPage() {
         "@id": "https://www.settleloans.in/does-settlement-erase-the-debt-completely#article",
         "headline": "Does Settlement Erase the Debt Completely? Everything You Need to Know",
         "description": "Learn the reality of loan settlement in India. We explain why it isn't a complete debt erasure and how it affects your financial future for 7 years.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-04-18",
-        "dateModified": "2024-04-18",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-18",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/does-settlement-erase-the-debt-completely#webpage" }
       },
       {
@@ -481,31 +471,7 @@ export default function DebtSettlementTruthPage() {
             </div>
           </section>
 
-          <section id="detailed-case-studies" className="scroll-mt-32 mb-16">
-            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center text-black">Case Studies: The Settlement Reality</h2>
-            <div className="space-y-8">
-                <div className="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm relative overflow-hidden">
-                    <div className="absolute top-0 right-0 p-4 font-black text-gray-100 text-6xl select-none">01</div>
-                    <h3 className="text-xl font-bold mb-4 text-[#1F5EFF]">The IT Professional from Pune</h3>
-                    <p className="text-gray-600 mb-4">Rajesh had personal loans worth 15 lakhs for a family medical crisis. After a company layoff, his EMIs of 50k became impossible. He tried paying via other loans, falling into a trap. SettleLoans stepped in, stopped the harassment calls immediately, and after 6 months of negotiation, settled everything for one lump sum of 6.5 lakhs. Today, Rajesh is debt-free and has started a new job with peace of mind.</p>
-                    <div className="flex gap-4 mt-6">
-                        <span className="text-xs bg-red-50 text-red-600 px-3 py-1 rounded-full font-bold">Initial Debt: 15L</span>
-                        <span className="text-xs bg-green-50 text-green-600 px-3 py-1 rounded-full font-bold">Settled At: 6.5L</span>
-                        <span className="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full font-bold">Timeframe: 6 Months</span>
-                    </div>
-                </div>
-                <div className="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm relative overflow-hidden">
-                    <div className="absolute top-0 right-0 p-4 font-black text-gray-100 text-6xl select-none">02</div>
-                    <h4 className="text-xl font-bold mb-4 text-[#1F5EFF]">The Small Business Owner from Delhi</h4>
-                    <p className="text-gray-600 mb-4">Sunita ran a small boutique that struggled during the supply chain crisis. She owed 8 lakhs across 3 credit cards. She was being harassed at her shop by agents. SettleLoans' legal team replied to all notices, filed a police complaint against one rogue agent who crossed the line, and settled the cards for 3.2 lakhs altogether. sunita's CIBIL dropped, but she is now using an FD-backed card to rebuild it slowly.</p>
-                    <div className="flex gap-4 mt-6">
-                        <span className="text-xs bg-red-50 text-red-600 px-3 py-1 rounded-full font-bold">Initial Debt: 8L</span>
-                        <span className="text-xs bg-green-50 text-green-600 px-3 py-1 rounded-full font-bold">Settled At: 3.2L</span>
-                        <span className="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full font-bold">Timeframe: 4 Months</span>
-                    </div>
-                </div>
-            </div>
-          </section>
+          
 
           <section id="the-social-impact" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">The Social Impact: Handling Relationships</h2>
@@ -555,7 +521,7 @@ export default function DebtSettlementTruthPage() {
              <div className="space-y-8">
                 <div>
                    <h3 className="text-xl font-bold mb-3 text-[#1F5EFF]">Credit Card Settlements</h3>
-                   <p className="text-gray-600">Credit cards have the highest interest rates (36-48%). Banks are often the most aggressive here but also the most willing to settle for 20-30% of the total amount if the card has been inactive for a long time. This is because the interest component is so high that even a 30% settlement covers the original principal.</p>
+                   <p className="text-gray-600">Credit cards have the highest interest rates (36-48%). Banks are often the most aggressive here but also often willing to settle for a fraction of the total amount if the card has been inactive for a long time, because so much of the balance is interest and charges. The amount depends on the bank and your case.</p>
                 </div>
                 <div>
                    <h4 className="text-xl font-bold mb-3 text-[#1F5EFF]">Personal Loan Settlements</h4>
@@ -712,7 +678,7 @@ export default function DebtSettlementTruthPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/can-i-go-to-jail-for-loan-default-in-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                  <Link href="/can-i-go-to-jail-for-loan-default" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                     <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                     Default vs Jail Law
                   </Link>

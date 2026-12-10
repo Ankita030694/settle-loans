@@ -55,21 +55,11 @@ export default function BenefitsDrawbacksPage() {
                 "@id": "https://www.settleloans.in/faqs/benefits-and-drawbacks-of-loan-settlement#article",
                 "headline": "What are the key benefits and drawbacks of pursuing a loan settlement?",
                 "description": "Weight the pros and cons of loan settlement. Learn how to navigate the immediate relief of debt waivers against the long-term impact on your credit score.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Research Cell"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-18",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -146,30 +136,6 @@ export default function BenefitsDrawbacksPage() {
                             "@type": "Answer",
                             "text": "It is difficult. Banks usually wait until an account becomes a Non-Performing Asset (NPA), which typically happens after 90 to 180 days of missed EMIs, before considering heavy settlement waivers."
                         }
-                    }
-                ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/benefits-and-drawbacks-of-loan-settlement#service",
-                "name": "Debt Settlement Negotiation Service",
-                "description": "Expert assistance in balancing the benefits and drawbacks of loan settlement to achieve the best possible financial outcome for the borrower.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.96",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan Malhotra" },
-                        "datePublished": "2024-12-05",
-                        "reviewBody": "SettleLoans helped me understand that while my CIBIL would take a hit, the mental peace of being debt-free was worth it. They managed the drawbacks perfectly.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
                     }
                 ]
             }
@@ -252,8 +218,7 @@ export default function BenefitsDrawbacksPage() {
                                 { id: "tax-angle", title: "The Hidden Tax Trap" },
                                 { id: "who-should-settle", title: "Who is it Right For?" },
                                 { id: "expert-verdict", title: "Professional Verdict" },
-                                { id: "faqs", title: "Settlement FAQs" },
-                                { id: "success-stories", title: "Real Life Outcomes" }
+                                { id: "faqs", title: "Settlement FAQs" }
                             ]}
                         />
                     </aside>
@@ -498,60 +463,8 @@ export default function BenefitsDrawbacksPage() {
                             </div>
                         </section>
 
-                        <h2 id="success-stories" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter">Strategic Impact Case Studies</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose mb-16 font-sans">
-                            {[
-                                {
-                                    name: "Karan Malhotra",
-                                    loc: "Delhi",
-                                    loan: "Credit Card Stack (Multiple)",
-                                    res: "Debt Erased: ₹14 Lakhs",
-                                    story: "The benefits were real. I was paying ₹60,000 only in interest. Settlement cut my total liability by 60%. Yes, my score dropped to 620, but I am finally out of the debt trap and my family is at peace."
-                                },
-                                {
-                                    name: "Anjali Gupta",
-                                    loc: "Pune",
-                                    loan: "Personal Loan (ICICI)",
-                                    res: "Waiver: 50% Flat",
-                                    story: "I knew the drawbacks. I won't get a home loan for 5 years. But with my job loss, I couldn't even afford rent. The settlement allowed me to close the chapter and start a new business without calls from recovery agents."
-                                },
-                                {
-                                    name: "Vikram Rathore",
-                                    loc: "Lucknow",
-                                    loan: "Business Term Loan",
-                                    res: "Settled & Rebuilding",
-                                    story: "SettleLoans explained the tax implications clearly. I prepared for that extra cost and saved myself from a serious legal notice. If you are in deep default, settlement is a bitter medicine that works."
-                                },
-                                {
-                                    name: "Sandeep Rao",
-                                    loc: "Chennai",
-                                    loan: "NBFCLoan (Bajaj)",
-                                    res: "Psychological Reset",
-                                    story: "The field agents were visiting my office. The settlement stopped all of that within 48 hours. The drawback of a lower credit score is a small price to pay for your dignity and professional reputation."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E] text-base">{review.name}</h3><p className="text-[10px] text-gray-400 font-sans tracking-wide">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-[10px] flex gap-0.5">
-                                            {[...Array(5)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-2.5 h-2.5" />)}
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-[10px] font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faChartLine} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faHandHoldingHand} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Note: The benefits and drawbacks listed are general in nature. Every financial situation is unique. Consult with a qualified legal or financial advisor to understand how a settlement will impact your specific credit profile and tax liability.</p>

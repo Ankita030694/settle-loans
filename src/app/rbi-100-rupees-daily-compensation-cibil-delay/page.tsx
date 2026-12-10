@@ -107,7 +107,7 @@ const faqsList = [
   },
   {
     name: "What legal remedy do I have if the bank or CIBIL refuses to pay the accrued ₹100 daily compensation?",
-    answer: "If the 30-day resolution deadline passes or if the record is updated late but the bank or CIC refuses to remit the compensation within 5 working days, you can lodge an escalated complaint with the Reserve Bank - Integrated Ombudsman Scheme, 2021 via the CMS portal (cms.rbi.org.in). The Ombudsman can order immediate disbursement of the accrued statutory penalty along with additional compensation of up to ₹20,000 for mental harassment and loss of time."
+    answer: "If the 30-day resolution deadline passes or if the record is updated late but the bank or CIC refuses to remit the compensation within 5 working days, you can lodge an escalated complaint under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026) via the CMS portal (cms.rbi.org.in). The Ombudsman can direct payment of the accrued compensation and award further compensation within the limits set by the scheme."
   },
   {
     name: "Can I claim additional compensation beyond ₹100 per day in Consumer Court if a delayed CIBIL update led to a loan rejection?",
@@ -159,138 +159,16 @@ const jsonLdGraph = {
       "headline": "RBI ₹100 Daily Compensation for CIBIL Delay: Claim Guide",
       "description": "Detailed statutory analysis and step-by-step instructions for claiming the RBI-mandated ₹100 per day penalty against banks and credit bureaus for delayed credit report rectification.",
       "image": "https://www.settleloans.in/images/infographics/rbi-100-rupees-daily-compensation-cibil-delay.jpg",
-      "datePublished": "2026-09-01T09:00:00+05:30",
-      "dateModified": "2026-09-05T12:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/rbi-100-rupees-daily-compensation-cibil-delay#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/rbi-100-rupees-daily-compensation-cibil-delay#service",
-      "name": "SettleLoans - Debt Resolution & Credit Rectification Advisory",
-      "description": "Institutional debt settlement negotiation, banking grievance escalation, and credit report rectification services under RBI Master Directions and statutory consumer protections.",
-      "url": "https://www.settleloans.in/rbi-100-rupees-daily-compensation-cibil-delay",
-      "image": "https://www.settleloans.in/images/infographics/rbi-100-rupees-daily-compensation-cibil-delay.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Mehra"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My credit card was settled six months ago, but the bank continued showing an active overdue amount of ₹1.8 lakhs in CIBIL. SettleLoans stepped in, filed a formal dispute citing RBI Circular RBI/2023-24/73, and pursued the Nodal Officer. The bureau updated my record to settled within 2 weeks, and the bank was forced to disburse ₹3,400 in accrued delay compensation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Deshmukh"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "A home loan application was stalled because of an erroneous days-past-due flag on an education loan that was fully paid. SettleLoans issued a statutory legal grievance under the Credit Information Companies Act, triggered the 30-day clock, and secured both instant credit score restoration and statutory penalty compensation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arjun Singhal"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "CIBIL and my private lender kept shifting blame onto each other for 70 days regarding a settled personal loan. The legal team at SettleLoans documented the entire audit trail and escalated to the RBI Banking Ombudsman CMS. CIBIL updated the account within 4 days of notice, and the lender credited ₹4,100 directly to my account.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Nambiar"
-          },
-          "datePublished": "2026-06-30",
-          "reviewBody": "After negotiating a 55% waiver on an unsecured loan through SettleLoans, the bank delayed submitting the tape update to Experian and CIBIL. The advocates handled the grievance filing and enforced the ₹100 per day automatic penalty clause. Outstanding professional support for distressed borrowers.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/rbi-100-rupees-daily-compensation-cibil-delay#faq",
@@ -396,7 +274,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -474,7 +352,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Dual-Tier Legal Escalation:</strong> Unpaid compensation or persistent refusal to update records can be escalated directly to the RBI Integrated Ombudsman for additional awards up to ₹20,000, or to the District Consumer Commission.</span>
+                  <span><strong>Dual-Tier Legal Escalation:</strong> Unpaid compensation or persistent refusal to update records can be escalated to the RBI Integrated Ombudsman (after first complaining to the lender or CIC and waiting 30 days), or to the District Consumer Commission.</span>
                 </li>
               </ul>
             </div>
@@ -705,7 +583,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
                 When a regulated entity fails to resolve a credit grievance within 30 calendar days, or executes the correction but refuses to disburse the accrued ₹100 daily penalty within the mandatory 5-working-day remittance window, the borrower possesses robust statutory escalation avenues under Indian banking and consumer protection jurisprudence.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                The primary regulatory forum is the Reserve Bank - Integrated Ombudsman Scheme, 2021 (RB-IOS 2021). Under Clause 11 of the scheme, any non-observance of RBI directives or deficiency in service by a regulated entity constitutes actionable grounds for a complaint. Complainants can lodge an online petition via the RBI Complaint Management System (CMS) portal at cms.rbi.org.in. The Banking Ombudsman exercises statutory authority to order direct rectification, direct the immediate credit of accrued ₹100 daily penalties, and award consequential damages of up to ₹20,000 for mental agony, loss of time, and out-of-pocket expenses.
+                The primary regulatory forum is the Reserve Bank - Integrated Ombudsman Scheme, 2026, in force since 1 July 2026 (the 2021 scheme now governs only complaints received before that date). Deficiency in service by a regulated entity, including non-observance of RBI directions, is a ground for complaint. First complain to the lender or CIC; if it is not resolved within 30 days, lodge an online complaint via the RBI Complaint Management System (CMS) portal at cms.rbi.org.in. The Ombudsman can direct rectification, direct the credit of accrued ₹100 daily compensation, and award further compensation within the limits set by the scheme.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Where the credit reporting delay causes quantifiable economic harm—such as the rejection of a critical commercial credit facility, revocation of an employment offer, or loan underwriting at an exorbitant interest rate—the borrower can approach the District Consumer Disputes Redressal Commission under Section 35 of the Consumer Protection Act, 2019. The Supreme Court of India and National Consumer Disputes Redressal Commission (NCDRC) have repeatedly affirmed that credit bureaus and lending banks are joint service providers. Multiple consumer commissions have awarded damages ranging from ₹50,000 to ₹5,00,000 against banks for persistent credit bureau reporting negligence, establishing that the ₹100 daily penalty is merely an administrative minimum that does not preclude common-law civil damages.
@@ -849,7 +727,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2021 (CMS Grievance Filing)</span>
+                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2026 (CMS Grievance Filing)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a

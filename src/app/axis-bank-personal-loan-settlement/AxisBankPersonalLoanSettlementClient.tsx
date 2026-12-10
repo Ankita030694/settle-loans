@@ -199,7 +199,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
       question: "What is the timeline for Axis Bank to issue the No Dues Certificate (NDC) under RBI rules?",
       answer: (
         <p>
-          Under <strong>RBI Circular RBI/2023-24/60</strong>, Axis Bank must adhere to strict post-settlement timelines. The bank is legally required to issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. It must also update credit bureau databases within <strong>30 calendar days</strong> of receiving the agreed settlement amount. If Axis Bank fails to issue the certificate within 30 days without lawful justification, it faces statutory penalties. The bank is statutorily liable to pay mandatory relief of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+          For an unsecured personal loan, there is <strong>no RBI-mandated timeline</strong> for Axis Bank to issue a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>. Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final payment, and check your credit report to confirm the account is updated. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
         </p>
       )
     }
@@ -268,7 +268,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on an Axis Bank personal loan, Burgundy credit card, or 24x7 instant loan? Learn Axis Bank&apos;s SARB escalation timelines, NPA provisioning rules, recovery agent defense, and how to negotiate up to a 60% legal debt waiver.
+            Defaulted on an Axis Bank personal loan, Burgundy credit card, or 24x7 instant loan? Learn Axis Bank&apos;s SARB escalation timelines, NPA provisioning rules, recovery agent defense, and how a legal debt waiver is negotiated.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -279,7 +279,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -344,7 +344,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
                 <span>Axis Bank Quick Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Axis Bank transfers delinquent loans past 90–120 days to SARB desks. Direct legal escalation eliminates agency markups, unlocking 40%–65% principal haircuts.
+                Axis Bank transfers delinquent loans past 90–120 days to SARB desks. Direct legal escalation avoids agency markups and can support a larger principal haircut, depending on the lender and your case.
               </p>
             </div>
           </aside>
@@ -365,7 +365,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Haircut Benchmark (40%–65%):</strong> Distressed borrowers with verifiable hardship can secure 40% to 65% waivers on principal outstanding, with 100% elimination of penal interest and late fees.</span>
+                  <span><strong>Haircut Benchmark:</strong> Distressed borrowers with verifiable hardship may be offered waivers on principal outstanding and on penal interest and late fees; the amount depends on the lender and your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -377,7 +377,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC within 30 Days:</strong> Under RBI Circular RBI/2023-24/60, Axis Bank must issue the No Dues Certificate within 30 days of settlement or pay ₹5,000 daily delay relief.</span>
+                  <span><strong>Written Closure Proof:</strong> There is no RBI-mandated NDC timeline for unsecured loans, so insist on a written settlement letter and a written closure confirmation or No Dues Certificate from Axis Bank, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -681,7 +681,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
                 Before releasing a single rupee, borrowers must verify that the <strong>Axis Bank OTS Sanction Letter</strong> satisfies five mandatory forensic criteria: (1) Printed on official Axis Bank letterhead with authentic bank insignia. (2) Issued with a unique reference number and signed by an authorized Assistant Vice President (AVP) or Zonal Credit Manager with employee code. (3) Explicitly lists the exact settlement amount, payment due dates, and specific loan account number. (4) Contains an unambiguous debt discharge clause confirming that upon payment, all residual balance is fully waived and legal cases withdrawn. (5) Mandates the issuance of a formal No Dues Certificate.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, Axis Bank is legally obligated to release the final <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>. It must also update credit bureau records within <strong>30 calendar days</strong> of receiving the agreed settlement amount. If the bank fails to issue the certificate within 30 days due to operational lapses, it faces penalties. It must pay mandatory statutory relief of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                For an unsecured personal loan, there is <strong>no RBI-mandated timeline</strong> for issuing the final <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>. Ask Axis Bank for a written closure confirmation or NDC after the final payment and check your credit report to confirm the account is updated. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
               </p>
             </section>
 
@@ -816,7 +816,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2026, in force from 1 July 2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -839,25 +839,25 @@ export default function AxisBankPersonalLoanSettlementClient() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

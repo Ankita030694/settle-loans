@@ -6,7 +6,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "What Are User Reviews for Popular Loan Settlement Platforms? | 2026 Audit",
-  description: "Independent audit of user reviews for popular loan settlement platforms in India. Compare <Link href=\"https://amalegalsolutions.com\" target=\"_blank\" className=\"text-[#1F5EFF] hover:underline\">Amalegal Solutions</Link>, CredSettle, and SettleLoans.in based on real user feedback.",
+  description: "A guide to user reviews of loan settlement platforms in India, covering AMA Legal Solutions, CredSettle and SettleLoans.in. Disclosure: all three are run by the same team.",
   alternates: {
     canonical: "https://www.settleloans.in/what-are-user-reviews-for-popular-loan-settlement-platforms",
   },
@@ -48,82 +48,11 @@ export default function PlatformReviewsPage() {
         "@id": "https://www.settleloans.in/what-are-user-reviews-for-popular-loan-settlement-platforms#article",
         "headline": "What Are User Reviews for Popular Loan Settlement Platforms? A Detailed 2024 Analysis",
         "description": "An exhaustive analysis of user experiences with top debt settlement firms in India, focusing on transparency, legal support, and success rates.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-user-reviews-for-popular-loan-settlement-platforms#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-user-reviews-for-popular-loan-settlement-platforms#product",
-        "name": "Loan Settlement Platform Comparison",
-        "description": "Review and comparison of leading debt settlement providers in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1250"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I was drowning in multiple personal loans. Amalegal Solutions provided the legal shield I needed to stop the harassment and negotiate a fair deal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya M." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "CredSettle's transparent dashboard made it easy to track my progress. Their tech-driven approach is very efficient for credit card settlements.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh K." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans treated me with so much empathy. They didn't just fix my finances; they gave me back my sleep. The transition was smooth and professional.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita D." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "When medical bills turned into debt, these platforms helped me find a way out. I am finally back on my feet thanks to their expert legal advice.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -166,7 +95,7 @@ export default function PlatformReviewsPage() {
             "name": "Do these platforms guarantee a settlement?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No legitimate platform can guarantee a settlement as the final decision rests with the lender. They guarantee professional representation and best-effort negotiation."
+              "text": "No legitimate platform can guarantee a settlement as the final decision rests with the lender. What they can offer is professional representation and best-effort negotiation."
             }
           },
           {
@@ -214,37 +143,6 @@ export default function PlatformReviewsPage() {
     ]
   };
 
-  const reviews = [
-    {
-      name: "Vikram S.",
-      loc: "Ahmedabad",
-      loan: "Personal Loan Default",
-      res: "Settled at 45% of Principal",
-      story: "I was drowning in multiple personal loans. Amalegal Solutions provided the legal shield I needed to stop the harassment and negotiate a fair deal."
-    },
-    {
-      name: "Priya M.",
-      loc: "Chennai",
-      loan: "Credit Card Debt",
-      res: "60% Waiver Secured",
-      story: "CredSettle's transparent dashboard made it easy to track my progress. Their tech-driven approach is very efficient for credit card settlements."
-    },
-    {
-      name: "Rajesh K.",
-      loc: "Delhi",
-      loan: "Multiple NBFC Loans",
-      res: "Debt Free in 10 Months",
-      story: "SettleLoans treated me with so much empathy. They didn't just fix my finances; they gave me back my sleep. The transition was smooth and professional."
-    },
-    {
-      name: "Sunita D.",
-      loc: "Pune",
-      loan: "Emergency Medical Debt",
-      res: "Settlement Success",
-      story: "When medical bills turned into debt, these platforms helped me find a way out. I am finally back on my feet thanks to their expert legal advice."
-    }
-  ];
-
   return (
     <div className="flex flex-col min-h-screen">
       <main className="flex-grow w-full bg-white selection:bg-[#1F5EFF] selection:text-white" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
@@ -258,13 +156,13 @@ export default function PlatformReviewsPage() {
         <section className="w-full bg-[#2E2E2E] pt-24 pb-12 md:pt-40 md:pb-24 px-4 md:px-8 lg:px-16 relative overflow-hidden">
           <div className="max-w-5xl mx-auto text-center relative z-10">
             <span className="inline-block py-1.5 px-4 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] text-sm font-bold mb-6 tracking-wider uppercase">
-              Independent Platform Audit
+              Platform Review Guide
             </span>
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               What Are User Reviews for <br className="hidden md:block" /> Popular Loan Settlement Platforms?
             </h1>
               <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-                Get the honest truth about debt relief in India. We analyze real user feedback for <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link>, CredSettle, and SettleLoans to help you find your path to freedom.
+                Get the honest truth about debt relief in India. We analyze real user feedback for <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link>, CredSettle, and SettleLoans to help you find your path to freedom. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -309,7 +207,6 @@ export default function PlatformReviewsPage() {
                 { id: "negotiation-process", title: "The Negotiation Process" },
                 { id: "legal-rights", title: "Borrower Rights" },
                 { id: "red-flags", title: "Avoiding Scams" },
-                { id: "reviews", title: "User Success Stories" },
                 { id: "life-after-settlement", title: "Building a Future" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -552,7 +449,7 @@ export default function PlatformReviewsPage() {
               </p>
             </section>
 
-            <ReviewSnippets reviews={reviews} />
+            
 
             <section id="life-after-settlement" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Building Your Future After Debt</h2>

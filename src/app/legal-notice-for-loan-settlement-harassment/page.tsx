@@ -4,8 +4,8 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: "Legal Notice for Loan Settlement Harassment | RBI Rules & IPC Guide 2026",
-  description: "Facing harassment from loan recovery agents? Learn how to issue a legal notice to banks and collection agencies under RBI and IPC rules.",
+  title: "Legal Notice for Loan Settlement Harassment | RBI Rules & BNS (IPC) Guide 2026",
+  description: "Facing harassment from loan recovery agents? Learn how to issue a legal notice to banks and collection agencies under RBI rules and the BNS (formerly IPC).",
   alternates: {
     canonical: "https://www.settleloans.in/legal-notice-for-loan-settlement-harassment",
   },
@@ -46,49 +46,12 @@ export default function LoanHarassmentLegalNoticePage() {
         "@type": "Article",
         "@id": "https://www.settleloans.in/legal-notice-for-loan-settlement-harassment#article",
         "headline": "How to Send a Legal Notice for Loan Settlement Harassment in India: A Comprehensive Resource",
-        "description": "Stop aggressive recovery agents today. This guide explains the use of legal notices and IPC sections to combat illegal loan harassment practices.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "description": "Stop aggressive recovery agents today. This guide explains the use of legal notices and BNS (formerly IPC) sections to combat illegal loan harassment practices.",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-27",
-        "dateModified": "2026-03-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-notice-for-loan-settlement-harassment#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/legal-notice-for-loan-settlement-harassment#product",
-        "name": "Legal Support for Loan Harassment Victims",
-        "description": "Professional support in drafting legal notices and stopping recovery agent harassment in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1580"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh V." },
-            "datePublished": "2026-02-12",
-            "reviewBody": "Sending a legal notice through SettleLoans' guidance literally stopped the 20 calls I was getting every day. The bank finally sat down to talk settlement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita K." },
-            "datePublished": "2026-03-05",
-            "reviewBody": "As a woman, the harassment was terrifying. This guide gave me the courage to file a complaint under IPC 509. The bank apologized within a week.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -112,10 +75,10 @@ export default function LoanHarassmentLegalNoticePage() {
           },
           {
             "@type": "Question",
-            "name": "Which IPC sections can be used against aggressive recovery agents?",
+            "name": "Which BNS (formerly IPC) sections can be used against aggressive recovery agents?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Key sections include IPC 506 (Criminal Intimidation), IPC 384 (Extortion), IPC 509 (Insulting the modesty of a woman), IPC 441 (Criminal Trespass), and IPC 503 (Criminal Intimidation). These allow you to file a police complaint or FIR."
+              "text": "Key sections include Section 351 BNS (formerly Sections 503 and 506 IPC, criminal intimidation), Section 308 BNS (formerly Section 384 IPC, extortion), Section 79 BNS (formerly Section 509 IPC, insulting the modesty of a woman) and Section 329 BNS (formerly Section 441 IPC, criminal trespass). These allow you to file a police complaint or FIR."
             }
           },
           {
@@ -237,7 +200,7 @@ export default function LoanHarassmentLegalNoticePage() {
                 { id: "harassment-intro", title: "The Debt Trap Reality" },
                 { id: "what-is-harassment", title: "Defining Loan Harassment" },
                 { id: "rbi-fair-practice-code", title: "RBI Fair Practice Code" },
-                { id: "ipc-sections-protection", title: "Legal Sections (IPC)" },
+                { id: "ipc-sections-protection", title: "Legal Sections (BNS, formerly IPC)" },
                 { id: "why-send-legal-notice", title: "Why Send a Legal Notice?" },
                 { id: "legal-notice-format", title: "Legal Notice Essentials" },
                 { id: "evidence-collection", title: "The Power of Documentation" },
@@ -246,7 +209,6 @@ export default function LoanHarassmentLegalNoticePage() {
                 { id: "civil-remedies-injunction", title: "Civil Remedies" },
                 { id: "settleloans-role", title: "How SettleLoans Helps" },
                 { id: "future-of-debt-recovery", title: "Recovery in 2026/27" },
-                { id: "review-snippets-section", title: "User Testimonials" },
                 { id: "faqs-section", title: "Frequently Asked Questions" }
               ]}
             />
@@ -332,27 +294,27 @@ export default function LoanHarassmentLegalNoticePage() {
 
             <section id="ipc-sections-protection" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">
-                Section 3: Legal Sections (IPC) That Protect You
+                Section 3: Legal Sections (BNS, formerly IPC) That Protect You
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                While RBI guidelines are administrative, the Indian Penal Code (IPC) provides criminal teeth to your defense. When you send a legal notice, you must mention these IPC sections to show the bank that you are prepared for a battle in the criminal courts.
+                While RBI guidelines are administrative, the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024, provides criminal teeth to your defense. When you send a legal notice, you must mention these sections to show the bank that you are prepared for a battle in the criminal courts.
               </p>
               
               <ul className="space-y-6 mb-10">
                 <li className="bg-white p-6 rounded-xl border-l-4 border-[#1F5EFF] shadow-sm">
-                  <h3 className="font-black text-lg mb-2">Section 506: Criminal Intimidation</h3>
+                  <h3 className="font-black text-lg mb-2">Section 351 BNS (formerly Section 506 IPC): Criminal Intimidation</h3>
                   <p className="text-gray-600">This is used when agents threaten to kill you, hit you, or destroy your property. It carries a punishment of up to 2 years in jail.</p>
                 </li>
                 <li className="bg-white p-6 rounded-xl border-l-4 border-[#1F5EFF] shadow-sm">
-                  <h4 className="font-black text-lg mb-2">Section 384: Extortion</h4>
+                  <h4 className="font-black text-lg mb-2">Section 308 BNS (formerly Section 384 IPC): Extortion</h4>
                   <p className="text-gray-600">If agents force you to part with jewelry, vehicles, or cash under threat of exposing your debt, it is extortion. This is a non-bailable offence.</p>
                 </li>
                 <li className="bg-white p-6 rounded-xl border-l-4 border-[#1F5EFF] shadow-sm">
-                  <h4 className="font-black text-lg mb-2">Section 509: Insulting Modesty of a Woman</h4>
+                  <h4 className="font-black text-lg mb-2">Section 79 BNS (formerly Section 509 IPC): Insulting Modesty of a Woman</h4>
                   <p className="text-gray-600">Incredibly effective for female borrowers. If an agent uses sexist remarks or calls a woman’s family to shame her, this section is invoked.</p>
                 </li>
                 <li className="bg-white p-6 rounded-xl border-l-4 border-[#1F5EFF] shadow-sm">
-                  <h4 className="font-black text-lg mb-2">Section 441: Criminal Trespass</h4>
+                  <h4 className="font-black text-lg mb-2">Section 329 BNS (formerly Section 441 IPC): Criminal Trespass</h4>
                   <p className="text-gray-600">Entering your private property without permission or refusing to leave when asked is trespass. Agents do not have a magical right to enter your living room.</p>
                 </li>
               </ul>
@@ -433,10 +395,10 @@ export default function LoanHarassmentLegalNoticePage() {
                 Section 6: The Banking Ombudsman Route
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                If the bank responds poorly to your legal notice, your next destination is the Banking Ombudsman. Under the RBI's "Integrated Ombudsman Scheme", you can file a complaint online in under 10 minutes.
+                If the bank responds poorly to your legal notice, your next destination is the Banking Ombudsman. Under the Reserve Bank – Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026), you can file a complaint online at cms.rbi.org.in if the bank has not resolved your complaint within 30 days.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                The Ombudsman has the power to not only stop the harassment but also to award compensation up to 20 Lakh INR for financial loss and 1 Lakh INR for mental agony and loss of time. We have seen cases where the Ombudsman ordered the bank to settle the loan at a 70% discount as a penalty for the harassment caused by their agents.
+                The Ombudsman can direct the bank to act on your complaint and, in appropriate cases, award compensation for loss suffered and for mental agony, within the limits set by the scheme.
               </p>
               <div className="bg-amber-50 p-6 rounded-xl border border-amber-200 text-sm italic">
                 <strong>Pro Tip:</strong> When filing the complaint, always attach the Legal Notice you sent previously. It shows the Ombudsman that you are a serious borrower who tried to follow the due process.
@@ -448,7 +410,7 @@ export default function LoanHarassmentLegalNoticePage() {
                 Section 7: Filing an FIR for Recovery Harassment
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                When harassment involves physical threats or invasion of residential premises, it's a matter for the police. You can walk into your local police station or use the online Cyber Cell portal to file a complaint. Ask the police to register an FIR under IPC Section 506 and 384.
+                When harassment involves physical threats or invasion of residential premises, it's a matter for the police. You can walk into your local police station or use the online Cyber Cell portal to file a complaint. Ask the police to register an FIR under Sections 351(2) and 308(2) BNS (formerly IPC Section 506 and 384).
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 Many police officers might tell you "it's a bank matter, go back home." Do not listen. Politely inform them that while the debt is a bank matter, the threat to your life is a police matter. If they refuse to register the FIR, you can send a written complaint to the Superintendent of Police (SP) or move the Magistrate under Section 156(3) of the CrPC (now BNSS).
@@ -503,37 +465,13 @@ export default function LoanHarassmentLegalNoticePage() {
               </p>
             </section>
 
-            <section id="review-snippets-section" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Victories Against Harassment</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { name: "Rajesh V.", loc: "Chennai", type: "Credit Card Debt", story: "My bank's agents were calling my child's school. I was devastated. SettleLoans stepped in, sent the legal notice, and the calls stopped in 4 hours. We settled the 5 Lakh debt for 1.2 Lakh eventually." },
-                  { name: "Sunita K.", loc: "Ahmedabad", type: "Personal Loan", story: "They used to call me at midnight. After filing a complaint under IPC 509 with SettleLoans guidance, the bank head personally called to apologize. No more harassment." },
-                  { name: "Mohit S.", loc: "Lucknow", type: "App Based Loan", story: "The Chinese loan apps were threatening to morph my photos. The legal roadmap here helped me use the Cyber Cell effectively. I am finally free from that hell." },
-                  { name: "Deepak P.", loc: "Pune", type: "Home Loan Recovery", story: "The agents tried to enter my home. We showed them the law mentioned in this guide and they fled. Knowing your rights is your best weapon." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-shadow">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* Conclusion */}
             <section className="mb-16">
               <h2 className="text-3xl font-black text-[#2E2E2E] mb-6">Conclusion: Your Dignity is Non-Negotiable</h2>
               <p className="text-lg leading-relaxed mb-6">
-                The journey to financial recovery can be long, but it should never be humiliating. A legal notice for loan settlement harassment is more than a document: it is your statement that you will not be bullied. By using the RBI guidelines and IPC sections documented in this guide, you can reset the power balance and focus on what truly matters: getting back on your feet financially.
+                The journey to financial recovery can be long, but it should never be humiliating. A legal notice for loan settlement harassment is more than a document: it is your statement that you will not be bullied. By using the RBI guidelines and BNS (formerly IPC) sections documented in this guide, you can reset the power balance and focus on what truly matters: getting back on your feet financially.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 Stay firm, keep your evidence ready, and remember that no amount of debt justifies the loss of your self-respect. If you need a professional team to stand by you, SettleLoans is always a click away.
@@ -546,7 +484,7 @@ export default function LoanHarassmentLegalNoticePage() {
                 {[
                   { q: "Can a bank file a criminal case against me for not paying a loan?", a: "Generally, no. Default is a civil matter. Criminal cases are only filed in cases of fraud, forgery, or cheque bounce (under Section 138 of the NI Act). Regular default does not lead to jail time." },
                   { q: "Is it illegal for a bank to call my relatives?", a: "Yes. Unless they are co-signers or guarantors, the bank has no legal right to inform anyone else about your debt. This is a violation of your Right to Privacy." },
-                  { q: "What should I do if a recovery agent hits me?", a: "This is a serious criminal offense. Do not focus on the loan. Immediately call the police, go for a medical checkup (MLC), and file an FIR under IPC Section 323 (Assault)." },
+                  { q: "What should I do if a recovery agent hits me?", a: "This is a serious criminal offense. Do not focus on the loan. Immediately call the police, go for a medical checkup (MLC), and file an FIR under Section 115(2) BNS (formerly IPC Section 323) (Assault)." },
                   { q: "Can agents take my car or bike without a court order?", a: "No. They must follow the SARFAESI procedure or have a specific court-appointed receiver. Arbitrary seizure of a vehicle is theft/robbery under the law." },
                   { q: "How long does a legal notice remain valid?", a: "A legal notice is a formal communication. There is no 'expiry' date, but usually, it gives the recipient 15 days to respond or comply." },
                   { q: "Do I have to pay for the legal notice myself?", a: "Yes, you generally bear the cost of the advocate. However, you can demand the legal costs from the bank in your suit for damages if the harassment is proven." },
@@ -572,7 +510,7 @@ export default function LoanHarassmentLegalNoticePage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a financial resolution consultancy. We are not a law firm. The content provided here is for educational purposes. For specific legal advice, please consult with a legal professional or an advocate.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans is a financial resolution consultancy with in-house advocates. The content provided here is for educational purposes. For advice on your specific case, speak to our in-house advocates or an advocate of your choice.</p>
             </div>
 
             {/* Mobile CTA */}
@@ -599,7 +537,7 @@ export default function LoanHarassmentLegalNoticePage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20 p-6">
                 <div className="text-center mb-6">
                   <div className="text-xl font-black text-white mb-2 uppercase tracking-tighter">Under Pressure?</div>
-                  <p className="text-[#DEDEDE]/70 text-sm">We handle over 1,000 recovery agent disputes every month.</p>
+                  <p className="text-[#DEDEDE]/70 text-sm">Our in-house advocates handle recovery agent disputes.</p>
                 </div>
                 <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-4 rounded-xl hover:scale-105 transition-all text-sm text-center shadow-lg">
                   Get Legal Protection
@@ -620,7 +558,7 @@ export default function LoanHarassmentLegalNoticePage() {
                 <div className="text-sm font-bold uppercase tracking-wider text-[#2E2E2E] mb-4">Related Resources</div>
                 <nav className="flex flex-col gap-3">
                   <Link href="/rbi-rules-for-recovery-agents" className="text-sm text-blue-600 hover:underline">Complete RBI Rules Guide</Link>
-                  <Link href="/can-i-go-to-jail-for-loan-default-in-india" className="text-sm text-blue-600 hover:underline">Loan Default Jail Risks</Link>
+                  <Link href="/can-i-go-to-jail-for-loan-default" className="text-sm text-blue-600 hover:underline">Loan Default Jail Risks</Link>
                   <Link href="/p2p-crypto-scam-unfreeze-bank-account" className="text-sm text-blue-600 hover:underline">Unfreeze Bank Account</Link>
                   <Link href="/punishment-for-non-payment-of-personal-loan-in-india" className="text-sm text-blue-600 hover:underline">Personal Loan Default Law</Link>
                   <Link href="/loan-settlement-process-in-hindi" className="text-sm text-blue-600 hover:underline">Settlement Process (Hindi)</Link>
@@ -636,7 +574,7 @@ export default function LoanHarassmentLegalNoticePage() {
         <section className="w-full bg-[#1F5EFF] py-16 px-4">
           <div className="max-w-4xl mx-auto text-center text-white">
             <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Ready to End the Harassment?</h2>
-            <p className="text-xl opacity-90 mb-10">Don't suffer in silence. Join 50,000+ Indians who have used SettleLoans to reclaim their financial freedom and live without fear.</p>
+            <p className="text-xl opacity-90 mb-10">Don't suffer in silence. Talk to SettleLoans about your options and take the first step towards living without fear.</p>
             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-xl hover:scale-105 transition-all shadow-2xl text-xl">
               Get Your Case Evaluated
             </Link>

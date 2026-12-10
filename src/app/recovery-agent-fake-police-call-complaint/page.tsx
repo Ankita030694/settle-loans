@@ -132,120 +132,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Pretending to Be Police Officer? Criminal Offenses (Section 204 BNS / 170 IPC), RBI Directives & Emergency FIR Filing Protocol",
       "description": "An exhaustive legal guide on handling predatory collection agents impersonating police officers, Crime Branch officials, or court bailiffs. Explains statutory provisions under Bharatiya Nyaya Sanhita (BNS), Indian Penal Code (IPC), IT Act Section 66D, RBI Fair Practices Code, and advocate-led settlement procedures.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agent-fake-police-call-complaint.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agent-fake-police-call-complaint#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agent-fake-police-call-complaint#service",
-      "name": "SettleLoans - Debt Harassment Defense & Criminal Impersonation Legal Advisory",
-      "description": "Comprehensive legal defense, police FIR intervention, and institutional debt settlement advisory for borrowers harassed by predatory collection agents posing as police officers or law enforcement authorities.",
-      "url": "https://www.settleloans.in/recovery-agent-fake-police-call-complaint",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agent-fake-police-call-complaint.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2480",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "A caller claimed to be a Crime Branch Inspector. He threatened me with arrest over a loan. SettleLoans proved the call was a fake under Section 204 BNS. They filed a cyber complaint. They settled my loan for a 60% waiver with a clean NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Sundaram"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "An agency sent fake police notices on WhatsApp. SettleLoans sent a legal notice to the bank Nodal Officer. They also filed an RBI Ombudsman complaint. The bank stopped the agency within 24 hours and settled my credit card debt.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harish Mehra"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "Someone posed as a local police SHO demanding loan money. SettleLoans verified with the police that no complaint existed. They drafted an FIR against the agency. They then closed my loan with zero harassment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Divya Nambiar"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Fake police threats caused deep stress to my family. SettleLoans gave us fast legal shielding. They proved loan default is a civil matter. The bank closed my loan with a No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -320,7 +214,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory RBI timeline for issuing a No Dues Certificate after loan settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue an NDC within 30 days. They must update credit bureaus. Late delivery triggers a ₹5,000 per day penalty."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -333,21 +227,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -439,7 +319,7 @@ export default function RecoveryAgentFakePoliceCallComplaintPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -885,10 +765,10 @@ export default function RecoveryAgentFakePoliceCallComplaintPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty.</span>
+                  <span>Written NDC: What RBI Circular RBI/2023-24/60 Does and Does Not Cover.</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue an official <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong>. They must clear credit bureau records. Any delay beyond 30 days triggers a penalty. The bank must pay <strong>₹5,000 per day</strong> to the borrower.
+                  <strong>RBI Circular RBI/2023-24/60</strong> requires lenders to return original property documents within <strong>30 calendar days</strong> of settling a secured loan, with <strong>₹5,000 per day</strong> of compensation for lender-caused delay. It does not cover the <strong>No Dues Certificate (NDC)</strong>. For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written NDC and check your credit report.
                 </p>
               </div>
 
@@ -935,7 +815,7 @@ export default function RecoveryAgentFakePoliceCallComplaintPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman Portal.</td>
-                      <td>RBI Integrated Ombudsman Scheme 2021.</td>
+                      <td>RBI Integrated Ombudsman Scheme 2026.</td>
                       <td>Direct regulatory check on unfair collection.</td>
                       <td>30 to 45 Days.</td>
                       <td>Binding RBI orders and financial relief.</td>
@@ -1064,7 +944,7 @@ export default function RecoveryAgentFakePoliceCallComplaintPage() {
                   Can I Go to Jail for Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Reality Check

@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "How to Stop ECS Mandate for Loan: Salary Account Auto-Debit Cancellation Rules & Legal Defense",
       "description": "An exhaustive analysis explaining how salaried borrowers can legally stop ECS and NACH auto-debits to prevent cash-flow strangulation. Details RBI e-mandate cancellation directives, Section 7 of the Payment of Wages Act, avoiding Section 25 PSSA criminal complaints, and structuring a 55% compromise settlement.",
       "image": "https://www.settleloans.in/images/infographics/salary-account-ecs-mandate-cancellation-rules.jpg",
-      "datePublished": "2026-08-29T12:00:00+05:30",
-      "dateModified": "2026-08-29T12:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/salary-account-ecs-mandate-cancellation-rules#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/salary-account-ecs-mandate-cancellation-rules#service",
-      "name": "SettleLoans - Auto-Debit Mandate Revocation & Loan Settlement Advisory",
-      "description": "Specialized legal counsel and financial restructuring advisory helping salaried employees legally cancel ECS/NACH mandates, stop punitive bounce charges, defend against Section 25 PSSA notices, and negotiate institutional One-Time Settlements.",
-      "url": "https://www.settleloans.in/salary-account-ecs-mandate-cancellation-rules",
-      "image": "https://www.settleloans.in/images/infographics/salary-account-ecs-mandate-cancellation-rules.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "My entire salary of ₹68,000 vanished on the 1st of every month across 4 loan auto-debits. I had zero money for rent or food. SettleLoans advocates helped me revoke the NACH mandates through my bank portal. They sent a formal notice citing RBI rules. The salary deductions stopped right away. We then settled the loan with a 52% OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Venkatesh Rao"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "My bank refused to stop an ECS mandate for an NBFC loan. They claimed only the lender could cancel it. SettleLoans stepped in fast. They cited RBI Circular RBI/2019-20/200 on destination bank cancel rights. They sent a legal notice to the Principal Nodal Officer. The bank cancelled the mandate within 48 hours, saving me ₹4,500 in monthly bounce fees.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "After job loss, loan apps repeatedly hit my salary account with ECS debits. They charged ₹590 bounce fee on every attempt. SettleLoans drafted a formal revocation under Section 7 of the Payment of Wages Act. They protected me from Section 25 PSSA threats. They shielded my family income and closed my debt safely.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-08-18",
-          "reviewBody": "I feared that cancelling my loan auto-debit would lead to arrest or fraud charges. SettleLoans explained that revoking an e-mandate is a lawful civil right under RBI rules. They took over all talks with the lender and stopped harassment. They helped me settle my ₹8 Lakh debt for ₹3.6 Lakh.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -307,7 +201,7 @@ const jsonLdGraph = {
           "name": "Can cancelling an ECS mandate lead to a better One-Time Settlement (OTS) offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. When debits stop and payments cross 90 days, the loan becomes an NPA. Banks must set aside capital reserves for bad loans. To avoid court costs, lenders agree to OTS deals with 45% to 65% waivers."
+            "text": "Yes. When debits stop and payments cross 90 days, the loan becomes an NPA. Banks must set aside capital reserves for bad loans. To avoid court costs, lenders often consider OTS deals; the waiver depends on the lender and your case."
           }
         },
         {
@@ -323,26 +217,12 @@ const jsonLdGraph = {
           "name": "How long does it take to obtain a No Dues Certificate after settling a loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must release loan papers, cancel mandates. And issue a No Dues Certificate within 30 days. If the bank delays past 30 days, they must pay ₹5,000 per day of delay."
+            "text": "RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return pledged property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. No RBI rule sets a fixed timeline for a No Dues Certificate or mandate cancellation on an unsecured loan, so get both confirmed in writing in your settlement letter and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -354,7 +234,7 @@ const tocItems = [
   { id: 'ecs-cancellation-roadmap', title: '5. Mandate Revocation & Resolution Roadmap' },
   { id: 'emergency-4-stage-revocation-protocol', title: '6. The 4-Stage Legal Revocation Protocol' },
   { id: 'forcing-compromise-settlement-ots', title: '7. Converting Stopped Debits to 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-mandate-revocation-matrix', title: '9. Comparative Legal & Operational Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Mandate Defense Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -434,7 +314,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -479,7 +359,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                 <span>Emergency Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Under RBI Circular RBI/2019-20/200, you can cancel ECS/NACH mandates at your bank. Stopping auto-debits ends bounce fees. It shields family wages and creates strong leverage for a 45% to 65% OTS.
+                Under RBI Circular RBI/2019-20/200, you can cancel ECS/NACH mandates at your bank. Stopping auto-debits ends bounce fees. It shields family wages and creates strong leverage for an OTS.
               </p>
             </div>
           </aside>
@@ -710,6 +590,9 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When an unsecured loan stays unpaid for 90 days, the bank must set aside capital in reserves. Bank credit committees evaluate settlements using the <strong>Net Present Value (NPV) Recovery Formula</strong>:
@@ -730,7 +613,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Section 25 PSSA court cases take years and cost banks heavy fees. Banks prefer an immediate 35% to 55% settlement to recover cash quickly.
+                Section 25 PSSA court cases take years and cost banks heavy fees. Banks often prefer an immediate settlement to recover cash quickly.
               </p>
             </section>
 
@@ -763,8 +646,8 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                   <span>Invoke Section 7 of the Payment of Wages Act. Send legal notice to the Principal Nodal Officer if the bank delays.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: 55% OTS &amp; ₹0 NDC</span>
-                  <span>Stop bounce fees. Negotiate a compromise settlement with a 45% to 65% principal waiver and a ₹0 No Dues Certificate.</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: OTS &amp; ₹0 NDC</span>
+                  <span>Stop bounce fees. Negotiate a compromise settlement with a principal waiver and a ₹0 No Dues Certificate.</span>
                 </div>
               </div>
             </section>
@@ -834,16 +717,16 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                     <span>100% Fee Waiver &amp; Principal Haircut</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    We demand full removal of penal fees and a <strong>45% to 65% principal waiver</strong> based on NPA age.
+                    We ask for removal of penal fees and a <strong>principal waiver</strong> based on NPA age. Outcomes depend on your case and nothing is guaranteed.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs sm:text-sm">
                     <Lock className="w-4 h-4 text-purple-600" />
-                    <span>Mandate De-Registration Guarantee</span>
+                    <span>Mandate De-Registration Check</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    We ensure the settlement letter permanently cancels all ECS and NACH mandates.
+                    We check that the settlement letter permanently cancels all ECS and NACH mandates.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -881,10 +764,10 @@ export default function SalaryAccountEcsMandateCancellationPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Delay Compensation</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Covers</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct)</strong>, all banks and NBFCs must release property deeds and cancel ECS mandates within <strong>30 calendar days</strong> of settlement. They must also deliver an official <strong>No Dues Certificate (NDC)</strong>. If the lender delays past 30 days, they must pay you <strong>₹5,000 per day of delay</strong>.
+                  Under <strong>RBI Circular RBI/2023-24/60 (Responsible Lending Conduct, 13 Sep 2023)</strong>, banks and NBFCs must return pledged property documents within <strong>30 days</strong> of full repayment or settlement, with <strong>₹5,000 per day</strong> for lender-caused delay. The circular does not cover ECS mandates or a <strong>No Dues Certificate (NDC)</strong> on an unsecured loan, so get the mandate cancellation and NDC confirmed in writing in your settlement letter.
                 </p>
               </div>
 
@@ -939,13 +822,16 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                     <tr>
                       <td className="font-semibold text-slate-900">Advocate-Led 55% OTS Resolution.</td>
                       <td>Comprehensive legal defense &amp. institutional negotiation.</td>
-                      <td>Total salary protection + 45%–65% debt haircut.</td>
+                      <td>Total salary protection + negotiated debt haircut.</td>
                       <td>15 – 30 Days.</td>
                       <td>Full debt closure with official ₹0 NDC.</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 10: SettleLoans Legal Defense & Advisory + CompanySection */}
@@ -953,7 +839,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
               <div className="border-t border-slate-200 pt-8 space-y-4">
                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">10. SettleLoans Legal Defense for ECS Mandates</h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Handling RBI circulars, Section 25 PSSA. And recovery agents requires expert legal help. SettleLoans protects salaried borrowers across India. We cancel ECS and NACH mandates legally, shield salary accounts from wage draining, defend against Section 25 PSSA notices. And negotiate 45% to 65% principal waivers with official No Dues Certificates.
+                  Handling RBI circulars, Section 25 PSSA. And recovery agents requires expert legal help. SettleLoans protects salaried borrowers across India. We cancel ECS and NACH mandates legally, shield salary accounts from wage draining, defend against Section 25 PSSA notices. And negotiate principal waivers backed by official No Dues Certificates.
                 </p>
               </div>
 
@@ -1092,7 +978,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                   No Dues Certificate (NDC) Rules
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Status Settled to Closed
@@ -1146,7 +1032,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Is Your Salary Being Drained by Auto-Debits?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not let auto-debits drain your income. Our banking advocates stop ECS mandates, remove bounce fees. And negotiate 45% to 65% OTS deals.
+                Do not let auto-debits drain your income. Our banking advocates stop ECS mandates, remove bounce fees. And negotiate OTS deals.
               </p>
               <Link
                 href="/contact"

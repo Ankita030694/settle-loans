@@ -49,48 +49,11 @@ export default function MSMELoanDisputePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-msme-business-loan-dispute#article",
                 "headline": "Best Lawyer for MSME Business Loan Dispute: Protecting Your Business from Bank Recovery",
                 "description": "Expert insights into legal remedies for MSMEs facing loan defaults, sarfaesi actions, and bank disputes. Learn how a specialized lawyer can save your business.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-11-09",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-msme-business-loan-dispute#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-msme-business-loan-dispute#product",
-                "name": "MSME Loan Dispute Legal Consultation",
-                "description": "Professional legal defense and negotiation services for MSME loan disputes.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "The legal team saved my factory from SARFAESI auction. Their knowledge of MSME laws is exceptional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajeev Gupta" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "Professional approach in handling DRT matters. They forced the bank to settle for a reasonable OTS.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -245,11 +208,8 @@ export default function MSMELoanDisputePage() {
                                 { id: "ots-negotiation", title: "OTS & Settlement Power" },
                                 { id: "restructuring-support", title: "Business Restructuring" },
                                 { id: "msmed-act-benefits", title: "MSMED Act Benefits" },
-                                { id: "receivables-management", title: "Managing Receivables" },
                                 { id: "emergency-injunctions", title: "Emergency Injunctions" },
                                 { id: "choosing-best-lawyer", title: "Choosing Your Lawyer" },
-                                { id: "success-case-studies", title: "Defense Success Stories" },
-                                { id: "future-proofing", title: "Safeguarding the Future" },
                                 { id: "final-call-to-action", title: "Legal Shield Activation" },
                                 { id: "faqs", title: "Expert Insights (FAQs)" }
                             ]}
@@ -449,64 +409,7 @@ export default function MSMELoanDisputePage() {
                             </div>
                         </section>
 
-                        <section id="success-case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">MSME Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Amit S.",
-                                        loc: "Ludhiana",
-                                        type: "Manufacturing Unit",
-                                        outcome: "Possession Halted & OTS Success",
-                                        story: "The bank had already reached my factory with a Tehsildar for physical possession. SettleLoans' legal team moved an urgent application in the DRT and got a stay order within 24 hours. Eventually, we settled for the principal amount only."
-                                    },
-                                    {
-                                        name: "Rajesh V.",
-                                        loc: "Bangalore",
-                                        type: "Tech Startup",
-                                        outcome: "Wilful Defaulter Tag Removed",
-                                        story: "The bank was trying to name me a wilful defaulter because my software company failed. The SettleLoans lawyers proved that the loss was due to a market shift. We cleared my name and settled the debt professionally."
-                                    },
-                                    {
-                                        name: "Sanjay K.",
-                                        loc: "Indore",
-                                        type: "Export House",
-                                        outcome: "60% Waiver Secured",
-                                        story: "I owed 12 Crores. The bank wanted to sell my home and factory. Our legal team challenged their interest calculation in the DRT. The bank realized their case was weak and settled for 5 Crores. I am still in business today."
-                                    },
-                                    {
-                                        name: "Meera D.",
-                                        loc: "Mumbai",
-                                        type: "Retail Chain",
-                                        outcome: "Account Regularized",
-                                        story: "By using the MSME restructuring guidelines, my lawyer forced the bank to give me an 18-month moratorium. This gave me the time to turn the business around without losing my property."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase font-bold text-blue-700">
-                                            {review.outcome}
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Expert Insights (FAQs)</h2>

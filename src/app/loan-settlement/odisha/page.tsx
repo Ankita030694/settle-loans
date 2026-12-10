@@ -50,67 +50,14 @@ export default function OdishaLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/odisha#service",
-        "name": "Odisha Loan Settlement Services",
-        "description": "Professional debt negotiation and legal defense services for borrowers in Odisha. We handle personal loans, credit cards, and business debts.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Bhubaneswar" },
-          { "@type": "City", "name": "Cuttack" },
-          { "@type": "City", "name": "Rourkela" },
-          { "@type": "City", "name": "Berhampur" },
-          { "@type": "City", "name": "Sambalpur" },
-          { "@type": "City", "name": "Puri" },
-          { "@type": "City", "name": "Balasore" },
-          { "@type": "City", "name": "Bhadrak" },
-          { "@type": "State", "name": "Odisha" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1450"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Mohanty" },
-            "datePublished": "2024-03-10",
-            "reviewBody": "I was trapped in multiple loan apps and credit card debt in Bhubaneswar. SettleLoans handled the harassment from agents efficiently. Settled my 8 lakh debt for 3.5 lakhs.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Subhalaxmi Das" },
-            "datePublished": "2024-02-15",
-            "reviewBody": "Best legal team for debt relief in Cuttack. They helped me with my personal loan settlement through Lok Adalat. Very professional service.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/odisha#article",
         "headline": "Complete Guide to Loan Settlement in Odisha: Laws, Process & Rights",
         "description": "A comprehensive analysis of debt settlement options in Odisha, covering the Odisha Money Lenders Act, DRT procedures, and borrower rights against harassment.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/odisha#webpage" }
       },
       {
@@ -220,7 +167,7 @@ export default function OdishaLoanSettlementPage() {
                Loan Settlement Services <br className="hidden md:block"/> in Odisha
             </h1>
             <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
-              Expert legal help for borrowers in Bhubaneswar, Cuttack, and across Odisha. Stop harassment and settle your debts for up to 50% less.
+              Expert legal help for borrowers in Bhubaneswar, Cuttack, and across Odisha. Stop harassment and negotiate a settlement based on your case.
             </p>
             <div className="flex justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -268,7 +215,6 @@ export default function OdishaLoanSettlementPage() {
                   { id: "regional-insights", title: "Regional Debt Insights" },
                   { id: "settlement-process", title: "Our Settlement Roadmap" },
                   { id: "stop-harassment", title: "Stopping Recovery Harassment" },
-                  { id: "success-stories", title: "Odisha Success Stories" },
                   { id: "rebuilding-credit", title: "Rebuilding Credit in Odisha" },
                   { id: "faqs", title: "Odisha Loan FAQs" }
                 ]}
@@ -364,37 +310,11 @@ export default function OdishaLoanSettlementPage() {
             <section id="stop-harassment" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Stopping Recovery Harassment in Odisha</h2>
               <p>Harassment is the ugliest face of debt, and in Odisha, we have zero tolerance for it. Whether it is incessant calling, visiting your workplace, or contacting your relatives, these actions are illegal. The Supreme Court and the RBI have laid down that "Right to Privacy" is fundamental. A defaulter does not lose their civil rights.</p>
-              <p>If you are being harassed, we help you take immediate action. We draft complaints to the **Inspector in Charge (IIC)** of your local police station, citing provisions of the IPC and the Odisha Money Lenders Act. We also escalate the matter to the bank's Nodal Officer and the RBI Ombudsman. In severe cases, we are prepared to file writ petitions in the Odisha High Court to seek protection orders.</p>
+              <p>If you are being harassed, we help you take immediate action. We draft complaints to the **Inspector in Charge (IIC)** of your local police station, citing provisions of the Bharatiya Nyaya Sanhita (BNS, formerly the IPC) and the Odisha Money Lenders Act. We also escalate the matter to the bank's Nodal Officer and the RBI Ombudsman. In severe cases, we are prepared to file writ petitions in the Odisha High Court to seek protection orders.</p>
               <p>Our clients in Odisha often tell us that the relief from harassment is the biggest value we provide. The silence from recovery agents allows them to think clearly, work productively, and save money for the eventual settlement. We act as a blast wall, absorbing the pressure so you can focus on rebuilding your life.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Success Stories from Odisha</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">R</div>
-                    <div>
-                      <h3 className="font-bold">Rajesh M.</h3>
-                      <p className="text-xs text-gray-500">Bhubaneswar</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I had 5 credit cards and lost my IT job. The harassment was unbearable. SettleLoans stepped in, stopped the calls, and settled my 15 Lakh debt for just 6.5 Lakhs. I can finally sleep at night."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹8.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">S</div>
-                    <div>
-                      <h4 className="font-bold">Suman D.</h4>
-                      <p className="text-xs text-gray-500">Cuttack</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"A personal loan default was threatening my reputation at work. SettleLoans legal notice silenced the agents. We closed the loan in the next Lok Adalat. Professional and very effective."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">HARASSMENT STOPPED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="rebuilding-credit" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Score</h2>
@@ -435,7 +355,7 @@ export default function OdishaLoanSettlementPage() {
 
             <section className="mt-16 bg-[#1F5EFF] rounded-3xl p-10 text-center text-white shadow-2xl">
               <h2 className="text-3xl md:text-4xl font-black mb-4">Reclaim Your Financial Freedom in Odisha</h2>
-              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">From Bhubaneswar to Rourkela, we have helped thousands of families settle their debts with dignity. Your fresh start is just a call away.</p>
+              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">From Bhubaneswar to Rourkela, we help families settle their debts with dignity. Your fresh start is just a call away.</p>
               <div className="flex justify-center">
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl hover:scale-105 transition-all text-xl shadow-lg">
                   Get Your Free Analysis
@@ -472,10 +392,6 @@ export default function OdishaLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>
                        <span className="text-xs font-bold">Expert in Odisha Laws</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF]">✓</span>
-                       <span className="text-xs font-bold">1400+ Odisha Success Stories</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>

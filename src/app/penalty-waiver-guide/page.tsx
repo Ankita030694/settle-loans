@@ -19,7 +19,6 @@ const tocItems = [
   { id: 'hidden-clauses', title: 'Hidden Clauses in Loan Agreements' },
   { id: 'consumer-rights', title: 'Consumer Rights and Legal Precedents' },
   { id: 'recovery-agents', title: 'Dealing with Recovery Agents' },
-  { id: 'success-stories', title: 'Borrower Success Stories' },
   { id: 'faqs', title: 'Frequently Asked Questions' }
 ];
 
@@ -37,7 +36,7 @@ export default function PenaltyWaiverGuidePage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.settleloans.in/guides" },
+          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.settleloans.in/all-queries" },
           { "@type": "ListItem", "position": 3, "name": "Penalty Waiver Guide", "item": "https://www.settleloans.in/penalty-waiver-guide" }
         ]
       },
@@ -45,7 +44,7 @@ export default function PenaltyWaiverGuidePage() {
         "@type": "Article",
         "headline": "Penalty Waiver Guide for Indian Borrowers",
         "description": "Learn how to use the latest RBI guidelines to force banks to waive unjust penal interest.",
-        "author": { "@type": "Organization", "name": "SettleLoan" }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -60,21 +59,6 @@ export default function PenaltyWaiverGuidePage() {
           { "@type": "Question", "name": "Can I escalate the issue if the bank rejects my waiver request?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, you can escalate the matter to the bank's nodal officer, and if unresolved within 30 days, file a complaint with the RBI Banking Ombudsman." } },
           { "@type": "Question", "name": "Does RBI mandate banks to waive penalties for medical emergencies?", "acceptedAnswer": { "@type": "Answer", "text": "While not strictly mandated for all cases, RBI encourages banks to take a compassionate view during extreme financial distress like medical emergencies." } },
           { "@type": "Question", "name": "Are penal charges applicable on credit cards similar to loans?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, credit cards also have late payment fees, but RBI has strict guidelines on how these can be applied and capped to prevent debt traps." } }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Penalty Waiver Assistance Service",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "142"
-        },
-        "review": [
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Ravi Kumar" }, "reviewBody": "Helped me waive Rs. 15,000 in unfair late fees on my personal loan." },
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Sneha Gupta" }, "reviewBody": "Used the RBI guidelines mentioned to force the bank to reverse penal interest. Highly recommended!" },
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "4" }, "author": { "@type": "Person", "name": "Amit Sharma" }, "reviewBody": "Very informative guide. I managed to get my bounce charges reversed." },
-          { "@type": "Review", "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "author": { "@type": "Person", "name": "Priya Desai" }, "reviewBody": "The template for the waiver letter was perfect. Bank approved my request in 5 days." }
         ]
       }
     ]
@@ -312,62 +296,7 @@ export default function PenaltyWaiverGuidePage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Borrower Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-8">
-                See how ordinary borrowers successfully fought back against unfair bank charges using the right knowledge and guidance.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-6">
-                {/* Story 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RK
-                    </div>
-                    <div>
-                      <h3 className="text-xl font-bold text-[#2E2E2E]">Ravi Kumar</h3>
-                      <div className="flex gap-1 mt-1">
-                        {[1,2,3,4,5].map(i => (
-                          <svg key={i} className="w-4 h-4 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Penalty: ₹15,000</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Waived: 100%</span>
-                  </div>
-                  <p className="text-gray-700 leading-relaxed italic">
-                    "I had lost my job and missed 3 EMIs. The bank slapped massive penalties. By drafting a strong letter quoting RBI rules, they waived the entire ₹15k late fee."
-                  </p>
-                </div>
-
-                {/* Story 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SG
-                    </div>
-                    <div>
-                      <h4 className="text-xl font-bold text-[#2E2E2E]">Sneha Gupta</h4>
-                      <div className="flex gap-1 mt-1">
-                        {[1,2,3,4,5].map(i => (
-                          <svg key={i} className="w-4 h-4 text-yellow-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold uppercase">Penalty: ₹8,500</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold uppercase">Waived: ₹7,000</span>
-                  </div>
-                  <p className="text-gray-700 leading-relaxed italic">
-                    "The bank tried charging penal interest on top of regular interest. Once I pointed out this was against RBI directives, they reversed almost all the charges instantly."
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faqs" className="scroll-mt-32 mb-16">

@@ -114,7 +114,7 @@ const faqsList = [
   },
   {
     name: "What happens to CIBIL and Commercial CMR scores after completing a settlement in Punjab?",
-    answer: "After you pay the agreed settlement, the lender issues a No Dues Certificate (NDC) within 30 days under RBI rules. The bank marks the account as 'Settled' with ₹0 dues in credit bureaus. You can rebuild your credit score over 12 to 24 months."
+    answer: "After you pay the agreed settlement, ask the lender for a No Dues Certificate (NDC) in writing (no RBI rule sets an NDC timeline for unsecured loans). The bank marks the account as 'Settled' with ₹0 dues in credit bureaus. You can rebuild your credit score over 12 to 24 months."
   },
   {
     name: "Can private fintech apps or NBFCs initiate arbitration in Mumbai or Delhi against Ludhiana residents?",
@@ -166,120 +166,14 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement in Ludhiana: Legal Rights, Industrial Defaults & Advocate-Led Bank OTS in Punjab",
       "description": "In-depth statutory breakdown of personal and MSME business debt resolution in Ludhiana, Punjab. Explains bank NPA provisioning rules, NPV recovery formulas, Section 138 NI Act defense, and institutional compromise procedures.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ludhiana.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-ludhiana#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-ludhiana#service",
-      "name": "SettleLoans Ludhiana & Punjab Debt Resolution Services",
-      "description": "Premier legal defense and loan compromise advisory for industrial factory owners, MSME proprietors, and salaried employees facing personal loan defaults and recovery harassment in Ludhiana, Jalandhar, and Amritsar.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-ludhiana",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ludhiana.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Feroze Gandhi Market, Near Judicial Courts Complex",
-        "addressLocality": "Ludhiana",
-        "addressRegion": "Punjab",
-        "postalCode": "141001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh Grewal"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Our textile unit in Focal Point faced loan defaults of ₹42 Lakhs. SettleLoans stepped in. They stopped recovery visits to our factory gates. They appeared for cheque bounce summons. They secured an OTS at a 52% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Raman Duggal"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "I had ₹18 Lakhs in personal loans and credit cards in Ludhiana. Agents threatened to visit my office. SettleLoans sent a legal notice under RBI rules. They settled all three accounts at a 55% waiver with genuine NDCs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurmeet Singh Bhatia"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "Our auto unit in Industrial Area B faced cash flow issues. We received arbitration notices from a Mumbai NBFC. Ashish Jhangra and his legal team challenged authority in Ludhiana courts. They secured a settlement saving our business ₹26 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Simranjeet Kaur"
-          },
-          "datePublished": "2026-08-25",
-          "reviewBody": "SettleLoans provides strong legal help in Punjab. They stopped recovery agents from visiting my family in Model Town, Ludhiana. Their advocates handled bank talks. They closed my personal loan under RBI OTS rules.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -384,7 +278,7 @@ export default function PersonalLoanSettlementLudhianaPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -700,7 +594,7 @@ export default function PersonalLoanSettlementLudhianaPage() {
             <section id="ndc-cibil-commercial-credit-repair" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. ₹0 NDC &amp; Credit Rebuilding in Ludhiana</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under RBI Circular <em>RBI/2023-24/60</em>, lenders must issue an NDC within 30 days of payment.
+                Insist on a written NDC after payment. RBI Circular <em>RBI/2023-24/60</em> covers only the return of property documents on secured loans within 30 days; it sets no NDC timeline for unsecured loans.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The bank marks the account as &quot;Settled&quot. with ₹0 dues in credit bureaus. This ends civil liability and stops recovery actions. You can rebuild your credit score step by step:
@@ -970,7 +864,7 @@ export default function PersonalLoanSettlementLudhianaPage() {
                   CIBIL Score Improvement After Settlement
                 </Link>
                 <Link
-                  href="/case-study-axis-bank-business-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Case Study: Business Loan Settlement

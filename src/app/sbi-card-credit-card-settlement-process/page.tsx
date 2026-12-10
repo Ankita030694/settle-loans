@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "SBI Card Credit Card Settlement: OTS Rules, Gurugram Legal Defense & Lok Adalat Guide",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with SBI Cards & Payment Services Limited, navigating corporate independence from SBI Bank, defending Gurugram Section 25 PSSA notices, and securing 60%-70% Lok Adalat waivers.",
       "image": "https://www.settleloans.in/images/infographics/sbi-card-credit-card-settlement-process.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/sbi-card-credit-card-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/sbi-card-credit-card-settlement-process#service",
-      "name": "SettleLoans - SBI Card Credit Card Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted SBI SimplyCLICK, SimplySAVE, PRIME, and Elite credit cards under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/sbi-card-credit-card-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/sbi-card-credit-card-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "DLF Cyber City, Sector 25",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Sharma"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "My SBI SimplySAVE and Prime cards had ₹8.4 Lakhs in total dues after business cash loss. SBI Card sent Section 25 PSSA legal notices. SettleLoans audited my account. They removed ₹3.8 Lakhs in finance charges. They represented me at the National Lok Adalat. I settled the debt for ₹2.9 Lakhs with a stamped letter and ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "My local SBI bank branch told me they have no control over SBI Card. SettleLoans took my petition to the SBI Card desk in Gurugram. They stopped all calls to my office. They won a 62% debt waiver. I got my No Dues Certificate in 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arunachalam Murthy"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I got an Order 37 CPC court notice from SBI Card lawyers in Delhi. SettleLoans replied to the notice and challenged the high 44% APR charges. They settled my ₹11.2 Lakhs card debt for ₹4.1 Lakhs. The court case was dropped permanently.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Singhal"
-          },
-          "datePublished": "2026-08-10",
-          "reviewBody": "Great legal defense against collection calls. SettleLoans sent a cease-and-desist notice to the SBI Card Nodal Officer. They settled my SimplyCLICK card with a 65% waiver. My CIBIL is now updated to a ₹0 balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -314,26 +208,12 @@ const jsonLdGraph = {
           "name": "How long does SBI Card take to issue a No Dues Certificate (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, SBI Card must issue a stamped No Dues Certificate within 30 days of full payment. Any delay brings a penalty of ₹5,000 per day paid to you."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured credit card account. Insist on a written settlement letter from SBI Card, ask for the stamped NDC in writing after your final payment, and check your credit report to confirm the account is closed."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -392,7 +272,7 @@ export default function SBICardCreditCardSettlementPage() {
     },
     {
       question: "How long does SBI Card take to issue a No Dues Certificate (NDC) after settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, SBI Card must issue a stamped No Dues Certificate within 30 days of full payment. Any delay brings a penalty of ₹5,000 per day paid to you."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured credit card account. Insist on a written settlement letter from SBI Card, ask for the stamped NDC in writing after your final payment, and check your credit report to confirm the account is closed."
     }
   ];
 
@@ -473,7 +353,7 @@ export default function SBICardCreditCardSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -518,7 +398,7 @@ export default function SBICardCreditCardSettlementPage() {
                 <span>SBI Card Settlement Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                SBI Cards &amp. Payment Services runs as a separate listed NBFC in Gurugram. Local SBI branches cannot settle card accounts. Our lawyers take your case straight to the Stressed Assets Desk or Lok Adalat. We secure 50% to 70% debt waivers, defend Section 25 PSSA notices. And deliver an authentic ₹0 NDC within 30 days.
+                SBI Cards &amp. Payment Services runs as a separate listed NBFC in Gurugram. Local SBI branches cannot settle card accounts. Our lawyers take your case straight to the Stressed Assets Desk or Lok Adalat. We negotiate debt waivers (the amount depends on your case and is never guaranteed), defend Section 25 PSSA notices, and follow up until you receive an authentic ₹0 NDC.
               </p>
             </div>
           </aside>
@@ -551,7 +431,7 @@ export default function SBICardCreditCardSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day ₹0 NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, SBI Card must deliver a stamped No Dues Certificate within 30 days.</span>
+                  <span><strong>No Dues Certificate:</strong> There is no RBI-mandated NDC timeline for credit cards, so insist on a written settlement letter and a stamped No Dues Certificate, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -934,7 +814,7 @@ export default function SBICardCreditCardSettlementPage() {
                 <li><strong>Authorized Signatory Credentials:</strong> The letter must show the name, employee code, signature. And stamp of an authorized SBI Card manager.</li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under Reserve Bank of India Circular RBI/2023-24/60, SBI Card must issue a formal No Dues Certificate (NDC) within 30 days of full payment. If the bank delays your NDC beyond 30 days without cause, it must pay you ₹5,000 for each day of delay.
+                There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) on an unsecured credit card. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask SBI Card for the NDC in writing after full payment, and check your credit report to confirm closure.
               </p>
             </section>
 
@@ -1070,7 +950,7 @@ export default function SBICardCreditCardSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Complaint Portal for Card Harassment, Excessive Charges &amp. NDC Non-Compliance
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026:</strong> Online Complaint Portal for Card Harassment, Excessive Charges &amp. NDC Non-Compliance
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1183,7 +1063,7 @@ export default function SBICardCreditCardSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has guided over 1,400 borrowers through credit card settlements with SBI Card, HDFC Bank, ICICI Bank, and Axis Bank. He specializes in Lok Adalat sessions, Section 25 PSSA legal defense, and RBI borrower rights.
+                Ashish guides borrowers through credit card settlements with SBI Card, HDFC Bank, ICICI Bank, and Axis Bank. He specializes in Lok Adalat sessions, Section 25 PSSA legal defense, and RBI borrower rights.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1213,7 +1093,7 @@ export default function SBICardCreditCardSettlementPage() {
                 Facing SBI Card Debt Default?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop aggressive recovery calls and high interest charges today. Our legal team replies to Gurugram notices, checks your statements. And secures official SBI Card settlement letters with 50% to 70% waivers.
+                Stop aggressive recovery calls and high interest charges today. Our legal team replies to Gurugram notices, checks your statements, and helps you obtain a written SBI Card settlement letter. Settlement amounts depend on your case, and nothing is guaranteed.
               </p>
               <Link
                 href="/contact"
@@ -1251,7 +1131,7 @@ export default function SBICardCreditCardSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We track your file until you receive your No Dues Certificate and your credit balance reflects ₹0.
+                    <strong>NDC Follow-Up:</strong> We track your file until you receive your No Dues Certificate and your credit balance reflects ₹0.
                   </span>
                 </li>
               </ul>

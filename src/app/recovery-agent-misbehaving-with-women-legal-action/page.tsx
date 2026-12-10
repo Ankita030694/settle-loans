@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Misbehaving with Female Borrower: Mandatory RBI Rules, BNS/IPC Criminal Action & NCW Escalation Guide",
       "description": "An exhaustive statutory analysis of protections for women borrowers, housewives, and female family members facing debt recovery misconduct. Covers mandatory RBI female staff directives, Sections 74/75/79 BNS, NCW filings, Police FIRs, and One-Time Settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agent-misbehaving-with-women-legal-action.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agent-misbehaving-with-women-legal-action#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agent-misbehaving-with-women-legal-action#service",
-      "name": "SettleLoans - Women Borrower Protection & Legal Debt Resolution Advisory",
-      "description": "Specialized legal defense and debt settlement advisory protecting female borrowers and families from coercive recovery harassment, unannounced home visits, and criminal intimidation.",
-      "url": "https://www.settleloans.in/recovery-agent-misbehaving-with-women-legal-action",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agent-misbehaving-with-women-legal-action.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2480",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Sharma"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "Male recovery agents from a private bank came to my house. My husband was away at work. The agents used rude words at the front door. SettleLoans advocates served an instant legal notice under Section 74 BNS. They also filed an NCW complaint. The bank halted all visits within 24 hours. They sent a written apology and cleared a 55% OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Aggarwal"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "I am a housewife and co-borrower on a loan. Male agents kept shouting at me over phone calls. SettleLoans stepped in quickly. They cited the RBI female agent rule to the bank. They sent our complaint to the Principal Nodal Officer. The calls stopped at once and we settled the debt easily.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "Rogue loan agents sent rude WhatsApp texts. They threatened to visit my home. SettleLoans filed a case at the Mahila Police Desk and with the RBI Ombudsman. This legal step protected my dignity. We got a clean loan settlement with a zero balance NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Deshmukh"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "Recovery agents barged into my apartment building. They made a scene in front of neighbors. SettleLoans drafted a police complaint under Sections 79 and 351 BNS. The lender recalled the agency right away. They settled my personal loan at a 60% discount and fixed my CIBIL.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -307,7 +201,7 @@ const jsonLdGraph = {
           "name": "How does legal action against misbehavior help negotiate a loan settlement (OTS)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When lawyers send legal notices for RBI violations and Section 74 or 75 BNS crimes, lenders face high risks. Banks want to avoid police cases and NCW summons. Bank managers quickly recall the agents. They often offer a fast One-Time Settlement with a 45% to 65% waiver."
+            "text": "When lawyers send legal notices for RBI violations and Section 74 or 75 BNS crimes, lenders face high risks. Banks want to avoid police cases and NCW summons. Bank managers often recall the agents and may be more open to a One-Time Settlement. The waiver depends on the lender and your case."
           }
         },
         {
@@ -323,26 +217,12 @@ const jsonLdGraph = {
           "name": "What is the RBI rule on issuing No Dues Certificates (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue a No Dues Certificate (NDC) within 30 days of final payment. They must also update CIBIL and other bureaus to show zero balance. If the bank delays past 30 days, it must pay the debtor ₹5,000 per day."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return pledged property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check that CIBIL and other bureaus show zero balance."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -354,7 +234,7 @@ const tocItems = [
   { id: 'legal-protection-visual-roadmap', title: '5. Visual Legal Action Roadmap' },
   { id: 'emergency-4-stage-action-protocol', title: '6. 4-Stage Legal Counter-Action Protocol' },
   { id: 'transforming-harassment-into-ots', title: '7. Converting Harassment into 55% OTS' },
-  { id: 'sanction-letter-forensics-rbi-ndc', title: '8. Sanction Forensics & RBI ₹0 NDC Rule' },
+  { id: 'sanction-letter-forensics-rbi-ndc', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-legal-defense-matrix', title: '9. Comparative Protection Matrix' },
   { id: 'settleloans-legal-advocacy-section', title: '10. SettleLoans Legal Defense Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -434,7 +314,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -496,7 +376,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span><strong>Criminal Law Protection under BNS 2023:</strong> Verbal abuse, shouting, threats. or lewd remarks by agents are serious crimes. Debtors can file charges under Sections 74, 75. and 79 BNS for outraging or insulting modesty.</span></li>
                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span><strong>National Commission for Women (NCW) Action:</strong> The NCW has legal power to summon bank leaders. The commission can inspect collection agencies and order state police to file criminal cases against rogue agents.</span></li>
                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span><strong>Privity of Contract Protects Housewives:</strong> A housewife has zero personal liability for loans taken only by her husband. Lenders cannot demand money from non-debtor family members or threaten them.</span></li>
-                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span><strong>Turning abuse into 55% OTS:</strong> Formal advocate notices citing criminal bad conduct force banks to halt collection visits. Lenders often agree to a 45% to 65% One-Time Settlement with a clear No Dues Certificate.</span></li>
+                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" /> <span><strong>Turning abuse into an OTS:</strong> Formal advocate notices citing criminal bad conduct put pressure on banks to halt collection visits. Lenders may then agree to a One-Time Settlement with a clear No Dues Certificate; the waiver depends on your case.</span></li>
               </ul>
             </div>
 
@@ -651,7 +531,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
                 </table>
               </div>
 
-              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Collection agencies earn high commissions of 15% to 30% on recovered funds. Because their payouts drop as loans age into deeper NPA brackets, rogue agents resort to harsh tactics. Once bank leadership receives a formal legal notice detailing criminal abuse, the bank evaluates the case using the <strong>Net Present Value (NPV) of Recovery</strong> model:</p>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Collection agencies earn high commissions of 15% to 30% on recovered funds. Because their payouts drop as loans age into deeper NPA brackets, rogue agents resort to harsh tactics. (The haircut ranges in the table above are indicative only and nothing is guaranteed.) Once bank leadership receives a formal legal notice detailing criminal abuse, the bank evaluates the case using the <strong>Net Present Value (NPV) of Recovery</strong> model:</p>
 
               {/* JSX Formula Box */}
               <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
@@ -695,7 +575,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
                   <span>Save call recordings and CCTV clips. Send an advocate notice. File complaints with the Mahila Police Desk and the NCW.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Step 5: 55% OTS &amp; Zero NDC</span>
+                  <span className="font-bold text-slate-900 block mb-1">Step 5: OTS &amp; Zero NDC</span>
                   <span>Stop all collection visits. Negotiate an affordable One-Time Settlement and get an official No Dues Certificate.</span>
                 </div>
               </div>
@@ -730,7 +610,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
 
             {/* Section 7: Converting Harassment into 45%–65% One-Time Settlement (OTS) */}
             <section id="transforming-harassment-into-ots" className="space-y-4">
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">7. Negotiating a 45%–65% Settlement on Harassment</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">7. Negotiating a Settlement on Harassment</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Recovery agent abuse shows that the lender cannot collect through normal legal paths. By documenting these violations with a lawyer, you gain strong leverage to settle a formal <strong>One-Time Settlement (OTS)</strong>.</p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Instead of paying inflated fines, our banking advocates settle structured settlement terms:</p>
 
@@ -747,7 +627,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
                     <BadgePercent className="w-4 h-4 text-emerald-600" />
                     <span>100% Penalty Waiver &amp; Principal Haircut</span>
                   </div>
-                  <p className="text-xs text-slate-600 leading-relaxed">Get a full waiver on late fees and penal interest,. a <strong>45% to 65% reduction on the principal loan balance</strong>.</p>
+                  <p className="text-xs text-slate-600 leading-relaxed">Ask for a waiver on late fees and penal interest and a <strong>reduction on the principal loan balance</strong>. Outcomes depend on your case and nothing is guaranteed.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
                   <div className="flex items-center gap-2 font-bold text-slate-900 text-xs sm:text-sm">
@@ -787,9 +667,9 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: Property Documents and Your NDC</span>
                 </div>
-                <p className="leading-relaxed text-emerald-900">Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue a formal <strong>No Dues Certificate (NDC)</strong> within <strong>30 days</strong> of full settlement. They must also update CIBIL, Experian, Equifax. and CRIF to show zero balance. Any delay beyond 30 days entitles the debtor to <strong>₹5,000 per day</strong> in payout.</p>
+                <p className="leading-relaxed text-emerald-900">For a secured loan, <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) requires lenders to return original property documents within <strong>30 days</strong> of full settlement, with <strong>₹5,000 per day</strong> for lender-caused delay. For an unsecured loan there is no RBI-mandated timeline for a formal <strong>No Dues Certificate (NDC)</strong>, so insist on a written settlement letter and NDC, and check that CIBIL, Experian, Equifax and CRIF show zero balance.</p>
               </div>
 
               <h3 className="text-base sm:text-lg font-bold text-slate-900 pt-2">
@@ -852,7 +732,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
             <section id="settleloans-legal-advocacy-section" className="space-y-6">
               <div className="border-t border-slate-200 pt-8 space-y-4">
                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">10. SettleLoans Women Borrower Legal Protection</h2>
-                <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Dealing with rude recovery agents requires prompt legal action. SettleLoans provides complete legal defense for women debtors and families across India. Our banking advocates serve legal notices, file complaints with the NCW and RBI Ombudsman, stop illegal home visits. And secure 45% to 65% loan waivers with official No Dues Certificates.</p>
+                <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Dealing with rude recovery agents requires prompt legal action. SettleLoans provides complete legal defense for women debtors and families across India. Our banking advocates serve legal notices, file complaints with the NCW and RBI Ombudsman, stop illegal home visits. And negotiate loan waivers backed by official No Dues Certificates.</p>
               </div>
 
               {/* CompanySection Component */}
@@ -1047,7 +927,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
                 <span>Women Protection &amp; Legal Action</span>
               </div>
               <div className="font-bold text-base text-white mb-2">Are Recovery Agents Harassing a Woman at Home?</div>
-              <p className="text-xs text-slate-300 leading-relaxed mb-4">Protect your family and dignity today. Hire expert debt defense lawyers to issue legal notices, file NCW complaints. And secure a 45%–65% OTS.</p>
+              <p className="text-xs text-slate-300 leading-relaxed mb-4">Protect your family and dignity today. Hire expert debt defense lawyers to issue legal notices, file NCW complaints. And negotiate an OTS.</p>
               <Link
                 href="/contact"
                 className="w-full bg-[#1F5EFF] hover:bg-blue-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs text-center transition-all block shadow-md"

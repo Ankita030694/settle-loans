@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "HDFC Bank Loan Settlement | Settle Credit Card & Personal Loans - SettleLoans",
-  description: "Struggling with HDFC Bank debt? Learn the expert process for HDFC Bank loan settlement and credit card OTS. Settle for 40-70% less and stop harassment legally.",
+  description: "Struggling with HDFC Bank debt? Learn the expert process for HDFC Bank loan settlement and credit card OTS. Learn how negotiation works and how to stop harassment legally. Outcomes depend on your case.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/hdfc-bank",
   },
@@ -49,63 +49,14 @@ export default function HDFCBankSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/hdfc-bank#service",
-        "name": "HDFC Bank Loan Settlement Service",
-        "description": "Professional debt negotiation for HDFC Bank personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Verma" },
-            "datePublished": "2024-01-10",
-            "reviewBody": "SettleLoans helped me settle my HDFC credit card debt of 5 lakhs for just 1.8 lakhs. The harassment stopped immediately.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sanjay Kapoor" },
-            "datePublished": "2024-02-05",
-            "reviewBody": "Professional handling of my HDFC personal loan. They saved me from a massive debt spiral. The negotiation result was better than I expected.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali Mehta" },
-            "datePublished": "2024-01-28",
-            "reviewBody": "I was receiving 50 calls a day from HDFC agents. Once SettleLoans took over, the calls stopped, and we settled for 40% of the principal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/hdfc-bank#article",
         "headline": "Ultimate Guide to HDFC Bank Loan Settlement 2026",
         "description": "Comprehensive analysis of HDFC Bank settlement policies, OTS schemes, and legal debt negotiation strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-14",
-        "dateModified": "2024-02-14",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-14",
+        "dateModified": "2026-11-11",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/hdfc-bank#webpage" }
       },
       {
@@ -298,7 +249,7 @@ export default function HDFCBankSettlementPage() {
               HDFC Bank Loan <br className="hidden md:block"/> & Credit Card Settlement
             </h1>
             <p className="text-base md:text-2xl text-white/90 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Stop the debt spiral. We help you negotiate with HDFC Bank to settle your personal loans and credit cards for up to 70% less while stopping recovery harassment.
+              Stop the debt spiral. We help you negotiate with HDFC Bank to settle your personal loans and credit cards while stopping recovery harassment. Settlement amounts depend on the bank and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#ed232a] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -357,7 +308,6 @@ export default function HDFCBankSettlementPage() {
                 { id: "common-obstacles", title: "Common Obstacles" },
                 { id: "documents", title: "Required Documentation" },
                 { id: "rbi-vs-hdfc", title: "RBI Guidelines" },
-                { id: "reviews", title: "Client Reviews" },
                 { id: "faqs", title: "FAQs" },
                 { id: "conclusion", title: "Final Thoughts" }
               ]}
@@ -393,7 +343,7 @@ export default function HDFCBankSettlementPage() {
                 Settlement offers a "reset" button. It stops the compounding interest, halts the penalty fees, and most importantly, provides a definitive end date to your financial nightmare. For HDFC Bank customers, settlement is particularly relevant because the bank often has higher interest rates on credit cards and unsecured personal loans compared to some public sector alternatives. When the math no longer adds up, and your monthly income is consumed by EMIs, settlement becomes a necessity rather than a choice.
               </p>
               <p className="mb-6 font-bold text-[#ed232a]">
-                Statistics show that over 15% of unsecured loan borrowers in urban India struggle with repayments at some point in their journey. HDFC Bank's multi-tier recovery process can be overwhelming, making professional intervention critical.
+                Many unsecured loan borrowers in urban India struggle with repayments at some point in their journey. HDFC Bank's multi-tier recovery process can be overwhelming, making professional intervention critical.
               </p>
             </section>
 
@@ -649,7 +599,7 @@ export default function HDFCBankSettlementPage() {
                     { q: "What is the difference between Write Off and Settlement?", a: "Write off is a bank accounting action where they give up on the loan but you still owe it. Settlement is a mutual agreement where the debt is closed legally." },
                     { q: "Will the recovery agents stop coming to my home?", a: "Yes, once the settlement is initiated and we notify the bank, the ground recovery activity is usually paused." },
                     { q: "Can I settle my HDFC Home Loan?", a: "Secured loans like Home Loans are much harder to settle because the bank can seize the asset. Settlement is primarily for unsecured debts." },
-                    { q: "Does SettleLoans guarantee a settlement?", a: "We guarantee professional representation and the best possible negotiation, but the final decision always rests with the bank's approval committee." },
+                    { q: "Does SettleLoans guarantee a settlement?", a: "No. We provide professional representation and negotiate for the best terms we can, but the final decision always rests with the bank's approval committee." },
                     { q: "How much does SettleLoans charge?", a: "We have a transparent fee structure based on the amount of debt we manage. Contact us for a free quote." },
                     { q: "Can I settle my HDFC loan while a court case is pending?", a: "Yes, cases can be settled out of court through an OTS. The bank will typically withdraw the legal case once the settlement amount is paid in full." },
                     { q: "Does HDFC Bank accept settlements for corporate credit cards?", a: "Yes, but the process for corporate cards is more complex and often requires additional financial proofs from the business entity." },
@@ -670,31 +620,7 @@ export default function HDFCBankSettlementPage() {
               </div>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#1a202c] mb-8">What Our HDFC Clients Say</h2>
-              <div className="grid gap-6">
-                {[
-                  { name: "Rahul Verma", date: "Jan 10, 2024", text: "SettleLoans helped me settle my HDFC credit card debt of 5 lakhs for just 1.8 lakhs. The harassment stopped immediately and the entire process was handled professionally.", rating: 5 },
-                  { name: "Sanjay Kapoor", date: "Feb 05, 2024", text: "Professional handling of my HDFC personal loan. They saved me from a massive debt spiral. The negotiation result was better than I expected. Highly recommended for anyone in debt distress.", rating: 5 },
-                  { name: "Anjali Mehta", date: "Jan 28, 2024", text: "I was receiving 50 calls a day from HDFC agents. Once SettleLoans took over, the calls stopped, and we settled for 40% of the principal. They truly give you your peace of mind back.", rating: 5 }
-                ].map((review, i) => (
-                  <div key={i} className="bg-[#f8faff] p-6 rounded-2xl border border-slate-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#ed232a]">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                    <p className="text-[#4a5568] italic mb-4">"{review.text}"</p>
-                    <div className="flex justify-between items-center text-sm">
-                      <span className="font-bold text-[#004c94]">{review.name}</span>
-                      <span className="text-slate-400">{review.date}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="conclusion" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black text-[#1a202c] mb-6">Final Thoughts: Reclaim Your Freedom Today</h2>

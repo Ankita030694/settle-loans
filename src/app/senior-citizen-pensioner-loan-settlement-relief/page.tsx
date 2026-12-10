@@ -126,120 +126,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Rules for Senior Citizens & Pensioners: Statutory Pension Shields, Section 60 CPC & Compassionate Compromise Settlements",
       "description": "An exhaustive legal treatise examining debt default protections for retired senior citizens and pensioners. Analyzes Section 60(1)(g) CPC statutory pension immunity, Section 11 of the Pensions Act 1871, illegality of banker's lien on pension disbursements, compassionate OTS frameworks, and advocate-led debt resolution.",
       "image": "https://www.settleloans.in/images/infographics/senior-citizen-pensioner-loan-settlement-relief.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/senior-citizen-pensioner-loan-settlement-relief#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/senior-citizen-pensioner-loan-settlement-relief#service",
-      "name": "SettleLoans - Senior Citizen & Pensioner Debt Resolution Advisory",
-      "description": "Specialized legal defense and compassionate One-Time Settlement (OTS) advisory for senior citizens, retired defense personnel, central and state government pensioners facing unlawful bank deductions and recovery harassment.",
-      "url": "https://www.settleloans.in/senior-citizen-pensioner-loan-settlement-relief",
-      "image": "https://www.settleloans.in/images/infographics/senior-citizen-pensioner-loan-settlement-relief.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Col. Harish Chander Bakshi (Retd.)"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "After retiring from the Armed Forces, my wife suffered critical renal failure, draining our life savings. A major private bank began auto-debiting my entire defense pension account for a personal loan default, leaving us without money for medicines. SettleLoans advocates intervened immediately, citing Section 60(1)(g) CPC and Section 11 of the Pensions Act, 1871. The bank halted the illegal deductions and granted a 65% compassionate OTS with a clean No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Shyamala Venkataraman"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "As a 71-year-old family pensioner, recovery agents harassed me at home and threatened court attachment of my late husband's railway pension. SettleLoans served a hard-hitting statutory legal notice to the bank MD and filed a complaint with the RBI Ombudsman. The harassment stopped within 48 hours, and they settled my outstanding credit card dues for just 30% of the claim amount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rameshwar Prasad Mishra"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I am a retired state civil servant with severe cardiac ailments. The lending bank applied an illegal banker's lien on my treasury pension savings account. SettleLoans advocates referenced Supreme Court rulings protecting pensioner sustenance, compelled the bank to release the frozen balance, and structured an affordable one-time settlement that resolved the entire liability.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurdev Singh Dhillon"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "An NBFC served an arbitration notice against me at age 68 and threatened to attach my ancestral residential property. SettleLoans took over the legal defense, challenged the unilateral arbitrator appointment, and negotiated a humane OTS with complete waiver of penal compound interest.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -322,26 +216,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue a No Dues Certificate (NDC) to a senior citizen after OTS payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated lenders must issue an official, unconditional No Dues Certificate (NDC) and update credit bureau records to zero outstanding balance within 30 calendar days of receiving full settlement funds. If a bank fails to provide the NDC within 30 days, it is liable to pay a mandatory compensation penalty of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -435,7 +315,7 @@ export default function SeniorCitizenPensionerLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -582,7 +462,7 @@ export default function SeniorCitizenPensionerLoanSettlementPage() {
                     <span>2. Illegality of Account Freezes</span>
                   </span>
                   <p className="text-slate-600 leading-relaxed">
-                    Banks cannot unilaterally place a &quot;total debit freeze&quot; or &quot;lien mark&quot; on a pensioner&apos;s operative savings account without an express judicial freeze order issued under Section 102 CrPC or an attachment order from a competent revenue court. Extra-judicial account freezing violates RBI Fair Practices Codes.
+                    Banks cannot unilaterally place a &quot;total debit freeze&quot; or &quot;lien mark&quot; on a pensioner&apos;s operative savings account without an express judicial freeze order issued under Section 106 BNSS (formerly Section 102 CrPC) or an attachment order from a competent revenue court. Extra-judicial account freezing violates RBI Fair Practices Codes.
                   </p>
                 </div>
                 <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
@@ -813,7 +693,7 @@ export default function SeniorCitizenPensionerLoanSettlementPage() {
                     <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-600 bg-emerald-100 px-2 py-0.5 rounded">Day 21–45</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Engaging directly with the bank&apos;s Circle Head or National Compromise Committee to secure a formal, digitally verifiable One-Time Settlement sanction letter with zero ambiguity and guaranteed issuance of the No Dues Certificate.
+                    Engaging directly with the bank&apos;s Circle Head or National Compromise Committee to secure a formal, digitally verifiable One-Time Settlement sanction letter with zero ambiguity and a written commitment to issue the No Dues Certificate.
                   </p>
                 </div>
               </div>
@@ -850,7 +730,7 @@ export default function SeniorCitizenPensionerLoanSettlementPage() {
                     <span>RBI 30-Day NDC &amp; Penalty Mandate</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Under <strong>RBI Circular RBI/2023-24/60</strong>, banks must issue an official, zero-balance <strong>No Dues Certificate (NDC)</strong> and update credit bureaus (CIBIL, Experian, CRIF High Mark, Equifax) within 30 days of settlement payment. Failure to comply obligates the lender to pay a mandatory statutory penalty of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                    <strong>RBI Circular RBI/2023-24/60</strong> requires lenders to return original property documents within 30 days of settling a secured loan, with compensation of <strong>₹5,000 per day of delay</strong> caused by the lender. It does not cover the <strong>No Dues Certificate (NDC)</strong>: for unsecured loans there is no RBI-mandated NDC timeline, so insist on a written NDC and check that the credit bureaus (CIBIL, Experian, CRIF High Mark, Equifax) are updated.
                   </p>
                 </div>
               </div>
@@ -1045,7 +925,7 @@ export default function SeniorCitizenPensionerLoanSettlementPage() {
                   Bank OTS Policy Guide
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Loan Settlement

@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Expert Loan Settlement Services in Mumbai & MMR | Legal Debt Relief - SettleLoans",
-  description: "Overwhelmed by debt in Mumbai? Navigate Lok Adalat 2026, stop recovery harassment legally, and settle credit cards/personal loans with 40-70% waivers.",
+  description: "Overwhelmed by debt in Mumbai? Navigate Lok Adalat 2026, stop recovery harassment legally, and negotiate personal loan and credit card settlements. Outcomes vary by lender and case.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/mumbai",
   },
@@ -45,71 +45,6 @@ export default function MumbaiLoanSettlementPage() {
             "position": 3,
             "name": "Mumbai",
             "item": "https://www.settleloans.in/loan-settlement/mumbai"
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/mumbai#service",
-        "name": "Mumbai Loan Settlement & Anti-Harassment Services",
-        "description": "Specialized legal representation for Mumbaikars facing debt crises, offering negotiation at BKC headquarters and protection at Lok Adalats.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Mumbai" },
-          { "@type": "City", "name": "Navi Mumbai" },
-          { "@type": "City", "name": "Thane" },
-          { "@type": "City", "name": "Kalyan" },
-          { "@type": "City", "name": "Vashi" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1280"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sameer Prabhu" },
-            "datePublished": "2024-01-05",
-            "reviewBody": "SettleLoans helped me close my mounting credit card debt of 12 Lakhs in Mumbai. Their negotiation with the bank at BKC was top-notch. I got a 65% waiver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priyanka More" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "Excellent legal support for personal loan settlement. They stopped the harassment from agents in Navi Mumbai within 48 hours. Highly recommended for MMR residents.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aniket Deshmukh" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Professional and transparent. They handled my Section 138 notice in Mazgaon court and settled the matter for 40% of the principal. Saved my career.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera Iyer" },
-            "datePublished": "2024-03-02",
-            "reviewBody": "I was skeptical at first, but SettleLoans delivered. They negotiated a brilliant deal for my 3 credit cards in the March Lok Adalat. Zero hassle.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Varma" },
-            "datePublished": "2024-03-25",
-            "reviewBody": "The peace of mind they give is priceless. No more agent visits to my home in Thane. The settlement process was smooth and legal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
           }
         ]
       },
@@ -157,7 +92,7 @@ export default function MumbaiLoanSettlementPage() {
               Mumbai's Definitive Guide to <br className="hidden md:block"/> Loan Settlement & Relief
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-4xl mx-auto leading-[1.2] font-normal">
-              From the high-stakes corridors of BKC to the residential clusters of Borivali and Vashi, we help Mumbaikars break free from the debt spiral with specialized legal negotiation and a 100% harassment-free shield.
+              From the high-stakes corridors of BKC to the residential clusters of Borivali and Vashi, we help Mumbaikars break free from the debt spiral with specialized legal negotiation and legal protection against recovery harassment.
             </p>
             <div className="flex justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-12 rounded-[12px] hover:scale-105 transition-all duration-300 text-xl shadow-2xl">
@@ -195,14 +130,11 @@ export default function MumbaiLoanSettlementPage() {
                   { id: "lok-adalat-roadmap", title: "2026 Lok Adalat Dates" },
                   { id: "maharashtra-legal-aid", title: "Legal Aid Criteria" },
                   { id: "rbi-circulars-ots", title: "RBI OTS Mastery" },
-                  { id: "harassment-police-recourse", title: "Mumbai Police & IPC 506" },
+                  { id: "harassment-police-recourse", title: "Mumbai Police & BNS 351(2)" },
                   { id: "mazgaon-court-defense", title: "Court Room Defense" },
                   { id: "settlement-mechanics-pro", title: "Pro-Level Mechanics" },
                   { id: "navi-mumbai-thane-focus", title: "Navi Mumbai & Thane" },
                   { id: "lifestyle-debt-traps", title: "Lifestyle Debt Cycles" },
-                  { id: "credit-rebuilding-mumbai", title: "Mumbai Credit Recovery" },
-                  { id: "client-testimonials", title: "Client Testimonials" },
-                  { id: "mumbai-case-studies", title: "Additional Success Stories" },
                   { id: "comprehensive-faqs", title: "The Ultimate FAQ" },
                   { id: "take-action", title: "Start Your Reset" }
                 ]}
@@ -213,6 +145,10 @@ export default function MumbaiLoanSettlementPage() {
           {/* Middle Column: Main Content */}
           <article className="w-full lg:w-[60%] px-4 md:px-12 py-12 prose prose-lg max-w-none text-[#2E2E2E] leading-relaxed bg-white">
             
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Loan settlement in Mumbai means negotiating a one-time payment below your outstanding dues with the bank or NBFC, usually after default. The lender decides the final amount, so no percentage is guaranteed. Get the offer on the lender&apos;s letterhead before paying, keep proof of payment, and expect your CIBIL report to show the account as &quot;Settled&quot;.</p>
+            </div>
+
             <section id="mumbai-debt-complexities" className="scroll-mt-32 mb-16">
               <h2 className="text-5xl font-black mb-10 text-black leading-tight tracking-tighter">Mumbai's Deep Debt Realities: More Than Just Numbers</h2>
               <p className="mb-8">Mumbai is unique. It is the only city in India where a family earning 2 Lakhs a month can still find themselves in a crushing debt trap. The sheer cost of living in the Mumbai Metropolitan Region (MMR) creates a fragile financial equilibrium. From the skyrocketing maintenance charges in South Mumbai skyscrapers to the relentless commute costs from the northern suburbs, every rupee is accounted for.</p>
@@ -289,8 +225,8 @@ export default function MumbaiLoanSettlementPage() {
             </section>
 
             <section id="harassment-police-recourse" className="scroll-mt-32 mb-20 bg-red-50/20 p-10 rounded-3xl border border-red-100">
-              <h2 className="text-3xl font-black mb-8 text-red-600 uppercase tracking-tighter">Mumbai Police & IPC 506: Your Shield Against Harassment</h2>
-              <p className="mb-8">In Mumbai, the "Recovery Agent" is often a figure of dread. They use the city's complex logistics - your housing society's security gate, your workplace in an IT park, or even your commute - to intimidate you. This is criminal behavior. The Mumbai Police, under various commissioners, have consistently advised citizens to report harassment. Specifically, <span className="font-bold">Section 506 of the Indian Penal Code (Criminal Intimidation)</span> is a powerful tool against agents who threaten you or your family.</p>
+              <h2 className="text-3xl font-black mb-8 text-red-600 uppercase tracking-tighter">Mumbai Police & Section 351(2) BNS (formerly Section 506 IPC): Your Shield Against Harassment</h2>
+              <p className="mb-8">In Mumbai, the "Recovery Agent" is often a figure of dread. They use the city's complex logistics - your housing society's security gate, your workplace in an IT park, or even your commute - to intimidate you. This is criminal behavior. The Mumbai Police, under various commissioners, have consistently advised citizens to report harassment. Specifically, <span className="font-bold">Section 351(2) of the Bharatiya Nyaya Sanhita (formerly Section 506 of the Indian Penal Code) (Criminal Intimidation)</span> is a powerful tool against agents who threaten you or your family.</p>
               <div className="grid gap-6 md:grid-cols-2 mb-10">
                 <div className="bg-white p-6 rounded-2xl shadow-sm border border-red-100">
                   <h3 className="font-black text-red-600 mb-2">What Counts as Harassment?</h3>
@@ -320,7 +256,7 @@ export default function MumbaiLoanSettlementPage() {
               <h2 className="text-3xl font-black mb-8 text-black border-l-8 border-[#1F5EFF] pl-6 uppercase tracking-tighter">Defending Section 138 & Arbitration in Mazgaon & Esplanade Courts</h2>
               <p className="mb-8">If you have received a summons from the Metropolitan Magistrate's Court at Mazgaon, Esplanade, or Borivali, don't panic. These are often related to Section 138 of the Negotiable Instruments Act (Cheque Bounce) or Section 25 of the Payment and Settlement Systems Act (ECS bounce). In Mumbai, thousands of such cases are filed daily. Most are pre-litigation attempts by banks to force a borrower into a payment they cannot afford by using the threat of a 'criminal' warrant.</p>
               <p className="mb-8">Our defense strategy in these Mumbai courts is multi-layered. First, we check if the mandatory statutory notice was served correctly. Second, we examine if the "Debt" being claimed is legally enforceable or if the bank has padded it with illegal interest. In many instances, we have successfully defended clients by proving that the cheque was taken as 'Security' rather than for a specific debt repayment at the time of the bounce. This nuanced legal understanding of Mumbai's local court procedures is what sets SettleLoans apart.</p>
-              <p className="mb-8">We also handle <strong>Arbitration Proceedings</strong> which are increasingly common among Mumbai's NBFCs (Non-Banking Financial Companies). Often, banks appoint a 'Private Arbitrator' who might be biased. We challenge these appointments in the High Court if necessary, or represent you during the arbitration to ensure the award is fair. In most cases, we aim for a "Compromise Decree." We use the ongoing court case as a catalyst to jump-start a settlement. Banks hate long trials in Mumbai's congested courts; they prefer a guaranteed 40% payment today over a long possibility after five years of litigation.</p>
+              <p className="mb-8">We also handle <strong>Arbitration Proceedings</strong> which are increasingly common among Mumbai's NBFCs (Non-Banking Financial Companies). Often, banks appoint a 'Private Arbitrator' who might be biased. We challenge these appointments in the High Court if necessary, or represent you during the arbitration to ensure the award is fair. In most cases, we aim for a "Compromise Decree." We use the ongoing court case as a catalyst to jump-start a settlement. Banks hate long trials in Mumbai's congested courts; they often prefer a certain settlement payment today over an uncertain recovery after years of litigation.</p>
               <p className="mb-0 text-black font-black">We manage your court appearances, handle the cumbersome paperwork, and ensure that the final decree is a formal settlement that clears your name and ends the litigation forever. Your goal isn't just to win a case; it's to end the dispute and move on with your life.</p>
             </section>
 
@@ -353,98 +289,9 @@ export default function MumbaiLoanSettlementPage() {
               <p className="mb-0">Remember, Mumbai is a city that loves a comeback. Many of our clients who settled massive debts in 2020 are now financially prosperous because they learned the discipline of cash-flow management. Your current debt is just a chapter, not the whole book.</p>
             </section>
 
-            <section id="client-testimonials" className="scroll-mt-32 mb-20 bg-[#f8faff] p-10 rounded-[40px] border border-blue-50">
-              <h2 className="text-3xl font-black mb-12 text-center text-[#1F5EFF] uppercase tracking-tighter">Mumbaikars Reclaiming Their Lives: Real Reviews</h2>
-              <div className="grid gap-8 md:grid-cols-2">
-                {[
-                  { name: "Sameer Prabhu", location: "Andheri East", stars: 5, text: "SettleLoans helped me close my mounting credit card debt of 12 Lakhs in Mumbai. Their negotiation with the bank at BKC was top-notch. I got a 65% waiver and the harassment stopped instantly." },
-                  { name: "Priyanka More", location: "Navi Mumbai", stars: 5, text: "Excellent legal support for personal loan settlement. They stopped the harassment from agents in Navi Mumbai within 48 hours. Highly recommended for families dealing with debt stress." },
-                  { name: "Aniket Deshmukh", location: "Dadar", stars: 5, text: "Professional and transparent. They handled my Section 138 notice in Mazgaon court and settled the matter for 40% of the principal. They saved my career and reputation." },
-                  { name: "Meera Iyer", location: "Borivali West", stars: 5, text: "I was skeptical at first, but SettleLoans delivered. They negotiated a brilliant deal for my 3 credit cards in the March Lok Adalat. Zero hassle, just pure professional debt relief." },
-                  { name: "Rahul Varma", location: "Thane West", stars: 5, text: "The peace of mind they give is priceless. No more agent visits to my home in Thane. The settlement process was smooth, legal, and very well-documented. Grateful for their help." },
-                  { name: "Siddharth Jain", location: "Lower Parel", stars: 5, text: "Facing high-interest debt in a city like Mumbai is brutal. SettleLoans gave me a structured path out. Settled ₹8 Lakhs for ₹3.5 Lakhs total. Excellent team at BKC office." }
-                ].map((testimonial, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-blue-100 hover:shadow-md transition-all">
-                    <div className="flex text-yellow-400 mb-4">
-                      {[...Array(testimonial.stars)].map((_, s) => (
-                        <svg key={s} className="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      ))}
-                    </div>
-                    <p className="text-gray-700 italic mb-6 text-sm">"{testimonial.text}"</p>
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-[#1F5EFF] font-black text-xs">
-                        {testimonial.name.split(' ').map(n => n[0]).join('')}
-                      </div>
-                      <div>
-                        <p className="font-black text-xs text-black">{testimonial.name}</p>
-                        <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">{testimonial.location}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
-            <section id="mumbai-case-studies" className="scroll-mt-32 mb-20 bg-gray-50 p-12 rounded-[40px] border border-[#DEDEDE]">
-              <h2 className="text-4xl font-black mb-12 text-center text-[#1F5EFF]">More Mumbai Success Stories: Lives Transformed</h2>
-              <div className="space-y-10">
-                <div className="bg-white p-8 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex justify-between items-start mb-6">
-                    <div>
-                      <h3 className="text-xl font-black">Media Professional, Goregaon</h3>
-                      <p className="text-sm text-gray-500 italic">Industry: TV Production (Job Loss during Sitcom cancellation)</p>
-                    </div>
-                    <div className="bg-red-50 text-red-600 px-4 py-1 rounded-full text-xs font-bold font-mono">Debt: ₹18.5 Lakhs</div>
-                  </div>
-                  <p className="text-sm mb-6 opacity-85">"The interest on my 4 credit cards was higher than my salary. I was terrified of recovery agents showing up on the set in Film City. SettleLoans took over in 2024. They managed to settle the entire 18.5 Lakhs for just ₹6.2 Lakhs in the May Lok Adalat. Today, I'm debt free and can focus on my craft again."</p>
-                  <div className="bg-green-50 text-green-700 p-3 rounded-lg text-xs font-black text-center uppercase tracking-widest leading-none">Result: 66% Principal Waiver Secured</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex justify-between items-start mb-6">
-                    <div>
-                      <h4 className="text-xl font-black">Young Couple, Kandivali West</h4>
-                      <p className="text-sm text-gray-500 italic">Situation: Multiple Personal Loans for a Dream Wedding</p>
-                    </div>
-                    <div className="bg-red-50 text-red-600 px-4 py-1 rounded-full text-xs font-bold font-mono">Debt: ₹14 Lakhs</div>
-                  </div>
-                  <p className="text-sm mb-6 opacity-85">"We started our marriage with 14 Lakhs in debt for the wedding and a small flat downpayment. The EMIs were killing our relationship before it even started. SettleLoans negotiated with three different banks in BKC. We settled for a total of ₹5.8 Lakhs. We have a fresh start now, with zero phone calls from agents and a peaceful home."</p>
-                  <div className="bg-green-50 text-green-700 p-3 rounded-lg text-xs font-black text-center uppercase tracking-widest leading-none">Result: Debt Consolidated & Settled (58% Savings)</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex justify-between items-start mb-6">
-                    <div>
-                      <h4 className="text-xl font-black">SME Owner, Bhiwandi/Thane</h4>
-                      <p className="text-sm text-gray-500 italic">Industry: Logistics & Warehousing (Business Slowdown)</p>
-                    </div>
-                    <div className="bg-red-50 text-red-600 px-4 py-1 rounded-full text-xs font-bold font-mono">Debt: ₹42 Lakhs</div>
-                  </div>
-                  <p className="text-sm mb-6 opacity-85">"My business hit a wall during the supply chain crisis in 2023. Banks were sending notices to my warehouse. SettleLoans legal team replied to every notice and negotiated at the bank's Zonal Office in Mumbai. We settled for ₹19 Lakhs in 3 easy installments. They didn't just save my money; they saved my business reputation."</p>
-                  <div className="bg-green-50 text-green-700 p-3 rounded-lg text-xs font-black text-center uppercase tracking-widest leading-none">Result: ₹23 Lakhs Saved Through Professional Negotiation</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex justify-between items-start mb-6">
-                    <div>
-                      <h4 className="text-xl font-black">Marketing Lead, Malad (Orlem)</h4>
-                      <p className="text-sm text-gray-500 italic">Industry: Ed-Tech (Sudden Layoff)</p>
-                    </div>
-                    <div className="bg-red-50 text-red-600 px-4 py-1 rounded-full text-xs font-bold font-mono">Debt: ₹9.5 Lakhs</div>
-                  </div>
-                  <p className="text-sm mb-6 opacity-85">"I was laid off during the 2024 tech slowdown. I had zero savings and was paying 30k in rents. SettleLoans protected me from the aggressive bank calls. They used my layoff letter to negotiate a humanitarian settlement for ₹3.2 Lakhs. I can finally look for a new job without the constant anxiety of a bouncing EMI."</p>
-                  <div className="bg-green-50 text-green-700 p-3 rounded-lg text-xs font-black text-center uppercase tracking-widest leading-none">Result: Layoff-Based Humanitarian Settlement (66% Waiver)</div>
-                </div>
-                <div className="bg-white p-8 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex justify-between items-start mb-6">
-                    <div>
-                      <h4 className="text-xl font-black">Retired Professional, South Mumbai</h4>
-                      <p className="text-sm text-gray-500 italic">Industry: Government Service (Retired)</p>
-                    </div>
-                    <div className="bg-red-50 text-red-600 px-4 py-1 rounded-full text-xs font-bold font-mono">Debt: ₹11 Lakhs</div>
-                  </div>
-                  <p className="text-sm mb-6 opacity-85">"My pension was being deducted for a loan taken for my daughter's post-grad education. SettleLoans helped me negotiate an OTS (One Time Settlement) using my gratuity. I paid ₹4.5 Lakhs and now my pension is mine again. I am finally living my retired life in Colaba without the shadow of debt."</p>
-                  <div className="bg-green-50 text-green-700 p-3 rounded-lg text-xs font-black text-center uppercase tracking-widest leading-none">Result: Interest-Free Pension Restoration Settlement</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="comprehensive-faqs" className="scroll-mt-32 mb-20">
               <h2 className="text-3xl font-black mb-12">The Ultimate Mumbai Debt FAQ</h2>
@@ -485,7 +332,7 @@ export default function MumbaiLoanSettlementPage() {
               <div className="bg-[#2E2E2E] rounded-[48px] p-12 text-center relative overflow-hidden shadow-2xl">
                  <div className="absolute top-0 right-0 w-64 h-64 bg-[#1F5EFF]/10 rounded-full -mr-32 -mt-32 blur-3xl"></div>
                  <h2 className="text-3xl md:text-5xl font-black text-white mb-6 leading-tight uppercase tracking-tighter">Your Debt-Free Mumbai Life Starts Here</h2>
-                 <p className="text-white/70 mb-10 text-xl max-w-2xl mx-auto leading-relaxed">Join 15,000+ families who have used SettleLoans to regain their dignity. Don't let another recovery call ruin your career or your peace of mind in the Maximum City.</p>
+                 <p className="text-white/70 mb-10 text-xl max-w-2xl mx-auto leading-relaxed">Many Mumbai borrowers have regained control through a structured settlement. Don't let another recovery call ruin your career or your peace of mind in the Maximum City.</p>
                  <div className="flex flex-col sm:flex-row gap-6 justify-center">
                     <Link href="/contact" className="bg-[#1F5EFF] text-white font-black py-5 px-14 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl uppercase tracking-widest">
                        Free Analysis Now
@@ -499,7 +346,7 @@ export default function MumbaiLoanSettlementPage() {
             </section>
 
             <div className="mt-20 pt-10 border-t border-gray-100 text-center text-gray-400 text-sm italic">
-               <p>Disclaimer: SettleLoans (<Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link>) is a specialized debt consultancy service in Mumbai. We provide legal negotiation and financial advisory; however, the final settlement percentage is at the lender's discretion. Impact on credit scores is inherent to the settlement process. We do not guarantee a specific waiver percentage but strive for the best possible outcome for our clients.</p>
+               <p>Disclaimer: SettleLoans is a specialized debt consultancy service in Mumbai with in-house advocates. Disclosure: <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link> and CredSettle are run by the same team as SettleLoans. We provide legal negotiation and financial advisory; however, the final settlement percentage is at the lender's discretion. Impact on credit scores is inherent to the settlement process. We do not guarantee a specific waiver percentage but strive for the best possible outcome for our clients.</p>
             </div>
 
           </article>

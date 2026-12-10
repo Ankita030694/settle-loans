@@ -167,7 +167,7 @@ export default function RemoveSettledStatusFromCibilClient() {
       question: "What if the bank refuses to accept the remaining balance or issue a closure letter?",
       answer: (
         <p>
-          Under RBI Master Directives on Customer Service and the Fair Practices Code, regulated lending institutions cannot arbitrarily refuse a debtor&apos;s legitimate request to pay off residual dues. If your local branch stalls, you should escalate in writing to the bank&apos;s <strong>Principal Nodal Officer (PNO)</strong>. If unresolved within 30 days, submit a complaint to the <strong>RBI Integrated Ombudsman</strong> under Clause 10 of the CMS portal.
+          Under RBI Master Directives on Customer Service and the Fair Practices Code, regulated lending institutions cannot arbitrarily refuse a debtor&apos;s legitimate request to pay off residual dues. If your local branch stalls, you should escalate in writing to the bank&apos;s <strong>Principal Nodal Officer (PNO)</strong>. If unresolved within 30 days, submit a complaint to the <strong>RBI Integrated Ombudsman</strong> on the CMS portal (cms.rbi.org.in).
         </p>
       )
     },
@@ -285,7 +285,7 @@ export default function RemoveSettledStatusFromCibilClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 19, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -461,7 +461,7 @@ export default function RemoveSettledStatusFromCibilClient() {
                 3. 6-Step Roadmap: Removing 'Settled' Status to 'Closed'
               </h2>
               <p className="text-base leading-relaxed mb-5 text-slate-700">
-                Converting a settled loan into a closed account requires navigating both banking operations and credit bureau dispute frameworks. Follow this rigorously tested 6-step legal protocol to achieve 100% status upgrade:
+                Converting a settled loan into a closed account requires navigating both banking operations and credit bureau dispute frameworks. Follow this 6-step legal protocol to seek a status upgrade:
               </p>
 
               {/* Steps Accordion / Cards */}
@@ -756,7 +756,7 @@ export default function RemoveSettledStatusFromCibilClient() {
                     <tr>
                       <td className="font-bold text-slate-900">Bureau Compliance</td>
                       <td>100% Compliant with RBI Master Directions &amp; Section 21 of CICRA 2005.</td>
-                      <td>Illegal under Indian Penal Code (IPC 420 for fraud) and IT Act Section 66.</td>
+                      <td>Illegal under the Bharatiya Nyaya Sanhita (Section 318(4) BNS, formerly Section 420 IPC, for cheating) and IT Act Section 66.</td>
                     </tr>
                     <tr>
                       <td className="font-bold text-slate-900">Long-term Validity</td>
@@ -811,7 +811,7 @@ export default function RemoveSettledStatusFromCibilClient() {
                   <div className="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Tier 3</div>
                   <h4 className="font-bold text-slate-900 text-base mb-2">RBI Integrated Ombudsman</h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Lodge a complaint on the RBI CMS Portal (<code>cms.rbi.org.in</code>) under Clause 10 for deficiency in credit information reporting.
+                    Lodge a complaint on the RBI CMS Portal (<code>cms.rbi.org.in</code>) for deficiency in credit information reporting.
                   </p>
                 </div>
               </div>
@@ -851,7 +851,7 @@ export default function RemoveSettledStatusFromCibilClient() {
                       1. Open a Fixed Deposit (FD)-Backed Secured Credit Card
                     </h3>
                     <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-                      Apply for an instant secured credit card against a term deposit of ₹25,000 to ₹50,000 (e.g., IDFC FIRST WOW, Kotak 811 Dream Different, or OneCard). Because these cards require zero CIBIL checks or income proof, approval is guaranteed. They report monthly active repayment data to all 4 credit bureaus.
+                      Apply for an instant secured credit card against a term deposit of ₹25,000 to ₹50,000 (e.g., IDFC FIRST WOW, Kotak 811 Dream Different, or OneCard). Because these cards are backed by your deposit, they usually need no CIBIL or income check, so approval is usually straightforward. They report monthly active repayment data to all 4 credit bureaus.
                     </p>
                   </div>
                 </div>
@@ -1142,13 +1142,13 @@ export default function RemoveSettledStatusFromCibilClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>₹0 NDC Guarantee:</strong> We ensure you receive an authentic, verified No Dues Certificate on corporate bank letterhead.
+                    <strong>₹0 NDC Follow-up:</strong> We follow up for an authentic, verified No Dues Certificate on bank letterhead after the final payment.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>RBI Ombudsman Escalation:</strong> Statutory legal recourse under Clause 10 if lenders delay bureau updates beyond 30 days.
+                    <strong>RBI Ombudsman Escalation:</strong> Statutory legal recourse via cms.rbi.org.in if lenders do not resolve bureau update complaints within 30 days.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

@@ -86,120 +86,14 @@ const jsonLdGraph = {
       "headline": "Bank Recovery Agent Calling My Family? Stop Harassment & Legal Rights (RBI Guidelines)",
       "description": "Comprehensive legal and tactical guide on stopping bank recovery agents from calling family, relatives, and friends. Features statutory protections under RBI Master Directions, criminal intimidation provisions, Supreme Court rulings, and emergency grievance templates.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-calling-relatives-friends.jpg",
-      "datePublished": "2026-08-20T11:13:33+05:30",
-      "dateModified": "2026-08-20T11:13:33+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-calling-relatives-friends#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-calling-relatives-friends#service",
-      "name": "SettleLoans - Anti-Harassment & Loan Dispute Resolution",
-      "description": "Specialized legal advisory, anti-harassment protection, RBI Banking Ombudsman escalation, and One-Time Settlement (OTS) negotiation for distressed loan borrowers across India.",
-      "url": "https://www.settleloans.in/recovery-agents-calling-relatives-friends",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-calling-relatives-friends.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "Recovery agents from a private bank started calling my elderly parents and threatening them over my overdue credit card. I reached out to SettleLoans; their legal team issued a cease-and-desist notice under RBI guidelines within 4 hours. The calls stopped permanently, and we settled the card at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "An NBFC recovery team tracked down my sister's phone number from my loan application references and began harassing her. SettleLoans drafted a formal complaint to the Principal Nodal Officer and escalated it to the RBI Ombudsman. The bank issued an unconditional apology and sanctioned an OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Malhotra"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "I was facing extreme mental depression because loan app agents were threatening to make a WhatsApp group of my relatives. SettleLoans stepped in immediately with criminal cyber intimidation notices. They completely shielded my family and closed the debt lawfully.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Outstanding legal support! SettleLoans explained clearly that reference contacts have zero legal liability for loans. They halted third-party harassment and helped me negotiate a dignified one-time settlement with a zero-dues certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -250,7 +144,7 @@ const jsonLdGraph = {
           "name": "How does the RBI Banking Ombudsman penalize banks for recovery agent harassment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under the Reserve Bank - Integrated Ombudsman Scheme, 2021, the Ombudsman can direct the bank to immediately stop all harassment, issue formal apologies, cancel penal charges, and award compensation of up to ₹20 Lakhs for direct loss and up to ₹1 Lakh for mental agony, harassment, and loss of time."
+            "text": "Complaints filed since 1 July 2026 fall under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (cms.rbi.org.in), after you first complain to the bank and wait 30 days. The Ombudsman can direct the bank to stop the harassment, reverse wrongly levied charges, and award compensation within the limits set by the scheme."
           }
         },
         {
@@ -279,21 +173,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

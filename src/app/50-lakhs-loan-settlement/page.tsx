@@ -47,48 +47,11 @@ export default function FiftyLakhsLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/50-lakhs-loan-settlement#article",
                 "headline": "50 Lakhs Loan Settlement: Strategies for High-Value Debt Resolution",
                 "description": "Master the art of settling a 50 lakh loan with expert insights into bank policies, legal frameworks, and negotiation tactics for large debts.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Expert Panel"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/50-lakhs-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/50-lakhs-loan-settlement#product",
-                "name": "50 Lakhs Loan Settlement Consultancy",
-                "description": "Specialized legal and financial advisory for high-value cases of 50 lakhs and above.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "420"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul T." },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "Finding SettleLoans was a miracle for my small business. They handled the bank professionally and settled my 55L debt for a manageable 25L.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Megha J." },
-                        "datePublished": "2024-02-28",
-                        "reviewBody": "The recovery stop was immediate. I was terrified of the calls, but the team stepped in and gave me my peace back.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -274,7 +237,6 @@ export default function FiftyLakhsLoanSettlementPage() {
                         <TableOfContents
                             items={[
                                 { id: "gravity", title: "The 50 Lakhs Gravity" },
-                                { id: "zonal-management", title: "Zonal Management Dynamics" },
                                 { id: "hardship-case", title: "Building a Solid Hardship Case" },
                                 { id: "negotiation-strategy", title: "Advanced Negotiation Tactics" },
                                 { id: "secured-vs-unsecured", title: "Secured vs Unsecured 50L" },
@@ -349,58 +311,7 @@ export default function FiftyLakhsLoanSettlementPage() {
                             <p className="text-lg leading-relaxed mb-6">To rebuild your score after such a large write-off, you should avoid applying for any new loans for at least 24 months. Instead, focus on small 'Secured Credit Cards' backed by fixed deposits. Over time, these small positive entries will dilute the negative impact of the 50 lakh settlement.</p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul T.",
-                                        loc: "Pune",
-                                        type: "MSME Business Loan",
-                                        outcome: "Settled 55L for 25L",
-                                        story: "Finding SettleLoans was a miracle for my small business. After a major contract fell through, I was stuck with a 55 Lakh debt. They handled the bank's zonal office professionally and settled everything for a manageable 25 Lakhs. I can finally breathe again."
-                                    },
-                                    {
-                                        name: "Megha J.",
-                                        loc: "Kolkata",
-                                        type: "Personal & Home Debt",
-                                        outcome: "Immediate Recovery Stop",
-                                        story: "The recovery stop was immediate. I was terrified of the constant calls at my office. The team stepped in the same day I signed up and gave me my peace back. They are like family who stood by me during my toughest year."
-                                    },
-                                    {
-                                        name: "Sameer P.",
-                                        loc: "Indore",
-                                        type: "Business Expansion Debt",
-                                        outcome: "Clean Slate Strategy",
-                                        story: "I was worried about being tagged as a 'Willful Defaulter' for my 50 Lakh expansion loan. SettleLoans created a detailed hardship portfolio that convinced the bank manager of my genuine intent. We settled for 40% and I avoided legal action."
-                                    },
-                                    {
-                                        name: "Deepica G.",
-                                        loc: "Lucknow",
-                                        type: "Healthcare Liability",
-                                        outcome: "Empathetic Resolution",
-                                        story: "Accumulating 48 Lakhs in debt for my daughter's treatment was heart-breaking. When I could no longer pay, SettleLoans negotiated a compassion-based settlement with 100% interest waiver. Truly empathetic professionals who care about the human side."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="documentation-checklist" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">The 10-Step Documentation Checklist for 50 Lakhs Settlement</h2>

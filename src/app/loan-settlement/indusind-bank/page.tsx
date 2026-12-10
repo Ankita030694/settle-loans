@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "IndusInd Bank Loan Settlement | Settle Credit Card & Personal Loans - SettleLoans",
-  description: "Struggling with IndusInd Bank debt? Learn the expert process for IndusInd Bank loan settlement and credit card OTS. Settle for 40-70% less and stop harassment legally.",
+  description: "Struggling with IndusInd Bank debt? Learn the expert process for IndusInd Bank loan settlement and credit card OTS. Understand realistic settlement outcomes and how to stop harassment legally.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/indusind-bank",
   },
@@ -49,63 +49,14 @@ export default function IndusIndBankSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/indusind-bank#service",
-        "name": "IndusInd Bank Loan Settlement Service",
-        "description": "Professional debt negotiation for IndusInd Bank personal loans and credit cards.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "620"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "SettleLoans negotiated my IndusInd Legend credit card debt perfectly. I was under immense pressure, but they managed to get an OTS for 35% of the total amount.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Sharma" },
-            "datePublished": "2024-03-05",
-            "reviewBody": "Excellent legal support for my IndusInd personal loan. The harassment from agents stopped within 48 hours of hiring them. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "They are experts in IndusInd Bank recovery policies. They handled my business loan settlement with a lot of patience and expertise.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/indusind-bank#article",
         "headline": "Ultimate Guide to IndusInd Bank Loan Settlement 2026",
         "description": "Detailed guide on IndusInd Bank settlement policies, credit card OTS, and legal debt negotiation strategies.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-16",
-        "dateModified": "2024-02-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-16",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/indusind-bank#webpage" }
       },
       {
@@ -274,8 +225,7 @@ export default function IndusIndBankSettlementPage() {
                 { id: "negotiation-tactics", title: "Internal Negotiation Tactics" },
                 { id: "common-pitfalls", title: "Avoiding Common Pitfalls" },
                 { id: "required-paperwork", title: "Essential Documentation" },
-                { id: "rbi-guidelines-2026", title: "RBI Guidelines 2026" },
-                { id: "success-stories", title: "Real Success Stories" },
+                { id: "rbi-guidelines-2026", title: "RBI Recovery Rules" },
                 { id: "faqs", title: "Frequently Asked Questions" },
                 { id: "final-advice", title: "Final Strategic Advice" }
               ]}
@@ -483,40 +433,16 @@ export default function IndusIndBankSettlementPage() {
             </section>
 
             <section id="rbi-guidelines-2026" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#1a202c] mb-6">The 2026 RBI Guidelines on Fair Debt Collection</h2>
+              <h2 className="text-3xl font-black text-[#1a202c] mb-6">RBI Rules on Fair Debt Collection (and the 2027 Update)</h2>
               <p className="mb-6">
-                The RBI has significantly tightened the rules in early 2026 regarding debt collection and settlement. Lenders are now forced to provide a clear "Fact Sheet" to the borrower during the loan process and must inform the borrower at least 30 days before initiating any legal attachment. These new rules are designed to prevent "Debt Shaming."
+                RBI&apos;s current recovery rules (circular RBI/2022-23/108 of 12 August 2022) bar lenders and their agents from harassing or publicly humiliating borrowers and from calling before 8 am or after 7 pm. On 6 August 2026 RBI issued final amendment directions on recovery conduct (for example RBI/2026-27/223 for commercial banks), which take effect on 1 January 2027 and add requirements such as recorded recovery calls and certified recovery agents. These rules are designed to prevent "Debt Shaming."
               </p>
               <p className="mb-6">
-                If IndusInd Bank or its agents are using your contact list (which they might have accessed through their mobile app), this is a gross violation of privacy under the 2026 Digital Personal Data Protection Act (DPDP). We leverage these modern legal frameworks to put the bank on the defensive. When the bank knows that you are backed by experts who understand the 2026 laws, their attitude changes from "Commanding" to "Negotiating."
+                If IndusInd Bank or its agents are using your contact list (which they might have accessed through their mobile app), this is a serious violation of your privacy. We leverage these legal frameworks to put the bank on the defensive. When the bank knows that you are backed by experts who understand these rules, their attitude changes from "Commanding" to "Negotiating."
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#1a202c] mb-8">What Our IndusInd Clients Say</h2>
-              <div className="grid gap-6">
-                {[
-                  { name: "Vikram Singh", date: "Feb 10, 2026", text: "SettleLoans negotiated my IndusInd Legend credit card debt perfectly. My outstanding was 8 lakhs with interest, settled for 2.8 lakhs. The constant agent visits stopped the day I joined them.", rating: 5 },
-                  { name: "Priya Sharma", date: "Jan 15, 2026", text: "I lost my job in 2025 and couldn't pay my IndusInd personal loan. The bank was threatening legal action. SettleLoans took over and got me a 4 month payment plan for the settlement amount.", rating: 5 },
-                  { name: "Rajesh Kumar", date: "March 02, 2026", text: "Very professional team. They handled my business loan OTS with IndusInd Bank. They knew the exactly who to talk to in the regional office to get my waiver approved.", rating: 5 }
-                ].map((review, i) => (
-                  <div key={i} className="bg-[#fdf0f1] p-6 rounded-2xl border border-slate-100 shadow-sm">
-                    <div className="flex items-center gap-1 mb-3 text-[#98272A]">
-                      {[...Array(review.rating)].map((_, i) => (
-                        <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                        </svg>
-                      ))}
-                    </div>
-                    <p className="text-[#4a5568] italic mb-4">"{review.text}"</p>
-                    <div className="flex justify-between items-center text-sm">
-                      <span className="font-bold text-[#98272A]">{review.name}</span>
-                      <span className="text-slate-400">{review.date}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black text-[#98272A] mb-12">Frequently Asked Questions</h2>
@@ -526,7 +452,7 @@ export default function IndusIndBankSettlementPage() {
                     { q: "Can IndusInd Bank block my savings account?", a: "Unless they have a specific right of set-off clause as part of the loan agreement, they cannot arbitrarily block your personal savings. However, it is safer to move funds to another bank during the process." },
                     { q: "What is a No Dues Certificate?", a: "It is the most important document in a settlement. It is a formal letter from IndusInd Bank stating that the loan is closed and they have no further claims against you." },
                     { q: "Will SettleLoans talk to the recovery agents for me?", a: "Absolutely. We provide you with a 'Legal Representation Letter' that you can show to any agent who calls or visits. We handle all direct verbal and written communication." },
-                    { q: "How much discount can I expect on a 2 year old debt?", a: "For debts older than 24 months, we have successfully negotiated waivers ranging from 60% to 80% of the total outstanding amount." },
+                    { q: "How much discount can I expect on a 2 year old debt?", a: "Older debts often attract larger waivers, but the amount depends on the bank and your case, and nothing is guaranteed." },
                     { q: "Does IndusInd Bank settle loans that are not in default?", a: "It is very difficult. Banks generally only consider settlement after the borrower has missed at least 3 to 6 payments and the account is classified as an NPA." },
                     { q: "Is the settlement process legal and safe?", a: "Yes, it is a legally recognized contractual agreement between a lender and a borrower. SettleLoans ensures all legal protocols are strictly followed." },
                     { q: "Can I get another loan from IndusInd after settling?", a: "It is unlikely that IndusInd will lend to you again as you will be in their internal negative list. However, other lenders will consider you after some time." },

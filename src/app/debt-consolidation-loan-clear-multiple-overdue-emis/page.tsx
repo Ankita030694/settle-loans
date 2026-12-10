@@ -26,7 +26,6 @@ export default function DebtConsolidationLoanPage() {
     { id: 'eligibility-criteria', title: 'Eligibility Criteria for Consolidation' },
     { id: 'impact-on-co-borrowers', title: 'Impact on Co-Borrowers and Guarantors' },
     { id: 'how-settleloan-helps', title: 'How SettleLoan Can Help' },
-    { id: 'success-stories', title: 'Borrower Success Stories' },
     { id: 'faq', title: 'Frequently Asked Questions' },
   ];
 
@@ -53,7 +52,7 @@ export default function DebtConsolidationLoanPage() {
         "@id": "https://www.settleloans.in/debt-consolidation-loan-clear-multiple-overdue-emis/#article",
         "headline": "Debt Consolidation Loan to Clear Multiple Overdue EMIs",
         "description": "Learn how to use a personal loan consolidation strategy to clear multiple overdue EMIs and restructure your debt in India.",
-        "author": { "@type": "Organization", "name": "SettleLoans", "url": "https://www.settleloans.in/" }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -107,41 +106,6 @@ export default function DebtConsolidationLoanPage() {
             "@type": "Question",
             "name": "How fast can I get a debt consolidation loan approved?",
             "acceptedAnswer": { "@type": "Answer", "text": "Approval can range from 24 hours to a week, depending on the lender, your credit profile, and whether you are opting for an unsecured or secured loan." }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Debt Consolidation Loan Service",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "218"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "reviewBody": "Helped me get a consolidation loan that cleared 4 overdue personal loans. My CIBIL is finally recovering!"
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Priya S." },
-            "reviewBody": "I was drowning in credit card debt. The debt restructuring process seemed complex, but this service made clearing overdue loans with one EMI simple."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "author": { "@type": "Person", "name": "Amit V." },
-            "reviewBody": "Got a personal loan consolidation even with a slightly bad credit score. Highly recommend."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Neha K." },
-            "reviewBody": "Managing one EMI is a lifesaver. Excellent support for debt consolidation and legal advice."
           }
         ]
       }
@@ -458,62 +422,7 @@ export default function DebtConsolidationLoanPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Borrower Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-8">
-                See how other borrowers successfully managed their <strong>personal loan consolidation</strong> to escape the debt trap.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-6">
-                {/* Review Card 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      R
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E] text-lg">Rahul M.</h3>
-                      <div className="flex gap-1">
-                        {[1, 2, 3, 4, 5].map((star) => (
-                          <svg key={star} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-6">"I had 3 credit cards maxed out and 2 personal loans. This strategy helped me get a single consolidation loan that cleared everything. My CIBIL is finally recovering!"</p>
-                  <div className="flex gap-3">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Total Debt: ₹8.5L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">New EMI: ₹18K</span>
-                  </div>
-                </div>
-
-                {/* Review Card 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      P
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E] text-lg">Priya S.</h4>
-                      <div className="flex gap-1">
-                        {[1, 2, 3, 4, 5].map((star) => (
-                          <svg key={star} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                          </svg>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-700 italic mb-6">"I was drowning in debt. The debt restructuring process seemed complex, but getting a LAP to consolidate everything into one EMI saved my family's finances."</p>
-                  <div className="flex gap-3">
-                    <span className="inline-block py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Total Debt: ₹14L</span>
-                    <span className="inline-block py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">New EMI: ₹22K</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

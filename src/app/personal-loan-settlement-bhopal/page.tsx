@@ -117,120 +117,14 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Advocates in Bhopal: Legal Protection, Lok Adalat Representation & RBI OTS Debt Relief",
       "description": "A comprehensive regulatory, civil, and financial roadmap for government employees, educators, commercial traders, and MSME business owners navigating unsecured debt settlement in Bhopal and Madhya Pradesh. Covers RBI compromise settlement circulars, Arera Hills District Court JMFC defenses, DLSA Lok Adalat awards, and 45%–65% principal haircuts.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bhopal.jpg",
-      "datePublished": "2026-08-28T12:00:00+05:30",
-      "dateModified": "2026-08-28T12:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-bhopal#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-bhopal#service",
-      "name": "SettleLoans - Personal Loan Settlement Advocates in Bhopal",
-      "description": "Specialized legal representation and debt settlement advisory for state and central government employees, academic professionals, retail traders, and MSME industrial borrowers dealing with personal loan, credit card, and business credit default in Bhopal and Madhya Pradesh.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-bhopal",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bhopal.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Commercial Complex, Zone-II, Maharana Pratap Nagar",
-        "addressLocality": "Bhopal",
-        "addressRegion": "Madhya Pradesh",
-        "postalCode": "462011",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1890",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dharmendra Saxena"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I work near Vallabh Bhawan in Bhopal. Medical bills caused ₹18.5 Lakhs in loan dues across ICICI and SBI. Recovery agents called my office landline. SettleLoans sent legal notices under the RBI Fair Practices Code. They stopped all office calls in 48 hours. They got an OTS sanction letter for ₹7.8 Lakhs with full No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunil Agrawal"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I run a garment shop in New Market, Bhopal. Business slowdown caused defaults on ₹22 Lakhs in credit lines. SettleLoans took over our case. They defended us at Arera Hills District Court. They won a 58% principal cut through a structured settlement decree.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Prof. Archana Verma"
-          },
-          "datePublished": "2026-05-22",
-          "reviewBody": "Salary delays caused NACH bounces on my ₹11 Lakh personal loan. The NBFC filed a Section 25 PSSA case in JMFC court. SettleLoans represented me at DLSA Lok Adalat. They settled the debt for ₹4.9 Lakhs and ensured ₹0 balance reporting across credit bureaus.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Malviya"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "Our workshop in Govindpura Industrial Area faced cash losses on ₹15 Lakhs in unsecured debt. SettleLoans negotiated directly with the bank's Zonal Stressed Asset Committee. They won a 54% debt waiver with official stamped sanction letters.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -305,34 +199,20 @@ const jsonLdGraph = {
           "name": "What essential forensic checks must be conducted on a bank OTS sanction letter in Bhopal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Before you pay, our advocates verify the letter. It must be on official bank letterhead with CIN. It must state your full name and loan account number. It must list the agreed amount and payment dates. It must confirm withdrawal of all court cases. And it must guarantee a ₹0 No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60."
+            "text": "Before you pay, our advocates verify the letter. It must be on official bank letterhead with CIN. It must state your full name and loan account number. It must list the agreed amount and payment dates. It must confirm withdrawal of all court cases. And it should state that the loan will be closed and a No Dues Certificate issued once the agreed amount is paid."
           }
         },
         {
           "@type": "Question",
-          "name": "What compensation is a bank in Madhya Pradesh liable to pay if it delays the No Dues Certificate beyond 30 days?",
+          "name": "Is a bank in Madhya Pradesh required to issue a No Dues Certificate within 30 days?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of full settlement. If delayed, the bank must pay compensation of ₹5,000 per day directly to the borrower."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -387,11 +267,11 @@ export default function PersonalLoanSettlementBhopalPage() {
     },
     {
       question: "What essential forensic checks must be conducted on a bank OTS sanction letter in Bhopal?",
-      answer: "Before you pay, our advocates verify the letter. It must be on official bank letterhead with CIN. It must state your full name and loan account number. It must list the agreed amount and payment dates. It must confirm withdrawal of all court cases. And it must guarantee a ₹0 No Dues Certificate within 30 days under RBI Circular RBI/2023-24/60."
+      answer: "Before you pay, our advocates verify the letter. It must be on official bank letterhead with CIN. It must state your full name and loan account number. It must list the agreed amount and payment dates. It must confirm withdrawal of all court cases. And it should state that the loan will be closed and a No Dues Certificate issued once the agreed amount is paid."
     },
     {
-      question: "What compensation is a bank in Madhya Pradesh liable to pay if it delays the No Dues Certificate beyond 30 days?",
-      answer: "Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of full settlement. If delayed, the bank must pay compensation of ₹5,000 per day directly to the borrower."
+      question: "Is a bank in Madhya Pradesh required to issue a No Dues Certificate within 30 days?",
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     }
   ];
 
@@ -472,7 +352,7 @@ export default function PersonalLoanSettlementBhopalPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -550,7 +430,7 @@ export default function PersonalLoanSettlementBhopalPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Official No Dues Certificate.</strong> Under RBI Circular RBI/2023-24/60, banks must issue your No Dues Certificate in 30 days. Delays cost ₹5,000 per day.</span>
+                  <span><strong>No Dues Certificate in writing.</strong> For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and closure confirmation, then check your credit report. (RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans.)</span>
                 </li>
               </ul>
             </div>
@@ -920,10 +800,10 @@ export default function PersonalLoanSettlementBhopalPage() {
                 <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
                   <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1F5EFF] font-black text-sm flex items-center justify-center border border-blue-200">6</span>
-                    Remittance &amp; 30-Day ₹0 NDC Delivery Enforcement
+                    Remittance &amp; NDC Follow-Up
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the agreed settlement sum directly into the bank loan account. Enforce delivery of the No Dues Certificate within 30 days under RBI circular RBI/2023-24/60.
+                    Pay the agreed settlement sum directly into the bank loan account. Then follow up in writing for the closure letter or No Dues Certificate. Unsecured loans have no RBI-mandated NDC timeline, so keep the settlement letter and payment proof.
                   </p>
                 </div>
               </div>
@@ -933,7 +813,7 @@ export default function PersonalLoanSettlementBhopalPage() {
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Forensics &amp; NDC Mandate</span>
+                <span>9. Sanction Letter Forensics &amp; NDC</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Sanction Letter Audit &amp; NDC in Bhopal</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
@@ -946,7 +826,7 @@ export default function PersonalLoanSettlementBhopalPage() {
                 <li><strong>Full Liability Release.</strong> It must confirm full loan closure and withdrawal of all pending court cases.</li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate (NDC) within 30 days of full payment. They must update bureau records. If a lender delays beyond 30 days, they must pay ₹5,000 per day in compensation.
+                There is no RBI-mandated timeline for a No Dues Certificate (NDC) on an unsecured personal loan. RBI Circular RBI/2023-24/60 applies to secured loans: lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report once the lender updates it.
               </p>
             </section>
 
@@ -1097,7 +977,7 @@ export default function PersonalLoanSettlementBhopalPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Recovery Harassment &amp; Excessive NACH Charges
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Recovery Harassment &amp; Excessive NACH Charges
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1222,7 +1102,7 @@ export default function PersonalLoanSettlementBhopalPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ debt settlement cases across HDFC Bank, ICICI Bank, Axis Bank, State Bank of India, Bajaj Finance, and Aditya Birla Capital. He handles court defense under Section 138 and Section 25 PSSA. He guides borrowers under RBI Master Directions.
+                Ashish has led debt settlement cases across HDFC Bank, ICICI Bank, Axis Bank, State Bank of India, Bajaj Finance, and Aditya Birla Capital. He handles court defense under Section 138 and Section 25 PSSA. He guides borrowers under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1290,7 +1170,7 @@ export default function PersonalLoanSettlementBhopalPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed NDC.</strong> We track your case until you receive your No Dues Certificate and clean bureau records.
+                    <strong>NDC follow-up.</strong> We track your case until you receive your No Dues Certificate and the bureau records are updated.
                   </span>
                 </li>
               </ul>

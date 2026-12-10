@@ -37,10 +37,10 @@ export default function DebtProgramComparisonPage() {
         "@id": "https://www.settleloans.in/compare-different-debt-management-and-settlement-programs-available-to-indian-consumers#article",
         "headline": "Comparing Debt Relief in India: Settlement, Consolidation, and Restructuring Explained",
         "description": "Exhaustive comparison of Indian debt management programs. Learn about CIBIL impact, costs, and timelines for each option.",
-        "author": { "@type": "Organization", "name": "SettleLoans Financial Research", "url": "https://www.settleloans.in" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" } },
-        "datePublished": "2024-03-19",
-        "dateModified": "2024-03-19",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/compare-different-debt-management-and-settlement-programs-available-to-indian-consumers#webpage" }
       },
       {
@@ -59,33 +59,6 @@ export default function DebtProgramComparisonPage() {
           { "@type": "Question", "name": "Is credit counseling beneficial for Indian consumers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, credit counseling helps you budget, manage cash flow, and understand your legal rights, often preventing the need for more drastic measures like settlement." } },
           { "@type": "Question", "name": "Can I settle my credit card debt through these programs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, credit card debt is unsecured and is one of the most common types of debt settled in India, often with high haircuts due to the high interest rates involved." } },
           { "@type": "Question", "name": "What happens if I stop paying EMIs during a settlement program?", "acceptedAnswer": { "@type": "Answer", "text": "Stopping EMIs is often a tactical move to show financial hardship, but it leads to negative CIBIL reporting and recovery calls until the settlement is finalized." } }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/compare-different-debt-management-and-settlement-programs-available-to-indian-consumers#product",
-        "name": "Debt Program Comparison & Settlement Services",
-        "description": "Expert comparison and guidance on all debt management and settlement programs available to Indian consumers.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "920"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun P." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "I was confused between consolidation and settlement. SettleLoans explained everything patiently and helped me choose the right path. Saved over 60% of my outstanding debt.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meena R." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "The comparison guide on this page is the best I have found. It gave me clarity I couldn't find anywhere else. SettleLoans is truly a life saver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
         ]
       }
     ]
@@ -161,9 +134,7 @@ export default function DebtProgramComparisonPage() {
                         { id: "gender-debt-challenges", title: "Women & Debt Relief" },
                         { id: "advanced-cibil-repair", title: "Credit Rebuilding" },
                         { id: "legal-framework", title: "Legal & Scam Alerts" },
-                        { id: "success-stories", title: "Real Stories of Freedom" },
-                         { id: "success-stories", title: "Real Stories of Freedom" },
-                         { id: "faqs", title: "Comprehensive FAQ" }
+                        { id: "faqs", title: "Comprehensive FAQ" }
                     ]}
                  />
              </div>
@@ -210,7 +181,7 @@ export default function DebtProgramComparisonPage() {
                     <div className="p-10 bg-white border-t-8 border-t-[#1F5EFF] rounded-3xl shadow-xl">
                         <h3 className="font-black uppercase text-[#1F5EFF] text-sm mb-6 pb-2 border-b border-gray-100">Why Settle?</h3>
                         <ul className="space-y-4 text-sm font-bold opacity-75">
-                            <li className="flex gap-2"><span>-</span> Massive discount (up to 70% off principal)</li>
+                            <li className="flex gap-2"><span>-</span> Possible large discount (amount depends on the lender and your case)</li>
                             <li className="flex gap-2"><span>-</span> Immediate cessation of legal threats</li>
                             <li className="flex gap-2"><span>-</span> stops the cycle of growing interest</li>
                             <li className="flex gap-2"><span>-</span> Finality: One payment and you are done</li>
@@ -563,58 +534,7 @@ export default function DebtProgramComparisonPage() {
                 </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Arjun P.",
-                    loc: "Mumbai",
-                    type: "Multiple Loans",
-                    outcome: "Saved 62% via Settlement",
-                    story: "I was confused between consolidation and settlement for months. SettleLoans walked me through every option. We settled my NBFC loans and saved over 62% of the outstanding. Their guidance changed my life."
-                  },
-                  {
-                    name: "Meena R.",
-                    loc: "Bangalore",
-                    type: "Credit Card Debt",
-                    outcome: "Debt Resolved in 8 Months",
-                    story: "This comparison guide was eye-opening. I learned that my situation needed settlement, not consolidation. SettleLoans handled my three credit cards and I am now completely free. I cannot thank them enough."
-                  },
-                  {
-                    name: "Suresh T.",
-                    loc: "Hyderabad",
-                    type: "Business & Personal Loans",
-                    outcome: "40% Haircut Achieved",
-                    story: "My business failed and I had both business and personal loans. SettleLoans knew exactly which program applied to which loan. They negotiated separately and got me a great deal. Professional and compassionate."
-                  },
-                  {
-                    name: "Kavitha N.",
-                    loc: "Chennai",
-                    type: "NBFC App Loans",
-                    outcome: "Cleared for 30% of Outstanding",
-                    story: "App loan companies were harassing me day and night. SettleLoans stopped the calls immediately and settled my 5 app loans for just 30% of the total outstanding. I finally have peace of mind."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 uppercase tracking-tighter text-center">Frequently Asked Questions</h2>

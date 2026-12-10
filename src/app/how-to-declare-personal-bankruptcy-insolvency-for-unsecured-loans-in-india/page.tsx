@@ -35,8 +35,8 @@ export default function PersonalBankruptcyIndia() {
         "@type": "Article",
         "headline": "How to Declare Personal Bankruptcy for Unsecured Loans in India",
         "description": "A comprehensive guide to filing for individual insolvency under IBC in India for unsecured loans.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": { "@type": "Organization", "name": "SettleLoans", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" } },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/how-to-declare-personal-bankruptcy-insolvency-for-unsecured-loans-in-india" }
       },
       {
@@ -93,44 +93,6 @@ export default function PersonalBankruptcyIndia() {
             "acceptedAnswer": { "@type": "Answer", "text": "You must apply to the Debt Recovery Tribunal (DRT), and pay the requisite fees. It is highly advised to consult a legal expert before filing." }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "name": "Personal Debt Relief & Settlement Consulting",
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Expert legal negotiation and debt settlement services in India, helping individuals avoid the extreme step of bankruptcy.",
-        "brand": { "@type": "Brand", "name": "SettleLoans" },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1248"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Rakesh M." },
-            "reviewBody": "I was about to file for bankruptcy due to massive unsecured app loans. SettleLoan stepped in and negotiated a settlement instead. I saved my dignity and avoided court."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Sonia V." },
-            "reviewBody": "Excellent alternative to insolvency! My ₹12 Lakh debt was consolidated and settled for ₹4.5 Lakhs. No legal stigma attached."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "author": { "@type": "Person", "name": "Vikas S." },
-            "reviewBody": "The lawyers explained why bankruptcy is a trap in India. They handled my creditors, and I am now debt-free without losing my home."
-          },
-          {
-            "@type": "Review",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "author": { "@type": "Person", "name": "Anil P." },
-            "reviewBody": "Very professional. Kept me safe from recovery agents while we avoided the complex IBC process entirely."
-          }
-        ]
       }
     ]
   };
@@ -142,7 +104,6 @@ export default function PersonalBankruptcyIndia() {
     { id: "individual-insolvency-process", title: "Step-by-Step Individual Insolvency Process" },
     { id: "stigma-and-consequences", title: "The Severe Stigma & Consequences of Bankruptcy" },
     { id: "settlement-vs-bankruptcy", title: "Why Settlement is Often Better Than Bankruptcy" },
-    { id: "success-stories", title: "Real Success Stories" },
     { id: "faq", title: "Frequently Asked Questions" }
   ];
 
@@ -384,33 +345,7 @@ export default function PersonalBankruptcyIndia() {
               </ul>
             </div>
 
-            <div id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Real Success Stories: Settlement Instead of Bankruptcy</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { name: "Rakesh M.", amount: "₹15 Lakhs", settled: "₹4.2 Lakhs", review: "I was about to file for bankruptcy due to massive unsecured app loans. SettleLoan stepped in and negotiated a settlement instead. I saved my dignity and avoided court." },
-                  { name: "Sonia V.", amount: "₹12 Lakhs", settled: "₹4.5 Lakhs", review: "Excellent alternative to insolvency! My debt was consolidated and settled for a fraction of the cost. No legal stigma attached." }
-                ].map((testimonial, i) => (
-                  <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                    <div className="flex items-center justify-between mb-6">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                        {testimonial.name.charAt(0)}
-                      </div>
-                      <div className="flex gap-1">
-                        {[1, 2, 3, 4, 5].map((star) => (
-                          <Star key={star} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                        ))}
-                      </div>
-                    </div>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 text-xs font-bold">Debt: {testimonial.amount}</span>
-                      <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 text-xs font-bold">Settled: {testimonial.settled}</span>
-                    </div>
-                    <p className="text-gray-700 text-sm leading-relaxed italic">"{testimonial.review}"</p>
-                  </div>
-                ))}
-              </div>
-            </div>
+            
 
             <div id="faq" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Frequently Asked Questions</h2>

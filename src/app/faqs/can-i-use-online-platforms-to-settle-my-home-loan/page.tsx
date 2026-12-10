@@ -57,21 +57,11 @@ export default function HomeLoanOnlineSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/can-i-use-online-platforms-to-settle-my-home-loan#article",
                 "headline": "Can I Use Online Platforms to Settle My Home Loan?",
                 "description": "The definitive guide to navigating the digital landscape of housing loan defaults, SARFAESI defense, and E-mediation in India.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-06-25",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -158,37 +148,6 @@ export default function HomeLoanOnlineSettlementPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/can-i-use-online-platforms-to-settle-my-home-loan#service",
-                "name": "Home Loan Resolution Service",
-                "description": "Professional assistance for home loan settlement, SARFAESI defense, and digital mediation with Indian banks.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sandeep Kumar" },
-                        "datePublished": "2024-11-15",
-                        "reviewBody": "SettleLoans saved my home from auction after an HDFC notice. Their digital representation was flawless and very fast.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Iyer" },
-                        "datePublished": "2024-12-05",
-                        "reviewBody": "Faced SARFAESI from SBI. The online legal help filed a stay and negotiated a great settlement for me. Truly professional.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -254,7 +213,6 @@ export default function HomeLoanOnlineSettlementPage() {
                     <aside className="hidden lg:block w-1/5 min-w-[240px] relative">
                         <TableOfContents
                             items={[
-                                { id: "introduction", title: "Home Loan Complexity" },
                                 { id: "secured-challenge", title: "The Secured Debt Challenge" },
                                 { id: "sarfaesi-rights", title: "SARFAESI & Digital Rights" },
                                 { id: "pdt-role", title: "Digital Defense in DRT" },
@@ -275,24 +233,7 @@ export default function HomeLoanOnlineSettlementPage() {
 
                         <CompanyComparison />
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Rajesh K.",
-                                    loc: "Gurgaon",
-                                    loan: "Home Loan: ₹75L",
-                                    res: "Property Saved",
-                                    story: "I was facing an auction notice for my flat in Gurgaon. SettleLoans stepped in and negotiated a settlement that saved my home. Their online platform made the complex legal process simple."
-                                },
-                                {
-                                    name: "Meera Nair",
-                                    loc: "Pune",
-                                    loan: "Bank of Baroda HL: ₹40L",
-                                    res: "50% Waiver",
-                                    story: "Dealing with home loan debt is terrifying. The team at SettleLoans was empathetic and professional. They handled the bank's legal department and got me a 50% waiver on my total outstanding."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="digital-transformation" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -580,7 +521,7 @@ export default function HomeLoanOnlineSettlementPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Save Your Home Today</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                                    Join 1,840+ families who have successfully navigated home loan settlements with SettleLoans. Start your digital defense now.
+                                    Talk to SettleLoans about your home loan situation. Start your digital defense now.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Start Digital Assessment

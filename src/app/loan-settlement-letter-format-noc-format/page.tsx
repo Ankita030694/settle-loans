@@ -47,48 +47,11 @@ export default function LoanSettlementLetterNOCPage() {
         "@id": "https://www.settleloans.in/loan-settlement-letter-format-noc-format#article",
         "headline": "Professional Loan Settlement Letter Format and NOC Format: The Ultimate Documentation Guide 2026",
         "description": "Master the art of debt resolution documentation. This guide provides legal notice formats, bank offer verification steps, and mandatory NOC issuance rules for borrowers.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Documentation Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-27",
-        "dateModified": "2026-03-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-letter-format-noc-format#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-letter-format-noc-format#product",
-        "name": "Loan Settlement Document Verification & Recovery Support",
-        "description": "Legal assistance in drafting loan settlement letters and verifying the authenticity of bank-issued NOCs and offer letters.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1940"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas S." },
-            "datePublished": "2026-01-15",
-            "reviewBody": "Almost paid an agent after receiving a fake settlement letter. Using the verification guide here, I realized the URN was missing. SettleLoans saved me from losing 2 lakhs.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Preeti G." },
-            "datePublished": "2026-02-28",
-            "reviewBody": "The NOC format provided here helped me clear my records with HDFC. I used the RBI 7-day rule mentioned to push the branch manager. Highly recommended for any borrower.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -244,7 +207,6 @@ export default function LoanSettlementLetterNOCPage() {
                 { id: "rbi-rules-2026", title: "RBI Guidelines 2026" },
                 { id: "missing-noc-process", title: "If NOC is Delayed" },
                 { id: "settleloans-support", title: "How SettleLoans Helps" },
-                { id: "review-snippets-section", title: "User Testimonials" },
                 { id: "faqs-section", title: "Common Questions" }
               ]}
             />
@@ -457,31 +419,7 @@ export default function LoanSettlementLetterNOCPage() {
               </div>
             </section>
 
-            <section id="review-snippets-section" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Documentation Victory Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { name: "Vikas S.", loc: "Pune", type: "Fraudulent Offer", story: "An agent sent me an offer on WhatsApp. I was about to pay but used the SettleLoans checklist. Found out it was a fake letterhead. Real bank offer came 10 days later with a 30% lower amount!" },
-                  { name: "Preeti G.", loc: "Kolkata", type: "Delayed NOC", story: "I paid HDFC 1.5 Lakh for settlement. For 2 months, they didn't give me the NOC. Used the draft format and the 7-day rule mentioned here, and got the head office to issue it in 48 hours." },
-                  { name: "Arjun K.", loc: "Delhi", type: "CIBIL Dispute", story: "My settlement was done but CIBIL showed it as unpaid. The standard NOC format here was easy to fill and upload to CIBIL dispute. My record is now clear." },
-                  { name: "Nisha D.", loc: "Indore", type: "NOC Verification", story: "I didn't know the difference between a settlement letter and NOC. This guide saved me from paying twice. Thank you for the templates." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-shadow">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section className="mb-16">
               <h2 className="text-3xl font-black text-[#2E2E2E] mb-6">Conclusion: Documentation is Your Financial Armor</h2>
@@ -589,7 +527,7 @@ export default function LoanSettlementLetterNOCPage() {
         <section className="w-full bg-[#1F5EFF] py-16 px-4">
           <div className="max-w-4xl mx-auto text-center text-white">
             <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Settlement is Done Only When the NOC is in Hand</h2>
-            <p className="text-xl opacity-90 mb-10">Protect your payments and secure your legal future. Join 40,000+ borrowers who used SettleLoans for airtight documentation.</p>
+            <p className="text-xl opacity-90 mb-10">Protect your payments and secure your legal future with clear, written settlement documentation.</p>
             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-xl hover:scale-105 transition-all shadow-2xl text-xl">
               Get Professional Templates
             </Link>

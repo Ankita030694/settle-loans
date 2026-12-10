@@ -53,42 +53,11 @@ export default function EducationLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-education-loan-settlement#article",
                 "headline": "Best Lawyer for Education Loan Settlement: Navigating Student Debt and One-Time Settlements in India",
                 "description": "Comprehensive legal guide on education loan defaults, RBI moratorium rules, and successful settlement strategies for students and parents.",
-                "author": { "@type": "Organization", "name": "SettleLoans Academic Legal Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-education-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-education-loan-settlement#product",
-                "name": "Education Loan Legal Defence & Advisory",
-                "description": "Professional legal services for student loan restructuring, settlement negotiations, and harassment protection.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2180"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun S." },
-                        "datePublished": "2024-01-25",
-                        "reviewBody": "SettleLoans helped me resolve my MBA loan after a career setback. They negotiated a manageable OTS that saved my family's future.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sana W." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "I was facing harassment from recovery agents for my daughter's education loan. One legal notice from SettleLoans stopped it all.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -125,7 +94,6 @@ export default function EducationLoanSettlementPage() {
         { id: "collateral-secured", title: "Secured vs Unsecured" },
         { id: "cibil-recovery", title: "CIBIL Rehabilitation" },
         { id: "why-expert", title: "The Lawyer Advantage" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "comprehensive-faq", title: "Education Debt FAQs" }
     ];
 
@@ -238,7 +206,7 @@ export default function EducationLoanSettlementPage() {
                                 Why would a bank like SBI or Axis accept 40% of what you owe? The answer lies in the 'Cost of Recovery'. Litigation in India is slow and expensive. For an education loan, there is often no physical asset to repossess (unless it's a high-value secured loan).
                             </p>
                             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                                If the student is unemployed and the parents are retired, the bank knows that 'Attachment of Salary' or 'Auction of House' is a long and socially sensitive battle. By settling, the bank gets guaranteed cash today and avoids the 'Provisioning' hit on their balance sheet. We use this financial math to secure deep discounts for our clients.
+                                If the student is unemployed and the parents are retired, the bank knows that 'Attachment of Salary' or 'Auction of House' is a long and socially sensitive battle. By settling, the bank gets cash today and avoids the 'Provisioning' hit on their balance sheet. We use this financial math to negotiate discounts for our clients, though the final amount depends on the bank and the case.
                             </p>
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
                                 <div className="p-8 bg-blue-50 rounded-3xl border border-blue-100 shadow-sm">
@@ -270,7 +238,7 @@ export default function EducationLoanSettlementPage() {
                                     <span><strong>Standard Hours:</strong> Calls and visits are restricted between 7 AM and 7 PM only.</span>
                                 </li>
                                 <li className="flex gap-4 p-4 bg-gray-50 rounded-xl border-l-4 border-red-500">
-                                    <span><strong>Police Intervention:</strong> Debt is a civil matter. If an agent threatens you with 'Police Action' or 'Jail', they are committing criminal intimidation under Section 506 of IPC.</span>
+                                    <span><strong>Police Intervention:</strong> Debt is a civil matter. If an agent threatens you with 'Police Action' or 'Jail', they may be committing criminal intimidation under Section 351 BNS (formerly Section 506 IPC).</span>
                                 </li>
                             </ul>
                         </section>
@@ -355,60 +323,7 @@ export default function EducationLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Real Impact: Success Stories in Education Loan Settlement
-                            </h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Arjun S.",
-                                        loc: "Bangalore",
-                                        type: "International MBA Loan",
-                                        outcome: "45% OTS Secured",
-                                        story: "After a layoff in the US, I couldn't pay my 60 Lakh loan. SettleLoans identified that the bank had miscalculated the CSIS subsidy and used that to negotiate a massive discount."
-                                    },
-                                    {
-                                        name: "Sana W.",
-                                        loc: "Lucknow",
-                                        type: "Medical Degree Loan",
-                                        outcome: "Home Auction Stopped",
-                                        story: "The bank issued a SARFAESI notice for my parent's house. SettleLoans moved the DRT within 48 hours and got a stay. We eventually settled the loan for a manageable lump sum."
-                                    },
-                                    {
-                                        name: "Vikrant K.",
-                                        loc: "Delhi",
-                                        type: "Engineering Loan Default",
-                                        outcome: "Harassment Ceased",
-                                        story: "Recovery agents were calling my office and relatives. One legal notice from SettleLoans stopped all calls immediately. We later reached a 50% discount settlement."
-                                    },
-                                    {
-                                        name: "Meera D.",
-                                        loc: "Hyderabad",
-                                        type: "Parent Co-Applicant",
-                                        outcome: "Credit Score Protected",
-                                        story: "I am a retired teacher and was a co-applicant for my son. SettleLoans negotiated a settlement that kept my pension account out of the bank's reach and resolved the debt."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

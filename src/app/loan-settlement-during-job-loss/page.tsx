@@ -47,48 +47,11 @@ export default function LoanSettlementJobLossPage() {
         "@id": "https://www.settleloans.in/loan-settlement-during-job-loss#article",
         "headline": "How to Navigate Loan Settlement and EMI Relief After Job Loss",
         "description": "Expert advice on managing bank debts during unemployment, including restructuring options and legal rights against recovery harassment.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-29",
-        "dateModified": "2024-03-29",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-11-11",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-during-job-loss#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-during-job-loss#product",
-        "name": "Unemployment Debt Settlement Consultation",
-        "description": "Professional negotiation with banks for people who have lost their jobs and cannot pay loan EMIs.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1320"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul M." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Lost my IT job during the layoffs. SettleLoans helped me negotiate a settlement with two banks. They really understood my situation.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Surbhi G." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "Excellent service. They stopped the recovery calls immediately after my company shut down. I am finally debt free.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -192,7 +155,6 @@ export default function LoanSettlementJobLossPage() {
     { id: "negotiation-strategy", title: "How to Talk to Banks" },
     { id: "credit-score-impact", title: "Managing Your CIBIL" },
     { id: "credit-rebuild-deep", title: "Rebuilding Your Future" },
-    { id: "success-stories", title: "Real Stories of Freedom" },
     { id: "faqs", title: "Common Questions" }
   ];
 
@@ -365,7 +327,7 @@ export default function LoanSettlementJobLossPage() {
               </p>
               <div className="bg-blue-50 p-8 rounded-2xl border border-blue-100 flex flex-col gap-4 mb-8">
                 <h3 className="text-xl font-bold">The Settlement Math</h3>
-                <p className="text-sm opacity-80">In a job loss scenario, if you can prove you have no income and no immediate prospects, banks are often willing to settle for 30% to 50% of the total outstanding amount. This means if you owe 10 lakhs, you could potentially close the account for 3 to 4 lakhs.</p>
+                <p className="text-sm opacity-80">In a job loss scenario, if you can prove you have no income and no immediate prospects, banks are often willing to settle for 30% to 50% of the total outstanding amount. This means if you owe 10 lakhs, you could potentially close the account for 3 to 5 lakhs. These are ranges we often see, not promises; the final amount depends on the bank and your case.</p>
                 <p className="text-sm font-bold text-[#1F5EFF]">This stops the interest, stops the calls, and provides you with the mental freedom to restart your professional life from a clean slate.</p>
               </div>
             </section>
@@ -480,33 +442,7 @@ export default function LoanSettlementJobLossPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black mb-12 text-center">Real Stories of Recovery</h2>
-              <div className="grid md:grid-cols-1 gap-8">
-                {[
-                  { name: "Rahul M.", loc: "Bangalore", outcome: "Settled for 60% discount", story: "My tech startup shut down overnight. I had three credit cards with high limits. SettleLoans took over the calls and negotiated a settlement that I could pay from my PF. I am now at a new company and debt free." },
-                  { name: "Anjali P.", loc: "Hyderabad", outcome: "EMI Restructured for 1 year", story: "I was laid off during the retail slump. SettleLoans helped me get a 6 month EMI holiday through a formal restructuring plan. It gave me the time I needed to find a better role." },
-                  { name: "Suresh V.", loc: "Mumbai", outcome: "Harassment stopped in 24 hours", story: "The recovery agents were calling my parents and threatening them. SettleLoans stepped in and the calls stopped the very next morning. It was like magic." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-10 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-6">
-                      <div className="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-4 text-xl">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-xl">{review.name}</h3>
-                        <p className="text-sm text-gray-500">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-lg">★★★★★</div>
-                    </div>
-                    <div className="mb-6 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter inline-block">
-                      <span className="text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-gray-600 italic leading-relaxed text-lg">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black mb-10">Frequently Asked Questions</h2>

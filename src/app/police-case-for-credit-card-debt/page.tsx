@@ -47,41 +47,11 @@ export default function PoliceCaseCardDebtPage() {
                 "@id": "https://www.settleloans.in/police-case-for-credit-card-debt#article",
                 "headline": "Can Banks File a Police Case for Credit Card Debt? Know the Truth",
                 "description": "Exposing the illegal threats of police action for credit card default and empowering borrowers with RBI guidelines.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/police-case-for-credit-card-debt#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/police-case-for-credit-card-debt#product",
-                "name": "Credit Card Settlement Services",
-                "description": "Expert negotiation with banks to settle credit card dues and stop harassment legally.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1100"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera G." },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "Recovery agents threatened to bring the police to my house. SettleLoans stepped in, showed me the law, and settled my 5 lakh debt for just 1.5 lakhs. Highly recommend!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -145,7 +115,7 @@ export default function PoliceCaseCardDebtPage() {
                     },
                     {
                         "@type": "Question",
-                        "name": "What is Section 503 of IPC?",
+                        "name": "What is Section 351(1) BNS (formerly Section 503 IPC)?",
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "It's the law against Criminal Intimidation. If a recovery agent threatens you with injury to reputation or property, you can file an FIR against THEM under this section."
@@ -218,7 +188,7 @@ export default function PoliceCaseCardDebtPage() {
                         <TableOfContents items={[
                             { id: "fraud-vs-default", title: "Fraud vs. Civil Default" },
                             { id: "criminal-intimidation", title: "Police & Recovery Agents" },
-                            { id: "fighting-back", title: "Fighting Back (IPC 503/506)" },
+                            { id: "fighting-back", title: "Fighting Back (BNS 351, formerly IPC 503/506)" },
                             { id: "vicarious-liability", title: "Bank Liability" },
                             { id: "pss-act", title: "NACH/ECS Bounce" },
                             { id: "mental-health", title: "Mental Health Support" },
@@ -241,7 +211,7 @@ export default function PoliceCaseCardDebtPage() {
                                     One of the most terrifying threats a credit card defaulter hears is: "We are filing a police case against you for cheating." But in the eyes of Indian law, <strong>defaulting on a credit card is NOT a crime.</strong> It is a civil dispute arising from a breach of contract between the cardholder and the bank.
                                 </p>
                                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6">
-                                    A <strong>Police Case (FIR)</strong> can only be filed if there is evidence of <strong>Fraud or Cheating (Section 420 IPC)</strong>. This happens only if you took the card with a deliberate intention to never pay, provided fake identity documents, or committed some form of identity theft. If you used the card honestly but can no longer pay due to financial hardship, it is a purely civil matter.
+                                    A <strong>Police Case (FIR)</strong> can only be filed if there is evidence of <strong>Fraud or Cheating (Section 318(4) BNS (formerly Section 420 IPC))</strong>. This happens only if you took the card with a deliberate intention to never pay, provided fake identity documents, or committed some form of identity theft. If you used the card honestly but can no longer pay due to financial hardship, it is a purely civil matter.
                                 </p>
                                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
                                     The bank's legal remedy is a civil recovery suit, not a criminal prosecution. Don't let agents trick you into thinking otherwise.
@@ -267,16 +237,16 @@ export default function PoliceCaseCardDebtPage() {
             <LoanSettlementAssessmentFunnel />
 
                         <section id="fighting-back" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Turning the Tables: IPC Sections 503 & 506</h2>
+                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Turning the Tables: Sections 351(1) & 351(2) BNS (formerly IPC Sections 503 & 506)</h2>
                             <p className="text-lg leading-relaxed mb-6">
                                 If a recovery agent crosses the line into threats, abuse, or physical intimidation, <strong>they are the ones committing a crime.</strong> You have the legal right to file a police complaint against the agent and the bank.
                             </p>
                             <div className="bg-blue-50 p-8 rounded-2xl border border-blue-200 mb-8">
                                 <h3 className="text-xl font-bold text-blue-900 mb-4">Your Legal Weapons:</h3>
                                 <ul className="space-y-4 text-sm text-blue-800">
-                                    <li>• <strong>Section 503 IPC (Criminal Intimidation):</strong> Applies when someone threatens to injure your person, reputation, or property.</li>
-                                    <li>• <strong>Section 506 IPC:</strong> Punishment for criminal intimidation (up to 2 years imprisonment).</li>
-                                    <li>• <strong>Section 509 IPC:</strong> Defending the modesty of women against verbal abuse.</li>
+                                    <li>• <strong>Section 351(1) BNS (formerly Section 503 IPC) (Criminal Intimidation):</strong> Applies when someone threatens to injure your person, reputation, or property.</li>
+                                    <li>• <strong>Section 351(2) BNS (formerly Section 506 IPC):</strong> Punishment for criminal intimidation (up to 2 years imprisonment).</li>
+                                    <li>• <strong>Section 79 BNS (formerly Section 509 IPC):</strong> Defending the modesty of women against verbal abuse.</li>
                                 </ul>
                             </div>
                         </section>
@@ -358,44 +328,7 @@ export default function PoliceCaseCardDebtPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Stories of Legal Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Meera G.",
-                                        loc: "Pune",
-                                        type: "Credit Card Debt",
-                                        outcome: "Settled for 70% Less",
-                                        story: "Recovery agents threatened to bring the police to my house for my overdue 5 lakh bill. SettleLoans stepped in, showed me the law, and settled the debt for just 1.5 lakhs. Highly recommend!"
-                                    },
-                                    {
-                                        name: "Rahul K.",
-                                        loc: "Delhi",
-                                        type: "Multiple Credit Cards",
-                                        outcome: "Harassment Ceased Immediately",
-                                        story: "The bank was calling my HR and family members. SettleLoans sent a formal legal rebuttal, and the calls stopped within 24 hours. They are my lifesavers."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase text-center">Frequently Asked Questions</h2>
@@ -408,7 +341,7 @@ export default function PoliceCaseCardDebtPage() {
                                     { q: "Can an agent call my HR or manager?", a: "Absolutely not. Contacting your employer is a gross violation of privacy and RBI guidelines. You can sue the bank for defamation if this happens." },
                                     { q: "Is a WhatsApp message a valid legal summons?", a: "A genuine summons will be a PDF from a court portal with a case number, not a typed text message with threats. Always look for the Case Number and verify it on the e-Courts portal." },
                                     { q: "What happens if I ignore a Section 25 PSS Act notice?", a: "Ignoring it allows the bank to file a criminal case in court. A Magistrate may then issue a summons. It is always better to reply via a lawyer and offer to settle." },
-                                    { q: "What is Section 503 of IPC?", a: "It's the law against Criminal Intimidation. If a recovery agent threatens you with injury to reputation or property, you can file an FIR against THEM under this section." },
+                                    { q: "What is Section 351(1) BNS (formerly Section 503 IPC)?", a: "It's the law against Criminal Intimidation. If a recovery agent threatens you with injury to reputation or property, you can file an FIR against THEM under this section." },
                                     { q: "Will my credit score ever recover after a settlement?", a: "Yes. Once settled, your score will dip. But if you take a small gold loan or a secured card and pay regularly, your score will improve within 12-18 months." },
                                     { q: "Can SettleLoans help me file a counter-case against agents?", a: "Yes. If harassment is severe, we help you draft formal complaints to the police and the RBI, putting the bank on the defensive and facilitating a better settlement." }
                                 ].map((faq, i) => (
@@ -453,7 +386,7 @@ export default function PoliceCaseCardDebtPage() {
                             <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm">
                                 <div className="text-sm font-black uppercase tracking-wider text-[#747474] mb-4 border-b border-[#DEDEDE] pb-2 text-center">Related Support</div>
                                 <ul className="space-y-4 text-sm font-bold">
-                                    <li><Link href="/can-i-go-to-jail-for-loan-default-in-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Jail for Loan Default?</Link></li>
+                                    <li><Link href="/can-i-go-to-jail-for-loan-default" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Jail for Loan Default?</Link></li>
                                     <li><Link href="/bank-arbitration-notice-loan" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Arbitration Notices</Link></li>
                                     <li><Link href="/recovery-agents-threatening-me-what-to-do" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors"><span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF]"></span>Threatened by Agents?</Link></li>
                                 </ul>

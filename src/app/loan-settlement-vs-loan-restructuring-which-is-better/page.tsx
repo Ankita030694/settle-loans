@@ -33,76 +33,13 @@ export default function LoanRestructuringVsSettlement() {
         "@type": "Article",
         "headline": "Loan Restructuring vs. Loan Settlement: Which is the Better Option in India?",
         "description": "A stark comparative analysis of loan restructuring vs settlement. Discover how to convert personal loan to EMI, RBI loan restructuring guidelines, and decide which is better settlement or restructuring.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
-        "datePublished": "2026-07-21T00:00:00+05:30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-21",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/loan-settlement-vs-loan-restructuring-which-is-better"
         }
-      },
-      {
-        "@type": "Product",
-        "name": "SettleLoans Debt Relief & Restructuring Consultation",
-        "description": "Expert financial consultation to help you decide between loan restructuring vs settlement in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "bestRating": "5",
-          "worstRating": "1",
-          "ratingCount": "1432"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajiv Sharma" },
-            "datePublished": "2026-06-15",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I was confused about loan restructuring vs settlement after losing my job. SettleLoans explained the long-term math and helped me negotiate a one-time settlement that saved me lakhs. Highly recommended!"
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya Desai" },
-            "datePublished": "2026-05-22",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "My credit cards were maxed out. I didn't know how to convert personal loan to EMI affordably. The experts here gave me a clear cash flow matrix and guided me through RBI loan restructuring guidelines. It changed my life."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2026-07-02",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "If you are wondering which is better settlement or restructuring, look no further. The team helped me extend my tenure legally under the RBI guidelines without completely ruining my CIBIL score."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya Menon" },
-            "datePublished": "2026-04-10",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-            "reviewBody": "Excellent comparative analysis provided by the SettleLoans consultants. They helped me settle my unsecured debt for 40% of the principal amount. The process was smooth and legally sound."
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Patel" },
-            "datePublished": "2026-06-28",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "I had multiple loans and was facing constant harassment. Understanding loan restructuring vs settlement was overwhelming until SettleLoans stepped in. Their consultation saved my mental health and my finances."
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -201,12 +138,6 @@ export default function LoanRestructuringVsSettlement() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Services",
-            "item": "https://www.settleloans.in/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
             "name": "Loan Restructuring vs. Loan Settlement",
             "item": "https://www.settleloans.in/loan-settlement-vs-loan-restructuring-which-is-better"
           }
@@ -222,7 +153,6 @@ export default function LoanRestructuringVsSettlement() {
     { id: 'mathematical-breakdown', title: 'The Math' },
     { id: 'decision-matrix', title: 'Decision Matrix' },
     { id: 'rbi-guidelines', title: 'RBI Guidelines' },
-    { id: 'success-stories', title: 'Success Stories' },
     { id: 'faqs', title: 'FAQs' }
   ];
 
@@ -440,45 +370,7 @@ export default function LoanRestructuringVsSettlement() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-24">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Real Success Stories</h2>
-              <p className="text-lg leading-relaxed text-gray-700 mb-8">
-                Thousands of Indians have navigated the confusing path of <strong className="text-[#1F5EFF]">loan restructuring vs settlement</strong> with the help of SettleLoans. Here is what they have to say:
-              </p>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* Review 1 */}
-                <div className="bg-gray-50 p-6 rounded-xl border border-[#DEDEDE]">
-                  <div className="flex text-[#1F5EFF] mb-2">★★★★★</div>
-                  <p className="text-gray-700 italic mb-4">"I was confused about loan restructuring vs settlement after losing my job. SettleLoans explained the long-term math and helped me negotiate a one-time settlement that saved me lakhs. Highly recommended!"</p>
-                  <p className="font-bold text-[#2E2E2E]">- Rajiv Sharma</p>
-                </div>
-                {/* Review 2 */}
-                <div className="bg-gray-50 p-6 rounded-xl border border-[#DEDEDE]">
-                  <div className="flex text-[#1F5EFF] mb-2">★★★★★</div>
-                  <p className="text-gray-700 italic mb-4">"My credit cards were maxed out. I didn't know how to convert personal loan to EMI affordably. The experts here gave me a clear cash flow matrix and guided me through RBI loan restructuring guidelines."</p>
-                  <p className="font-bold text-[#2E2E2E]">- Ananya Desai</p>
-                </div>
-                {/* Review 3 */}
-                <div className="bg-gray-50 p-6 rounded-xl border border-[#DEDEDE]">
-                  <div className="flex text-[#1F5EFF] mb-2">★★★★★</div>
-                  <p className="text-gray-700 italic mb-4">"If you are wondering which is better settlement or restructuring, look no further. The team helped me extend my tenure legally under the RBI guidelines without completely ruining my CIBIL score."</p>
-                  <p className="font-bold text-[#2E2E2E]">- Vikram Singh</p>
-                </div>
-                {/* Review 4 */}
-                <div className="bg-gray-50 p-6 rounded-xl border border-[#DEDEDE]">
-                  <div className="flex text-[#1F5EFF] mb-2">★★★★☆</div>
-                  <p className="text-gray-700 italic mb-4">"Excellent comparative analysis provided by the SettleLoans consultants. They helped me settle my unsecured debt for 40% of the principal amount. The process was smooth and legally sound."</p>
-                  <p className="font-bold text-[#2E2E2E]">- Priya Menon</p>
-                </div>
-                {/* Review 5 */}
-                <div className="bg-gray-50 p-6 rounded-xl border border-[#DEDEDE] md:col-span-2 lg:col-span-1">
-                  <div className="flex text-[#1F5EFF] mb-2">★★★★★</div>
-                  <p className="text-gray-700 italic mb-4">"I had multiple loans and was facing constant harassment. Understanding loan restructuring vs settlement was overwhelming until SettleLoans stepped in. Their consultation saved my mental health and my finances."</p>
-                  <p className="font-bold text-[#2E2E2E]">- Amit Patel</p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-24">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Frequently Asked Questions</h2>

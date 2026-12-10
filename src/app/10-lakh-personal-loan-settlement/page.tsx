@@ -3,7 +3,7 @@ import TenLakhPersonalLoanSettlementClient from './TenLakhPersonalLoanSettlement
 
 export const metadata: Metadata = {
   title: 'How to Settle 10 Lakh Personal Loan: Legal Notice Defense & 40-50% Haircut (2026)',
-  description: 'Complete legal guide to 10 Lakh personal loan settlement in India. Handle Section 138 notices, stop harassment, and settle for 40-70% less.',
+  description: 'Complete legal guide to 10 Lakh personal loan settlement in India. Handle Section 138 notices, stop harassment, and negotiate a settlement based on your case.',
   keywords: [
     '10 lakh loan settlement process',
     'how to settle 10 lakh personal loan',
@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "How to Settle 10 Lakh Personal Loan: Legal Notice Defense & 40-50% Haircut",
       "description": "A comprehensive strategic guide on resolving a ₹10 Lakh personal loan default in India, managing aggressive collection agency escalation, replying to statutory legal notices under Section 25 PSSA and Section 138 NI Act, and securing a formal bank OTS sanction letter.",
       "image": "https://www.settleloans.in/images/infographics/10-lakh-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-22T11:02:23+05:30",
-      "dateModified": "2026-08-22T11:02:23+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/10-lakh-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/10-lakh-personal-loan-settlement#service",
-      "name": "SettleLoans - 10 Lakh Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted ₹10 Lakh unsecured personal loans under RBI compromise frameworks with maximum debt waivers and complete legal protection.",
-      "url": "https://www.settleloans.in/10-lakh-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/10-lakh-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Nair"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I was facing severe anxiety after defaulting on my ₹10 Lakh unsecured personal loan with a private bank following my business downturn. Recovery agents showed up at my old office and I received a Section 25 PSSA notice for NACH bounce. SettleLoans advocates immediately served a cease-and-desist notice, replied to the legal notice citing genuine financial hardship, and represented me before the bank credit committee. We negotiated a final OTS for ₹4.8 Lakhs with a 52% haircut. Received the official bank sanction letter and ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Kulkarni"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "My ₹10.5 Lakh personal loan had escalated with penal interest to over ₹13.8 Lakhs. The bank was threatening a civil suit and continuous telephonic harassment. The legal team at SettleLoans audited the loan ledger, had all penal surcharges removed under RBI guidelines, and negotiated a structured compromise settlement of ₹5.1 Lakhs paid across three months. Outstanding legal defense and complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karan Singhal"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "At ₹10 Lakhs, the collection pressure was ten times worse than smaller loans. SettleLoans stepped in, took over all bank communications, and drafted a bulletproof reply to the Section 138 legal notice. They negotiated directly with the zonal settlement desk and closed my loan for ₹4.5 Lakhs. Absolutely professional service.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manoj Deshmukh"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "I was terrified that defaulting on a ₹10 Lakh personal loan would lead to immediate police action or property attachment. SettleLoans clarified the civil nature of unsecured debt, protected my rights under RBI recovery norms, and secured a 48% principal haircut through National Lok Adalat. Authentic bank NDC received.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,7 +171,7 @@ const jsonLdGraph = {
           "name": "What must be verified in the bank's OTS Sanction Letter for a ₹10 Lakh settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You must verify that the letter is on official bank letterhead with an authorized signatory seal, specifies your exact loan account number, clearly states the agreed settlement amount and installment schedule, confirms that all residual claims will be fully waived upon payment, and guarantees issuance of a zero-balance No Dues Certificate (NDC) within 30 days."
+            "text": "You must verify that the letter is on official bank letterhead with an authorized signatory seal, specifies your exact loan account number, clearly states the agreed settlement amount and installment schedule, confirms that all residual claims will be fully waived upon payment, and commits to issuing a zero-balance No Dues Certificate (NDC) within a stated period after payment."
           }
         },
         {

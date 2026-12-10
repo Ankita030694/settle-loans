@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Order 37 CPC Summary Suit for Loan Recovery: Urgent 10-Day Court Defense & OTS Guide",
       "description": "Detailed legal breakdown of Order XXXVII of the Code of Civil Procedure (CPC). Learn the critical 10-day deadlines for entering appearance and filing leave to defend, landmark Supreme Court principles in Hubtown, establishing triable issues, and converting summary suits into negotiated One-Time Settlements (OTS).",
       "image": "https://www.settleloans.in/images/infographics/summary-suit-order-37-cpc-loan-recovery-defense.jpg",
-      "datePublished": "2026-08-27T10:00:00+05:30",
-      "dateModified": "2026-08-27T10:00:00+05:30",
+      "datePublished": "2026-08-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/summary-suit-order-37-cpc-loan-recovery-defense#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/summary-suit-order-37-cpc-loan-recovery-defense#service",
-      "name": "SettleLoans - Order 37 CPC Summary Suit Legal Defense & Debt Settlement Advisory",
-      "description": "Specialized civil litigation defense, appearance filings, Leave to Defend drafting, and One-Time Settlement negotiations for borrowers facing Order 37 CPC summary recovery suits in High Courts and City Civil Courts across India.",
-      "url": "https://www.settleloans.in/summary-suit-order-37-cpc-loan-recovery-defense",
-      "image": "https://www.settleloans.in/images/infographics/summary-suit-order-37-cpc-loan-recovery-defense.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2460",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Nambiar"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "HDFC Bank filed an Order 37 CPC summary suit against me in the City Civil Court claiming ₹18.5 Lakhs on an unsecured business loan. I had only 10 days to respond. SettleLoans advocates entered an appearance on Day 6, filed an ironclad Leave to Defend exposing compounding penal interest, and converted the litigation into a mutual compromise settlement of ₹8.2 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Singhania"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "I received an Order XXXVII court summons for a defaulted personal loan of ₹11 Lakhs from ICICI Bank. The 10-day limitation was terrifying. SettleLoans stepped in immediately, raised substantial triable issues on limitation and forged sanction clauses, and secured unconditional leave to defend. We then concluded a formal OTS for ₹4.8 Lakhs with full court disposal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amiteshwar Rao"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Axis Bank instituted a summary recovery suit under Order 37 in the Delhi High Court (Original Side) for an outstanding credit facility. SettleLoans legal counsel drafted our Leave to Defend affidavit citing the Supreme Court Hubtown judgment, halting an ex-parte decree in its tracks. The matter was referred to Lok Adalat and settled with an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manoj Deshmukh"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Kotak Mahindra Bank filed a summary suit in Mumbai City Civil Court. SettleLoans advocates audited the bank's ledger, demonstrated that ₹3.4 Lakhs was illegal interest capitalization, and filed a solid Leave to Defend. The bank agreed to a 52% OTS reduction rather than facing full civil trial proceedings.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -304,21 +198,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -412,7 +292,7 @@ export default function Order37SummarySuitDefensePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -852,10 +732,10 @@ export default function Order37SummarySuitDefensePage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Statutory Mandate on 30-Day NDC Delivery (Circular RBI/2023-24/60)</span>
+                  <span>No Dues Certificate &amp; RBI Circular RBI/2023-24/60</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under RBI directives on Responsible Lending Conduct, commercial banks and NBFCs are statutorily mandated to deliver a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>, return all post-dated security cheques, and update all credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving full settlement remittance. Unjustified delay makes the lender liable to pay compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                  For unsecured loans there is no RBI-mandated timeline for a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong>. Insist on a written settlement letter, ask in writing for the NDC and your post-dated security cheques, and check that all credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) show the account as closed. For secured loans, RBI Circular RBI/2023-24/60 requires original property documents to be returned within <strong>30 days</strong>, with compensation of <strong>₹5,000 per day of delay</strong> the lender causes.
                 </p>
               </div>
 
@@ -1071,13 +951,13 @@ export default function Order37SummarySuitDefensePage() {
                   Loan Penal Charges Waiver
                 </Link>
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Case Study
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Roadmap

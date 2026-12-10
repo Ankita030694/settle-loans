@@ -123,120 +123,14 @@ const jsonLdGraph = {
       "headline": "Pre-Litigation Mediation for Bank Loan Default: How to Use DLSA to Settle Bank Debts Free and Legally",
       "description": "An in-depth legal and practical guide for borrowers on utilizing Pre-Litigation Mediation under the Legal Services Authorities Act, 1987 and Mediation Act, 2023 to resolve bank loan defaults, halt recovery agent harassment, and obtain a court-decreed compromise settlement.",
       "image": "https://www.settleloans.in/images/infographics/pre-litigation-mediation-loan-settlement.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/pre-litigation-mediation-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/pre-litigation-mediation-loan-settlement#service",
-      "name": "SettleLoans - Pre-Litigation Mediation & Bank Debt Settlement Advisory",
-      "description": "Expert legal representation and dispute mediation services helping distressed borrowers initiate pre-litigation conciliation via DLSA, defend against coercive debt recovery, and secure formal bank compromise settlements.",
-      "url": "https://www.settleloans.in/pre-litigation-mediation-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/pre-litigation-mediation-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Rao"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "After facing relentless harassment from private bank recovery agents over a ₹14 Lakh unsecured personal loan default, SettleLoans guided me to file a Pre-Litigation Mediation petition before the Saket District Legal Services Authority (DLSA). The court mediator summoned the bank's zonal manager, which immediately stopped all agent visits. We concluded a formal compromise settlement for ₹6.1 Lakhs, formalized through a permanent Lok Adalat consent decree.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Axis Bank rejected my direct requests for loan restructuring and threatened arbitration in Mumbai. SettleLoans advocates helped me proactively initiate pre-litigation mediation at the City Civil Court DLSA in Chennai. In just two mediation sessions, the bank agreed to waive penal interest and sanctioned a 52% principal haircut payable over three instalments with zero court fees.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sharma"
-          },
-          "datePublished": "2026-05-29",
-          "reviewBody": "I was overwhelmed by multiple credit card defaults across HDFC and ICICI totaling ₹9.5 Lakhs. SettleLoans drafted a unified hardship petition under the Legal Services Authorities Act. Both lenders attended the DLSA conciliation sessions, and we executed a binding settlement at ₹4.2 Lakhs total. Received my bank-stamped No Dues Certificates within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh Bhasin"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "The proactive DLSA mediation strategy recommended by SettleLoans completely shifted the bargaining power. Instead of negotiating as a vulnerable defaulter with outsourced call centers, I presented my genuine business audit losses before a neutral judicial officer. The bank sanctioned a clean 58% OTS letter with complete legal immunity.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -295,7 +189,7 @@ const jsonLdGraph = {
           "name": "What percentage of loan waiver or haircut can be secured in DLSA mediation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depending on the age of delinquency (NPA bucket) and documented financial hardship (job loss, illness, business insolvency), borrowers routinely achieve 100% waiver of unapplied penal interest, compound charges, and legal fees, along with a 40% to 65% principal haircut on unsecured personal loans and credit cards."
+            "text": "Depending on the age of delinquency (NPA bucket) and documented financial hardship (job loss, illness, business insolvency), borrowers often achieve a waiver of unapplied penal interest, compound charges, and legal fees, and many settlements on unsecured personal loans and credit cards fall in the 40% to 65% principal haircut range, but nothing is guaranteed."
           }
         },
         {
@@ -319,26 +213,12 @@ const jsonLdGraph = {
           "name": "What happens if the bank delays issuing the No Dues Certificate after DLSA settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all commercial banks and NBFCs must release original documents and issue a formal No Dues Certificate within 30 calendar days of settlement payment. Any unjustified delay mandates the bank to pay statutory compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "For a secured loan, RBI Circular RBI/2023-24/60 (13 Sep 2023) requires the lender to return original property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. No RBI rule sets a fixed No Dues Certificate timeline for an unsecured loan, so get the NDC commitment in the settlement letter or Lok Adalat award, follow up in writing, and complain to the RBI Ombudsman if needed."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -432,7 +312,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -477,7 +357,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
                 <span>Mediation Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Borrowers can proactively initiate free, court-backed Pre-Litigation Mediation at their local District Legal Services Authority (DLSA). This immediately halts third-party recovery harassment and forces reluctant banks into structured 40%–60% OTS compromises backed by a final Lok Adalat decree.
+                Borrowers can proactively initiate free, court-backed Pre-Litigation Mediation at their local District Legal Services Authority (DLSA). This can help halt third-party recovery harassment and bring reluctant banks to structured OTS compromises backed by a final Lok Adalat decree.
               </p>
             </div>
           </aside>
@@ -506,11 +386,11 @@ export default function PreLitigationMediationLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Substantial Principal Haircuts (40%–65%):</strong> Neutral court-appointed mediators evaluate real hardship evidence, prompting bank nodal officers to approve deep principal discounts alongside 100% penal interest waivers.</span>
+                  <span><strong>Substantial Principal Haircuts:</strong> Neutral court-appointed mediators evaluate real hardship evidence, prompting bank nodal officers to consider principal discounts and penal interest waivers; the outcome depends on your case.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>RBI-Mandated ₹0 NDC Delivery:</strong> Lenders must deliver an official No Dues Certificate and update credit bureaus within 30 days under RBI Circular RBI/2023-24/60, subject to a ₹5,000 per day statutory delay penalty.</span>
+                  <span><strong>Written ₹0 NDC:</strong> No RBI rule sets an NDC timeline for unsecured loans; RBI Circular RBI/2023-24/60 covers only the return of pledged property documents within 30 days. Insist on an official No Dues Certificate and check that credit bureaus update.</span>
                 </li>
               </ul>
             </div>
@@ -638,7 +518,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
                 4. Bank Balance Sheet Accounting, NPA Provisioning &amp; The Net Present Value (NPV) Equation
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Securing a deep 40% to 65% principal haircut during DLSA mediation requires a clear understanding of the financial pressures governing commercial bank balance sheets. Indian commercial banks and NBFCs are strictly regulated by the Reserve Bank of India&apos;s Prudential Norms on Income Recognition, Asset Classification, and Provisioning (IRACP). When a borrower fails to service interest or principal instalments for 90 days, the loan is formally classified as a Non-Performing Asset (NPA).
+                Securing a principal haircut during DLSA mediation requires a clear understanding of the financial pressures governing commercial bank balance sheets. Indian commercial banks and NBFCs are strictly regulated by the Reserve Bank of India&apos;s Prudential Norms on Income Recognition, Asset Classification, and Provisioning (IRACP). When a borrower fails to service interest or principal instalments for 90 days, the loan is formally classified as a Non-Performing Asset (NPA).
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 As an NPA account ages, the bank must set aside substantial capital provisions out of its operating profits, creating severe balance sheet drag:
@@ -682,6 +562,9 @@ export default function PreLitigationMediationLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When a bank receives a pre-litigation mediation notice from the DLSA, its Stressed Asset Committee performs an internal financial calculation comparing the immediate cash recovery under mediation against the net yield of litigating through civil courts or Debt Recovery Tribunals (DRT). The bank evaluates the <strong>Net Present Value (NPV) of Litigation Recovery</strong>:
@@ -702,7 +585,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Because pursuing an unsecured debtor through civil litigation takes several years with substantial legal expenditure and uncertain realization, receiving a structured cash payment of 40% to 55% through a single DLSA session delivers a far higher financial return for the bank than dragging out adversarial lawsuits.
+                Because pursuing an unsecured debtor through civil litigation takes several years with substantial legal expenditure and uncertain realization, receiving a structured cash payment through a single DLSA session delivers a far higher financial return for the bank than dragging out adversarial lawsuits.
               </p>
             </section>
 
@@ -734,7 +617,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stages 3–4: Conciliation &amp; OTS Sanction</span>
-                  <span>Advocate presents financial hardship audit; mediator guides parties to agree on 40%–60% principal waiver with structured instalments.</span>
+                  <span>Advocate presents financial hardship audit; mediator guides parties to agree on a principal waiver with structured instalments.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stage 5: Lok Adalat Award &amp; ₹0 NDC</span>
@@ -852,19 +735,19 @@ export default function PreLitigationMediationLoanSettlementPage() {
             {/* Section 8: Remittance, RBI ₹0 NDC Mandate & Credit Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Loan Remittance, RBI ₹0 No Dues Certificate Mandate &amp; CIBIL Bureau Trajectory
+                8. Loan Remittance, ₹0 No Dues Certificate &amp; CIBIL Bureau Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Completing your settlement payments on or before the agreed milestone dates initiates the final stage of total debt discharge: obtaining your official <strong>No Dues Certificate (NDC)</strong> and rehabilitating your credit profile. Under <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents and Issuance of NDC), all regulated commercial banks and NBFCs are statutorily required to issue an official NDC and update credit information bureaus within <strong>30 calendar days</strong> of receiving full settlement funds.
+                Completing your settlement payments on or before the agreed milestone dates initiates the final stage of total debt discharge: obtaining your official <strong>No Dues Certificate (NDC)</strong> and rehabilitating your credit profile. <strong>RBI Circular RBI/2023-24/60</strong> (Responsible Lending Conduct: Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans, 13 Sep 2023) requires lenders to return pledged property documents within <strong>30 days</strong> of full repayment or settlement. It does not set a timeline for an NDC on an unsecured loan, so insist on one in writing and check that credit bureaus update.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Statutory Compensation for Delayed NDC Issuance</span>
+                  <span>Compensation for Delayed Return of Property Documents</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  If the lending bank fails to deliver your No Dues Certificate or delays updating credit bureau closure records beyond 30 calendar days without lawful justification, the lender is statutorily liable to pay compensation of <strong>₹5,000 for each day of delay</strong> directly to the borrower under RBI regulatory mandates.
+                  If the lender delays returning original property documents beyond 30 days for reasons attributable to it, RBI Circular RBI/2023-24/60 requires it to pay compensation of <strong>₹5,000 for each day of delay</strong> to the borrower. For delays in an NDC or credit bureau update on an unsecured loan, complain to the lender and then to the RBI Ombudsman.
                 </p>
               </div>
 
@@ -946,6 +829,9 @@ export default function PreLitigationMediationLoanSettlementPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
             </section>
 
             {/* Section 10: SettleLoans Legal Defense & Advisory + CompanySection */}
@@ -955,7 +841,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
                   10. SettleLoans Legal Defense &amp; Strategic Mediation Advisory
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Navigating pre-litigation mediation against well-funded institutional lenders requires experienced banking litigation advocates who understand the intersection of the Legal Services Authorities Act, the Mediation Act, 2023, and RBI debt resolution circulars. SettleLoans provides end-to-end legal protection: evaluating your financial hardship dossier, filing your formal DLSA mediation petition, halting unlawful recovery agent harassment, and negotiating directly with bank zonal authorities to secure the deepest possible principal haircuts backed by official, bank-stamped No Dues Certificates.
+                  Navigating pre-litigation mediation against well-funded institutional lenders requires experienced banking litigation advocates who understand the intersection of the Legal Services Authorities Act, the Mediation Act, 2023, and RBI debt resolution circulars. SettleLoans provides end-to-end legal protection: evaluating your financial hardship dossier, filing your formal DLSA mediation petition, halting unlawful recovery agent harassment, and negotiating directly with bank zonal authorities to seek the best principal haircut your case supports, backed by official, bank-stamped No Dues Certificates.
                 </p>
               </div>
 
@@ -1078,19 +964,19 @@ export default function PreLitigationMediationLoanSettlementPage() {
                   Loan Default &amp; Jail Rights
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
@@ -1150,7 +1036,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Facing Bank Legal Notices or Harassment?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not face bank recovery alone. Initiate free Pre-Litigation Mediation via DLSA with our experienced banking advocates and secure a 40%–60% compromise settlement.
+                Do not face bank recovery alone. Initiate free Pre-Litigation Mediation via DLSA with our experienced banking advocates and negotiate a compromise settlement.
               </p>
               <Link
                 href="/contact"

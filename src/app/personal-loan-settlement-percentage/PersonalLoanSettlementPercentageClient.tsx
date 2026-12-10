@@ -93,9 +93,8 @@ export default function PersonalLoanSettlementPercentageClient() {
     { id: 'key-determinants', title: '3. Factors Dictating Your %' },
     { id: 'lender-comparison-matrix', title: '4. Bank & NBFC Comparison' },
     { id: 'fund-arrangement-playbook', title: '5. Fund Planning & Negotiation' },
-    { id: 'settlement-calculators-cases', title: '6. Real Case Calculations' },
-    { id: 'cibil-tax-legal-realities', title: '7. Tax, CIBIL & Legal Realities' },
-    { id: 'faqs', title: '8. Frequently Asked Questions' },
+    { id: 'cibil-tax-legal-realities', title: '6. Tax, CIBIL & Legal Realities' },
+    { id: 'faqs', title: '7. Frequently Asked Questions' },
   ];
 
   useEffect(() => {
@@ -786,157 +785,10 @@ export default function PersonalLoanSettlementPercentageClient() {
               </div>
             </section>
 
-            {/* Section 6: Real-World Case Calculations */}
-            <section id="settlement-calculators-cases" className="scroll-mt-28 mb-14">
-              <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">
-                6. Real-World Case Math: How Settlement Percentages Work
-              </h2>
-              <p className="text-base leading-relaxed mb-6 text-slate-700">
-                To see exactly how settlement percentage formulas translate into real cash savings, review these three verified settlement case studies resolved by SettleLoans empanelled advocates across different loan sizes and borrower profiles:
-              </p>
-
-              {/* 3 Case Study Cards */}
-              <div className="space-y-6 my-6">
-                {/* Case 1 */}
-                <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <h3 className="font-bold text-slate-900 text-base">
-                      Case Study 1: Salaried IT Professional (₹8.5 Lakhs Total Claim &bull; Job Loss)
-                    </h3>
-                    <span className="text-xs bg-emerald-100 text-emerald-800 font-bold px-3 py-1 rounded-full">
-                      Settled at 36.5% (Saved ₹5.4 Lakhs)
-                    </span>
-                  </div>
-                  <div className="overflow-x-auto my-3">
-                    <table className="text-xs md:text-sm">
-                      <thead>
-                        <tr>
-                          <th>Parameter</th>
-                          <th>Lender Claim Before Legal Intervention</th>
-                          <th>Advocate Negotiated OTS Sanction</th>
-                          <th>Net Relief / Savings</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>Principal Balance</td>
-                          <td>₹5,80,000</td>
-                          <td>₹3,10,000 (Settlement Sum)</td>
-                          <td className="text-emerald-600 font-bold">₹2,70,000 Principal Waived</td>
-                        </tr>
-                        <tr>
-                          <td>Accrued Regular Interest</td>
-                          <td>₹1,45,000</td>
-                          <td>₹0</td>
-                          <td className="text-emerald-600 font-bold">₹1,45,000 (100% Waived)</td>
-                        </tr>
-                        <tr>
-                          <td>Penal Charges &amp; Bounce Fees</td>
-                          <td>₹1,25,000</td>
-                          <td>₹0</td>
-                          <td className="text-emerald-600 font-bold">₹1,25,000 (100% Waived)</td>
-                        </tr>
-                        <tr className="bg-slate-100 font-bold">
-                          <td>Total Liability</td>
-                          <td>₹8,50,000</td>
-                          <td className="text-[#1F5EFF]">₹3,10,000 (36.5% of Total Claim)</td>
-                          <td className="text-emerald-700">₹5,40,000 Net Haircut (63.5%)</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    <em>Resolution Context:</em> HDFC Bank personal loan default of 210 days. SettleLoans advocates submitted the corporate layoff letter and bank statement showing zero income. Settled in a single lump-sum tranche with official ₹0 NDC issued within 21 days.
-                  </p>
-                </div>
-
-                {/* Case 2 */}
-                <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <h3 className="font-bold text-slate-900 text-base">
-                      Case Study 2: MSME Trader with Multi-Lender Debt (₹14.2 Lakhs Total Claim &bull; Business Loss)
-                    </h3>
-                    <span className="text-xs bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full">
-                      Settled at 39.4% (Saved ₹8.6 Lakhs)
-                    </span>
-                  </div>
-                  <div className="overflow-x-auto my-3">
-                    <table className="text-xs md:text-sm">
-                      <thead>
-                        <tr>
-                          <th>Lender</th>
-                          <th>Total Claimed Dues</th>
-                          <th>Final OTS Amount</th>
-                          <th>Settlement %</th>
-                          <th>Net Savings</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>ICICI Bank Personal Loan</td>
-                          <td>₹6,20,000</td>
-                          <td>₹2,40,000</td>
-                          <td>38.7%</td>
-                          <td className="text-emerald-600 font-bold">₹3,80,000</td>
-                        </tr>
-                        <tr>
-                          <td>Bajaj Finance Flexi Loan</td>
-                          <td>₹4,80,000</td>
-                          <td>₹1,90,000</td>
-                          <td>39.5%</td>
-                          <td className="text-emerald-600 font-bold">₹2,90,000</td>
-                        </tr>
-                        <tr>
-                          <td>Axis Bank Unsecured Credit</td>
-                          <td>₹3,20,000</td>
-                          <td>₹1,30,000</td>
-                          <td>40.6%</td>
-                          <td className="text-emerald-600 font-bold">₹1,90,000</td>
-                        </tr>
-                        <tr className="bg-slate-100 font-bold">
-                          <td>Consolidated Portfolio</td>
-                          <td>₹14,20,000</td>
-                          <td className="text-[#1F5EFF]">₹5,60,000</td>
-                          <td className="text-[#1F5EFF]">39.4% (Average)</td>
-                          <td className="text-emerald-700">₹8,60,000 (60.6% Net Haircut)</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <p className="text-xs text-slate-600 leading-relaxed mt-2">
-                    <em>Resolution Context:</em> Multi-creditor debt across 3 institutions. SettleLoans orchestrated a coordinated legal representation, synchronized default timelines to prevent cross-litigation, and negotiated structured 2-installment settlements for all three accounts.
-                  </p>
-                </div>
-
-                {/* Case 3 */}
-                <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200">
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <h3 className="font-bold text-slate-900 text-base">
-                      Case Study 3: Acute Medical Hardship (₹5.0 Lakhs Default &bull; National Lok Adalat)
-                    </h3>
-                    <span className="text-xs bg-purple-100 text-purple-800 font-bold px-3 py-1 rounded-full">
-                      Settled at 30.0% (Saved ₹3.5 Lakhs)
-                    </span>
-                  </div>
-                  <p className="text-xs md:text-sm text-slate-600 leading-relaxed mb-3">
-                    A teacher in Pune defaulted on a ₹5,00,000 SBI personal loan following open-heart surgery and subsequent loss of employment. The total claim had risen to ₹6,40,000 with interest. Represented by SettleLoans advocates at the Pune District National Lok Adalat, the matter was presented before the judicial bench with medical documentation.
-                  </p>
-                  <div className="p-4 rounded-xl bg-white border border-slate-200 text-xs md:text-sm">
-                    <p className="font-bold text-slate-900 mb-1">
-                      Final Lok Adalat Award: ₹1,50,000 (30.0% of Original Principal / 23.4% of Claimed Dues)
-                    </p>
-                    <p className="text-slate-600">
-                      The judicial award was signed with immediate effect, having the force of a final non-appealable civil decree. Full No Dues Certificate handed over on the spot.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
-
             {/* Section 7: CIBIL, Tax & Legal Realities */}
             <section id="cibil-tax-legal-realities" className="scroll-mt-28 mb-14">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">
-                7. CIBIL Impact, Section 194R Tax & 750+ Rebuild Roadmap
+                6. CIBIL Impact, Section 194R Tax & 750+ Rebuild Roadmap
               </h2>
               <p className="text-base leading-relaxed mb-5 text-slate-700">
                 While settling a personal loan for 35%–45% delivers immediate financial freedom and halts all legal risk, borrowers must understand the post-settlement regulatory and credit realities:
@@ -1011,7 +863,7 @@ export default function PersonalLoanSettlementPercentageClient() {
             {/* Section 8: FAQs */}
             <section id="faqs" className="scroll-mt-28 mb-14">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">
-                8. FAQs: Personal Loan Settlement Percentages
+                7. FAQs: Personal Loan Settlement Percentages
               </h2>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
                 Find clear, authoritative answers to the most critical legal, mathematical, and procedural questions regarding loan settlement percentages in India:
@@ -1256,7 +1108,7 @@ export default function PersonalLoanSettlementPercentageClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Full closure documentation ensuring complete debt immunity and clean bureau reporting.
+                    <strong>NDC follow-up:</strong> Follow-up on closure documentation, including the No Dues Certificate, and a check of bureau reporting after payment.
                   </span>
                 </li>
               </ul>

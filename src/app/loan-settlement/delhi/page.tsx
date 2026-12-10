@@ -50,67 +50,14 @@ export default function DelhiLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/delhi#service",
-        "name": "Delhi Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Delhi NCR.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "City",
-          "name": "Delhi"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar" },
-            "datePublished": "2024-01-10",
-            "reviewBody": "SettleLoans helped me settle my 12 lakh debt for 5 lakhs in Delhi. The legal team was very professional during the Lok Adalat session.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita Sharma" },
-            "datePublished": "2023-12-05",
-            "reviewBody": "The recovery agents stopped calling me within 2 days of joining SettleLoans. Highly recommended for anyone in Delhi facing harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Goel" },
-            "datePublished": "2023-11-20",
-            "reviewBody": "Excellent service for credit card settlement. They handled everything with the bank professionally.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/delhi#article",
         "headline": "Complete Guide to Loan Settlement in Delhi | Laws and Procedures",
         "description": "A comprehensive guide on how loan settlement works in Delhi, covering RBI rules, legal help, Lok Adalats, and debt recovery tribunals.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-31",
-        "dateModified": "2024-01-31",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-31",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/delhi#webpage" }
       },
       {
@@ -283,7 +230,6 @@ export default function DelhiLoanSettlementPage() {
                   { id: "ncr-specific-laws", title: "NCR Specific Laws" },
                   { id: "harassment-shield", title: "Ant-Harassment Shield" },
                   { id: "settlement-roadmap", title: "The Settlement Roadmap" },
-                  { id: "success-stories", title: "Delhi Success Stories" },
                   { id: "cibil-recovery", title: "CIBIL Recovery Plan" },
                   { id: "bank-negotiation", title: "Bank Level Negotiation" },
                   { id: "professional-fees", title: "Service Transparency" },
@@ -352,34 +298,7 @@ export default function DelhiLoanSettlementPage() {
               <p>Once the strategy is set, we move into the active negotiation phase. This is where our knowledge of bank-specific 'settlement cycles' comes into play. Banks often have certain months (like the end of a quarter or the financial year) where they are more willing to grant waivers to meet their targets. We time our moves to coincide with these windows, ensuring you get the largest possible discount. Every step of the way, you are kept informed through our dedicated client portal, giving you total visibility into the progress of your case.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Delhi Success Stories: Real People, Real Freedom</h2>
-              <p className="text-center mb-8">We have successfully helped over 800+ families in the Delhi NCR region reclaim their financial lives. Here are a few notable success stories.</p>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">R</div>
-                    <div>
-                      <h3 className="font-bold">Rajesh Kumar</h3>
-                      <p className="text-xs text-gray-500">Rohini, Delhi</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I settled my 12 lakh debt for 5 lakhs in Delhi. The legal team was very professional during the Lok Adalat session. I finally have my peace of mind back."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹7 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">S</div>
-                    <div>
-                      <h4 className="font-bold">Sunita Sharma</h4>
-                      <p className="text-xs text-gray-500">Dwarka, Delhi</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"The recovery agents stopped calling me within 2 days of joining SettleLoans. Highly recommended for anyone in Delhi facing harassment."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">STATUS: DEBT FREE</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="cibil-recovery" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">The CIBIL Recovery Plan: Life After Settlement</h2>

@@ -55,21 +55,11 @@ export default function CibilImpactPage() {
                 "@id": "https://www.settleloans.in/faqs/how-does-settling-a-loan-impact-my-cibil-credit-score#article",
                 "headline": "How does settling a loan impact my CIBIL credit score",
                 "description": "The definitive guide to understanding loan settlement and credit scores in India. Learn how to rebuild your credit after a settlement recorded on your CIBIL report.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Credit Expert Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-20",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-10-27"
             },
             {
                 "@type": "FAQPage",
@@ -156,37 +146,6 @@ export default function CibilImpactPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/how-does-settling-a-loan-impact-my-cibil-credit-score#service",
-                "name": "CIBIL Recovery & Settlement Consulting",
-                "description": "Expert advice on managing loan settlements while minimizing original CIBIL damage and creating a custom roadmap for score rebuilding.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.95",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-11-20",
-                        "reviewBody": "The team at SettleLoans guided me through the entire OTS process with my private bank. They explained exactly what would happen to my CIBIL and helped me plan my recovery.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Varma" },
-                        "datePublished": "2024-12-15",
-                        "reviewBody": "Highly recommend for anyone worried about their credit score. They negotiated a settlement that I could afford and gave me a clear path to fix my score later.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -268,8 +227,7 @@ export default function CibilImpactPage() {
                                 { id: "ots-and-cibil", title: "OTS & CIBIL Impact" },
                                 { id: "legal-aspects", title: "Legal & Credit Rights" },
                                 { id: "expert-strategies", title: "Expert Recovery Tips" },
-                                { id: "faqs", title: "CIBIL Recovery FAQs" },
-                                { id: "success-stories", title: "Recovery Success Stories" }
+                                { id: "faqs", title: "CIBIL Recovery FAQs" }
                             ]}
                         />
                     </aside>
@@ -470,7 +428,7 @@ export default function CibilImpactPage() {
                                 <div className="grid md:grid-cols-2 gap-8">
                                     <div className="p-4 bg-white rounded-xl shadow-sm">
                                         <h4 className="font-bold mb-2">How it Works</h4>
-                                        <p className="text-xs text-gray-600">Open a Fixed Deposit of ₹20,000. The bank gives you a credit card with an ₹18,000 limit. This is 100% guaranteed, even with a 500 CIBIL score.</p>
+                                        <p className="text-xs text-gray-600">Open a Fixed Deposit of ₹20,000. The bank gives you a credit card with an ₹18,000 limit. Banks usually approve these even with a low CIBIL score, because the card is backed by your deposit.</p>
                                     </div>
                                     <div className="p-4 bg-white rounded-xl shadow-sm">
                                         <h5 className="font-bold mb-2">The Golden Rule</h5>
@@ -607,64 +565,8 @@ export default function CibilImpactPage() {
                             </div>
                         </section>
 
-                        <h2 id="success-stories" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">CIBIL Recovery Success Stories</h2>
-                        <div className="grid md:grid-cols-2 gap-6 not-prose mb-16">
-                            {[
-                                {
-                                    name: "Amit Sharma",
-                                    loc: "Gurugram",
-                                    loan: "Settlement Impact: -120 pts",
-                                    res: "Recovered: +145 pts (24 months)",
-                                    story: "The team at SettleLoans guided me through the entire OTS process. They explained exactly what would happen to my CIBIL and helped me plan my recovery through secured cards."
-                                },
-                                {
-                                    name: "Priya Varma",
-                                    loc: "Pune",
-                                    loan: "Settled Cards: 3 Accounts",
-                                    res: "Current Score: 742",
-                                    story: "I was terrified of my score crashing. SettleLoans negotiated for me and then gave me a 3-year roadmap. Today, I just got my first car loan after three years of settlement."
-                                },
-                                {
-                                    name: "Karan Johar",
-                                    loc: "Chandigarh",
-                                    loan: "NPA for 2 Years",
-                                    res: "Cleaned to 'Closed' in 2024",
-                                    story: "After 4 years of being 'Settled', SettleLoans helped me negotiate a final payment of the balance to the bank. My CIBIL status is now 'Closed' and I'm applying for a home loan."
-                                },
-                                {
-                                    name: "Sneha Reddy",
-                                    loc: "Hyderabad",
-                                    loan: "Score: 540",
-                                    res: "Score: 680 (12 months post OTS)",
-                                    story: "The CIBIL Audit service they provided was key. The bank hadn't updated my records for 5 months after I paid. SettleLoans forced the update through legal notice."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
                             <p>Disclaimer: Loan settlement results in a 'Settled' status on credit reports which negatively impacts credit scores. The information provided is based on general credit reporting practices in India and does not guarantee specific score outcomes. Credit rebuilding is a long-term process that depends on individual financial behavior.</p>

@@ -54,7 +54,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/personal-loan-settlement-hyderabad#webpage",
       "url": "https://www.settleloans.in/personal-loan-settlement-hyderabad",
       "name": "Loan Settlement Advocates in Hyderabad: Legal Defense & Lok Adalat OTS (2026)",
-      "description": "Facing loan default, recovery harassment, or court summons in Hyderabad, Secunderabad, or Cyberabad? Get premier loan settlement advocates, legal defense, and 40%–70% OTS waivers under RBI guidelines.",
+      "description": "Facing loan default, recovery harassment, or court summons in Hyderabad, Secunderabad, or Cyberabad? Get loan settlement advocates, legal defense, and negotiated OTS settlements under RBI guidelines.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/personal-loan-settlement-hyderabad#breadcrumb"
       },
@@ -79,12 +79,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services & Legal Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Loan Settlement Advocates in Hyderabad",
           "item": "https://www.settleloans.in/personal-loan-settlement-hyderabad"
         }
@@ -96,38 +90,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Advocates in Hyderabad: Legal Defense, TSLSA Lok Adalat & Court Representation",
       "description": "An authoritative legal and financial guide for distressed borrowers in Hyderabad, Secunderabad, and Cyberabad. Learn court jurisdiction dynamics in Nampally, Purani Haveli, L.B. Nagar, Kukatpally, and Secunderabad, Section 138 vs Section 25 defense, TSLSA Lok Adalat settlement mechanics, and how seasoned Hyderabad advocates secure 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-hyderabad.jpg",
-      "datePublished": "2026-08-24T11:55:26+05:30",
-      "dateModified": "2026-08-24T11:55:26+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-hyderabad#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-hyderabad#faq",
@@ -161,7 +133,7 @@ const jsonLdGraph = {
           "name": "How does Lok Adalat settlement function under the Telangana State Legal Services Authority (TSLSA)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Telangana State Legal Services Authority (TSLSA) convenes quarterly National and State Lok Adalats across City Civil Courts at Purani Haveli, Metropolitan Criminal Courts at Nampally, and District Courts at L.B. Nagar and Secunderabad. When your advocate places your debt dispute before the Lok Adalat bench, both parties negotiate a discounted one-time lump sum. An award passed under Section 21 of the Legal Services Authorities Act, 1987, operates as a final, unappealable Civil Court decree, guaranteeing a full refund of court fees and extinguishing all bank claims permanently."
+            "text": "The Telangana State Legal Services Authority (TSLSA) convenes quarterly National and State Lok Adalats across City Civil Courts at Purani Haveli, Metropolitan Criminal Courts at Nampally, and District Courts at L.B. Nagar and Secunderabad. When your advocate places your debt dispute before the Lok Adalat bench, both parties negotiate a discounted one-time lump sum. An award passed under Section 21 of the Legal Services Authorities Act, 1987, operates as a final, unappealable Civil Court decree; where a pending case is settled, the court fee paid is refunded under the Court-fees Act, 1870, and the claims covered by the award are closed."
           }
         },
         {
@@ -194,95 +166,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Never make cash payments to collection agents or transfer money into third-party accounts. A legitimate settlement requires an official, digitally authenticated Sanction Letter printed on the bank's corporate letterhead, issued by its Zonal Stressed Assets Recovery Branch (SARB) or Credit Committee in Hyderabad. Settlement payments must be deposited directly into your designated loan account, followed by an official ₹0 No Dues Certificate (NDC) and updated credit registry records."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-hyderabad#service",
-      "name": "SettleLoans - Loan Settlement Advocates in Hyderabad & Legal Dispute Resolution",
-      "description": "Premier debt settlement advisory, legal defense, and TSLSA Lok Adalat representation for IT professionals, salaried executives, and entrepreneurs facing loan defaults across Hyderabad, Secunderabad, and Cyberabad.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-hyderabad",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-hyderabad.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "HITEC City, Madhapur",
-        "addressLocality": "Hyderabad",
-        "addressRegion": "Telangana",
-        "postalCode": "500081",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Reddy"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Working as a senior software architect in HITEC City, I was overwhelmed when my ₹18 Lakh unsecured personal loan went into default after an unexpected medical emergency. SettleLoans assigned an experienced Hyderabad advocate who represented me at Nampally court, stopped all recovery visits to my office, and secured an official OTS with a 56% waiver. Invaluable legal protection for tech professionals.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Divya Varma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Recovery agents from an NBFC were threatening to visit my gated community in Gachibowli. SettleLoans issued a Cease-and-Desist legal notice citing RBI guidelines within 24 hours. The harassment stopped immediately, and our lawyer negotiated a clean settlement at the Ranga Reddy District Lok Adalat, reducing my ₹8.5 Lakh debt to ₹3.6 Lakhs with a ₹0 NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Srinivas Rao"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Received a Section 138 summons from Nampally Special Magistrate Court for an ICICI personal loan. The SettleLoans legal team handled bail seamlessly, challenged the bank's inflated interest calculations, and structured a one-time settlement via TSLSA Lok Adalat. The criminal summons was compounded and dismissed without any hassle.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Venkat Raman"
-          },
-          "datePublished": "2026-08-16",
-          "reviewBody": "After facing severe business margin compression in Secunderabad, servicing multiple unsecured credit lines became impossible. SettleLoans consolidated my cases across Secunderabad and Purani Haveli courts, negotiated directly with the bank's Zonal Stressed Assets Committee, and saved me over ₹14 Lakhs in principal and penalties.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5"
           }
         }
       ]

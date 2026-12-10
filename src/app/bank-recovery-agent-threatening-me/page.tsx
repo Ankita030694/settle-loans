@@ -47,48 +47,11 @@ export default function BankRecoveryAgentThreateningMePage() {
         "@id": "https://www.settleloans.in/bank-recovery-agent-threatening-me#article",
         "headline": "What to Do if a Bank Recovery Agent is Threatening You: A Legal Guide",
         "description": "If a bank recovery agent is threatening you, it is vital to know that the law is on your side. Discover your rights and the steps to stop harassment immediately.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-recovery-agent-threatening-me#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/bank-recovery-agent-threatening-me#product",
-        "name": "Debt Harassment Protection Services",
-        "description": "Professional assistance in stopping bank recovery agent harassment through legal negotiation and debt settlement.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit K." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans saved me from a nightmare. The agents were calling my office and siblings. Within 48 hours of joining SettleLoans, the calls stopped.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sneha R." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Professional and empathetic. They handled the bank and the agents while I recovered from my financial loss. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -155,7 +118,7 @@ export default function BankRecoveryAgentThreateningMePage() {
             "name": "Can I file an FIR against a threatening recovery agent?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. If an agent uses physical force, threats of violence, or criminal intimidation, you can and should file an FIR at your local police station under relevant sections of the IPC."
+              "text": "Yes. If an agent uses physical force, threats of violence, or criminal intimidation, you can and should file an FIR at your local police station under the relevant sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC from 1 July 2024."
             }
           },
           {
@@ -243,11 +206,10 @@ export default function BankRecoveryAgentThreateningMePage() {
                   { id: "immediate-steps", title: "Action Plan for Threats" },
                   { id: "complaint-process", title: "How to File a Complaint" },
                   { id: "police-action", title: "Police & Legal Recourse" },
-                  { id: "legal-sections", title: "Relevant IPC Sections" },
+                  { id: "legal-sections", title: "Relevant BNS (formerly IPC) Sections" },
                   { id: "privacy-violations", title: "Protecting Your Privacy" },
                   { id: "mental-health", title: "Coping with the Stress" },
                   { id: "settleloans-support", title: "How SettleLoans Can Help" },
-                  { id: "success-stories", title: "Real Life Victories" },
                   { id: "faqs", title: "Commonly Asked Questions" }
                 ]}
               />
@@ -383,7 +345,7 @@ export default function BankRecoveryAgentThreateningMePage() {
                 Additionally, they cannot threaten you with a 'notice from the High Court' (unless one actually exists), they cannot threaten your family's safety, and they cannot circulate your photo on social media or in WhatsApp groups. These are all criminal activities. If an agent does any of these, they have crossed the line from 'debt recovery' to 'criminal intimidation'.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                One of the most persistent tactics is the threat of an 'immediate' home visit to take away your furniture or appliances. Unless they have a court order and are accompanied by an officer of the court, they have zero legal right to touch any item in your home. Any attempt to forcefully take property is theft or dacoity under the Indian Penal Code.
+                One of the most persistent tactics is the threat of an 'immediate' home visit to take away your furniture or appliances. Unless they have a court order and are accompanied by an officer of the court, they have zero legal right to touch any item in your home. Any attempt to forcefully take property is theft or dacoity under the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code.
               </p>
             </section>
 
@@ -507,7 +469,7 @@ export default function BankRecoveryAgentThreateningMePage() {
                 </ul>
               </div>
               <p className="mb-6">
-                When you go to the police, take your evidence (the log, recordings, and names of witnesses). If the local station refuses to file an FIR, you can send the complaint to the Superintendent of Police (SP) or approach a Magistrate under section 156(3) of the CrPC to order an investigation.
+                When you go to the police, take your evidence (the log, recordings, and names of witnesses). If the local station refuses to file an FIR, you can send the complaint to the Superintendent of Police (SP) or approach a Magistrate under Section 175(3) BNSS (formerly Section 156(3) CrPC) to order an investigation.
               </p>
               <p className="mb-6">
                 Remember, the police are there to maintain law and order. A recovery agent has no authority to override the police or the law. Seeing a police uniform usually ends the bravado of most aggressive debt collectors.
@@ -515,7 +477,7 @@ export default function BankRecoveryAgentThreateningMePage() {
             </section>
 
             <section id="legal-sections" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Relevant IPC Sections for Your Protection</h2>
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Relevant BNS (formerly IPC) Sections for Your Protection</h2>
               <p className="mb-6">
                 Knowing the specific sections of the Indian Penal Code (now Bharatiya Nyaya Sanhita) that protect you can be extremely empowering. Here are the primary sections used in debt harassment cases:
               </p>
@@ -612,51 +574,7 @@ export default function BankRecoveryAgentThreateningMePage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Victories Over Harassment</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  {
-                    name: "Rajesh V.",
-                    loc: "Bangalore",
-                    type: "Credit Card Debt",
-                    story: "I was getting calls at 11 PM. They even called my boss. SettleLoans steped in, sent a formal legal notice to the bank, and within 3 days, all third-party calls stopped. They eventually settled my 8 Lakh debt for 2.5 Lakhs."
-                  },
-                  {
-                    name: "Meera S.",
-                    loc: "Mumbai",
-                    type: "Personal Loan",
-                    story: "Agents used to visit my house and shout in the lobby. I was ashamed to step out. SettleLoans handled the bank representative and stopped the home visits within a week. I am now debt-free and living with dignity."
-                  },
-                  {
-                    name: "Anil P.",
-                    loc: "Delhi",
-                    type: "Multiple App Loans",
-                    story: "These apps were calling my contacts. It was a nightmare. The legal team at SettleLoans reported the apps and handled the recovery threats. They truly saved my reputation."
-                  },
-                  {
-                    name: "Komal D.",
-                    loc: "Pune",
-                    type: "Medical Loan",
-                    story: "I had no income after my surgery. The bank was heartless. SettleLoans understood my pain. They negotiated a 24-month payment plan that I could afford. I am so grateful."
-                  }
-                ].map((testimonial, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">
-                        {testimonial.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{testimonial.name}</h3>
-                        <p className="text-xs text-gray-400">{testimonial.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{testimonial.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -670,7 +588,7 @@ export default function BankRecoveryAgentThreateningMePage() {
                   { q: "What should I do if an agent uses a fake legal notice?", a: "Many agents send notices on plain paper with a 'Lawyer' stamp but no registration number. Take a photo of the notice and consult a legal professional. Using fake logos or pretending to be a court officer is a criminal offense." },
                   { q: "Can agents contact my emergency contacts listed in the application?", a: "Emergency contacts are for emergencies (like if you are not reachable), not for debt recovery calls. Agents cannot call them to disclose your debt details or demand payment from them." },
                   { q: "How long can a recovery agent keep calling in a day?", a: "Persistent and frequent calling that amounts to harassment is prohibited. Calling someone 20 times a day is a violation of the Fair Practice Code, even if done within the permitted hours." },
-                  { q: "What if the police refuse to take my complaint?", a: "If the local station refuses, you can send your complaint by Registered Post to the Commissioner of Police. You can also file a complaint with the Magistrate under Section 190 of the CrPC." },
+                  { q: "What if the police refuse to take my complaint?", a: "If the local station refuses, you can send your complaint by Registered Post to the Commissioner of Police. You can also file a complaint with the Magistrate under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 190 CrPC)." },
                   { q: "Will my CIBIL score improve if I report harassment?", a: "Reporting harassment doesn't directly improve your score, but it protects your mental health and gives you the leverage to negotiate a better settlement. Closing a debt through settlement will eventually help your score rebuild over time." }
                 ].map((faq, i) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">

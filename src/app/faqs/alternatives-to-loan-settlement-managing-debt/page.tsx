@@ -55,21 +55,11 @@ export default function AlternativesToSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/alternatives-to-loan-settlement-managing-debt#article",
                 "headline": "Top Alternatives to Loan Settlement for Indian Borrowers in 2024",
                 "description": "Don't ruin your credit score with a settlement. Explore how consolidation, refinancing, and DMPs can clear your debt while keeping your CIBIL report clean.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Financial Advisory Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-07-10",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-11-09"
             },
             {
                 "@type": "FAQPage",
@@ -236,51 +226,6 @@ export default function AlternativesToSettlementPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/alternatives-to-loan-settlement-managing-debt#service",
-                "name": "Debt Consolidation & Management Advisory",
-                "description": "Professional advisory services to help borrowers consolidate debt and avoid the credit-damaging process of settlement.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1420"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan Malhotra" },
-                        "datePublished": "2024-11-15",
-                        "reviewBody": "Instead of settling, SettleLoans helped me get a consolidation loan. My CIBIL is now improving and I have only one EMI.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sita Ramaswamy" },
-                        "datePublished": "2024-12-28",
-                        "reviewBody": "They suggested a Gold Loan to clear my credit card dues. Saved me 30k monthly in interest. Best advice ever.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Shah" },
-                        "datePublished": "2025-01-20",
-                        "reviewBody": "Professional DMP plan. They negotiated with my bank for a tenure extension. I didn't have to default on my loans.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Gupta" },
-                        "datePublished": "2025-02-14",
-                        "reviewBody": "I was about to settle but they showed me how a balance transfer would work for my situation. Saved my credit score!",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -355,25 +300,14 @@ export default function AlternativesToSettlementPage() {
                                 { id: "consolidation-loans", title: "Debt Consolidation" },
                                 { id: "dmp-plans", title: "Management Plans (DMPs)" },
                                 { id: "asset-refinancing", title: "Asset Refinancing" },
-                                { id: "family-borrowing", title: "Friends & Family" },
-                                { id: "extreme-budgeting", title: "Extreme Budgeting" },
-                                { id: "negotiating-waivers", title: "Negotiating Waivers" },
-                                { id: "legal-moratoriums", title: "IBC & Moratoriums" },
                                 { id: "comparison-table", title: "Comparison Table" },
-                                { id: "decision-matrix", title: "Decision Matrix" },
-                                { id: "consolidation-math", title: "The Math of Relief" },
-                                { id: "refinancing-nuances", title: "Refinancing Nuances" },
                                 { id: "psychological-win", title: "Psychological Win" },
-                                { id: "recovery-hierarchy", title: "Recovery Hierarchy" },
                                 { id: "fintech-consolidation", title: "Fintech Consolidation" },
                                 { id: "balance-transfers", title: "Balance Transfers" },
-                                { id: "managing-agents", title: "Managing Agents" },
                                 { id: "global-trends", title: "Global Trends" },
                                 { id: "interest-horror", title: "Compound Interest Horror" },
                                 { id: "p2p-lending", title: "P2P Lending" },
                                 { id: "corporate-help", title: "Corporate Relief" },
-                                { id: "banking-differences", title: "Banking Sector Differences" },
-                                { id: "social-stigma", title: "Navigating Stigma" },
                                 { id: "final-outlook", title: "2025 Economic Outlook" },
                                 { id: "faqs", title: "Comprehensive FAQs" },
                                 { id: "conclusion", title: "Final Strategy" }
@@ -602,64 +536,8 @@ export default function AlternativesToSettlementPage() {
                             </div>
                         </section>
 
-                        <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Client Success Stories</h2>
-                        <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-                            {[
-                                {
-                                    name: "Karan Malhotra",
-                                    loc: "Delhi",
-                                    loan: "Unsecured Personal Loans: ₹8L",
-                                    res: "Outcome: Consolidated to 15% ROI",
-                                    story: "Instead of settling, SettleLoans helped me get a consolidation loan. My CIBIL is now improving and I have only one EMI. This saved me from years of bad credit."
-                                },
-                                {
-                                    name: "Sita Ramaswamy",
-                                    loc: "Mumbai",
-                                    loan: "Multiple Credit Cards: ₹5L",
-                                    res: "Outcome: Gold Loan Refinance",
-                                    story: "They suggested a Gold Loan to clear my credit card dues. Saved me 30k monthly in interest. Best advice ever. I can now sleep peacefully knowing my debt is being paid off."
-                                },
-                                {
-                                    name: "Amit Shah",
-                                    loc: "Ahmedabad",
-                                    loan: "Business Loan: ₹15L",
-                                    res: "Outcome: Tenure Extension (DMP)",
-                                    story: "Professional DMP plan. They negotiated with my bank for a tenure extension. I didn't have to default on my loans and my business reputation is intact."
-                                },
-                                {
-                                    name: "Priya Gupta",
-                                    loc: "Indore",
-                                    loan: "HDFC Credit Card: ₹3L",
-                                    res: "Outcome: Balance Transfer",
-                                    story: "I was about to settle but they showed me how a balance transfer would work for my situation. Saved my credit score! Truly grateful for the strategic guidance."
-                                }
-                            ].map((review, i) => (
-                                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                                    <div className="flex items-center mb-4">
-                                        <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                                        <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                            <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                                        </div>
-                                    </div>
-                                    <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                                        <span className="block text-red-600 mb-1 flex items-center">
-                                            <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                                            {review.loan}
-                                        </span>
-                                        <span className="block text-green-600 font-bold flex items-center">
-                                            <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                                            {review.res}
-                                        </span>
-                                    </div>
-                                    <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                                </div>
-                            ))}
-                        </div>
+                        
+                        
 
                         <section id="advanced-negotiation" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">

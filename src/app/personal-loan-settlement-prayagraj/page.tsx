@@ -34,7 +34,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 export const metadata: Metadata = {
   title: 'Debt Settlement in Prayagraj | SettleLoans',
   description:
-    'Settle personal loans in Prayagraj. Stop recovery harassment, defend court notices, and negotiate 40%–70% bank OTS waivers with SettleLoans.',
+    'Settle personal loans in Prayagraj. Stop recovery harassment, defend court notices, and negotiate bank OTS waivers with SettleLoans.',
   keywords: [
     'debt settlement services in prayagraj allahabad',
     'personal loan settlement prayagraj',
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Debt Settlement in Prayagraj | SettleLoans',
     description:
-      'Settle personal loans in Prayagraj. Stop recovery harassment, defend court notices, and negotiate 40%–70% bank OTS waivers with SettleLoans.',
+      'Settle personal loans in Prayagraj. Stop recovery harassment, defend court notices, and negotiate bank OTS waivers with SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-prayagraj',
     siteName: 'SettleLoans',
     images: [
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Debt Settlement in Prayagraj | SettleLoans',
     description:
-      'Settle personal loans in Prayagraj. Stop recovery harassment, defend court notices, and negotiate 40%–70% bank OTS waivers with SettleLoans.',
+      'Settle personal loans in Prayagraj. Stop recovery harassment, defend court notices, and negotiate bank OTS waivers with SettleLoans.',
     images: ['https://www.settleloans.in/images/infographics/personal-loan-settlement-prayagraj.jpg'],
   },
 };
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
 const faqsData = [
   {
     question: "Why do government staff, teachers, and merchants in Prayagraj need specialized debt settlement advocates?",
-    answer: "Many personnel at the AG Office, Railways, High Court, and Katra retail shops face cash flow crises. Recovery agents harass families and issue court notices. Our advocates enforce RBI rules, halt harassment, and negotiate 40% to 70% OTS waivers directly with bank Zonal SARB desks in Civil Lines."
+    answer: "Many personnel at the AG Office, Railways, High Court, and Katra retail shops face cash flow crises. Recovery agents harass families and issue court notices. Our advocates enforce RBI rules, halt harassment, and negotiate OTS waivers directly with bank Zonal SARB desks in Civil Lines."
   },
   {
     question: "Can the Allahabad High Court stay coercive recovery actions or police harassment?",
@@ -111,11 +111,11 @@ const faqsData = [
   },
   {
     question: "What percentage of debt waiver can Prayagraj borrowers achieve through bank OTS policies?",
-    answer: "Depending on default age beyond 90 to 180 days and documented financial hardship, our advocates secure 40% to 70% principal waivers on unsecured personal loans. We also negotiate a 100% waiver on all accumulated penal interest and late fees."
+    answer: "Depending on default age beyond 90 to 180 days and documented financial hardship, many settlements on unsecured personal loans fall in the 40% to 70% principal waiver range, and we also seek a waiver of accumulated penal interest and late fees. Nothing is guaranteed."
   },
   {
     question: "What is the mandatory timeline for banks to provide a No Dues Certificate post-settlement?",
-    answer: "Under RBI Circular RBI/2023-24/60, lenders must issue an authentic zero-balance No Dues Certificate within 30 calendar days of settlement. If the bank delays beyond this period, it must pay ₹5,000 per day of delay to the borrower."
+    answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. For a secured loan, RBI Circular RBI/2023-24/60 (13 Sep 2023) requires the lender to return original property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and zero-balance NDC, and check your credit report."
   }
 ];
 
@@ -152,12 +152,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Debt Settlement Services in Prayagraj Allahabad",
           "item": "https://www.settleloans.in/personal-loan-settlement-prayagraj"
         }
@@ -169,41 +163,16 @@ const jsonLdGraph = {
       "headline": "Debt Settlement Services in Prayagraj Allahabad: Legal Defense, High Court Norms & Bank OTS",
       "description": "An exhaustive legal and financial guide for government employees, teachers, and business owners in Prayagraj and Kaushambi facing loan defaults, court notices, and recovery agent pressure.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-prayagraj.jpg",
-      "datePublished": "2026-09-05T12:00:00+05:30",
-      "dateModified": "2026-09-05T12:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-prayagraj#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-prayagraj#faq",
@@ -215,99 +184,6 @@ const jsonLdGraph = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-prayagraj#service",
-      "name": "SettleLoans - Debt Settlement Services in Prayagraj Allahabad & Legal Defense",
-      "description": "Premier debt settlement advisory, court notice defense, and DLSA Lok Adalat representation for government employees, educators, traders, and borrowers across Prayagraj, Civil Lines, Katra, Naini, and Kaushambi.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-prayagraj",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-prayagraj.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Civil Lines, Near High Court",
-        "addressLocality": "Prayagraj",
-        "addressRegion": "Uttar Pradesh",
-        "postalCode": "211001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1680",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Kumar Srivastava"
-          },
-          "datePublished": "2026-07-21",
-          "reviewBody": "Working in the railway division at Subedarganj, unexpected medical emergencies drained my finances on two personal loans totaling ₹18 Lakhs. Private collection agents began calling my office. SettleLoans stepped in, issued statutory cease-and-desist notices to the bank zonal office in Civil Lines, and represented me before the Prayagraj District Court. They successfully negotiated a 62% OTS waiver with an official bank sanction letter and a zero-balance No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Anamika Tripathi"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "An NBFC sent an aggressive Section 25 PSSA notice for an overdue education and personal loan in Katra. SettleLoans drafted a thorough legal reply demonstrating documented income disruption. We resolved the matter amicably at the DLSA Prayagraj National Lok Adalat with a 55% principal waiver and complete protection from recovery calls.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeev Lochan Agrawal"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "My wholesale trading business in Muthiganj suffered severe supply chain setbacks. I was facing default on three business and personal credit lines totaling ₹24 Lakhs. SettleLoans audited the loan ledgers, had all illegal penal charges eliminated, and negotiated directly with the Stressed Assets branch in Civil Lines for a 65% settlement. Everything was handled legally and professionally.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dharmendra Singh Patel"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "I run an agricultural machinery workshop in Manjhanpur, Kaushambi. When recovery agents threatened to visit my home, SettleLoans intervened with legal notices under RBI recovery regulations. They represented me at the Kaushambi Lok Adalat and secured an official 58% debt waiver with complete credit bureau regularisation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
     }
   ]
 };
@@ -409,7 +285,7 @@ export default function Page() {
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-3.5 h-3.5 text-blue-400" />
-                <span>Updated: September 2026</span>
+                <span>Updated: 10 December 2026</span>
               </span>
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
@@ -483,11 +359,11 @@ export default function Page() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                    <span><strong>Zonal SARB Waivers (40%–70%):</strong> Negotiating directly with bank Zonal SARB desks in Civil Lines secures 40% to 70% principal waivers and complete penalty write-offs.</span>
+                    <span><strong>Zonal SARB Waivers:</strong> Negotiating directly with bank Zonal SARB desks in Civil Lines can secure principal waivers and penalty write-offs; the amount depends on your case.</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                    <span><strong>Mandatory ₹0 NDC within 30 Days:</strong> Under RBI Circular RBI/2023-24/60, banks must release a zero-balance NDC within 30 days, subject to ₹5,000 daily delay fines.</span>
+                    <span><strong>Written ₹0 NDC:</strong> No RBI rule sets an NDC timeline for unsecured loans; RBI Circular RBI/2023-24/60 covers only the return of pledged property documents within 30 days. Insist on a zero-balance NDC in writing.</span>
                   </li>
                 </ul>
               </div>
@@ -569,14 +445,18 @@ export default function Page() {
                         <td className="font-semibold text-slate-900">Loss Asset</td>
                         <td>3+ Years Overdue</td>
                         <td>100% Complete Write-Off</td>
-                        <td>Balance fully provisioned; optimal setting for National Lok Adalat compromise up to 70% waiver.</td>
+                        <td>Balance fully provisioned; optimal setting for a National Lok Adalat compromise.</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
 
+                <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                  These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+                </p>
+
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                  The seat of the Hon&apos;ble Allahabad High Court in Prayagraj provides vital constitutional protections for borrowers. Following the landmark ruling in <em>ICICI Bank Ltd. v. Shanti Devi Sharma</em>, the Allahabad High Court has prohibited banks from deploying recovery musclemen or using extra-judicial coercion. Under Article 226 of the Constitution, borrowers facing illegal harassment or arbitrary recovery measures can seek judicial intervention to enforce due process of law.
+                  The seat of the Hon&apos;ble Allahabad High Court in Prayagraj provides vital constitutional protections for borrowers. In <em>ICICI Bank Ltd. v. Shanti Devi Sharma</em> (2008), the Supreme Court of India held that banks cannot use recovery agents to intimidate or coerce borrowers, and the High Court can be approached when that line is crossed. Under Article 226 of the Constitution, borrowers facing illegal harassment or arbitrary recovery measures can seek judicial intervention to enforce due process of law.
                 </p>
               </section>
 
@@ -667,7 +547,7 @@ export default function Page() {
                 </div>
 
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                  When a borrower offers an upfront lump-sum payment, the bank frees provisioned capital and eliminates litigation overhead. Because prolonged civil suits yield lower net returns, bank committees routinely approve <strong>40% to 70% principal waivers</strong> and waive 100% of accumulated penal interest.
+                  When a borrower offers an upfront lump-sum payment, the bank frees provisioned capital and eliminates litigation overhead. Because prolonged civil suits yield lower net returns, bank committees often approve <strong>principal waivers</strong> and waive accumulated penal interest; the amount depends on the case.
                 </p>
               </section>
 
@@ -744,7 +624,7 @@ export default function Page() {
                     <div>
                       <h3 className="text-base font-bold text-slate-900 mb-1">Direct Negotiations with Civil Lines Zonal SARB Desks</h3>
                       <p className="text-sm text-slate-600 leading-relaxed">
-                        Bypassing collection agents, our negotiators interact directly with bank Stressed Assets branches and Zonal Committees to secure 40% to 70% debt waivers.
+                        Bypassing collection agents, our negotiators interact directly with bank Stressed Assets branches and Zonal Committees to negotiate debt waivers.
                       </p>
                     </div>
                   </div>
@@ -754,9 +634,9 @@ export default function Page() {
                       5
                     </div>
                     <div>
-                      <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; Mandatory NDC Delivery</h3>
+                      <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; NDC Delivery</h3>
                       <p className="text-sm text-slate-600 leading-relaxed">
-                        We audit the official bank sanction letter for legal accuracy before payment via RTGS, ensuring delivery of the zero-balance No Dues Certificate within thirty days.
+                        We audit the official bank sanction letter for legal accuracy before payment via RTGS, and follow up for the zero-balance No Dues Certificate in writing.
                       </p>
                     </div>
                   </div>
@@ -769,12 +649,12 @@ export default function Page() {
                   <FileCheck className="w-4 h-4" />
                   <span>9. Sanction Letter Audit &amp; CIBIL Rebuilding</span>
                 </div>
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Sanction Letter Forensics &amp; Mandatory ₹0 NDC Enforcement</h2>
+                <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Sanction Letter Forensics &amp; ₹0 NDC Follow-up</h2>
                 <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                   Borrowers must never pay settlement amounts based on verbal promises or informal messages. A valid <strong>OTS Sanction Letter</strong> must arrive on official bank letterhead, displaying bank emblems, officer employee codes, exact waiver figures, and payment details directly into the loan account.
                 </p>
                 <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must deliver the final <strong>No Dues Certificate (NDC)</strong> and update credit bureaus within <strong>thirty calendar days</strong> of payment. If the bank delays beyond thirty days, it must pay <strong>₹5,000 per day</strong> of delay to the borrower.
+                  No RBI rule sets a fixed timeline for the final <strong>No Dues Certificate (NDC)</strong> on an unsecured loan, so insist on one in writing and check that credit bureaus update. <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) covers secured loans: pledged property documents must be returned within <strong>thirty days</strong>, with <strong>₹5,000 per day</strong> for lender-caused delay.
                 </p>
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                   Following settlement, credit bureaus record the loan as &apos;Settled&apos; with zero balance. While credit scores drop initially, borrowers can rebuild their CIBIL score back to 750+ within eighteen to twenty-four months through disciplined credit management.
@@ -837,6 +717,10 @@ export default function Page() {
                     </tbody>
                   </table>
                 </div>
+
+                <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
+                  These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+                </p>
               </section>
 
               {/* Section 11 & CompanySection Component */}
@@ -942,7 +826,7 @@ export default function Page() {
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   <Link
-                    href="/sbi-personal-loan-settlement"
+                    href="/loan-settlement/sbi"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     SBI Personal Loan Settlement
@@ -960,25 +844,25 @@ export default function Page() {
                     Bank of Baroda Settlement
                   </Link>
                   <Link
-                    href="/hdfc-personal-loan-settlement"
+                    href="/loan-settlement/hdfc-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     HDFC Loan Settlement
                   </Link>
                   <Link
-                    href="/icici-personal-loan-settlement"
+                    href="/loan-settlement/icici-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     ICICI Loan Settlement
                   </Link>
                   <Link
-                    href="/axis-bank-personal-loan-settlement"
+                    href="/loan-settlement/axis-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Axis Bank Loan Settlement
                   </Link>
                   <Link
-                    href="/bajaj-finance-personal-loan-settlement"
+                    href="/loan-settlement/bajaj-finance"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Bajaj Finance Settlement
@@ -1042,7 +926,7 @@ export default function Page() {
                 </div>
                 <div className="font-bold text-base text-white mb-2">Facing Recovery Pressure in Prayagraj?</div>
                 <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                  Stop recovery agent harassment, defend Prayagraj District Court notices, protect your salary accounts, and secure 40%–70% OTS waivers directly with bank zonal desks.
+                  Stop recovery agent harassment, defend Prayagraj District Court notices, protect your salary accounts, and negotiate OTS waivers directly with bank zonal desks.
                 </p>
                 <Link
                   href="/contact"

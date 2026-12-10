@@ -117,137 +117,16 @@ const jsonLdGraph = {
       "headline": "Bank Ka Legal Notice Aane Par Kya Kare: Legal Protocol, 15-Day Reply Window, and OTS Negotiation",
       "description": "Comprehensive legal and financial analysis of bank recovery notices under Indian law, detailing statutory protections under the Civil Procedure Code, RBI Master Directions, and debt settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/bank-ka-legal-notice-aane-par-kya-kare.jpg",
-      "datePublished": "2026-08-26T09:00:00+05:30",
-      "dateModified": "2026-08-26T09:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-ka-legal-notice-aane-par-kya-kare#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer support",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bank-ka-legal-notice-aane-par-kya-kare#service",
-      "name": "SettleLoans Legal Notice Defence & Debt Settlement Advisory",
-      "description": "Specialized banking law consultancy and advocate reply drafting service defending Indian borrowers against aggressive debt recovery notices, civil suits, and arbitrary loan demands.",
-      "url": "https://www.settleloans.in/bank-ka-legal-notice-aane-par-kya-kare",
-      "image": "https://www.settleloans.in/images/infographics/bank-ka-legal-notice-aane-par-kya-kare.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.94",
-        "reviewCount": "2380",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Singh"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "Mujhe HDFC Bank se ₹12 lakh ke personal loan par advocate legal notice aaya tha jismein 15 din ke andar puri rakam jama karne ko kaha gaya tha. SettleLoans ke legal counsel ne 7 din ke andar ek solid advocate reply bheja jismein hidden penal interest ko challenge kiya gaya. Iske baad bank ne legal action rok kar 48% waiver par One-Time Settlement offer kiya.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "After receiving a Section 25 PSSA notice for NACH bounce from an NBFC, I was extremely anxious about criminal charges. SettleLoans drafted a formal statutory reply proving bona fide financial hardship and absence of fraudulent intent. The matter was successfully settled outside court with zero harassment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Srivastava"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "ICICI Bank sent a legal demand notice claiming inflated penal interest of ₹2.4 lakhs. SettleLoans advocates issued a detailed rejoinder under RBI Master Directions on Fair Practices Code. The bank corrected the ledger and approved a structured OTS payable across three comfortable tranches.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Praveen Khurana"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Outstanding legal support! They explained the difference between a recovery agency intimidation letter and a genuine advocate notice. Their timely response prevented an ex-parte summary suit under Order 37 CPC and saved my credit profile from complete ruin.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/bank-ka-legal-notice-aane-par-kya-kare#faq",
@@ -321,7 +200,7 @@ const jsonLdGraph = {
           "name": "Legal notice ke dauran recovery agents ke harassment se kaise bachein?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yadi bank ne mamla legal domain mein shift kar diya hai aur advocate notice dispatch ho chuka hai, toh third-party recovery agents dwara workplace par aana, parivar ko call karna ya gaali-galoch karna RBI guidelines aur Section 503/506 IPC ke tehat gair-kanooni hai. Aap notice reply mein is harassment ka ullekh karke bank ke Nodal Officer aur RBI Banking Ombudsman ko complaint file kar sakte hain."
+            "text": "Yadi bank ne mamla legal domain mein shift kar diya hai aur advocate notice dispatch ho chuka hai, toh third-party recovery agents dwara workplace par aana, parivar ko call karna ya gaali-galoch karna RBI guidelines aur Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC) ke tehat gair-kanooni hai. Aap notice reply mein is harassment ka ullekh karke bank ke Nodal Officer aur RBI Banking Ombudsman ko complaint file kar sakte hain."
           }
         }
       ]
@@ -934,7 +813,7 @@ export default function BankKaLegalNoticeAaneParKyaKarePage() {
                     </span>
                   </summary>
                   <div className="px-5 pb-6 md:px-6 md:pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4">
-                    Yadi bank ne mamla legal domain mein shift kar diya hai aur advocate notice dispatch ho chuka hai, toh third-party recovery agents dwara workplace par aana, parivar ko call karna ya threatening language use karna RBI guidelines aur Section 503/506 IPC ke tehat gair-kanooni hai. Aap notice reply mein is harassment ka ullekh karke bank ke Principal Nodal Officer aur RBI Integrated Ombudsman ko formal complaint darj kar sakte hain.
+                    Yadi bank ne mamla legal domain mein shift kar diya hai aur advocate notice dispatch ho chuka hai, toh third-party recovery agents dwara workplace par aana, parivar ko call karna ya threatening language use karna RBI guidelines aur Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC) ke tehat gair-kanooni hai. Aap notice reply mein is harassment ka ullekh karke bank ke Principal Nodal Officer aur RBI Integrated Ombudsman ko formal complaint darj kar sakte hain.
                   </div>
                 </details>
               </div>
@@ -1134,7 +1013,7 @@ export default function BankKaLegalNoticeAaneParKyaKarePage() {
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Defending 12,000+ borrowers against aggressive bank recovery.</span>
+                  <span><strong>In-House Advocates:</strong> Defending borrowers against aggressive bank recovery.</span>
                 </div>
               </div>
             </div>

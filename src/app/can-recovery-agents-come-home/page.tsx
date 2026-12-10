@@ -6,7 +6,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "Can Loan Recovery Agents Come Home Without Permission? (RBI Rules 2026)",
-    description: "Can a loan recovery agent visit your house without notice or on Sunday? Know your legal rights under 2026 RBI guidelines, ID checks, and how to refuse entry legally.",
+    description: "Can a loan recovery agent visit your house without notice or on Sunday? Know your legal rights under current RBI recovery rules, ID checks, and how to refuse entry legally.",
     alternates: {
         canonical: "https://www.settleloans.in/can-recovery-agents-come-home",
     },
@@ -48,32 +48,11 @@ export default function CanRecoveryAgentsComeHomePage() {
                 "@id": "https://www.settleloans.in/can-recovery-agents-come-home#article",
                 "headline": "Can Recovery Agents Come to Your House? Knowing Your Legal Standing",
                 "description": "Breaking down the laws of trespass, RBI circulars, and the specific hours when recovery agents can and cannot visit your residence.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-recovery-agents-come-home#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/can-recovery-agents-come-home#product",
-                "name": "Home Visit Defense Support",
-                "description": "Expert legal assistance in stopping illegal home visits and handling aggressive debt collectors at your doorstep.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.98",
-                    "reviewCount": "5400"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -84,7 +63,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                         "name": "Is it legal for recovery agents to visit my home in India?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes, it is legal for recovery agents to visit your home to discuss debt recovery, but they must follow strict RBI guidelines. This includes carrying a valid ID, an authorization letter from the bank, and visiting only between 7 AM and 7 PM."
+                            "text": "Yes, it is legal for recovery agents to visit your home to discuss debt recovery, but they must follow strict RBI guidelines. This includes carrying a valid ID, an authorization letter from the bank, and contacting you only between 8 AM and 7 PM (RBI circular of 12 August 2022)."
                         }
                     },
                     {
@@ -92,7 +71,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                         "name": "Can I refuse to let a recovery agent into my house?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Absolutely. A recovery agent has no legal authority to enter your home without your explicit permission. If they enter by force or refuse to leave when asked, it constitutes 'criminal trespass' under IPC Section 441."
+                            "text": "Absolutely. A recovery agent has no legal authority to enter your home without your explicit permission. If they enter by force or refuse to leave when asked, it constitutes 'criminal trespass' under Section 329(1) BNS (formerly IPC Section 441)."
                         }
                     },
                     {
@@ -108,7 +87,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                         "name": "What should I do if a recovery agent visits at night?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Any visit after 7 PM (or before 7 AM) is a violation of RBI rules. Do not open the door. Record the interaction if possible and file an immediate complaint with the bank's Nodal Officer and the RBI CMS portal."
+                            "text": "RBI's 12 August 2022 circular bars recovery calls before 8 AM and after 7 PM, and final RBI directions from 1 January 2027 limit contact to the same window. Treat any late-night visit as a red flag. Do not open the door. Record the interaction if possible and file an immediate complaint with the bank's Nodal Officer and the RBI CMS portal."
                         }
                     },
                     {
@@ -132,7 +111,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                         "name": "Can agents visit me on a Sunday or public holiday?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "While there is no explicit ban on Sundays, the 2026 RBI guidelines suggest agents should avoid visits during sensitive personal events, bereavements, or major festivals to respect the borrower's privacy."
+                            "text": "There is no explicit ban on Sundays. RBI's recovery guidelines ask agents to avoid inappropriate occasions such as a bereavement in the family, and to respect the borrower's privacy."
                         }
                     },
                     {
@@ -219,10 +198,9 @@ export default function CanRecoveryAgentsComeHomePage() {
                                     { id: "right-to-refuse-entry", title: "Refusing Entry" },
                                     { id: "official-visit-timings", title: "Permitted Timings" },
                                     { id: "credential-verification-list", title: "Credential Verification" },
-                                    { id: "ipc-441-criminal-trespass", title: "Trespass Laws (IPC 441)" },
+                                    { id: "ipc-441-criminal-trespass", title: "Trespass Laws (BNS 329, formerly IPC 441)" },
                                     { id: "seizure-and-physical-conduct", title: "Banned Conduct" },
                                     { id: "recording-home-visits", title: "Recording Interactions" },
-                                    { id: "success-stories-home-defense", title: "Member Success" },
                                     { id: "technical-faqs-visits", title: "Technical FAQs" }
                                 ]}
                             />
@@ -240,7 +218,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                                 The sanctity of your home is a fundamental right. When a bank recovery agent stands at your door, they are entering a private space where the laws of the land significantly outweigh the terms of a loan agreement.
                             </p>
                             <p className="mb-8">
-                                One of the most prevalent myths in the Indian debt landscape is that "if you owe money, you have no privacy." This misinformation is weaponized by recovery agencies to intimidate borrowers. However, the Reserve Bank of India (RBI) and the Indian Penal Code (IPC) provide a robust shield. While agents have a technical "right to request" a meeting at your home, they have zero "right to demand" entry.
+                                One of the most prevalent myths in the Indian debt landscape is that "if you owe money, you have no privacy." This misinformation is weaponized by recovery agencies to intimidate borrowers. However, the Reserve Bank of India (RBI) and the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024, provide a robust shield. While agents have a technical "right to request" a meeting at your home, they have zero "right to demand" entry.
                             </p>
                             <div className="bg-gray-900 p-12 rounded-[64px] text-white my-12 shadow-2xl relative border-t-8 border-[#1F5EFF]">
                                 <h3 className="text-2xl font-black mb-6 uppercase tracking-widest text-[#1F5EFF] italic">The Threshold of Legality</h3>
@@ -298,10 +276,10 @@ export default function CanRecoveryAgentsComeHomePage() {
                                 <svg className="w-48 h-48 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" /></svg>
                             </div>
                             <h2 className="text-3xl font-black text-[#2E2E2E] mb-8 border-l-8 border-[#1F5EFF] pl-6 uppercase tracking-tighter">Official Visit Timings</h2>
-                            <p className="text-xl font-bold mb-8 text-[#1F5EFF] italic decoration-gray-200 underline underline-offset-4">"The RBI defines late-night visits as a form of mental cruelty."</p>
+                            <p className="text-xl font-bold mb-8 text-[#1F5EFF] italic decoration-gray-200 underline underline-offset-4">RBI rules bar recovery calls before 8 AM and after 7 PM.</p>
                             <div className="grid md:grid-cols-2 gap-8 relative z-10">
                                 <div className="p-8 bg-white border border-gray-200 rounded-3xl shadow-sm text-center">
-                                    <h3 className="text-[#1F5EFF] text-4xl font-black mb-2 italic">07:00</h3>
+                                    <h3 className="text-[#1F5EFF] text-4xl font-black mb-2 italic">08:00</h3>
                                     <p className="text-[10px] font-black uppercase text-gray-400 tracking-widest">Earliest Permitted Start</p>
                                 </div>
                                 <div className="p-8 bg-white border border-gray-200 rounded-3xl shadow-sm text-center">
@@ -310,7 +288,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                                 </div>
                             </div>
                             <p className="mt-8 text-sm leading-relaxed font-bold opacity-60 uppercase tracking-tighter border-t border-gray-200 pt-6">
-                                *Note: July 2026 guidelines further restrict visits to between 8 AM and 7 PM and strictly prohibit home visits on major festivals or during sensitive family events.*
+                                *Note: The 8 AM to 7 PM calling window comes from RBI&apos;s circular of 12 August 2022 (RBI/2022-23/108). RBI&apos;s final recovery directions, issued on 6 August 2026, take effect on 1 January 2027 and limit contact to the same window unless you authorise otherwise.*
                             </p>
                         </section>
 
@@ -343,7 +321,7 @@ export default function CanRecoveryAgentsComeHomePage() {
 
                         <section id="ipc-441-criminal-trespass" className="scroll-mt-32 mb-20 p-12 bg-white border-4 border-gray-900 rounded-[64px] shadow-2xl relative mt-20">
                             <div className="absolute top-0 left-0 bg-gray-900 text-white px-8 py-3 rounded-br-[32px] font-black uppercase text-xs tracking-widest italic">
-                                Legalese: IPC Section 441
+                                Legalese: Section 329(1) BNS (formerly IPC Section 441)
                             </div>
                             <h2 className="text-3xl md:text-5xl font-black text-gray-900 mb-8 mt-6 uppercase tracking-tighter italic decoration-[#1F5EFF] underline underline-offset-8 leading-none">Criminal Trespass</h2>
                             <p className="text-xl leading-relaxed font-bold italic border-b border-gray-100 pb-8 mb-8 text-gray-800">
@@ -359,7 +337,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                                 Banned Conduct: The Red Lines
                             </h2>
                             <p className="mb-8 leading-relaxed font-medium italic opacity-70 border-l-4 border-[#1F5EFF] pl-6">
-                                The 2026 RBI guidelines provide an exhaustive list of actions that invalidate a recovery attempt and expose the bank to penalties.
+                                RBI&apos;s recovery guidelines list conduct that is not allowed and can expose the lender to regulatory action.
                             </p>
                             <div className="grid md:grid-cols-2 gap-4">
                                 <div className="p-6 bg-red-50 border border-red-100 rounded-3xl flex items-center gap-4 group hover:bg-red-100 transition-colors">
@@ -399,44 +377,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                             </div>
                         </section>
 
-                        <section id="success-stories-home-defense" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Stories of Home Protection</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul V.",
-                                        loc: "New Delhi",
-                                        type: "Aggressive Home Visit",
-                                        outcome: "Apology & Waiver",
-                                        story: "Two agents tried to push their way into my living room at 7:30 PM. I recorded them, cited IPC 441, and called the PCR. The police came and warned them. The next day, the bank branch manager called to apologize and offered a one-time settlement with a 65% discount."
-                                    },
-                                    {
-                                        name: "Priya M.",
-                                        loc: "Bengaluru",
-                                        type: "Identity Verification Win",
-                                        outcome: "Fraud Agency Exposed",
-                                        story: "An agent visited and refused to show a bank ID. I used the credentials checklist from SettleLoans. It turned out he was from a fake sub-agency not even empanelled by the bank. I filed an RBI CMS complaint, and the bank had to freeze my interest accumulation for 6 months."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="technical-faqs-visits" className="scroll-mt-32 mb-12 mt-20">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-widest decoration-[#1F5EFF] underline underline-offset-8 leading-none italic">Home Visit Technical FAQs</h2>
@@ -459,7 +400,7 @@ export default function CanRecoveryAgentsComeHomePage() {
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
                             <p className="text-gray-400 text-[10px] italic font-black uppercase tracking-[0.3em] leading-relaxed max-w-2xl mx-auto">
-                                Disclaimer: This guide is intended for educational purposes regarding legal rights and regulatory guidelines in India. SettleLoans is NOT a legal firm or government body. For specific legal advice, consult an advocate. For official guidelines, visit rbi.org.in.
+                                Disclaimer: This guide is intended for educational purposes regarding legal rights and regulatory guidelines in India. SettleLoans is not a government body. For advice on your specific case, speak to our in-house advocates or an advocate of your choice. For official guidelines, visit rbi.org.in.
                             </p>
                         </div>
 
@@ -495,7 +436,7 @@ export default function CanRecoveryAgentsComeHomePage() {
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg text-base uppercase tracking-widest italic decoration-white underline-offset-4 decoration-2 underline">
                                         Lock the Gate
                                     </Link>
-                                    <p className="mt-4 text-[10px] text-[#DEDEDE]/60 uppercase tracking-widest font-black italic">IPC 441 Specialists. Non-Intrusive Settlement.</p>
+                                    <p className="mt-4 text-[10px] text-[#DEDEDE]/60 uppercase tracking-widest font-black italic">Trespass Law (BNS 329) Guidance. Non-Intrusive Settlement.</p>
                                 </div>
                             </div>
 

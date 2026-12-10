@@ -53,56 +53,11 @@ export default function CarLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-car-loan-settlement#article",
                 "headline": "Best Lawyer for Car Loan Settlement: Navigating Repossession and Debt Resolution in India",
                 "description": "Deep dive into legal protections for car loan borrowers. Learn how to stop illegal repossession, negotiate haircuts, and handle recovery agents.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Content Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-car-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-car-loan-settlement#product",
-                "name": "Car Loan Legal Defence Services",
-                "description": "Professional legal representation for borrowers facing car repossession and recovery harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1850"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sumeet R." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans stopped the bouncers from taking my car. They negotiated a 40% discount on my outstanding loan. Total professionals.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya P." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "Excellent legal advice on SARFAESI notices. They saved my business vehicle when I was in financial distress.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul V." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Very helpful in stopping recovery harassment. They handled everything with the bank professionally.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Kavita S." },
-                        "datePublished": "2024-02-28",
-                        "reviewBody": "The team helped me remove the hypothecation from my RC after I settled my loan. Life saver.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -139,7 +94,6 @@ export default function CarLoanSettlementPage() {
         { id: "why-lawyer", title: "Why Hire a Lawyer" },
         { id: "rebuilding-credit", title: "CIBIL Recovery" },
         { id: "rto-procedure", title: "RTO Formalities" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "comprehensive-faq", title: "Car Loan FAQs" }
     ];
 
@@ -497,60 +451,7 @@ export default function CarLoanSettlementPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Real Impact: Success Stories in Car Loan Settlement
-                            </h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Sumeet R.",
-                                        loc: "Mumbai",
-                                        type: "Hatchback Repo Avoided",
-                                        outcome: "40% Discount Secured",
-                                        story: "The recovery agents were at my gate at 6 AM. SettleLoans responded immediately. Within 2 weeks, they negotiated a settlement that allowed me to keep my car and clear my debt forever."
-                                    },
-                                    {
-                                        name: "Ananya P.",
-                                        loc: "Pune",
-                                        type: "Commercial LCV Default",
-                                        outcome: "Business Vehicle Saved",
-                                        story: "As a small business owner, my delivery van is my life. When I defaulted, the bank sent a SARFAESI notice. SettleLoans used the MSME Act to stop the auction and reached a fair OTS."
-                                    },
-                                    {
-                                        name: "Rahul V.",
-                                        loc: "Delhi",
-                                        type: "Luxury SUV Settlement",
-                                        outcome: "Penal Interest Waived",
-                                        story: "I was underwater with my SUV loan. The penal interest was ballooning. SettleLoans identified contract violations and got the bank to waive 100% of the penalty. Highly recommended."
-                                    },
-                                    {
-                                        name: "Kavita S.",
-                                        loc: "Hyderabad",
-                                        type: "Used Car Loan",
-                                        outcome: "RC Hypothecation Removed",
-                                        story: "Settling with the bank was step one, but getting the RC cleared was another battle. SettleLoans handled the RTO formalities and got me my NOC within 15 days of settlement."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
@@ -560,7 +461,7 @@ export default function CarLoanSettlementPage() {
                                 {[
                                     { q: "Can the bank take my car from a public parking lot?", a: "Not legally without following the SARFAESI procedure and informing the local police station. If they do, it can be treated as theft." },
                                     { q: "What is a car loan settlement percentage?", a: "A car loan settlement (OTS) can range from 20% to 50% of the total outstanding amount, depending on the age of the vehicle and the borrower's hardship." },
-                                    { q: "Will the police help me if recovery agents harass me?", a: "Yes, debt recovery is a civil matter. Any physical threat or intimidation is a criminal offense under Section 506 of the IPC." },
+                                    { q: "Will the police help me if recovery agents harass me?", a: "Yes, debt recovery is a civil matter. Any physical threat or intimidation is a criminal offense under Section 351(2) BNS (formerly Section 506 of the IPC)." },
                                     { q: "Can I settle a car loan if the case is already in court?", a: "Yes, most cases in India are settled during the 'Lok Adalat' or via out-of-court mediation even while litigation is ongoing." },
                                     { q: "How long does the settlement process take?", a: "Typically, a well-managed legal negotiation takes 4 to 8 weeks." },
                                     { q: "Can the bank sue my family for my car loan?", a: "No, unless they are 'co-borrowers' or 'guarantors' on the loan agreement." },

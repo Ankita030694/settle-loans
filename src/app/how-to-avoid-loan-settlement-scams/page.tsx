@@ -90,120 +90,14 @@ const jsonLdGraph = {
       "headline": "How to Identify Fake Loan Settlement Companies & Avoid OTS Scams in India (2026 Guide)",
       "description": "An exhaustive, authoritative guide on identifying fake loan settlement companies, spotting upfront fee traps, forensically verifying bank OTS sanction letters, and navigating legal recourse under Indian law.",
       "image": "https://www.settleloans.in/images/infographics/how-to-avoid-loan-settlement-scams.jpg",
-      "datePublished": "2026-08-20T14:26:57+05:30",
-      "dateModified": "2026-08-20T14:26:57+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-avoid-loan-settlement-scams#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/how-to-avoid-loan-settlement-scams#service",
-      "name": "SettleLoans - Debt Settlement Scam Verification & Legal Protection",
-      "description": "Professional legal verification of bank OTS sanction letters, advocate-led hardship dispute resolution, and 100% transparent performance-based debt settlement services in India.",
-      "url": "https://www.settleloans.in/how-to-avoid-loan-settlement-scams",
-      "image": "https://www.settleloans.in/images/infographics/how-to-avoid-loan-settlement-scams.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I was about to transfer ₹45,000 upfront to a telecaller claiming they represented a 'government debt relief board' offering an 85% settlement on my ICICI loan. SettleLoans advocates reviewed the PDF on WhatsApp and immediately caught it as a forged letter with fake branch codes. SettleLoans then represented my case legitimately directly with ICICI SARB and secured a real OTS with zero scam risk.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Menon"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "After losing my business savings, I was terrified of hiring a settlement company because of all the horror stories about upfront fees. SettleLoans was totally transparent: all settlement payments went directly into my Axis Bank loan account, not a third-party UPI. Their legal team is the real deal.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Chawla"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "SettleLoans verified a suspicious OTS letter I received from a third-party collection agency. They proved the letter was unsigned and fraudulent, saving me from losing ₹1.2 Lakhs. When SettleLoans took over, they settled my Bajaj Finserv loan at 36% legally with an authentic No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "The peace of mind SettleLoans provided is priceless. Their Bar Council empaneled advocates stopped recovery agent threats within 72 hours and warned me about fake settlement scams circulating in Mumbai. Truly India's most ethical debt settlement platform.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -270,7 +164,7 @@ const jsonLdGraph = {
           "name": "How does SettleLoans ensure 100% scam-proof and legal debt settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "SettleLoans eliminates all fraud risks through a 4-pillar trust framework: 1) Zero third-party fund handling—100% of your settlement funds are paid directly to your bank loan account; 2) Representation by Bar Council enrolled advocates who interface directly with bank SARB officers; 3) Independent forensic verification of all OTS letters before any payment is executed; and 4) Mandatory delivery of official ₹0 No Dues Certificates and credit bureau closure tracking."
+            "text": "SettleLoans reduces fraud risk through a 4-pillar trust framework: 1) Zero third-party fund handling: 100% of your settlement funds are paid directly to your bank loan account; 2) Representation by Bar Council enrolled advocates who interface directly with bank SARB officers; 3) Independent forensic verification of all OTS letters before any payment is executed; and 4) Follow-up for official ₹0 No Dues Certificates and credit bureau closure tracking."
           }
         },
         {
@@ -291,21 +185,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

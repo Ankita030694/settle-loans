@@ -49,48 +49,11 @@ export default function BankLoanRecoveryDefencePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-bank-loan-recovery-defence#article",
                 "headline": "Strategic Bank Loan Recovery Defence: Protecting Borrowers in 2025",
                 "description": "A comprehensive guide on defending against banks in recovery proceedings using SARFAESI defects, NPA audits, and lender liability claims.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-bank-loan-recovery-defence#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-bank-loan-recovery-defence#product",
-                "name": "Legal Consultancy for Bank Loan Recovery Defence",
-                "description": "High-end legal representation and consultancy for defending against bank recovery actions under SARFAESI and RDB Acts.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -189,7 +152,6 @@ export default function BankLoanRecoveryDefencePage() {
         { id: "sarfaesi-block", title: "SARFAESI Blocking" },
         { id: "harassment-remedies", title: "Stopping Harassment" },
         { id: "drt-counterclaims", title: "The Counterclaim Power" },
-        { id: "success-stories", title: "Defence Victories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -403,7 +365,7 @@ export default function BankLoanRecoveryDefencePage() {
                                 <li className="flex items-start">
                                     <div className="w-8 h-8 rounded-lg bg-red-100 text-red-600 flex items-center justify-center font-bold mr-4 mt-1">!</div>
                                     <div>
-                                        <strong>Identity Theft:</strong> Many agents pretend to be "Police Officers" or "DRT Officials". This is a criminal offence under IPC Sections 170 and 419. We help you file FIRs that force the local police to take action against the bank's outsourced agencies.
+                                        <strong>Identity Theft:</strong> Many agents pretend to be "Police Officers" or "DRT Officials". This is a criminal offence under Sections 204 and 319(2) BNS (formerly IPC Sections 170 and 419). We help you file FIRs that force the local police to take action against the bank's outsourced agencies.
                                     </div>
                                 </li>
                             </ul>
@@ -454,47 +416,7 @@ export default function BankLoanRecoveryDefencePage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Defence Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">M</div>
-                                        <div>
-                                            <h3 className="font-bold text-[#2E2E2E]">Manufacturing Unit, Pune</h3>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">12 Cr Recovery Halted</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "The bank was trying to seize our factory using a flawed SARFAESI notice signed by a junior officer. We identified the lack of authorization and the miscalculation of interest during the COVID hiatus. The DRT stayed the possession and ordered a fresh audit. The bank eventually settled for 7.5 Cr, saving us 4.5 Cr in penalties."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: 4.5 Cr Saved & Factory Protected</div>
-                                </div>
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">N</div>
-                                        <div>
-                                            <h4 className="font-bold text-[#2E2E2E]">Individual Borrower, Delhi</h4>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Harassment Lawsuit Victory</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "Recovery agents were calling my office and using abusive language. SettleLoans helped me record the calls and file a case in the Consumer Forum. The court ordered the bank to pay 2 Lakhs in damages for mental agony and stopped all recovery till the loan was properly restructured. The bank settled the loan for base principal immediately after."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: Harassment Stopped & Principal Settlement</div>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

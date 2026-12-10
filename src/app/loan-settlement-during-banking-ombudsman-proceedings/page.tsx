@@ -33,14 +33,14 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Settle Loan During RBI Ombudsman | SettleLoans',
-  description: 'Learn how to settle loan during rbi ombudsman complaint. Use RBI CMS portal pressure to secure a 60% to 70% debt haircut via conciliation.',
+  description: 'Learn how to settle a loan during an RBI Ombudsman complaint: the CMS portal process, the 30-day rule and how conciliation can support settlement talks. Outcomes vary by case.',
   keywords: [
     'how to settle loan during rbi ombudsman complaint',
     'loan settlement banking ombudsman proceedings',
     'rbi cms portal loan settlement',
     'banking ombudsman conciliation loan compromise',
     'settle personal loan during ombudsman complaint',
-    'rbi integrated ombudsman scheme 2021 settlement',
+    'rbi integrated ombudsman scheme 2026 settlement',
     'bank principal nodal officer loan settlement',
     'rbi complaint maximum haircut loan settlement',
     'ots settlement through banking ombudsman',
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Settle Loan During RBI Ombudsman | SettleLoans',
-    description: 'Learn how to settle loan during rbi ombudsman complaint. Use RBI CMS portal pressure to secure a 60% to 70% debt haircut via conciliation.',
+    description: 'Learn how to settle a loan during an RBI Ombudsman complaint: the CMS portal process, the 30-day rule and how conciliation can support settlement talks. Outcomes vary by case.',
     url: 'https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings',
     siteName: 'SettleLoans',
     images: [
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Settle Loan During RBI Ombudsman | SettleLoans',
-    description: 'Learn how filing a complaint on the RBI CMS portal creates institutional leverage, freezes recovery harassment, and yields a 60% to 70% loan settlement haircut.',
+    description: 'Learn how filing a complaint on the RBI CMS portal creates institutional leverage, can help curb recovery harassment, and can support settlement talks (outcomes depend on the lender and your case).',
     images: ['https://www.settleloans.in/images/infographics/loan-settlement-during-banking-ombudsman-proceedings.jpg'],
   },
 };
@@ -87,8 +87,8 @@ const faqsList = [
     answer: "Borrowers must first submit a formal written grievance to the bank's internal redressal cell and Principal Nodal Officer. The Ombudsman assumes jurisdiction only if the complaint is rejected, unresolved, or unanswered after 30 days."
   },
   {
-    name: "Which clauses of RB-IOS 2021 govern debt settlement conciliation?",
-    answer: "Clause 10 covers grounds of complaint regarding service deficiencies, Clause 11 specifies online CMS filing procedures, and Clause 14 governs formal conciliation and mediation proceedings that result in binding settlement agreements."
+    name: "Which Ombudsman Scheme clauses govern debt settlement conciliation?",
+    answer: "Under the 2021 scheme, Clause 10 covers grounds of complaint regarding service deficiencies, Clause 11 specifies online CMS filing procedures, and Clause 14 governs conciliation and mediation. The Reserve Bank - Integrated Ombudsman Scheme, 2026 has applied to complaints filed from 1 July 2026 (the 2021 scheme now covers only older complaints), so check the 2026 scheme text for the current clause numbers."
   },
   {
     name: "Will filing an Ombudsman complaint stop recovery agent harassment immediately?",
@@ -108,7 +108,7 @@ const faqsList = [
   },
   {
     name: "What is the timeline for receiving a No Dues Certificate after settlement?",
-    answer: "Under RBI Circular RBI/2023-24/60, lenders must deliver the official No Dues Certificate and update credit bureaus within 30 calendar days. Delays obligate the bank to pay statutory compensation of ₹5,000 per day to the borrower."
+    answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
   }
 ];
 
@@ -120,7 +120,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings#webpage",
       "url": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings",
       "name": "How to Settle Loan During RBI Ombudsman Complaint: Maximum Leverage Guide",
-      "description": "Comprehensive legal and regulatory guide on settling defaulted personal, credit card, and business loans during RBI Banking Ombudsman proceedings. Learn how CMS portal conciliation unlocks 60%–70% debt haircuts.",
+      "description": "Comprehensive legal and regulatory guide on settling defaulted personal, credit card, and business loans during RBI Banking Ombudsman proceedings. Learn how CMS portal conciliation can support settlement talks.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings#breadcrumb"
       },
@@ -154,140 +154,18 @@ const jsonLdGraph = {
       "@type": "Article",
       "@id": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings#article",
       "headline": "How to Settle Loan During RBI Ombudsman Complaint: Maximum Negotiation Leverage",
-      "description": "Detailed strategic roadmap for borrowers seeking loan compromise through the Reserve Bank - Integrated Ombudsman Scheme, 2021. Analysis of CMS portal pressure, PNO compliance obligations, NPV recovery formulations, and 60%–70% haircut agreements.",
+      "description": "Detailed strategic roadmap for borrowers seeking loan compromise through the Reserve Bank - Integrated Ombudsman Scheme, 2026. Analysis of CMS portal pressure, PNO compliance obligations, NPV recovery formulations, and settlement negotiations.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-during-banking-ombudsman-proceedings.jpg",
-      "datePublished": "2026-09-05T10:00:00+05:30",
-      "dateModified": "2026-09-05T10:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer service",
-        "areaServed": "IN",
-        "availableLanguage": ["en", "hi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings#service",
-      "name": "SettleLoans - Banking Ombudsman Settlement & Debt Resolution Advisory",
-      "description": "Specialized legal representation for borrowers negotiating debt compromises during RBI Integrated Ombudsman proceedings. We leverage regulatory compliance pressure to secure maximum loan haircuts and authentic No Dues Certificates.",
-      "url": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings",
-      "image": "https://www.settleloans.in/images/infographics/loan-settlement-during-banking-ombudsman-proceedings.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2580",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Iyer"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "HDFC Bank was pursuing me for ₹16 Lakhs on an unsecured personal loan with aggressive agency calls. SettleLoans drafted a formal complaint to the Principal Nodal Officer and escalated it to the RBI CMS portal. Faced with Ombudsman scrutiny, the bank agreed to a mutual conciliation hearing and approved a One-Time Settlement of ₹5.2 Lakhs (a 67.5% haircut). The official closure letter arrived within 20 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Shalini Mittal"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "After job disruption, my ICICI credit card dues ballooned to ₹9.4 Lakhs due to compounding finance charges. Recovery agents contacted my relatives in violation of RBI rules. SettleLoans documented the evidence and filed a detailed petition on the RBI CMS portal. The bank's zonal compliance cell intervened directly, dismissed the agency, and settled the entire debt for ₹2.9 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anandvardhan Kulkarni"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Axis Bank rejected my initial hardship letters for a business overdraft default of ₹22 Lakhs. SettleLoans invoked the Reserve Bank - Integrated Ombudsman Scheme 2021. The pressure of pending regulatory review forced the bank's Internal Ombudsman to review our file. We achieved an amicable conciliation settlement of ₹7.5 Lakhs with complete waiver of all penal interest.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tanvi Sen"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "I was overwhelmed by collection calls from multiple NBFC apps. SettleLoans consolidated the grievances into a single statutory complaint on the CMS portal citing fair practice violations. The lenders immediately ceased all collection tactics and agreed to structured One-Time Settlements averaging a 63% principal reduction.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/loan-settlement-during-banking-ombudsman-proceedings#faq",
@@ -305,7 +183,7 @@ const jsonLdGraph = {
 
 const tocItems = [
   { id: 'ombudsman-leverage-loan-settlement', title: '1. The RBI Ombudsman Leverage in Loan Settlement' },
-  { id: 'statutory-framework-rb-ios-2021', title: '2. Statutory Grounding: RB-IOS 2021 & Conciliation Rules' },
+  { id: 'statutory-framework-rb-ios-2021', title: '2. Statutory Grounding: RB-IOS 2026 & Conciliation Rules' },
   { id: 'cms-portal-pressure-compliance-escalation', title: '3. CMS Portal Pressure & Bank Compliance Escalation' },
   { id: 'bank-accounting-provisioning-npv-calculus', title: '4. Bank Provisioning Burden & NPV Recovery Calculus' },
   { id: 'ombudsman-settlement-visual-roadmap', title: '5. Banking Ombudsman Loan Settlement Visual Roadmap' },
@@ -393,12 +271,12 @@ export default function LoanSettlementBankingOmbudsmanPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RB-IOS 2021 &amp; RBI Fair Lending Compliant</span>
+              <span>RB-IOS 2026 &amp; RBI Fair Lending Compliant</span>
             </span>
           </div>
 
@@ -439,7 +317,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                 <span>Ombudsman Settlement Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Filing an escalation on the RBI CMS portal under the Reserve Bank - Integrated Ombudsman Scheme, 2021 transfers your dispute from aggressive recovery agents to the bank&apos;s internal compliance committee. Under regulatory conciliation rules, banks face severe supervisory scrutiny, enabling borrowers to negotiate a decisive 60% to 70% debt haircut through a mutual compromise.
+                Filing an escalation on the RBI CMS portal under the Reserve Bank - Integrated Ombudsman Scheme, 2026 transfers your dispute from aggressive recovery agents to the bank&apos;s internal compliance committee. Under regulatory conciliation rules, banks face severe supervisory scrutiny, which can open the door to a negotiated mutual compromise. Settlement amounts depend on the lender and your case; nothing is guaranteed.
               </p>
             </div>
           </aside>
@@ -460,7 +338,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>60% to 70% Haircut Window:</strong> Lenders prefer executing a mutual conciliation compromise under Clause 14 rather than risking adverse Ombudsman awards, supervisory audits, or Section 47A financial penalties.</span>
+                  <span><strong>Conciliation Window:</strong> Lenders often prefer a mutual conciliation compromise rather than risking adverse Ombudsman awards, supervisory audits, or Section 47A financial penalties.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -472,7 +350,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory 30-Day NDC Delivery:</strong> Upon receiving settlement remittance, lenders must issue an official No Dues Certificate and update credit bureaus within 30 days under RBI Circular RBI/2023-24/60.</span>
+                  <span><strong>Written Closure Proof:</strong> For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and a No Dues confirmation, then check your credit report. RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans.</span>
                 </li>
               </ul>
             </div>
@@ -486,7 +364,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                 When a borrower suffers severe economic hardship—such as severe medical emergencies, job termination, business collapse, or sudden income reduction—unsecured personal loans, credit cards, and business credit lines quickly enter default. Lenders routinely assign delinquent accounts to aggressive collection agencies that rely on pressure tactics, while branch managers assert they lack discretionary authority to waive penal charges or approve principal haircuts.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                This power imbalance dissolves when a borrower strategically invokes the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021 (RB-IOS 2021)</strong> via the Complaint Management System (CMS) portal at <strong>cms.rbi.org.in</strong>. Registering a formal regulatory grievance elevates the case above external collection agencies directly to the bank&apos;s executive compliance leadership and Principal Nodal Officer (PNO).
+                This power imbalance dissolves when a borrower strategically invokes the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026)</strong> via the Complaint Management System (CMS) portal at <strong>cms.rbi.org.in</strong>. Registering a formal regulatory grievance elevates the case above external collection agencies directly to the bank&apos;s executive compliance leadership and Principal Nodal Officer (PNO).
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 In commercial banking regulation, the Banking Ombudsman operates as the supervisory arm of the Reserve Bank of India. When an institution receives a formal inquiry regarding unfair debt recovery, compounding penal interest, or failure to consider verified financial distress, it faces acute compliance scrutiny. To avoid supervisory penalties and adverse public awards, lenders become highly motivated to negotiate an amicable compromise featuring a <strong>60% to 70% principal haircut</strong>.
@@ -496,10 +374,10 @@ export default function LoanSettlementBankingOmbudsmanPage() {
             {/* Section 2: Statutory Grounding: RB-IOS 2021 & Conciliation Rules */}
             <section id="statutory-framework-rb-ios-2021" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                2. Statutory Grounding: RB-IOS 2021 &amp; Conciliation Rules
+                2. Statutory Grounding: RB-IOS 2026 &amp; Conciliation Rules
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Navigating an institutional loan settlement requires grounding in Reserve Bank of India statutory frameworks. Notified on November 12, 2021, the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021</strong> consolidated earlier disparate banking, NBFC, and digital transaction ombudsman frameworks into a single quasi-judicial mechanism covering commercial banks, regional rural banks, scheduled cooperative banks, and systemically important NBFCs. Four critical clauses govern the debt settlement process:
+                Navigating an institutional loan settlement requires grounding in Reserve Bank of India statutory frameworks. Notified on November 12, 2021, the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021</strong> consolidated earlier disparate banking, NBFC, and digital transaction ombudsman frameworks into a single quasi-judicial mechanism covering commercial banks, regional rural banks, scheduled cooperative banks, and systemically important NBFCs. It has been replaced by the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026</strong> for complaints filed from 1 July 2026; the 2021 scheme now governs only complaints filed before that date. The four clauses below are numbered as in the 2021 scheme, so check the 2026 scheme text for current numbering:
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
@@ -672,7 +550,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-slate-600 mt-2">
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stages 1–2: PNO Notice &amp; CMS Escalation</span>
-                  <span>Serve statutory grievance to bank PNO; upon 30 days non-resolution, lodge formal complaint on cms.rbi.org.in citing RB-IOS 2021 clauses.</span>
+                  <span>Serve statutory grievance to bank PNO; upon 30 days non-resolution, lodge formal complaint on cms.rbi.org.in under the Reserve Bank - Integrated Ombudsman Scheme, 2026.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stages 3–4: Compliance Audit &amp; Conciliation</span>
@@ -800,7 +678,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                   <span>Statutory 30-Day NDC Delivery &amp; Penalty Rule</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under RBI Circular RBI/2023-24/60, lenders must deliver an official No Dues Certificate and update credit bureaus within 30 calendar days of receiving settlement remittance. Lenders failing to meet this deadline are statutorily liable to pay compensation of ₹5,000 per day of delay to the borrower.
+                  RBI Circular RBI/2023-24/60 requires lenders to return original property documents within 30 days of full repayment or settlement of a secured loan, with ₹5,000 per day of compensation for lender-caused delay. It does not cover No Dues Certificates. For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and a closure or No Dues confirmation, and check your credit report after the next bureau update.
                 </p>
               </div>
 
@@ -851,7 +729,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                   <tbody>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Ombudsman Conciliation</td>
-                      <td>RBI CMS Portal (Clause 14 RB-IOS 2021)</td>
+                      <td>RBI CMS Portal (RB-IOS 2026 conciliation)</td>
                       <td>60% – 70% Principal Haircut</td>
                       <td>45 – 75 Days</td>
                       <td>Highest leverage; zero court fees; mandatory compliance oversight</td>
@@ -882,7 +760,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                While Lok Adalat resolves consensual disputes quickly, it lacks supervisory enforcement. Banking Ombudsman conciliation combines intense regulatory oversight on senior bank leadership with formal conciliation powers to unlock maximum lawful haircuts.
+                While Lok Adalat resolves consensual disputes quickly, it lacks supervisory enforcement. Banking Ombudsman conciliation combines intense regulatory oversight on senior bank leadership with formal conciliation powers. The ranges above are indicative only; actual settlement amounts depend on the lender and your case.
               </p>
             </section>
 
@@ -957,7 +835,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2021 (RB-IOS Full Text)</span>
+                  <span className="font-semibold text-slate-800">Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Banking Regulation Act, 1949 (Section 47A - Regulatory Penalties)</span></span>
@@ -976,7 +854,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm"
                 >
-                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Mandatory 30-Day NDC Delivery &amp; Penalty)</span>
+                  <span className="font-semibold text-slate-800">RBI Circular RBI/2023-24/60 (Return of Property Documents on Secured Loans Within 30 Days)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
               </div>
@@ -1019,7 +897,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                   Loan Penalty Waiver Guide
                 </Link>
                 <Link
-                  href="/rbi-guidelines-calling-after-7pm-complaint"
+                  href="/rbi-guidelines-calling-after-7pm"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Recovery Calling After 7 PM
@@ -1037,7 +915,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery
@@ -1094,7 +972,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Facing Relentless Harassment or Stalled OTS Talks?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Do not let banks pressure you into paying inflated compounding penalties. Engage our senior advocates to escalate your dispute on the RBI CMS portal and secure a 60%–70% OTS.
+                Do not let banks pressure you into paying inflated compounding penalties. Engage our senior advocates to escalate your dispute on the RBI CMS portal and pursue a negotiated settlement. Outcomes depend on the lender and your case.
               </p>
               <Link
                 href="/contact"
@@ -1112,7 +990,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RB-IOS 2021 Statutory Conciliation</span>
+                  <span>RB-IOS 2026 Conciliation</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

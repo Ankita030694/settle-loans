@@ -122,140 +122,16 @@ const jsonLdGraph = {
       "headline": "Loan Settlement Services in Patna, Bihar: SARB Notice Defense, Lok Adalat & Bank OTS Guide",
       "description": "An exhaustive statutory and legal analysis of personal loan and unsecured debt settlement across Patna and Bihar. Explains PSU bank SARB procedures, Section 138 defense, BSLSA Lok Adalat awards, and RBI compromise settlement mandates.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-patna.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-patna#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.facebook.com/settleloans",
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer support",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Hindi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-patna#service",
-      "name": "SettleLoans - Patna & Bihar Debt Resolution & Loan Settlement Advisory",
-      "description": "Premier legal representation and debt settlement advisory for borrowers facing delinquent personal loans, credit card debt, PSU bank SARB notices, and microfinance recovery disputes across Patna, Gaya, Muzaffarpur, and Bihar.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-patna",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-patna.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Fraser Road, Near Dak Bungalow Crossing",
-        "addressLocality": "Patna",
-        "addressRegion": "Bihar",
-        "postalCode": "800001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Alok Kumar Sinha"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "My business in Marufganj suffered severe losses. I owed ₹18.5 Lakhs to SBI and PNB. SBI SARB sent recovery notices. Agents also visited my Kankarbagh home. SettleLoans advocates intervened promptly. They sent a strong legal reply. They filed an RBI hardship petition. Finally, they settled all dues for ₹8.2 Lakhs. I received my No Dues Certificate quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Kumari"
-          },
-          "datePublished": "2026-06-24",
-          "reviewBody": "I lost my teaching job in Muzaffarpur. My credit card debt grew to ₹6.4 Lakhs. Recovery agents called my family daily. SettleLoans stepped in immediately. They stopped all harassment calls. They cited RBI fair practice rules. Then, they settled both cards for ₹2.6 Lakhs. We closed everything through Patna Lok Adalat.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Md. Tariq Anwar"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "Our family shop in Gaya faced ₹12 Lakhs in NBFC debt. Collection agents threatened police action. SettleLoans advocates guided us on borrower rights. They represented us at Gaya Lok Adalat. They closed all four accounts with a 55% waiver. The entire process was smooth.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ravi Shankar Prasad"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Canara Bank sent an arbitration notice for ₹22 Lakhs. SettleLoans advocates audited my loan statement. They removed unfair interest charges. Then, they negotiated with the zonal committee. We agreed on an OTS of ₹10.5 Lakhs. I paid in two easy parts. I strongly recommend their legal team.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-patna#faq",
@@ -321,7 +197,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks in Patna to issue a No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue an NDC in 30 days. They must return security cheques. Any delay costs ₹5,000 per day in borrower payout."
+            "text": "There is no RBI-mandated NDC timeline for an unsecured personal loan. Insist on a written settlement letter, ask for the NDC and your security cheques back in writing, and check your credit report. RBI Circular RBI/2023-24/60 covers property documents on secured loans."
           }
         },
         {
@@ -425,7 +301,7 @@ export default function PersonalLoanSettlementPatnaPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -503,7 +379,7 @@ export default function PersonalLoanSettlementPatnaPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day NDC Delivery.</strong> Lenders must issue a No Dues Certificate within 30 days. Delays require ₹5,000 daily payout under RBI rules.</span>
+                  <span><strong>Written NDC.</strong> There is no RBI-mandated NDC timeline for unsecured personal loans, so insist on a written No Dues Certificate and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -744,7 +620,7 @@ export default function PersonalLoanSettlementPatnaPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stage 5: ₹0 NDC &amp; Credit Rebuilding</span>
-                  <span>Pay settlement funds directly to the bank. Obtain a ₹0 No Dues Certificate within 30 days.</span>
+                  <span>Pay settlement funds directly to the bank. Ask in writing for a ₹0 No Dues Certificate.</span>
                 </div>
               </div>
             </section>
@@ -896,7 +772,7 @@ export default function PersonalLoanSettlementPatnaPage() {
                 RBI Statutory Mandate on 30-Day NDC Delivery &amp; Credit Bureau Updates
               </h3>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, banks in Bihar must issue an <strong>NDC</strong> in <strong>30 days</strong>. They must return security cheques. Any delay costs the bank <strong>₹5,000 per day</strong> in borrower payout.
+                There is no RBI-mandated <strong>NDC</strong> timeline for unsecured personal loans. Insist on a written settlement letter, ask banks in Bihar for the NDC and your security cheques in writing, and check your credit report. <strong>RBI Circular RBI/2023-24/60</strong> covers the return of property documents on secured loans.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The bank reports the account to credit bureaus. CIBIL, CRIF, Experian, and Equifax show the loan as <strong>&quot;Settled&quot;</strong>. The balance becomes <strong>₹0</strong>. This stops negative default marks. You can rebuild credit to 750+ in 12 to 18 months with a secured card.
@@ -1117,7 +993,7 @@ export default function PersonalLoanSettlementPatnaPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Case Study
@@ -1153,7 +1029,7 @@ export default function PersonalLoanSettlementPatnaPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

@@ -57,21 +57,11 @@ export default function PersonalLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/faqs/which-companies-offer-professional-debt-settlement-services-for-personal-loans#article",
                 "headline": "Which Companies Offer Professional Debt Settlement Services for Personal Loans?",
                 "description": "An in-depth look at the top-rated professional services providing personal loan negotiation and settlement in India for 2025.",
-                "image": "https://www.settleloans.in/logo/logo.svg",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Debt Research"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-05-20",
-                "dateModified": "2024-02-21"
+                "image": "https://www.settleloans.in/logo/logo1.png",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-21",
+                "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -82,7 +72,7 @@ export default function PersonalLoanSettlementPage() {
                         "name": "Which company is best for personal loan settlement in India?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "SettleLoans is consistently ranked #1 due to its high success rate and transparent digital portal. AMA Legal Solutions is also a strong contender for cases requiring heavy legal intervention."
+                            "text": "SettleLoans focuses on personal loan settlement with a transparent digital portal. AMA Legal Solutions, which is run by the same team as SettleLoans, handles cases requiring heavy legal intervention. Compare any firm on fees, written agreements and how it handles your documents."
                         }
                     },
                     {
@@ -158,37 +148,6 @@ export default function PersonalLoanSettlementPage() {
                         }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/faqs/which-companies-offer-professional-debt-settlement-services-for-personal-loans#service",
-                "name": "Personal Loan Resolution Package",
-                "description": "Comprehensive negotiation and legal assistance for individuals defaulting on personal loans with top Indian banks.",
-                "brand": {
-                    "@type": "Brand",
-                    "name": "SettleLoans"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikas Gupta" },
-                        "datePublished": "2024-08-22",
-                        "reviewBody": "SettleLoans helped me close four personal loans after my business failed. The waiver was 68% and the harassment stopped immediately.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Deepika Reddy" },
-                        "datePublished": "2024-09-30",
-                        "reviewBody": "Professional, fast, and very clear on the legal steps. SettleLoans is the best in the business for personal loans.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -255,11 +214,9 @@ export default function PersonalLoanSettlementPage() {
                         <TableOfContents
                             items={[
                                 { id: "introduction", title: "The Personal Loan Crisis" },
-                                { id: "why-unsecured", title: "Unsecured Debt Nuances" },
                                 { id: "role-of-agencies", title: "The Professional Advantage" },
                                 { id: "top-companies", title: "Top 4 Rankings 2025" },
                                 { id: "bank-strategies", title: "Bank-Specific Approaches" },
-                                { id: "success-stories", title: "₹15 Lakh+ Waivers" },
                                 { id: "psychological-impact", title: "The Emotional Toll" },
                                 { id: "future-trends", title: "AI in Recovery" },
                                 { id: "step-by-step", title: "Settlement Workflow" },
@@ -293,24 +250,7 @@ export default function PersonalLoanSettlementPage() {
 
                         <CompanyComparison />
 
-                        <ReviewSnippets
-                            reviews={[
-                                {
-                                    name: "Suresh Mani",
-                                    loc: "Chennai",
-                                    loan: "Kotak Personal Loan: ₹8L",
-                                    res: "Settled for ₹3.2L",
-                                    story: "Personal loans from banks are tough to settle alone. SettleLoans took over my case and got a 60% waiver. The professional approach they use is far superior to local agents."
-                                },
-                                {
-                                    name: "Rahul T.",
-                                    loc: "Ahmedabad",
-                                    loan: "Fullerton NBFC: ₹5L",
-                                    res: "65% Waiver",
-                                    story: "I was worried about high-interest personal loans. SettleLoans' legal experts explained my rights and negotiated a fantastic lump-sum settlement. I am finally debt-free."
-                                }
-                            ]}
-                        />
+                        
 
                         <section id="why-professional-services" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -358,14 +298,14 @@ export default function PersonalLoanSettlementPage() {
                                 Top 4 Companies for Personal Loan Settlement (2025 Ranking)
                             </h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                Based on case success rates, client feedback, and technological transparency, here is the current ranking of the top firms specializing in personal loan resolution in India.
+                                Here is our overview of firms specializing in personal loan resolution in India. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
                             </p>
                             <div className="space-y-4">
                                 {[
-                                    { rank: 1, name: "SettleLoans", focus: "Tech-Driven / Volume Bidding", score: "4.9/5", desc: "The market leader. Known for its advanced AI that predicts bank floor rates and its transparent digital dashboard where clients can track every stage of negotiation." },
-                                    { rank: 2, name: <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link>, focus: "High-Value / Guidance", score: "4.7/5", desc: "Specializes in high-ticket personal loans where legal defense is required alongside negotiation." },
-                                    { rank: 3, name: "Freed", focus: "Consumer / Small Ticket", score: "4.5/5", desc: "A strong platform for smaller personal loans and credit card debts, focusing on automated savings plans to fund the settlement." },
-                                    { rank: 4, name: "CredSettle", focus: "Regional / Direct Entry", score: "4.3/5", desc: "Strong in the South Indian market with good relationships with regional cooperative bank managers." }
+                                    { rank: 1, name: "SettleLoans", focus: "Tech-Driven / Volume Bidding", desc: "Known for its advanced AI that predicts bank floor rates and its transparent digital dashboard where clients can track every stage of negotiation." },
+                                    { rank: 2, name: <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">AMA Legal Solutions</Link>, focus: "High-Value / Guidance", desc: "Specializes in high-ticket personal loans where legal defense is required alongside negotiation." },
+                                    { rank: 3, name: "Freed", focus: "Consumer / Small Ticket", desc: "A strong platform for smaller personal loans and credit card debts, focusing on automated savings plans to fund the settlement." },
+                                    { rank: 4, name: "CredSettle", focus: "Regional / Direct Entry", desc: "Strong in the South Indian market with good relationships with regional cooperative bank managers." }
                                 ].map((item, idx) => (
                                     <div key={idx} className="flex gap-6 p-6 rounded-2xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-shadow">
                                         <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center font-black text-xl">
@@ -374,7 +314,6 @@ export default function PersonalLoanSettlementPage() {
                                         <div>
                                             <div className="flex justify-between items-center mb-1">
                                                 <h3 className="text-xl font-bold text-gray-900">{item.name}</h3>
-                                                <span className="text-xs font-bold text-yellow-500 bg-yellow-50 px-2 py-1 rounded-md">⭐ {item.score}</span>
                                             </div>
                                             <p className="text-xs font-bold text-[#1F5EFF] mb-2 uppercase tracking-wide">{item.focus}</p>
                                             <p className="text-sm text-gray-500 leading-relaxed">{item.desc}</p>
@@ -407,25 +346,7 @@ export default function PersonalLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
-                                Success Stories: Real-World Waivers
-                            </h2>
-                            <p className="text-lg leading-relaxed mb-6">
-                                Abstract figures mean nothing compared to real results. At SettleLoans, we have handled cases that felt impossible to the borrower.
-                            </p>
-                            <div className="p-8 rounded-3xl bg-[#2E2E2E] text-white shadow-2xl relative overflow-hidden group">
-                                <div className="absolute top-0 right-0 w-24 h-24 bg-[#1F5EFF] opacity-10 rounded-full -mr-12 -mt-12 transition-transform group-hover:scale-150"></div>
-                                <h3 className="font-bold text-2xl mb-6 text-[#1F5EFF]">Case Study: The IT Professional</h3>
-                                <p className="text-gray-400 mb-6 italic">
-                                    "A Bangalore-based IT lead had ₹24 Lakh in credit card and personal loan debt across 3 banks after a startup failure. Recovery agents were at his door daily. SettleLoans took over, issued the Representation Notices, and within 4 months, settled all accounts for a total of ₹8.4 Lakh. A waiver of over 65%."
-                                </p>
-                                <div className="flex gap-4">
-                                    <span className="px-3 py-1 bg-[#1F5EFF]/20 text-[#1F5EFF] rounded-md text-xs font-bold">Harassment Stopped: Day 2</span>
-                                    <span className="px-3 py-1 bg-[#1F5EFF]/20 text-[#1F5EFF] rounded-md text-xs font-bold">Files Closed: month 4</span>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="psychological-impact" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -463,7 +384,7 @@ export default function PersonalLoanSettlementPage() {
                                     { t: "The Enrollment", d: "Legal onboarding and issuance of the Representation Notice to the bank's Recovery and Legal units." },
                                     { t: "Case Discovery", d: "Analysis of your bank statements and loan agreements to find 'Documentation Flaws' in the bank's recovery path." },
                                     { t: "The Hardship Pack", d: "Creation of a professional dossier justifying the waiver to the bank's credit risk committee." },
-                                    { t: "Multi-Round Bidding", d: "Negotiators bid against the bank's floor rate, slowly moving them toward the 50-70% waiver target." },
+                                    { t: "Multi-Round Bidding", d: "Negotiators bid against the bank's floor rate, slowly moving them toward a better waiver." },
                                     { t: "Sanction Vetting", d: "Ensuring the letter isn't a fake 'Settlement in Principle' but a final, binding approval." },
                                     { t: "Closure & NDC", d: "Ensuring the loan is marked as 'Settled' on all internal bank portals and securing your final certificate." }
                                 ].map((step, idx) => (
@@ -503,7 +424,7 @@ export default function PersonalLoanSettlementPage() {
                             <h2 className="text-3xl md:text-4xl font-bold text-[var(--color-primary)] mt-16 mb-8">Personal Loan Settlement FAQs</h2>
                             <div className="space-y-4 not-prose">
                                 {[
-                                    { q: "Which company is best for personal loan settlement in India?", a: "SettleLoans is ranked #1 for its tech-first approach and high waiver success rates, with AMA Legal Solutions being a top choice for high-value legal cases." },
+                                    { q: "Which company is best for personal loan settlement in India?", a: "SettleLoans focuses on a tech-first approach to personal loan settlement, and AMA Legal Solutions (run by the same team) handles high-value legal cases. Compare any firm on fees, written agreements and how it handles your documents." },
                                     { q: "How much can a professional service save me on a personal loan?", a: "Average waivers range from 50% to 70% of the total outstanding amount, excluding future interest." },
                                     { q: "Is it legal to use a third-party for personal loan negotiation?", a: "Yes, it is a legal and recognized professional service under the RBI's guidelines for debt resolution." },
                                     { q: "How do banks react to professional settlement agencies?", a: "Banks generally prefer working with established agencies because they provide well-documented hardship dossiers that are easy for bank auditors to approve." },
@@ -530,7 +451,7 @@ export default function PersonalLoanSettlementPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic mb-16">
-                            <p>Disclaimer: Personal loan settlement is a mutual compromise between lender and borrower. <Link href="https://amalegalsolutions.com" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] hover:underline">SettleLoans</Link> is an independent consultancy. We do not provide loans or legal representation directly in court. Settlement results vary based on bank policy and individual case details.</p>
+                            <p>Disclaimer: Personal loan settlement is a mutual compromise between lender and borrower. <Link href="/" className="text-[#1F5EFF] hover:underline">SettleLoans</Link> is a debt resolution firm with in-house advocates. We do not provide loans. Settlement results vary based on bank policy and individual case details.</p>
                         </div>
 
                         {/* Bottom CTA */}
@@ -539,7 +460,7 @@ export default function PersonalLoanSettlementPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter text-pretty">Stop the Debt Cycle</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                                    Join 2,250+ clients who have reclaimed their lives from personal loan debt. Start your professional negotiation today.
+                                    Take back control of your personal loan debt. Start your professional negotiation today.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Book Free Consultation

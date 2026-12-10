@@ -19,7 +19,6 @@ export default function EducationLoanDefaultPage() {
     { id: 'cosigner-risks', title: 'Co-Signer & Parent Liability' },
     { id: 'legal-actions', title: 'Bank Legal Actions' },
     { id: 'protection-steps', title: 'Steps to Protect Yourself' },
-    { id: 'success-stories', title: 'Settlement Success Stories' },
     { id: 'faq', title: 'Frequently Asked Questions' },
   ];
 
@@ -59,20 +58,10 @@ export default function EducationLoanDefaultPage() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Education Loan Default Consequences in India & Co-Signer Liability",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans Expert Team"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      },
-      "datePublished": "2024-05-15T08:00:00+08:00",
-      "dateModified": "2024-05-15T08:00:00+08:00"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-23",
+      "dateModified": "2026-11-09"
     },
     {
       "@context": "https://schema.org",
@@ -157,51 +146,6 @@ export default function EducationLoanDefaultPage() {
             "@type": "Answer",
             "text": "RBI strictly prohibits harassment by recovery agents. You can file a formal complaint with the bank's grievance officer, the Banking Ombudsman, or file a police complaint if agents use abuse or physical threats."
           }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Education Loan Legal Consultation & Settlement Service",
-      "description": "Expert legal assistance for education loan defaulters. Protect co-signers, stop harassment, and negotiate settlements.",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoan"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "124"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rahul M." },
-          "datePublished": "2024-03-12",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "Lost my job and couldn't pay my 15L education loan. SettleLoan stopped the bank from harassing my retired parents and negotiated a 6L settlement."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Sneha K." },
-          "datePublished": "2024-02-28",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "My parents' house was on the line due to my student loan default. The legal team helped us get a moratorium extension and structured a manageable EMI plan."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Amit D." },
-          "datePublished": "2024-04-05",
-          "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-          "reviewBody": "Very professional service. They handled all the legal notices from the bank directly. Saved me from immense mental torture."
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Priya V." },
-          "datePublished": "2024-01-18",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "reviewBody": "Best decision to hire them. The bank was threatening my co-signer dad daily. SettleLoan intervened legally and we finally settled for 40% of the principal."
         }
       ]
     }
@@ -421,116 +365,7 @@ export default function EducationLoanDefaultPage() {
             </section>
 
             {/* Success Stories */}
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">
-                Recent Education Loan Settlements
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {/* Review Card 1 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-lg transition-colors">
-                        R
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">Rahul M.</h3>
-                        <div className="flex gap-1">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4 text-xs font-bold">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 uppercase">Loan: ₹15L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 uppercase">Settled: ₹6L</span>
-                  </div>
-                  <p className="text-[#555] leading-relaxed">
-                    "Lost my job and couldn't pay my loan. The legal team stopped the bank from harassing my retired parents and negotiated an incredible settlement."
-                  </p>
-                </div>
-
-                {/* Review Card 2 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-lg transition-colors">
-                        S
-                      </div>
-                      <div>
-                        <h4 className="font-bold text-[#2E2E2E]">Sneha K.</h4>
-                        <div className="flex gap-1">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4 text-xs font-bold">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 uppercase">Loan: ₹22L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 uppercase">Restructured</span>
-                  </div>
-                  <p className="text-[#555] leading-relaxed">
-                    "My parents' house was on the line. The legal team helped us get a moratorium extension and structured a manageable EMI plan. Lifesavers."
-                  </p>
-                </div>
-                
-                {/* Review Card 3 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-lg transition-colors">
-                        A
-                      </div>
-                      <div>
-                        <h4 className="font-bold text-[#2E2E2E]">Amit D.</h4>
-                        <div className="flex gap-1">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4 text-xs font-bold">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 uppercase">Loan: ₹8L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 uppercase">Settled: ₹3.5L</span>
-                  </div>
-                  <p className="text-[#555] leading-relaxed">
-                    "Very professional service. They handled all the legal notices from the bank directly. Saved me from immense mental torture."
-                  </p>
-                </div>
-
-                {/* Review Card 4 */}
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-lg transition-colors">
-                        P
-                      </div>
-                      <div>
-                        <h4 className="font-bold text-[#2E2E2E]">Priya V.</h4>
-                        <div className="flex gap-1">
-                          {[...Array(5)].map((_, i) => (
-                            <svg key={i} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-2 mb-4 text-xs font-bold">
-                    <span className="py-1 px-3 rounded-full bg-red-100 text-red-700 uppercase">Loan: ₹12L</span>
-                    <span className="py-1 px-3 rounded-full bg-green-100 text-green-700 uppercase">Settled: ₹4.8L</span>
-                  </div>
-                  <p className="text-[#555] leading-relaxed">
-                    "The bank was threatening my co-signer dad daily. SettleLoan intervened legally and we finally settled for 40% of the principal."
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
             {/* FAQs */}
             <section id="faq" className="scroll-mt-32 mb-16">

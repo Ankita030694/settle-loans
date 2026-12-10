@@ -146,12 +146,7 @@ export default function PrivacyPolicyPage() {
             </section>
 
             {/* Testimonials & Case Studies */}
-            <section className="mb-12">
-              <h2 className="text-2xl md:text-3xl font-black mb-6">Testimonials & Case Studies</h2>
-              <p className="mb-6">
-                We may share anonymized client success stories with your permission. We remove all names and private details. You can request edits or removal at any time.
-              </p>
-            </section>
+            
 
             {/* Data Usage & Deletion (Right to be Forgotten) */}
             <section className="mb-12">

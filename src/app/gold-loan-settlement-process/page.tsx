@@ -50,35 +50,11 @@ export default function GoldLoanSettlementProcessPage() {
                 "@id": "https://www.settleloans.in/gold-loan-settlement-process#article",
                 "headline": "Gold Loan Default: The 2024 Master Guide to Settlement and Auctions",
                 "description": "An exhaustive walkthrough of how gold loans are settled, auctioned, and closed in India, including the latest 2024-25 RBI borrower protection norms.",
-                "author": { "@type": "Organization", "name": "SettleLoans Gold Desk" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/gold-loan-settlement-process#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/gold-loan-settlement-process#product",
-                "name": "Gold Auction Intervention Service",
-                "description": "Strategic negotiation to stop gold auctions and secure a settlement waiver for NPA gold loan accounts.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "11200"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh V." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "My gold was scheduled for auction. Using the 'Surplus Fund' and 'Reserve Price' rules mentioned here, I challenged the floor price and settled the loan for 60% of the interest.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -160,7 +136,6 @@ export default function GoldLoanSettlementProcessPage() {
                                     { id: "bullet-repayment-rules", title: "Bullet Repayment Rules" },
                                     { id: "rbi-tier-ltv-2025", title: "2025 Tiered LTV Rules" },
                                     { id: "legal-recourse", title: "Legal Recourse & Ombudsman" },
-                                    { id: "gold-success-stories", title: "Pledge Rescue Stories" },
                                     { id: "faqs", title: "Gold Loan FAQ's" }
                                 ]}
                             />
@@ -328,42 +303,7 @@ export default function GoldLoanSettlementProcessPage() {
                             </div>
                         </section>
 
-                        <section id="gold-success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Pledge Rescue Studies</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose text-justify">
-                                {[
-                                    {
-                                        name: "Suresh Babu",
-                                        type: "NPA Gold Loan",
-                                        tactic: "Reserve Price Challenge",
-                                        result: "Auction Halted + Settled",
-                                        story: "The bank's reserve price for his 200g gold was 15% below market. We filed a formal protest citing the '85% Average' rule. The bank halted the auction, waived ₹45,000 in penal interest, and allowed him to settle."
-                                    },
-                                    {
-                                        name: "Meera Nair",
-                                        type: "Post-Auction Recovery",
-                                        tactic: "Surplus Audit",
-                                        result: "₹82,000 Recovered",
-                                        story: "Her gold was auctioned while she was out of town. The bank told her 'Nothing is left'. We audited the auction statement and proved a surplus of ₹82,000 existed. The bank credited it within 7 days."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-700 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex flex-col gap-2 scale-90 origin-left font-bold text-[10px] uppercase">
-                                            <span className="bg-blue-50 text-blue-700 px-2 py-1 rounded-full">{review.tactic}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded-full">{review.result}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4">Gold Settlement FAQ's</h2>

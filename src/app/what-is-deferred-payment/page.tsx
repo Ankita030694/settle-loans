@@ -19,7 +19,6 @@ export default function WhatIsDeferredPayment() {
     { id: 'bnpl-vs-deferred', title: 'BNPL vs Deferred Payment' },
     { id: 'benefits', title: 'Benefits During a Financial Crisis' },
     { id: 'risks-warnings', title: 'Risks & Warnings to Consider' },
-    { id: 'success-stories', title: 'Success Stories' },
     { id: 'faqs', title: 'Frequently Asked Questions' },
   ];
 
@@ -53,20 +52,10 @@ export default function WhatIsDeferredPayment() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "What is Deferred Payment?",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2023-10-01T08:00:00+08:00",
-      "dateModified": "2023-10-01T09:20:00+08:00"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-07-24",
+      "dateModified": "2026-10-27"
     },
     {
       "@context": "https://schema.org",
@@ -151,42 +140,6 @@ export default function WhatIsDeferredPayment() {
             "@type": "Answer",
             "text": "Yes, securing a deferred payment officially pauses your obligations legally, preventing a default status and protecting you from recovery agents."
           }
-        }
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "Loan Deferred Payment Consultation",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "142"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "author": { "@type": "Person", "name": "Rajesh Kumar" },
-          "reviewBody": "SettleLoans helped me secure a 6-month moratorium during my job loss. I avoided default entirely."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "author": { "@type": "Person", "name": "Sneha Patel" },
-          "reviewBody": "I was confused between BNPL and deferred payments. Their experts explained everything and paused my EMIs."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-          "author": { "@type": "Person", "name": "Amit Singh" },
-          "reviewBody": "Great service. They guided me on how to talk to my bank for a payment deferment."
-        },
-        {
-          "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-          "author": { "@type": "Person", "name": "Priya Sharma" },
-          "reviewBody": "Highly recommend them if you're facing a financial crisis and need a breather on your loan EMIs."
         }
       ]
     }
@@ -372,56 +325,7 @@ export default function WhatIsDeferredPayment() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Success Stories</h2>
-              <p className="text-lg leading-relaxed mb-8">
-                See how understanding the deferred payment loan meaning helped others navigate their financial crisis.
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-shadow">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RK
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-[#2E2E2E] text-lg">Rajesh K.</h3>
-                      <div className="flex gap-1 text-yellow-400">
-                        ★★★★★
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-3 mb-6">
-                    <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Loan: ₹12 Lakhs</span>
-                    <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">6 Mo Moratorium</span>
-                  </div>
-                  <p className="text-[#4A4A4A] text-lg leading-relaxed italic">
-                    "I lost my IT job and panicked about my personal loan. SettleLoans helped me draft a hardship letter. The bank granted a 6-month deferment, giving me time to secure a new job without defaulting."
-                  </p>
-                </div>
-                
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-shadow">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      SP
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-[#2E2E2E] text-lg">Sneha Patel</h4>
-                      <div className="flex gap-1 text-yellow-400">
-                        ★★★★★
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex gap-3 mb-6">
-                    <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Loan: ₹45 Lakhs</span>
-                    <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹18 Lakhs</span>
-                  </div>
-                  <p className="text-[#4A4A4A] text-lg leading-relaxed italic">
-                    "After my moratorium ended, I still couldn't pay. SettleLoans stepped in and helped negotiate a final loan settlement instead. Their guidance through the BNPL vs deferred payment confusion was eye-opening."
-                  </p>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Frequently Asked Questions</h2>

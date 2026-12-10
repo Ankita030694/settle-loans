@@ -140,7 +140,7 @@ export default function CannotPayPersonalLoanEmiClient() {
       question: "What are my legal rights if recovery agents harass me or my family?",
       answer: (
         <p>
-          Under the <strong>RBI Master Circular on Recovery Agents</strong> and Supreme Court directives in <em>ICICI Bank vs. Prakash Kaur</em>: Recovery agents can ONLY call between 8:00 AM and 7:00 PM; they must carry formal bank identification and authorization letters; they are strictly forbidden from contacting your relatives, friends, or employer; and they cannot use abusive language or make unannounced home visits to humiliate you. You can file an instant grievance on the <strong>RBI CMS portal (cms.rbi.org.in)</strong> and lodge a police complaint under IPC Sections 503/506 for criminal intimidation.
+          Under the <strong>RBI Master Circular on Recovery Agents</strong> and Supreme Court directives in <em>ICICI Bank vs. Prakash Kaur</em>: Recovery agents can ONLY call between 8:00 AM and 7:00 PM; they must carry formal bank identification and authorization letters; they are strictly forbidden from contacting your relatives, friends, or employer; and they cannot use abusive language or make unannounced home visits to humiliate you. You can file an instant grievance on the <strong>RBI CMS portal (cms.rbi.org.in)</strong> and lodge a police complaint under Sections 351(1)/351(2) BNS (formerly IPC Sections 503/506) for criminal intimidation.
         </p>
       )
     },
@@ -279,7 +279,7 @@ export default function CannotPayPersonalLoanEmiClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
-              <span>Updated: August 19, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -761,7 +761,7 @@ export default function CannotPayPersonalLoanEmiClient() {
                     Step 2: Lodge a Complaint on the RBI Integrated Ombudsman Portal (CMS)
                   </p>
                   <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-                    If the bank fails to halt harassment within 48 hours, file an immediate complaint on <strong>cms.rbi.org.in</strong> under the Reserve Bank - Integrated Ombudsman Scheme, 2021. The RBI penalizes non-compliant lenders heavily.
+                    If the bank does not resolve your written complaint within 30 days, file a complaint on <strong>cms.rbi.org.in</strong> under the Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026).
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border border-slate-200 bg-white">
@@ -769,7 +769,7 @@ export default function CannotPayPersonalLoanEmiClient() {
                     Step 3: Police Complaint for Criminal Intimidation
                   </p>
                   <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
-                    If agents threaten physical harm, extortion, or trespass, file a formal complaint at your local police station under IPC Sections 503 (Criminal Intimidation), 506 (Punishment for Intimidation), 384 (Extortion), and 441 (Criminal Trespass).
+                    If agents threaten physical harm, extortion, or trespass, file a formal complaint at your local police station under Section 351(1) BNS (formerly IPC Sections 503) (Criminal Intimidation), 506 (Punishment for Intimidation), 384 (Extortion), and 441 (Criminal Trespass).
                   </p>
                 </div>
               </div>
@@ -943,7 +943,7 @@ export default function CannotPayPersonalLoanEmiClient() {
                 <div className="bg-slate-50 border border-slate-200 p-5 rounded-xl">
                   <h4 className="font-bold text-slate-900 text-base mb-1.5 flex items-center gap-2">
                     <ShieldCheck className="w-5 h-5 text-purple-600" />
-                    Reserve Bank - Integrated Ombudsman Scheme, 2021
+                    Reserve Bank - Integrated Ombudsman Scheme, 2026
                   </h4>
                   <p className="text-sm text-slate-600 leading-relaxed">
                     Provides a single, cost-free grievance redressal window for borrowers to penalize banks and NBFCs for unfair collection practices, billing errors, or delay in issuing No Dues Certificates.
@@ -1194,7 +1194,7 @@ export default function CannotPayPersonalLoanEmiClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal legal representations served to banks under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal legal representations served to banks under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -1206,7 +1206,7 @@ export default function CannotPayPersonalLoanEmiClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

@@ -47,62 +47,11 @@ export default function BankSettlementPercentagePage() {
                 "@id": "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement#article",
                 "headline": "What Percentage Do Banks Accept in Loan Settlement in India?",
                 "description": "Discover the typical settlement percentages for personal loans, credit cards, and business loans in the Indian banking system.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-12",
-                "dateModified": "2024-03-12",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-12",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement#product",
-                "name": "Settlement Percentage Consultation",
-                "description": "Expert guidance on negotiating the maximum waiver percentage with your bank or NBFC.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Suresh Raina" },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "SettleLoans helped me get a 65% waiver on my personal loan. Their knowledge of bank percentages is unmatched.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Neha D." },
-                        "datePublished": "2024-03-10",
-                        "reviewBody": "I was offered a 20% waiver initially. With SettleLoans' negotiation, it went up to 55%. Knowledge is indeed power.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-03-15",
-                        "reviewBody": "They knew exactly which NBFC settles for what amount. Got a 40% deal in just 3 months of default.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Pooja K." },
-                        "datePublished": "2024-03-20",
-                        "reviewBody": "My bank was demanding 80%, but SettleLoans brought them down to 45%. The Sanction Letter they verified saved me from a major legal mistake.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -185,7 +134,7 @@ export default function BankSettlementPercentagePage() {
                         "name": "10. Can SettleLoans guarantee a specific settlement percentage?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "While we cannot 'guarantee' a specific number as banks make the final call, our historical data showing 40-70% waivers helps us push for the best possible deal for you."
+                            "text": "While we cannot 'guarantee' a specific number as banks make the final call, we push for the best deal your documented hardship supports. Settlement amounts depend on the lender and your case, and nothing is guaranteed."
                         }
                     }
                 ]
@@ -246,7 +195,6 @@ export default function BankSettlementPercentagePage() {
                                 { id: "credit-impact", title: "Financial & Credit Impact" },
                                 { id: "common-pitfalls", title: "Mistakes in Percentage Deals" },
                                 { id: "professional-role", title: "How Experts Maximize Waivers" },
-                                { id: "success-stories", title: "Real Stories of Freedom" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -519,54 +467,7 @@ export default function BankSettlementPercentagePage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 pb-2">
-                                {[
-                                    {
-                                        name: "Suresh Raina",
-                                        loc: "Surat",
-                                        outcome: "65% Waiver Secured",
-                                        story: "SettleLoans helped me get a 65% waiver on my massive personal loan. Their knowledge of bank internal percentages is truly unmatched."
-                                    },
-                                    {
-                                        name: "Neha D.",
-                                        loc: "Bhopal",
-                                        outcome: "Negotiation Power",
-                                        story: "I was offered a 20% waiver initially. With SettleLoans' intervention and expert negotiation, it went up to 55%. Knowledge is indeed power."
-                                    },
-                                    {
-                                        name: "Vikram S.",
-                                        loc: "Mysore",
-                                        outcome: "40% NBFC Deal",
-                                        story: "They knew exactly which NBFC settles for what amount and when. I got a 40% deal in just 3 months of entering their program."
-                                    },
-                                    {
-                                        name: "Pooja K.",
-                                        loc: "Chandigarh",
-                                        outcome: "45% Final Deal",
-                                        story: "My bank was demanding 80% payment, but SettleLoans brought them down to 45%. The Sanction Letter they verified saved me from a major legal mistake."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
                         <section id="faqs" className="scroll-mt-32 mb-12 border-t border-[#DEDEDE] pt-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight uppercase">Frequently Asked Questions</h2>
                             <div className="space-y-6">
@@ -576,7 +477,7 @@ export default function BankSettlementPercentagePage() {
                                 </div>
                                 <div className="p-6 bg-white border border-[#DEDEDE] rounded-xl shadow-sm">
                                     <h3 className="font-bold text-[#1F5EFF] mb-2 text-lg">2. Do NBFCs settle for a lower percentage than banks?</h3>
-                                    <p className="text-sm leading-relaxed text-gray-700">Yes. NBFCs are generally more flexible and eager to close NPAs. They often settle for 25-40% of the total dues, whereas PSU banks rarely drop below 50% without massive pressure.</p>
+                                    <p className="text-sm leading-relaxed text-gray-700">Yes. NBFCs are generally more flexible and eager to close NPAs. They often settle for 25-40% of the total dues, whereas PSU banks rarely drop below 50% without massive pressure. These are rough ranges, not promises.</p>
                                 </div>
                                 <div className="p-6 bg-white border border-[#DEDEDE] rounded-xl shadow-sm">
                                     <h3 className="font-bold text-[#1F5EFF] mb-2 text-lg">3. Can I get a 70% waiver on my loan?</h3>
@@ -626,7 +527,7 @@ export default function BankSettlementPercentagePage() {
                         <div className="sticky top-32 space-y-8">
                             <div className="bg-[#2E2E2E] p-8 rounded-[30px] border border-[#1F5EFF]/20 shadow-xl">
                                 <div className="text-2xl font-black text-white mb-4 leading-tight">Expert <br /><span className="text-[#1F5EFF]">Percentage</span><br />Optimization</div>
-                                <p className="text-white/70 text-sm mb-6 leading-relaxed uppercase font-bold tracking-tighter">Save 40-70% on your total debt legally.</p>
+                                <p className="text-white/70 text-sm mb-6 leading-relaxed uppercase font-bold tracking-tighter">Settle your debt legally, on terms based on your case.</p>
                                 <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white text-center font-bold py-4 rounded-xl hover:bg-blue-600 transition-colors shadow-lg">
                                     Start Negotiation
                                 </Link>

@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "ICICI Credit Card Settlement Case Study: How a ₹5 Lakh Debt Was Settled for ₹1.5 Lakhs",
       "description": "A comprehensive proof-of-concept case study detailing how a borrower trapped in a ₹5,00,000 ICICI Bank credit card debt cycle (consisting of ₹1,80,000 principal and ₹3,20,000 compounded penal charges) secured an official One-Time Settlement of ₹1,50,000.",
       "image": "https://www.settleloans.in/images/infographics/case-study-icici-credit-card-settlement.jpg",
-      "datePublished": "2026-08-22T12:45:09+05:30",
-      "dateModified": "2026-08-22T12:45:09+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-icici-credit-card-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-icici-credit-card-settlement#service",
-      "name": "SettleLoans - ICICI Credit Card Debt Settlement & Dispute Resolution",
-      "description": "Specialized legal representation and financial negotiation advisory for distressed credit card holders seeking One-Time Settlement (OTS), interest waivers, and principal relief with ICICI Bank under RBI guidelines.",
-      "url": "https://www.settleloans.in/case-study-icici-credit-card-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-icici-credit-card-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Menon"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "I was trapped in a ₹5.1 Lakh ICICI credit card debt spiral where my monthly payments were only going towards 42% APR interest and GST. SettleLoans stepped in, audited the ledger to prove the actual principal was only ₹1.8 Lakhs, and negotiated a final one-time settlement of ₹1.5 Lakhs with ICICI Bank. Received the official bank sanction letter and zero dues certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "Recovery agents from ICICI card collections were constantly calling my family. SettleLoans issued a prompt cease-and-desist notice under RBI guidelines, moved the file to the ICICI Stressed Assets department, and settled my ₹4.4 Lakh card debt for ₹1.35 Lakhs. Completely professional legal service.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Malhotra"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Paying the Minimum Amount Due (MAD) for over a year kept me completely broke while the total card balance actually increased. SettleLoans showed me the mathematical trap, compiled my medical hardship dossier, and closed my ICICI Sapphiro card debt of ₹6.2 Lakhs for ₹1.8 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Reddy"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "My business suffered during the market slowdown, leaving me unable to pay my ICICI Rubyx credit card bill. SettleLoans represented my case directly with the bank's zonal credit committee, getting 100% penal interest waived and settling the core balance with a 70% overall discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,26 +171,12 @@ const jsonLdGraph = {
           "name": "How long does ICICI Bank take to issue the No Dues Certificate after settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks including ICICI Bank must issue the formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records within 30 calendar days of receiving full settlement funds. Lenders failing to comply within this statutory timeframe are liable to pay compensation of ₹5,000 per day of delay to the borrower."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on a credit card or other unsecured loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask ICICI Bank to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

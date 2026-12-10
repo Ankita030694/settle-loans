@@ -49,78 +49,14 @@ export default function PuneLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/pune#service",
-        "name": "Pune Loan Settlement Services",
-        "description": "Expert debt settlement and legal assistance for personal loans and credit cards in Pune.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "City",
-          "name": "Pune"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "680"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sandeep Kulkarni" },
-            "datePublished": "2024-01-12",
-            "reviewBody": "SettleLoans helped me close my mounting credit card debt in Pune. Their knowledge of Maharashtra Lok Adalats was invaluable.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ayesha Khan" },
-            "datePublished": "2024-01-18",
-            "reviewBody": "Excellent legal support for personal loan settlement in Hinjewadi. Highly professional and effective against recovery harassment.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Mahesh Patil" },
-            "datePublished": "2024-01-25",
-            "reviewBody": "They settled my HDFC Credit Card for 40% of the amount. The Pimpri team followed up with the bank for 4 months patiently.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Deshpande" },
-            "datePublished": "2024-02-05",
-            "reviewBody": "Very transparent process. They stopped the calls from recovery agents within 48 hours. Best debt relief in Maharashtra.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "publisher": { "@type": "Organization", "name": "SettleLoans" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/pune#article",
         "headline": "Complete Guide to Loan Settlement in Pune | Legal Procedures & Rights",
         "description": "A comprehensive guide on how loan settlement works in Pune and Pimpri-Chinchwad, covering Maharashtra legal aid, Lok Adalats, and borrower protection.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-31",
-        "dateModified": "2024-01-31",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-31",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/pune#webpage" }
       },
       {
@@ -233,7 +169,6 @@ export default function PuneLoanSettlementPage() {
                   { id: "maharashtra-money-lending-act", title: "Money Lending Act" },
                   { id: "settlement-mechanics", title: "How It Works" },
                   { id: "harassment-protection-pune", title: "Stopping Harassment" },
-                  { id: "client-testimonials", title: "Client Testimonials" },
                   { id: "rebuilding-pune-credit", title: "Credit Score Recovery" },
                   { id: "faqs", title: "Frequently Asked Questions" },
                   { id: "conclusion", title: "Final Thoughts" }
@@ -283,58 +218,7 @@ export default function PuneLoanSettlementPage() {
             </section>
 
             {/* Testimonials Section - Strategic for Rich Results */}
-            <section id="client-testimonials" className="scroll-mt-32 mb-16 bg-gray-50 p-8 rounded-3xl border border-[#DEDEDE]">
-              <h2 className="text-3xl font-black mb-8 text-center uppercase tracking-tight text-[#1F5EFF]">Verified Client Testimonials</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"SettleLoans helped me close my mounting credit card debt in Pune. Their knowledge of Maharashtra Lok Adalats was invaluable."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">SK</div>
-                    <div>
-                      <p className="font-black text-sm">Sandeep Kulkarni</p>
-                      <p className="text-xs text-gray-500">Kothrud, Pune</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Excellent legal support for personal loan settlement in Hinjewadi. Highly professional and effective against recovery harassment."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">AK</div>
-                    <div>
-                      <p className="font-black text-sm">Ayesha Khan</p>
-                      <p className="text-xs text-gray-500">Hinjewadi IT Professional</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"They settled my HDFC Credit Card for 40% of the amount. The Pimpri team followed up with the bank for 4 months patiently."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">MP</div>
-                    <div>
-                      <p className="font-black text-sm">Mahesh Patil</p>
-                      <p className="text-xs text-gray-500">PCMC Resident</p>
-                    </div>
-                  </div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#DEDEDE]">
-                  <div className="flex text-yellow-400 mb-2">★★★★★</div>
-                  <p className="text-sm font-bold mb-4 italic">"Very transparent process. They stopped the calls from recovery agents within 48 hours. Best debt relief in Maharashtra."</p>
-                  <div className="flex items-center">
-                    <div className="w-10 h-10 bg-[#1F5EFF] rounded-full flex items-center justify-center text-white font-bold mr-3">RD</div>
-                    <div>
-                      <p className="font-black text-sm">Rahul Deshpande</p>
-                      <p className="text-xs text-gray-500">Baner, Pune</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="mt-8 text-center bg-[#1F5EFF]/5 p-4 rounded-xl border border-[#1F5EFF]/20">
-                <p className="text-sm font-black text-[#1F5EFF]">Average Rating: 4.9/5 based on 680+ verified settlements in Pune.</p>
-              </div>
-            </section>
+            
 
             <section id="rebuilding-pune-credit" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6 uppercase tracking-tighter text-black">Rebuilding Life and Credit After Settlement</h2>

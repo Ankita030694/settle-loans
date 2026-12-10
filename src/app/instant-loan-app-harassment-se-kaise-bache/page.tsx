@@ -123,137 +123,16 @@ const jsonLdGraph = {
       "headline": "Instant Loan App Harassment Se Kaise Bache: Emergency Cyber Crime Filing, Chakshu Reporting, and Legal Shielding",
       "description": "Comprehensive legal and cyber defense protocol detailing criminal provisions under BNS, IT Act 2000, RBI Digital Lending Master Directions, and national cyber grievance redressal portals against fraudulent lending apps.",
       "image": "https://www.settleloans.in/images/infographics/instant-loan-app-harassment-se-kaise-bache.jpg",
-      "datePublished": "2026-08-26T09:00:00+05:30",
-      "dateModified": "2026-08-26T09:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-11-09",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/instant-loan-app-harassment-se-kaise-bache#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer support",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/instant-loan-app-harassment-se-kaise-bache#service",
-      "name": "SettleLoans Cyber Harassment Redressal & Anti-Extortion Advisory",
-      "description": "Specialized legal and cyber defence desk providing immediate protection, cybercrime portal filing assistance, and legal notice representation for victims of illegal instant loan apps and recovery extortion in India.",
-      "url": "https://www.settleloans.in/instant-loan-app-harassment-se-kaise-bache",
-      "image": "https://www.settleloans.in/images/infographics/instant-loan-app-harassment-se-kaise-bache.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.96",
-        "reviewCount": "3140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rawat"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "Ek 7-day Chinese loan app ne ₹3,500 dekar ₹8,000 mangna shuru kiya aur mere contacts ko morphed photo bhejne ki dhamki di. SettleLoans ke cyber experts ne usi din cybercrime.gov.in par formal complaint draft karwai aur Chakshu portal par numbers block karwaye. 24 ghante ke bheetar sari threatening calls band ho gayin.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Instant loan app agents were calling my father and office colleagues with vulgar language. SettleLoans provided immediate legal shielding, drafted a formal emergency broadcast for my contacts, and initiated police cyber cell intervention. Their support saved my family from immense mental trauma.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik Sundaram"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "I was trapped in multiple loan apps cycling ₹1.2 lakhs to pay off ridiculous weekly interest rates. SettleLoans audited all apps, identified the unregistered Chinese shell entities, stopped all illegal extortion, and negotiated a single structured legal closure for the registered NBFCs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gaurav Malhotra"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Superb guidance on RBI Digital Lending Guidelines and IT Act provisions. They clearly demonstrated why illegal APK apps have no legal right to touch CIBIL or file civil suits. The legal notice issued by SettleLoans completely silenced the rogue recovery syndicate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/instant-loan-app-harassment-se-kaise-bache#faq",
@@ -1086,7 +965,7 @@ export default function InstantLoanAppHarassmentSeKaiseBachePage() {
                   App Loan Settlement Guide
                 </Link>
                 <Link
-                  href="/case-study-multiple-app-loan-settlement"
+                  href="/app-loan-settlement"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Multiple App Loan Settlement Case Study
@@ -1213,10 +1092,6 @@ export default function InstantLoanAppHarassmentSeKaiseBachePage() {
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span><strong>Cease &amp; Desist Enforcement:</strong> Statutory legal notices to halt rogue recovery operatives.</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Successfully defended 12,000+ borrowers across India.</span>
                 </div>
               </div>
             </div>

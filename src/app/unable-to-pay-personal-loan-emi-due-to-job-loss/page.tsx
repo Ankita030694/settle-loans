@@ -100,23 +100,11 @@ const jsonLdGraph = {
       "headline": "Unable to Pay Personal Loan EMI Due to Job Loss: 90-Day Plan",
       "description": "Immediate Day 1 to Day 90 financial and legal triage guide for laid-off salaried employees in India who cannot pay personal loan EMIs. Covers Full and Final (F&F) severance protection from same-bank auto-debit sweeps, credit shield insurance claims, lawful NACH mandate pauses, EPF preservation, and choosing between pre-NPA restructuring and ₹3L+ settlement.",
       "image": "https://www.settleloans.in/images/infographics/cannot-pay-personal-loan-emi.jpg",
-      "datePublished": "2026-11-11T11:00:00+05:30",
-      "dateModified": "2026-11-11T11:00:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
       "mainEntityOfPage": "https://www.settleloans.in/unable-to-pay-personal-loan-emi-due-to-job-loss",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

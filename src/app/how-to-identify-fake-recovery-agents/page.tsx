@@ -47,48 +47,11 @@ export default function FakeRecoveryAgentsPage() {
         "@id": "https://www.settleloans.in/how-to-identify-fake-recovery-agents#article",
         "headline": "How to Identify Fake Recovery Agents: Protect Yourself from Harassment",
         "description": "Explaining the signs of fraudulent recovery practices, RBI regulations, and the legal steps to protect yourself from debt collection scams.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-28",
-        "dateModified": "2024-03-28",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-28",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-identify-fake-recovery-agents#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-identify-fake-recovery-agents#product",
-        "name": "Debt Recovery Protection Guidance",
-        "description": "Expert advice and legal support for dealing with aggressive or fake recovery agents.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Aman G." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me identify a fake agent who was calling from a random mobile number. They saved me from losing my hard earned money.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I was terrified when they called my boss. SettleLoans showed me the RBI rules and stopped the harassment within 24 hours.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -249,7 +212,6 @@ export default function FakeRecoveryAgentsPage() {
                 { id: "protecting-family", title: "Protecting Your Family" },
                 { id: "loan-settlement-safety", title: "Settlement vs Avoiding" },
                 { id: "settleloans-role", title: "How We Protect You" },
-                { id: "case-studies", title: "Real Life Case Studies" },
                 { id: "future-of-recovery", title: "The Future of Safety" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -502,7 +464,7 @@ export default function FakeRecoveryAgentsPage() {
               <div className="bg-[#2E2E2E] text-white p-8 rounded-2xl mb-8">
                 <h3 className="text-2xl font-bold mb-4">Crucial Fact: This is a Criminal Offense</h3>
                 <p className="opacity-90 leading-relaxed mb-4">
-                  Using your personal data to shame you is a violation of the Information Technology Act and the Indian Penal Code (IPC). The RBI has explicitly banned any form of social shaming. If this happens to you:
+                  Using your personal data to shame you is a violation of the Information Technology Act and the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC). The RBI has explicitly banned any form of social shaming. If this happens to you:
                 </p>
                 <ol className="space-y-3 list-decimal list-inside opacity-90">
                   <li>Take screenshots of the groups and the messages.</li>
@@ -691,47 +653,7 @@ export default function FakeRecoveryAgentsPage() {
               </p>
             </section>
 
-            <section id="case-studies" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories: Beating the Scammers</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  {
-                    name: "Rajiv S.",
-                    loc: "Noida",
-                    story: "I got a call from someone claiming to be a CBI officer about a loan I took 5 years ago. They told me to pay 25,000 via GPay. I called SettleLoans, they immediately told me it was a scam. My actual bank had already written off that loan."
-                  },
-                  {
-                    name: "Pooja V.",
-                    loc: "Pune",
-                    story: "An agent was calling my brother and telling him I am a criminal. I used the script given by SettleLoans and told them I am recording the call for the Ombudsman. They stopped calling the same day."
-                  },
-                  {
-                    name: "Vikram M.",
-                    loc: "Chennai",
-                    story: "A fake agency sent me a WhatsApp photo of a police station and said they were coming for me. SettleLoans checked the notice and it was full of spelling mistakes and a fake stamp. They helped me file a cyber complaint."
-                  },
-                  {
-                    name: "Rahul T.",
-                    loc: "Mumbai",
-                    story: "The recovery agents were sitting outside my house. SettleLoans team spoke to them directly on the phone and asked for their IIBF certificate. They didn't have it and left within 10 minutes."
-                  }
-                ].map((testimonial, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {testimonial.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{testimonial.name}</h3>
-                        <p className="text-xs text-gray-400">{testimonial.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{testimonial.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="future-of-recovery" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Future of Safety in Debt Recovery</h2>
@@ -751,7 +673,7 @@ export default function FakeRecoveryAgentsPage() {
                   { q: "Can a recovery agent come to my house without warning?", a: "Legally, the bank must provide you with a notice that they are assigning your case to a recovery agency. While agents can visit for a field investigation, they must always behave professionally and carry valid identification." },
                   { q: "What is the 1930 number for?", a: "1930 is the National Cybercrime Helpline. If you have been scammed into paying a fake recovery agent or are being shamed online with morphed photos, call this number immediately to report the crime." },
                   { q: "Can an agent take away my furniture or car?", a: "No. A recovery agent cannot force their way into your house or seize your assets. Only a court-appointed receiver or a bank officer following the SARFAESI Act (for secured loans) can seize property after a long legal process." },
-                  { q: "Is there any law against recovery harassment?", a: "Yes. The RBI guidelines are the primary law. Additionally, harassment can be reported under Section 506 (Criminal Intimidation) and Section 499 (Defamation) of the Indian Penal Code." },
+                  { q: "Is there any law against recovery harassment?", a: "Yes. The RBI guidelines are the primary law. Additionally, harassment can be reported under Section 351(2) BNS (formerly Section 506 IPC) for criminal intimidation and Section 356(1) BNS (formerly Section 499 IPC) for defamation." },
                   { q: "How do I block collection calls on my phone?", a: "You can use apps like Truecaller to identify and block spam numbers. You should also register your number on the National Do Not Call (NDNC) registry, though debt related calls from your own bank are still permitted." },
                   { q: "Can I record a recovery agent without their permission?", a: "Yes. In India, recording a conversation you are a part of for the purpose of evidence in a harassment case is generally permissible and highly recommended for your safety." },
                   { q: "Will my CIBIL score be affected by a fake agent?", a: "No. A fake agent has no connection to the credit bureaus. They are just trying to steal your money. However, your actual unpaid loan will affect your CIBIL score regardless of any fake agent." },

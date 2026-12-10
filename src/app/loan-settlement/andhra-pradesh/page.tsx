@@ -50,67 +50,14 @@ export default function AndhraPradeshLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/andhra-pradesh#service",
-        "name": "Andhra Pradesh Loan Settlement Services",
-        "description": "Professional debt negotiation and legal protection services for personal loans and credit cards in Visakhapatnam, Vijayawada, and across Andhra Pradesh.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Visakhapatnam" },
-          { "@type": "City", "name": "Vijayawada" },
-          { "@type": "City", "name": "Guntur" },
-          { "@type": "City", "name": "Nellore" },
-          { "@type": "City", "name": "Kurnool" },
-          { "@type": "City", "name": "Rajahmundry" },
-          { "@type": "City", "name": "Tirupati" },
-          { "@type": "City", "name": "Kakinada" },
-          { "@type": "State", "name": "Andhra Pradesh" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1620"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Srinivas Rao" },
-            "datePublished": "2024-02-18",
-            "reviewBody": "SettleLoans helped me settle my personal loan in Visakhapatnam. The team was very knowledgeable about the Lok Adalat process and saved me lakhs.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Lakshmi Priya" },
-            "datePublished": "2024-01-25",
-            "reviewBody": "Excellent service for credit card settlement in Vijayawada. They handled the harassment professionally and got me a great deal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/andhra-pradesh#article",
         "headline": "Strategic Loan Settlement in Andhra Pradesh: Legal Protections and Guide",
         "description": "The most comprehensive guide for Andhra Pradesh residents on legal debt resolution, featuring AP Money Lenders Act, APSLSA Lok Adalat procedures, and banking recovery defenses.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/andhra-pradesh#webpage" }
       },
       {
@@ -220,7 +167,7 @@ export default function AndhraPradeshLoanSettlementPage() {
                Mastering Loan Settlement <br className="hidden md:block"/> in Andhra Pradesh
             </h1>
             <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
-              Empowering Visakhapatnam, Vijayawada, and Guntur with strategic debt resolution. Leverage the AP Money Lenders Act and Lok Adalats to achieve up to 70% waivers.
+              Empowering Visakhapatnam, Vijayawada, and Guntur with strategic debt resolution. Leverage the AP Money Lenders Act and Lok Adalats to negotiate a fair settlement; outcomes depend on the lender and your case.
             </p>
             <div className="flex justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -268,7 +215,6 @@ export default function AndhraPradeshLoanSettlementPage() {
                   { id: "regional-debt-patterns", title: "Regional Debt Patterns" },
                   { id: "settlement-roadmap", title: "The Settlement Roadmap" },
                   { id: "legal-harassment-protection", title: "Stopping Recovery Harassment" },
-                  { id: "ap-success-stories", title: "Andhra Pradesh Success Stories" },
                   { id: "credit-score-rebuilding", title: "Rebuilding Credit in AP" },
                   { id: "faqs-ap-loans", title: "Andhra Pradesh Loan FAQs" }
                 ]}
@@ -364,37 +310,11 @@ export default function AndhraPradeshLoanSettlementPage() {
             <section id="legal-harassment-protection" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Stopping Recovery Harassment in Andhra Pradesh</h2>
               <p>Harassment is the ugliest face of debt, and in Andhra Pradesh, we have zero tolerance for it. Whether it is incessant calling, visiting your workplace, or contacting your relatives, these actions are illegal. The Supreme Court and the RBI have laid down that "Right to Privacy" is fundamental. A defaulter does not lose their civil rights.</p>
-              <p>If you are being harassed, we help you take immediate action. We draft complaints to the **Superintendent of Police (SP)** of your district, citing provisions of the IPC and the AP Money Lenders Act. We also escalate the matter to the bank's Nodal Officer and the RBI Ombudsman. In severe cases, we are prepared to file writ petitions in the Andhra Pradesh High Court to seek protection orders.</p>
+              <p>If you are being harassed, we help you take immediate action. We draft complaints to the **Superintendent of Police (SP)** of your district, citing provisions of the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC, and the AP Money Lenders Act. We also escalate the matter to the bank's Nodal Officer and the RBI Ombudsman. In severe cases, we are prepared to file writ petitions in the Andhra Pradesh High Court to seek protection orders.</p>
               <p>Our clients in AP often tell us that the relief from harassment is the biggest value we provide. The silence from recovery agents allows them to think clearly, work productively, and save money for the eventual settlement. We act as a blast wall, absorbing the pressure so you can focus on rebuilding your life.</p>
             </section>
 
-            <section id="ap-success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Success Stories from Andhra Pradesh</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">V</div>
-                    <div>
-                      <h3 className="font-bold">Venkat R.</h3>
-                      <p className="text-xs text-gray-500">Visakhapatnam</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I fell into a debt trap with 4 credit cards after my business in Gajuwaka slowed down. The calls were unbearable. SettleLoans took over, handled the calls, and settled my 12 lakh debt for just 4.5 lakhs via the Lok Adalat. Professional and trustworthy."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹7.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">A</div>
-                    <div>
-                      <h4 className="font-bold">Anitha K.</h4>
-                      <p className="text-xs text-gray-500">Vijayawada</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"A personal loan default was threatening my job. Agents were calling my office reception. SettleLoans sent a legal notice that stopped the calls immediately. They negotiated a 60% waiver with the bank. I am forever grateful."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">harassment STOPPED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="credit-score-rebuilding" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Rebuilding Your Credit Score in Andhra Pradesh</h2>
@@ -472,10 +392,6 @@ export default function AndhraPradeshLoanSettlementPage() {
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>
                        <span className="text-xs font-bold">AP Money Lenders Act Experts</span>
-                    </div>
-                    <div className="flex gap-3">
-                       <span className="text-[#1F5EFF]">✓</span>
-                       <span className="text-xs font-bold">1600+ AP Success Stories</span>
                     </div>
                     <div className="flex gap-3">
                        <span className="text-[#1F5EFF]">✓</span>

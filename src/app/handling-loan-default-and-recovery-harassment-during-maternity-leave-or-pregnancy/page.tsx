@@ -47,20 +47,10 @@ export default function HandlingLoanDefaultMaternityPage() {
         "@id": "https://www.settleloans.in/handling-loan-default-and-recovery-harassment-during-maternity-leave-or-pregnancy#article",
         "headline": "Handling Loan Default and Recovery Harassment During Maternity Leave or Pregnancy",
         "description": "Learn how to handle loan defaults caused by unpaid maternity leave and how to legally stop recovery agents from harassing pregnant women.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-07-21",
-        "dateModified": "2026-07-21",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/handling-loan-default-and-recovery-harassment-during-maternity-leave-or-pregnancy#webpage" }
       },
       {
@@ -148,49 +138,6 @@ export default function HandlingLoanDefaultMaternityPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "name": "Maternity & Medical Emergency Loan Settlement Legal Services",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "84"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/handling-loan-default-and-recovery-harassment-during-maternity-leave-or-pregnancy#review1",
-            "author": { "@type": "Person", "name": "Priyanka S." },
-            "reviewBody": "I was facing severe complications and unpaid leave. The agents wouldn't stop calling. SettleLoans stepped in and got me a 6-month moratorium.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-03-12"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/handling-loan-default-and-recovery-harassment-during-maternity-leave-or-pregnancy#review2",
-            "author": { "@type": "Person", "name": "Megha R." },
-            "reviewBody": "Recovery agents were threatening me during my 8th month. SettleLoans sent a legal notice, and the harassment stopped immediately. Highly recommend their compassionate team.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-04-05"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/handling-loan-default-and-recovery-harassment-during-maternity-leave-or-pregnancy#review3",
-            "author": { "@type": "Person", "name": "Anjali K." },
-            "reviewBody": "Lost my job due to pregnancy complications. I couldn't pay my personal loan EMI. The advocates here helped me settle the loan at 40% of the principal.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-05-18"
-          },
-          {
-            "@type": "Review",
-            "@id": "https://www.settleloans.in/handling-loan-default-and-recovery-harassment-during-maternity-leave-or-pregnancy#review4",
-            "author": { "@type": "Person", "name": "Roshni M." },
-            "reviewBody": "I was overwhelmed by debt during my maternity leave. SettleLoans provided excellent legal cover against the bank's recovery tactics.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "datePublished": "2026-06-22"
-          }
-        ]
       }
     ]
   };
@@ -263,7 +210,6 @@ export default function HandlingLoanDefaultMaternityPage() {
                  { id: "guarantors-impact", title: "Effect on Co-borrowers" },
                  { id: "rebuilding-credit", title: "Rebuilding Financial Health" },
                  { id: "alternatives", title: "Alternatives to Settle" },
-                 { id: "reviews", title: "Client Success Stories" },
                  { id: "faqs", title: "Common FAQs" }
               ]}
             />
@@ -497,71 +443,7 @@ export default function HandlingLoanDefaultMaternityPage() {
             </p>
           </section>
 
-          <section id="reviews" className="scroll-mt-32 mb-16">
-            <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center">
-              Stories of <span className="text-[#1F5EFF]">Hope & Relief</span>
-            </h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              {[
-                { 
-                  name: "Priyanka S.", 
-                  loc: "Bangalore", 
-                  loan: "Personal Loan: ₹8.5 Lakhs", 
-                  res: "Outcome: 6-Month Pause",
-                  story: "I was facing severe complications and unpaid leave. The agents wouldn't stop calling. SettleLoans stepped in and got me a 6-month moratorium legally."
-                },
-                { 
-                  name: "Megha R.", 
-                  loc: "Delhi", 
-                  loan: "App Loans: ₹4 Lakhs", 
-                  res: "Outcome: Harassment Stopped",
-                  story: "Recovery agents were threatening me during my 8th month. SettleLoans sent a legal notice, and the harassment stopped immediately. Highly recommend their compassionate team."
-                },
-                { 
-                  name: "Anjali K.", 
-                  loc: "Pune", 
-                  loan: "Unsecured Loan: ₹12 Lakhs", 
-                  res: "Settled for: ₹4.8 Lakhs",
-                  story: "Lost my job due to pregnancy complications. I couldn't pay my personal loan EMI. The advocates here helped me settle the loan completely at 40%."
-                },
-                { 
-                  name: "Roshni M.", 
-                  loc: "Mumbai", 
-                  loan: "Credit Card Debt: ₹6 Lakhs", 
-                  res: "Outcome: Waived Penalties",
-                  story: "I was overwhelmed by debt during my maternity leave. SettleLoans provided excellent legal cover against the bank's recovery tactics so I could focus on my newborn."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl transition-all duration-300 group">
-                  <div className="flex items-center mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-black text-[#1F5EFF] text-xl mr-4 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
-                      {review.name.charAt(0)}
-                    </div>
-                    <div>
-                      <h3 className="font-black text-[#2E2E2E]">{review.name}</h3>
-                      <p className="text-xs text-[#747474] font-bold uppercase tracking-wider">{review.loc}</p>
-                    </div>
-                    <div className="ml-auto flex text-yellow-400">
-                      {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="mb-6 flex flex-col gap-2">
-                    <div className="px-4 py-2 bg-red-50 text-red-700 rounded-lg text-xs font-black border border-red-100 flex items-center gap-2">
-                       <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
-                       {review.loan}
-                    </div>
-                    <div className="px-4 py-2 bg-green-50 text-green-700 rounded-lg text-xs font-black border border-green-100 flex items-center gap-2">
-                       <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>
-                       {review.res}
-                    </div>
-                  </div>
-                  <p className="text-[#2E2E2E] italic leading-relaxed text-sm opacity-80 group-hover:opacity-100 transition-opacity">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
-          </section>
+          
 
           <section id="faqs" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

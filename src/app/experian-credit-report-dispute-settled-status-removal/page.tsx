@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "How to Remove Settled Status from Experian Credit Report: Dispute Protocol, CICRA Act 2005 & Multi-Bureau Credit Repair",
       "description": "A comprehensive regulatory and legal analysis on resolving credit bureau reporting discrepancies on Experian India. Covers CICRA Act 2005 dispute rights, RBI Circular RBI/2023-24/72 statutory compensation, converting Settled remarks to Closed, and rebuilding Experian scores to 750+.",
       "image": "https://www.settleloans.in/images/infographics/experian-credit-report-dispute-settled-status-removal.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/experian-credit-report-dispute-settled-status-removal#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/experian-credit-report-dispute-settled-status-removal#service",
-      "name": "SettleLoans - Credit Bureau Dispute & Multi-Bureau Rectification Advisory",
-      "description": "Expert legal representation and statutory dispute filing for borrowers facing incorrect loan reporting, erroneous Written-Off flags, and unrectified Settled status on Experian India and CIBIL.",
-      "url": "https://www.settleloans.in/experian-credit-report-dispute-settled-status-removal",
-      "image": "https://www.settleloans.in/images/infographics/experian-credit-report-dispute-settled-status-removal.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I settled my personal loan with HDFC Bank and received a No Dues Certificate. However, Experian still showed a Written-Off status for six months. SettleLoans filed a dispute under the CICRA Act 2005. Experian corrected my record to Closed within 25 days. My Experian score rose from 610 to 765.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Roy"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "ICICI Bank showed an overdue balance of ₹1.4 Lakh on Experian after my settlement. SettleLoans filed an online dispute with my NDC and payment proof. They tracked the bank verification closely. The wrong entry was cleared and updated to ₹0 balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Krishnan"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I had to remove a Settled mark to get a home loan. SettleLoans helped me pay the remaining principal to Axis Bank. The bank sent updated records to Experian India, changing my status to Closed.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Malhotra"
-          },
-          "datePublished": "2026-08-05",
-          "reviewBody": "Kotak Mahindra Bank delayed updating my Experian credit record. SettleLoans served a legal notice citing RBI Circular RBI/2023-24/72. The bank resolved the error in 12 days and paid the legal delay payout.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -330,21 +224,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -436,7 +316,7 @@ export default function ExperianDisputeSettledStatusRemovalPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -880,10 +760,10 @@ export default function ExperianDisputeSettledStatusRemovalPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory NDC Issuance &amp; ₹5,000/Day Penalty</span>
+                  <span>No Dues Certificate &amp; RBI Circular RBI/2023-24/60</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, all banks and NBFCs must issue a <strong>No Dues Certificate (NDC)</strong>. They must also update credit bureaus to ₹0 balance within <strong>30 calendar days</strong>. If a lender delays beyond 30 days, they must pay you <strong>₹5,000 for each day of delay</strong>.
+                  For unsecured loans there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC)</strong>, so insist on a written NDC and check that your Experian report shows a ₹0 balance. For secured loans, <strong>RBI Circular RBI/2023-24/60</strong> requires original property documents to be returned within <strong>30 days</strong>, with <strong>₹5,000 for each day of delay</strong> the lender causes.
                 </p>
               </div>
 
@@ -1045,7 +925,7 @@ export default function ExperianDisputeSettledStatusRemovalPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Convert Settled to Closed in CIBIL
@@ -1081,25 +961,25 @@ export default function ExperianDisputeSettledStatusRemovalPage() {
                   Bank OTS Policy Guidelines
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/kotak-bank-personal-loan-settlement"
+                  href="/loan-settlement/kotak-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Kotak Bank Loan Settlement

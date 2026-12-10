@@ -22,7 +22,7 @@ export default function LoanSettlementFeesPage() {
         "@id": "https://www.settleloans.in/faqs/loan-settlement-fees#webpage",
         "url": "https://www.settleloans.in/faqs/loan-settlement-fees",
         "name": "Loan Settlement Fees & Charges | Transparent Pricing - SettleLoans",
-        "description": "Understanding loan settlement costs has never been easier. We charge a flat fee of 15% of the outstanding amount, while the bank typically settles for 35%. Total cost to you: 50% of your debt.",
+        "description": "Understanding loan settlement costs: we charge a flat fee of 15% of the outstanding amount. Bank settlement amounts depend on the lender and your case (we target around 35%), so the total cost is often around 50% of the debt, but nothing is guaranteed.",
         "breadcrumb": { "@id": "https://www.settleloans.in/faqs/loan-settlement-fees#breadcrumb" },
         "inLanguage": "en-IN"
       },
@@ -58,14 +58,7 @@ export default function LoanSettlementFeesPage() {
         "price": "15%",
         "priceCurrency": "INR",
         "unitText": "of outstanding debt",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        }
+        "provider": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       },
       {
         "@type": "FAQPage",
@@ -78,52 +71,6 @@ export default function LoanSettlementFeesPage() {
               "@type": "Answer",
               "text": "Not necessarily. Once we negotiate the amount, banks usually give 15-30 days to pay. In some cases, we can even negotiate a 3-month EMI plan."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/loan-settlement-fees#service",
-        "name": "Loan Settlement Cost Guide",
-        "description": "Comprehensive guide on the costs and savings associated with professional loan settlement.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "980"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan Johar" },
-            "datePublished": "2024-11-20",
-            "reviewBody": "Extremely clear about the 15% fee. No hidden charges. They saved me 50% on my HDFC loan just as promised.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit S." },
-            "datePublished": "2024-12-05",
-            "reviewBody": "Transparent 15% fee model. I settled 7L for 2.8L plus 1L fee. Still saved a fortune and had total peace of mind.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Neha G." },
-            "datePublished": "2025-01-15",
-            "reviewBody": "The calculation was exactly as per the 35/15 model. No surprises. Professional handling of my Standard Chartered case.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul P." },
-            "datePublished": "2025-02-01",
-            "reviewBody": "Worth every rupee of the service fee. They achieve discounts that I couldn't get on my own. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       }
@@ -147,10 +94,10 @@ export default function LoanSettlementFeesPage() {
               Transparent Pricing
             </span>
             <h1 className="text-3xl md:text-5xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
-              Pay Only 50% <br className="hidden md:block" /> of Your Total Debt
+              Loan Settlement Fees: <br className="hidden md:block" /> Know Your Total Cost
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
-              No hidden charges. No complex calculations. We have standardized the settlement process to give you huge savings with zero surprises.
+              No hidden charges. No complex calculations. We have standardized our fees so you know the costs up front. Settlement amounts depend on your lender and case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -203,8 +150,7 @@ export default function LoanSettlementFeesPage() {
                 { id: "market-comparison", title: "Market Comparison" },
                 { id: "success-fee", title: "Success Fee Model" },
                 { id: "payment-terms", title: "Payment Terms" },
-                { id: "refund-policy", title: "Refund Policy" },
-                { id: "faqs", title: "Pricing FAQs" }
+                { id: "refund-policy", title: "Refund Policy" }
               ]}
             />
           </aside>
@@ -244,7 +190,7 @@ export default function LoanSettlementFeesPage() {
 
                 <div className="mt-8 bg-[var(--color-section-light)] p-4 rounded-xl text-center border border-[var(--color-border)]">
                   <p className="font-bold text-xl text-[var(--color-text-hero)]">
-                    Total Savings: <span className="text-green-600">50% FLAT</span>
+                    Target Savings: <span className="text-green-600">around 50% (not guaranteed)</span>
                   </p>
                 </div>
               </div>
@@ -305,7 +251,7 @@ export default function LoanSettlementFeesPage() {
               </h2>
               <div className="bg-white border border-[var(--color-border)] rounded-2xl p-8 shadow-sm">
                 <p className="mb-6 leading-relaxed">
-                  A common misconception is that by handling the settlement yourself, you save the 15% service fee. However, statistical data and industry realities suggest otherwise. When you negotiate as an individual, you are often negotiating against a team of trained bank recovery officers who know exactly how to pressure you.
+                  A common misconception is that by handling the settlement yourself, you save the 15% service fee. However, our experience suggests otherwise. When you negotiate as an individual, you are often negotiating against a team of trained bank recovery officers who know exactly how to pressure you.
                 </p>
                 <div className="grid md:grid-cols-2 gap-8">
                   <div className="bg-red-50 p-6 rounded-xl border border-red-100">
@@ -350,7 +296,7 @@ export default function LoanSettlementFeesPage() {
                       </li>
                       <li className="flex items-start">
                         <span className="text-green-500 mr-2">✓</span>
-                        <span className="text-sm text-gray-700">Guaranteed authentic documentation and NOC.</span>
+                        <span className="text-sm text-gray-700">Settlement documents checked for authenticity, with written NOC follow-up.</span>
                       </li>
                     </ul>
                     <div className="mt-6 pt-6 border-t border-green-200">
@@ -370,7 +316,7 @@ export default function LoanSettlementFeesPage() {
                 What Does The 15% Fee Cover?
               </h2>
               <p className="mb-6">
-                You might ask, "Can't I negotiate this myself and save the 15%?" You can, but banks are professional collectors. Without legal backing, you will likely pay 70-80%. Our fee covers a comprehensive suite of services designed to protect you:
+                You might ask, "Can't I negotiate this myself and save the 15%?" You can, but banks are professional collectors. Without legal backing, borrowers often end up paying much more. Our fee covers a comprehensive suite of services designed to protect you:
               </p>
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="bg-white p-5 rounded-xl border border-gray-200 hover:shadow-md transition-shadow">
@@ -529,74 +475,18 @@ export default function LoanSettlementFeesPage() {
             </section>
 
             {/* Success Stories */}
-            <h2 id="reviews" className="scroll-mt-32 text-2xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter font-sans">Client Success Stories</h2>
-            <div className="grid md:grid-cols-2 gap-4 md:gap-6 not-prose mb-16 text-left">
-              {[
-                {
-                  name: "Karan Johar",
-                  loc: "Mumbai",
-                  loan: "HDFC Personal Loan: ₹8L",
-                  res: "Total Cost: ₹4L (50%)",
-                  story: "Extremely clear about the 15% fee. No hidden charges. They saved me 50% on my HDFC loan just as promised."
-                },
-                {
-                  name: "Amit S.",
-                  loc: "Delhi",
-                  loan: "Kotak Personal Loan: ₹7L",
-                  res: "Total Cost: ₹3.8L (54%)",
-                  story: "Transparent 15% fee model. I settled 7L for 2.8L plus 1L fee. Still saved a fortune and had total peace of mind."
-                },
-                {
-                  name: "Neha G.",
-                  loc: "Bangalore",
-                  loan: "StanChart Personal Loan: ₹4L",
-                  res: "Total Cost: ₹2.2L (55%)",
-                  story: "The calculation was exactly as per the 35/15 model. No surprises. Professional handling of my Standard Chartered case."
-                },
-                {
-                  name: "Rahul P.",
-                  loc: "Pune",
-                  loan: "Axis Personal Loan: ₹6L",
-                  res: "Total Cost: ₹3.3L (55%)",
-                  story: "Worth every rupee of the service fee. They achieve discounts that I couldn't get on my own. Highly recommended."
-                }
-              ].map((review, i) => (
-                <div key={i} className="bg-white p-5 md:p-6 rounded-2xl border border-[var(--color-border)] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">{review.name.charAt(0)}</div>
-                    <div><h3 className="font-bold text-[#2E2E2E]">{review.name}</h3><p className="text-xs text-gray-400">{review.loc}</p></div>
-                    <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                      <FontAwesomeIcon icon={faStar} className="w-3.5 h-3.5" />
-                    </div>
-                  </div>
-                  <div className="mb-4 text-xs font-mono bg-gray-50 p-2 rounded border border-gray-100">
-                    <span className="block text-red-600 mb-1 flex items-center">
-                      <FontAwesomeIcon icon={faTriangleExclamation} className="mr-2 w-3 h-3" />
-                      {review.loan}
-                    </span>
-                    <span className="block text-green-600 font-bold flex items-center">
-                      <FontAwesomeIcon icon={faCheck} className="mr-2 w-3 h-3" />
-                      {review.res}
-                    </span>
-                  </div>
-                  <p className="text-[15px] md:text-base text-[var(--color-text-body)] leading-relaxed italic font-medium">"{review.story}"</p>
-                </div>
-              ))}
-            </div>
+            
+            
 
             <div className="mt-16 pt-8 border-t border-[var(--color-border)] text-center text-[var(--color-text-muted)] text-sm italic">
-              <p>Disclaimer: The 35% bank settlement figure is an estimated target based on historical data of unsecured loans (personal/credit card) that are 180+ days past due. Actual settlement offers vary bank to bank. SettleLoans does not guarantee a specific percentage. SettleLoans is a debt counseling and negotiation service, not a lender or a law firm.</p>
+              <p>Disclaimer: The 35% bank settlement figure is an estimated target based on historical data of unsecured loans (personal/credit card) that are 180+ days past due. Actual settlement offers vary bank to bank. SettleLoans does not guarantee a specific percentage. SettleLoans is a debt counseling and negotiation service, not a lender; our in-house advocates handle the legal side of each case.</p>
             </div>
 
             {/* Bottom CTA */}
             <section className="bg-[#1F5EFF] rounded-[10px] p-8 md:p-12 text-center text-white relative overflow-hidden shadow-2xl mb-16">
               <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
               <div className="relative z-10">
-                <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Ready to Save 50%?</h2>
+                <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Ready to Know Your Costs?</h2>
                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
                   Stop overpaying and start living. Our transparent pricing means you know exactly where every rupee goes.
                 </p>
@@ -628,7 +518,7 @@ export default function LoanSettlementFeesPage() {
 
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#DEDEDE]/10 group">
                 <div className="bg-[#1F5EFF] p-4 text-center">
-                  <div className="text-lg font-black text-white uppercase tracking-wider">Save 50% Today</div>
+                  <div className="text-lg font-black text-white uppercase tracking-wider">Know Your Costs Today</div>
                 </div>
                 <div className="p-8 text-center">
                   <p className="mb-8 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-normal">

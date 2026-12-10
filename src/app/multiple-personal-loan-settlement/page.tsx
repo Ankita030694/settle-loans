@@ -87,107 +87,14 @@ const jsonLdGraph = {
       "headline": "How to Settle Multiple Personal Loans in India: The Complete Multi-Lender Resolution Guide",
       "description": "Comprehensive legal and commercial guide on settling multiple unsecured personal loans and credit cards across multiple banks and NBFCs simultaneously in India.",
       "image": "https://www.settleloans.in/images/infographics/best-personal-loan-settlement-company.jpg",
-      "datePublished": "2026-02-18T10:00:00+05:30",
-      "dateModified": "2026-02-18T10:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/multiple-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/multiple-personal-loan-settlement#product",
-      "name": "Multiple Personal Loan Settlement Program",
-      "description": "Comprehensive legal advocacy and multi-lender debt talks program to resolve multiple unsecured personal loans, credit card balances, and fintech app debts across Indian banks and NBFCs.",
-      "image": "https://www.settleloans.in/images/infographics/best-personal-loan-settlement-company.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gaurav K. Mehta"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I was juggling 5 different personal loans across HDFC, ICICI, and instant loan apps. SettleLoans consolidated the notice, stopped all recovery harassment under RBI guidelines, and negotiated comprehensive settlements saving me over 55% across all accounts.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Neha Srivastava"
-          },
-          "datePublished": "2026-07-24",
-          "reviewBody": "Managing calls from multiple recovery agencies was ruining my mental peace. SettleLoans advocates issued formal legal notices and structured an affordable single settlement pool. Closed all four loans with official No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arunachalam S."
-          },
-          "datePublished": "2026-05-12",
-          "reviewBody": "Outstanding debt talks service for multi-lender defaults. They prioritized high-risk fintech apps first, followed by PSU banks, achieving massive interest waivers and clean closures.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Rawat"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "Transparent and disciplined process. Resolved 3 personal loans and 2 credit cards within 8 months. Got original sanction letters on official bank letterheads before making any payment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -275,21 +182,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

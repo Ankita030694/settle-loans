@@ -118,137 +118,16 @@ const jsonLdGraph = {
       "headline": "Cheque Bounce Hone Par Kya Hoga: Section 138 Defence, Bail Rights, and OTS Compounding",
       "description": "In-depth legal analysis of cheque dishonour under Section 138 of the Negotiable Instruments Act, Supreme Court precedents on security cheques, bailable offence provisions, and compounding under Section 147.",
       "image": "https://www.settleloans.in/images/infographics/cheque-bounce-hone-par-kya-hoga.jpg",
-      "datePublished": "2026-08-26T09:00:00+05:30",
-      "dateModified": "2026-08-26T09:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cheque-bounce-hone-par-kya-hoga#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-99999-99999",
-          "contactType": "customer support",
-          "areaServed": "IN",
-          "availableLanguage": ["en", "hi"]
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/cheque-bounce-hone-par-kya-hoga#service",
-      "name": "SettleLoans Section 138 Cheque Bounce Defence & OTS Advisory",
-      "description": "Specialized banking and criminal law defense consultancy protecting borrowers against malicious security cheque presentation, Section 138 notices, and executing case compounding through structured debt settlements.",
-      "url": "https://www.settleloans.in/cheque-bounce-hone-par-kya-hoga",
-      "image": "https://www.settleloans.in/images/infographics/cheque-bounce-hone-par-kya-hoga.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.95",
-        "reviewCount": "2490",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-20",
-          "reviewBody": "Bank deposited my old blank security cheque of ₹8.5 Lakhs after 3 missed business loan EMIs and sent an intimidating Section 138 legal notice. SettleLoans advocates drafted a robust legal reply highlighting that the cheque was for security and challenged the inflated interest. We negotiated a clean 52% OTS and the court case was formally withdrawn under Section 147.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Deshmukh"
-          },
-          "datePublished": "2026-06-15",
-          "reviewBody": "Recovery agents were threatening immediate police arrest for a bounced EMI cheque. SettleLoans explained the bailable nature of Section 138, secured bail on the very first court appearance, and stopped all recovery agent intimidation. We closed the loan in two easy settlement tranches.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Sen"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "An NBFC filed a criminal complaint in Metropolitan Magistrate Court in Delhi. SettleLoans represented me through their panel advocates, filed an application for compounding under Section 147 NI Act, and ensured the lender issued a zero balance No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Pandey"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Excellent legal advice on Section 138 timelines! They audited the 15-day notice period and proved that the bank presented the security cheque without prior demand intimation. Saved me from prolonged criminal trial and settled the credit card debt seamlessly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/cheque-bounce-hone-par-kya-hoga#faq",
@@ -383,12 +262,12 @@ export default function ChequeBounceHoneParKyaHogaPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>NI Act &amp; CrPC Compliant</span>
+              <span>NI Act &amp; BNSS Compliant</span>
             </span>
           </div>
 
@@ -508,7 +387,7 @@ export default function ChequeBounceHoneParKyaHogaPage() {
               </h2>
               <div className="space-y-4 text-slate-700 leading-relaxed text-base">
                 <p>
-                  Cheque bounce hone ke baad banks aur NBFCs ke third-party recovery agents dwara borrowers ko sabse jyada daraane ke liye criminal intimidation ka sahara liya jata hai. Agents phone karke ya WhatsApp par aisi warning dete hain ki &quot;Local police station se sub-inspector aapke ghar arrest karne aa raha hai&quot; ya &quot;Aapke khilaf Section 420 aur 406 IPC ke tahat non-bailable FIR darj ho chuki hai.&quot; Yeh poori tarah se gair-kanooni aur misleading tactic hoti hai jo borrower ke psychological panic ka fayda uthane ke liye create ki jati hai.
+                  Cheque bounce hone ke baad banks aur NBFCs ke third-party recovery agents dwara borrowers ko sabse jyada daraane ke liye criminal intimidation ka sahara liya jata hai. Agents phone karke ya WhatsApp par aisi warning dete hain ki &quot;Local police station se sub-inspector aapke ghar arrest karne aa raha hai&quot; ya &quot;Aapke khilaf Section 318(4) aur 316(2) BNS (formerly Section 420 aur 406 IPC) ke tahat non-bailable FIR darj ho chuki hai.&quot; Yeh poori tarah se gair-kanooni aur misleading tactic hoti hai jo borrower ke psychological panic ka fayda uthane ke liye create ki jati hai.
                 </p>
                 <p>
                   Code of Criminal Procedure, 1973 (CrPC) aur Bharatiya Nagarik Suraksha Sanhita (BNSS) ke tahat, Section 138 NI Act ek <strong>Non-Cognizable, Bailable, aur Compoundable Offense</strong> hai. Is kanooni classification ke tin spasht matlab hain jo har borrower ko maloom hone chahiye:
@@ -699,7 +578,7 @@ export default function ChequeBounceHoneParKyaHogaPage() {
                 <span className="text-xs font-black tracking-widest text-[#1F5EFF] uppercase">Section 07</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                7. Magistrate Court Summons, Furnishing Bail, and Personal Exemption Under Section 205 CrPC
+                7. Magistrate Court Summons, Furnishing Bail, and Personal Exemption Under Section 228 BNSS (formerly Section 205 CrPC)
               </h2>
               <div className="space-y-4 text-slate-700 leading-relaxed text-base">
                 <p>
@@ -712,10 +591,10 @@ export default function ChequeBounceHoneParKyaHogaPage() {
                   1. <strong>Never Evade or Ignore Court Summons:</strong> Summons ko ignore karne par Magistrate bailable warrant (BW) aur uske baad non-bailable warrant (NBW) jari kar sakta hai. Isliye court hearing date par vakalatnama file karke appear hona behad zaroori hai.
                 </p>
                 <p>
-                  2. <strong>Instant Bail on First Appearance:</strong> Bailable offense hone ke kaaran aapka advocate adalat mein Section 436 CrPC ke tahat Bail Application lagata hai. Ek local surety (zamanti) ya nominal cash security jama karne par Magistrate usi waqt bail grant kar deta hai.
+                  2. <strong>Instant Bail on First Appearance:</strong> Bailable offense hone ke kaaran aapka advocate adalat mein Section 478 BNSS (formerly Section 436 CrPC) ke tahat Bail Application lagata hai. Ek local surety (zamanti) ya nominal cash security jama karne par Magistrate usi waqt bail grant kar deta hai.
                 </p>
                 <p>
-                  3. <strong>Application for Permanent Exemption (Section 205 CrPC):</strong> Yadi borrower kisi doosre shahar mein rehta hai, senior citizen hai, ya severely ill hai, toh uska advocate Section 205 CrPC ke antargat regular physical appearance se permanent exemption ki application file kar sakta hai, jisse advocate khud borrower ke behalf par hearings represent karta hai.
+                  3. <strong>Application for Permanent Exemption (Section 228 BNSS (formerly Section 205 CrPC)):</strong> Yadi borrower kisi doosre shahar mein rehta hai, senior citizen hai, ya severely ill hai, toh uska advocate Section 228 BNSS (formerly Section 205 CrPC) ke antargat regular physical appearance se permanent exemption ki application file kar sakta hai, jisse advocate khud borrower ke behalf par hearings represent karta hai.
                 </p>
               </div>
             </section>
@@ -897,7 +776,7 @@ export default function ChequeBounceHoneParKyaHogaPage() {
                     </span>
                   </summary>
                   <div className="px-5 pb-6 md:px-6 md:pb-6 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4">
-                    Section 138 ek bailable offense hai, jiska matlab hai ki bail pana borrower ka statutory right hai. Court summons mein nirdharit tareekh par aapke advocate ke sath court mein pesh hokar ek simple Section 436 CrPC Bail Application aur local surety (ya nominal personal bond) submit karni hoti hai, jise Magistrate court usi din bina kisi detention ke instantly grant kar deti hai.
+                    Section 138 ek bailable offense hai, jiska matlab hai ki bail pana borrower ka statutory right hai. Court summons mein nirdharit tareekh par aapke advocate ke sath court mein pesh hokar ek simple Section 478 BNSS (formerly Section 436 CrPC) Bail Application aur local surety (ya nominal personal bond) submit karni hoti hai, jise Magistrate court usi din bina kisi detention ke instantly grant kar deti hai.
                   </div>
                 </details>
 
@@ -1027,7 +906,7 @@ export default function ChequeBounceHoneParKyaHogaPage() {
                   Can I Go To Jail For Loan Default?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Bank FIR For Loan Default Reality Check
@@ -1142,10 +1021,6 @@ export default function ChequeBounceHoneParKyaHogaPage() {
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span><strong>Waiver of Penal Surcharges:</strong> Aggressive legal audit to eliminate compounding default charges.</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Over ₹180+ Crores Settled:</strong> Defending 12,000+ borrowers against aggressive bank recovery.</span>
                 </div>
               </div>
             </div>

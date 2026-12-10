@@ -97,23 +97,11 @@ const jsonLdGraph = {
       "headline": "How to Use Your Annual Bonus to Settle Personal Loans in India",
       "description": "Salaried execution playbook for structuring corporate performance bonuses, variable pay, retention payouts, and RSU cash-outs into one-shot personal loan One-Time Settlements without losing the payout to same-bank auto-debit sweeps or miscalculating Section 192 TDS.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg",
-      "datePublished": "2026-11-11T12:15:00+05:30",
-      "dateModified": "2026-11-11T12:15:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
       "mainEntityOfPage": "https://www.settleloans.in/use-annual-bonus-to-settle-personal-loan",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

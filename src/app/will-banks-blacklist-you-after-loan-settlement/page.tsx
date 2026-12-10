@@ -47,62 +47,11 @@ export default function BanksBlacklistAfterSettlementPage() {
                 "@id": "https://www.settleloans.in/will-banks-blacklist-you-after-loan-settlement#article",
                 "headline": "Will Banks Blacklist You After Loan Settlement? The Ultimate 2024 Guide",
                 "description": "Is a loan settlement a permanent ban from banking? We uncover the truth about internal bank lists and CIBIL reporting.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Content Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-12",
-                "dateModified": "2024-03-12",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-12",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/will-banks-blacklist-you-after-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/will-banks-blacklist-you-after-loan-settlement#product",
-                "name": "Loan Settlement Consultation",
-                "description": "Expert advice on avoiding permanent blacklisting and negotiating settlements with Indian banks.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1890"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Mehta" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "I was worried about never getting a loan again. SettleLoans showed me the path to recovery and handled the bank professionally.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sandeep K." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Understanding the 'internal list' changed everything. I successfully settled and am now rebuilding with a secured card.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rishabh S." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "They stopped the recovery agents from calling my office. My professional reputation was saved, and I settled at 45%.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ananya G." },
-                        "datePublished": "2024-03-12",
-                        "reviewBody": "Thought I was on a permanent blacklist. SettleLoans helped me settle and then guided me to my first card after 18 months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -244,15 +193,12 @@ export default function BanksBlacklistAfterSettlementPage() {
                     <aside className="hidden lg:block w-1/5 min-w-[240px] relative">
                         <TableOfContents items={[
                             { id: "intro", title: "The Blacklist Myth" },
-                            { id: "internal-lists", title: "Internal Negative Lists" },
                             { id: "cibil-reporting", title: "CIBIL Status: Settled" },
                             { id: "blacklist-duration", title: "Is it Permanent?" },
                             { id: "impact-assessment", title: "Impact on Family" },
                             { id: "employment-checks", title: "Employment Impact" },
                             { id: "same-bank-policy", title: "Same Bank Policy" },
-                            { id: "other-banks", title: "Other Bank's View" },
                             { id: "recovery-roadmap", title: "Recovery Path" },
-                            { id: "success-stories", title: "Real Stories of Freedom" },
                             { id: "legal-recourse", title: "Your Legal Rights" },
                             { id: "settlement-to-closure", title: "Settlement to Closure" },
                             { id: "future-credit", title: "Future of Credit" },
@@ -445,78 +391,7 @@ export default function BanksBlacklistAfterSettlementPage() {
                                 </div>
                             </div>
                         </section>
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tight">Real Stories of Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 pb-2">
-                                {[
-                                    {
-                                        name: "Vikram Mehta",
-                                        loc: "Mumbai",
-                                        outcome: "Credit Rebuild Plan",
-                                        story: "I was worried about never getting a loan again. SettleLoans showed me the path to recovery and handled the bank professionally at every step."
-                                    },
-                                    {
-                                        name: "Sandeep K.",
-                                        loc: "Bangalore",
-                                        outcome: "Success Post-Settlement",
-                                        story: "Understanding the 'internal list' changed everything for me. I successfully settled and am now rebuilding my credit with a secured card as advised."
-                                    },
-                                    {
-                                        name: "Rishabh S.",
-                                        loc: "Delhi",
-                                        outcome: "Career Reputation Saved",
-                                        story: "They stopped the recovery agents from calling my office. My professional reputation was saved, and I settled my high-interest debt at 45% of the total."
-                                    },
-                                    {
-                                        name: "Ananya G.",
-                                        loc: "Chennai",
-                                        outcome: "System Re-Entry",
-                                        story: "Thought I was on a permanent blacklist. SettleLoans helped me settle and then guided me to my first new credit card after 18 months of discipline."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-
-                            <div className="bg-[#F8F9FA] p-12 rounded-[40px] border border-[#DEDEDE] my-16">
-                                <h3 className="text-3xl font-black mb-6 text-[#2E2E2E]">The Role of ARCs: When Your Debt is Sold</h3>
-                                <p className="mb-6 leading-relaxed text-gray-700">
-                                    Sometimes, your bank stops chasing you and sells your debt to an Asset Reconstruction Company (ARC) like Phoenix ARC, ARCIL, or Edelweiss. This is a critical moment in the 'blacklist' story.
-                                </p>
-                                <div className="grid md:grid-cols-3 gap-6 mb-8">
-                                    <div className="p-6 bg-white rounded-2xl shadow-sm border border-[#DEDEDE]">
-                                        <h4 className="font-bold mb-3 text-[#1F5EFF]">Bureau Reporting</h4>
-                                        <p className="text-sm text-gray-600">The ARC will now be the one reporting to CIBIL. The original bank account will show as 'Transferred/Sold'.</p>
-                                    </div>
-                                    <div className="p-6 bg-white rounded-2xl shadow-sm border border-[#DEDEDE]">
-                                        <h4 className="font-bold mb-3 text-[#1F5EFF]">Negotiation Power</h4>
-                                        <p className="text-sm text-gray-600">ARCs buy debt at a deep discount. This often means they are more willing to settle for a lower amount than the original bank.</p>
-                                    </div>
-                                    <div className="p-6 bg-white rounded-2xl shadow-sm border border-[#DEDEDE]">
-                                        <h4 className="font-bold mb-3 text-[#1F5EFF]">Closure Certificate</h4>
-                                        <p className="text-sm text-gray-600">Ensure the ARC provides a proper No Dues Certificate. Without this, the 'blacklist' tag on CIBIL will never update.</p>
-                                    </div>
-                                </div>
-                                <p className="text-gray-700 leading-relaxed italic">
-                                    Information Insight: Being handled by an ARC often means you are on a very specific type of 'negative list' that specialized credit repair services (like SettleLoans) can help you navigate more effectively than general banking consultants.
-                                </p>
-                            </div>
-                        </section>
+                        
                         <section id="faqs" className="scroll-mt-32 mb-12 border-t border-[#DEDEDE] pt-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight uppercase">Frequently Asked Questions</h2>
                             <div className="space-y-6">

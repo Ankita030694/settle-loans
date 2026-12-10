@@ -122,140 +122,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Company in Ranchi, Jharkhand: Advocate Defense & Bank OTS Guide",
       "description": "An exhaustive statutory and legal analysis of personal loan and unsecured debt settlement across Ranchi, Jamshedpur, Dhanbad, and Jharkhand. Explains PSU bank SARB procedures, Section 138 defense, JHALSA Lok Adalat awards, and RBI compromise settlement mandates.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ranchi.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-ranchi#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.facebook.com/settleloans",
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans"
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+91-99999-99999",
-        "contactType": "customer support",
-        "areaServed": "IN",
-        "availableLanguage": ["English", "Hindi"]
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-ranchi#service",
-      "name": "SettleLoans - Ranchi & Jharkhand Debt Resolution & Loan Settlement Advisory",
-      "description": "Premier legal representation and debt settlement advisory for borrowers facing delinquent personal loans, credit card debt, PSU bank SARB notices, and mining contractor debt disputes across Ranchi, Jamshedpur, Dhanbad, Bokaro, and Jharkhand.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-ranchi",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ranchi.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Main Road, Near Overbridge, Kuldip Complex",
-        "addressLocality": "Ranchi",
-        "addressRegion": "Jharkhand",
-        "postalCode": "834001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1620",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sanjay Kumar Mahto"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "I work as a mining logistics contractor in Ranchi and Ramgarh. Delayed coal bills hurt my cash flow. I defaulted on ₹21 Lakhs across SBI and Bank of India. The SBI SARB branch near Kutchery sent aggressive notices. SettleLoans lawyers stepped in. They proved my cash flow issues and got an OTS at ₹9.4 Lakhs. I received a full waiver on penal fees and an official No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "I faced medical emergencies while working in Jamshedpur. My credit card dues grew to ₹7.8 Lakhs with high interest. Recovery agents tried calling my office and family. SettleLoans sent legal notices under RBI fair practice codes. They represented me before the JHALSA National Lok Adalat bench. We settled both cards for ₹3.1 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwar Pandey"
-          },
-          "datePublished": "2026-07-08",
-          "reviewBody": "I am a retired PSU employee living in Dhanbad. I co-signed personal loans for a family venture that failed. Recovery agents visited my home and created stress. SettleLoans advocates intervened. They protected my pension under Section 60 CPC. Then they closed an OTS with Canara Bank at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Binod Bihari Singh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "PNB Circle SASTRA in Ranchi sent an arbitration notice for my ₹16.5 Lakhs business loan in Bokaro. SettleLoans advocates audited my loan ledger. They showed unfair interest charges. They spoke with the zonal committee and secured an OTS for ₹7.6 Lakhs paid in two parts. I highly recommend them.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-ranchi#faq",
@@ -321,7 +197,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks in Ranchi to issue a No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all banks and NBFCs must issue a No Dues Certificate (NDC) and return original papers within 30 days of receiving full settlement payment. If the lender delays without cause, it must pay the borrower ₹5,000 for each day of delay."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         },
         {
@@ -345,7 +221,7 @@ const tocItems = [
   { id: 'ranchi-settlement-visual-roadmap', title: '5. Visual Settlement Roadmap & Infographic' },
   { id: 'advocate-negotiation-framework-jharkhand', title: '6. Five-Phase Advocate Negotiation Framework' },
   { id: 'jhalsa-lok-adalat-drt-ranchi-protocols', title: '7. JHALSA Lok Adalat & DRT Ranchi Protocols' },
-  { id: 'sanction-letter-forensics-rbi-ndc', title: '8. Sanction Letter Forensics & 30-Day NDC Mandate' },
+  { id: 'sanction-letter-forensics-rbi-ndc', title: '8. Sanction Letter Forensics & Written NDC' },
   { id: 'jharkhand-debt-resolution-matrix', title: '9. Comparative Debt Resolution Strategic Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' }
@@ -425,7 +301,7 @@ export default function PersonalLoanSettlementRanchiPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -503,7 +379,7 @@ export default function PersonalLoanSettlementRanchiPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory 30-Day NDC Delivery.</strong> Under RBI Circular RBI/2023-24/60, lenders must issue a ₹0 No Dues Certificate within 30 days or pay a ₹5,000 daily penalty.</span>
+                  <span><strong>Written ₹0 NDC.</strong> No RBI rule sets an NDC deadline for unsecured personal loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans). Insist on a written closure or NDC confirmation and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -748,7 +624,7 @@ export default function PersonalLoanSettlementRanchiPage() {
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                   <span className="font-bold text-slate-900 block mb-1">Stage 5: ₹0 NDC &amp; Credit Rebuilding</span>
-                  <span>Pay the agreed settlement directly to the bank. Receive your No Dues Certificate within 30 days and rebuild your credit score.</span>
+                  <span>Pay the agreed settlement directly to the bank. Get a written No Dues Certificate and rebuild your credit score.</span>
                 </div>
               </div>
             </section>
@@ -897,10 +773,10 @@ export default function PersonalLoanSettlementRanchiPage() {
               </div>
 
               <h3 className="text-base sm:text-lg font-bold text-slate-900 pt-2">
-                RBI Statutory Mandate on 30-Day NDC Delivery &amp; Credit Bureau Updates
+                What RBI Rules Say About NDCs &amp; Credit Bureau Updates
               </h3>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, all commercial banks and NBFCs in Jharkhand must issue an official <strong>No Dues Certificate (NDC)</strong>. They must also return original papers within <strong>30 calendar days</strong> of receiving full settlement payment. If the lender delays without valid cause, it must pay the borrower payout of <strong>₹5,000 per day of delay</strong>.
+                <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within <strong>30 calendar days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover <strong>No Dues Certificates (NDC)</strong> for unsecured personal loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report afterwards.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The bank must also update credit bureaus (CIBIL, CRIF High Mark, Experian, and Equifax) with a status of <strong>&quot;Settled&quot;</strong> or <strong>&quot;Post-Write-off Settled&quot;</strong> with an outstanding balance of <strong>₹0</strong>. While this temporarily impacts credit scores, it stops ongoing default marks. Borrowers can rebuild their CIBIL score to 750+ within 12 to 18 months through careful credit card use.
@@ -1121,7 +997,7 @@ export default function PersonalLoanSettlementRanchiPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/case-study-sbi-lok-adalat-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Lok Adalat Case Study
@@ -1157,7 +1033,7 @@ export default function PersonalLoanSettlementRanchiPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   CIBIL Settled to Closed Recovery

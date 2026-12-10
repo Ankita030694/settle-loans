@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: "Expert legal defense in DRT cases through statement audits. Challenge penal interest, Bankers Books Evidence certification, and bank claims.",
     url: 'https://www.settleloans.in/best-lawyer-for-account-documents-drt',
     type: "article",
-    images: ['https://www.settleloans.in/images/drt-account-docs.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Lawyer for DRT Account Documents & Defense',
     description: "Expert legal defense in DRT cases through statement audits. Challenge penal interest, Bankers Books Evidence certification, and bank claims.",
-    images: ['https://www.settleloans.in/images/drt-account-docs.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,42 +34,11 @@ export default function DrtAccountDocumentsPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-account-documents-drt#article",
                 "headline": "Best Lawyer for DRT Account Documents & Bank Statement Audit in India",
                 "description": "Expert legal defense in DRT cases through specialized bank statement audits. Challenge interest calculations, Bankers' Books Evidence Act certification, and bank document errors.",
-                "image": "https://www.settleloans.in/images/drt-account-docs.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-account-documents-drt" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-account-documents-drt#product",
-                "name": "DRT Account Document Audit Service",
-                "description": "Forensic audit of bank statements and loan documents for defense in Debt Recovery Tribunal (DRT) cases.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Kumar" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans found 15 lakhs in wrong interest charges by auditing our 5-year statement. The bank had to revise their claim in DRT. Incredible service.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Gupta" },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "Their knowledge of the Bankers' Books Evidence Act is unmatched. They successfully challenged an uncertified bank statement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -96,8 +65,7 @@ export default function DrtAccountDocumentsPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "DRT Account Documents", "item": "https://www.settleloans.in/best-lawyer-for-account-documents-drt" }
+                    { "@type": "ListItem", "position": 2, "name": "DRT Account Documents", "item": "https://www.settleloans.in/best-lawyer-for-account-documents-drt" }
                 ]
             }
         ]
@@ -117,7 +85,6 @@ export default function DrtAccountDocumentsPage() {
         { id: "rbi-fair-practices", title: "RBI Fair Practice Compliance" },
         { id: "challenging-bank-claims", title: "Challenging Bank Claims" },
         { id: "document-checklist", title: "Audit Checklist for Borrowers" },
-        { id: "success-stories", title: "Case Success History" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -376,40 +343,7 @@ export default function DrtAccountDocumentsPage() {
                             </ol>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Success Stories in Document Audit</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Sandeep V.",
-                                        loc: "Bangalore",
-                                        outcome: "₹22 Lakh Claim Quashed",
-                                        story: "The bank's statement lacked a Section 2A certificate. We challenged the admissibility in DRT, forcing the bank to settle for the principal amount only."
-                                    },
-                                    {
-                                        name: "Karan Exports",
-                                        loc: "Delhi",
-                                        outcome: "Interest Recalculation",
-                                        story: "Our audit found the bank was charging 14% instead of the sanctioned 11.5% for two years. The bank had to credit ₹8 Lakhs back to the account."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.charAt(0)}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">DRT Account Documents & Legal FAQs</h2>

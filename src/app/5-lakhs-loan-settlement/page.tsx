@@ -47,48 +47,11 @@ export default function FiveLakhsLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/5-lakhs-loan-settlement#article",
                 "headline": "5 Lakhs Loan Settlement: A Comprehensive Guide to Debt Freedom",
                 "description": "Navigate the complexities of settling a 5 lakh loan in India with our expert-led guide on processes, legal rights, and negotiation.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Editorial Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/5-lakhs-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/5-lakhs-loan-settlement#product",
-                "name": "5 Lakhs Loan Settlement Services",
-                "description": "Expert negotiation and legal support for settling loans of 5 lakhs or more.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Settling my 5 lakh loan seemed impossible until I spoke with SettleLoans. They handled the bank professionally and got me a great deal.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sneha Reddy" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "Highly recommend their services for anyone struggling with loan defaults. They stopped the harassment immediately.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -176,18 +139,7 @@ export default function FiveLakhsLoanSettlementPage() {
                     }
                 ]
             },
-            {
-                "@type": "Organization",
-                "@id": "https://www.settleloans.in/#organization",
-                "name": "SettleLoans",
-                "url": "https://www.settleloans.in",
-                "logo": "https://www.settleloans.in/logo/logo.svg",
-                "contactPoint": {
-                    "@type": "ContactPoint",
-                    "telephone": "+91-9821219819",
-                    "contactType": "customer service"
-                }
-            }
+            { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
         ]
     };
 
@@ -252,10 +204,6 @@ export default function FiveLakhsLoanSettlementPage() {
                                 { id: "cibil-impact", title: "Analyzing Credit Impact" },
                                 { id: "documentation", title: "Essential Paperwork" },
                                 { id: "pitfalls", title: "Common Pitfalls to Avoid" },
-                                { id: "alternatives", title: "Exploring Other Options" },
-                                { id: "psychological", title: "Managing Debt Stress" },
-                                { id: "case-studies", title: "Real Proof of Success" },
-                                { id: "future-planning", title: "Life After Settlement" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
@@ -501,44 +449,7 @@ export default function FiveLakhsLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of 5 Lakh Freedom</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul Verma",
-                                        loc: "Mumbai",
-                                        type: "Personal Loan",
-                                        outcome: "Settled for 2.2 Lakhs",
-                                        story: "I had a 5 lakh loan and lost my IT job. The bank was threatening legal action. SettleLoans stepped in, stopped the calls, and negotiated a direct deal with the bank. I was able to pay 2.2 lakhs and close the account forever."
-                                    },
-                                    {
-                                        name: "Deepika R.",
-                                        loc: "Bengaluru",
-                                        type: "Credit Card Debt",
-                                        outcome: "Settled for 1.8 Lakhs",
-                                        story: "My card balance reached 5 lakhs with interest. It was a nightmare. Through proper documentation of my health issues, we got the bank to agree to a sharp settlement. I am finally stress-free."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

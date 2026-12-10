@@ -270,7 +270,7 @@ export default function InstantAppLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -571,7 +571,7 @@ export default function InstantAppLoanSettlementClient() {
                 <strong>Track A: Unauthorized 7-Day Predatory Apps:</strong> These operations are criminal enterprises with zero corporate registration, no RBI licensing, and no legal standing. The only lawful strategy is complete non-cooperation and legal isolation. Never pay extortion demands or renewal charges. Secure your Cyber Crime complaint acknowledgement, block their communications, and report their payment UPI handles to the National Payments Corporation of India (NPCI) and cyber police. These entities cannot initiate civil suits, issue legal notices, or access Lok Adalat.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                <strong>Track B: RBI-Regulated Digital Lending Apps (Partnered NBFCs):</strong> When default occurs on legitimate platforms (like KreditBee, Navi, or MoneyView), resolution follows the <strong>RBI Master Direction on Compromise Settlements (2023)</strong>. Once an unsecured loan crosses 90 days and enters NPA status, the NBFC must allocate provisioning. Borrowers can submit a hardship petition to the Stressed Assets Committee to secure a 40% to 65% principal haircut and full cancellation of penal fees.
+                <strong>Track B: RBI-Regulated Digital Lending Apps (Partnered NBFCs):</strong> When default occurs on legitimate platforms (like KreditBee, Navi, or MoneyView), resolution follows the <strong>RBI Master Direction on Compromise Settlements (2023)</strong>. Once an unsecured loan crosses 90 days and enters NPA status, the NBFC must allocate provisioning. Borrowers can submit a hardship petition to the Stressed Assets Committee to seek a principal haircut and cancellation of penal fees; the amount depends on the lender and your case.
               </p>
 
               {/* Settlement Strategy Matrix Table */}
@@ -632,7 +632,7 @@ export default function InstantAppLoanSettlementClient() {
                 However, when applying for loans across multiple digital aggregator platforms, fraudulent apps sometimes trigger unauthorized &quot;hard inquiries&quot; by misusing borrower PAN credentials through obscure third-party NBFC tie-ups. A cluster of multiple hard inquiries within a short timeframe depresses credit scores and signals financial distress to future institutional lenders.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Borrowers have the statutory right under CICRA to audit their credit bureau files and initiate formal dispute resolution. By submitting your Cyber Crime complaint acknowledgement alongside a formal dispute petition to TransUnion CIBIL and the concerned NBFC, unauthorized inquiries and fraudulent trade lines must be scrubbed within 30 days. Under RBI Circular RBI/2023-24/60, credit institutions that fail to resolve erroneous bureau entries within 30 days must pay compensation of ₹100 per day directly to the affected consumer.
+                Borrowers have the statutory right under CICRA to audit their credit bureau files and initiate formal dispute resolution. By submitting your Cyber Crime complaint acknowledgement alongside a formal dispute petition to TransUnion CIBIL and the concerned NBFC, unauthorized inquiries and fraudulent trade lines must be scrubbed within 30 days. Under RBI&apos;s framework for compensation for delayed updation or rectification of credit information, credit institutions that fail to resolve erroneous bureau entries within 30 days must pay compensation of ₹100 per day directly to the affected consumer.
               </p>
             </section>
 
@@ -755,7 +755,7 @@ export default function InstantAppLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Grievance Redressal Portal for Unfair Digital Recovery &amp; DLA Violations
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Grievance Redressal Portal for Unfair Digital Recovery &amp; DLA Violations
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -866,7 +866,7 @@ export default function InstantAppLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has advised on over 1,500+ digital lending and cyber harassment dispute resolutions. He specializes in RBI Master Directions on Digital Lending, IT Act privacy defenses, and NBFC compromise settlements.
+                Ashish has advised on digital lending and cyber harassment dispute resolutions. He specializes in RBI Master Directions on Digital Lending, IT Act privacy defenses, and NBFC compromise settlements.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -896,7 +896,7 @@ export default function InstantAppLoanSettlementClient() {
                 Facing Loan App Harassment?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop contact list calls, illegal extortion threats, and morphed photo blackmail immediately. Let our senior cyber advocates file your 1930 complaints and negotiate official NBFC debt settlements.
+                Take action against contact list calls, illegal extortion threats, and morphed photo blackmail. Let our senior cyber advocates file your 1930 complaints and negotiate written settlements directly with the NBFC.
               </p>
               <Link
                 href="/contact"
@@ -934,7 +934,7 @@ export default function InstantAppLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete end-to-end tracking until your formal No Dues Certificate is delivered and CIBIL records are scrubbed.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your No Dues Certificate request and CIBIL status update after the final payment.
                   </span>
                 </li>
               </ul>

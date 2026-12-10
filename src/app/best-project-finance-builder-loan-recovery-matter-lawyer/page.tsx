@@ -49,48 +49,11 @@ export default function ProjectFinanceLawyerPage() {
                 "@id": "https://www.settleloans.in/best-project-finance-builder-loan-recovery-matter-lawyer#article",
                 "headline": "Navigating Project Finance & Builder Loan Recovery in India: Legal Defenses & RBI 2025 Norms",
                 "description": "A deep dive into the legal complexities of project finance for developers, including RERA compliance, IBC challenges, and the new RBI guidelines for 2025.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-project-finance-builder-loan-recovery-matter-lawyer#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-project-finance-builder-loan-recovery-matter-lawyer#product",
-                "name": "Project Finance Legal Defense Service",
-                "description": "Specialized legal representation for builders and developers in project finance recovery and dispute matters.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -189,7 +152,6 @@ export default function ProjectFinanceLawyerPage() {
         { id: "recovery-defense", title: "Legal Defense Strategies" },
         { id: "forensic-fund-monitoring", title: "Forensic Audit Defense" },
         { id: "sarfaesi-technicalities", title: "SARFAESI in Real Estate" },
-        { id: "success-stories", title: "Developer Success Stories" },
         { id: "faqs", title: "Important FAQs" }
     ];
 
@@ -476,47 +438,7 @@ export default function ProjectFinanceLawyerPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Developer & Project Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">R</div>
-                                        <div>
-                                            <h3 className="font-bold text-[#2E2E2E]">Residential Project, Mumbai</h3>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Project Finance Settlement</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "Our 300 unit residential project was stuck due to liquidity issues. The bank issued a SARFAESI notice and threatened an auction. SettleLoans identified a flaw in the bank's mortgage registration and obtained a stay in the DRT. They then negotiated a phased repayment where the bank allowed us to sell the remaining inventory to pay off the dues. We saved our project and our reputation."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: 40% Interest Waiver & Stay Obtained</div>
-                                </div>
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">I</div>
-                                        <div>
-                                            <h4 className="font-bold text-[#2E2E2E]">IT Park, Bangalore</h4>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Restructuring Victory</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "We were facing IBC action from a consortium of lenders. SettleLoans presented a restructuring plan that used the new RBI project finance extensions. They successfully argued that an IBC handover would cause a multi-year delay in project completion. The lenders agreed to our 12A settlement proposal. We corrected our DCCO and are now back on track."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: IBC Withdrawn & Loan Restructured</div>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

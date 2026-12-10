@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "InCred Personal Loan Settlement: OTS Rules, Legal Defense & Haircut Guide",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with InCred Financial Services Limited, navigating internal provisioning policies, halting NACH bounce fees, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/incred-personal-loan-settlement-process.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/incred-personal-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/incred-personal-loan-settlement-process#service",
-      "name": "SettleLoans - InCred Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted InCred Financial Services personal loans, education loans, and MSME credit lines under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/incred-personal-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/incred-personal-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I had an InCred personal loan of ₹8.4 Lakhs for my startup. Sales dried up, so the account went into default. It piled up ₹1.8 Lakhs in bounce fees and penal interest. InCred collection agents called my family every day. SettleLoans sent a legal cease-and-desist notice to InCred. The calls stopped within 48 hours. They negotiated an OTS of ₹3.7 Lakhs. InCred waived all penal fees. I got my zero-balance NDC quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "A medical emergency made me default on my ₹5.2 Lakh InCred loan. InCred hit my salary account 3 times a month with NACH sweeps. Each bounce cost me ₹1,500 in bank fees. SettleLoans helped me stop the NACH mandate legally. They built my medical hardship file. Then, they got a stamped settlement letter at a 55% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harishankar Pandey"
-          },
-          "datePublished": "2026-06-11",
-          "reviewBody": "InCred advocates sent me a Section 25 PSSA notice and an arbitration notice. SettleLoans drafted a strong legal reply. They proved genuine financial hardship. They also challenged the one-sided choice of arbitrator. The case moved to conciliation. We settled the ₹6.5 Lakh claim for ₹2.9 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sen"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "SettleLoans gave great support for my defaulted InCred loan. Their advocates negotiated with InCred's Stressed Assets Group. They stopped all office visits. I received my official No Dues Certificate in 25 days. I highly recommend them for tech-NBFC loan issues.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does InCred take to issue the No Dues Certificate (NDC) following an OTS payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, InCred must issue the No Dues Certificate within 30 days of full payment. They must also update credit bureau records in that time. If InCred delays past 30 days without a valid reason, they must pay you ₹5,000 for each day of delay."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -348,7 +228,7 @@ export default function InCredPersonalLoanSettlementPage() {
     { id: 'recovery-agent-rules-anti-harassment', title: '6. Recovery Practices & RBI Harassment Defense' },
     { id: 'step-by-step-incred-settlement', title: '7. Step-by-Step NBFC Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 Notices, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & Written NDC' },
     { id: 'cibil-impact-credit-rehabilitation', title: '10. CIBIL Score Trajectory & Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -393,7 +273,7 @@ export default function InCredPersonalLoanSettlementPage() {
     },
     {
       question: "How long does InCred take to issue the No Dues Certificate (NDC) following an OTS payment?",
-      answer: "Under RBI Circular RBI/2023-24/60, InCred must issue the No Dues Certificate within 30 days of full payment. They must also update credit bureau records in that time. If InCred delays past 30 days without a valid reason, they must pay you ₹5,000 for each day of delay."
+      answer: "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
     }
   ];
 
@@ -474,7 +354,7 @@ export default function InCredPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -552,7 +432,7 @@ export default function InCredPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Delivery:</strong> Under RBI rules, InCred must issue your No Dues Certificate within 30 days of settlement payment.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -899,7 +779,7 @@ export default function InCredPersonalLoanSettlementPage() {
                 <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
                   <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1F5EFF] font-black text-sm flex items-center justify-center border border-blue-200">6</span>
-                    Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
+                    Direct Account Remittance &amp; Securing Written Closure
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
                     Pay the agreed amount directly into your InCred loan account via RTGS or NEFT. Under RBI rules, InCred must deliver your No Dues Certificate and update credit bureaus within 30 days.
@@ -977,7 +857,7 @@ export default function InCredPersonalLoanSettlementPage() {
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; Written NDC</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Authenticating InCred OTS Sanction Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
@@ -987,7 +867,7 @@ export default function InCredPersonalLoanSettlementPage() {
                 Check that your OTS letter comes on official InCred letterhead. It must show the Corporate Identification Number (CIN: U67190MH1995PLC360817), registered office address, proposal number, and officer signature.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The letter must state that paying the settlement amount closes all dues. Under RBI Circular RBI/2023-24/60, InCred must issue your No Dues Certificate within 30 days. If they delay, they owe you ₹5,000 per day.
+                The letter must state that paying the settlement amount closes all dues. It should also commit to issuing a No Dues Certificate. No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so get this commitment in writing.
               </p>
             </section>
 
@@ -1106,7 +986,7 @@ export default function InCredPersonalLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1287,7 +1167,7 @@ export default function InCredPersonalLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We track your case until InCred issues your No Dues Certificate and updates credit bureaus.
+                    <strong>NDC Follow-Up:</strong> We track your case until InCred issues your No Dues Certificate and updates credit bureaus.
                   </span>
                 </li>
               </ul>

@@ -49,48 +49,11 @@ export default function ConsortiumLoanDefencePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-consortium-loan-recovery-defence#article",
                 "headline": "Best Lawyer for Consortium Loan Recovery Defence: Navigating Multi-Bank Disputes",
                 "description": "A comprehensive guide to legal strategies for defending consortium loan recovery actions, understanding inter-creditor agreements, and securing settlements.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Expert Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-consortium-loan-recovery-defence#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-consortium-loan-recovery-defence#product",
-                "name": "Consortium Debt Legal Defence Service",
-                "description": "Specialized legal representation for borrowers dealing with consortium loan defaults and bank recovery syndicates.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "940"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Harish Khurana" },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "Defending a consortium of 5 banks was impossible until we found this legal team. They identified cracks in the Inter-Creditor Agreement that saved our company.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sunita Deshmukh" },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "Professional approach in handling DRT and NCLT matters simultaneously. Highly recommended for large scale business loan disputes.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -247,9 +210,7 @@ export default function ConsortiumLoanDefencePage() {
                                 { id: "msmed-protections", title: "MSMED Act in Consortiums" },
                                 { id: "technical-grounds", title: "Common Technical Defects" },
                                 { id: "emergency-orders", title: "Emergency Stay Orders" },
-                                { id: "case-studies", title: "Defense Success Stories" },
                                 { id: "hiring-specialist", title: "Why Hire a Specialist?" },
-                                { id: "future-governance", title: "Business Survival Strategy" },
                                 { id: "final-call", title: "Connect with Experts" },
                                 { id: "faqs-consortium", title: "Expert Legal Insights (FAQs)" }
                             ]}
@@ -415,64 +376,7 @@ export default function ConsortiumLoanDefencePage() {
                             </p>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Consortium Defense Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Abhishek T.",
-                                        loc: "Mumbai",
-                                        type: "Steel Plant",
-                                        outcome: "NCLT Admission Quashed",
-                                        story: "A consortium bank with 10% share tried to push us into insolvency. I hired the SettleLoans legal panel. We proved in the NCLT that there was a pre-existing dispute regarding interest calculation. The petition was dismissed, and we eventually settled with the whole consortium."
-                                    },
-                                    {
-                                        name: "Rahul C.",
-                                        loc: "Pune",
-                                        type: "Auto Ancillary",
-                                        outcome: "Joint Auction Halted",
-                                        story: "A group of 4 banks were trying to auction my unit. We found that the Lead Bank had not obtained the written consent of the smallest bank. The DRT stayed the auction for 6 months, giving us time to find an investor and settle the debt."
-                                    },
-                                    {
-                                        name: "Sandeep R.",
-                                        loc: "Chennai",
-                                        type: "Textile Export",
-                                        outcome: "60% Consortium Waiver",
-                                        story: "My debt was 45 Crores across 3 banks. The SettleLoans team managed a coordinated negotiation. By challenging the SARFAESI process, we forced them to accept an OTS of 18 Crores. We are now debt-free and growing."
-                                    },
-                                    {
-                                        name: "Karan L.",
-                                        loc: "Delhi NCR",
-                                        type: "Tech Park",
-                                        outcome: "Successful Restructuring",
-                                        story: "The bank syndicate was not agreeing on my restructuring plan. My lawyer used the RBI Pru Framework guidelines to prove that the unit was viable and the banks were being unreasonable. The court directed them to reconsider the plan."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                                <FontAwesomeIcon icon={faStar} />
-                                            </div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase font-bold text-blue-700">
-                                            {review.outcome}
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="hiring-specialist" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-[#2E2E2E]">Why You Need a Specialized Consortium Defense Lawyer</h2>

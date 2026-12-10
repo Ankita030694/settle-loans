@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "HDFC Personal Loan Settlement Success Story: How an ₹8 Lakh Loan Was Settled for ₹3.2 Lakhs",
       "description": "A comprehensive proof-of-concept case study detailing how a distressed IT professional settled an ₹8,00,000 HDFC Bank personal loan for ₹3,20,000 (a 60% haircut) following an unexpected layoff.",
       "image": "https://www.settleloans.in/images/infographics/case-study-hdfc-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-22T12:25:44+05:30",
-      "dateModified": "2026-08-22T12:25:44+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-hdfc-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-hdfc-personal-loan-settlement#service",
-      "name": "SettleLoans - HDFC Personal Loan Settlement & Dispute Resolution",
-      "description": "Specialized legal representation and financial negotiation advisory for distressed borrowers seeking One-Time Settlement (OTS) and debt waivers with HDFC Bank under RBI guidelines.",
-      "url": "https://www.settleloans.in/case-study-hdfc-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-hdfc-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rahul Sharma"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "After losing my tech job, my ₹8 Lakh HDFC personal loan became an impossible burden with mounting penalties. SettleLoans stepped in, stopped the aggressive collection agency visits, presented my layoff hardship dossier directly to the HDFC SARB Committee, and negotiated a final settlement of ₹3.2 Lakhs. Received the authentic stamped settlement letter and zero balance NDC in 45 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "I was skeptical whether HDFC Bank would ever agree to a 50%+ haircut on an unsecured personal loan. SettleLoans audited my NPA classification, represented me against Section 25 PSSA notices, and settled my ₹6.8 Lakhs loan for ₹2.7 Lakhs. The entire process was fully professional, transparent, and legally binding.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Bose"
-          },
-          "datePublished": "2026-05-19",
-          "reviewBody": "Third-party recovery agents were calling my family members for an overdue HDFC Jumbo personal loan of ₹9.2 Lakhs. SettleLoans issued a prompt legal cease-and-desist notice citing RBI recovery rules, routed all communications to their legal desk, and concluded an official OTS of ₹3.9 Lakhs directly with HDFC Bank.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My business suffered heavily, leaving me unable to service my ₹11.5 Lakh HDFC unsecured loan dues. SettleLoans structured my financial hardship papers, attended conciliation rounds, and obtained an official stamped sanction letter for ₹4.8 Lakhs payable in two tranches. Excellent guidance and zero recovery stress.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,26 +171,12 @@ const jsonLdGraph = {
           "name": "How long does HDFC Bank take to issue the No Dues Certificate (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks including HDFC Bank are required to issue the formal No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau records within 30 calendar days of receiving the full settlement amount. Lenders failing to comply within 30 days are liable to pay statutory compensation of ₹5,000 per day of delay to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

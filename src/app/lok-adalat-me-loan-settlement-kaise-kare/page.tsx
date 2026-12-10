@@ -88,40 +88,16 @@ const jsonLdGraph = {
       "headline": "Lok Adalat Me Loan Settlement Kaise Kare: Legal Process, Notice Rules & Spot OTS Haircut",
       "description": "An exhaustive, forensic legal guide for Indian borrowers on settling defaulted personal loans, credit cards, and business debts in National Lok Adalat. Learn DLSA conciliation rules, Section 21 court decree finality, and step-by-step talks tactics for maximum waiver.",
       "image": "https://www.settleloans.in/images/infographics/lok-adalat-me-loan-settlement-kaise-kare.jpg",
-      "datePublished": "2026-08-26T11:12:44+05:30",
-      "dateModified": "2026-08-26T11:12:44+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/lok-adalat-me-loan-settlement-kaise-kare#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo/logo.svg",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/lok-adalat-me-loan-settlement-kaise-kare#faq",
@@ -147,7 +123,7 @@ const jsonLdGraph = {
           "name": "Kya Lok Adalat me loan settlement ke liye advocate ya lawyer hire karna jaruri hai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, hiring an advocate is not legally mandatory to attend Lok Adalat. Borrowers have the full statutory right to represent themselves directly before the bench. However, having a specialized debt settlement advocate represent you or review the draft terms is highly advantageous. An experienced advocate verifies that your financial hardship documents (such as medical records, salary slips, or business loss audits) are formally submitted, protects you from aggressive bank recovery pressure, and ensures that the final Lok Adalat Award text contains explicit full-and-final extinguishment clauses and guaranteed No Dues Certificate issuance."
+            "text": "No, hiring an advocate is not legally mandatory to attend Lok Adalat. Borrowers have the full statutory right to represent themselves directly before the bench. However, having a specialized debt settlement advocate represent you or review the draft terms is highly advantageous. An experienced advocate verifies that your financial hardship documents (such as medical records, salary slips, or business loss audits) are formally submitted, protects you from aggressive bank recovery pressure, and ensures that the final Lok Adalat Award text contains explicit full-and-final extinguishment clauses and a clear commitment to issue a No Dues Certificate."
           }
         },
         {
@@ -187,7 +163,7 @@ const jsonLdGraph = {
           "name": "Lok Adalat settlement ke baad CIBIL score par kya asar padta hai aur No Dues Certificate kab milta hai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Following full payment of the agreed settlement sum, the lending institution updates the loan account status with credit bureaus (CIBIL, Experian, Equifax, CRIF) as 'Settled' or 'Post-Lok Adalat Settled' with a ₹0 balance. While a 'Settled' remark causes an initial credit score drop of 50 to 100 points, it halts continuous negative overdue compounding (DPD). Under RBI Circular RBI/2023-24/60, the bank is legally obligated to deliver an official stamped No Dues Certificate within 30 days of payment, subject to a ₹5,000 per day relief penalty for unjustified delays."
+            "text": "Following full payment of the agreed settlement sum, the lending institution updates the loan account status with credit bureaus (CIBIL, Experian, Equifax, CRIF) as 'Settled' or 'Post-Lok Adalat Settled' with a ₹0 balance. While a 'Settled' remark causes an initial credit score drop of 50 to 100 points, it halts continuous negative overdue compounding (DPD). There is no RBI-mandated No Dues Certificate timeline for unsecured loans, so ask the bank for an official stamped NDC in writing and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires property documents to be returned within 30 days, with ₹5,000 per day for delay the lender causes."
           }
         },
         {
@@ -204,99 +180,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. While banks prefer immediate lump-sum payment on the day of the Lok Adalat session or within 7 to 15 days, borrowers facing liquidity constraints can negotiate a structured installment plan of 2 to 3 monthly tranches. When agreeing to installment terms, ensure that the exact due dates, amounts, and bank account details are explicitly recorded in the signed Lok Adalat Award memo before the Presiding Officer."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/lok-adalat-me-loan-settlement-kaise-kare#service",
-      "name": "SettleLoans - National Lok Adalat Loan Settlement & Legal Defense",
-      "description": "Expert advocate representation at National Lok Adalat sessions across India. We demystify DLSA notices, defend against unlawful bank pressure, and negotiate binding 40%–75% OTS compromise decrees with complete statutory finality.",
-      "url": "https://www.settleloans.in/lok-adalat-me-loan-settlement-kaise-kare",
-      "image": "https://www.settleloans.in/images/infographics/lok-adalat-me-loan-settlement-kaise-kare.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Sharma"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I panicked when I received a National Lok Adalat notice for my ₹9.8 Lakh HDFC personal loan default. SettleLoans explained that Lok Adalat is not a criminal court and that attendance was voluntary. Their senior advocate accompanied me to the Saket District Court bench, negotiated directly with the bank zonal manager, and secured an on-the-spot settlement of ₹3.6 Lakhs payable in two tranches. Received my Section 21 court decree on the same day!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Third-party collection agents were sending forged police notices on WhatsApp claiming that non-appearance at Lok Adalat would lead to non-bailable arrest warrants. SettleLoans immediately debunked the fake notice, filed a grievance with the bank nodal officer, and prepared our financial hardship file. At the Pune DLSA bench, we settled an ₹6.4 Lakh SBI personal loan for ₹2.2 Lakhs with zero court fee.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "Settling my defaulted ICICI Bank credit card and personal loan at National Lok Adalat through SettleLoans was the best financial decision. Their advocate ensured that the Lok Adalat Award specifically mandated total withdrawal of a pending Section 25 PSSA case and guaranteed NDC issuance. Received my zero-balance closure certificate in 20 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Nair"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "Superb legal guidance on how Lok Adalat loan settlement works in India. The team calculated the bank Net Present Value recovery formula beforehand, giving us immense talks leverage before the District Judge bench. We closed a ₹5.2 Lakh Axis Bank loan at a 64% total haircut with complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
           }
         }
       ]

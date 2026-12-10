@@ -47,48 +47,11 @@ export default function LoanSettlementMSMEOwnersPage() {
         "@id": "https://www.settleloans.in/loan-settlement-for-msme-owners#article",
         "headline": "Loan Settlement for MSME Owners: Rescuing the Backbone of Indian Industry",
         "description": "Learn how small business owners can resolve NPAs and leverage the MSMED Act 2006 to settle debts and recover delayed payments.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans MSME Desk"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-25",
-        "dateModified": "2024-03-25",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-msme-owners#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-for-msme-owners#product",
-        "name": "MSME Debt Settlement Services",
-        "description": "Professional debt negotiation and legal support for MSME owners in India for loan settlement and Samadhaan cases.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1800"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram P." },
-            "datePublished": "2024-01-25",
-            "reviewBody": "Our manufacturing unit was on the verge of closure due to raw material price spikes. SettleLoans helped us restructure our bank debt and recover 2 crores from a large corporate buyer using MSME Samadhaan. Life-saver.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ananya R." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "Very professional handling of our NPA account. They navigated the SARFAESI notice and got us a clean settlement with the bank.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -244,14 +207,8 @@ export default function LoanSettlementMSMEOwnersPage() {
                 { id: "step-by-step-msme", title: "Step-by-Step Guide" },
                 { id: "udyam-importance", title: "Importance of Udyam" },
                 { id: "section-15-16", title: "Section 15 & 16 Rights" },
-                { id: "negotiating-haircuts", title: "Negotiating Bank Haircuts" },
-                { id: "cibil-business-credit", title: "Business Credit Impacts" },
                 { id: "sarfaesi-msme", title: "SARFAESI and MSMEs" },
-                { id: "owner-wellbeing", title: "Managing Proprietor Stress" },
-                { id: "msme-success-cases", title: "Success Stories" },
                 { id: "why-settleloans-msme", title: "Why SettleLoans?" },
-                { id: "rebuilding-sme-future", title: "Rebuilding Your Future" },
-                { id: "conclusion-msme", title: "Final Words of Strength" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -491,44 +448,7 @@ export default function LoanSettlementMSMEOwnersPage() {
               </div>
             </section>
 
-            <section id="msme-success-cases" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Small Businesses That Rose From the Ashes</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram P.",
-                    loc: "Ahmedabad",
-                    type: "Machinery Term Loan",
-                    outcome: "Settled for 50% waiver + 3 crores recovered",
-                    story: "My plastic unit was almost seized. SettleLoans identified that I was an MSME and filed a case against my buyer. We recovered enough interest to settle my entire bank loan and still had capital to switch to a newer product line."
-                  },
-                  {
-                    name: "Ananya R.",
-                    loc: "Chennai",
-                    type: "Working Capital Overdraft",
-                    outcome: "Account Restructured successfully",
-                    story: "I didn't want to settle because I wanted to grow. SettleLoans used the RBI Revival Framework to force my bank to increase my tenure from 5 to 10 years. My EMI dropped by 40% and I am now profitable again."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="why-settleloans-msme" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">How SettleLoans Empowers MSME Owners</h2>

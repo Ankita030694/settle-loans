@@ -89,107 +89,14 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Letter Format: Ready-to-Use OTS Templates, Bank Request Samples & RBI Rules",
       "description": "An exhaustive practical guide on drafting a legally sound personal loan settlement letter to Indian banks and NBFCs, featuring ready-to-copy OTS templates, hardship proof checklists, RBI compromise directives, and post-settlement NOC protocols.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-letter-format.jpg",
-      "datePublished": "2026-08-19T10:00:00+05:30",
-      "dateModified": "2026-08-19T10:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-letter-format#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-letter-format#product",
-      "name": "Personal Loan Settlement Legal Advisory & records Services",
-      "description": "Professional drafting of bank settlement letters, OTS talks, anti-harassment legal protection, and CIBIL score recovery for distressed borrowers in India.",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-letter-format.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Nambiar"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I used SettleLoans' personal loan settlement letter format for my ₹8 Lakh loan with HDFC Bank after a prolonged layoff. Their legal team refined my hardship letter, attached my severance proof, and negotiated a 55% waiver. Received my official NDC within 4 weeks of payment!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepika Sharma"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Recovery agents were threatening me non-stop. SettleLoans drafted a formal OTS proposal letter combined with an anti-harassment representation citing RBI circulars. The calls stopped completely, and the bank accepted a 45% one-time settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Agarwal"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "The medical hardship template provided here is incredibly comprehensive. It gave the exact legal phrasing needed to convince the credit committee of my genuine insolvency after major surgery. Resolved two personal loans smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Kulkarni"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "Clear, legally structured, and highly effective templates. Helped me draft an OTS letter to SBI that got approved by the Stressed Assets Recovery Branch in under 20 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -264,7 +171,7 @@ const jsonLdGraph = {
           "name": "Does submitting a settlement letter stop bank recovery agent harassment immediately?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Submitting a formal settlement letter documents your willingness to resolve the debt lawfully under RBI Fair Practices Code. If recovery agents continue abusive behavior or unannounced home visits after submission, you can cite your formal pending OTS application to the Bank Nodal Officer and file an immediate complaint under the RBI Integrated Ombudsman Scheme, 2021."
+            "text": "Submitting a formal settlement letter documents your willingness to resolve the debt lawfully under RBI Fair Practices Code. If recovery agents continue abusive behavior or unannounced home visits after submission, you can cite your formal pending OTS application to the Bank Nodal Officer and file a complaint under the Reserve Bank - Integrated Ombudsman Scheme, 2026 at cms.rbi.org.in if the bank does not resolve your complaint within 30 days."
           }
         },
         {
@@ -277,21 +184,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

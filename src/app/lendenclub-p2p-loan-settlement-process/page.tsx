@@ -84,7 +84,7 @@ const jsonLdGraph = {
       "@id": "https://www.settleloans.in/lendenclub-p2p-loan-settlement-process#webpage",
       "url": "https://www.settleloans.in/lendenclub-p2p-loan-settlement-process",
       "name": "LenDenClub Loan Settlement Process: Stop Recovery Harassment & Settle (2026)",
-      "description": "Comprehensive legal guide to the LenDenClub loan settlement process. Learn how to settle defaulted P2P personal loans with Innofin Solutions and Finstree under RBI Master Directions, stop recovery agent harassment, defend Section 25 PSSA notices, and negotiate a 40% to 65% OTS haircut with an official No Dues Certificate.",
+      "description": "Comprehensive legal guide to the LenDenClub loan settlement process. Learn how to settle defaulted P2P personal loans with Innofin Solutions and Finstree under RBI Master Directions, stop recovery agent harassment, defend Section 25 PSSA notices, and negotiate an OTS backed by an official No Dues Certificate.",
       "breadcrumb": {
         "@id": "https://www.settleloans.in/lendenclub-p2p-loan-settlement-process#breadcrumb"
       },
@@ -120,120 +120,14 @@ const jsonLdGraph = {
       "headline": "LenDenClub Loan Settlement Process: Stop Recovery Harassment, Legal Notices & Settle Dues",
       "description": "A comprehensive strategic analysis on navigating defaulted LenDenClub and Finstree P2P loans, understanding Innofin Solutions regulatory parameters, mitigating e-NACH bounce penalties, asserting statutory anti-harassment rights, and securing authorized One-Time Settlements.",
       "image": "https://www.settleloans.in/images/infographics/lendenclub-p2p-loan-settlement-process.jpg",
-      "datePublished": "2026-09-03T12:00:00+05:30",
-      "dateModified": "2026-09-03T12:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/lendenclub-p2p-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/lendenclub-p2p-loan-settlement-process#service",
-      "name": "SettleLoans - LenDenClub P2P Loan Settlement & Legal Defense",
-      "description": "Specialized legal advisory and financial negotiation service for retail borrowers facing delinquency on LenDenClub and Finstree P2P credit facilities. Halts recovery agency overreach, defends statutory notices, and secures maximum compromise waivers.",
-      "url": "https://www.settleloans.in/lendenclub-p2p-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/lendenclub-p2p-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Nair"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I had a ₹4.8 Lakh loan on LenDenClub. I missed 4 EMIs after job loss. Recovery agents called my family and sent threats. SettleLoans sent a legal notice under RBI rules. They negotiated with Innofin Solutions. We closed the debt for ₹2.3 Lakh with zero late fees. I got my ₹0 NDC in 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Sharma"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "My LenDenClub loan had ₹38,000 in bounce fees after business slowdowns. SettleLoans stopped the auto-debit at my bank under NPCI rules. They got all unfair charges removed from my ledger. We settled the debt with a stamped letter at a 48% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amit Singhal"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "I got a Section 25 PSSA notice for a bounced auto-debit on LenDenClub. SettleLoans replied quickly with proof of my medical distress. They settled the case in National Lok Adalat. We closed the loan with a 50% principal waiver and a binding court decree.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep Tiwari"
-          },
-          "datePublished": "2026-08-25",
-          "reviewBody": "Recovery agents phoned my workplace and threatened home visits. SettleLoans sent a formal complaint to Innofin Solutions and the RBI Ombudsman. The calls stopped the same day. Within a month, we settled the full loan with a stamped letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -260,7 +154,7 @@ const jsonLdGraph = {
           "name": "What percentage of debt waiver or haircut can be negotiated on a defaulted LenDenClub P2P loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LenDenClub loans are unsecured personal debts. After 90 to 180 days of default, you can negotiate a 40% to 65% principal waiver. All late fees and bounce charges are 100% waived under RBI rules."
+            "text": "LenDenClub loans are unsecured personal debts. After 90 to 180 days of default, you can negotiate a principal waiver, and late fees and bounce charges are often waived. The amount depends on your case and nothing is guaranteed."
           }
         },
         {
@@ -316,26 +210,12 @@ const jsonLdGraph = {
           "name": "What is the statutory time frame for LenDenClub to deliver my No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must deliver your No Dues Certificate within 30 days. Delays beyond 30 days carry a penalty of ₹5,000 per day payable to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured P2P loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -349,7 +229,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
     { id: 'rbi-anti-harassment-protections', title: '6. Anti-Harassment Defense & RBI Regulations' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step P2P Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-defense', title: '8. Defending Legal Notices & Digital Arbitration' },
-    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Forensics & No Dues Certificate' },
     { id: 'cibil-score-trajectory-restoration', title: '10. CIBIL Bureau Reporting & Credit Rebuilding' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Advocacy & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -366,7 +246,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
     },
     {
       question: "What percentage of debt waiver or haircut can be negotiated on a defaulted LenDenClub P2P loan?",
-      answer: "LenDenClub loans are unsecured personal debts. After 90 to 180 days of default, you can negotiate a 40% to 65% principal waiver. All late fees and bounce charges are 100% waived under RBI rules."
+      answer: "LenDenClub loans are unsecured personal debts. After 90 to 180 days of default, you can negotiate a principal waiver, and late fees and bounce charges are often waived. The amount depends on your case and nothing is guaranteed."
     },
     {
       question: "How do I stop LenDenClub recovery agents from calling my relatives, friends, and colleagues?",
@@ -394,7 +274,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
     },
     {
       question: "What is the statutory time frame for LenDenClub to deliver my No Dues Certificate (NDC)?",
-      answer: "Under RBI Circular RBI/2023-24/60, lenders must deliver your No Dues Certificate within 30 days. Delays beyond 30 days carry a penalty of ₹5,000 per day payable to the borrower."
+      answer: "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured P2P loan. RBI Circular RBI/2023-24/60 only covers the return of pledged property documents within 30 days. Insist on a written settlement letter and a closure or NDC confirmation, then check your credit report."
     }
   ];
 
@@ -475,7 +355,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026.</span>
+              <span>Updated: 10 December 2026.</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -520,7 +400,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                 <span>LenDenClub Case Crux.</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                LenDenClub runs on Innofin Solutions NBFC-P2P. Loans come from small lenders. We talk direct to the platform desk. You can get 40% to 65% OTS waivers under RBI rules.
+                LenDenClub runs on Innofin Solutions NBFC-P2P. Loans come from small lenders. We talk direct to the platform desk. An OTS waiver is possible; the amount depends on your case.
               </p>
             </div>
           </aside>
@@ -545,7 +425,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>40% to 65% Waivers.</strong> Loans are unsecured. Debts over 90 days past due get 40% to 65% principal cuts.</span>
+                  <span><strong>Principal Waivers.</strong> Loans are unsecured. Debts over 90 days past due are often considered for principal cuts; the size depends on your case.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -553,7 +433,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Get ₹0 NDC.</strong> Under RBI Circular RBI/2023-24/60, you get your No Dues Certificate within 30 days of payment.</span>
+                  <span><strong>Get ₹0 NDC.</strong> No RBI rule sets an NDC timeline for unsecured P2P loans. Insist on a written No Dues Certificate and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -738,7 +618,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Lenders lose yields on bad loans. Getting 40% to 55% of core principal back lets them reinvest. This makes OTS deals good for Innofin Solutions once hardship is shown.
+                Lenders lose yields on bad loans. Getting 40% to 55% of core principal back lets them reinvest. This makes OTS deals good for Innofin Solutions once hardship is shown. The ranges above are indicative only; outcomes depend on your case and nothing is guaranteed.
               </p>
             </section>
 
@@ -788,7 +668,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                 <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                    <span><strong>Core Strategy.</strong> Stop recovery calls. Revoke e-NACH debits. Reply to Section 25 notices. Settle directly with Innofin Solutions for a 40% to 65% OTS waiver.</span>
+                    <span><strong>Core Strategy.</strong> Stop recovery calls. Revoke e-NACH debits. Reply to Section 25 notices. Negotiate directly with Innofin Solutions for a fair OTS waiver.</span>
                   </div>
                   <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                     Get Free Case Evaluation &rarr;
@@ -864,7 +744,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                     Multi-Round Financial Negotiation
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Counter low waiver offers with hardship proof. Guide the committee toward a 40% to 65% principal waiver.
+                    Counter low waiver offers with hardship proof. Guide the committee toward a larger principal waiver, though no outcome is guaranteed.
                   </p>
                 </div>
 
@@ -886,7 +766,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                     Dedicated Escrow Remittance &amp; Enforcement of ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay funds directly to the Trustee Escrow Account via RTGS or NEFT. Track delivery of your ₹0 No Dues Certificate within 30 days.
+                    Pay funds directly to the Trustee Escrow Account via RTGS or NEFT. Follow up for your written ₹0 No Dues Certificate; no RBI rule sets a fixed timeline for it on unsecured loans.
                   </p>
                 </div>
               </div>
@@ -952,7 +832,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                National Lok Adalats organized by NALSA offer the best venue for borrowers. Held quarterly across district courts, Lok Adalat benches grant broad compromise write-offs. Settlements carry the force of a final Civil Court Decree. This protects borrowers from future claims.
+                National Lok Adalats organized by NALSA offer the best venue for borrowers. Held quarterly across district courts, Lok Adalat benches grant broad compromise write-offs. Settlements carry the force of a final Civil Court Decree. This protects borrowers from future claims. The haircut ranges above are indicative only and nothing is guaranteed.
               </p>
             </section>
 
@@ -960,14 +840,14 @@ export default function LenDenClubP2PLoanSettlementPage() {
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Forensics &amp; NDC Mandate.</span>
+                <span>8. Sanction Letter Forensics &amp; No Dues Certificate.</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Authenticating the OTS Sanction Letter</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Never pay money without a verified settlement letter. The letter must be on official Innofin Solutions letterhead. It must show a CIN, office address, loan number, and manager signature. Pay only into the official escrow account. Never send funds to personal UPI IDs or third-party accounts.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                After you pay, RBI Circular RBI/2023-24/60 requires the lender to act. They must issue your No Dues Certificate within 30 days. They must also update credit bureaus. Lenders face a penalty of ₹5,000 per day paid to the borrower for delays beyond 30 days.
+                After you pay, insist on a written No Dues Certificate and check that credit bureaus update. No RBI rule sets a fixed NDC timeline for an unsecured P2P loan; RBI Circular RBI/2023-24/60 (13 Sep 2023) only covers the return of pledged property documents within 30 days.
               </p>
             </section>
 
@@ -996,7 +876,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                 Why Distressed LenDenClub Borrowers Trust SettleLoans
               </h2>
               <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg">
-                Settling a defaulted P2P loan takes skilled legal help. SettleLoans gives full legal representation for borrowers in distress. We issue legal notices to stop recovery calls. We cancel bank e-NACH mandates to stop bounce fees. We draft legal replies to Section 25 PSSA notices. We challenge one-sided arbitration cases. Our team negotiates directly with Innofin Solutions to secure top debt waivers and ₹0 No Dues Certificates.
+                Settling a defaulted P2P loan takes skilled legal help. SettleLoans gives full legal representation for borrowers in distress. We issue legal notices to stop recovery calls. We cancel bank e-NACH mandates to stop bounce fees. We draft legal replies to Section 25 PSSA notices. We challenge one-sided arbitration cases. Our team negotiates directly with Innofin Solutions to seek fair debt waivers and ₹0 No Dues Certificates; outcomes depend on your case.
               </p>
 
               {/* Placement of Reusable CompanySection */}
@@ -1073,7 +953,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>RBI Circular:</strong> Fair Lending Practice - Penal Charges in Loan Accounts &amp; Release of Property Documents (RBI/2023-24/60).
+                    <strong>RBI Circular:</strong> Responsible Lending Conduct: Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans (RBI/2023-24/60, 13 Sep 2023).
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1084,7 +964,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Statutory Grievance Redressal for P2P Collection Harassment &amp; Excessive NACH Levies.
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Statutory Grievance Redressal for P2P Collection Harassment &amp; Excessive NACH Levies.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1151,7 +1031,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                   No Dues Certificate (NDC) Guide.
                 </Link>
                 <Link
-                  href="/recovery-agent-calling-late-night-rbi-violation"
+                  href="/rbi-guidelines-calling-after-7pm"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Late Night Recovery Calls RBI Rules.
@@ -1265,7 +1145,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>₹0 NDC Delivery.</strong> We track your case until the formal No Dues Certificate arrives and credit bureaus update your file.
+                    <strong>₹0 NDC Follow-up.</strong> We track your case and follow up for the formal No Dues Certificate and credit bureau updates.
                   </span>
                 </li>
               </ul>

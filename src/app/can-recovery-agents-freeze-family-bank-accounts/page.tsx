@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "Can Recovery Agents Freeze Family Bank Accounts? Legal Reality, PAN Protection & Advocate Defense Guide",
       "description": "Comprehensive legal and statutory analysis clarifying why commercial lenders and third-party recovery agencies cannot freeze, lien, or attach family members' bank accounts for individual unsecured loan defaults under Indian law.",
       "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-freeze-family-bank-accounts.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-recovery-agents-freeze-family-bank-accounts#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-recovery-agents-freeze-family-bank-accounts#service",
-      "name": "SettleLoans - Family Debt Harassment & Account Defense Advisory",
-      "description": "Expert legal representation protecting non-borrowing family members, spouses, and parents against coercive recovery tactics, unlawful account freeze threats, and structured debt resolution.",
-      "url": "https://www.settleloans.in/can-recovery-agents-freeze-family-bank-accounts",
-      "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-freeze-family-bank-accounts.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2460",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Sengupta"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "A recovery agency called my mother. They threatened to freeze her pension account for my personal loan. SettleLoans sent a legal notice to the bank nodal desk. The calls stopped in 24 hours. We settled the loan with a 52% OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "Agents threatened to block my husband's salary for my card debt. SettleLoans filed an RBI Ombudsman complaint. They secured an official No Dues Certificate with a good OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Khurana"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "When my loan defaulted, agents called my brother. SettleLoans explained how individual PAN cards protect family members. Their team stopped all calls and closed the loan with a 60% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rituja Salunkhe"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "I feared the bank would freeze my sister's bank account. SettleLoans explained Order XXI CPC rules and spoke to the bank team. The process was quick and safe.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -325,26 +219,12 @@ const jsonLdGraph = {
           "name": "How does an advocate-led One-Time Settlement (OTS) protect my family from future harassment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A lawyer negotiates an official OTS letter with a 45% to 65% waiver. Once paid, the bank issues a No Dues Certificate and closes the loan."
+            "text": "A lawyer negotiates an official OTS letter; the waiver depends on the lender and your case, and nothing is guaranteed. Once paid, the bank issues a No Dues Certificate and closes the loan."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -357,7 +237,7 @@ const tocItems = [
   { id: 'npa-accounting-npv-settlement-formula', title: '6. NPA Accounting & NPV Settlement Formula' },
   { id: 'advocate-defense-rbi-ombudsman-protocol', title: '7. 4-Stage Defense Against Agent Coercion' },
   { id: 'converting-harassment-into-55-ots', title: '8. Converting Intimidation into 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '9. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '9. Sanction Forensics & ₹0 NDC Checks' },
   { id: 'comparative-legal-matrix-powers-vs-myths', title: '10. Legal Matrix: Reality vs. Agent Myths' },
   { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense Advisory' },
   { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -437,7 +317,7 @@ export default function FamilyBankAccountFreezeDefensePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -731,8 +611,8 @@ export default function FamilyBankAccountFreezeDefensePage() {
                   <span>Send a legal notice. Report threats to the RBI Ombudsman and nodal desk.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Institutional 55% OTS</span>
-                  <span>Negotiate a 45% to 65% waiver. Get a clean No Dues Certificate.</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Institutional OTS</span>
+                  <span>Negotiate a waiver (the amount depends on your case). Get a clean No Dues Certificate in writing.</span>
                 </div>
               </div>
             </section>
@@ -839,7 +719,7 @@ export default function FamilyBankAccountFreezeDefensePage() {
                   <p className="text-xs text-slate-600 leading-relaxed">
                     Have a lawyer send a formal notice.
                     Address the bank MD and nodal officer.
-                    Cite Section 506 IPC and RBI rules.
+                    Cite Section 351(2) BNS (formerly Section 506 IPC) and RBI rules.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border-l-4 border-purple-600 bg-slate-50 space-y-1">
@@ -923,7 +803,7 @@ export default function FamilyBankAccountFreezeDefensePage() {
 
             {/* Section 9: Sanction Forensics & RBI NDC Mandate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">9. Sanction Forensics &amp; RBI ₹0 NDC Mandate</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">9. Sanction Forensics &amp; ₹0 NDC Checks</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Watch out for fake settlement letters from rogue agents.
                 Never pay cash on unofficial WhatsApp links.
@@ -946,12 +826,12 @@ export default function FamilyBankAccountFreezeDefensePage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC &amp; ₹5,000/Day Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: What It Does and Does Not Cover</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Master Circular RBI/2023-24/60</strong>, banks must issue an NDC within 30 days.
-                  Lenders must update credit bureaus within 30 days of final payment.
-                  Delays cost the bank a penalty of ₹5,000 per day.
+                  <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay.
+                  It does not cover No Dues Certificates for unsecured loans, and no RBI rule sets an NDC deadline for them.
+                  Insist on a written settlement letter and closure confirmation, and check your credit report.
                 </p>
               </div>
 

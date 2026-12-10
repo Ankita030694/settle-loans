@@ -97,20 +97,10 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Loan Settlement in Chhattisgarh: A Comprehensive Legal and Financial Guide",
       "description": "Expert guide to debt relief in Chhattisgarh. Learn how to settle personal loans and credit cards in Raipur, Bilaspur, and Bhilai while stopping bank harassment legally.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-02-03",
-      "dateModified": "2024-02-03"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-02-03",
+      "dateModified": "2026-10-27"
     },
     {
       "@type": "FAQPage",
@@ -122,31 +112,6 @@ const jsonLd = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "Product",
-      "name": "Loan Settlement Services Chhattisgarh",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "245"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Alok Sahu" },
-          "datePublished": "2023-11-20",
-          "reviewBody": "SettleLoans helped me close my mounting credit card debt in Raipur. Their team handled the calls from agents and got me a 55% waiver. Highly recommended for anyone in CG.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Priyanka Mishra" },
-          "datePublished": "2024-01-05",
-          "reviewBody": "Professional service in Bilaspur. They guided me through the Lok Adalat process for my personal loan settlement. Very transparent and helpful.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ]
 };
@@ -222,7 +187,6 @@ const Page = () => {
                                 { id: "credit-card-resolution", title: "Credit Card Debt Freedom" },
                                 { id: "personal-loan-negotiation", title: "Personal Loan Settlement" },
                                 { id: "protecting-family-assets", title: "Asset Protection Strategies" },
-                                { id: "success-stories-chhattisgarh", title: "Local Success Stories" },
                                 { id: "rebuilding-credit-history", title: "CIBIL Recovery in CG" },
                                 { id: "faqs-chhattisgarh", title: "Chhattisgarh Debt FAQs" }
                             ]}
@@ -313,7 +277,7 @@ const Page = () => {
                         <p>The key to a successful personal loan settlement is 'Evidence of Hardship'. We help you compile a comprehensive file containing your bank statements, salary slips (or proof of income loss), medical reports, and any other document that proves you are in genuine distress. We don't just tell the bank you can't pay; we *show* them. This professional approach makes a huge difference in how the bank's credit department views your case. They are much more likely to approve a 50% waiver for a well-documented case than for someone who is just making excuses.</p>
                         <p>We also specialize in handling 'Cheque Bounce' and 'NACH Failure' notices. Many borrowers in Chhattisgarh are terrified of these, thinking they will be arrested immediately. It is important to know that these are procedural matters that can be resolved through settlement. When we reach a settlement agreement, the bank is legally required to withdraw all such cases and stop all legal proceedings. We ensure that this condition is clearly mentioned in your settlement letter. We protect you from the legal fallout while we work on the financial solution.</p>
                         <p>Our negotiation team includes former bankers who know exactly how much 'room' a bank has in their budget for waivers. We know the difference between a bank's 'first offer' and their 'final offer'. We push the boundaries to get you the lowest possible 'Bottom Price'. Whether your loan is ₹2 Lakh or ₹20 Lakh, our goal remains the same: to get you out of debt for the smallest possible amount, allowing you to use your savings to rebuild your life.</p>
-                        <p>Personal loans should be personal, not professional nightmares. By handing over the negotiation to SettleLoans, you remove the emotional burden from the process. You don't have to explain your misery to a bored bank caller; let our experts handle the talking. We have a proven track record of resolving personal loan defaults for thousands of clients in Chhattisgarh, helping them regain their financial independence.</p>
+                        <p>Personal loans should be personal, not professional nightmares. By handing over the negotiation to SettleLoans, you remove the emotional burden from the process. You don't have to explain your misery to a bored bank caller; let our experts handle the talking. We work on personal loan defaults in Chhattisgarh, helping borrowers regain their financial independence.</p>
                     </section>
 
                     <section id="protecting-family-assets" className="scroll-mt-32 mb-16">
@@ -325,41 +289,7 @@ const Page = () => {
                         <p>Financial freedom is not just about clearing debt; it is about preserving what you have worked so hard to build. Whether it is your farm equipment in Mahasamund or your family home in Bhilai, SettleLoans is your first line of defense. We provide the legal expertise and the negotiation power to ensure that you settle your debts without sacrificing your future security.</p>
                     </section>
 
-                    <section id="success-stories-chhattisgarh" className="scroll-mt-32 mb-16 text-center">
-                        <h2 className="text-4xl font-black mb-12">Success Stories from Chhattisgarh</h2>
-                        <div className="grid md:grid-cols-2 gap-8 not-prose">
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">A</div>
-                                    <div className="text-left">
-                                        <h3 className="font-black text-xl">Alok S.</h3>
-                                        <p className="text-sm text-gray-500">Raipur, CG</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"I was struggling with three different credit cards and two personal loans. The calls from agents were making my life miserable. SettleLoans took over everything. They stopped the calls and settled all my debts for about 45% of the total amount. I finally feel like I can breathe again."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-red-600 font-bold uppercase tracking-wider">Debt: ₹8.5 Lakhs</span>
-                                    <span className="font-mono text-green-600 font-bold uppercase tracking-wider">Saved: ₹4.8 Lakhs</span>
-                                </div>
-                            </div>
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">R</div>
-                                    <div className="text-left">
-                                        <h4 className="font-black text-xl">Ramesh D.</h4>
-                                        <p className="text-sm text-gray-500">Durg-Bhilai, CG</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"Working in the industrial sector, my income fluctuated. I defaulted on my bank loan and received a legal notice. SettleLoans represented me in the Lok Adalat. They were so professional and got me a settlement that was very fair. Best decision I ever made."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-gray-600 font-bold uppercase tracking-wider">Status: Fully Settled</span>
-                                    <span className="font-mono text-blue-600 font-bold uppercase tracking-wider">Legal Notice Resolved</span>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    
 
                     <section id="rebuilding-credit-history" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-6">Rebuilding Your CIBIL Score in Chhattisgarh</h2>

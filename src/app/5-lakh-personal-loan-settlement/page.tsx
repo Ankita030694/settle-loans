@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "How to Settle 5 Lakh Personal Loan: OTS Percentage, Timeline & Harassment Defense",
       "description": "A comprehensive guide on negotiating One-Time Settlements (OTS) for a ₹5 Lakh personal loan default in India, understanding bank provisioning haircuts, handling recovery agency escalation, and obtaining a zero balance No Dues Certificate.",
       "image": "https://www.settleloans.in/images/infographics/5-lakh-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-22T10:56:05+05:30",
-      "dateModified": "2026-08-22T10:56:05+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/5-lakh-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/5-lakh-personal-loan-settlement#service",
-      "name": "SettleLoans - 5 Lakh Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted ₹5 Lakh unsecured personal loans under RBI compromise frameworks with maximum debt waivers.",
-      "url": "https://www.settleloans.in/5-lakh-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/5-lakh-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Sharma"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I had a ₹5.2 Lakh personal loan default with an NBFC after losing my tech job. Recovery agents were calling non-stop and threatening home visits. SettleLoans stepped in, stopped the harassment via legal notices, and negotiated an official OTS of ₹2.1 Lakhs directly with the bank credit committee. Got the stamped sanction letter and zero balance NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Malhotra"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "My ₹5 Lakh bank personal loan had accumulated over ₹1.8 Lakhs in penal interest and charges following a medical crisis. SettleLoans audited my loan statement, completely waived off the penal charges, and settled the core debt for ₹2.35 Lakhs in two structured installments. Outstanding legal defense.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Sen"
-          },
-          "datePublished": "2026-05-20",
-          "reviewBody": "Received a Section 25 notice for NACH bounce on my ₹4.85 Lakh personal loan. SettleLoans advocates drafted a robust legal reply citing financial hardship, represented me in conciliation, and finalized an OTS for ₹1.95 Lakhs. Completely stress-free resolution.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Rathi"
-          },
-          "datePublished": "2026-07-29",
-          "reviewBody": "I was anxious whether a ₹5 Lakh loan could actually be settled for under ₹2.5 Lakhs without going to jail. SettleLoans explained the RBI NPA provisioning rules, handled bank communications, and closed my loan for ₹2.0 Lakhs with an authentic bank NDC. Highly recommended!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

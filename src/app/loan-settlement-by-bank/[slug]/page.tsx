@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import banksData from "../banks.json";
+import redirectedSlugs from "../redirectedSlugs.json";
+
+const lenderHref = (slug: string) => (redirectedSlugs as Record<string, string>)[slug] ?? `/loan-settlement-by-bank/${slug}`;
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 import { Metadata } from "next";
@@ -32,12 +35,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const titleText = `${bank.company} Loan Settlement`;
   const metaTitle = titleText.length <= 46 ? `${titleText} | SettleLoans` : titleText;
 
-  let metaDesc = `Expert loan settlement for ${bank.company}. Settle personal loans & credit cards for 40-70% less. Legal debt relief & OTS assistance.`;
+  let metaDesc = `How loan settlement works with ${bank.company}: eligibility, documents, the negotiation process and the lender's official contact details.`;
   if (metaDesc.length > 160) {
-    metaDesc = `Expert loan settlement for ${bank.company}. Settle debts for 40-70% less. Legal debt relief and bank OTS assistance.`;
-  }
-  if (metaDesc.length > 160) {
-    metaDesc = `Loan settlement for ${bank.company}. Settle debts for 40-70% less with legal debt relief & OTS support.`;
+    metaDesc = `Loan settlement with ${bank.company}: eligibility, documents, process and official contact details.`;
   }
 
   return {
@@ -46,6 +46,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     alternates: {
         canonical: `https://www.settleloans.in/loan-settlement-by-bank/${slug}`,
     },
+    // Templated lender pages share ~99% of their text; keep them for visitors but out of the index
+    // (2026-12-10 SEO audit, scaled-content cleanup). Dedicated hand-written lender pages stay indexable.
+    robots: { index: false, follow: true },
   };
 }
 
@@ -85,49 +88,13 @@ export default async function BankSettlementPage({
         ]
       },
       {
-        "@type": "Product",
-        "@id": `https://www.settleloans.in/loan-settlement-by-bank/${slug}#service`,
-        "name": `Loan Settlement for ${bankName} Service`,
-        "description": `Professional debt negotiation for ${bankName} personal loans and credit cards.`,
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar" },
-            "datePublished": "2024-01-10",
-            "reviewBody": `SettleLoans helped me with loan settlement for ${bankName}. I received a 65% waiver and the calls stopped in just 10 days!`,
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Shah" },
-            "datePublished": "2024-02-15",
-            "reviewBody": `Excellent service for loan settlement for ${bankName}. Very professional team.`,
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": `https://www.settleloans.in/loan-settlement-by-bank/${slug}#article`,
         "headline": `The Ultimate Guide to Loan Settlement for ${bankName} in 2026`,
-        "author": { "@type": "Organization", "name": "SettleLoans Legal Team" },
-        "datePublished": "2024-03-01",
-        "dateModified": "2024-03-01",
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-        }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-09",
+        "dateModified": "2026-10-27",
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       }
     ]
   };
@@ -144,13 +111,13 @@ export default async function BankSettlementPage({
         <section className="w-full bg-[#2E2E2E] pt-24 pb-12 md:pt-40 md:pb-24 px-4 md:px-8 lg:px-16 relative overflow-hidden">
           <div className="max-w-5xl mx-auto text-center relative z-10">
             <span className="inline-block py-1.5 px-4 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] text-sm font-bold mb-6 tracking-wider uppercase">
-              Official ${bankName} Debt Resolution
+              {bankName} Debt Resolution
             </span>
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Loan Settlement for <br className="hidden md:block"/> {bankName}
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Struggling with {bankName} debt? We help you navigate loan settlement for {bankName} to settle your dues for up to 70% less while stopping all recovery harassment.
+              Struggling with {bankName} debt? We help you navigate loan settlement for {bankName} to settle your dues while stopping recovery harassment. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -211,7 +178,7 @@ export default async function BankSettlementPage({
               </p>
               <div className="bg-[#f0f7ff] p-8 rounded-2xl border-l-8 border-[#1F5EFF] mb-12">
                 <p className="text-lg font-medium text-[#1F5EFF]">
-                  Loan settlement for {bankName} can help you save up to 70% of your total outstanding dues. However, it requires a precise legal approach to ensure that your credit reputation is managed and that you receive a valid No Dues Certificate.
+                  Loan settlement for {bankName} can reduce what you pay on your total outstanding dues; the amount depends on the lender and your case, and nothing is guaranteed. However, it requires a precise legal approach to ensure that your credit reputation is managed and that you receive a valid No Dues Certificate.
                 </p>
               </div>
             </section>
@@ -227,7 +194,7 @@ export default async function BankSettlementPage({
                 Another reason to pursue <strong>loan settlement for {bankName}</strong> is to stop the persistent calls from recovery agents. Banks often employ aggressive third-party agencies. A formal <strong>loan settlement for {bankName}</strong> process puts a legal buffer between you and these agents. Once the initial negotiation for loan settlement for {bankName} begins, the bank typically pauses ground-level recovery actions.
               </p>
               <p className="mb-6 font-bold text-[#ed232a]">
-                Statistics show that over 40% of defaults in 2026 are eventually resolved through loan settlement for {bankName} or similar OTS schemes.
+                Many long-overdue unsecured loans are eventually closed through a negotiated settlement or a lender's one-time settlement (OTS) scheme, but every lender decides case by case.
               </p>
                <p className="mb-6">
                 Furthermore, the process of <strong>loan settlement for {bankName}</strong> ensures that your legal rights are protected. Under the RBI guidelines, every borrower has the right to a fair hearing. During the loan settlement for {bankName} proceedings, you can present your financial hardship proofs. Whether it's a medical issue or a job loss, the loan settlement for {bankName} framework allows for empathy-based waivers.
@@ -291,7 +258,7 @@ export default async function BankSettlementPage({
             </section>
 
             <section id="emails" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#2E2E2E] mb-6 font-sans">Official Contact Details for Loan Settlement for {bankName}</h2>
+              <h2 className="text-3xl font-black text-[#2E2E2E] mb-6 font-sans">Contact Details for {bankName}</h2>
               <p className="mb-6">
                 To initiate <strong>loan settlement for {bankName}</strong>, you must contact their respective nodal departments. Relying on local branch managers is often ineffective as they rarely have the authority for <strong>loan settlement for {bankName}</strong> waivers.
               </p>
@@ -326,19 +293,19 @@ export default async function BankSettlementPage({
 
              {/* SEO Rich Results Area */}
              <section className="bg-slate-50 p-8 rounded-[2rem] border border-slate-200 mb-16">
-                <h3 className="text-2xl font-black text-[#2E2E2E] mb-6">Loan Settlement for {bankName} Success Metrics:</h3>
+                <h3 className="text-2xl font-black text-[#2E2E2E] mb-6">Loan Settlement for {bankName} at a Glance:</h3>
                 <div className="grid md:grid-cols-3 gap-6">
                   <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
-                    <span className="block text-4xl font-black text-[#1F5EFF] mb-2">70%</span>
-                    <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">Max Waiver Possible</span>
+                    <span className="block text-4xl font-black text-[#1F5EFF] mb-2">Varies</span>
+                    <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">Waiver Depends on Your Case</span>
                   </div>
                    <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
                     <span className="block text-4xl font-black text-[#1F5EFF] mb-2">45-90</span>
                     <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">Days for Resolution</span>
                   </div>
                    <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
-                    <span className="block text-4xl font-black text-[#1F5EFF] mb-2">10k+</span>
-                    <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">Successful Closures</span>
+                    <span className="block text-4xl font-black text-[#1F5EFF] mb-2">In Writing</span>
+                    <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">Settlement Letter Before You Pay</span>
                   </div>
                 </div>
              </section>
@@ -388,23 +355,7 @@ export default async function BankSettlementPage({
                 </div>
               </div>
 
-               {/* Review Snippet */}
-               <div className="bg-[#1F5EFF] p-6 rounded-2xl shadow-lg border border-white/10 text-white relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-20 h-20 bg-white/10 rounded-full -mr-10 -mt-10"></div>
-                <div className="relative z-10">
-                   <div className="flex gap-1 text-yellow-300 mb-3">
-                      <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                      <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                   </div>
-                   <p className="text-sm italic mb-4 font-medium leading-relaxed">
-                     "SettleLoans helped me with loan settlement for ${bankName}. I received a 65% waiver and the calls stopped in just 10 days!"
-                   </p>
-                   <span className="text-xs font-black uppercase tracking-widest opacity-60">- Rajesh K., Verified Client</span>
-                </div>
-               </div>
+               
 
               {/* Related */}
               <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
@@ -412,7 +363,7 @@ export default async function BankSettlementPage({
                 <ul className="space-y-4 text-xs font-bold">
                   {banksData.slice(0, 5).map((b, i) => (
                     <li key={i}>
-                      <Link href={`/loan-settlement-by-bank/${slugify(b.company)}`} className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                      <Link href={lenderHref(slugify(b.company))} className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                         <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                         {b.company} Settlement
                       </Link>

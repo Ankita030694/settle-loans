@@ -79,7 +79,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "IDFC First Bank Loan Settlement",
-          "item": "https://www.settleloans.in/idfc-first-bank-loan-settlement"
+          "item": "https://www.settleloans.in/loan-settlement/idfc-first-bank"
         }
       ]
     },
@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "IDFC First Bank Loan Settlement: Process, OTS Policy & 60% Haircut",
       "description": "A comprehensive strategic analysis of IDFC First Bank's rapid retail lending portfolio, digital settlement portal limitations, advocate representation advantages, NPA provisioning mechanics, and step-by-step compromise settlement procedures under RBI guidelines.",
       "image": "https://www.settleloans.in/images/infographics/idfc-first-bank-loan-settlement.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/idfc-first-bank-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/idfc-first-bank-loan-settlement#service",
-      "name": "SettleLoans - IDFC First Bank Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted IDFC First Bank personal loans, consumer durable finance, and credit lines under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/idfc-first-bank-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/idfc-first-bank-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Mathur"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I had an IDFC First Bank personal loan of ₹8.4 Lakhs and two consumer durable loans after losing my corporate IT job. The bank automated portal offered a meager 15% discount. SettleLoans advocates intervened, responded to a Section 25 PSSA notice, and negotiated directly with IDFC First Zonal Stressed Assets vertical to achieve a 56% haircut. I received an authentic stamped sanction letter and ₹0 NDC within a month.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Sengupta"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "IDFC First Bank recovery agents were relentlessly contacting my family members after my medical emergency caused consecutive EMI defaults. SettleLoans served an immediate cease-and-desist under RBI Recovery Agent Master Directions and escalated to the Principal Nodal Officer. We closed the entire ₹5.6 Lakhs liability at ₹2.4 Lakhs in two installments.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arjun Venkatesh"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "I was overwhelmed by multiple instant loans on the IDFC First app. The automated system kept compounding penal charges. SettleLoans conducted a forensic audit of the loan ledger, proved bona fide financial hardship, and secured a full penalty waiver with a 50% principal reduction. Highly professional legal team.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Joshi"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Received a virtual conciliation hearing notice from IDFC First Bank. SettleLoans advocates represented me during Lok Adalat proceedings and finalized a compromise award that permanently extinguished the ₹6.8 Lakhs loan for ₹2.9 Lakhs. Got my official closure certificate promptly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -285,26 +179,12 @@ const jsonLdGraph = {
           "name": "What is the statutory timeline for IDFC First Bank to deliver the No Dues Certificate under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, IDFC First Bank is legally required to issue an official No Dues Certificate (NDC) / Loan Closure Certificate and update credit bureau databases within 30 calendar days of receiving the full settlement amount. If the bank fails to issue the closure letter within 30 days without lawful justification, it is statutorily mandated to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask IDFC First Bank to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

@@ -303,7 +303,7 @@ export default function WhatIsHaircutClient() {
             <div className="hidden sm:block text-slate-500">•</div>
             <div className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 22, 2026</span>
+              <span>Updated: December 10, 2026</span>
             </div>
           </div>
 
@@ -363,7 +363,7 @@ export default function WhatIsHaircutClient() {
                 <span>Executive Crux</span>
               </div>
               <p className="leading-relaxed text-slate-600">
-                A haircut is the voluntary percentage waiver of outstanding debt granted by a bank under RBI compromise rules. Unsecured loans routinely secure 40% to 75% haircuts through legal advocacy.
+                A haircut is the voluntary percentage waiver of outstanding debt granted by a bank under RBI compromise rules. Unsecured loans can see larger haircuts through legal advocacy, though the amount depends on the lender and your case.
               </p>
             </div>
           </aside>
@@ -507,7 +507,7 @@ export default function WhatIsHaircutClient() {
               <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span><strong>Key Takeaway:</strong> As NPAs age from Sub-Standard to Doubtful and Loss categories, bank provisioning rises to 100%, unlocking 40% to 75% haircut opportunities.</span>
+                  <span><strong>Key Takeaway:</strong> As NPAs age from Sub-Standard to Doubtful and Loss categories, bank provisioning rises to 100%, which can make larger haircuts possible.</span>
                 </div>
                 <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                   Get Free Case Evaluation &rarr;
@@ -576,7 +576,7 @@ export default function WhatIsHaircutClient() {
                 </table>
               </div>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
-                As illustrated above, borrowers who attempt to negotiate a compromise settlement during the early SMA-2 or Sub-Standard stages face significant resistance because the bank has not yet absorbed significant provisioning losses. However, once the account reaches Doubtful-1 or Loss Asset classification, the bank&apos;s internal provisioning reaches 100%, giving experienced legal advocates maximum leverage to secure deep 50% to 75% principal and penalty haircuts.
+                As illustrated above, borrowers who attempt to negotiate a compromise settlement during the early SMA-2 or Sub-Standard stages face significant resistance because the bank has not yet absorbed significant provisioning losses. However, once the account reaches Doubtful-1 or Loss Asset classification, the bank&apos;s internal provisioning reaches 100%, giving experienced legal advocates more leverage to negotiate principal and penalty haircuts.
               </p>
             </section>
 
@@ -592,7 +592,7 @@ export default function WhatIsHaircutClient() {
                 First, the RBI mandates that every regulated lending institution must put in place a **Board-Approved Compromise Settlement Policy**. This policy must lay down objective criteria for evaluating genuine financial hardship, permissible haircut calculation methodologies, and a structured Delegation of Powers matrix specifying the minimum authority levels empowered to approve write-offs. Settlements cannot be sanctioned arbitrarily by frontline recovery agents or branch staff without committee approval.
               </p>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
-                Second, the RBI directive explicitly permits lenders to undertake compromise settlements across all categories of non-performing assets, provided there is transparent evaluation of borrower distress. The framework also institutes a **mandatory cooling period of at least 12 months** from the date of settlement payment before a compromised borrower can be considered for fresh credit by regulated lenders. Furthermore, under RBI Circular RBI/2023-24/60, lenders are legally mandated to release all original documents and issue full account discharge certificates within 30 days of settlement payment completion.
+                Second, the RBI directive explicitly permits lenders to undertake compromise settlements across all categories of non-performing assets, provided there is transparent evaluation of borrower distress. The framework also institutes a **mandatory cooling period of at least 12 months** from the date of settlement payment before a compromised borrower can be considered for fresh credit by regulated lenders. Furthermore, under RBI Circular RBI/2023-24/60, lenders must release all original movable/immovable property documents within 30 days of full repayment or settlement; the circular does not set a timeline for No Dues Certificates on unsecured loans.
               </p>
             </section>
 
@@ -621,7 +621,7 @@ export default function WhatIsHaircutClient() {
                 The most dangerous hazard in debt resolution is falling victim to unauthorized settlement scams executed by commission-driven collection agents. In thousands of documented instances across India, predatory recovery agents issue fake WhatsApp discount letters or verbally promise that paying a small amount will settle the loan. Once the borrower deposits the money, the bank books it as a partial overdue payment, leaving the remaining principal active and delinquency continuing unabated.
               </p>
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                To guarantee absolute legal immunity, every compromise settlement must be verified through a strict documentary audit before any payment is executed. A genuine, legally enforceable **OTS Sanction Letter** must fulfill four non-negotiable criteria:
+                To protect yourself legally, every compromise settlement must be verified through a strict documentary audit before any payment is executed. A genuine, legally enforceable **OTS Sanction Letter** must fulfill four non-negotiable criteria:
               </p>
 
               {/* Callout Box on Mandatory Sanction Criteria */}
@@ -892,7 +892,7 @@ export default function WhatIsHaircutClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -904,7 +904,7 @@ export default function WhatIsHaircutClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

@@ -124,18 +124,8 @@ export default function HdfcPersonalLoanEmiBounceChargesPage() {
         "@id": "https://www.settleloans.in/hdfc-personal-loan-emi-bounce-charges#article",
         "headline": "HDFC Bank Personal Loan EMI, ECS & NACH Bounce Charges (Verified Schedule)",
         "description": "Detailed breakdown of HDFC Bank personal loan EMI return fees (Rs. 450 to Rs. 550 + GST), 2% monthly penal charges, salary account holds, and settlement paths.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Salaried Debt Advisory"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-11-11",
         "dateModified": "2026-11-11",
         "mainEntityOfPage": {

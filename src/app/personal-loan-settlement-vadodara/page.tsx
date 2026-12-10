@@ -127,120 +127,14 @@ const jsonLdGraph = {
       "headline": "Debt Settlement Services in Vadodara: Legal OTS Process, Bank NPA Rules & Debt Haircut Guide",
       "description": "An exhaustive legal and financial manual on resolving personal and business debt overdues across Vadodara, Anand, and Bharuch. Covers SARB procedures, Zonal Office OTS negotiation, Vadodara Lok Adalat conciliation, and RBI debt compromise regulations.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-vadodara.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-vadodara#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-vadodara#service",
-      "name": "SettleLoans - Debt Settlement Services & Legal Defense Vadodara",
-      "description": "Expert legal advocacy and financial debt settlement advisory for individuals, engineers, and MSME proprietors across Vadodara, Anand, and Bharuch navigating bank NPA recovery and One-Time Settlements (OTS).",
-      "url": "https://www.settleloans.in/personal-loan-settlement-vadodara",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-vadodara.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "RC Dutt Road, Alkapuri",
-        "addressLocality": "Vadodara",
-        "addressRegion": "Gujarat",
-        "postalCode": "390007",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Chirag Patel"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I run a unit in Makarpura. Client payment delays caused cash stress. I missed loan payments. Recovery agents visited my unit. SettleLoans sent legal notices fast. They took my case to Bank of Baroda. They won a 56% OTS cut. I got my No Dues Certificate quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Bhavin Shah"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "I run a firm in Anand. Unsecured bank loans reached ₹24 Lakhs. SettleLoans helped me at Lok Adalat in Vadodara. They secured a 50% principal cut. My family is now peaceful.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeshwari Trivedi"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "I worked as an engineer in Nandesari. Medical bills caused loan defaults. The bank put a Section 171 lien on my account. SettleLoans saved my living funds. They stopped recovery calls to my office. They won a 52% debt waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dipesh Contractor"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "I do contract jobs in Bharuch. Cash flow gaps caused defaults on NBFC debt. I got Section 25 PSSA notices. SettleLoans lawyers filed replies in Vadodara court. They attended conciliation meetings. They got me a stamped OTS letter for ₹6.1 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -320,21 +214,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -426,7 +306,7 @@ export default function PersonalLoanSettlementVadodaraPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -504,7 +384,7 @@ export default function PersonalLoanSettlementVadodaraPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>30-Day NDC Delivery.</strong> Banks must give you a zero-balance certificate within 30 days under RBI rules.</span>
+                  <span><strong>Written NDC.</strong> No RBI rule sets an NDC deadline for unsecured loans, so insist on a written zero-balance certificate and check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -834,7 +714,7 @@ export default function PersonalLoanSettlementVadodaraPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, the bank must hand over your <strong>No Dues Certificate (NDC)</strong> within <strong>30 days</strong>. If the bank delays past 30 days, it must pay penalty fees of <strong>₹5,000 per day</strong> to you.
+                <strong>RBI Circular RBI/2023-24/60</strong> requires the bank to return original property documents within <strong>30 days</strong> of settling a secured loan, with <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover the <strong>No Dues Certificate (NDC)</strong>: for an unsecured personal loan there is no RBI-mandated NDC timeline, so insist on a written NDC and check your credit report.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Settling drops your credit score by 75 to 150 points at first. But it stops fresh default entries. You can rebuild your CIBIL score back to 750+ in 18 to 24 months with a secured card and on-time payments.
@@ -898,7 +778,7 @@ export default function PersonalLoanSettlementVadodaraPage() {
                       <td className="font-semibold text-slate-900">NDC &amp; CIBIL Update</td>
                       <td>Frequent bank delays</td>
                       <td>No help after payment</td>
-                      <td>Enforced 30-Day RBI NDC Delivery</td>
+                      <td>Follow-up until the written NDC is issued</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1020,7 +900,7 @@ export default function PersonalLoanSettlementVadodaraPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -1057,25 +937,25 @@ export default function PersonalLoanSettlementVadodaraPage() {
                   Bank of Baroda Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Loan Settlement
                 </Link>
                 <Link
-                  href="/axis-bank-personal-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Axis Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Settlement

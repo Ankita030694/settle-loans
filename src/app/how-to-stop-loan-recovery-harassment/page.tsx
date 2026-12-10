@@ -47,48 +47,11 @@ export default function StopLoanHarassmentPage() {
         "@id": "https://www.settleloans.in/how-to-stop-loan-recovery-harassment#article",
         "headline": "How to Stop Loan Recovery Harassment: The Ultimate 2026 Legal Guide",
         "description": "Stop aggressive debt collection today by following these validated steps based on the latest RBI regulations and Indian laws.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-stop-loan-recovery-harassment#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-to-stop-loan-recovery-harassment#product",
-        "name": "Debt Harassment Protection Services",
-        "description": "Expert assistance in stopping illegal loan recovery harassment and negotiating debt settlements.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ankit R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans helped me stop the constant threatening calls within 24 hours. Their legal team is incredibly professional and effective.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera G." },
-            "datePublished": "2024-03-01",
-            "reviewBody": "I was terrified of the recovery agents coming home. SettleLoans explained my rights and handled the bank for me. I can finally sleep again.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -160,10 +123,10 @@ export default function StopLoanHarassmentPage() {
           },
           {
             "@type": "Question",
-            "name": "What IPC sections protect me from harassment?",
+            "name": "What BNS (formerly IPC) sections protect me from harassment?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Section 503 (Criminal Intimidation), Section 506 (Punishment for Intimidation), and Section 509 (Insulting modesty of a woman) are key protections under the Indian Penal Code."
+              "text": "Section 351 BNS (formerly Sections 503 and 506 IPC) on criminal intimidation and Section 79 BNS (formerly Section 509 IPC) on insulting the modesty of a woman are key protections under the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024."
             }
           },
           {
@@ -237,14 +200,13 @@ export default function StopLoanHarassmentPage() {
                 { id: "introduction", title: "Knowing Your Worth" },
                 { id: "legal-framework", title: "RBI Guidelines 2026" },
                 { id: "complaint-process", title: "Filing a Complaint" },
-                { id: "legal-protections", title: "Indian Penal Code Rights" },
+                { id: "legal-protections", title: "BNS (formerly IPC) Rights" },
                 { id: "home-visit-rules", title: "Rules for Physical Visits" },
                 { id: "family-protection", title: "Harassment of Family" },
                 { id: "consumer-court", title: "Consumer Court Options" },
                 { id: "avoiding-scams", title: "Spotting Fake Agents" },
                 { id: "settlement-as-solution", title: "Strategic Loan Settlement" },
                 { id: "mental-health", title: "Protecting Your Sanity" },
-                { id: "success-stories", title: "Success Stories" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -363,28 +325,28 @@ export default function StopLoanHarassmentPage() {
             </section>
             
             <section id="legal-protections" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Your Protection Under the Indian Penal Code (IPC)</h2>
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Your Protection Under the Bharatiya Nyaya Sanhita (BNS, formerly IPC)</h2>
               <p className="mb-6 text-lg">
-                While the RBI guidelines provide a regulatory framework, the Indian Penal Code (IPC) provides criminal protections against extreme harassment. Many recovery agents assume that the borrower is unaware of their criminal liability. When you use the correct legal terminology, you send a clear message that you know the law and are prepared to use it.
+                While the RBI guidelines provide a regulatory framework, the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024, provides criminal protections against extreme harassment. Many recovery agents assume that the borrower is unaware of their criminal liability. When you use the correct legal terminology, you send a clear message that you know the law and are prepared to use it.
               </p>
               <div className="bg-gray-50 p-8 rounded-xl border border-gray-200 mb-8">
                 <h3 className="text-xl font-bold mb-6">Key Criminal Sections for Debt Harassment</h3>
                 <div className="space-y-6">
                   <div>
-                    <h4 className="font-bold text-gray-900 mb-2">Section 503: Criminal Intimidation</h4>
+                    <h4 className="font-bold text-gray-900 mb-2">Section 351(1) BNS (formerly Section 503 IPC): Criminal Intimidation</h4>
                     <p className="text-sm text-gray-600">This section applies when an agent threatens you with injury to your person, reputation, or property with the intent to cause alarm. If an agent says they will "break your legs" or "shame you in your community," they are committing criminal intimidation.</p>
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-900 mb-2">Section 506: Punishment for Criminal Intimidation</h4>
-                    <p className="text-sm text-gray-600">This section details the punishments for those found guilty under Section 503. Criminal intimidation is a serious offense that can lead to imprisonment. Reminding a persistent agent of Section 506 often changes their tone immediately.</p>
+                    <h4 className="font-bold text-gray-900 mb-2">Section 351(2) and 351(3) BNS (formerly Section 506 IPC): Punishment for Criminal Intimidation</h4>
+                    <p className="text-sm text-gray-600">This section details the punishments for those found guilty under Section 351(1) BNS. Criminal intimidation is a serious offense that can lead to imprisonment. Reminding a persistent agent of Section 351 BNS (formerly Section 506 IPC) often changes their tone immediately.</p>
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-900 mb-2">Section 507: Anonymous Communication</h4>
+                    <h4 className="font-bold text-gray-900 mb-2">The Corresponding BNS Provision (formerly Section 507 IPC): Anonymous Communication</h4>
                     <p className="text-sm text-gray-600">If you are receiving threatening calls from unknown numbers where the caller refuses to identify themselves or their agency, this section is applicable. Anonymous criminal intimidation carries even stricter penalties.</p>
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-900 mb-2">Section 509: Insulting the Modesty of a Woman</h4>
-                    <p className="text-sm text-gray-600">If a recovery agent uses foul or suggestive language with a female borrower or a female family member, they are in direct violation of Section 509. The Indian legal system is particularly strict regarding the protection of women from such harassment.</p>
+                    <h4 className="font-bold text-gray-900 mb-2">Section 79 BNS (formerly Section 509 IPC): Insulting the Modesty of a Woman</h4>
+                    <p className="text-sm text-gray-600">If a recovery agent uses foul or suggestive language with a female borrower or a female family member, they are in direct violation of Section 79 BNS (formerly Section 509 IPC). The Indian legal system is particularly strict regarding the protection of women from such harassment.</p>
                   </div>
                 </div>
               </div>
@@ -507,58 +469,7 @@ export default function StopLoanHarassmentPage() {
               </p>
             </section>
             
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram A.",
-                    loc: "Mumbai",
-                    type: "Personal Loan",
-                    outcome: "Harassment Stopped",
-                    story: "I was getting 50 calls a day. SettleLoans sent a formal notice citing my rights and the calls stopped by that evening. I finally have my dignity back."
-                  },
-                  {
-                    name: "Meena P.",
-                    loc: "Pune",
-                    type: "Credit Card Debt",
-                    outcome: "Family Protected",
-                    story: "The agents actually called my parents. I was heartbroken. SettleLoans stepped in and now the bank is negotiating professionally. My family is at peace."
-                  },
-                  {
-                    name: "Rahul S.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Settled for 60% Less",
-                    story: "They were coming to my office and creating scenes. Finding SettleLoans was a lifesaver. They handled the agents and negotiated a great deal."
-                  },
-                  {
-                    name: "Anjali K.",
-                    loc: "Bangalore",
-                    type: "Digital App Loan",
-                    outcome: "Illegal Threats Ended",
-                    story: "The app was threatening to leak my contacts. SettleLoans' legal team took immediate action. The harassment ended and we're settling the loan now."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -572,7 +483,7 @@ export default function StopLoanHarassmentPage() {
                   { q: "How do I verify if a recovery agent is genuine?", a: "A genuine agent must carry an employee ID from the bank or agency and a formal authorization letter specific to your account. Always verify their details with the bank's official customer care." },
                   { q: "What is the role of the RBI Ombudsman in harassment cases?", a: "The RBI Ombudsman acts as an independent mediator. They have the power to investigate harassment complaints, penalize banks, and award compensation to borrowers for mental agony." },
                   { q: "Can a recovery agent get me arrested?", a: "No. Debt is a civil matter, not a criminal one. Agents have no authority to arrest anyone. Only the police can make an arrest, and that too only if a specific criminal offense has been committed and followed through the court system." },
-                  { q: "What IPC sections protect me from harassment?", a: "Section 503 (Criminal Intimidation), Section 506 (Punishment for Intimidation), and Section 509 (Insulting modesty of a woman) are key protections under the Indian Penal Code." },
+                  { q: "What BNS (formerly IPC) sections protect me from harassment?", a: "Section 351 BNS (formerly Sections 503 and 506 IPC) on criminal intimidation and Section 79 BNS (formerly Section 509 IPC) on insulting the modesty of a woman are key protections under the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024." },
                   { q: "How can SettleLoans help me stop the harassment?", a: "SettleLoans provides a legal buffer by taking over all communication with lenders. We reply to notices, negotiate with the banks, and ensure your rights are protected throughout the debt resolution process." }
                 ].map((faq, i) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">

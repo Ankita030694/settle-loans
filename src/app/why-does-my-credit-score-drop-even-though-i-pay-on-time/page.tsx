@@ -50,41 +50,11 @@ export default function CreditScoreDropPage() {
         "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#article",
         "headline": "Why Does My Credit Score Drop Even Though I Pay on Time? | Detailed Analysis",
         "description": "Understand the non-obvious reasons for credit score fluctuations in India, including utilization ratios, hard inquiries, and lender reporting errors.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-28",
-        "dateModified": "2024-03-28",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-28",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#product",
-        "name": "Credit Score Correction Services",
-        "description": "Professional guidance to identify and resolve credit score drops caused by reporting errors or structural issues.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun R." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "My CIBIL score dropped by 45 points despite me paying every bill. SettleLoans helped me find a wrong reporting error. Truly professional.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -175,37 +145,6 @@ export default function CreditScoreDropPage() {
     ]
   };
 
-  const articleReviews = [
-      {
-          name: "Vikram Malhotra",
-          loc: "Mumbai",
-          loan: "Credit Card Over-utilization",
-          res: "Score restored in 45 days",
-          story: "I always paid my bills in full but my score kept dipping. SettleLoans explained the utilization snapshot concept. I shifted my payment date and my score jumped from 710 to 785."
-      },
-      {
-          name: "Priya Sharma",
-          loc: "Delhi",
-          loan: "Wrong Dispute Reporting",
-          res: "Error removed from report",
-          story: "There was a loan I never took reflecting on my report. I was terrified. The team here helped me navigate the dispute process with CIBIL. It was a life saver."
-      },
-      {
-          name: "Sandeep Gupta",
-          loc: "Bangalore",
-          loan: "Co-signer Default Impact",
-          res: "Negotiated settlement plan",
-          story: "I had co-signed for a friend and he skipped payments. My score crashed. SettleLoans helped me handle the banks and protect what was left of my credit reputation."
-      },
-      {
-          name: "Anjali Verma",
-          loc: "Pune",
-          loan: "Multiple Hard Inquiries",
-          res: "Strategic recovery path",
-          story: "I applied for three credit cards at the airport in one day. My score dropped by 40 points. I didn't know why until I spoke to the consultants at SettleLoans. Their advice was gold."
-      }
-  ];
-
   const tocItems = [
       { id: "the-mystery-revealed", title: "The Credit Score Mystery" },
       { id: "cibil-logic-and-math", title: "The Math Behind your Score" },
@@ -220,7 +159,6 @@ export default function CreditScoreDropPage() {
       { id: "identity-theft-alerts", title: "Detecting Identity Theft" },
       { id: "ten-step-recovery", title: "Steps to Restore Your Score" },
       { id: "how-settleloans-helps", title: "Professional Credit Support" },
-      { id: "success-case-studies", title: "Real World Success Stories" },
       { id: "faqs", title: "Your Questions Answered" }
   ];
 
@@ -652,7 +590,7 @@ export default function CreditScoreDropPage() {
             </section>
 
 
-            <ReviewSnippets reviews={articleReviews} title="What Our Clients Say About Score Recovery" />
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center tracking-tighter">Common Questions</h2>
@@ -663,7 +601,7 @@ export default function CreditScoreDropPage() {
                   { q: "Does a high bank balance help my credit score?", a: "No. Your savings account balance or your salary is not reported to credit bureaus and has zero direct impact on your score." },
                   { q: "How much does a single late payment drop the score?", a: "A single payment missed by more than 30 days can drop a high score (750+) by as much as 80 to 100 points instantly." },
                   { q: "Is a 750 CIBIL score good for a home loan?", a: "Yes, 750 is considered the benchmark for 'good' credit. However, to get the absolute lowest interest rates, many lenders now look for 780 or 800+." },
-                  { q: "Can SettleLoans guarantee a score of 800?", a: "No ethical company can 'guarantee' a specific score because the final decision rests with the bureaus and lenders. We guarantee to identify every negative factor and use every legal means to rectify them." },
+                  { q: "Can SettleLoans guarantee a score of 800?", a: "No ethical company can 'guarantee' a specific score because the final decision rests with the bureaus and lenders. We work to identify every negative factor and use every legal means to rectify them." },
                   { q: "Does paying only the 'Minimum Due' hurt my score?", a: "Technically, no, it counts as a timely payment. However, it leads to high interest and high utilization, which will eventually drag your score down." },
                   { q: "Will my score drop if I don't use my credit card at all?", a: "Yes, eventually. After a long period of inactivity (usually 6 months), the bureau might stop receiving updates for that account, which can lower your score due to lack of recent data." },
                   { q: "How often should I check my credit report?", a: "We recommend checking once every 3 months. This is frequent enough to catch errors but not so frequent that it becomes an obsession." },

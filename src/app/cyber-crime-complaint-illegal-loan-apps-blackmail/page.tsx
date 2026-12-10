@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "How to File a Cyber Crime Complaint Against Illegal Loan Apps & Extortion Blackmail",
       "description": "A comprehensive statutory, regulatory, and tactical legal defense manual explaining how victims of fraudulent 7-day instant loan apps can immediately register cyber crime complaints, lodge police FIRs under the Bharatiya Nyaya Sanhita and IT Act, block predatory callers on the Chakshu portal, and invoke RBI Digital Lending Guidelines to establish complete legal immunity.",
       "image": "https://www.settleloans.in/images/infographics/cyber-crime-complaint-illegal-loan-apps-blackmail.jpg",
-      "datePublished": "2026-08-29T10:00:00+05:30",
-      "dateModified": "2026-08-29T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cyber-crime-complaint-illegal-loan-apps-blackmail#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/cyber-crime-complaint-illegal-loan-apps-blackmail#service",
-      "name": "SettleLoans - Cyber Harassment & Predatory Loan App Legal Defense Advisory",
-      "description": "Specialized legal representation, cyber crime FIR registration assistance, and regulatory defense for borrowers subjected to illegal lending app harassment, morphed image blackmail, and unlawful debt recovery across India.",
-      "url": "https://www.settleloans.in/cyber-crime-complaint-illegal-loan-apps-blackmail",
-      "image": "https://www.settleloans.in/images/infographics/cyber-crime-complaint-illegal-loan-apps-blackmail.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "3140",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Deshmukh"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I downloaded a cash advance app that gave only ₹2,800. After 6 days, they demanded ₹8,500. When I refused, scammers created morphed photos to blackmail my contacts. SettleLoans helped file a cyber complaint on cybercrime.gov.in. They blocked 14 VoIP numbers on Chakshu. All harassment stopped in 24 hours.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anurag Sengupta"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "A fake Chinese loan app demanded ₹1.2 Lakhs across dummy UPI IDs. SettleLoans guided me through filing a police FIR under Sections 308 and 318 BNS and Section 66E IT Act. They showed how the loan was void ab initio under RBI rules. I did not pay another rupee.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Sundaram"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Recovery agents called my parents and coworkers using virtual numbers. SettleLoans provided fast legal help. They called the 1930 helpline to freeze the scammer's bank accounts. They drafted a legal notice that protected my family and job completely.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rathore"
-          },
-          "datePublished": "2026-08-15",
-          "reviewBody": "I faced blackmail messages demanding triple the loan amount. SettleLoans explained my legal rights under the IT Act and RBI rules. They helped compile WhatsApp proof, filed a Chakshu complaint, and lodged an online FIR. Great legal support.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -320,21 +214,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -1118,7 +998,7 @@ export default function CyberCrimeComplaintIllegalLoanAppsPage() {
                   Agents Calling Relatives Protection
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR Reality Check

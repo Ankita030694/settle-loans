@@ -139,7 +139,7 @@ export default function MultipleAppLoanSettlementClient() {
       question: "What should a borrower do if an instant loan app threatens police arrest or FIR?",
       answer: (
         <p>
-          Defaulting on an unsecured personal or instant app loan is strictly a civil matter under the Indian Contract Act, 1872. Police cannot register an FIR, summon you, or make an arrest for genuine inability to repay unsecured credit. Threats of criminal arrest by recovery telecallers are illegal tactics of criminal intimidation punishable under Section 506 of the Indian Penal Code.
+          Defaulting on an unsecured personal or instant app loan is strictly a civil matter under the Indian Contract Act, 1872. Police cannot register an FIR, summon you, or make an arrest for genuine inability to repay unsecured credit. Threats of criminal arrest by recovery telecallers are illegal tactics of criminal intimidation punishable under Section 351(2) of the Bharatiya Nyaya Sanhita (formerly Section 506 of the Indian Penal Code).
         </p>
       )
     },
@@ -388,7 +388,7 @@ export default function MultipleAppLoanSettlementClient() {
                 The coercive collection methods deployed in multi-app debt scenarios constitute clear actionable offenses under Indian civil and criminal jurisprudence. Under the landmark nine-judge Constitution Bench ruling in <em>Justice K.S. Puttaswamy (Retd.) v. Union of India (2017)</em>, the Supreme Court of India declared informational privacy and personal dignity as fundamental rights guaranteed under Article 21. Commercial financial defaults under unsecured loan contracts do not grant digital lenders the license to breach constitutional protections.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4">
-                Under the <em>Information Technology Act, 2000</em>, extracting and disseminating private subscriber data without lawful authority violates Section 66E (violation of privacy) and Section 72A (punishment for disclosure of information in breach of lawful contract), attracting substantial penal fines and imprisonment. Furthermore, issuing fabricated court summons and non-bailable arrest threats fulfills the statutory ingredients of Criminal Intimidation under Section 503 and 506 of the Indian Penal Code (IPC), Extortion under Section 384 IPC, and Criminal Defamation under Section 499 IPC.
+                Under the <em>Information Technology Act, 2000</em>, extracting and disseminating private subscriber data without lawful authority violates Section 66E (violation of privacy) and Section 72A (punishment for disclosure of information in breach of lawful contract), attracting substantial penal fines and imprisonment. Furthermore, issuing fabricated court summons and non-bailable arrest threats fulfills the statutory ingredients of Criminal Intimidation under Sections 351(1) and 351(2) of the Bharatiya Nyaya Sanhita (formerly Section 503 and 506 of the Indian Penal Code) (IPC), Extortion under Section 308(2) BNS (formerly Section 384 IPC), and Criminal Defamation under Section 356(1) BNS (formerly Section 499 IPC).
               </p>
               <p className="text-slate-700 leading-relaxed mb-4">
                 In <em>ICICI Bank Ltd. v. Prakash Kaur (2007)</em>, the Supreme Court unequivocally held that financial institutions cannot utilize extra-judicial coercion or muscle power to effect loan recovery. When collection agencies cross these statutory thresholds, the principal NBFC incurs direct vicarious liability for the illegal conduct of its outsourced vendors.
@@ -795,7 +795,7 @@ export default function MultipleAppLoanSettlementClient() {
                   Can Loan Apps Access Contacts &amp; Gallery
                 </Link>
                 <Link
-                  href="/case-study-bajaj-finance-harassment-stopped"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Bajaj Finance Harassment Stopped

@@ -6,7 +6,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "Legal Case for Loan Sanction Without Consent | Forged Signatures & Fraud Help",
-    description: "Victim of loan fraud or identity theft? Learn about legal remedies for loans sanctioned without consent, forged signatures, IPC sections, and RBI grievance redressal.",
+    description: "Victim of loan fraud or identity theft? Learn about legal remedies for loans sanctioned without consent, forged signatures, BNS (formerly IPC) sections, and RBI grievance redressal.",
     alternates: {
         canonical: "https://www.settleloans.in/legal-case-for-loan-sanction-without-consent",
     },
@@ -48,48 +48,11 @@ export default function LoanSanctionWithoutConsentPage() {
                 "@id": "https://www.settleloans.in/legal-case-for-loan-sanction-without-consent#article",
                 "headline": "Loan Sanctioned Without Consent? Your Complete Legal Defense Manual",
                 "description": "Discover the criminal and civil remedies available in India if a loan has been fraudulently sanctioned in your name using forged signatures.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Fraud Research Unit"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-06",
-                "dateModified": "2024-03-06",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-06",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-case-for-loan-sanction-without-consent#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/legal-case-for-loan-sanction-without-consent#product",
-                "name": "Identity Theft & Loan Fraud Legal Help",
-                "description": "Expert legal assistance for victims of forged loan documents and unauthorized credit applications.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.95",
-                    "reviewCount": "1580"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Varma" },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "Someone used my PAN card to take a 5 lakh loan. SettleLoans helped me file the FIR and cleared my CIBIL record within 3 months.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena Iyer" },
-                        "datePublished": "2024-02-25",
-                        "reviewBody": "I was receiving calls for a loan I never took. The legal team here identified the forged signatures and held the bank accountable.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -105,10 +68,10 @@ export default function LoanSanctionWithoutConsentPage() {
                     },
                     {
                         "@type": "Question",
-                        "name": "Under which IPC sections is loan fraud and forgery covered?",
+                        "name": "Under which BNS (formerly IPC) sections is loan fraud and forgery covered?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Loan fraud is typically covered under Section 420 (Cheating), Section 467 (Forgery of valuable security), Section 468 (Forgery for purpose of cheating), and Section 471 (Using forged document as genuine) of the IPC."
+                            "text": "For offences from 1 July 2024, loan fraud is typically covered under Section 318(4) BNS (formerly Section 420 IPC, cheating), the corresponding provision of the Bharatiya Nyaya Sanhita (BNS) on forgery of a valuable security (formerly Section 467 IPC), Section 336(3) BNS (formerly Section 468 IPC, forgery for the purpose of cheating), and Section 340(2) BNS (formerly Section 471 IPC, using a forged document as genuine). Offences committed before 1 July 2024 stay under the IPC."
                         }
                     },
                     {
@@ -238,8 +201,6 @@ export default function LoanSanctionWithoutConsentPage() {
                                     { id: "banking-ombudsman-role", title: "The Ombudsman" },
                                     { id: "consumer-court-path", title: "Consumer Courts" },
                                     { id: "forensic-handwriting", title: "Forensic Evidence" },
-                                    { id: "cibil-rectification", title: "CIBIL Cleanup" },
-                                    { id: "preventive-measures", title: "Future Safety" },
                                     { id: "faqs", title: "Fraud FAQs" }
                                 ]}
                             />
@@ -269,16 +230,16 @@ export default function LoanSanctionWithoutConsentPage() {
 
                         <section id="forgery-legal-landscape" className="scroll-mt-32 mb-20">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-widest">
-                                The Legal Landscape of Forgery: IPC 420, 467 & 471
+                                The Legal Landscape of Forgery: BNS (formerly IPC 420, 467 & 471)
                             </h2>
                             <p className="mb-8 font-medium">
-                                In India, the primary legal defense against unauthorized loans is found in the Indian Penal Code (IPC). When a fraudster signs a loan document in your name, they are committing multiple felonies simultaneously. <strong>Section 463</strong> defines forgery, but it is <strong>Section 467</strong> that is truly lethal, as it deals with "Forgery of valuable security" — which includes loan agreements and promissory notes. This section carries a punishment of up to life imprisonment or 10 years and a fine.
+                                In India, the primary legal defense against unauthorized loans is found in the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024 (offences committed before that date stay under the IPC). When a fraudster signs a loan document in your name, they are committing multiple offences simultaneously. The BNS defines forgery (formerly <strong>Section 463 IPC</strong>), and its most serious form is forgery of a valuable security (formerly <strong>Section 467 IPC</strong>), which includes loan agreements and promissory notes. This offence carries a punishment of up to life imprisonment or 10 years and a fine.
                             </p>
                             <p className="mb-8">
-                                Furthermore, <strong>Section 471</strong> penalizes anyone who uses a forged document as genuine, knowing it is forged. This is crucial because it allows us to hold not just the fraudster, but also any complicit agent or negligent bank employee accountable. We specialize in building the "Chain of Evidence" required to prove that the bank's reliance on these documents was not just an error, but a result of criminal negligence or collusion.
+                                Furthermore, <strong>Section 340(2) BNS (formerly Section 471 IPC)</strong> penalizes anyone who uses a forged document as genuine, knowing it is forged. This is crucial because it allows us to hold not just the fraudster, but also any complicit agent or negligent bank employee accountable. We specialize in building the "Chain of Evidence" required to prove that the bank's reliance on these documents was not just an error, but a result of criminal negligence or collusion.
                             </p>
                             <p className="mb-8">
-                                For those facing Fintech fraud, <strong>Section 468</strong> is particularly relevant as it covers "Forgery for purpose of cheating". In many digital lending cases, the 'Cheating' (IPC 420) and 'Forgery' (IPC 468) happen in tandem — where your digital identity is used to induce the lender to part with money. Understanding this intersection is key to drafting an FIR that the police cannot ignore.
+                                For those facing Fintech fraud, <strong>Section 336(3) BNS (formerly Section 468 IPC)</strong> is particularly relevant as it covers "Forgery for purpose of cheating". In many digital lending cases, the 'Cheating' (Section 318(4) BNS, formerly IPC 420) and 'Forgery' (Section 336(3) BNS, formerly IPC 468) happen in tandem, where your digital identity is used to induce the lender to part with money. Understanding this intersection is key to drafting an FIR that the police cannot ignore.
                             </p>
                             <div className="bg-[#2E2E2E] p-10 rounded-[32px] text-white shadow-2xl relative overflow-hidden my-12">
                                 <div className="absolute top-0 right-0 w-64 h-64 bg-[#1F5EFF]/20 rounded-full -mr-32 -mt-32 blur-[80px]"></div>
@@ -299,7 +260,7 @@ export default function LoanSanctionWithoutConsentPage() {
                                 Many victims are told by banks to "just pay a settlement" to close the fraudulent account. <strong>Never do this.</strong> Paying even a single rupee toward a fraudulent loan can be interpreted as an 'Admission of Debt'. The first step must always be the FIR (First Information Report).
                             </p>
                             <p className="mb-8">
-                                An FIR serves as the foundational legal document for all subsequent civil and administrative actions. It stops the recovery process in its tracks. No bank can legally harass a citizen whose loan is under active police investigation for forgery. We assist victims in drafting "Technically Precise" police complaints that specify the exact sections of the IPC and IT Act, ensuring that the police are forced to take the matter seriously.
+                                An FIR serves as the foundational legal document for all subsequent civil and administrative actions. It gives you a strong basis to ask the lender to pause recovery. No bank can legally harass a citizen whose loan is under active police investigation for forgery. We assist victims in drafting "Technically Precise" police complaints that specify the exact sections of the BNS (formerly IPC) and IT Act, ensuring that the police are forced to take the matter seriously.
                             </p>
                             <div className="bg-blue-900 text-white p-10 rounded-[40px] my-12 shadow-2xl">
                                 <h3 className="text-2xl font-black mb-6 text-blue-300">Strategy: The Writ of Mandamus</h3>
@@ -308,7 +269,7 @@ export default function LoanSanctionWithoutConsentPage() {
                                 </p>
                             </div>
                             <p className="mb-8">
-                                Beyond the FIR, victims should also consider filing a <strong>Criminal Private Complaint</strong> under Section 200 of the CrPC if the police investigation is dragging. This allows you to present your evidence directly before a Magistrate, who can then order a specific investigation or issue summons to the bank's management.
+                                Beyond the FIR, victims should also consider filing a <strong>Criminal Private Complaint</strong> under Section 223 BNSS (formerly Section 200 of the CrPC) if the police investigation is dragging. This allows you to present your evidence directly before a Magistrate, who can then order a specific investigation or issue summons to the bank's management.
                             </p>
                         </section>
 
@@ -369,7 +330,7 @@ export default function LoanSanctionWithoutConsentPage() {
                                 The Banking Ombudsman: RBI's Fast-Track Justice
                             </h2>
                             <p className="mb-8 text-lg">
-                                If the bank's internal grievance redressal mechanism (GRM) fails to provide relief within 30 days, the next logical step is the RBI Banking Ombudsman. Under the <strong>Integrated Ombudsman Scheme 2021</strong>, the process is entirely digital and free of cost. This is the SME and individual borrower's most effective weapon against the "Institutional Arrogance" of banks.
+                                If the bank's internal grievance redressal mechanism (GRM) fails to provide relief within 30 days, the next logical step is the RBI Ombudsman. Under the <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026</strong> (in force since 1 July 2026), you file online at cms.rbi.org.in and the process is free of cost. This is the SME and individual borrower's most effective weapon against the "Institutional Arrogance" of banks.
                             </p>
                             <p className="mb-8 font-medium">
                                 Our team assists victims in drafting the 'Grounds of Complaint'. We don't just say "it's a fraud", we quote the specific <strong>Master Direction on Customer Service in Banks</strong> that the institution has violated. When the Ombudsman sees that a bank failed to implement 'Multi-factor Authentication' or 'Digital KYC' correctly, they can order the bank to not only reverse the loan but also pay compensation of up to <strong>₹20 Lakhs</strong> for the loss of time and mental agony.
@@ -422,7 +383,7 @@ export default function LoanSanctionWithoutConsentPage() {
                                 We work with government accredited forensic labs to obtain 'Preliminary Opinion Reports'. These reports, when attached to your bank complaint or FIR, create an immediate shift in the bank's attitude. Once there is a scientific proof that the signature is a forgery, the bank's legal ground disappears. In court, we move for the appointment of a <strong>Court Commissioner</strong> from the State Forensic Science Laboratory (FSL) to provide a final, binding certificate of forgery.
                             </p>
                             <p className="mb-8 font-bold">
-                                It is vital to understand that a "Copy" of a signature is not enough for a conclusive forensic report. We assist you in compelling the bank to produce the **Original Physical Loan Documents** through an application under Section 91 of the CrPC. Only the original document can reveal the 'Dynamic Characteristics' of the handwriting, such as the micro-tremors in a forger's hand or the indentation depth on the paper.
+                                It is vital to understand that a "Copy" of a signature is not enough for a conclusive forensic report. We assist you in compelling the bank to produce the **Original Physical Loan Documents** through an application under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 91 CrPC). Only the original document can reveal the 'Dynamic Characteristics' of the handwriting, such as the micro-tremors in a forger's hand or the indentation depth on the paper.
                             </p>
                             <div className="bg-gray-900 p-10 rounded-[40px] text-white my-16 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.3)]">
                                 <h3 className="text-2xl font-black mb-6 text-blue-400 uppercase tracking-widest">The Forensic Advantage</h3>
@@ -445,39 +406,7 @@ export default function LoanSanctionWithoutConsentPage() {
                         </section>
 
                         <section id="case-victories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Fraud Defense Victories"
-                                reviews={[
-                                    {
-                                        name: "Rajesh Varma",
-                                        loc: "Bangalore",
-                                        loan: "Identity Theft - 5L Loan",
-                                        res: "FIR Filed & CIBIL Cleared",
-                                        story: "Someone used my PAN card to take a 5 lakh loan from a fintech app. SettleLoans helped me file the FIR and cleared my CIBIL record within 3 months. I couldn't have navigated the legal maze alone."
-                                    },
-                                    {
-                                        name: "Meena Iyer",
-                                        loc: "Pune",
-                                        loan: "Personal Loan (Unauthorized)",
-                                        res: "Signature Forgery Proven",
-                                        story: "I was receiving calls for a loan I never took. The legal team here identified the forged signatures on the physical application and held the bank accountable. The debt was cancelled in 45 days."
-                                    },
-                                    {
-                                        name: "Amit Shah",
-                                        loc: "Ahmedabad",
-                                        loan: "Instant Credit Fraud",
-                                        res: "Cyber-Cell Success",
-                                        story: "My phone was hacked and multiple loans were taken. These experts coordinated with the cyber cell and ensured the NBFCs stopped their harassment immediately."
-                                    },
-                                    {
-                                        name: "Sonalika Singh",
-                                        loc: "Lucknow",
-                                        loan: "Mortgage (Forged)",
-                                        res: "KYC Negligence Proven",
-                                        story: "A sub-agent forged my documents for a mortgage. SettleLoans proved KYC negligence by the bank in the Consumer Court. We won damages for mental agony."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
@@ -508,7 +437,7 @@ export default function LoanSanctionWithoutConsentPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to us about realistic options for getting back on track.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

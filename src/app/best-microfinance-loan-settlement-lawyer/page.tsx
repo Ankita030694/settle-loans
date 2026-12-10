@@ -47,48 +47,11 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                 "@id": "https://www.settleloans.in/best-microfinance-loan-settlement-lawyer#article",
                 "headline": "Choosing the Best Microfinance Loan Settlement Lawyer: Your Path to Debt Freedom",
                 "description": "A detailed guide on why you need a specialized lawyer for microfinance loan settlement, how they protect you from predatory practices, and the legal framework for MFI debt relief in India.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Content Vertical"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-microfinance-loan-settlement-lawyer#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-microfinance-loan-settlement-lawyer#product",
-                "name": "Microfinance Legal Defense Service",
-                "description": "Specialized legal services for settling microfinance loans and stopping MFI recovery harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "980"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meena L." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans provided me the best lawyer for my microfinance loan which had ballooned due to interest. They stopped the local agents from coming to my house.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Ravi J." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "Highly professional lawyers who understand MFI regulations. They negotiated a settlement that saved my family from financial ruin.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -244,7 +207,6 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                                 { id: "credit-bureau-impact", title: "Impact on Credit Bureaus" },
                                 { id: "financial-rehabilitation", title: "Path to Rehabilitation" },
                                 { id: "settleloans-expertise", title: "Expertise of SettleLoans" },
-                                { id: "client-testimonials", title: "What Our Clients Say" },
                                 { id: "how-to-start", title: "How to Begin Your Journey" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
@@ -460,58 +422,7 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                             </div>
                         </section>
 
-                        <section id="client-testimonials" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Legal Triumph</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Laxmi D.",
-                                        loc: "Ahmedabad",
-                                        type: "3 MFI Loans",
-                                        outcome: "Harassment Stopped",
-                                        story: "The MFI agents were coming to my tea stall every day. SettleLoans issued a notice and it stopped instantly. They negotiated a settlement I could actually afford."
-                                    },
-                                    {
-                                        name: "Sanjay P.",
-                                        loc: "Nagpur",
-                                        type: "Livestock Loan",
-                                        outcome: "50% Waiver",
-                                        story: "My cattle died and I couldn't pay the MFI. The lawyer at SettleLoans proved my hardship and got the interest completely waived. I am now debt free."
-                                    },
-                                    {
-                                        name: "Rukmini K.",
-                                        loc: "Madurai",
-                                        type: "Group (JLG) Loan",
-                                        outcome: "Legal Shield",
-                                        story: "The group was shaming me in front of my neighbors. SettleLoans stepped in and protected my dignity. They handled the bank professionally."
-                                    },
-                                    {
-                                        name: "Basheer M.",
-                                        loc: "Malappuram",
-                                        type: "Multiple Micro-loans",
-                                        outcome: "Successful Settlement",
-                                        story: "I had 5 different microfinance loans. SettleLoans consolidated my cases and negotiated with everyone. I cleared everything with a single settlement."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="how-to-start" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">How to Begin Your Journey to Freedom</h2>
@@ -562,7 +473,7 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Reclaim Your Dignity</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Get a transparent assessment of your options from our team.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

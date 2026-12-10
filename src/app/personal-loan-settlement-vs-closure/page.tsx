@@ -87,107 +87,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement vs. Loan Closure in CIBIL: Complete Credit Impact, Legal Distinction & Score Recovery Guide",
       "description": "An exhaustive comparative analysis between loan settlement and loan closure in India, evaluating CIBIL score mechanics, account status tags, legal standing under RBI guidelines, future loan eligibility, and how to convert Settled to Closed.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-debt-settlement.jpg",
-      "datePublished": "2026-08-19T10:00:00+05:30",
-      "dateModified": "2026-08-19T10:00:00+05:30",
+      "datePublished": "2026-08-19",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-vs-closure#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-vs-closure#product",
-      "name": "Loan Settlement & CIBIL Closure Legal Advisory Services",
-      "description": "Expert legal representation, bank compromise negotiation, anti-harassment defense, and CIBIL score rehabilitation services for borrowers across India.",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-debt-settlement.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "SettleLoans"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Malhotra"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "I was utterly confused whether to stretch my finances for full closure or opt for an OTS. SettleLoans explained the exact CIBIL difference, negotiated a 52% reduction on my ₹12 Lakh personal loan, and got my official NDC. In 16 months, I rebuilt my score from 590 to 748 using their secured card roadmap.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "The bank was falsely reporting my settled loan as 'Written Off' with active overdue arrears. SettleLoans advocates drafted a formal legal notice and raised an RBI Ombudsman complaint. The bureau status was corrected to 'Settled' with ₹0 balance within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Verma"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "Clear, honest, and legally sound advice. They clearly laid out why full closure is ideal if you have funds, but why settlement is a lifesaver if you are facing genuine financial collapse. Helped me save ₹7.5 Lakhs across two bank loans.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Sengupta"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "After two years of settlement, SettleLoans guided me through the process of paying the residual haircut back to the bank to convert my CIBIL tag from Settled to Closed. My home loan was sanctioned last month without any hitch!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -270,26 +177,12 @@ const jsonLdGraph = {
           "name": "What should I do if my bank reports 'Written Off' instead of 'Settled' after I paid the OTS?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is a serious reporting discrepancy. You should file a formal CIBIL Dispute with copies of your OTS Sanction Letter, payment receipts, and NDC. If the bank fails to rectify it within 30 days, file an immediate complaint with the RBI Banking Ombudsman under the Integrated Ombudsman Scheme, 2021."
+            "text": "This is a serious reporting discrepancy. You should file a formal CIBIL Dispute with copies of your OTS Sanction Letter, payment receipts, and NDC. If the bank fails to rectify it within 30 days, file a complaint with the RBI Ombudsman at cms.rbi.org.in under the Reserve Bank – Integrated Ombudsman Scheme, 2026 (in force since 1 July 2026)."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

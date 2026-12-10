@@ -54,37 +54,11 @@ export default function OTSFullFormPage() {
         "@id": "https://www.settleloans.in/faqs/ots-full-form#article",
         "headline": "OTS Full Form in Banking: A Deep Dive into One Time Settlement (2024-25)",
         "description": "Discover the true meaning of OTS in banking, how the process works for NPA accounts, and the latest RBI guidelines for 2024 and 2025.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Insights Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-02",
-        "dateModified": "2024-02-02",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/ots-full-form#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/ots-full-form#service",
-        "name": "One Time Settlement (OTS) Guide",
-        "description": "Comprehensive guide on One Time Settlement (OTS) procedures and RBI guidelines.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1890"
-        }
       },
       {
         "@type": "FAQPage",
@@ -237,7 +211,6 @@ export default function OTSFullFormPage() {
                   { id: "eligibility-criteria", title: "Who can Apply?" },
                   { id: "benefits-of-ots", title: "Key Benefits" },
                   { id: "risks-and-drawbacks", title: "Risks to Consider" },
-                  { id: "sbi-samadhan", title: "SBI Rinn Samadhan" },
                   { id: "icici-hdfc-policy", title: "Private Bank Policies" },
                   { id: "ots-vs-normal-closure", title: "OTS vs Regular Closure" },
                   { id: "application-steps", title: "How to Apply Step-by-Step" },
@@ -297,12 +270,7 @@ export default function OTSFullFormPage() {
               <p>Lastly, there is the **Potential for Hidden Tactics**. Some agents might trick you into paying a 'partial amount' under the guise of an OTS, only to treat it as a regular EMI payment once the money is received. This is why we insist on never paying without a formal Sanction Letter on the bank's original letterhead. Without this legal document, your payment has no protection and might not result in the closure of your account.</p>
             </section>
 
-            <section id="sbi-samadhan" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-6">State Bank of India (SBI) Rinn Samadhan: A Case Study in OTS</h2>
-              <p>As India's largest lender, the State Bank of India's (SBI) OTS policies set the tone for the rest of the industry. Their flagship **Rinn Samadhan Scheme** for 2024-25 is a massive initiative designed to recover NPAs across agriculture, SME, and personal loan segments. The scheme is typically structured to offer deep waivers on interest and penalties for borrowers with outstanding amounts up to 20 lakhs. For those in the rural sector or small-scale industries, the waivers can be particularly generous, sometimes reaching up to 70% of the total dues.</p>
-              <p>The beauty of the SBI scheme is its standardized nature. It is board-approved and usually includes an 'Early Bird' incentive (an additional 5% to 10% waiver) if the entire settlement amount is paid within a very short window (e.g., 30 days). The application process is relatively simple, but requires precise documentation of the borrower's financial status. However, even with SBI, negotiation is possible for higher-value loans or complex cases involving multiple products. We have helped numerous SBI customers navigate the Rinn Samadhan portal and secure their NOCs in record time.</p>
-              <p>Understanding the timing of these schemes is crucial. SBI often launches these samadhan windows to coincide with the end of the financial year. If you are an SBI customer in default, waiting for the right scheme window can save you lakhs of rupees. Our team monitors these announcements daily to ensure our clients can jump on these opportunities at the very first moment.</p>
-            </section>
+            
 
             <section id="icici-hdfc-policy" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6">Private Sector Realities: OTS Policies at ICICI and HDFC Bank</h2>
@@ -364,7 +332,7 @@ export default function OTSFullFormPage() {
 
             <section id="professional-help" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-6 text-center italic">Why Professional Negotiation is Better than Self-Settlement</h2>
-              <p className="mb-8">Many borrowers try to negotiate their own OTS and end up with a poor deal or a cancelled agreement. Banks are powerful institutions with massive legal resources. Going up against them alone is like bringing a knife to a gunfight. At SettleLoans, we provide the 'Collective Bargaining Power' of thousands of clients. When we talk to a bank, they know they are dealing with professionals who understand their internal policies, their targets, and the RBI laws better than their own local agents do.</p>
+              <p className="mb-8">Many borrowers try to negotiate their own OTS and end up with a poor deal or a cancelled agreement. Banks are powerful institutions with massive legal resources. Going up against them alone is like bringing a knife to a gunfight. At SettleLoans, we bring professional negotiation experience to the table. When we talk to a bank, they know they are dealing with professionals who understand their internal policies, their targets, and the RBI laws better than their own local agents do.</p>
               <div className="grid md:grid-cols-3 gap-6 not-prose">
                 <div className="bg-blue-50 p-6 rounded-xl border border-blue-100 text-center">
                   <h3 className="font-black text-blue-700 mb-2">Higher Waivers</h3>

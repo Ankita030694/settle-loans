@@ -114,12 +114,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Debt Settlement Advocates in Kanpur",
           "item": "https://www.settleloans.in/personal-loan-settlement-kanpur"
         }
@@ -131,41 +125,16 @@ const jsonLdGraph = {
       "headline": "Debt Settlement Advocates in Kanpur: Industrial Debt Defense, Bank OTS & 40%–70% Relief",
       "description": "An exhaustive legal and financial guide for distressed leather exporters, factory workers, retail merchants, and salaried professionals in Kanpur. Learn Kanpur Nagar District Court dynamics, Section 171 banker lien protections, DLSA Lok Adalat settlement procedures, and how seasoned Kanpur advocates negotiate 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-kanpur.jpg",
-      "datePublished": "2026-08-28T12:00:00+05:30",
-      "dateModified": "2026-08-28T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-kanpur#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-kanpur#faq",
@@ -239,100 +208,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to provide a No Dues Certificate (NDC) post-settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must give you a zero-balance No Dues Certificate within 30 days. They must also update credit bureau records. If they delay, the bank must pay you ₹5,000 for each day of delay."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-kanpur#service",
-      "name": "SettleLoans - Debt Settlement Advocates in Kanpur & Legal Defense",
-      "description": "Premier debt settlement advisory, court notice defense, and DLSA Lok Adalat representation for leather exporters, factory workers, traders, and salaried professionals across Kanpur, Civil Lines, Panki, and Swaroop Nagar.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-kanpur",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-kanpur.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Mall Road, Civil Lines",
-        "addressLocality": "Kanpur",
-        "addressRegion": "Uttar Pradesh",
-        "postalCode": "208001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1720",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tariq Mansoor"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I run a leather unit in Jajmau. Cancelled export orders hurt my cash flow on a ₹22 Lakh loan. SettleLoans sent legal notices to the bank on Mall Road and represented me in Kanpur Nagar District Court. They secured a 65% OTS waiver with an authentic No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ramesh Chandra Gupta"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "My fabric business in General Ganj faced severe cash flow issues on three loans totaling ₹14 Lakhs. SettleLoans stopped all recovery harassment. They settled my debt through the DLSA Kanpur Nagar Lok Adalat with a 58% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikas Sachan"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "I work in Panki Industrial Area. Medical bills forced me to default on an ₹8.5 Lakh personal loan. SettleLoans protected my salary account under Section 171 rules. They negotiated a 50% waiver directly with the bank's Stressed Assets branch.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Neha Awasthi"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "An NBFC sent me a Section 25 PSSA notice in Civil Lines. SettleLoans drafted a strong legal hardship reply. We reached a 60% settlement. I paid via RTGS. And the bank issued my zero-balance closure letter in 20 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         }
       ]
@@ -345,7 +221,6 @@ const tocItems = [
   { id: "delinquency-aging-allahabad-hc-safeguards", title: "2. Delinquency Timeline & High Court Norms" },
   { id: "kanpur-nagar-court-notice-defense", title: "3. Kanpur Nagar Court & Section 138/25 Defense" },
   { id: "bankers-lien-section-171-salary-protection", title: "4. Section 171 Lien & Account Shielding" },
-  { id: "infographic-resolution-roadmap", title: "5. Visual Resolution Roadmap" },
   { id: "ots-haircut-mechanics-npv-benchmark", title: "6. OTS Haircut Mechanics & NPV Formula" },
   { id: "rbi-anti-harassment-kanpur-police-limits", title: "7. RBI Anti-Harassment & Police Limits" },
   { id: "kanpur-advocate-settlement-protocol", title: "8. 5-Step Zonal SARB Settlement Protocol" },
@@ -437,7 +312,7 @@ export default function Page() {
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-3.5 h-3.5 text-blue-400" />
-                <span>Updated: August 2026</span>
+                <span>Updated: 10 December 2026</span>
               </span>
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
@@ -515,7 +390,7 @@ export default function Page() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                    <span><strong>Mandatory ₹0 NDC within 30 Days:</strong> Under RBI Circular RBI/2023-24/60, banks must deliver a zero-balance NDC within 30 days. Delays cost them ₹5,000 per day.</span>
+                    <span><strong>Written ₹0 NDC:</strong> No RBI rule sets an NDC deadline for unsecured personal loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans). Insist on a written closure or NDC confirmation and check your credit report.</span>
                   </li>
                 </ul>
               </div>
@@ -782,9 +657,9 @@ export default function Page() {
                       5
                     </div>
                     <div>
-                      <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; Mandatory NDC Delivery</h3>
+                      <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; Written NDC</h3>
                       <p className="text-sm text-slate-600 leading-relaxed">
-                        We check the official bank sanction letter before you pay via RTGS. After payment, we ensure the bank delivers your zero-balance No Dues Certificate on time.
+                        We check the official bank sanction letter before you pay via RTGS. After payment, we follow up with the bank for your written zero-balance No Dues Certificate.
                       </p>
                     </div>
                   </div>
@@ -802,7 +677,7 @@ export default function Page() {
                   Never pay money based on phone calls or WhatsApp messages. A valid <strong>OTS Sanction Letter</strong> must come on official bank letterhead. It must show bank seals, officer codes, the exact agreed amount, a full loan closure clause. And a promise to issue your NDC.
                 </p>
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, the bank must give you the <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong> of settlement. If they delay, the bank must pay you <strong>₹5,000 per day</strong>. Once paid, credit bureaus update your status to &apos;Settled&apos. with ₹0 dues. You can rebuild your CIBIL score back to 750+ within 18 to 24 months with steady financial habits.
+                  <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within <strong>30 days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover <strong>No Dues Certificates (NDC)</strong> for unsecured personal loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report. Once paid, credit bureaus update your status to &apos;Settled&apos; with ₹0 dues. You can rebuild your CIBIL score back to 750+ within 18 to 24 months with steady financial habits.
                 </p>
               </section>
 
@@ -1006,7 +881,7 @@ export default function Page() {
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   <Link
-                    href="/sbi-personal-loan-settlement"
+                    href="/loan-settlement/sbi"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     SBI Personal Loan Settlement
@@ -1024,25 +899,25 @@ export default function Page() {
                     Bank of Baroda Settlement
                   </Link>
                   <Link
-                    href="/hdfc-personal-loan-settlement"
+                    href="/loan-settlement/hdfc-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     HDFC Loan Settlement
                   </Link>
                   <Link
-                    href="/icici-personal-loan-settlement"
+                    href="/loan-settlement/icici-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     ICICI Loan Settlement
                   </Link>
                   <Link
-                    href="/axis-bank-personal-loan-settlement"
+                    href="/loan-settlement/axis-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Axis Bank Loan Settlement
                   </Link>
                   <Link
-                    href="/bajaj-finance-personal-loan-settlement"
+                    href="/loan-settlement/bajaj-finance"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Bajaj Finance Settlement

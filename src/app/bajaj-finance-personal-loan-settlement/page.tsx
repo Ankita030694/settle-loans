@@ -79,7 +79,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "Bajaj Finance Personal Loan Settlement",
-          "item": "https://www.settleloans.in/bajaj-finance-personal-loan-settlement"
+          "item": "https://www.settleloans.in/loan-settlement/bajaj-finance"
         }
       ]
     },
@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Bajaj Finance Personal Loan Settlement: OTS Rules, Bounce Charges & Legal Defense",
       "description": "A comprehensive guide on negotiating One-Time Settlements (OTS) with Bajaj Finance Limited, navigating internal provisioning policies, halting NACH bounce fees, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/bajaj-finance-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-21T15:15:10+05:30",
-      "dateModified": "2026-08-21T15:15:10+05:30",
+      "datePublished": "2026-08-21",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bajaj-finance-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/bajaj-finance-personal-loan-settlement#service",
-      "name": "SettleLoans - Bajaj Finance Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial talks advisory for settling defaulted Bajaj Finance personal loans, flexi loans, and EMI cards under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/bajaj-finance-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/bajaj-finance-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vivek Sharma"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "I had a Bajaj Finance Flexi personal loan of ₹9.2 Lakhs that defaulted after a sudden salary cut and medical crisis. Bajaj recovery agents were calling my office and levying continuous NACH bounce fees. SettleLoans stepped in, issued a legal cease-and-desist, stopped unapproved NACH debits, and negotiated an official OTS sanction of ₹3.9 Lakhs directly with Bajaj Zonal Credit Committee. Received the stamped settlement letter and ₹0 NDC within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Sengupta"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "My Bajaj Finserv personal loan and EMI card dues accumulated to ₹6.8 Lakhs due to repeated NACH bounce penalties and high penal interest. SettleLoans structured my hardship records, halted further bank presentation fees, and secured an authorized 55% haircut directly from Bajaj Stressed Assets desk. The entire settlement was executed through official bank channels with zero hassle.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pradeep Deshmukh"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "After defaulting on my Bajaj loan for 5 months, I received a legal notice under Section 25 of the Payment and Settlement Systems Act for NACH bounce. SettleLoans drafted a formal legal reply, represented my case before the conciliation panel, and settled the ₹5.5 Lakhs loan for ₹2.4 Lakhs with all legal cases formally withdrawn.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohit Kulkarni"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Outstanding support against aggressive collection calls. SettleLoans established formal notice with the Bajaj Principal Nodal Officer, enforced RBI recovery rules, and helped me close my unsecured personal loan smoothly with an authentic stamped OTS letter and 50% principal reduction.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -285,26 +179,12 @@ const jsonLdGraph = {
           "name": "How long does Bajaj Finance take to issue the No Dues Certificate (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Bajaj Finance is legally required to issue a formal No Dues Certificate (NDC) and update credit bureaus within 30 calendar days of receiving final payment. If the lender fails to issue the NDC within 30 days, it must pay statutory relief of ₹5,000 for each day of delay to the borrower."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask Bajaj Finance to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

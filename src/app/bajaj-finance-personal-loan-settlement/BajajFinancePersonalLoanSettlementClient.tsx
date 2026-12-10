@@ -131,7 +131,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
       question: "What percentage of debt waiver or haircut can you realistically negotiate on a Bajaj Finance personal loan?",
       answer: (
         <p>
-          On unsecured personal loans and Flexi facilities, Bajaj Finance typically approves debt waivers between <strong>40% and 65%</strong> of total book dues. The achievable haircut depends on delinquency aging and balance-sheet provisioning. Accounts overdue beyond 180 days (Doubtful or Loss status) qualify for maximum discounts (55% to 65%), along with 100% waiver of bounce penalties and penal interest.
+          On unsecured personal loans and Flexi facilities, Bajaj Finance typically approves debt waivers between <strong>40% and 65%</strong> of total book dues. The achievable haircut depends on delinquency aging and balance-sheet provisioning. Accounts overdue beyond 180 days (Doubtful or Loss status) may be offered larger discounts, sometimes with a waiver of bounce penalties and penal interest; nothing is guaranteed.
         </p>
       )
     },
@@ -187,7 +187,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
       question: "How long does Bajaj Finance take to issue the No Dues Certificate (NDC) after settlement?",
       answer: (
         <p>
-          Under <strong>RBI Circular RBI/2023-24/60</strong>, Bajaj Finance is legally required to issue a formal No Dues Certificate (NDC) and update credit bureaus within <strong>30 calendar days</strong> of receiving final payment. If the lender fails to issue the NDC within 30 days, it must pay statutory relief of <strong>₹5,000 for each day of delay</strong> directly to the borrower.
+          For an unsecured personal loan, there is <strong>no RBI-mandated timeline</strong> for Bajaj Finance to issue a No Dues Certificate (NDC). Insist on a written settlement letter before paying, ask for a written closure confirmation or NDC after the final payment, and check your credit report to confirm the account is updated. RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans.
         </p>
       )
     }
@@ -256,7 +256,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Defaulted on a Bajaj Finserv personal loan, Flexi loan, or EMI card? Learn how to stop aggressive recovery calls, halt compounding NACH bounce charges, and negotiate up to 60% legal debt waiver under RBI compromise frameworks.
+            Defaulted on a Bajaj Finserv personal loan, Flexi loan, or EMI card? Learn how to stop aggressive recovery calls, halt compounding NACH bounce charges, and negotiate a legal debt waiver under RBI compromise frameworks.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -267,7 +267,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -694,7 +694,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
                     Direct Account Payment &amp; Securing ₹0 NDC
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the settlement sum directly into your official Bajaj Finance loan account through RTGS/NEFT. Under RBI Circular RBI/2023-24/60, Bajaj Finance must issue a No Dues Certificate within 30 calendar days.
+                    Remit the settlement sum directly into your official Bajaj Finance loan account through RTGS/NEFT. There is no RBI-mandated No Dues Certificate timeline for unsecured loans, so get a written closure confirmation or NDC from Bajaj Finance and check your credit report.
                   </p>
                 </div>
               </div>
@@ -780,7 +780,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
                 Borrowers must carefully verify the OTS sanction letter. Ensure it is printed on official Bajaj Finance Limited letterhead. The document must show the Corporate Identification Number (CIN) and the Pune registered office address. It must also feature a unique proposal reference number and the authorized officer&apos;s signature with employee ID.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                The letter must explicitly declare that upon payment of the agreed sum, the account is fully discharged with zero further liability. Under RBI Circular RBI/2023-24/60, Bajaj Finance must deliver the No Dues Certificate (NDC) and cancel all security mandates within 30 days, or pay mandatory statutory relief of ₹5,000 per day of delay.
+                The letter must explicitly declare that upon payment of the agreed sum, the account is fully discharged with zero further liability. Ask in writing for the No Dues Certificate (NDC) and the cancellation of all NACH and security mandates. For unsecured loans there is no RBI-mandated NDC timeline (RBI Circular RBI/2023-24/60 covers only the return of original property documents on secured loans).
               </p>
             </section>
 
@@ -894,7 +894,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on NBFC Harassment, Excessive Bounce Fees &amp; NDC Delays
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1005,7 +1005,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ successful debt compromise talks across Bajaj Finance, HDFC Bank, SBI, and ICICI Bank. He specializes in NBFC recovery dispute defense, SARB conciliation, and borrower protection under RBI Master Directions.
+                Ashish has led debt compromise talks across Bajaj Finance, HDFC Bank, SBI, and ICICI Bank. He specializes in NBFC recovery dispute defense, SARB conciliation, and borrower protection under RBI Master Directions.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1035,7 +1035,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
                 Facing Bajaj Finance Loan Default?
               </div>
               <p className="text-xs text-white/90 leading-relaxed mb-5">
-                Stop aggressive recovery calls and multiple NACH bounce fees today. Let our seasoned advocates audit your default bucket, draft your formal OTS proposal, and secure an official stamped Bajaj Finance settlement letter.
+                Stop aggressive recovery calls and multiple NACH bounce fees today. Let our seasoned advocates audit your default bucket, draft your formal OTS proposal, and seek a signed, stamped settlement letter from Bajaj Finance.
               </p>
               <Link
                 href="/contact"
@@ -1073,7 +1073,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC:</strong> Complete end-to-end tracking until your formal No Dues Certificate is delivered and CIBIL status is updated.
+                    <strong>NDC follow-up:</strong> End-to-end tracking of your No Dues Certificate request and CIBIL status update after the final payment.
                   </span>
                 </li>
               </ul>

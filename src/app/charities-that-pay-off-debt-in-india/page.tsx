@@ -47,48 +47,11 @@ export default function CharitiesDebtReliefPage() {
         "@id": "https://www.settleloans.in/charities-that-pay-off-debt-in-india#article",
         "headline": "Charities That Pay Off Debt in India: A Path to Financial Freedom",
         "description": "Discover various NGOs, charities, and religious bodies that offer debt relief and financial counseling in India for those in distress.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-26",
-        "dateModified": "2024-02-26",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-26",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/charities-that-pay-off-debt-in-india#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/charities-that-pay-off-debt-in-india#product",
-        "name": "Debt Relief Information Services",
-        "description": "Comprehensive guide to charities and NGOs providing debt relief in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Priya M." },
-            "datePublished": "2024-02-05",
-            "reviewBody": "The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -247,7 +210,6 @@ export default function CharitiesDebtReliefPage() {
                 { id: "legal-protections", title: "Your Legal Protections" },
                 { id: "financial-literacy", title: "The Path to Literacy" },
                 { id: "settleloans-role", title: "How We Support You" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "rebuilding-life", title: "Rebuilding After Debt" },
                 { id: "faqs", title: "Common Questions" }
               ]}
@@ -256,6 +218,10 @@ export default function CharitiesDebtReliefPage() {
 
           {/* Middle Column: Main Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Very few charities in India pay off bank loans or credit card debt directly. NGOs such as Moneylife Foundation and credit counselling centres mainly offer free counselling, interest-free microcredit to replace moneylender debt, and livelihood support. For bank or NBFC loans, the realistic routes are restructuring or a negotiated settlement with the lender, and no one can guarantee the outcome.</p>
+            </div>
 
             <section id="empathetic-opening" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -418,7 +384,7 @@ export default function CharitiesDebtReliefPage() {
                 <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
                   <h3 className="text-2xl font-bold text-[#1F5EFF] mb-4">Abhay Credit Counselling Centre</h3>
                   <p className="mb-4">
-                    Established by ICICI Bank as a CSR initiative, Abhay was one of the first major credit counseling centers in India. Their goal is to provide financially distressed individuals with the tools and strategies needed to cope with debt. They function with the understanding that a borrower's mental health is just as important as their financial health.
+                    Set up by Bank of India in 2005, Abhay was one of the first credit counselling centres in India. Their goal is to provide financially distressed individuals with the tools and strategies needed to cope with debt. They function with the understanding that a borrower's mental health is just as important as their financial health.
                   </p>
                   <p className="mb-4">
                     The counselors at Abhay work with you to create a realistic budget and a debt repayment plan. They act as a neutral party that helps you understand the technicalities of loan settlement and how to approach your bank for a compromise. Their services are free and open to anyone, not just ICICI customers. They have centers in several major cities across India, making face-to-face counseling accessible.
@@ -599,7 +565,7 @@ export default function CharitiesDebtReliefPage() {
                     Lenders cannot contact your friends, neighbors, or workplace to shame you about your debt. Your financial situation is a private matter between you and the institution.
                   </p>
                   <p className="text-sm text-gray-600 leading-relaxed">
-                    Social media shaming or 'circulating your photo' in local groups is a serious offense. You can file a police complaint (FIR) under relevant sections of the IPC if this happens.
+                    Social media shaming or 'circulating your photo' in local groups is a serious offense. You can file a police complaint (FIR) under the relevant provisions of the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC from 1 July 2024, if this happens.
                   </p>
                 </div>
               </div>
@@ -647,7 +613,7 @@ export default function CharitiesDebtReliefPage() {
               <div className="bg-[#2E2E2E] text-white p-8 rounded-2xl mb-8">
                 <h3 className="text-2xl font-bold mb-4">Our Commitment to You</h3>
                 <p className="mb-4 opacity-80">
-                  When you partner with us, we take over the heavy lifting. We handle the aggressive calls, we reply to the legal notices, and most importantly, we use our years of experience to negotiate a legal settlement that can save you 40% to 70% of what you owe. We act as your buffer against the aggressive tactics of recovery agents.
+                  When you partner with us, we take over the heavy lifting. We handle the aggressive calls, we reply to the legal notices, and most importantly, we use our years of experience to negotiate a legal settlement. The amount you save depends on the lender and your case, and nothing is guaranteed. We act as your buffer against the aggressive tactics of recovery agents.
                 </p>
                 <ul className="space-y-3 text-sm opacity-90">
                   <li className="flex items-center gap-2">✓ Comprehensive analysis of your entire loan portfolio to identify the best settlement candidates.</li>
@@ -662,58 +628,7 @@ export default function CharitiesDebtReliefPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="rebuilding-life" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Rebuilding Your Life After Debt</h2>
@@ -790,7 +705,7 @@ export default function CharitiesDebtReliefPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Talk to us about realistic options for getting back on track.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

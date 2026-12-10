@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Debt Settlement Services in Raipur Chhattisgarh: Legal Protection, Lok Adalat Representation & RBI OTS Debt Relief",
       "description": "A comprehensive regulatory, civil, and financial roadmap for salaried professionals, wholesale merchants, and MSME industrial manufacturers navigating unsecured debt settlement in Raipur, Bhilai, and Chhattisgarh. Covers RBI compromise settlement circulars, District Court JMFC defenses, DLSA Lok Adalat awards, and 45%–65% principal haircuts.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-raipur.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-raipur#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-raipur#service",
-      "name": "SettleLoans - Debt Settlement Services in Raipur Chhattisgarh",
-      "description": "Specialized legal debt defense and financial settlement advisory for salaried executives, wholesale traders, MSME manufacturing unit owners, and retail borrowers dealing with personal loan, credit card, and business credit default in Raipur, Bhilai, and Bilaspur.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-raipur",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-raipur.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Pandri Commercial Complex, Main Road",
-        "addressLocality": "Raipur",
-        "addressRegion": "Chhattisgarh",
-        "postalCode": "492004",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1780",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Mahendra Agrawal"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Rolling mill payment delays left me with ₹32 Lakhs in debt in Urla Industrial Area. SettleLoans advocates sent legal notices under the RBI Fair Practices Code. They stopped factory visits. They negotiated a ₹13.8 Lakhs settlement with bank sanction letters and a zero-balance NDC.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priya Sahu"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Medical bills led to ₹11.5 Lakhs in credit card and personal loan dues. SettleLoans stepped in when recovery agents called my office. They halted NACH bounce fees. They secured a 54% principal waiver directly with the bank zonal committee.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Dewangan"
-          },
-          "datePublished": "2026-05-12",
-          "reviewBody": "Our Bhilai workshop faced a Section 25 PSSA summons over a ₹19 Lakhs business loan. SettleLoans represented us at Raipur District Court. They referred the matter to DLSA Lok Adalat and secured a binding settlement for ₹8.2 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Amit Tiwari"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "Clinic expansion in Devendra Nagar led to ₹14 Lakhs in unpaid loans during a slowdown. SettleLoans audited my accounts. They showed proof of financial hardship and ended collection calls. They closed my loans at ₹6.1 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -307,34 +201,20 @@ const jsonLdGraph = {
           "name": "What forensic checks are necessary to verify an authentic bank OTS settlement letter in Raipur?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Before paying, your lawyer verifies key details in the OTS sanction letter. It must be on official bank letterhead with correct loan numbers and names. It must state the exact payment amount and due dates. It must confirm the withdrawal of court cases and promise a zero-balance NDC within 30 days under RBI rules."
+            "text": "Before paying, your lawyer verifies key details in the OTS sanction letter. It must be on official bank letterhead with correct loan numbers and names. It must state the exact payment amount and due dates. It must confirm the withdrawal of court cases and promise a zero-balance NDC in writing (RBI rules set no NDC timeline for unsecured loans)."
           }
         },
         {
           "@type": "Question",
-          "name": "What statutory recourse is available if a bank in Raipur fails to deliver the No Dues Certificate within 30 days?",
+          "name": "What can you do if a bank in Raipur delays your No Dues Certificate after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of payment. They must also update credit bureaus. If the lender delays without a valid reason, it must pay you payout of ₹5,000 per day."
+            "text": "No RBI rule sets a No Dues Certificate timeline for unsecured personal loans. RBI Circular RBI/2023-24/60 only covers the return of original property documents on secured loans (within 30 days, with ₹5,000 per day for lender-caused delay). If your NDC is delayed, write to the lender's grievance officer with your settlement letter and payment proof; if it is not resolved within 30 days, complain to the RBI Ombudsman at cms.rbi.org.in, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -342,7 +222,6 @@ export default function PersonalLoanSettlementRaipurPage() {
   const tocItems = [
     { id: 'raipur-debt-landscape', title: '1. Raipur Commercial Hub & Debt Distress' },
     { id: 'delinquency-timeline-npa-raipur', title: '2. Delinquency Timeline & Ind AS 109 NPA' },
-    { id: 'anti-harassment-nach-protection', title: '3. Stopping Harassment & NACH Sweeps' },
     { id: 'rbi-ots-npv-valuation', title: '4. RBI OTS Rules & NPV Recovery Math' },
     { id: 'infographic-resolution-blueprint', title: '5. Visual Resolution Blueprint' },
     { id: 'local-court-defense-raipur', title: '6. Raipur District Court & JMFC Defense' },
@@ -389,11 +268,11 @@ export default function PersonalLoanSettlementRaipurPage() {
     },
     {
       question: "What forensic checks are necessary to verify an authentic bank OTS settlement letter in Raipur?",
-      answer: "Before paying, your lawyer verifies key details in the OTS sanction letter. It must be on official bank letterhead with correct loan numbers and names. It must state the exact payment amount and due dates. It must confirm the withdrawal of court cases and promise a zero-balance NDC within 30 days under RBI rules."
+      answer: "Before paying, your lawyer verifies key details in the OTS sanction letter. It must be on official bank letterhead with correct loan numbers and names. It must state the exact payment amount and due dates. It must confirm the withdrawal of court cases and promise a zero-balance NDC in writing (RBI rules set no NDC timeline for unsecured loans)."
     },
     {
-      question: "What statutory recourse is available if a bank in Raipur fails to deliver the No Dues Certificate within 30 days?",
-      answer: "Under RBI Circular RBI/2023-24/60, lenders must issue your No Dues Certificate within 30 days of payment. They must also update credit bureaus. If the lender delays without a valid reason, it must pay you compensation of ₹5,000 per day."
+      question: "What can you do if a bank in Raipur delays your No Dues Certificate after settlement?",
+      answer: "No RBI rule sets a No Dues Certificate timeline for unsecured personal loans. RBI Circular RBI/2023-24/60 only covers the return of original property documents on secured loans (within 30 days, with ₹5,000 per day for lender-caused delay). If your NDC is delayed, write to the lender's grievance officer with your settlement letter and payment proof; if it is not resolved within 30 days, complain to the RBI Ombudsman at cms.rbi.org.in, and check your credit report."
     }
   ];
 
@@ -474,7 +353,7 @@ export default function PersonalLoanSettlementRaipurPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -552,7 +431,7 @@ export default function PersonalLoanSettlementRaipurPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Guaranteed ₹0 NDC:</strong> Under RBI Circular RBI/2023-24/60, banks must deliver your No Dues Certificate in 30 days or pay ₹5,000 daily fines.</span>
+                  <span><strong>Written ₹0 NDC:</strong> No RBI rule sets an NDC timeline for unsecured loans, so get a written settlement letter and closure/NDC confirmation, then check your CIBIL report.</span>
                 </li>
               </ul>
             </div>
@@ -898,17 +777,17 @@ export default function PersonalLoanSettlementRaipurPage() {
                     Direct Remittance &amp; ₹0 NDC Enforcement
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    You pay the settlement sum directly to your loan account via RTGS/NEFT. We secure your zero-balance No Dues Certificate within 30 days.
+                    You pay the settlement sum directly to your loan account via RTGS/NEFT. We follow up until your zero-balance No Dues Certificate is issued.
                   </p>
                 </div>
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Commitment */}
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Forensics &amp; NDC Mandate</span>
+                <span>9. Sanction Letter Forensics &amp; NDC Commitment</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Sanction Letter Audit &amp; NDC in Raipur</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
@@ -921,7 +800,7 @@ export default function PersonalLoanSettlementRaipurPage() {
                 <li><strong>Legal Case Withdrawal Clause:</strong> The letter must confirm the withdrawal of all court cases upon payment.</li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under RBI Circular RBI/2023-24/60, banks must issue your NDC within 30 days. Any delay brings a penalty of ₹5,000 per day payable to you.
+                The letter should also commit to issuing your NDC after payment. No RBI rule fixes that timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers only the return of property documents on secured loans), so get it in writing.
               </p>
             </section>
 
@@ -1073,7 +952,7 @@ export default function PersonalLoanSettlementRaipurPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Recovery Harassment &amp. Excessive NACH Charges
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Recovery Harassment &amp; Excessive NACH Charges
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1266,7 +1145,7 @@ export default function PersonalLoanSettlementRaipurPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed Zero-Balance NDC:</strong> We track your case until you receive your No Dues Certificate and CIBIL updates.
+                    <strong>Zero-Balance NDC Follow-up:</strong> We track your case until you receive your No Dues Certificate and CIBIL updates.
                   </span>
                 </li>
               </ul>

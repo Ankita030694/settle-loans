@@ -47,48 +47,11 @@ export default function LoanSettlementMedicalEmergencyPage() {
         "@id": "https://www.settleloans.in/loan-settlement-during-medical-emergency#article",
         "headline": "How to Handle Loan Settlement During a Medical Emergency in India",
         "description": "Discover the legal protections and financial strategies available to Indians struggle with loan EMIs during a health crisis.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-28",
-        "dateModified": "2024-03-28",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-during-medical-emergency#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-during-medical-emergency#product",
-        "name": "Medical Hardship Loan Resolution Services",
-        "description": "Professional assistance for settling bank and NBFC loans during genuine medical emergencies.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1540"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karthik R." },
-            "datePublished": "2024-01-12",
-            "reviewBody": "When my mother was in the ICU, the banks would not stop calling. SettleLoans stepped in and handled everything. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepa S." },
-            "datePublished": "2024-02-20",
-            "reviewBody": "The team understood my pain. They negotiated a settlement that saved my family's dignity during a heart surgery crisis.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -190,15 +153,7 @@ export default function LoanSettlementMedicalEmergencyPage() {
     { id: "stopping-harassment", title: "Ending Collection Calls" },
     { id: "pf-withdrawal", title: "Using PF for Relief" },
     { id: "life-after-settlement", title: "Rebuilding Your Future" },
-    { id: "success-stories", title: "Real Life Victories" },
     { id: "faqs", title: "Common Questions" }
-  ];
-
-  const reviews = [
-    { name: "Vikram S.", loc: "Ahmedabad", outcome: "Settled for 55% less", story: "When my father was in the ICU, the bank calls were driving me crazy. SettleLoans stepped in and fixed everything. I finally got my peace of mind back." },
-    { name: "Priya M.", loc: "Chennai", outcome: "Debt Free in 6 Months", story: "My cancer treatment drained everything. The team at SettleLoans negotiated with three banks on my behalf and saved me from a total collapse." },
-    { name: "Rajesh K.", loc: "Delhi", outcome: "Reduced to 40%", story: "A sudden heart surgery left us broke. These experts knew exactly how to talk to the bank. They are like family to us now." },
-    { name: "Sunita D.", loc: "Pune", outcome: "Full Legal Protection", story: "I was terrified of the recovery agents at my door. SettleLoans stopped them in one day. Thank you for your kindness." }
   ];
 
   return (
@@ -249,6 +204,10 @@ export default function LoanSettlementMedicalEmergencyPage() {
 
           {/* Middle Column: Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[#2E2E2E]">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Yes, you can ask. Lenders are not required to waive a loan because of illness, but you can request restructuring (an EMI holiday or a longer tenure) if you expect to recover, or a one-time settlement if your earning capacity is lost. Support the request with hospital records, bills and income proof, and get any settlement terms in writing before you pay.</p>
+            </div>
 
             <section id="introduction" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-5xl font-black mb-8 leading-tight">
@@ -390,7 +349,7 @@ export default function LoanSettlementMedicalEmergencyPage() {
             <section id="stopping-harassment" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black mb-8">Stopping the Harassment: Your Legal Shield</h2>
               <p className="text-lg leading-relaxed mb-6">
-                When a recovery agent calls you while you are in the hospital, it is more than just an annoyance; it is a violation of the RBI's guidance on ethical debt recovery. Our team at SettleLoans takes this very seriously. We act as your official legal representatives. Once you authorize us, the banks are legally required to talk to us, not you. 
+                When a recovery agent calls you while you are in the hospital, it is more than just an annoyance; it is a violation of the RBI's guidance on ethical debt recovery. Our team at SettleLoans takes this very seriously. Our in-house advocates can act as your authorised representatives. Once you authorize us, we write to the banks asking them to route communication through us. 
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 This 'Shield Effect' is often the most reported benefit of our service. It allows the borrower to sleep at night, knowing that a professional team is handling the aggressive banks. We use the RBI Guidelines as our primary weapon to ensure the harassment stops immediately.
@@ -421,29 +380,7 @@ export default function LoanSettlementMedicalEmergencyPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black mb-12 text-center">Real Stories of Financial Freedom</h2>
-              <div className="grid md:grid-cols-1 gap-6">
-                {reviews.map((review, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-4 text-xl">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-lg">{review.name}</h3>
-                        <p className="text-sm text-gray-500">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter inline-block">
-                      <span className="text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-gray-600 italic leading-relaxed text-lg">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black mb-8">Frequently Asked Questions</h2>

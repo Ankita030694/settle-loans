@@ -124,120 +124,14 @@ const jsonLdGraph = {
       "headline": "Does SARFAESI Act Apply to Personal Loans? Section 13(2) Rules, Home Seizure Reality & Unsecured Debt Rights",
       "description": "An exhaustive statutory analysis proving why the SARFAESI Act of 2002 applies strictly to secured assets and registered mortgages, rendering recovery agent Section 13(2) home eviction threats against unsecured personal loan borrowers completely illegal.",
       "image": "https://www.settleloans.in/images/infographics/sarfaesi-act-rules-personal-loan-exemption.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/sarfaesi-act-rules-personal-loan-exemption#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/sarfaesi-act-rules-personal-loan-exemption#service",
-      "name": "SettleLoans - Debt Defense & SARFAESI Legal Advisory",
-      "description": "Professional debt resolution, banking dispute advocacy, and legal protection services for borrowers facing illegal recovery threats, fake SARFAESI notices, and unmanageable unsecured loan defaults.",
-      "url": "https://www.settleloans.in/sarfaesi-act-rules-personal-loan-exemption",
-      "image": "https://www.settleloans.in/images/infographics/sarfaesi-act-rules-personal-loan-exemption.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2830",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Sundaram"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Recovery agents from a private bank sent a fabricated Section 13(2) SARFAESI notice threatening to auction my family flat for a ₹7 Lakhs personal loan default. SettleLoans advocates immediately intervened, served a formal cease-and-desist citing Section 31 of the SARFAESI Act, and forced the bank to negotiate an authentic 52% OTS settlement with zero harassment.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-07-04",
-          "reviewBody": "I was having sleepless nights because collection callers told my elderly parents that police and bank officers would take physical possession of our home under SARFAESI. The legal experts at SettleLoans explained the exact law and took over communications. They eliminated the fear and secured an official loan closure letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Tanmay Ghosh"
-          },
-          "datePublished": "2026-05-11",
-          "reviewBody": "Exceptional legal acumen. SettleLoans demonstrated how an unsecured personal loan has zero security interest registered with CERSAI. Once the bank realized we had competent advocate representation, their legal cell stopped the intimidation and sanctioned an affordable three-installment OTS plan.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Pillai"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "The detailed explanation of SARFAESI non-applicability gave me the confidence to face aggressive NBFC recovery tactics. SettleLoans handled the entire negotiation process, reduced my total card debt from ₹12 Lakhs to ₹4.9 Lakhs, and delivered an authentic No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -325,21 +219,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -433,7 +313,7 @@ export default function SarfaesiActRulesPersonalLoanExemptionPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -797,16 +677,16 @@ export default function SarfaesiActRulesPersonalLoanExemptionPage() {
                 8. Loan Closure Protocols: RBI NDC Mandate &amp; CIBIL Rehabilitation
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Settlement completion requires formal legal closure. Under <strong>RBI Circular RBI/2023-24/60</strong>, banks and NBFCs must issue a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and update credit bureaus within <strong>30 calendar days</strong> of final payment.
+                Settlement completion requires formal legal closure. Insist on a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and check that credit bureaus are updated. <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) sets a <strong>30-day</strong> deadline, with ₹5,000 per day compensation for lender-caused delay, only for returning original property documents on secured loans; no RBI rule sets an NDC deadline for unsecured personal loans.
               </p>
 
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Statutory Compensation for Delayed NDC Delivery</span>
+                  <span>Statutory Compensation for Delayed Property Documents</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  If a lender fails to issue the NDC or update bureau records within 30 days without justification, it must pay the borrower statutory compensation of <strong>₹5,000 per day of delay</strong> under RBI mandates.
+                  If a lender delays returning original property documents on a secured loan beyond 30 days for reasons attributable to it, RBI Circular RBI/2023-24/60 requires it to pay the borrower <strong>₹5,000 per day of delay</strong>. This compensation rule does not apply to NDCs on unsecured personal loans.
                 </p>
               </div>
 

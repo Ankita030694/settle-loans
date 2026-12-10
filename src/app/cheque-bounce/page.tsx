@@ -77,53 +77,14 @@ export default function ChequeBouncePage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/cheque-bounce#service",
-        "name": "Cheque Bounce Legal Defense",
-        "description": "Expert legal representation and settlement services for Section 138 NI Act cases. We handle notice replies, court representation, and out-of-court settlements.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram Singh" },
-            "datePublished": "2024-02-20",
-            "reviewBody": "I was terrified when I got the court summons. SettleLoans handled the bail and mediation. We settled the matter for the principal amount only. Great legal support!",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/cheque-bounce#article",
         "headline": "Cheque Bounce (Section 138) Law in India: The Complete Guide",
         "description": "How to handle Section 138 cases, understand legal consequences, and find paths to settlement.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-15",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/cheque-bounce#webpage" }
       },
       {
@@ -296,7 +257,7 @@ export default function ChequeBouncePage() {
               { id: "introduction", title: "Section 138 Overview" },
               { id: "ingredients", title: "Key Ingredients" },
               { id: "consequences", title: "Jail & Penalties" },
-              { id: "ipc-comparison", title: "Sec 138 vs 420 IPC" },
+              { id: "ipc-comparison", title: "Sec 138 vs 318(4) BNS (formerly 420 IPC)" },
               { id: "bail-process", title: "Bail Process" },
               { id: "process-steps", title: "Step-by-Step Procedure" },
               { id: "defenses", title: "Valid Defenses" },
@@ -389,13 +350,13 @@ export default function ChequeBouncePage() {
             </div>
           </section>
 
-           {/* NEW SECTION: Sec 138 vs 420 IPC */}
+           {/* NEW SECTION: Sec 138 vs 318(4) BNS (formerly 420 IPC) */}
            <section id="ipc-comparison" className="scroll-mt-32 mb-16">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 flex items-center">
-               <FontAwesomeIcon icon={faScaleUnbalanced} className="mr-4 w-12 h-12 text-[#1F5EFF]" /> Criminal Breach: Sec 138 vs 420 IPC
+               <FontAwesomeIcon icon={faScaleUnbalanced} className="mr-4 w-12 h-12 text-[#1F5EFF]" /> Criminal Breach: Sec 138 vs Sec 318(4) BNS (formerly 420 IPC)
             </h2>
             <p className="mb-6 leading-relaxed">
-               Many borrowers are threatened with "Cheating" cases (Section 420 IPC) by recovery agents. It is crucial to understand that a simple cheque bounce due to lack of funds is <strong>NOT Cheating</strong>.
+               Many borrowers are threatened with "Cheating" cases (Section 318(4) BNS (formerly Section 420 IPC)) by recovery agents. It is crucial to understand that a simple cheque bounce due to lack of funds is <strong>NOT Cheating</strong>.
             </p>
             <div className="overflow-x-auto">
                <table className="min-w-full text-sm text-left text-[#2E2E2E] bg-white border border-[#DEDEDE] shadow-sm rounded-lg overflow-hidden">
@@ -403,7 +364,7 @@ export default function ChequeBouncePage() {
                        <tr>
                            <th className="px-6 py-4">Feature</th>
                            <th className="px-6 py-4 bg-orange-50 text-orange-900">Section 138 NI Act</th>
-                           <th className="px-6 py-4 bg-red-50 text-red-900">Section 420 IPC (Cheating)</th>
+                           <th className="px-6 py-4 bg-red-50 text-red-900">Section 318(4) BNS (formerly Section 420 IPC) (Cheating)</th>
                        </tr>
                    </thead>
                    <tbody className="divide-y divide-[#DEDEDE]">
@@ -537,7 +498,7 @@ export default function ChequeBouncePage() {
             
             <h3 className="text-xl font-black text-gray-900 mb-4">What happens if you don't pay this 20%?</h3>
             <ul className="list-disc list-inside space-y-3 text-gray-700">
-                <li>The amount can be recovered exclusively as a fine under CrPC Section 421.</li>
+                <li>The amount can be recovered as a fine under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 421 CrPC).</li>
                 <li>Assets can be attached to recover this amount.</li>
                 <li>However, if you are acquitted later, the complainant must return this money with interest.</li>
             </ul>
@@ -666,7 +627,7 @@ export default function ChequeBouncePage() {
                            <tr className="bg-gray-50">
                                <td className="px-6 py-4 font-black text-[#2E2E2E]">Outcome</td>
                                <td className="px-6 py-4">Win or Jail/Fine</td>
-                               <td className="px-6 py-4">Guaranteed Closure</td>
+                               <td className="px-6 py-4">Closure on Agreed Terms</td>
                            </tr>
                            <tr className="bg-white">
                                <td className="px-6 py-4 font-black text-[#2E2E2E]">Cost</td>
@@ -762,36 +723,7 @@ export default function ChequeBouncePage() {
            </section>
 
            {/* Case Studies */}
-           <section id="case-studies" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black text-[#2E2E2E] mb-8 text-center">Real Cases Handled</h2>
-              <div className="space-y-8">
-                 <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm relative">
-                     <div className="absolute top-0 right-0 bg-[#1F5EFF]/10 text-[#1F5EFF] px-4 py-2 rounded-bl-xl rounded-tr-xl text-sm font-black">
-                         Acquitted
-                     </div>
-                     <h3 className="text-xl font-black text-[#2E2E2E] mb-4">Case: The Security Cheque Defense</h3>
-                     <p className="text-[var(--color-text-body)] mb-4">
-                         <strong>Scenario:</strong> Client had given 5 blank cheques in 2018 for a 2L loan. Loan was repaid in 2020. In 2023, lender deposited a cheque for 10L.
-                     </p>
-                     <p className="text-sm text-[var(--color-text-body)] bg-gray-50 p-3 rounded border border-gray-100">
-                         <strong>Outcome:</strong> We proved via bank statements that the original loan was cleared. We argued the cheque was a "Security Instrument" and not for a legally enforceable debt of 10L. Court dismissed the case.
-                     </p>
-                 </div>
-                 
-                 <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm relative">
-                     <div className="absolute top-0 right-0 bg-[#1F5EFF]/10 text-[#1F5EFF] px-4 py-2 rounded-bl-xl rounded-tr-xl text-sm font-black">
-                         Settled in Mediation
-                     </div>
-                     <h3 className="text-xl font-black text-[#2E2E2E] mb-4">Case: Business Loss & Settlement</h3>
-                     <p className="text-[var(--color-text-body)] mb-4">
-                         <strong>Scenario:</strong> Client defaulted on vendor payment of 15L due to Covid. Vendor filed Sec 138.
-                     </p>
-                     <p className="text-sm text-[var(--color-text-body)] bg-gray-50 p-3 rounded border border-gray-100">
-                         <strong>Outcome:</strong> Instead of fighting (since debt was real), we requested mediation. Settled for 11L (Principal only) to be paid in 6 installments. Case withdrawn.
-                     </p>
-                 </div>
-              </div>
-           </section>
+           
 
            {/* NEW SECTION: Judgments */}
            <section id="judgments" className="scroll-mt-32 mb-16">
@@ -899,7 +831,7 @@ export default function ChequeBouncePage() {
                },
                {
                    q: "I have multiple bounced cheques for the same loan. How many cases?",
-                   a: "The lender can file a separate case for EACH bounced cheque. This means you might have to attend 5 different cases for 5 cheques. However, you can file an application to 'club' all cases together if they are between the same parties and part of the same transaction (Section 219 CrPC)."
+                   a: "The lender can file a separate case for EACH bounced cheque. This means you might have to attend 5 different cases for 5 cheques. However, you can file an application to 'club' all cases together if they are between the same parties and part of the same transaction (the corresponding provision of the BNSS, formerly Section 219 CrPC)."
                },
                {
                    q: "Can a housewife or student be sued for cheque bounce?",

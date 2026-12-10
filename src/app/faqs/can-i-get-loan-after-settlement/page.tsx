@@ -53,20 +53,10 @@ export default function LoanAfterSettlementPage() {
         "@id": "https://www.settleloans.in/faqs/can-i-get-loan-after-settlement#article",
         "headline": "Can I Get a Loan After Settlement? A Detailed Guide",
         "description": "Comprehensive guide on getting a loan after settlement, understanding the impact on your credit score, and steps to rebuild financial health.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-24",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/can-i-get-loan-after-settlement#webpage" }
       },
       {
@@ -96,31 +86,6 @@ export default function LoanAfterSettlementPage() {
               "@type": "Answer",
               "text": "Generally, no. Most employers in India do not check credit scores. However, specific sectors like Banking, Finance, and Insurance may conduct background checks that include credit history."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/faqs/can-i-get-loan-after-settlement#service",
-        "name": "Loan After Settlement Guide",
-        "description": "Expert guide on rebuilding credit and obtaining loans after a debt settlement.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul Verma" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "This guide helped me understand exactly how to rebuild my CIBIL score. I followed the secured card strategy and my score is already up by 40 points.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
           }
         ]
       }
@@ -200,7 +165,6 @@ export default function LoanAfterSettlementPage() {
                { id: "removing-status", title: "Settled vs Closed Status" },
                { id: "how-to-remove", title: "Removing 'Settled' Tag" },
                { id: "mistakes-to-avoid", title: "Mistakes to Avoid" },
-               { id: "success-stories", title: "Success Stories" },
                { id: "expert-help", title: "How We Can Help" },
                { id: "faqs-extended", title: "Extended FAQs" }
             ]}
@@ -341,7 +305,7 @@ export default function LoanAfterSettlementPage() {
             </h2>
             <div className="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-lg mb-8">
                <p className="text-blue-900/80 mb-2">
-                 This is the fastest, most guaranteed way to improve your score. Since you deposit money (FD) with the bank, they have zero risk. In return, they report your payments to CIBIL, helping you build a positive history.
+                 This is one of the fastest and most reliable ways to improve your score. Since you deposit money (FD) with the bank, they have zero risk. In return, they report your payments to CIBIL, helping you build a positive history.
                </p>
             </div>
             
@@ -490,40 +454,7 @@ export default function LoanAfterSettlementPage() {
            </section>
 
            {/* Section 10: Success Stories */}
-           <section id="success-stories" className="scroll-mt-32 mb-12">
-            <h2 className="text-2xl md:text-3xl font-black text-[#2E2E2E] mb-6">
-              Real Success Stories
-            </h2>
-            <p className="mb-8 text-gray-600">See how others navigated the journey from Settlement to Approval.</p>
-            <div className="grid md:grid-cols-2 gap-6">
-               <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                  <div className="flex items-center mb-4">
-                     <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-black mr-3 text-sm">R</div>
-                     <div>
-                        <h3 className="font-black text-[#2E2E2E]">Rajesh's Comeback</h3>
-                        <p className="text-xs text-gray-500">Bangalore</p>
-                     </div>
-                  </div>
-                  <p className="text-sm text-gray-600 italic mb-4">"I settled my personal loan in 2021 due to job loss. My score fell to 620. I took a secured card against a 30k FD. I used it for fuel only. By 2023, my score hit 760, and HDFC offered me a pre-approved unsecured card."</p>
-                  <div className="flex items-center text-xs font-semibold text-green-600 bg-green-50 px-3 py-1 rounded-full w-fit">
-                     Status: Eligible for Home Loan
-                  </div>
-               </div>
-               <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                  <div className="flex items-center mb-4">
-                     <div className="w-10 h-10 rounded-full bg-purple-100 text-purple-600 flex items-center justify-center font-black mr-3 text-sm">P</div>
-                     <div>
-                        <h4 className="font-black text-[#2E2E2E]">Priya's Clean Sheet</h4>
-                        <p className="text-xs text-gray-500">Mumbai</p>
-                     </div>
-                  </div>
-                  <p className="text-sm text-gray-600 italic mb-4">"The settled tag bothered me. Two years later, I got a bonus and approached the bank. I paid the waiver amount of ₹45,000. They issued a new NDC and updated CIBIL to 'Closed'. My score jumped 50 points instantly."</p>
-                   <div className="flex items-center text-xs font-semibold text-green-600 bg-green-50 px-3 py-1 rounded-full w-fit">
-                     Status: Tag Removed
-                  </div>
-               </div>
-            </div>
-           </section>
+           
 
           {/* Section 11: Expert Help */}
           <section id="expert-help" className="scroll-mt-32 mb-16">

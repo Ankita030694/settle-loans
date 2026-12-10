@@ -47,48 +47,11 @@ export default function BadLoanRecoveryStrategyPage() {
                 "@id": "https://www.settleloans.in/bad-loan-recovery-strategy#article",
                 "headline": "Bad Loan Recovery Strategy: A Mastering Guide to Indian Debt Resolution",
                 "description": "An exhaustive analysis of bad loan recovery mechanisms in India, legal protections for borrowers, and the path to financial freedom through professional settlement.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bad-loan-recovery-strategy#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bad-loan-recovery-strategy#product",
-                "name": "Bad Loan Resolution Consultancy",
-                "description": "Professional legal and financial advisory for resolving bad loans in India.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit R." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "The strategy provided by SettleLoans helped me navigate a 2 crore business loan dispute with ease. Their knowledge of DRT and SARFAESI is unmatched.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Suresh K." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "Dealing with bad loans was a nightmare until I understood the recovery strategies explained here. Excellent legal support.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -244,7 +207,6 @@ export default function BadLoanRecoveryStrategyPage() {
                                 { id: "cibil-rebuilding", title: "Rebuilding Your CIBIL" },
                                 { id: "psychological-impact", title: "Mental Resilience" },
                                 { id: "professional-help", title: "Why Professional Advice Matters" },
-                                { id: "case-studies", title: "Real World Success" },
                                 { id: "future-outlook", title: "The Future of Recovery" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
@@ -479,58 +441,7 @@ export default function BadLoanRecoveryStrategyPage() {
                             </div>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real World Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh V.",
-                                        loc: "Mumbai",
-                                        type: "Manufacturing Unit",
-                                        outcome: "Stayed Auction",
-                                        story: "The bank had announced an auction for my factory. SettleLoans found procedural errors in the 13(4) notice and got a stay from the DRT. We eventually settled the loan and I kept my factory."
-                                    },
-                                    {
-                                        name: "Anjali M.",
-                                        loc: "Hyderabad",
-                                        type: "Residential Property",
-                                        outcome: "Reduced Debt by 45%",
-                                        story: "After my husband's passing, the home loan became a burden. SettleLoans negotiated an OTS that allowed me to pay the principal and keep the roof over my children's heads."
-                                    },
-                                    {
-                                        name: "Karan S.",
-                                        loc: "Bangalore",
-                                        type: "Tech Startup",
-                                        outcome: "Successful Exit",
-                                        story: "My business failed and I had multiple personal guarantees. SettleLoans handled the bank negotiations professionally, allowing me to exit without losing every asset I owned."
-                                    },
-                                    {
-                                        name: "Meena D.",
-                                        loc: "Delhi",
-                                        type: "Retail Chain",
-                                        outcome: "Harassment Stopped",
-                                        story: "The recovery agents were making my life a living hell. SettleLoans issued legal notices and the calls stopped within 24 hours. They are true life savers."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="future-outlook" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Future of Bad Loan Recovery in India</h2>
@@ -584,7 +495,7 @@ export default function BadLoanRecoveryStrategyPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Secure Your Assets</h3>
-                                    <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                                    <p className="opacity-90 text-sm">Talk to our in-house advocates about finding your way to financial freedom.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

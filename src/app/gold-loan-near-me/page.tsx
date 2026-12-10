@@ -50,35 +50,11 @@ export default function GoldLoanNearMePage() {
                 "@id": "https://www.settleloans.in/gold-loan-near-me#article",
                 "headline": "Gold Loan Near Me: The 2024 Guide to Local vs National Lenders",
                 "description": "How to choose between the jeweler next door and a high-tech doorstep gold loan service. Safety, speed, and security analyzed.",
-                "author": { "@type": "Organization", "name": "SettleLoans Research Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/gold-loan-near-me#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/gold-loan-near-me#product",
-                "name": "Local Gold Loan Verification Service",
-                "description": "SettleLoans helps you verify the credentials of local gold lenders and negotiates fair settlement terms for overdue loans.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1920"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh V." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "I was hesitant about doorstep services, but this guide helped me pick a safe NBFC. The process took only 30 minutes at my home.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -250,7 +226,6 @@ export default function GoldLoanNearMePage() {
                                     { id: "local-negotiation", title: "Negotiating with Local Lenders" },
                                     { id: "document-checklist", title: "Universal Document Checklist" },
                                     { id: "legal-protection", title: "Avoiding Predatory Lenders" },
-                                    { id: "customer-feedback", title: "Local Success Stories" },
                                     { id: "faqs", title: "Common Questions" }
                                 ]}
                             />
@@ -457,42 +432,7 @@ export default function GoldLoanNearMePage() {
                             </div>
                         </section>
 
-                        <section id="customer-feedback" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Local Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose text-justify">
-                                {[
-                                    {
-                                        name: "Manish Gupta",
-                                        loc: "New Delhi",
-                                        outcome: "Doorstep Convenience",
-                                        story: "I needed funds for my daughter's college fees but couldn't leave my shop. I booked a gold loan at home. The valuator came to my shop, checked the gold, and the money was in my account before he left. Safest and fastest way to borrow."
-                                    },
-                                    {
-                                        name: "Deepika R.",
-                                        loc: "Chennai",
-                                        outcome: "Local Rate Negotiation",
-                                        story: "I usually go to my local jeweler, but after reading this guide, I visited a Gold Loan branch of a private bank just two streets away. I saved 8% on interest annually. Proximity is good, but profit is better!"
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-700 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-[10px] text-gray-400 font-bold uppercase">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 bg-green-50 text-green-700 px-3 py-1 rounded-full text-[10px] uppercase font-black w-fit tracking-tight">
-                                            {review.outcome}
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center underline decoration-[#1F5EFF] decoration-4">Proximity Loan FAQ's</h2>

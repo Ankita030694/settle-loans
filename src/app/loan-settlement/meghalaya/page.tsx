@@ -101,20 +101,10 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Loan Settlement in Meghalaya: Navigating Debt with Legal Protection",
       "description": "Comprehensive guide to debt resolution in Meghalaya. Learn about tribal land protections, the role of MSLSA, and how to settle bank loans legally in Shillong and Tura.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-02-03",
-      "dateModified": "2024-02-03"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-02-03",
+      "dateModified": "2026-10-27"
     },
     {
       "@type": "FAQPage",
@@ -126,31 +116,6 @@ const jsonLd = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "Product",
-      "name": "Loan Settlement Services Meghalaya",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "185"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Pynshngain Shullai" },
-          "datePublished": "2023-11-15",
-          "reviewBody": "SettleLoans helped me close my three credit cards from Shillong. They understood the local bank's attitude and got me a 55% waiver. The peace of mind is back.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Balarina Marak" },
-          "datePublished": "2024-01-20",
-          "reviewBody": "Excellent service in Tura. They explained the Meghalaya Land Transfer Act benefits which I didn't know. Highly professional team.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ]
 };
@@ -225,7 +190,6 @@ const Page = () => {
                                 { id: "business-debt-relief-tura", title: "Business Loan Relief in Tura" },
                                 { id: "sarfaesi-act-limitations", title: "Limitations of SARFAESI in Meghalaya" },
                                 { id: "stopping-harassment-meghalaya", title: "Stopping Recovery Harassment" },
-                                { id: "meghalaya-success-stories", title: "Success Stories in Meghalaya" },
                                 { id: "credit-rebuilding-plan", title: "Rebuilding Credit in the Hills" },
                                 { id: "faqs-meghalaya", title: "Meghalaya Loan FAQs" }
                             ]}
@@ -319,41 +283,7 @@ const Page = () => {
                         <p>Our commitment to your privacy is absolute. We handle all documentation and calls through secure channels. You will no longer have to dread every unknown number on your phone. The peace of mind that comes with our 'Anti Harassment Shield' is often the first step in our clients' recovery journey.</p>
                     </section>
 
-                    <section id="meghalaya-success-stories" className="scroll-mt-32 mb-16 text-center">
-                        <h2 className="text-4xl font-black mb-12">Success Stories from Our Clients in Meghalaya</h2>
-                        <div className="grid md:grid-cols-2 gap-8 not-prose">
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">P</div>
-                                    <div className="text-left">
-                                        <h3 className="font-black text-xl">Pynshngain S.</h3>
-                                        <p className="text-sm text-gray-500">Shillong, Meghalaya</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"I had four credit cards that were out of control. The interest was more than my monthly salary. SettleLoans stepped in, stopped the harassment calls to my office, and settled everything for about 40% of the value. I can finally breathe again."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-red-600 font-bold uppercase tracking-wider">Debt: ₹8.5 Lakhs</span>
-                                    <span className="font-mono text-green-600 font-bold uppercase tracking-wider">Saved: ₹5.1 Lakhs</span>
-                                </div>
-                            </div>
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">B</div>
-                                    <div className="text-left">
-                                        <h4 className="font-black text-xl">Balarina M.</h4>
-                                        <p className="text-sm text-gray-500">Tura, Meghalaya</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"The bank was threatening to auction my shop land. SettleLoans explained my rights under the Meghalaya Land Transfer Act. They negotiated a brilliant settlement with the bank's regional office. Forever grateful to the team."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-gray-600 font-bold uppercase tracking-wider">Status: Fully Settled</span>
-                                    <span className="font-mono text-blue-600 font-bold uppercase tracking-wider">Protected Tribal Land</span>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    
 
                     <section id="credit-rebuilding-plan" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-6">Your Roadmap to Rebuilding Credit in Meghalaya</h2>

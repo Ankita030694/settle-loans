@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "MSME Loan Settlement Scheme in India: How to Settle Business Debt & Protect Plant and Machinery",
       "description": "An exhaustive statutory, financial, and legal analysis explaining how micro, small, and medium enterprises registered under Udyam can navigate working capital distress, leverage the MSMED Act and MSEFC Samadhaan portal, enforce RBI Prudential Restructuring Frameworks, and secure deep One-Time Settlements without forfeiting essential plant and machinery.",
       "image": "https://www.settleloans.in/images/infographics/msme-samadhaan-loan-default-settlement-process.jpg",
-      "datePublished": "2026-09-01T10:00:00+05:30",
-      "dateModified": "2026-09-01T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/msme-samadhaan-loan-default-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/msme-samadhaan-loan-default-settlement-process#service",
-      "name": "SettleLoans - MSME Business Debt Resolution & SARFAESI Legal Advisory",
-      "description": "Specialized legal representation and financial resolution advisory for Indian MSME enterprises, sole proprietorships, partnerships, and private limited companies managing non-performing working capital, Cash Credit/Overdraft limits, machinery term loans, and SARFAESI recovery proceedings.",
-      "url": "https://www.settleloans.in/msme-samadhaan-loan-default-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/msme-samadhaan-loan-default-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Virender Singhal"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "Our Pune auto parts unit faced tight cash due to late buyer payments. Punjab National Bank marked our ₹85 Lakhs Cash Credit limit as NPA. They sent a Section 13(2) SARFAESI notice to seize our CNC machines. SettleLoans lawyers acted fast. They filed an MSEFC claim. They challenged the bank under RBI rules. They settled the debt for ₹36 Lakhs. We kept all our machines.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dharmesh Patel"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "Our Surat textile mill had ₹1.4 Crores in loans with Bank of Baroda. Supply delays caused us to default. SettleLoans audited our loan account. They removed ₹28 Lakhs in unfair penal fees. Then they met the Zonal Committee. They secured an OTS of ₹58 Lakhs in three parts. We saved our looms and got our No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sandeep Ahluwalia"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Our Manesar unit had a ₹65 Lakhs loan with HDFC Bank. Export orders were cancelled suddenly. The bank threatened to auction our plant under SARFAESI. SettleLoans filed a Section 13(3A) reply and cited tools-of-trade rules. The bank stopped the auction. We settled for ₹27 Lakhs and kept working.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavitha Nambiar"
-          },
-          "datePublished": "2026-08-14",
-          "reviewBody": "Our Hyderabad firm had a ₹1.1 Crore overdraft NPA with SBI. SettleLoans lawyers gave a clear settlement plan to the Stressed Asset branch. They showed why an OTS was better than slow auctions. SBI approved an OTS for ₹44 Lakhs. Our commercial CIBIL showed a ₹0 balance in 40 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -861,7 +755,7 @@ export default function MSMESamadhaanLoanDefaultSettlementPage() {
                   No Dues Certificate Guide
                 </Link>
                 <Link
-                  href="/case-study-cibil-status-settled-to-closed"
+                  href="/remove-settled-status-from-cibil"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Commercial CIBIL Rectification

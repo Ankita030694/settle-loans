@@ -129,120 +129,14 @@ const jsonLdGraph = {
       "headline": "Can Bank Freeze Current Account for Personal Loan Default? Legal Entity Protection, Right of Set-Off Limits & High Court Precedents",
       "description": "A comprehensive legal analysis exploring whether lending banks can freeze or debit commercial current accounts to recover personal loan defaults. Details the Doctrine of Mutuality, legal entity separation across Proprietorships, Partnerships, LLPs, and Private Limited Companies, High Court protections on business working capital, RBI Fair Practices Code, and emergency unfreezing protocols.",
       "image": "https://www.settleloans.in/images/infographics/can-bank-debit-current-account-for-personal-loan-default.jpg",
-      "datePublished": "2026-09-03T12:00:00+05:30",
-      "dateModified": "2026-09-03T12:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-bank-debit-current-account-for-personal-loan-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-bank-debit-current-account-for-personal-loan-default#service",
-      "name": "SettleLoans - Business Account Defense & Debt Resolution Advisory",
-      "description": "Specialized corporate and retail debt defense legal advisory assisting enterprise founders, partners, and sole proprietors in lifting illegal current account freezes, preventing unauthorized set-off debits, and structuring heavily discounted One-Time Settlements (OTS).",
-      "url": "https://www.settleloans.in/can-bank-debit-current-account-for-personal-loan-default",
-      "image": "https://www.settleloans.in/images/infographics/can-bank-debit-current-account-for-personal-loan-default.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Aggarwal"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "HDFC Bank froze our company current account for my personal loan default. SettleLoans sent a legal notice using the Salomon corporate separation rule. The bank removed the hold in 36 hours. We then settled the personal loan at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-08-03",
-          "reviewBody": "ICICI Bank debited ₹4.2 Lakhs from our partnership account for a partner's card dues. SettleLoans argued lack of mutuality under Section 171 Contract Act before the RBI Ombudsman. The bank refunded the money and approved an OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Kulkarni"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Axis Bank blocked my proprietorship current account over personal loan dues. This stopped my vendor payments and GST filings. SettleLoans proved violations of the RBI Fair Practices Code. The bank unblocked my account quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh Bhasin"
-          },
-          "datePublished": "2026-08-19",
-          "reviewBody": "Kotak Mahindra Bank put a debit hold on our LLP account for a personal debt. SettleLoans drafted a legal demand under the LLP Act. The bank lifted the hold immediately. We then closed the loan with a 50% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -325,26 +219,12 @@ const jsonLdGraph = {
           "name": "What are the RBI rules regarding the release of No Dues Certificates after settling a loan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate within 30 days of full settlement. Delays require the bank to pay ₹5,000 per day in payout to the borrower."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -356,7 +236,6 @@ const tocItems = [
   { id: 'visual-roadmap-business-account-unfreeze', title: '5. Current Account Unfreezing & Resolution Roadmap' },
   { id: 'emergency-advocate-4-stage-unfreeze-protocol', title: '6. Emergency Advocate 4-Stage Unfreeze Protocol' },
   { id: 'converting-freeze-into-compromise-ots', title: '7. Converting Account Holds into a 45%–65% OTS' },
-  { id: 'sanction-letter-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & Commercial CIBIL Trajectory' },
   { id: 'comparative-legal-matrix-setoff-vs-injunction', title: '9. Comparative Legal Matrix: Set-Off vs. Injunction' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -436,7 +315,7 @@ export default function CanBankDebitCurrentAccountPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -910,7 +789,7 @@ export default function CanBankDebitCurrentAccountPage() {
                   <span>The Mandatory 30-Day RBI No Dues Certificate Directive</span>
                 </div>
                 <p className="leading-relaxed text-amber-800">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, banks must issue a <strong>No Dues Certificate (NDC)</strong> and update credit bureaus (CIBIL, Experian, Equifax, CRIF) to ₹0 balance within <strong>30 calendar days</strong>. If the bank delays beyond 30 days, it must pay a fine of <strong>₹5,000 per day</strong> directly to the borrower.
+                  There is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC)</strong> on an unsecured personal loan. <strong>RBI Circular RBI/2023-24/60</strong> applies to secured loans: lenders must return original property documents within 30 days of full repayment or settlement, or pay <strong>₹5,000 per day</strong> for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check that CIBIL, Experian, Equifax and CRIF show the updated status.
                 </p>
               </div>
 
@@ -957,7 +836,7 @@ export default function CanBankDebitCurrentAccountPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">High Court / Ombudsman Order.</td>
-                      <td>Article 226 or RBI Ombudsman Scheme 2021.</td>
+                      <td>Article 226 or RBI Integrated Ombudsman Scheme 2026.</td>
                       <td>Direct Protection. Orders unfreezing of business funds.</td>
                       <td>30 – 45 Days.</td>
                       <td>Enforceable order unblocking account operations.</td>
@@ -1109,7 +988,7 @@ export default function CanBankDebitCurrentAccountPage() {
                   Bank Legal Notice Reply Guide
                 </Link>
                 <Link
-                  href="/case-study-axis-bank-business-loan-settlement"
+                  href="/loan-settlement/axis-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Business Loan Settlement Case Study

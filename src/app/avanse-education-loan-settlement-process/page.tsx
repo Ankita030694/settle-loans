@@ -122,88 +122,14 @@ const jsonLdGraph = {
       "headline": "Avanse Education Loan Settlement: OTS Process, Co-Borrower Protection & Haircut Guide",
       "description": "A strategic guide on negotiating One-Time Settlements with Avanse Financial Services, de-capitalizing compounded moratorium interest, safeguarding co-borrower parents, and resolving overseas default distress.",
       "image": "https://www.settleloans.in/images/infographics/avanse-education-loan-settlement-process.jpg",
-      "datePublished": "2026-09-02T12:00:00+05:30",
-      "dateModified": "2026-09-02T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/avanse-education-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/avanse-education-loan-settlement-process#service",
-      "name": "SettleLoans - Avanse Education Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Avanse Financial Services education loans, de-capitalizing moratorium interest, and shielding co-borrower parents under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/avanse-education-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/avanse-education-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1820",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Aditya Sengupta" },
-          "datePublished": "2026-07-19",
-          "reviewBody": "I faced a tech layoff on my US STEM OPT visa. My Avanse loan of ₹48 Lakhs became impossible to pay. Agents in India began calling my retired father. SettleLoans stepped in right away. They sent legal notices to the bank's Nodal Officer. They removed ₹12 Lakhs in extra charges. We closed the loan for ₹21.5 Lakhs and got a clean No Dues Certificate.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Meera Ramanathan" },
-          "datePublished": "2026-06-11",
-          "reviewBody": "My daughter finished her MBA in the UK. Due to visa changes, she could not find a job. Avanse sent a Section 25 PSSA notice and arbitration summons. SettleLoans replied to all notices and challenged the arbitration. They settled the ₹36 Lakh loan for ₹16 Lakhs through the bank's stressed asset team.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Karthik Subramanian" },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Avanse had our family home as collateral for a pilot loan. When training got delayed, they threatened SARFAESI action. SettleLoans filed a Section 13(3A) legal objection. They stopped the recovery action. They settled the ₹49 Lakh loan for ₹26 Lakhs and got our original property papers back in 28 days.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Priyanka Bhattacharya" },
-          "datePublished": "2026-05-27",
-          "reviewBody": "Great legal support team. They removed years of extra study interest on my Avanse loan. They protected my mother's pension account from recovery calls. We settled the balance at a 55% discount on the principal amount.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -286,26 +212,12 @@ const jsonLdGraph = {
           "name": "How long does Avanse take to issue the No Dues Certificate (NDC) after settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Avanse must deliver the No Dues Certificate within 30 calendar days. If they delay without valid cause, they must pay ₹5,000 per day in delay penalty."
+            "text": "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires Avanse to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -363,7 +275,7 @@ export default function AvanseEducationLoanSettlementPage() {
     },
     {
       question: "How long does Avanse take to issue the No Dues Certificate (NDC) after settlement payment?",
-      answer: "Under RBI Circular RBI/2023-24/60, Avanse must deliver the No Dues Certificate within 30 calendar days. If they delay without valid cause, they must pay ₹5,000 per day in delay penalty."
+      answer: "RBI does not set a deadline for issuing a No Dues Certificate. If your loan was secured by property, RBI Circular RBI/2023-24/60 requires Avanse to return the original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay it causes. For any loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     }
   ];
 
@@ -444,7 +356,7 @@ export default function AvanseEducationLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -508,7 +420,7 @@ export default function AvanseEducationLoanSettlementPage() {
                 <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Protection for Parents.</strong> Section 60 CPC protects pensions and PF. Basic family pay is safe. RBI rules ban home visits.</span> </li>
                 <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Remove Study Interest.</strong> Legal talks remove extra study interest. Waivers apply to the original loan sum.</span> </li>
                 <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Realistic 40% to 60% Waivers.</strong> Unsecured NPA loans can get 40% to 60% principal waivers under RBI rules.</span> </li>
-                <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Guaranteed ₹0 NDC Delivery.</strong> Under RBI rules (RBI/2023-24/60), Avanse must issue your NDC and return property papers in 30 days.</span> </li>
+                <li className="flex items-start gap-2.5"> <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <span><strong>Property papers and NDC.</strong> For property-backed loans, RBI Circular RBI/2023-24/60 requires Avanse to return original property papers within 30 days of settlement. RBI sets no NDC deadline, so insist on written closure confirmation.</span> </li>
               </ul>
             </div>
 
@@ -907,7 +819,7 @@ SARFAESI Act Property Defense: If you get a Section 13(2) notice, your lawyer fi
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-blue-700 flex-shrink-0 mt-0.5" />
                   <div className="text-xs sm:text-sm text-blue-950 leading-relaxed">
-                    <strong>RBI Statutory Mandate (RBI/2023-24/60):</strong> Avanse must return original property papers and issue a formal No Dues Certificate within <strong>30 calendar days</strong> of full payment. Any delay carries a statutory penalty of <strong>₹5,000 per day</strong> payable directly to you.
+                    <strong>RBI rule on property papers (RBI/2023-24/60):</strong> If your loan is secured by property, Avanse must return the original property papers within <strong>30 days</strong> of full repayment or settlement. Delay caused by the lender carries compensation of <strong>₹5,000 per day</strong> payable to you. The circular does not cover No Dues Certificates, so get closure confirmed in writing.
                   </div>
                 </div>
               </div>
@@ -971,9 +883,9 @@ In India, the settlement marks the loan as "Settled" with a ₹0 balance. This s
               </h3>
               <ul className="space-y-3 text-xs md:text-sm text-slate-700">
                 <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Reserve Bank of India (RBI):</strong> Master Direction – Settlement Settlements and Technical Write-offs Framework (RBI/2023-24/40). </a></li>
-                <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>RBI Master Circular:</strong> Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment of Loans (RBI/2023-24/60). </a></li>
+                <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>RBI Circular:</strong> Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment of Loans (RBI/2023-24/60). </a></li>
                 <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://www.avanse.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Avanse Money Services Limited:</strong> Fair Practices Code, Grievance Redressal Policy & Principal Nodal Officer Matrix. </a></li>
-                <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on Recovery abuse, Illegal Mandate Sweeps & Document Delays. </a></li>
+                <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://cms.rbi.org.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Portal for Complaints on Recovery abuse, Illegal Mandate Sweeps & Document Delays. </a></li>
                 <li className="flex items-start gap-2"><ExternalLink className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" /> <a href="https://nalsa.gov.in" target="_blank" rel="noopener noreferrer" className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors" > <strong>National Legal Services Authority (NALSA):</strong> Legal Services Authorities Act, 1987. National Lok Adalat settlement Framework. </a></li>
               </ul>
             </div>
@@ -1071,7 +983,7 @@ In India, the settlement marks the loan as "Settled" with a ₹0 balance. This s
                   <p className="text-xs text-slate-500 font-medium">Lead Banking Legal & Higher Study Debt Strategist</p>
                 </div>
               </div>
-              <p className="text-xs text-slate-600 leading-relaxed mb-4">Ashish has led over 1,400 student loan settlement cases across top lenders. He handles Avanse, HDFC Credila, and InCred loans. He specializes in student loan cases, Section 60 CPC parent protections, and RBI settlement rules.</p>
+              <p className="text-xs text-slate-600 leading-relaxed mb-4">Ashish has led student loan settlement cases across top lenders. He handles Avanse, HDFC Credila, and InCred loans. He specializes in student loan cases, Section 60 CPC parent protections, and RBI settlement rules.</p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
                   href="/authors/ashish-jhangra"

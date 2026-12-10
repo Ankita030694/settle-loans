@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "Section 25 PSSA Notice for Loan Default: Borrower Rights, 15-Day Defense & OTS Extinguishment",
       "description": "An exhaustive legal manual detailing the statutory nature of Section 25 Payment and Settlement Systems Act notices, disproving criminal fraud allegations for NACH bounces, and showing how compromise settlement quashes complaints.",
       "image": "https://www.settleloans.in/images/infographics/section-25-pssa-notice-loan-default.jpg",
-      "datePublished": "2026-08-24T12:00:00+05:30",
-      "dateModified": "2026-08-24T12:00:00+05:30",
+      "datePublished": "2026-08-24",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/section-25-pssa-notice-loan-default#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/section-25-pssa-notice-loan-default#service",
-      "name": "SettleLoans - Section 25 PSSA Legal Defense & Debt Settlement Advisory",
-      "description": "Nationwide legal defense and compromise settlement services for borrowers facing Section 25 PSSA and Section 138 NI Act notices for unpaid personal loans, credit cards, and business debts.",
-      "url": "https://www.settleloans.in/section-25-pssa-notice-loan-default",
-      "image": "https://www.settleloans.in/images/infographics/section-25-pssa-notice-loan-default.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2180",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Deshmukh"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "After my business suffered a severe cash flow freeze, my ₹12 Lakhs personal loan NACH auto-debit bounced twice. The bank sent an aggressive legal notice under Section 25 of the Payment and Settlement Systems Act threatening two years of imprisonment. SettleLoans advocates drafted a robust 15-day reply establishing involuntary distress and zero criminal intent. The bank stopped litigation threats and accepted an OTS at a 55% waiver with an official stamped sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Singhania"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "I panicked when I received a Section 25 PSSA advocate notice via speed post with bold red warnings of criminal prosecution. SettleLoans demystified the notice, explained my statutory protections under Supreme Court rulings, and handled direct conciliation with the bank's Zonal Stressed Asset desk. They settled my ₹7.5 Lakhs loan for ₹3.2 Lakhs and delivered my ₹0 No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arunav Chatterjee"
-          },
-          "datePublished": "2026-06-29",
-          "reviewBody": "Empanelled lawyers for a major private bank tried to intimidate me by equating my electronic mandate bounce to deliberate financial fraud. The legal team at SettleLoans replied within 10 days, challenged the inflated penal fees, and redirected the case to the National Lok Adalat where we finalized a binding decree with a 60% haircut.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Balakrishnan"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Exceptional legal defense against automated NACH recovery pressure. SettleLoans ring-fenced my operational salary account from illegal Section 171 banker's liens and negotiated directly with the bank's SARB vertical, eliminating all recovery agency calls within 48 hours.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -282,7 +176,7 @@ const jsonLdGraph = {
           "name": "Can a Section 25 PSSA criminal complaint be withdrawn or compounded upon settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Under Section 25(5) of the PSSA, 2007 read with Section 147 of the Negotiable Instruments Act and Section 320 of the Code of Criminal Procedure (CrPC), offenses relating to bounced electronic debits are fully compoundable. Once a One-Time Settlement (OTS) is concluded and the agreed compromised amount is remitted, the bank is legally obligated to file an application for complete withdrawal and closure of all court cases."
+            "text": "Yes. Under Section 25(5) of the PSSA, 2007 read with Section 147 of the Negotiable Instruments Act and the corresponding compounding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 320 of the Code of Criminal Procedure), offenses relating to bounced electronic debits are fully compoundable. Once a One-Time Settlement (OTS) is concluded and the agreed compromised amount is remitted, the bank is legally obligated to file an application for complete withdrawal and closure of all court cases."
           }
         },
         {
@@ -314,26 +208,12 @@ const jsonLdGraph = {
           "name": "How quickly must a bank issue a No Dues Certificate (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to release the official zero-balance No Dues Certificate (NDC) and update credit rating bureaus within 30 calendar days of receiving full settlement remittance. Unjustified delays attract mandatory statutory relief of ₹5,000 per day payable to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) on an unsecured loan, so insist on a written settlement letter, ask for the zero-balance NDC in writing after full payment, and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires the lender to return original property documents within 30 days of full repayment or settlement, with ₹5,000 per day compensation for delay the lender causes."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -439,7 +319,7 @@ export default function Page() {
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-3.5 h-3.5 text-blue-400" />
-                <span>Updated: August 2026</span>
+                <span>Updated: 10 December 2026</span>
               </span>
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
@@ -822,7 +702,7 @@ export default function Page() {
                 <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                   Under <strong>Section 25(5) of the PSSA, 2007</strong> read with Section 147 of the NI Act, all offenses are compoundable. Once the compromise amount is paid, the bank is statutorily obligated to file an application for withdrawal of all criminal complaints.</p>
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders are statutorily required to deliver the formal <strong>No Dues Certificate (NDC)</strong> within <strong>30 calendar days</strong> of receiving full settlement remittance. Any unjustified failure to deliver the NDC within this timeline entitles the borrower to mandatory statutory relief of <strong>₹5,000 per day of delay</strong> payable directly by the lending institution.
+                  For unsecured loans there is no RBI-mandated timeline for the formal <strong>No Dues Certificate (NDC)</strong>, so insist on it in writing after full payment and check your credit report. For secured loans, <strong>RBI Circular RBI/2023-24/60</strong> requires original property documents to be returned within <strong>30 days</strong>, with compensation of <strong>₹5,000 per day of delay</strong> where the lender causes the delay.
                 </p>
               </section>
 

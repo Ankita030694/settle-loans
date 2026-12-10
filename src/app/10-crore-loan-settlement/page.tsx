@@ -37,42 +37,11 @@ export default function TenCroreLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/10-crore-loan-settlement#article",
                 "headline": "10 Crore Loan Settlement: Navigating Corporate Insolvency and Strategic Resolution",
                 "description": "A comprehensive guide for HNIs and Corporate Entities to settle debts of 10 Crore and above in India.",
-                "author": { "@type": "Organization", "name": "SettleLoans Corporate Panel" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/10-crore-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/10-crore-loan-settlement#product",
-                "name": "Corporate Debt Settlement Advisory",
-                "description": "Premium legal advocacy for multi-crore debt resolution and NCLT withdrawal cases.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "5.0",
-                    "reviewCount": "94"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rameshwardas G." },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "Our company was facing a CIRP petition for a 12 Crore default. SettleLoans negotiated a settlement that allowed us to retain control and pay off the creditors.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Siddharth M." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "Exceptional understanding of the Consortium banking dynamics. They settled our 15 Crore debt across 4 lenders.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -144,9 +113,6 @@ export default function TenCroreLoanSettlementPage() {
                                     { id: "forensic-scrutiny", title: "Forensic Scrutiny" },
                                     { id: "section-12a", title: "The Section 12A Exit" },
                                     { id: "hni-liability", title: "Personal Guarantee Shield" },
-                                    { id: "cdr-mechanisms", title: "Corporate Restructuring" },
-                                    { id: "success-stories", title: "Corporate Failures to Success" },
-                                    { id: "legal-protections", title: "Investor Rights" },
                                     { id: "checklist", title: "Audit Checklist" },
                                     { id: "faqs", title: "Corporate FAQs" }
                                 ]}
@@ -279,58 +245,7 @@ export default function TenCroreLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center text-blue-600">Corporate Failures to Success</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Ramesh G.",
-                                        loc: "Mumbai",
-                                        type: "Infra Dev Corp",
-                                        outcome: "Settled 14.5Cr for 8Cr",
-                                        story: "The delay in government payments crippled our infrastructure firm. We were facing NCLT action for a 14.5 Crore default. SettleLoans bridged the gap between our lenders and obtained a Global Settlement that saved our parent entity."
-                                    },
-                                    {
-                                        name: "Siddharth M.",
-                                        loc: "Bengaluru",
-                                        type: "Tech Logistics",
-                                        outcome: "Consortium Success",
-                                        story: "Managing 4 different banks for a 11 Crore debt was chaotic. One bank wanted NCLT, while the other wanted a restructure. SettleLoans forced a consensus and ensured we settled for a 45% write-off on all liabilities."
-                                    },
-                                    {
-                                        name: "Karan D.",
-                                        loc: "Delhi NCR",
-                                        type: "Hotel Enterprise",
-                                        outcome: "12A Withdrawal Won",
-                                        story: "Our hotel chain went into CIRP during the pandemic for a 12 Crore NPA. SettleLoans negotiated with the Lead Bank's Head Office and used Section 12A to withdraw the petition just before the auction of our flagship property."
-                                    },
-                                    {
-                                        name: "Anita W.",
-                                        loc: "Indore",
-                                        type: "Pharma Export",
-                                        outcome: "PG Release Secured",
-                                        story: "My personal villa was at risk due to my guarantee for my brother's pharma unit. SettleLoans mediated a professional exit that released my personal guarantee for a nominal lump sum, protecting my family's heritage."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase tracking-tighter">
-                                            <span className="block text-blue-700 font-black">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="checklist" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">The 10 Crore Corporate Audit Checklist</h2>

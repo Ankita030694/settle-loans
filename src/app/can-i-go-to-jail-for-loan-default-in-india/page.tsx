@@ -47,41 +47,11 @@ export default function LoanDefaultJailPage() {
                 "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default-in-india#article",
                 "headline": "Can I Go to Jail for Loan Default in India? The Definitive Legal Guide",
                 "description": "Understanding the legal landscape of debt default in India: Why simple default is not a crime and when it can become one.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default-in-india#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default-in-india#product",
-                "name": "Debt Resolution & Legal Protection",
-                "description": "Professional assistance in settling loans and protecting borrowers from illegal recovery harassment.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1250"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit R." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "I was terrified of going to jail for my credit card debt. SettleLoans explained my rights and handled the bank. Now I'm debt-free and peaceful.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -182,14 +152,8 @@ export default function LoanDefaultJailPage() {
                             { id: "section-138", title: "The Risk of Section 138" },
                             { id: "pss-act", title: "NACH/ECS Bounce (PSS Act)" },
                             { id: "rbi-guidelines", title: "RBI Guidelines" },
-                            { id: "harassment-protection", title: "Protection from Harassment" },
-                            { id: "legal-notice", title: "Handling Legal Notices" },
                             { id: "willful-default", title: "What is Willful Default?" },
-                            { id: "sarfaesi-act", title: "The SARFAESI Act" },
-                            { id: "credit-score", title: "Impact on Credit Score" },
                             { id: "mental-health", title: "Mental Health Support" },
-                            { id: "settlement-path", title: "Path to Loan Settlement" },
-                            { id: "success-stories", title: "Success Stories" },
                             { id: "faqs", title: "Frequently Asked Questions" }
                         ]} />
                     </aside>
@@ -309,7 +273,7 @@ export default function LoanDefaultJailPage() {
                                 <ul className="space-y-3 text-sm text-red-700">
                                     <li>• <strong>No Further Credit:</strong> You are barred from taking any loan or starting a business for 5 years.</li>
                                     <li>• <strong>Management Bar:</strong> You cannot be a director in any company.</li>
-                                    <li>• <strong>Criminal Action:</strong> The bank is more likely to pursue criminal cheating charges (IPC 420).</li>
+                                    <li>• <strong>Criminal Action:</strong> The bank is more likely to pursue criminal cheating charges under Section 318(4) BNS (formerly Section 420 IPC).</li>
                                 </ul>
                             </div>
                             <p className="text-lg leading-relaxed">
@@ -338,44 +302,7 @@ export default function LoanDefaultJailPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Stories of Legal Protection</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Aman V.",
-                                        loc: "Mumbai",
-                                        type: "Personal Loan",
-                                        outcome: "Harassment Stopped & Settled",
-                                        story: "I was told by a recovery agent that the police were on their way to arrest me for my personal loan. SettleLoans showed me the law, filed a complaint with the bank, and the threats stopped instantly. We settled for 40% of the principal."
-                                    },
-                                    {
-                                        name: "Deepika S.",
-                                        loc: "Bangalore",
-                                        type: "Credit Card Debt",
-                                        outcome: "Jail Threats Defeated",
-                                        story: "The bank sent a fake summons for my credit card default. SettleLoans identified it as a fake document, replied to the bank's legal department, and forced them to the table for a fair settlement. I'm finally living without fear."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase text-center">Frequently Asked Questions</h2>
@@ -408,7 +335,7 @@ export default function LoanDefaultJailPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides legal advisory and negotiation services. We are not a law firm. This content is for informational purposes and does not constitute formal legal advice.</p>
+                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides legal advisory and negotiation services through its in-house advocates. This content is for informational purposes and does not constitute formal legal advice on your case.</p>
                         </div>
 
                     </article>

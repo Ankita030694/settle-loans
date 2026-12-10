@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Guide on legal consequences and RBI rules for personal loan non-payment in India. Understand civil liability and your rights against harassment.',
     url: 'https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india',
     type: "article",
-    images: ['https://www.settleloans.in/images/loan-punishment-india.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Punishment for Non Payment of Loan in India',
     description: 'Guide on legal consequences and RBI rules for personal loan non-payment in India. Understand civil liability and your rights against harassment.',
-    images: ['https://www.settleloans.in/images/loan-punishment-india.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function PunishmentPage() {
                 "@id": "https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india#article",
                 "headline": "Punishment for Non-Payment of Personal Loan in India: Legal Rights & Solutions",
                 "description": "Exhaustive guide on legal consequences, punishment, and RBI guidelines for non-payment of personal loans in India. Understand your rights against harassment.",
-                "image": "https://www.settleloans.in/images/loan-punishment-india.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-05",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-02-26",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india#product",
-                "name": "Personal Loan Legal Defense & Settlement Service",
-                "description": "Expert legal representation and negotiation services for borrowers facing personal loan recovery actions in India.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "3240"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh Khanna" },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans helped me handle the legal notices I was receiving. Their understanding of RBI guidelines really protected my family from harassment.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Simran Kaur" },
-                        "datePublished": "2024-02-02",
-                        "reviewBody": "Professional and compassionate. They managed the recovery agents who were harassing my family. Finally debt free.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit Sharma" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "I was drowning in debt after a health crisis. SettleLoans settled the whole thing for a manageable amount. They saved my life.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya V." },
-                        "datePublished": "2024-02-15",
-                        "reviewBody": "The recovery agents were calling my parents. SettleLoans stopped it in 24 hours. Their empathy is unmatched.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Mohit Gupta" },
-                        "datePublished": "2024-02-20",
-                        "reviewBody": "Human and transparent. They provide mental peace along with debt resolution. Highly recommended.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -192,13 +140,12 @@ export default function PunishmentPage() {
         { id: "legal-status", title: "Civil vs Criminal Nature" },
         { id: "immediate-consequences", title: "Immediate Aftermath" },
         { id: "section-138-ni-act", title: "Section 138 (Cheque Bounce)" },
-        { id: "ipc-420-cheating", title: "IPC 420 & Fraud Angle" },
+        { id: "ipc-420-cheating", title: "BNS 318 (IPC 420) & Fraud Angle" },
         { id: "rbi-fair-practices", title: "RBI Fair Practice Code" },
         { id: "harassment-protection", title: "Stopping Harassment" },
         { id: "civil-recovery-suits", title: "Order 37 Summary Suits" },
         { id: "asset-attachment", title: "Asset Attachment Myths" },
         { id: "ots-settlement", title: "The Settlement Solution" },
-        { id: "success-stories", title: "Client Success History" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -280,7 +227,7 @@ export default function PunishmentPage() {
                                 In the landmark judgment of Jolly George Varghese v. Bank of Cochin, the Supreme Court of India held that a person cannot be thrown into prison simply because they do not have the money to pay their debts. Article 21 of the Constitution protects your personal liberty. To put someone in jail for debt, the lender must prove that the borrower has the money but is willfully refusing to pay, which is a very high bar to meet in court.
                             </p>
                             <p className="text-lg leading-relaxed mb-6 font-bold">
-                                Criminal proceedings only enter the picture if there is evidence of fraud (IPC 420) or if there is a cheque bounce (Section 138 of the NI Act). If you took the loan with honest intentions and have not engaged in forgery, you are fundamentally safe from criminal "punishment" in the traditional sense of the word.
+                                Criminal proceedings only enter the picture if there is evidence of fraud (Section 318(4) BNS, formerly Section 420 IPC) or if there is a cheque bounce (Section 138 of the NI Act). If you took the loan with honest intentions and have not engaged in forgery, you are fundamentally safe from criminal "punishment" in the traditional sense of the word.
                             </p>
                         </section>
 
@@ -339,9 +286,9 @@ export default function PunishmentPage() {
                         </section>
 
                         <section id="ipc-420-cheating" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">IPC Section 420: Can They Charge You with Cheating?</h2>
+                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">Section 318(4) BNS (formerly IPC Section 420): Can They Charge You with Cheating?</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                Recovery agents often threaten to file an FIR under Section 420 (Cheating) of the Indian Penal Code. This is a very serious charge, but it is extremely difficult for a bank to prove in a genuine loan default case.
+                                Recovery agents often threaten to file an FIR for cheating under Section 318(4) BNS (formerly Section 420 of the Indian Penal Code). This is a very serious charge, but it is extremely difficult for a bank to prove in a genuine loan default case.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
                                 For a charge of cheating to stick, the bank must prove that you had a "fraudulent intention" at the very moment you took the loan. If you provided genuine salary slips, a real address, and paid even a few EMIs, the bank cannot claim you cheated them. Your subsequent inability to pay is a change in circumstances, not a criminal intent.
@@ -349,10 +296,10 @@ export default function PunishmentPage() {
                             <div className="bg-yellow-50 p-8 rounded-xl border border-yellow-200 my-8">
                                 <h3 className="font-bold text-yellow-900 mb-4 text-xl">The "Forgery" Exception</h3>
                                 <p className="text-base text-yellow-800 leading-relaxed mb-4">
-                                    The only time an IPC 420 or 467 (forgery) case becomes dangerous is if you submitted fake documents (forged bank statements, fake salary slips) to get the loan. If that is the case, you need immediate legal counsel to mitigate the damage.
+                                    The only time a cheating case under Section 318(4) BNS (formerly Section 420 IPC) or a forgery case under the corresponding provisions of the Bharatiya Nyaya Sanhita (BNS) (formerly Section 467 IPC) becomes dangerous is if you submitted fake documents (forged bank statements, fake salary slips) to get the loan. If that is the case, you need immediate legal counsel to mitigate the damage.
                                 </p>
                                 <p className="text-base text-yellow-800 leading-relaxed">
-                                    For 99% of borrowers who used their real documents, the threat of IPC 420 is nothing more than a hollow scare tactic used by agents to force a payment.
+                                    For most borrowers who used their real documents, the threat of a Section 318(4) BNS (formerly Section 420 IPC) case is nothing more than a hollow scare tactic used by agents to force a payment.
                                 </p>
                             </div>
                         </section>
@@ -456,58 +403,7 @@ export default function PunishmentPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Client Success History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rajesh Khanna",
-                                        loc: "Delhi",
-                                        outcome: "Debt Settled at 40%",
-                                        story: "Receiving constant threats from recovery agents for a ₹8 Lakh loan. SettleLoans stepped in, filed an RBI complaint, and settled the debt for ₹3.2 Lakhs."
-                                    },
-                                    {
-                                        name: "Simran Kaur",
-                                        loc: "Chandigarh",
-                                        outcome: "Legal Notices Quashed",
-                                        story: "Terrified of a Section 138 notice. Our legal team responded to the notice, highlighting procedural errors by the bank, leading to an out-of-court settlement."
-                                    },
-                                    {
-                                        name: "Amit Sharma",
-                                        loc: "Mumbai",
-                                        outcome: "Harassment Stopped",
-                                        story: "Agents were calling his sister. We sent a legal notice to the bank's Nodal Officer. The harassment stopped within 24 hours and a 50% waiver was granted."
-                                    },
-                                    {
-                                        name: "Priya V.",
-                                        loc: "Bangalore",
-                                        outcome: "Financial Freedom",
-                                        story: "Drowning in 3 different personal loans. We consolidated her situation, negotiated with all 3 banks, and reduced her total liability by ₹12 Lakhs."
-                                    },
-                                    {
-                                        name: "Mohit Gupta",
-                                        loc: "Ahmedabad",
-                                        outcome: "CIBIL Recovery Plan",
-                                        story: "Settled a credit card debt that was pending for 4 years. We ensured the bank issued a proper 'No Dues Certificate' and started his credit repair journey."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Personal Loan Punishment FAQs</h2>

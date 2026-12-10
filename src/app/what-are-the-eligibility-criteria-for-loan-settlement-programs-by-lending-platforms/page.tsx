@@ -48,47 +48,12 @@ export default function LoanSettlementEligibilityPage() {
         "@id": "https://www.settleloans.in/what-are-the-eligibility-criteria-for-loan-settlement-programs-by-lending-platforms#article",
         "headline": "What are the Eligibility Criteria for Loan Settlement Programs in India?",
         "description": "Unlock the secrets to qualifying for a loan settlement. Understand the rigid and flexible rules of Indian financial institutions.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-21",
-        "dateModified": "2024-03-21"
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-21",
+        "dateModified": "2026-10-27"
       },
-      {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": "https://www.settleloans.in/logo/logo.svg"
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/what-are-the-eligibility-criteria-for-loan-settlement-programs-by-lending-platforms#product",
-        "name": "Debt Resolution Eligibility Assessment",
-        "description": "Professional assessment services to determine your eligibility for loan settlement with major Indian lenders.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sanjay D." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Finding out if i was eligible was the biggest hurdle. This guide simplified everything for me. Highly recommend.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/what-are-the-eligibility-criteria-for-loan-settlement-programs-by-lending-platforms#faq",
@@ -229,13 +194,8 @@ export default function LoanSettlementEligibilityPage() {
                 { id: "bank-vs-nbfc", title: "Bank vs NBFC Rules" },
                 { id: "fintech-criteria", title: "Fintech App Eligibility" },
                 { id: "asset-verification", title: "How Banks Scan You" },
-                { id: "cibil-impact", title: "Role of Credit Score" },
                 { id: "legal-barriers", title: "Willful Default Barriers" },
-                { id: "professional-assessment", title: "Expert Eligibility Audit" },
                 { id: "documentation-list", title: "Proof of Eligibility" },
-                { id: "negotiation-leverage", title: "Gaining Leverage" },
-                { id: "success-examples", title: "Success Case Studies" },
-                { id: "rejection-reasons", title: "Why Offers Get Rejected" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -450,39 +410,7 @@ export default function LoanSettlementEligibilityPage() {
               </div>
             </section>
 
-              <ReviewSnippets 
-                title="Verified Eligibility & Settlement Success"
-                reviews={[
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    loan: "Personal Loan ¥5.5L",
-                    res: "Status: Eligible & Settled",
-                    story: "I was unsure if I was eligible as I had just started a new job with a lower salary. SettleLoans performed a free audit and proved my hardship to the bank. I settled for ¥2.2L!"
-                  },
-                  {
-                    name: "Meera T.",
-                    loc: "Pune",
-                    loan: "Credit Card ¥3.2L",
-                    res: "Status: Eligibility Verified",
-                    story: "After my business failed, I thought I was a willful defaulter. The experts here explained the criteria clearly and helped me gather the right documents. My settlement is now complete."
-                  },
-                  {
-                    name: "Arjun S.",
-                    loc: "Bangalore",
-                    loan: "Fintech App Loan ¥1.5L",
-                    res: "Status: Full Waiver Approved",
-                    story: "The eligibility criteria for app loans seemed confusing. This guide helped me understand the 90-day rule. I negotiated a 50% waiver directly through the app's nodal officer."
-                  },
-                  {
-                    name: "Sunita G.",
-                    loc: "Mumbai",
-                    loan: "Multiple Unsecured Loans ¥10L",
-                    res: "Status: 60% Waiver Secured",
-                    story: "With three different banks, I didn't know where to start. SettleLoans coordinated the eligibility checks for all three. They saved me from a massive debt trap."
-                  }
-                ]}
-              />
+              
 
               <section id="faqs" className="scroll-mt-32 mb-12">
 

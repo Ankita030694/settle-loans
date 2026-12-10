@@ -88,120 +88,14 @@ const jsonLdGraph = {
       "headline": "How NRI Can Settle Personal Loan in India: Remote Resolution, Power of Attorney & Legal Defense Guide",
       "description": "An exhaustive analysis for Non-Resident Indians on settling defaulted personal loans in India. Explains remote legal representation via consular Power of Attorney, debunking airport arrest and Look Out Circular myths, RBI stressed asset provisioning, FEMA remittance rules, and obtaining official No Dues Certificates.",
       "image": "https://www.settleloans.in/images/infographics/nri-personal-loan-settlement-india.jpg",
-      "datePublished": "2026-08-22T10:47:58+05:30",
-      "dateModified": "2026-08-22T10:47:58+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/nri-personal-loan-settlement-india#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/nri-personal-loan-settlement-india#service",
-      "name": "SettleLoans - NRI Debt Settlement & Cross-Border Legal Dispute Resolution",
-      "description": "Specialized legal representation and remote One-Time Settlement (OTS) advisory for Non-Resident Indians facing defaulted personal loans, credit cards, and banking disputes in India.",
-      "url": "https://www.settleloans.in/nri-personal-loan-settlement-india",
-      "image": "https://www.settleloans.in/images/infographics/nri-personal-loan-settlement-india.jpg",
-      "telephone": "+91-98212-19819",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ground Floor, Platina Tower, MG Road, Sector 28",
-        "addressLocality": "Gurugram",
-        "addressRegion": "Haryana",
-        "postalCode": "122002",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Nambiar (Dubai, UAE)"
-          },
-          "datePublished": "2026-07-18",
-          "reviewBody": "I moved to Dubai in 2024 and faced a sudden salary cut while holding ₹16 Lakhs in unsecured personal loans with HDFC and ICICI. Recovery agents visited my elderly parents in Kochi, threatening that I would be arrested at Cochin International Airport. SettleLoans guided me through executing a Special Power of Attorney attested at the Indian Consulate in Dubai. Their legal team represented me before the banks' Stressed Assets Committees, stopped the harassment at my parents' home, and settled both loans at a 58% overall waiver. I received authentic No Dues Certificates without traveling to India.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Mukherjee (London, UK)"
-          },
-          "datePublished": "2026-06-25",
-          "reviewBody": "Living in London, I was terrified when an Indian bank issued a Section 138 cheque bounce notice for a ₹9 Lakh personal loan default. SettleLoans assigned an empaneled defense advocate who appeared under Section 205 CrPC to dispense with my personal appearance, challenged the un-crystallized security cheque, and negotiated a structured OTS in Lok Adalat. The case was completely compounded, saving my career and credit reputation.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh Bhasin (Toronto, Canada)"
-          },
-          "datePublished": "2026-05-12",
-          "reviewBody": "I had two outstanding personal loans totaling ₹24 Lakhs with private banks in Delhi before migrating to Canada. SettleLoans handled everything remotely via an apostilled Power of Attorney. They proved my genuine financial distress, negotiated directly with the zonal credit heads, and settled the total debt for ₹10.5 Lakhs paid via direct NRO inward remittance. Their transparency and legal rigor are unmatched.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anand Ranganathan (Singapore)"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Exceptional cross-border legal support. Recovery agents kept sending forged legal notices over WhatsApp claiming a Look Out Circular was active against my passport. SettleLoans clarified the MHA guidelines, proved that civil loan default cannot trigger an LOC, and negotiated a 52% compromise settlement with Axis Bank. I visited Chennai last month with complete peace of mind.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -260,7 +154,7 @@ const jsonLdGraph = {
           "name": "What happens if the bank files a Section 138 cheque bounce case while the NRI is abroad?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If a bank deposits a security cheque that bounces, your defense advocate in India can file an application under Section 205 or Section 317 of the Code of Criminal Procedure (CrPC) to dispense with your personal physical appearance. The advocate represents you, files the bail bond, and moves the matter to Lok Adalat or court for compounding under Section 147 of the Negotiable Instruments Act upon payment of the OTS amount."
+            "text": "If a bank deposits a security cheque that bounces, your defense advocate in India can file an application under Section 228 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 205 CrPC), or the corresponding provision of the BNSS that replaced Section 317 CrPC, to dispense with your personal physical appearance. The advocate represents you, files the bail bond, and moves the matter to Lok Adalat or court for compounding under Section 147 of the Negotiable Instruments Act upon payment of the OTS amount."
           }
         },
         {
@@ -289,21 +183,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

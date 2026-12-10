@@ -37,35 +37,11 @@ export default function LoanSettlementHindiPage() {
         "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#article",
         "headline": "लोन सेटलमेंट प्रक्रिया हिंदी में: 2025 का सबसे विस्तृत और सटीक मार्गदर्शक",
         "description": "जानिए कैसे एनपीए (NPA) के बाद बैंक से सेटलमेंट करें, लोक अदालत का उपयोग कैसे करें और रिकवरी एजेंटों को कानूनी तरीके से कैसे रोकें।",
-        "author": { "@type": "Organization", "name": "SettleLoans Hindi Content Experts" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", url: "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-27",
-        "dateModified": "2025-03-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#product",
-        "name": "Loan Settlement Consultation Service",
-        "description": "Expert Hindi-language consultation for navigating loan settlement, NPA recovery, and legal debt protection in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1800"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh K." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "SettleLoans ने मेरी जिंदगी बदल दी। उन्होंने बैंकों से हिंदी में बात की और मुझे सेटलमेंट दिलाने में मदद की।",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -193,7 +169,6 @@ export default function LoanSettlementHindiPage() {
                 { id: "cibil-recovery", title: "सिबिल सुधार प्लान" },
                 { id: "bank-mergers", title: "बैंकों के विलय का असर" },
                 { id: "credit-card-cons", title: "कार्ड सेटलमेंट के नुकसान" },
-                { id: "success-stories", title: "सच्ची कहानियाँ" },
                 { id: "faqs", title: "अक्सर पूछे जाने वाले सवाल" }
               ]}
             />
@@ -201,6 +176,10 @@ export default function LoanSettlementHindiPage() {
 
           {/* Middle Column: Main Content */}
           <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)] text-left">
+
+            <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+              <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> लोन सेटलमेंट में आप बैंक से बकाया से कम एकमुश्त रकम पर समझौता करते हैं। प्रक्रिया: अपना बजट तय करें, नोडल ऑफिसर को ईमेल से हार्डशिप के सबूत भेजें, बैंक के आधिकारिक लेटरहेड पर सेटलमेंट लेटर लें, भुगतान केवल बैंक के आधिकारिक माध्यम से करें, फिर No Dues Certificate लें और सिबिल जांचें। छूट कितनी मिलेगी, इसकी कोई गारंटी नहीं होती।</p>
+            </div>
             
             <section id="intro" className="scroll-mt-32 mb-16 px-8 py-10 bg-blue-50 rounded-2xl border border-blue-100 italic">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
@@ -260,7 +239,7 @@ export default function LoanSettlementHindiPage() {
                 </div>
                 <div className="p-6 bg-white border border-[#DEDEDE] rounded-xl shadow-sm italic">
                   <h4 className="font-bold mb-2">डिजिटल कॉल रिकॉर्ड</h4>
-                  <p className="text-sm">बैंक को अब सभी रिकवरी कॉल का डिजिटल रिकॉर्ड रखना होगा। इससे एजेंटों की गाली-गलौज और धमकियों पर लगाम लगेगी।</p>
+                  <p className="text-sm">RBI के अंतिम निर्देश (6 अगस्त 2026 को जारी, 1 जनवरी 2027 से लागू) के तहत रिकवरी कॉल रिकॉर्ड करके 6 महीने तक रखनी होंगी। इससे एजेंटों की गाली-गलौज और धमकियों पर लगाम लगेगी।</p>
                 </div>
                 <div className="p-6 bg-white border border-[#DEDEDE] rounded-xl shadow-sm">
                   <h4 className="font-bold mb-2">30 दिन की ग्रेस अवधि</h4>
@@ -626,56 +605,7 @@ export default function LoanSettlementHindiPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest decoration-blue-500 underline">सच्ची कहानियाँ</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose text-left">
-                {[
-                  {
-                    name: "विक्रम एस.",
-                    loc: "अहमदाबाद",
-                    type: "पर्सनल लोन",
-                    outcome: "55% कम पर सेटलमेंट",
-                    story: "मेरे पास चार पर्सनल लोन थे और ब्याज मेरी तनख्वाह से ज्यादा था। मुझे लगा सब खत्म हो गया। SettleLoans ने बहुत दयालुता से व्यवहार किया। उन्होंने सिर्फ मेरे पैसे ही नहीं बचाए, बल्कि मेरी नींद भी लौटा दी।"
-                  },
-                  {
-                    name: "प्रिया एम.",
-                    loc: "चेन्नई",
-                    type: "क्रेडिट कार्ड कर्ज",
-                    outcome: "पूरी बातचीत सफल",
-                    story: "रिकवरी एजेंट मेरे ऑफिस फोन कर रहे थे। मैं बहुत डरी हुई थी। SettleLoans की टीम ने उसी दिन कॉल रुकवा दिए। वे अब मेरे परिवार की तरह हैं।"
-                  },
-                  {
-                    name: "राजेश के.",
-                    loc: "दिल्ली",
-                    type: "मल्टीपल NBFC लोन",
-                    outcome: "12 महीने में कर्ज मुक्त",
-                    story: "मैं गहरे अवसाद में था। SettleLoans मिलना एक चमत्कार जैसा था। उन्होंने सब कुछ संभाला और बैंकों से पेशेवर तरीके से बात की। मैं आखिरकार कर्ज मुक्त हूँ।"
-                  },
-                  {
-                    name: "सुनीता डी.",
-                    loc: "पुणे",
-                    type: "मेडिकल इमरजेंसी कर्ज",
-                    outcome: "40% की भारी बचत",
-                    story: "मुझे अपने पति के इलाज के लिए लोन लेना पड़ा। हम वापस नहीं दे पा रहे थे। SettleLoans ने हमारा दर्द समझा। उन्होंने ऐसा सौदा तय किया जिसे हम सच में चुका सकें।"
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.charAt(0)}</div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-tighter">अक्सर पूछे जाने वाले सवाल</h2>

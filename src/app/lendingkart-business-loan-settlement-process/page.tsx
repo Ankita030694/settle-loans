@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "Lendingkart Business Loan Settlement Process: MSME Working Capital Default, Legal Notice Defense & OTS Haircut Guide (2026)",
       "description": "Comprehensive legal and operational guide for Indian MSME enterprises settling defaulted Lendingkart working capital and business loans under RBI compromise frameworks.",
       "image": "https://www.settleloans.in/images/infographics/lendingkart-business-loan-settlement-process.jpg",
-      "datePublished": "2026-09-04T12:00:00+05:30",
-      "dateModified": "2026-09-04T12:00:00+05:30",
+      "datePublished": "2026-09-05",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/lendingkart-business-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/lendingkart-business-loan-settlement-process#service",
-      "name": "SettleLoans - Lendingkart Business Loan Settlement & MSME Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Lendingkart business loans, working capital facilities, and co-lending credit lines under RBI compromise frameworks with maximum debt waivers and complete harassment protection.",
-      "url": "https://www.settleloans.in/lendingkart-business-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/lendingkart-business-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1520",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Varma"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "Our automotive spare parts unit in Pune suffered a massive liquidity crunch after an OEM buyer delayed payments for six months. Our Lendingkart unsecured working capital loan of ₹18.5 Lakhs went into default, and repetitive daily NACH debits drained over ₹40,000 in return fees from our current account. SettleLoans intervened immediately, helped us revoke the electronic mandate via our bank, issued an anti-harassment legal notice to Lendingkart's collections desk, and negotiated a structured compromise settlement at ₹8.8 Lakhs with a 52% principal waiver. We received our stamped sanction letter and ₹0 NDC seamlessly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manpreet Kaur"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "As directors of a garment manufacturing firm in Ludhiana, we were served an advocate demand notice followed by a sole arbitration notice from Lendingkart Finance claiming ₹24 Lakhs, including arbitrary penal charges. SettleLoans audited the loan ledger, proved that ₹3.8 Lakhs constituted unlawful compounding interest under RBI fair lending directives, and challenged the unilateral arbitrator appointment. Their advocates negotiated directly with the Stressed Assets Committee to close the entire liability for ₹11.2 Lakhs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Kulkarni"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "I run a chemical distribution proprietorship in Nagpur. When agricultural client receivables froze, I couldn't service my ₹12 Lakhs Lendingkart business loan. Recovery agencies began calling my family members and threatening court warrants. SettleLoans stepped in, brought complete communication discipline by routing all correspondence through legal channels, and represented me at a National Lok Adalat session where the matter was settled for ₹5.9 Lakhs with complete discharge of personal guarantee liabilities.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepa Sundaram"
-          },
-          "datePublished": "2026-08-28",
-          "reviewBody": "Lendingkart recovery executives turned up at our electronics store in Chennai during busy festive trading hours, demanding instant cash. SettleLoans immediately drafted a formal complaint to the Principal Nodal Officer and initiated RBI Ombudsman escalation for gross violation of the Recovery Agent Fair Practices Code. The harassment stopped within 24 hours, and we subsequently finalized a 48% One-Time Settlement with an authentic No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -303,21 +197,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -450,7 +330,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -868,7 +748,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
                     Account Remittance &amp; NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Pay the settlement sum directly into the Lendingkart loan account via RTGS/NEFT. Enforce delivery of the No Dues Certificate within 30 days under RBI mandates.
+                    Pay the settlement sum directly into the Lendingkart loan account via RTGS/NEFT. Then ask in writing for the No Dues Certificate and check your credit report; there is no RBI-mandated NDC timeline for unsecured loans.
                   </p>
                 </div>
               </div>
@@ -957,7 +837,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
                 Borrowers must verify that the OTS sanction letter is issued on official Lendingkart Finance Limited corporate letterhead containing their Corporate Identification Number (CIN), registered office details, loan account numbers, authorized officer signature, and branch seal. The document must explicitly confirm full and final settlement with zero remaining balance upon payment.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                For MSME entities, the letter must confirm the unconditional discharge of all personal guarantees. Under RBI Circular RBI/2023-24/60, Lendingkart is mandated to issue the formal No Dues Certificate and update credit bureaus within 30 calendar days, subject to statutory compensation of ₹5,000 per day of delay payable directly to the borrower.
+                For MSME entities, the letter must confirm the unconditional discharge of all personal guarantees. It should also commit Lendingkart to issue the formal No Dues Certificate after payment. There is no RBI-mandated NDC timeline for unsecured loans (RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans), so get this in writing and check your credit report afterwards.
               </p>
             </section>
 
@@ -1061,7 +941,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Portal for Complaints on NBFC Harassment &amp; Excessive Penal Charges
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026:</strong> Online Portal for Complaints on NBFC Harassment &amp; Excessive Penal Charges
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1235,7 +1115,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Stamped Sanction Verification:</strong> Every settlement is verified on corporate letterhead before any funds are disbursed, guaranteeing zero residual liability.
+                    <strong>100% Stamped Sanction Verification:</strong> Every settlement is verified on corporate letterhead before any funds are disbursed, so the letter clearly records zero residual liability.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

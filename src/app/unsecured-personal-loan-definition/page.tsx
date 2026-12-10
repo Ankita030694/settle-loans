@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/unsecured-loan-definition.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Unsecured Personal Loan Definition",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Unsecured Personal Loan Definition & Guide | SettleLoans",
     description: "Understand the full unsecured personal loan definition. Learn about eligibility, interest rates, benefits, risks, and debt relief options in India.",
-    images: ["https://www.settleloans.in/images/unsecured-loan-definition.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,63 +41,11 @@ export default function UnsecuredPersonalLoanDefinitionPage() {
                 "@id": "https://www.settleloans.in/unsecured-personal-loan-definition#article",
                 "headline": "Unsecured Personal Loan Definition: A Complete Guide",
                 "description": "Understand the full unsecured personal loan definition. Learn about eligibility, interest rates, benefits, risks, and how to apply for an unsecured personal loan in India.",
-                "image": "https://www.settleloans.in/images/unsecured-loan-definition.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/unsecured-personal-loan-definition" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/unsecured-personal-loan-definition#product",
-                "name": "Unsecured Personal Loan Guidance and Settlement Services",
-                "description": "Comprehensive guidance on understanding unsecured personal loans, including definitions, features, benefits, and expert settlement help for borrowers facing financial hardship.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1845"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajiv Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "The detailed explanation of the unsecured personal loan definition helped me understand exactly what I was getting into before applying. SettleLoans also guided me when I faced repayment issues.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita Desai" },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "I was confused about the difference between secured and unsecured loans. This guide cleared all my doubts. Their support team is highly knowledgeable about the nuances of personal loans.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans provided exceptional clarity on unsecured loans. When my business took a hit, their advice on managing unsecured debt was invaluable and saved me from immense stress.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "4" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Patel" },
-                        "datePublished": "2024-04-18",
-                        "reviewBody": "Understanding the core unsecured personal loan definition was crucial for me. This page breaks down complex financial terms into simple, easy-to-digest information. Highly recommended reading for all borrowers.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Verma" },
-                        "datePublished": "2024-03-30",
-                        "reviewBody": "Excellent resource! I learned about the importance of credit scores and how interest rates are calculated for unsecured personal loans. Very informative and helpful content.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -188,8 +136,7 @@ export default function UnsecuredPersonalLoanDefinitionPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.settleloans.in/services" },
-                    { "@type": "ListItem", "position": 3, "name": "Unsecured Personal Loan Definition", "item": "https://www.settleloans.in/unsecured-personal-loan-definition" }
+                    { "@type": "ListItem", "position": 2, "name": "Unsecured Personal Loan Definition", "item": "https://www.settleloans.in/unsecured-personal-loan-definition" }
                 ]
             }
         ]
@@ -210,7 +157,6 @@ export default function UnsecuredPersonalLoanDefinitionPage() {
         { id: "consequences-of-default", title: "Consequences of Default" },
         { id: "loan-settlement-options", title: "Loan Settlement Options" },
         { id: "expert-tips", title: "Expert Tips" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -574,58 +520,7 @@ export default function UnsecuredPersonalLoanDefinitionPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Unsecured Personal Loan Guidance Success Stories</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rajiv Sharma",
-                                        loc: "Delhi",
-                                        outcome: "Complete Clarity Achieved",
-                                        story: "The detailed explanation of the unsecured personal loan definition helped me understand exactly what I was getting into before applying. SettleLoans also guided me when I faced repayment issues."
-                                    },
-                                    {
-                                        name: "Anita Desai",
-                                        loc: "Mumbai",
-                                        outcome: "Saved from High Interest",
-                                        story: "I was confused about the difference between secured and unsecured loans. This guide cleared all my doubts. Their support team is highly knowledgeable about the nuances of personal loans."
-                                    },
-                                    {
-                                        name: "Vikram Singh",
-                                        loc: "Bangalore",
-                                        outcome: "Successful Debt Management",
-                                        story: "SettleLoans provided exceptional clarity on unsecured loans. When my business took a hit, their advice on managing unsecured debt was invaluable and saved me from immense stress."
-                                    },
-                                    {
-                                        name: "Priya Patel",
-                                        loc: "Pune",
-                                        outcome: "Empowered Financial Decision",
-                                        story: "Understanding the core unsecured personal loan definition was crucial for me. This page breaks down complex financial terms into simple, easy-to-digest information. Highly recommended reading for all borrowers."
-                                    },
-                                    {
-                                        name: "Rahul Verma",
-                                        loc: "Hyderabad",
-                                        outcome: "Credit Score Protected",
-                                        story: "Excellent resource! I learned about the importance of credit scores and how interest rates are calculated for unsecured personal loans. Very informative and helpful content."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Unsecured Personal Loan Definition FAQs</h2>

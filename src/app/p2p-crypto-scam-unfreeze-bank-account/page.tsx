@@ -47,48 +47,11 @@ export default function P2PCryptoScamUnfreezePage() {
         "@id": "https://www.settleloans.in/p2p-crypto-scam-unfreeze-bank-account#article",
         "headline": "How to Unfreeze Bank Account After P2P Crypto Scam: The Ultimate Legal Roadmap",
         "description": "Comprehensive guide for Indian bank account holders whose accounts were frozen due to P2P crypto transactions and suspected scams.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-27",
-        "dateModified": "2026-03-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/p2p-crypto-scam-unfreeze-bank-account#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/p2p-crypto-scam-unfreeze-bank-account#product",
-        "name": "Bank Account Unfreeze Support Information",
-        "description": "Information and support for unfreezing bank accounts linked to P2P crypto scams.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun R." },
-            "datePublished": "2026-01-15",
-            "reviewBody": "My account was frozen for 3 months. SettleLoans' guide and legal team helped me draft the correct response to the Cyber Cell.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera G." },
-            "datePublished": "2026-02-20",
-            "reviewBody": "Excellent information on Section 106 BNSS. I finally understand why my account was frozen and how to fix it.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -248,7 +211,6 @@ export default function P2PCryptoScamUnfreezePage() {
                 { id: "blocking-unlawful-freezes", title: "Stopping Unlawful Freezes" },
                 { id: "settleloans-assistance", title: "How We Can Help" },
                 { id: "future-precautions", title: "Future P2P Safeguards" },
-                { id: "review-snippets-section", title: "Success Stories" },
                 { id: "faqs-section", title: "Common Questions" }
               ]}
             />
@@ -514,31 +476,7 @@ export default function P2PCryptoScamUnfreezePage() {
               </div>
             </section>
 
-            <section id="review-snippets-section" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Verified Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { name: "Arjun R.", loc: "Mumbai", type: "Binance P2P Freeze", story: "My HDFC account was frozen because of a 50k transaction. SettleLoans helped me reach out to the Telangana Cyber Cell. Within 20 days, my NOC was processed. Excellent service." },
-                  { name: "Meera G.", loc: "Bangalore", type: "Full Account Freeze", story: "The bank froze my whole account for a small 5k dispute. SettleLoans drafted the legal notice and the bank converted it into a specific lien. I can finally pay my rent again." },
-                  { name: "Suresh P.", loc: "Delhi", type: "Second Layer Suspect", story: "I didn't even know I received stolen money. The Cyber Cell IO was very strict, but with professional representation, they understood my situation. My account is active now." },
-                  { name: "Aavya K.", loc: "Hyderabad", type: "Writ Petition Success", story: "After months of waiting, we filed a writ in the High Court. The judge ordered the release within 2 weeks. Thank you SettleLoans for the roadmap." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-shadow">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* Conclusion */}
             <section className="mb-16">
@@ -583,7 +521,7 @@ export default function P2PCryptoScamUnfreezePage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides consultancy and professional guidance for debt and financial disputes. We are not a law firm and the information above should not be treated as formal legal advice. Please consult a qualified advocate for specific legal proceedings in a court of law.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides professional guidance for debt and financial disputes, and our in-house advocates handle legal proceedings. The information above is general information and should not be treated as formal legal advice for your specific case. Please speak to an advocate before taking specific legal proceedings in a court of law.</p>
             </div>
 
             {/* Mobile CTA */}
@@ -634,7 +572,7 @@ export default function P2PCryptoScamUnfreezePage() {
                   <Link href="/digital-online-cyber-loan-disputes" className="text-sm text-blue-600 hover:underline">Cyber Loan Dispute Guide</Link>
                   <Link href="/loan-default-recovery-freeze-defense" className="text-sm text-blue-600 hover:underline">Recovery Freeze Defense</Link>
                   <Link href="/rbi-rules-for-recovery-agents" className="text-sm text-blue-600 hover:underline">RBI Rules for Agents</Link>
-                  <Link href="/can-i-go-to-jail-for-loan-default-in-india" className="text-sm text-blue-600 hover:underline">Legal Rights of Borrowers</Link>
+                  <Link href="/can-i-go-to-jail-for-loan-default" className="text-sm text-blue-600 hover:underline">Legal Rights of Borrowers</Link>
                 </nav>
               </div>
 

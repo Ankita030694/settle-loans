@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     description: 'Comprehensive guide to bank loan settlement rules in India. Learn RBI guidelines, one-time settlement (OTS) steps, and legal debt relief.',
     url: 'https://www.settleloans.in/bank-loan-settlement-rules',
     type: "article",
-    images: ['https://www.settleloans.in/images/loan-settlement-rules.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: 'Bank Loan Settlement Rules in India | Guide',
     description: 'Comprehensive guide to bank loan settlement rules in India. Learn RBI guidelines, one-time settlement (OTS) steps, and legal debt relief.',
-    images: ['https://www.settleloans.in/images/loan-settlement-rules.jpg'],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -34,63 +34,11 @@ export default function BankLoanSettlementRulesPage() {
                 "@id": "https://www.settleloans.in/bank-loan-settlement-rules#article",
                 "headline": "Bank Loan Settlement Rules 2024: RBI Guidelines, Procedure & CIBIL Impact",
                 "description": "Comprehensive guide to bank loan settlement rules in India. Learn about RBI guidelines, one-time settlement (OTS) procedures, and how to settle your debt while managing your credit score.",
-                "image": "https://www.settleloans.in/images/loan-settlement-rules.jpg",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-05-07",
+                "image": "https://www.settleloans.in/og-image.jpg",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/bank-loan-settlement-rules" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-loan-settlement-rules#product",
-                "name": "Professional Loan Settlement Consultancy",
-                "description": "Expert legal and financial assistance for bank loan settlements, OTS negotiations, and credit score management.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2150"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Sharma" },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "SettleLoans helped me navigate the complex RBI guidelines for my personal loan settlement. I got a 65% waiver on my outstanding dues.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita Desai" },
-                        "datePublished": "2024-03-15",
-                        "reviewBody": "Excellent service. They handled the bank negotiations professionally and ensured I got my No Dues Certificate on time.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Suresh Mani" },
-                        "datePublished": "2024-04-01",
-                        "reviewBody": "Was struggling with credit card debt for years. Their team explained the settlement rules clearly and helped me close the account.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Megha Gupta" },
-                        "datePublished": "2024-04-20",
-                        "reviewBody": "The best decision I made for my financial health. They simplified the entire settlement process and dealt with the recovery agents.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Rathore" },
-                        "datePublished": "2024-05-01",
-                        "reviewBody": "Highly recommend SettleLoans for anyone facing legal notices. They know the SARFAESI and RBI rules inside out.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -181,7 +129,7 @@ export default function BankLoanSettlementRulesPage() {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
-                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/resources" },
+                    { "@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.settleloans.in/all-queries" },
                     { "@type": "ListItem", "position": 3, "name": "Bank Loan Settlement Rules", "item": "https://www.settleloans.in/bank-loan-settlement-rules" }
                 ]
             }
@@ -199,7 +147,6 @@ export default function BankLoanSettlementRulesPage() {
         { id: "negotiation-strategies", title: "Effective Negotiation Strategies" },
         { id: "unsecured-vs-secured", title: "Unsecured vs Secured Settlements" },
         { id: "post-settlement", title: "Post-Settlement Checklist" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Frequently Asked Questions" }
     ];
 
@@ -598,58 +545,7 @@ export default function BankLoanSettlementRulesPage() {
                             </ol>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Settlement Success History</h2>
-                            <div className="grid md:grid-cols-2 gap-10 not-prose">
-                                {[
-                                    {
-                                        name: "Rahul Sharma",
-                                        loc: "New Delhi",
-                                        outcome: "Credit Card Debt Resolved",
-                                        story: "I had over ₹8 Lakhs in credit card debt across three cards. The interest was killing me. SettleLoans negotiated with the banks and helped me settle for a total of ₹3.2 Lakhs. The constant harassment from recovery agents stopped within 48 hours of hiring them. They handled all the calls and letters professionally."
-                                    },
-                                    {
-                                        name: "Anita Desai",
-                                        loc: "Mumbai",
-                                        outcome: "Personal Loan Waiver Secured",
-                                        story: "Due to a medical emergency in my family, I couldn't pay my PL EMIs for 8 months. The bank was threatening a civil suit. SettleLoans helped me get a 65% waiver on the outstanding amount. They ensured the bank issued a clear, legally binding settlement letter before I made any payment. I am now debt-free."
-                                    },
-                                    {
-                                        name: "Suresh Mani",
-                                        loc: "Chennai",
-                                        outcome: "Business Loan Dispute Settled",
-                                        story: "My manufacturing unit hit a rough patch and my SME loan was under SARFAESI action. The bank was going to auction my factory. SettleLoans identified errors in the bank's interest compounding, which gave us leverage. We negotiated a much-needed OTS and I saved my business and my property."
-                                    },
-                                    {
-                                        name: "Megha Gupta",
-                                        loc: "Bangalore",
-                                        outcome: "Peace of Mind Achieved",
-                                        story: "I was terrified of the recovery agents from 7-day loan apps. They were calling my contacts. SettleLoans took over the communication, explained my legal rights, and forced the apps to settle for the principal amount only. The harassment stopped immediately. I can't thank them enough."
-                                    },
-                                    {
-                                        name: "Vikram Rathore",
-                                        loc: "Jaipur",
-                                        outcome: "Successful Credit Rebuilding",
-                                        story: "After settling my old debts with their help, they didn't just leave me. They guided me on how to improve my credit score step-by-step. Today, my score has improved from 520 to 680, and I have a stable financial future. Their post-settlement support is what makes them different."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">{review.name.split(' ')[0][0]}</div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Bank Loan Settlement Rules & FAQ</h2>

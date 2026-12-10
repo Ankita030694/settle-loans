@@ -124,120 +124,14 @@ const jsonLdGraph = {
       "headline": "PNB Personal Loan Settlement: OTS Scheme, SASTRA Process & Haircut Matrix",
       "description": "A comprehensive strategic guide on negotiating One-Time Settlements (OTS) with Punjab National Bank for personal loans and unsecured facilities, navigating Circle SASTRA provisioning policies, and safeguarding against recovery harassment.",
       "image": "https://www.settleloans.in/images/infographics/pnb-personal-loan-settlement-process.jpg",
-      "datePublished": "2026-08-25T10:00:00+05:30",
-      "dateModified": "2026-08-25T10:00:00+05:30",
+      "datePublished": "2026-08-25",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/pnb-personal-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/pnb-personal-loan-settlement-process#service",
-      "name": "SettleLoans - Punjab National Bank Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial negotiation advisory for settling defaulted Punjab National Bank personal loans, pension credit lines, and unsecured retail debt under PNB OTS compromise frameworks.",
-      "url": "https://www.settleloans.in/pnb-personal-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/pnb-personal-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Harpreet Singh Sodhi"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "I had a PNB personal loan of ₹8.4 Lakhs taken from the Ludhiana branch that defaulted after my manufacturing business faced serious cash flow stagnation. PNB recovery agents visited my home repeatedly. The advocates at SettleLoans stepped in, halted the harassment via legal notices, and negotiated directly with PNB's Circle SASTRA Centre. They secured an official OTS sanction letter at ₹3.6 Lakhs (a 57% waiver) with zero penal interest, and delivered my No Dues Certificate within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajeev Kumar Sharma"
-          },
-          "datePublished": "2026-07-22",
-          "reviewBody": "Following an emergency hospitalization in Delhi NCR, my PNB personal loan EMIs bounced, and PNB placed a hold on my savings account under Section 171 lien. SettleLoans represented me, replied to the bank's Section 138 legal notice, and represented my file in the National Lok Adalat bench. The settlement award was passed with a 50% principal reduction, and the CBS account freeze was revoked immediately.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Aggarwal"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "Defaulted on a PNB ₹6.5 Lakhs personal loan in Jaipur. PNB collection executives were constantly calling relatives. SettleLoans filed an anti-harassment complaint with the PNB Principal Nodal Officer and routed our case into PNB's Special OTS Scheme. We settled the entire loan for ₹2.9 Lakhs paid in two installments, receiving an authentic stamped bank closure letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitabh Srivastava"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "SettleLoans demonstrated deep knowledge of PSU banking hierarchies. They handled our PNB personal loan dispute in Lucknow across the Circle SASTRA and Zonal Committee levels. Their legal team ensured all penal fees were eliminated and secured an official ₹0 No Dues Certificate under the mandatory 30-day RBI timeline.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -304,7 +198,7 @@ const jsonLdGraph = {
           "name": "What is the timeline for PNB to issue the No Dues Certificate (NDC) under RBI rules?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Punjab National Bank is legally mandated to deliver a formal No Dues Certificate (NDC) / Loan Closure Letter and update all credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement payment. If PNB fails to deliver the closure certificate within 30 days without lawful justification, the bank is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) or Loan Closure Letter on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask Punjab National Bank for the NDC in writing after full payment, and check your reports with CIBIL, Experian, Equifax and CRIF High Mark to confirm closure."
           }
         },
         {
@@ -325,21 +219,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -390,7 +270,7 @@ export default function PnbPersonalLoanSettlementPage() {
     },
     {
       question: "What is the timeline for PNB to issue the No Dues Certificate (NDC) under RBI rules?",
-      answer: "Under RBI Circular RBI/2023-24/60, Punjab National Bank is legally mandated to deliver a formal No Dues Certificate (NDC) / Loan Closure Letter and update all credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving full settlement payment. If PNB fails to deliver the closure certificate within 30 days without lawful justification, the bank is statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) or Loan Closure Letter on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask Punjab National Bank for the NDC in writing after full payment, and check your reports with CIBIL, Experian, Equifax and CRIF High Mark to confirm closure."
     },
     {
       question: "How does settling a PNB personal loan impact my CIBIL score and credit profile?",
@@ -481,7 +361,7 @@ export default function PnbPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -559,7 +439,7 @@ export default function PnbPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Enforceable 30-Day NDC Mandate:</strong> Under RBI Circular RBI/2023-24/60, PNB is legally required to deliver a formal ₹0 No Dues Certificate within 30 days of settlement payment or pay ₹5,000 daily delay compensation.</span>
+                  <span><strong>Written ₹0 NDC:</strong> There is no RBI-mandated NDC timeline for unsecured personal loans, so insist on a written settlement letter and a formal ₹0 No Dues Certificate from PNB, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -880,7 +760,7 @@ export default function PnbPersonalLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Deposit the agreed settlement amount directly into your designated PNB loan account number via RTGS, NEFT, or CBS transfer. Under RBI Circular RBI/2023-24/60, PNB is legally required to deliver a formal No Dues Certificate and update credit bureaus within 30 calendar days.
+                    Deposit the agreed settlement amount directly into your designated PNB loan account number via RTGS, NEFT, or CBS transfer. Then ask PNB in writing for a formal No Dues Certificate and check your credit report to confirm closure; there is no RBI-mandated NDC timeline for unsecured loans.
                   </p>
                 </div>
               </div>
@@ -920,7 +800,7 @@ export default function PnbPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-[#1F5EFF] flex-shrink-0 mt-1" />
-                  <span><strong>Statutory 30-Day NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, PNB is legally mandated to deliver the formal No Dues Certificate within 30 days or pay ₹5,000 daily compensation.</span>
+                  <span><strong>Written NDC Commitment:</strong> Get PNB&apos;s commitment to issue the formal No Dues Certificate in writing; RBI Circular RBI/2023-24/60 covers property documents on secured loans, not NDCs on unsecured loans.</span>
                 </li>
               </ul>
             </section>

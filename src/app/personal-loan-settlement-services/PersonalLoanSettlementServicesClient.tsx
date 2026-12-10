@@ -31,21 +31,7 @@ export default function PersonalLoanSettlementServicesClient() {
   const schemaData = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        },
-        "sameAs": [
-          "https://www.facebook.com/settleloans",
-          "https://twitter.com/settleloans",
-          "https://www.linkedin.com/company/settleloans"
-        ]
-      },
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-services/#webpage",
@@ -72,51 +58,11 @@ export default function PersonalLoanSettlementServicesClient() {
         "image": [
           "https://www.settleloans.in/images/og/personal-loan-settlement-services.jpg"
         ],
-        "author": {
-          "@type": "Person",
-          "name": "Advocate Aman Chawla",
-          "url": "https://www.settleloans.in"
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": {
           "@id": "https://www.settleloans.in/#organization"
         },
-        "reviewedBy": {
-          "@type": "Person",
-          "name": "Advocate Sneha Sharma"
-        }
-      },
-      {
-        "@type": "Product",
-        "name": "Personal Loan Settlement Service",
-        "image": "https://www.settleloans.in/images/og/personal-loan-settlement-services.jpg",
-        "description": "Professional talks and legal protection services for people struggling with personal loan debt.",
-        "brand": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "142",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Amit Sharma"
-            },
-            "datePublished": "2023-10-15",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5",
-              "bestRating": "5"
-            },
-            "reviewBody": "Sent a legal notice to stop recovery agent harassment. The calls stopped within 48 hours and we settled the loan at 50%. The lawyer was extremely professional."
-          }
-        ]
+        "reviewedBy": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
       }
     ]
   };
@@ -138,40 +84,11 @@ export default function PersonalLoanSettlementServicesClient() {
             Services in India
           </h1>
           <p className="text-[17px] md:text-[19px] text-slate-300/90 mb-10 max-w-[850px] leading-relaxed font-normal">
-            Settle your unpayable personal loans legally with expert legal advocates. Halt recovery harassment, negotiate debt haircuts up to 50%+, and secure formal debt closure.
+            Settle your unpayable personal loans legally with expert legal advocates. Halt recovery harassment, negotiate debt haircuts, and work toward formal debt closure.
           </p>
           <button className="bg-[#2D68FF] hover:bg-blue-600 text-white font-semibold py-3.5 px-10 rounded-lg transition-colors text-[15px] shadow-sm">
             Get Your Free Debt Analysis
           </button>
-        </div>
-      </section>
-
-      {/* Achievements Banner */}
-      <section className="bg-white border-b border-slate-200 py-6">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x divide-slate-100">
-            <div className="px-4">
-              <p className="text-2xl md:text-3xl font-bold text-slate-900">100CR+</p>
-              <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1">AMOUNT RECOVERED</p>
-            </div>
-            <div className="px-4">
-              <p className="text-2xl md:text-3xl font-bold text-slate-900">10,000+</p>
-              <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1">CASES HANDLED</p>
-            </div>
-            <div className="px-4 flex flex-col items-center justify-center">
-              <div className="flex items-center justify-center gap-1.5">
-                <p className="text-2xl md:text-3xl font-bold text-slate-900">4.7</p>
-                <div className="flex bg-white rounded-full p-0.5 shadow-[0_0_2px_rgba(0,0,0,0.2)]">
-                  <svg className="w-4 h-4 text-blue-500 fill-current" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
-                </div>
-              </div>
-              <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1">GOOGLE RATING</p>
-            </div>
-            <div className="px-4">
-              <p className="text-2xl md:text-3xl font-bold text-slate-900">15,000+</p>
-              <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1">CUSTOMERS COUNSELLED</p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -255,7 +172,7 @@ export default function PersonalLoanSettlementServicesClient() {
               <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-[#2D68FF]"></div>
               <div className="text-xs font-extrabold text-slate-800 tracking-widest uppercase mb-4 pl-1">QUICK ANSWER</div>
               <p className="text-slate-700 leading-relaxed text-sm md:text-base font-medium pl-1">
-                Consumers can hire a professional personal loan settlement service to negotiate massive debt reductions on defaulted loans. A formally represented client benefits from a strict halt to recovery agent harassment, as all notices are legally diverted to the agents. Failure by banks to comply with RBI guidelines empowers the legal team to file a formal complaint in the Banking Ombudsman seeking relief for harassment and deficiency in service.
+                Consumers can hire a professional personal loan settlement service to negotiate massive debt reductions on defaulted loans. A formally represented client benefits from a strict halt to recovery agent harassment, as all notices are legally diverted to the agents. Failure by banks to comply with RBI guidelines empowers the legal team to file a formal complaint with the RBI Ombudsman seeking relief for harassment and deficiency in service.
               </p>
             </div>
 
@@ -474,28 +391,7 @@ export default function PersonalLoanSettlementServicesClient() {
               </button>
             </div>
 
-            {/* Client Reviews block */}
-            <div className="bg-white border border-slate-200 rounded-2xl p-7 shadow-sm">
-              <div className="text-[17px] font-extrabold text-slate-900 mb-5">Client Reviews</div>
-              <div className="flex items-center gap-3 mb-7">
-                <div className="flex text-[#F59E0B]">
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                </div>
-                <div className="text-[13px] font-bold text-slate-900">4.9/5 <span className="font-medium text-slate-400 ml-1">(142 reviews)</span></div>
-              </div>
-              
-              <div className="pt-5 border-t border-slate-100">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-9 h-9 rounded-full bg-slate-100 flex items-center justify-center text-[11px] font-extrabold text-slate-500 tracking-wider">AS</div>
-                  <div className="text-sm font-extrabold text-slate-900">Amit Sharma</div>
-                </div>
-                <p className="text-slate-500 text-[13px] italic leading-relaxed font-medium">"Sent a legal notice to stop recovery agent harassment. The calls stopped within 48 hours and we settled the loan at 50%. The lawyer was extremely professional."</p>
-              </div>
-            </div>
+            
 
           </aside>
 
@@ -536,7 +432,7 @@ export default function PersonalLoanSettlementServicesClient() {
             </div>
             
             <p className="text-slate-600 font-medium leading-loose max-w-4xl mb-12 text-[15px]">
-              Settle Loan is India's trusted debt relief and legal tech platform. Founded in 2022 and headquartered in New Delhi, Settle Loan has counselled 15,000+ people on severe debt traps, personal loan defaults, and recovery harassment. Settle Loan focuses on fast out-of-court settlements and connects you with top panel advocates.
+              Settle Loan is India's trusted debt relief and legal tech platform. Founded in 2022 and headquartered in New Delhi, Settle Loan counsels people facing severe debt traps, personal loan defaults, and recovery harassment. Settle Loan focuses on fast out-of-court settlements and connects you with top panel advocates.
             </p>
             
             <div>

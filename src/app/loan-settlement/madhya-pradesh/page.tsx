@@ -18,7 +18,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Loan Settlement in Madhya Pradesh | Legal Debt Relief",
-  description: 'Get expert loan settlement services in Madhya Pradesh across Bhopal, Indore, and Gwalior. Reduce your bank debt by up to 50% legally.',
+  description: 'Get expert loan settlement services in Madhya Pradesh across Bhopal, Indore, and Gwalior. Negotiate a legal settlement of your bank debt, with terms based on your case.',
   alternates: {
     canonical: 'https://www.settleloans.in/loan-settlement/madhya-pradesh',
   },
@@ -97,20 +97,10 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Loan Settlement in Madhya Pradesh: A Complete Legal Guide",
       "description": "Comprehensive guide to debt resolution in Madhya Pradesh. Understand the MP Money Lenders Act, Lok Adalat processes via MPSLSA, and how to settle bank loans legally in Bhopal and Indore.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-02-03",
-      "dateModified": "2024-02-03"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-02-03",
+      "dateModified": "2026-10-27"
     },
     {
       "@type": "FAQPage",
@@ -122,31 +112,6 @@ const jsonLd = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "Product",
-      "name": "Loan Settlement Services Madhya Pradesh",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "345"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Aditya Sharma" },
-          "datePublished": "2023-11-15",
-          "reviewBody": "SettleLoans helped me resolve my mounting credit card debt in Indore. They negotiated a 60% waiver and stopped the harassment from agents within 48 hours.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Rajesh Meena" },
-          "datePublished": "2024-01-05",
-          "reviewBody": "The team assisted me with my KCC loan settlement in Vidisha. Their knowledge of local laws and Lok Adalat processes is exceptional.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ]
 };
@@ -170,7 +135,7 @@ const Page = () => {
                         Expert Loan Settlement <br className="hidden md:block"/> in Madhya Pradesh
                     </h1>
                     <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
-                        Empowering borrowers in Bhopal, Indore, and across MP with strategic legal debt relief. Leverage our deep expertise in the MP Money Lenders Act and Lok Adalats to achieve up to 60% waivers legally.
+                        Empowering borrowers in Bhopal, Indore, and across MP with strategic legal debt relief. Leverage our deep expertise in the MP Money Lenders Act and Lok Adalats to negotiate a legal settlement; outcomes depend on the lender and your case.
                     </p>
                     <div className="flex justify-center items-center">
                         <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -221,7 +186,6 @@ const Page = () => {
                                 { id: "debt-trap-strategies", title: "Escape the Debt Trap" },
                                 { id: "legal-protections-borrowers", title: "Your Legal Protections" },
                                 { id: "rebuilding-credit-mp", title: "Rebuilding CIBIL in MP" },
-                                { id: "success-stories-heart-of-india", title: "MP Success Stories" },
                                 { id: "faqs-madhya-pradesh", title: "Madhya Pradesh FAQs" }
                             ]}
                         />
@@ -254,7 +218,7 @@ const Page = () => {
                         <p>Madhya Pradesh has one of the most proactive State Legal Services Authorities (MPSLSA) in the country. The Lok Adalats, or 'People's Courts', are a cornerstone of debt resolution in the state. These forums provide a platform where disputes between banks and borrowers can be settled amicably, without the need for prolonged litigation and expensive court fees.</p>
                         <p>National Lok Adalats are held regularly in Bhopal, Indore, Gwalior, and Jabalpur, as well as in smaller district courts. These sessions are specifically designed to handle 'Pre Litigation' and 'Pending' cases involving bank loans and credit cards. The beauty of a Lok Adalat settlement is its finality. Once an award is passed, it has the same status as a civil court decree. It is binding on both the bank and the borrower, and it cannot be appealed in a higher court. This provides an absolute 'No Dues' certificate and a clean break from the debt.</p>
                         <p>However, many borrowers in MP are hesitant to attend Lok Adalats because they feel intimidated by the presence of bank officials and legal staff. This is where SettleLoans provides a critical advantage. We act as your professional advocates in the Lok Adalat process. We engage with the bank's regional credit managers weeks before the session, presenting your hardship case and negotiating the settlement terms in advance. By the time the Lok Adalat date arrives, we often have a pre agreed figure that is significantly lower than the bank's initial demand.</p>
-                        <p>In the Lok Adalat, we ensure that the bench, which usually consists of a judicial officer and a social worker, understands your genuine financial distress. Whether it is a failed business in Ujjain or a loss of employment in Ratlam, we document these factors to secure the maximum possible waiver. We have successfully helped hundreds of clients in MP settle their debts through this forum, achieving discounts ranging from 40% to 65% on the total outstanding amount.</p>
+                        <p>In the Lok Adalat, we ensure that the bench, which usually consists of a judicial officer and a social worker, understands your genuine financial distress. Whether it is a failed business in Ujjain or a loss of employment in Ratlam, we document these factors to secure the maximum possible waiver. We help clients in MP settle their debts through this forum; the discount in each case depends on the lender and the borrower&apos;s hardship.</p>
                     </section>
 
                     <section id="banking-harassment-redressal" className="scroll-mt-32 mb-16">
@@ -305,41 +269,7 @@ const Page = () => {
                         <p>We also advise our clients on 'Credit Mix' and 'Utilization' strategies. For example, taking a small consumer durable loan for a mobile or appliance and paying it off on time is another great way to boost your score. Within a couple of years of disciplined financial behavior, many of our clients in MP have seen their scores rise back above 750, making them eligible for home loans and car loans at competitive rates. Your past does not have to be your permanent future.</p>
                     </section>
 
-                    <section id="success-stories-heart-of-india" className="scroll-mt-32 mb-16 text-center">
-                        <h2 className="text-4xl font-black mb-12">Success Stories from the Heart of India</h2>
-                        <div className="grid md:grid-cols-2 gap-8 not-prose">
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">A</div>
-                                    <div className="text-left">
-                                        <h3 className="font-black text-xl">Aditya S.</h3>
-                                        <p className="text-sm text-gray-500">Indore, MP</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"SettleLoans helped me resolve my mounting credit card debt in Indore. They negotiated a 60% waiver and stopped the harassment from agents within 48 hours. I can finally sleep at night."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-red-600 font-bold uppercase tracking-wider">Debt: ₹15 Lakhs</span>
-                                    <span className="font-mono text-green-600 font-bold uppercase tracking-wider">Saved: ₹9.5 Lakhs</span>
-                                </div>
-                            </div>
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">R</div>
-                                    <div className="text-left">
-                                        <h4 className="font-black text-xl">Rajesh M.</h4>
-                                        <p className="text-sm text-gray-500">Vidisha, MP</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"The team assisted me with my KCC loan settlement. Their knowledge of local laws and Lok Adalat processes is exceptional. They saved my family's agricultural land."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-gray-600 font-bold uppercase tracking-wider">Status: Fully Resolved</span>
-                                    <span className="font-mono text-blue-600 font-bold uppercase tracking-wider">Asset Protected</span>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    
 
                     <section id="faqs-madhya-pradesh" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-8">Madhya Pradesh Loan Settlement FAQs</h2>

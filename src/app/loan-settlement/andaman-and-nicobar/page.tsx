@@ -85,20 +85,10 @@ const jsonLd = {
       "@type": "Article",
       "headline": "Loan Settlement in Andaman and Nicobar: The Complete Legal Guide",
       "description": "Comprehensive guide to debt resolution in the Andaman and Nicobar Islands. Learn how to stop harassment, negotiate waivers, and settle loans legally.",
-      "author": {
-        "@type": "Organization",
-        "name": "SettleLoans"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      },
-      "datePublished": "2024-02-03",
-      "dateModified": "2024-02-03"
+      "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+      "datePublished": "2026-02-03",
+      "dateModified": "2026-10-27"
     },
     {
       "@type": "FAQPage",
@@ -110,31 +100,6 @@ const jsonLd = {
           "text": faq.answer
         }
       }))
-    },
-    {
-      "@type": "Product",
-      "name": "Andaman and Nicobar Loan Settlement Services",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "154"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Mohammad Rizwan" },
-          "datePublished": "2023-11-20",
-          "reviewBody": "Working in Port Blair, I was constantly worried about my credit card debt. SettleLoans helped me close two cards for less than half the amount. No more calls!",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Deepa Mani" },
-          "datePublished": "2024-01-05",
-          "reviewBody": "Highly professional service. They understood my situation and negotiated with the bank patiently. Highly recommend for anyone in debt.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-        }
-      ]
     }
   ]
 };
@@ -157,7 +122,7 @@ const Page = () => {
                         Professional Loan Settlement in <br className="hidden md:block"/> Andaman & Nicobar Islands
                     </h1>
                     <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
-                        Struggling with debt in Port Blair, Diglipur, or Campbell Bay? Our legal experts help you stop harassment and settle loans for up to 60% less. Regain your financial peace of mind today.
+                        Struggling with debt in Port Blair, Diglipur, or Campbell Bay? Our legal experts help you stop harassment and negotiate a settlement on your loans (amounts depend on your case and are never guaranteed). Regain your financial peace of mind today.
                     </p>
                     <div className="flex justify-center items-center">
                         <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -208,7 +173,6 @@ const Page = () => {
                                 { id: "lok-adalat-andaman", title: "Lok Adalat & Dispute Resolution" },
                                 { id: "cibil-recovery-strategies", title: "Rebuilding Credit After Settlement" },
                                 { id: "why-consult-experts", title: "Why Professional Help Matters" },
-                                { id: "success-stories-andaman", title: "Success Stories from the Islands" },
                                 { id: "frequently-asked-questions", title: "Andaman Debt FAQs" }
                             ]}
                         />
@@ -298,46 +262,12 @@ const Page = () => {
                     <section id="why-consult-experts" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-6">Why Professional Help Matters in the Islands</h2>
                         <p>You might be tempted to try and negotiate with your bank yourself. While possible, it is often fraught with challenges. Banks are large institutions with aggressive collection departments and skilled negotiators. Their goal is to recover as much as possible, often by using pressure tactics. When you negotiate as an individual, you are at a disadvantage because of the emotional stress of the situation and the lack of specialized knowledge about the bank's internal 'floor prices'.</p>
-                        <p>SettleLoans brings a collective bargaining power to the table. We represent thousands of clients, which gives us a level of influence that an individual simply cannot match. We know which banks are currently looking to clean their balance sheets and which ones are more likely to offer deep waivers. We speak the bank's language, dealing with regional managers and legal heads directly. In the Andaman and Nicobar Islands, where the physical distance from bank headquarters can lead to communication gaps, having a professional firm that bridges that gap is essential.</p>
+                        <p>SettleLoans brings a collective bargaining power to the table. As professional negotiators, we bring experience that an individual borrower usually does not have. We know which banks are currently looking to clean their balance sheets and which ones are more likely to offer deep waivers. We speak the bank's language, dealing with regional managers and legal heads directly. In the Andaman and Nicobar Islands, where the physical distance from bank headquarters can lead to communication gaps, having a professional firm that bridges that gap is essential.</p>
                         <p>We also provide an essential service: **Verification of Settlement**. Many individuals have been cheated by unscrupulous agents who gave them fake settlement letters, took their money, and left them still in debt. We ensure that every letter we receive is 100% genuine, verified through the bank's official channels. We ensure that the terms are clear and that there are no 'hidden clauses' that could come back to haunt you later. With SettleLoans, you are paying for security, expertise, and peace of mind.</p>
                         <p>Our digital first approach is perfectly suited for the islands. Even if you are in a remote area with limited physical access to bank branches, our platform allows you to upload documents, track your progress, and communicate with your dedicated legal advisor seamlessly. We don't just provide a service; we provide a partnership. We are committed to seeing you through the darkest part of your financial journey and out into the light of debt freedom.</p>
                     </section>
 
-                    <section id="success-stories-andaman" className="scroll-mt-32 mb-16 text-center">
-                        <h2 className="text-4xl font-black mb-12">Success Stories from Andaman & Nicobar</h2>
-                        <div className="grid md:grid-cols-2 gap-8 not-prose">
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">M</div>
-                                    <div className="text-left">
-                                        <h3 className="font-black text-xl">Mohammad R.</h3>
-                                        <p className="text-sm text-gray-500">Port Blair</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"I was struggling with three credit cards and a personal loan. The interest was more than my monthly earnings. SettleLoans stepped in, stopped the harassment, and settled everything for a 55% waiver. I finally feel like I can breathe again."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-red-600 font-bold uppercase tracking-wider">Debt: ₹8.4 Lakhs</span>
-                                    <span className="font-mono text-green-600 font-bold uppercase tracking-wider">Saved: ₹4.6 Lakhs</span>
-                                </div>
-                            </div>
-                            <div className="bg-white p-8 rounded-3xl border border-[#DEDEDE] shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
-                                <div className="flex items-center mb-6">
-                                    <div className="w-14 h-14 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] text-xl mr-4">D</div>
-                                    <div className="text-left">
-                                        <h4 className="font-black text-xl">Deepa M.</h4>
-                                        <p className="text-sm text-gray-500">Diglipur</p>
-                                    </div>
-                                    <div className="ml-auto text-yellow-500">★★★★★</div>
-                                </div>
-                                <p className="text-lg italic mb-6 text-left leading-relaxed">"Living in a remote area, I felt I had no way to deal with the banks in Kolkata. SettleLoans handled everything digitally. They settled my loan professionally and kept me updated at every step. Truly grateful for their help."</p>
-                                <div className="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center text-sm">
-                                    <span className="font-mono text-gray-600 font-bold uppercase tracking-wider">Status: Fully Resolved</span>
-                                    <span className="font-mono text-blue-600 font-bold uppercase tracking-wider">Legal Shield Provided</span>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+                    
 
                     <section id="frequently-asked-questions" className="scroll-mt-32 mb-16">
                         <h2 className="text-3xl font-black mb-8">Frequently Asked Questions: Andaman Edition</h2>

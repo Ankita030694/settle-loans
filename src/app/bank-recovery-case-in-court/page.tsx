@@ -48,32 +48,11 @@ export default function BankRecoveryCasePage() {
                 "@id": "https://www.settleloans.in/bank-recovery-case-in-court#article",
                 "headline": "Understanding Bank Recovery Suits in India: From Summons to Settlement",
                 "description": "An exhaustive analysis of judicial debt recovery channels including Civil Courts, DRTs, and Summary Proceedings under Order 37 CPC.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-10",
-                "dateModified": "2024-03-10",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-10",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-recovery-case-in-court#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/bank-recovery-case-in-court#product",
-                "name": "Court Debt Defense Consultation",
-                "description": "Professional legal strategy and mediation services for borrowers facing bank recovery cases in Indian courts.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.97",
-                    "reviewCount": "3150"
-                }
             },
             {
                 "@type": "FAQPage",
@@ -421,44 +400,7 @@ export default function BankRecoveryCasePage() {
                             </ul>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Real Stories of Litigation Defense</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Harish G.",
-                                        loc: "Delhi",
-                                        type: "Personal Loan Case",
-                                        outcome: "Summary Suit Dismissed",
-                                        story: "The bank filed an Order 37 suit. We proved the 'Acknowledgment of Debt' was forged. The court granted unconditional leave to defend, and the bank eventually settled for 4L."
-                                    },
-                                    {
-                                        name: "Suman R.",
-                                        loc: "Hyderabad",
-                                        type: "Credit Card Default",
-                                        outcome: "Decree Set Aside",
-                                        story: "I received an ex-parte decree notice for an address I left 5 years ago. We proved improper service under Order 9 Rule 13. The court restored the case, allowing us to settle on fair terms."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-widest leading-none">Bank Recovery Case FAQs</h2>
@@ -481,7 +423,7 @@ export default function BankRecoveryCasePage() {
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
                             <p className="text-gray-400 text-sm italic font-black uppercase tracking-tighter leading-relaxed">
-                                Disclaimer: SettleLoans is a financial strategy firm. We are not a law firm and do not represent clients in court. Litigation is governed by the CPC and relevant laws. Always consult a qualified advocate for filing responses or appearing in court.
+                                Disclaimer: SettleLoans has in-house advocates. Litigation is governed by the CPC and relevant laws, and outcomes depend on the facts of each case. Always get advice on your specific case before filing responses or appearing in court.
                             </p>
                         </div>
 

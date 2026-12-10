@@ -13,9 +13,20 @@ export const metadata: Metadata = {
   },
 };
 
+const contactJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "@id": "https://www.settleloans.in/contact#webpage",
+  "url": "https://www.settleloans.in/contact",
+  "name": "Contact SettleLoans",
+  "inLanguage": "en-IN",
+  "about": { "@id": "https://www.settleloans.in/#organization" }
+};
+
 export default function ContactPage() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd) }} />
       <main className="flex-grow">
         <ContactForm
           titleAs="h1"

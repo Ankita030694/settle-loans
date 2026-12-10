@@ -38,7 +38,7 @@ export default function DirectorDefaultImpactPage() {
             "@type": "ListItem",
             "position": 2,
             "name": "Business Loan Resources",
-            "item": "https://www.settleloans.in/business-loans"
+            "item": "https://www.settleloans.in/business-loan-settlement"
           },
           {
             "@type": "ListItem",
@@ -53,20 +53,10 @@ export default function DirectorDefaultImpactPage() {
         "@id": "https://www.settleloans.in/does-director-personal-loan-default-affect-company-msme-business-loan-eligibility#article",
         "headline": "Does a Director's Personal Loan Default Affect Their Company's MSME Loan Eligibility?",
         "description": "A crucial guide for business owners and startup founders explaining how banks evaluate commercial risk when a director defaults on a personal loan.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-22",
-        "dateModified": "2024-03-22",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/does-director-personal-loan-default-affect-company-msme-business-loan-eligibility#webpage" }
       },
       {
@@ -146,7 +136,6 @@ export default function DirectorDefaultImpactPage() {
               <TableOfContents
                 items={[
                   { id: "introduction", title: "The Reality of Commercial Risk" },
-                  { id: "separate-entity-myth", title: "The 'Separate Legal Entity' Myth" },
                   { id: "why-banks-scrutinize", title: "Why Banks Scrutinize Directors" },
                   { id: "ccr-anatomy", title: "Anatomy of a CIBIL Commercial Report" },
                   { id: "types-of-defaults", title: "Defaults that Trigger Red Flags" },
@@ -157,7 +146,6 @@ export default function DirectorDefaultImpactPage() {
                   { id: "alternative-financing", title: "Short-Term Alternative Financing" },
                   { id: "preventative-structures", title: "Preventative Board Structures" },
                   { id: "how-to-restore", title: "Restoring Creditworthiness" },
-                  { id: "success-stories", title: "Client Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -429,44 +417,7 @@ export default function DirectorDefaultImpactPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rajeev S.",
-                    loc: "Tech Startup Founder",
-                    type: "SettleLoans Client",
-                    outcome: "₹50L Loan Sanctioned",
-                    story: "Our ₹50 Lakh MSME loan was rejected because my co-founder had a ₹4 Lakh credit card default. The experts negotiated a settlement on his card, cleared his CIBIL, and our business loan was sanctioned within 45 days."
-                  },
-                  {
-                    name: "Amit K.",
-                    loc: "Manufacturing SME",
-                    type: "SettleLoans Client",
-                    outcome: "CC Limits Unfrozen",
-                    story: "My working capital limit was frozen because of a personal loan I defaulted on during Covid. The legal team guided me to settle the debt legally, providing the NDC to my bank, which instantly unfroze our accounts."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center underline italic">Frequently Asked Questions</h2>

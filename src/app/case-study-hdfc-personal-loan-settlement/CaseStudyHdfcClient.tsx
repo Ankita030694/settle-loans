@@ -818,7 +818,7 @@ export default function CaseStudyHdfcClient() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   HDFC Personal Loan Settlement Guide

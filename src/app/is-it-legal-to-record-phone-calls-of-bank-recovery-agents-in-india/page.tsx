@@ -47,76 +47,11 @@ export default function RecordRecoveryAgentsPage() {
         "@id": "https://www.settleloans.in/is-it-legal-to-record-phone-calls-of-bank-recovery-agents-in-india#article",
         "headline": "Is It Legal to Record Phone Calls of Bank Recovery Agents in India?",
         "description": "Explains the legality of recording your own phone conversations in India under the Indian Evidence Act as proof against bank harassment.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-05-15",
-        "dateModified": "2024-05-15",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/is-it-legal-to-record-phone-calls-of-bank-recovery-agents-in-india#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/is-it-legal-to-record-phone-calls-of-bank-recovery-agents-in-india#product",
-        "name": "Anti-Harassment Legal Action & Defense against Recovery Agents",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "image": "https://www.settleloans.in/logo/logo.svg",
-        "description": "Submit recovery agent call recordings to our legal team to file a severe harassment case against the bank.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "890",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikas K." },
-            "datePublished": "2024-02-14",
-            "reviewBody": "I recorded the abusive calls as suggested here and SettleLoans used them to file an RBI Ombudsman complaint. The bank immediately stopped the harassment and offered a massive discount to close the matter.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Neha R." },
-            "datePublished": "2024-03-21",
-            "reviewBody": "I was scared they would sue me for recording. After reading this, I recorded everything. It served as bulletproof evidence in DRT against the illegal practices of my lender.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Ravi P." },
-            "datePublished": "2024-04-05",
-            "reviewBody": "Recovery agents were threatening my family. My recordings were used by SettleLoans to file a severe harassment case, and the agents were fired instantly by the bank.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita J." },
-            "datePublished": "2024-04-30",
-            "reviewBody": "This guide empowered me. Call recordings are indeed the ultimate weapon against abusive recovery agents. The legal team was brilliant.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" }
-          },
-          {
-             "@type": "Review",
-             "author": { "@type": "Person", "name": "Amit D." },
-             "datePublished": "2024-05-10",
-             "reviewBody": "They verbally abused me, but the moment I submitted my recordings to the SettleLoans legal team, the bank settled the loan for pennies just to make the complaint go away.",
-             "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -188,7 +123,6 @@ export default function RecordRecoveryAgentsPage() {
     { id: "bank-liability-vicarious", title: "Bank's Vicarious Liability" },
     { id: "psychological-impact", title: "Stopping the Mental Trauma" },
     { id: "bank-privacy-myth", title: "The Privacy Violation Myth" },
-    { id: "success-stories", title: "Borrower Success Stories" },
     { id: "faqs", title: "Frequently Asked Questions" }
   ];
 
@@ -324,7 +258,7 @@ export default function RecordRecoveryAgentsPage() {
                 What Specific Behaviors Should You Record?
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                Not every rude tone or demanding voice constitutes a crime. Banks have a legitimate right to demand repayment. However, many common recovery tactics blatantly cross the line into illegality, violating RBI guidelines and the Indian Penal Code (IPC). Your goal is to capture undeniable proof of the following actions:
+                Not every rude tone or demanding voice constitutes a crime. Banks have a legitimate right to demand repayment. However, many common recovery tactics blatantly cross the line into illegality, violating RBI guidelines and the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024. Your goal is to capture undeniable proof of the following actions:
               </p>
               
               <div className="space-y-12">
@@ -343,7 +277,7 @@ export default function RecordRecoveryAgentsPage() {
                   <div>
                     <h3 className="text-2xl font-bold text-[#2E2E2E] mb-2">Threats of Defamation</h3>
                     <p className="text-lg text-gray-700 leading-relaxed">
-                      Record agents threatening to call your employer to get you fired, threatening to contact your relatives to humiliate you, or threatening to visit your neighborhood to loudly proclaim you as a defaulter. This borders on criminal extortion under IPC Section 383, as they are threatening your reputation to induce payment.
+                      Record agents threatening to call your employer to get you fired, threatening to contact your relatives to humiliate you, or threatening to visit your neighborhood to loudly proclaim you as a defaulter. This borders on criminal extortion under Section 308(1) BNS (formerly IPC Section 383), as they are threatening your reputation to induce payment.
                     </p>
                   </div>
                 </div>
@@ -353,7 +287,7 @@ export default function RecordRecoveryAgentsPage() {
                   <div>
                     <h3 className="text-2xl font-bold text-[#2E2E2E] mb-2">Impersonation of Officials</h3>
                     <p className="text-lg text-gray-700 leading-relaxed">
-                      It is a severe crime for a recovery agent to claim over the phone that they are a police officer, a court bailiff, a lawyer, or an RBI official coming to arrest you. Get this claim on tape, as impersonating a public servant is a serious offense under IPC Section 170.
+                      It is a severe crime for a recovery agent to claim over the phone that they are a police officer, a court bailiff, a lawyer, or an RBI official coming to arrest you. Get this claim on tape, as impersonating a public servant is a serious offense under Section 204 BNS (formerly IPC Section 170).
                     </p>
                   </div>
                 </div>
@@ -397,7 +331,7 @@ export default function RecordRecoveryAgentsPage() {
                   <strong>1. The RBI Ombudsman Complaint:</strong> Uploading an audio file of an abusive agent along with a formal complaint to the Reserve Bank of India usually triggers immediate internal panic at the bank. Banks face massive fines and regulatory scrutiny for employing rogue agencies. Upon receiving such a complaint, the bank will often immediately suspend the agency and reach out to you directly to resolve the issue amicably.
                 </p>
                 <p className="text-lg leading-relaxed mb-6 text-gray-800">
-                  <strong>2. Filing an FIR:</strong> If the threats were physical or involved extortion, take the audio recording (and a typed transcript) directly to the police station. Without a recording, police often dismiss harassment complaints as a mere "civil dispute between bank and borrower." The recording forces them to acknowledge the criminal element of criminal intimidation (IPC Section 503) and extortion.
+                  <strong>2. Filing an FIR:</strong> If the threats were physical or involved extortion, take the audio recording (and a typed transcript) directly to the police station. Without a recording, police often dismiss harassment complaints as a mere "civil dispute between bank and borrower." The recording forces them to acknowledge the criminal element of criminal intimidation (Section 351(1) BNS (formerly IPC Section 503)) and extortion.
                 </p>
                 <p className="text-lg leading-relaxed text-gray-800">
                   <strong>3. Leverage for Aggressive Settlement:</strong> Banks hate legal liability and negative PR. When your lawyer serves a stringent legal notice to the bank's headquarters attaching a CD or flash drive of the abusive recordings, the bank's legal team often capitulates. To avoid a protracted counter-suit for damages, they frequently offer to settle the loan at a massive discount in exchange for you dropping the harassment charges.
@@ -418,11 +352,11 @@ export default function RecordRecoveryAgentsPage() {
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3">
                     <div className="mt-1.5 w-2 h-2 rounded-full bg-[#1F5EFF] flex-shrink-0"></div>
-                    <span className="text-blue-900"><strong>Superintendent of Police (SP) / Commissioner:</strong> Send your written complaint along with a transcript of the recording via Registered Post to the higher authorities. Under Section 154(3) of the CrPC, they are obligated to order an investigation if a cognizable offense is disclosed.</span>
+                    <span className="text-blue-900"><strong>Superintendent of Police (SP) / Commissioner:</strong> Send your written complaint along with a transcript of the recording via Registered Post to the higher authorities. Under the corresponding provision of the Bharatiya Nagarik Suraksha Sanhita (BNSS) (formerly Section 154(3) CrPC), they are obligated to order an investigation if a cognizable offense is disclosed.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <div className="mt-1.5 w-2 h-2 rounded-full bg-[#1F5EFF] flex-shrink-0"></div>
-                    <span className="text-blue-900"><strong>Section 156(3) CrPC Application:</strong> If the police still refuse, your lawyer can file an application directly before the Magistrate under Section 156(3) of the CrPC. The Magistrate can review your audio evidence and legally compel the police to register an FIR and investigate the bank's recovery agency.</span>
+                    <span className="text-blue-900"><strong>Section 175(3) BNSS (formerly Section 156(3) CrPC) Application:</strong> If the police still refuse, your lawyer can file an application directly before the Magistrate under Section 175(3) BNSS (formerly Section 156(3) of the CrPC). The Magistrate can review your audio evidence and legally compel the police to register an FIR and investigate the bank's recovery agency.</span>
                   </li>
                 </ul>
               </div>
@@ -478,62 +412,7 @@ export default function RecordRecoveryAgentsPage() {
               </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                Borrower Success Stories
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6 my-8">
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      VK
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-gray-900">Vikas K.</h3>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "I recorded the abusive calls as suggested here and SettleLoans used them to file an RBI Ombudsman complaint. The bank immediately stopped the harassment and offered a massive discount."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold flex-wrap">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Loan Amount: ₹4,50,000</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Settled Amount: ₹1,10,000</span>
-                  </div>
-                </div>
-
-                <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-xl transition-colors">
-                      RP
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-gray-900">Ravi P.</h4>
-                      <div className="flex text-yellow-400">
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                        <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-gray-600 mb-6 italic leading-relaxed">
-                    "Recovery agents were threatening my family. My recordings were used by SettleLoans to file a severe harassment case, and the agents were fired instantly by the bank."
-                  </p>
-                  <div className="flex gap-2 text-xs font-bold flex-wrap">
-                    <span className="bg-red-50 text-red-600 px-3 py-1 rounded-full border border-red-100">Loan Amount: ₹9,00,000</span>
-                    <span className="bg-green-50 text-green-600 px-3 py-1 rounded-full border border-green-100">Settled Amount: ₹3,00,000</span>
-                  </div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">

@@ -22,23 +22,15 @@ export default function TypesOfUnsecuredLoansPage() {
                 "url": "https://www.settleloans.in/what-are-the-types-of-unsecured-loans-available-in-india",
                 "name": "What Are the Types of Unsecured Loans Available in India?",
                 "description": "Looking for money without pledging your assets? Discover the complete list of unsecured loans available in India today.",
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                }
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
             },
             {
                 "@type": "Article",
                 "@id": "https://www.settleloans.in/what-are-the-types-of-unsecured-loans-available-in-india#article",
                 "headline": "What Are the Types of Unsecured Loans Available in India?",
                 "description": "Comprehensive guide to the types of unsecured loans and collateral free loans in India.",
-                "author": { "@type": "Organization", "name": "SettleLoans" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-07-24",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-types-of-unsecured-loans-available-in-india" }
             },
@@ -103,47 +95,6 @@ export default function TypesOfUnsecuredLoansPage() {
                         "acceptedAnswer": { "@type": "Answer", "text": "Yes, if you face genuine financial hardship, banks may allow you to settle an unsecured loan for less than the total outstanding amount. This will, however, negatively impact your credit score." }
                     }
                 ]
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/what-are-the-types-of-unsecured-loans-available-in-india#product",
-                "name": "Unsecured Loan Settlement & Advisory",
-                "description": "Professional advisory services for managing, restructuring, or settling unsecured loans and credit card debts in India.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "512"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikas Patel" },
-                        "datePublished": "2026-06-15",
-                        "reviewBody": "SettleLoans helped me understand my options for a massive personal loan. Their guidance was invaluable in getting a settlement.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Neha Gupta" },
-                        "datePublished": "2026-05-22",
-                        "reviewBody": "I was overwhelmed by my credit card debt. The team expertly explained the difference between personal loans and credit cards and how to get out of the debt trap.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arjun Singh" },
-                        "datePublished": "2026-04-10",
-                        "reviewBody": "Great insights on collateral free loans India. Managed to settle my unsecured business loan smoothly.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "4" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meenakshi Iyer" },
-                        "datePublished": "2026-03-05",
-                        "reviewBody": "Highly recommend their advisory for anyone struggling with multiple unsecured loans.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             }
         ]
     };
@@ -156,7 +107,6 @@ export default function TypesOfUnsecuredLoansPage() {
         { id: "education-loans", title: "Education & Student Loans" },
         { id: "unsecured-business-loans", title: "Unsecured Business Loans" },
         { id: "eligibility-criteria", title: "Common Eligibility Criteria" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "faqs", title: "Frequently Asked Questions" }
     ];
 
@@ -390,70 +340,7 @@ export default function TypesOfUnsecuredLoansPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">
-                                Success Stories: Managing Unsecured Debt
-                            </h2>
-                            <div className="grid md:grid-cols-2 gap-10">
-                                {[
-                                    {
-                                        name: "Rajiv M.",
-                                        type: "Credit Card Debt",
-                                        amount: "₹4,50,000",
-                                        settled: "₹1,80,000",
-                                        story: "I was trapped in a cycle of paying only minimum dues. The interest was killing my finances. SettleLoans negotiated with my bank for a massive reduction."
-                                    },
-                                    {
-                                        name: "Simran K.",
-                                        type: "Personal Loan",
-                                        amount: "₹8,00,000",
-                                        settled: "₹3,50,000",
-                                        story: "A sudden job loss meant I couldn't afford my EMIs. Instead of facing harassment, the legal team helped me structure a one-time settlement."
-                                    },
-                                    {
-                                        name: "Deepak S.",
-                                        type: "Business Loan",
-                                        amount: "₹15,00,000",
-                                        settled: "₹6,00,000",
-                                        story: "My collateral free business loan became unmanageable post-market downturn. SettleLoans mediated a realistic exit path that saved my mental peace."
-                                    },
-                                    {
-                                        name: "Pooja V.",
-                                        type: "Multiple Apps",
-                                        amount: "₹2,50,000",
-                                        settled: "₹90,000",
-                                        story: "Borrowing from multiple digital loan apps created a massive debt trap. SettleLoans consolidated the communication and shut down the harassment instantly."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                                        <div className="flex items-center mb-6">
-                                            <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-bold text-lg mr-4 transition-colors">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E] text-lg">{review.name}</h3>
-                                                <div className="text-yellow-400 flex text-sm">
-                                                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                                                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                                                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                                                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                                                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div className="flex gap-3 mb-4">
-                                            <span className="inline-block px-3 py-1 bg-red-50 text-red-600 rounded-full text-xs font-bold border border-red-100">
-                                                Loan: {review.amount}
-                                            </span>
-                                            <span className="inline-block px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold border border-green-200">
-                                                Settled: {review.settled}
-                                            </span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">Frequently Asked Questions</h2>

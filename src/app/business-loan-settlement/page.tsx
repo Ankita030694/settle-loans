@@ -81,69 +81,6 @@ export default function BusinessLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/business-loan-settlement#service",
-        "name": "Business Loan Settlement Services",
-        "description": "Legal settlement services for unsecured business loans, MSME debts, and defense against Section 138 cheque bounce cases.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Corporate Debt Relief",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Unsecured Loan Settlement (OTS)"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Section 138 Legal Defense"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "MSME Restructuring"
-              }
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Gupta" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "My trading business collapsed post-COVID. I had 4 unsecured loans totaling 25 Lakhs. SettleLoans handled the arbitration notices and settled all accounts for 11 Lakhs. Section 138 cases were withdrawn.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-             "@type": "Review",
-             "author": { "@type": "Person", "name": "Suresh Patel" },
-             "datePublished": "2024-01-25",
-             "reviewBody": "Recovery agents were visiting my factory and harassing staff. SettleLoans issued legal notices to the NBFCs. The harassment stopped immediately, and we negotiated a 12-month settlement plan.",
-             "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "FAQPage",
         "@id": "https://www.settleloans.in/business-loan-settlement#faq",
         "mainEntity": [
@@ -234,20 +171,10 @@ export default function BusinessLoanSettlementPage() {
         "@id": "https://www.settleloans.in/business-loan-settlement#article",
         "headline": "Business Loan Settlement India: The Complete Guide",
         "description": "How to settle unsecured business loans and deal with Section 138 cases. A guide for MSME owners facing debt crisis.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Corporate Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-01-24",
-        "dateModified": "2024-01-30",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-01-29",
+        "dateModified": "2026-11-09",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/business-loan-settlement#webpage" }
       }
     ]
@@ -324,9 +251,7 @@ export default function BusinessLoanSettlementPage() {
               { id: "msme-relief", title: "MSME Relief Schemes" },
               { id: "harassment", title: "Stop Harassment" },
               { id: "restructuring", title: "Restructuring vs Settlement" },
-              { id: "credit-impact", title: "Impact on Credit" },
               { id: "documents", title: "Documents Required" },
-              { id: "reviews", title: "Success Stories" },
               { id: "faqs", title: "FAQs" }
             ]}
           />
@@ -620,31 +545,7 @@ export default function BusinessLoanSettlementPage() {
            </section>
 
           {/* Testimonials */}
-          <section id="reviews" className="scroll-mt-32 text-center mb-16">
-             <h2 className="text-3xl font-black text-[#2E2E2E] mb-8">Success Stories</h2>
-             <div className="grid md:grid-cols-2 gap-6 text-left">
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">R</div>
-                      <div>
-                     <h3 className="font-bold">Rajesh Gupta</h3>
-                         <p className="text-xs text-gray-500">Trader, Delhi</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"My trading business collapsed post-COVID. I had 4 unsecured loans totaling 25 Lakhs from Bajaj and Tata. SettleLoans handled the arbitration notices and settled all accounts for 11 Lakhs. Section 138 cases were withdrawn."</p>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[var(--color-border)] shadow-sm">
-                   <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center font-bold text-green-600 mr-3">S</div>
-                      <div>
-                     <h4 className="font-bold">Suresh Patel</h4>
-                         <p className="text-xs text-gray-500">Manufacturer, Gujarat</p>
-                      </div>
-                   </div>
-                   <p className="text-sm text-gray-600 italic">"Recovery agents were visiting my factory and harassing staff. SettleLoans issued legal notices to the NBFCs citing RBI circulars. The harassment stopped immediately, and we negotiated a 12-month settlement plan."</p>
-                </div>
-             </div>
-          </section>
+          
 
           {/* FAQs - Expanded to 20 */}
           <h2 id="faqs" className="scroll-mt-32 text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">

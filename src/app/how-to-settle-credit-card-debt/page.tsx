@@ -84,12 +84,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Credit Card & Loan Settlement Guides",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "How to Settle Credit Card Debt",
           "item": "https://www.settleloans.in/how-to-settle-credit-card-debt"
         }
@@ -101,131 +95,16 @@ const jsonLdGraph = {
       "headline": "How to Settle Credit Card Debt in India: Legal Process, 40%–70% Waivers, and Escaping the Minimum-Due Trap (2026)",
       "description": "An exhaustive, legal and financial blueprint on settling delinquent credit card debt across Indian banks. Details the mathematics of the 42% APR revolving interest trap, comparison with term loan settlements, NPA classification timelines, RBI anti-harassment regulations, OTS negotiation tactics, and CIBIL credit rebuilding protocols.",
       "image": "https://www.settleloans.in/images/infographics/how-to-settle-credit-card-debt.jpg",
-      "datePublished": "2026-08-20T14:45:46+05:30",
-      "dateModified": "2026-08-20T14:45:46+05:30",
+      "datePublished": "2026-08-20",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-settle-credit-card-debt#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo.png"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": "https://www.settleloans.in/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/how-to-settle-credit-card-debt#service",
-      "name": "SettleLoans - Credit Card Debt Settlement & Legal Protection Services",
-      "description": "Professional credit card debt settlement, revolving interest waiver negotiations, anti-harassment legal representation, and credit rehabilitation across India.",
-      "url": "https://www.settleloans.in/how-to-settle-credit-card-debt",
-      "image": "https://www.settleloans.in/images/infographics/how-to-settle-credit-card-debt.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Rao"
-          },
-          "datePublished": "2026-07-24",
-          "reviewBody": "I was trapped in a ₹6.8 Lakhs credit card debt cycle across HDFC and SBI Card. Paying ₹35,000 monthly minimum dues didn't reduce my principal by even one rupee because of 42% APR interest and 18% GST. SettleLoans stepped in, issued formal legal representations under RBI guidelines, halted recovery agent harassment within 48 hours, and negotiated a direct bank OTS for ₹2.6 Lakhs total. Saved over ₹4.2 Lakhs!",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Deshmukh"
-          },
-          "datePublished": "2026-08-08",
-          "reviewBody": "After losing my tech job, my ICICI and Axis credit card balances ballooned from ₹4 Lakhs to ₹7.2 Lakhs due to late fees and compounding finance charges. SettleLoans advocates audited the statements, separated the phantom penalty charges from my actual spends, and secured verified bank settlement letters with a 62% waiver. I received my ₹0 No Dues Certificates without any complications.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gaurav Malhotra"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "The detailed explanation of the minimum due trap on this page opened my eyes. SettleLoans handled my RBL and Standard Chartered credit cards brilliantly. They completely shielded my elderly parents from aggressive collection calls and structured a 3-part installment settlement on authentic bank letterheads. Highly recommended for anyone drowning in card debt.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Ananya Mukherjee"
-          },
-          "datePublished": "2026-08-01",
-          "reviewBody": "SettleLoans provided exceptional legal advisory. Unlike typical settlement agents who make false promises, their lawyers guided me through the official RBI NPA timeline and negotiated directly with bank nodal officers. They helped me settle ₹5.5 Lakhs of credit card debt for ₹2.1 Lakhs and set up a clear 24-month roadmap to rebuild my CIBIL score.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/how-to-settle-credit-card-debt#faq",

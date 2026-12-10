@@ -43,56 +43,14 @@ export default function LoanSettlementFailedPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement-after-settlement-failed#product",
-        "name": "Failed Settlement Recovery & Renegotiation",
-        "description": "Expert legal assistance for borrowers whose One-Time Settlement (OTS) has failed or breached.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "950"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunil Mehta" },
-            "datePublished": "2024-12-28",
-            "reviewBody": "My OTS with the bank failed after I missed one installment. SettleLoans renegotiated a fresh deal with IARC and saved my property.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera Krishnan" },
-            "datePublished": "2025-01-05",
-            "reviewBody": "Extremely professional. They handled the IARC legal notices and got me a second chance at settlement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement-after-settlement-failed#article",
         "headline": "Loan Settlement After Settlement Failed: The Complete Recovery Guide",
         "description": "Facing a failed One-Time Settlement (OTS)? Understand the role of IARC, legal consequences of a breach, and how to get back on the path to debt freedom.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2025-02-05",
-        "dateModified": "2025-02-05",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-05",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-after-settlement-failed#webpage" }
       },
       {
@@ -248,7 +206,6 @@ export default function LoanSettlementFailedPage() {
                  { id: "credit-score-impact", title: "CIBIL Impact After Failure" },
                  { id: "legal-rights-india", title: "Your Legal Rights in 2025" },
                  { id: "professional-help", title: "Why Professional Help Matters" },
-                 { id: "success-stories", title: "Recovery Success Stories" },
                  { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -444,42 +401,7 @@ export default function LoanSettlementFailedPage() {
             </div>
           </section>
 
-          <section id="success-stories" className="scroll-mt-32 mb-24">
-            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-12 text-center">Real Stories of Recovery</h2>
-            <div className="space-y-8">
-              {[
-                { 
-                  name: "Suresh Malik", 
-                  loc: "Pune", 
-                  issue: "Breached ₹5L Case", 
-                  res: "Final Closure at ₹4.2L", 
-                  story: "Suresh had a failed settlement with a private bank. The bank demanded ₹12 lakhs after the breach. SettleLoans stepped in, proved his medical crisis, and negotiated a fresh ₹4.2 lakh closure with IARC."
-                },
-                { 
-                  name: "Anita Verma", 
-                  loc: "Delhi", 
-                  issue: "IARC Legal Threat", 
-                  res: "3-Month Installment Plan", 
-                  story: "Anita's personal loan was sold to IARC. She missed her first settlement payment. SettleLoans represented her, stopped the legal process, and got her a 3-month extended window to pay."
-                }
-              ].map((item, i) => (
-                <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm relative">
-                  <div className="absolute -top-4 left-8 bg-[#1F5EFF] text-white py-1 px-4 rounded-full text-xs font-bold uppercase tracking-widest">Case Study #{i+1}</div>
-                   <div className="flex justify-between items-start mb-6">
-                      <div>
-                        <h3 className="text-xl font-bold">{item.name}</h3>
-                        <p className="text-sm text-gray-500">{item.loc}</p>
-                      </div>
-                      <div className="text-right">
-                        <span className="block text-red-600 font-black text-sm">{item.issue}</span>
-                        <span className="block text-green-600 font-black text-sm">{item.res}</span>
-                      </div>
-                   </div>
-                   <p className="italic text-gray-600 leading-relaxed">"{item.story}"</p>
-                </div>
-              ))}
-            </div>
-          </section>
+          
 
           <section id="faqs" className="scroll-mt-32 mb-12">
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Expert Answers to Your Concerns</h2>

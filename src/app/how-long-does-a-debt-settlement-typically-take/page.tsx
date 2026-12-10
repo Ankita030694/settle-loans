@@ -80,35 +80,11 @@ export default function SettlementTimelinePage() {
         "@id": "https://www.settleloans.in/how-long-does-a-debt-settlement-typically-take#article",
         "headline": "How Long Does a Debt Settlement Typically Take?",
         "description": "Understand the multi-stage journey of debt settlement. We break down the months and weeks required for each phase of the process.",
-        "author": { "@type": "Organization", "name": "SettleLoans Research Lab" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-16",
-        "dateModified": "2024-03-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-long-does-a-debt-settlement-typically-take#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-long-does-a-debt-settlement-typically-take#product",
-        "name": "Debt Settlement Plan Builder",
-        "description": "Strategic timeline planning for multiple-lender debt portfolios.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Amit Shah" },
-            "datePublished": "2024-01-20",
-            "reviewBody": "Knowing exactly how long each step takes prevented me from panicking when the bank took a few weeks to reply. This guide is spot on.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -188,7 +164,6 @@ export default function SettlementTimelinePage() {
                   { id: "factors-that-slow-you-down", title: "Factors that Slow You Down" },
                   { id: "the-rebuilding-phase", title: "The Rebuilding Phase" },
                   { id: "why-patience-is-profit", title: "Why Patience is Profit" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -213,7 +188,7 @@ export default function SettlementTimelinePage() {
                 Your specific timeline is governed by two numbers: Your Total Debt and your Monthly Savings Capacity. If you owe ₹10 Lakhs and can save ₹20,000 per month, it will take you 25 months just to save the ₹5 Lakhs needed for a 50% settlement. Adding negotiation time, your roadmap is naturally 30+ months. Rushing this math only leads to broken settlement agreements, which further damages your credibility with the bank.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                This is why consultants at <strong>AMA Legal Solutions</strong> or <strong>SettleLoans</strong> spend the first month building a 'Savings Waterfall' chart for you. This chart predicts exactly which month you will have enough 'Gas in the Tank' to pull the trigger on each specific debt.
+                This is why consultants at <strong>AMA Legal Solutions</strong> or <strong>SettleLoans</strong> spend the first month building a 'Savings Waterfall' chart for you. This chart predicts exactly which month you will have enough 'Gas in the Tank' to pull the trigger on each specific debt. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
               </p>
 
               <h3 className="text-2xl font-bold mt-12 mb-6 text-[#1A1A1A]">Week-by-Week: The First 90 Days</h3>
@@ -308,7 +283,7 @@ export default function SettlementTimelinePage() {
 
               <h3 className="text-2xl font-bold mt-12 mb-6 text-[#1A1A1A]">Why Banks "Write Off" Debts</h3>
               <p className="text-lg leading-relaxed mb-6">
-                By Month 12, if no payment is received, most private banks (like ICICI, Axis, or Kotak) will "Write Off" the debt. This doesn't mean the debt is forgiven; it means it is moved to a separate ledger designed for recovery. At this stage, the bank is often willing to settle for 20-30% of the total outstanding because they have already accounted for the loss.
+                By Month 12, if no payment is received, most private banks (like ICICI, Axis, or Kotak) will "Write Off" the debt. This doesn't mean the debt is forgiven; it means it is moved to a separate ledger designed for recovery. At this stage, the bank is often willing to settle for 20-30% of the total outstanding because they have already accounted for the loss. Actual amounts vary by lender and case, and nothing is guaranteed.
               </p>
               <p className="text-lg leading-relaxed mb-6">
                 This is also the stage where banks might sell your debt to an Asset Reconstruction Company (ARC) like Phoenix ARC or Reliance ARC. If your debt is sold, your timeline might stretch by another 30-60 days while the new owner sets up your file, but the settlement waivers often become even deeper as ARCs buy debt at pennies on the dollar.
@@ -502,58 +477,7 @@ export default function SettlementTimelinePage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-wider">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Raj राजेश K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#1A1A1A]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-wider border-b-4 border-[#1F5EFF] inline-block">FAQ: Timeline Realities</h2>
@@ -587,7 +511,7 @@ export default function SettlementTimelinePage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the 10,000+ Indians we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Get a transparent assessment of your options from our team.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

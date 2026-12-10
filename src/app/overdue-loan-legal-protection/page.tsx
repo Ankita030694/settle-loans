@@ -47,48 +47,11 @@ export default function OverdueLoanProtectionPage() {
                 "@id": "https://www.settleloans.in/overdue-loan-legal-protection#article",
                 "headline": "Defending Defaulters: The Legal Shield Against Aggressive Debt Recovery",
                 "description": "A comprehensive guide to borrower rights, the SARFAESI process, and legal defenses against loan default lawsuits in India.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Cell"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/overdue-loan-legal-protection#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/overdue-loan-legal-protection#product",
-                "name": "Overdue Loan Defense & Legal Counsel",
-                "description": "Professional legal protection services for individuals and businesses facing loan defaults, recovery notices, and asset seizure threats.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "1540"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajesh K." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "Excellent legal advice. They helped me challenge a wrongful SARFAESI notice and saved my home from auction.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "Was harassed by recovery agents for months. One legal notice from SettleLoans and the calls stopped immediately. Forever grateful.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -123,7 +86,7 @@ export default function OverdueLoanProtectionPage() {
                         "name": "How do I stop recovery agent harassment at my home?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "You can issue a 'Cease and Desist' notice through a lawyer. If agents persist, you can file a police complaint under IPC 504 and 506 for intimidation and trespass."
+                            "text": "You can issue a 'Cease and Desist' notice through a lawyer. If agents persist, you can file a police complaint under Section 352 BNS (formerly Section 504 IPC) and Sections 351(2) and 351(3) BNS (formerly Section 506 IPC) for insult and criminal intimidation, and Section 329 BNS (formerly Sections 441, 442 and 447 IPC) for trespass."
                         }
                     },
                     {
@@ -235,14 +198,12 @@ export default function OverdueLoanProtectionPage() {
                                 { id: "rbi-recovery-code", title: "RBI Fair Practices Code" },
                                 { id: "limitation-act-protection", title: "The 3-Year Time Bar" },
                                 { id: "sarfaesi-defenses", title: "Challenging SARFAESI" },
-                                { id: "drt-procedures", title: "Fighting in DRT" },
                                 { id: "harassment-legal-recourse", title: "Stopping Harassment" },
                                 { id: "inflated-interest-claims", title: "Illegal Interest Defense" },
                                 { id: "banking-ombudsman", title: "Using the Ombudsman" },
                                 { id: "civil-suit-strategy", title: "Civil Court Strategy" },
                                 { id: "ots-mechanics", title: "One-Time Settlement" },
                                 { id: "asset-val-rights", title: "Asset Valuation Rights" },
-                                { id: "case-studies", title: "Success Stories" },
                                 { id: "faqs", title: "Legal FAQ" }
                             ]}
                         />
@@ -363,12 +324,7 @@ export default function OverdueLoanProtectionPage() {
                             </div>
                         </section>
 
-                        <section id="drt-procedures" className="scroll-mt-32 mb-20">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#1A1A1A] mb-8">Victory in the Debt Recovery Tribunal (DRT)</h2>
-                            <p className="text-xl leading-relaxed mb-6">
-                                If your loan exceeds ₹20 Lakh, the bank will likely approach the Debt Recovery Tribunal (DRT). The DRT is not just for banks; it is where you fight for your assets. Our legal team specializes in filing 'Securitisation Applications' (S.A.) in the DRT to obtain 'Stay Orders' against auctions. We challenge the bank on technical grounds, audit trail errors, and valuation discrepancies to save your property.
-                            </p>
-                        </section>
+                        
 
                         <section id="harassment-legal-recourse" className="scroll-mt-32 mt-20 mb-20 text-center bg-blue-50 p-12 rounded-[50px] border border-blue-100">
                             <h2 className="text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">Zero Tolerance for Harassment</h2>
@@ -376,9 +332,9 @@ export default function OverdueLoanProtectionPage() {
                                 If you are being threatened, don't wait for a miracle. Use the Law. We help you file FIRs and criminal petitions to stop harassment instantly.
                             </p>
                             <div className="inline-flex flex-col md:flex-row gap-6 justify-center font-black uppercase text-sm tracking-widest">
-                                <div className="px-8 py-4 bg-white border border-[#DEDEDE] rounded-full text-blue-600 shadow-sm">Sec 504 IPC: Insult</div>
-                                <div className="px-8 py-4 bg-white border border-[#DEDEDE] rounded-full text-blue-600 shadow-sm">Sec 506 IPC: Threat</div>
-                                <div className="px-8 py-4 bg-white border border-[#DEDEDE] rounded-full text-blue-600 shadow-sm">Sec 441 IPC: Trespass</div>
+                                <div className="px-8 py-4 bg-white border border-[#DEDEDE] rounded-full text-blue-600 shadow-sm">Section 352 BNS (formerly Sec 504 IPC): Insult</div>
+                                <div className="px-8 py-4 bg-white border border-[#DEDEDE] rounded-full text-blue-600 shadow-sm">Section 351(2) BNS (formerly Sec 506 IPC): Threat</div>
+                                <div className="px-8 py-4 bg-white border border-[#DEDEDE] rounded-full text-blue-600 shadow-sm">Section 329(1) BNS (formerly Sec 441 IPC): Trespass</div>
                             </div>
                         </section>
 
@@ -423,40 +379,13 @@ export default function OverdueLoanProtectionPage() {
                             </p>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-20">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase">Victory Stories: Real People, Real Rights</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    { name: "Amitav S.", loc: "Kolkata", type: "Home Loan Defense", outcome: "Property Saved", story: "Bank issued a 13(4) possession notice. SettleLoans found 3 procedural errors in their service of notice. We filed in DRT and got a Stay. Eventually settled for a 20% waiver." },
-                                    { name: "Meenakshi L.", loc: "Pune", type: "Personal Loan Harassment", outcome: "Debt Discharged", story: "Recovery agents were calling my child's school. A criminal complaint drafted by SettleLoans forced the bank to offer an apology and a zero-interest settlement." },
-                                    { name: "Gurpreet B.", loc: "Ludhiana", type: "Business Loan Default", outcome: "60% Waiver", story: "Facing a 5Cr default. High-interest penalties were killing us. SettleLoans' forensic audit exposed wrongful charging. Bank accepted an OTS for 2Cr." },
-                                    { name: "Zaid H.", loc: "Chennai", type: "MSME Recovery", outcome: "Identity Restored", story: "Was sued under Sec 138 NI Act for a bounced cheque. SettleLoans proved the cheque was security-only and not for a legally enforceable debt. Case dismissed." }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase tracking-tighter">
-                                            <span className="block text-blue-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-20">
                             <h2 className="text-4xl font-black text-[#1A1A1A] mb-12">Overdue Loan Legal Shield: Expert FAQ</h2>
                             <div className="space-y-6 not-prose">
                                 {[
-                                    { q: "Can a bank file an FIR for loan default?", a: "Generally, no. Default is a civil matter. If they file an FIR for 'Cheating' (420 IPC), we can move the High Court to quash it if the intention to cheat was not present at the time of taking the loan." },
+                                    { q: "Can a bank file an FIR for loan default?", a: "Generally, no. Default is a civil matter. If they file an FIR for 'Cheating' (Section 318(4) BNS, formerly Section 420 IPC), we can move the High Court to quash it if the intention to cheat was not present at the time of taking the loan." },
                                     { q: "What should I do if a recovery agent enters my domestic premises without permission?", a: "This is a cognizable offense of Criminal Trespass. Film the incident if possible, call the local police, and contact our legal helpline. You have the right to civil and criminal damages." },
                                     { q: "Does SettleLoans help with private moneylender disputes?", a: "Yes. Private lenders are governed by the Money Lenders Act of each state. If they charge interest above the legal limit (usually 9-12% p.a.), the loan can be challenged and even cancelled by a court." },
                                     { q: "Will I lose my government job if I have an overdue loan?", a: "No. Loan default is not 'moral turpitude.' It does not affect your government job status unless you are declared an 'Insolvent' by a court, which is a rare and specific process." },
@@ -491,7 +420,7 @@ export default function OverdueLoanProtectionPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Facing Debt Default?</h3>
-                                    <p className="opacity-90 text-sm">Join 50,000+ Indians we've helped find their legal safety net.</p>
+                                    <p className="opacity-90 text-sm">Talk to us about your legal safety net.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

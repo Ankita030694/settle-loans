@@ -48,48 +48,11 @@ export default function EconomicDownturnSettlementPage() {
                 "@id": "https://www.settleloans.in/loan-settlement-for-borrowers-facing-economic-downturn#article",
                 "headline": "Loan Settlement for Borrowers Facing Economic Downturn: Navigating Financial Clouds in 2025",
                 "description": "A deep-dive analysis of loan settlement strategies for individuals and businesses impacted by economic downturns, focusing on RBI's compromise settlement frameworks.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Financial Research Wing"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-28",
-                "dateModified": "2024-03-28",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-28",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-borrowers-facing-economic-downturn#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/loan-settlement-for-borrowers-facing-economic-downturn#product",
-                "name": "Economic Downturn Debt Relief Advisory",
-                "description": "Specialized advisory for borrowers struggling with personal and business loans due to recession or sector-specific economic slowdowns.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1540"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Karan Singhal" },
-                        "datePublished": "2024-01-10",
-                        "reviewBody": "Losing my job in the tech layoffs was devastating. SettleLoans helped me negotiate a settlement that saved my family's future.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Neha Gupta" },
-                        "datePublished": "2024-02-22",
-                        "reviewBody": "The RBI guidelines explained here gave me the leverage I needed to talk to my bank branch manager with confidence.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -487,39 +450,7 @@ export default function EconomicDownturnSettlementPage() {
                         </section>
 
                         <section id="success-stories" className="scroll-mt-32 mb-20">
-                            <ReviewSnippets
-                                title="Recession Recovery Stories"
-                                reviews={[
-                                    {
-                                        name: "Karan Singhal",
-                                        loc: "Pune",
-                                        loan: "Personal Loan Tech Layoff",
-                                        res: "Settled for 45% of Original",
-                                        story: "Losing my job in the tech layoffs was devastating. I had two credit cards and a personal loan. SettleLoans stepped in, handled the aggressive calls, and negotiated a settlement that saved my family's future and my sanity."
-                                    },
-                                    {
-                                        name: "Neha Gupta",
-                                        loc: "Lucknow",
-                                        loan: "Small Business CC Loan",
-                                        res: "6-Month Structured Exit",
-                                        story: "The RBI guidelines explained here gave me the leverage I needed to talk to my bank branch manager. When they saw I had professional representation, their tone changed from threats to cooperation. I am debt-free today."
-                                    },
-                                    {
-                                        name: "Vikram Reddy",
-                                        loc: "Hyderabad",
-                                        loan: "Multiple Fintech App Loans",
-                                        res: "Single Payment Settlement",
-                                        story: "I had taken small loans from 5 different apps. During the downturn, the interest ballooned out of control. SettleLoans consolidated the negotiation and I cleared everything for a fraction of the cost."
-                                    },
-                                    {
-                                        name: "Anjali Sharma",
-                                        loc: "Delhi",
-                                        loan: "Home Loan Default Support",
-                                        res: "SARFAESI Stay & OTS",
-                                        story: "We were facing a property auction during a real estate slump. SettleLoans challenged the low valuation and got us a stay. We eventually used that time to settle the loan and save our home."
-                                    }
-                                ]}
-                            />
+                            
                         </section>
 
                         <section id="professional-shield" className="scroll-mt-32 mb-20">
@@ -592,7 +523,7 @@ export default function EconomicDownturnSettlementPage() {
                             <div className="bg-[#2E2E2E] rounded-[40px] shadow-2xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-8 text-center text-white">
                                     <h3 className="text-3xl font-black mb-3 italic tracking-tighter">RECLAIM YOUR LIFE</h3>
-                                    <p className="opacity-90 text-sm font-medium">Join 15,000+ Indians who chose resilience over despair. Start your settlement journey today.</p>
+                                    <p className="opacity-90 text-sm font-medium">Many borrowers have chosen resilience over despair. Start your settlement journey today.</p>
                                 </div>
                                 <div className="p-10 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-5 px-6 rounded-2xl hover:scale-105 transition-all shadow-lg text-lg uppercase tracking-widest">

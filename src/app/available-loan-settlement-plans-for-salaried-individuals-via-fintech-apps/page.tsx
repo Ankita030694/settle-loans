@@ -47,82 +47,11 @@ export default function FintechLoanSettlementSalariedPage() {
         "@id": "https://www.settleloans.in/available-loan-settlement-plans-for-salaried-individuals-via-fintech-apps#article",
         "headline": "Available Loan Settlement Plans for Salaried Individuals via Fintech Apps: A Complete Guide",
         "description": "Discover how salaried individuals can use fintech apps for loan settlement, debt restructuring, and legal protection in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/available-loan-settlement-plans-for-salaried-individuals-via-fintech-apps#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/available-loan-settlement-plans-for-salaried-individuals-via-fintech-apps#product",
-        "name": "Fintech Debt Settlement Advisory",
-        "description": "Professional guidance on using fintech apps for loan settlement and debt relief for salaried employees.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1250"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arjun P." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "Using a fintech app for settlement was the best decision for my credit card debt. The process was transparent and smooth.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meera K." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "SettleLoans guided me through the right app for my personal loan settlement. Highly professional team.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Vikram S." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "The legal shield provided by the app was a life saver. No more harassment calls from agents.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita D." },
-            "datePublished": "2024-03-05",
-            "reviewBody": "I was skeptical about fintech apps, but the results speak for themselves. Settled multiple loans efficiently.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -286,11 +215,6 @@ export default function FintechLoanSettlementSalariedPage() {
                 { id: "negotiating-salary-freeze", title: "Negotiating Salary Freeze" },
                 { id: "impact-on-cibil", title: "CIBIL Score Impact" },
                 { id: "documents-needed", title: "Required Documentation" },
-                { id: "success-stories", title: "Case Studies" },
-                { id: "psychological-aspects", title: "The Stress of Debt" },
-                { id: "avoiding-scams", title: "Spotting Fake Apps" },
-                { id: "future-of-fintech", title: "Future Trends" },
-                { id: "expert-tips", title: "Tips for Success" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -429,10 +353,10 @@ export default function FintechLoanSettlementSalariedPage() {
               <div id="ama-legal-overview" className="mb-12 border-l-4 border-emerald-500 pl-8">
                 <h3 className="text-2xl font-bold mb-4 text-[#2E2E2E]">AMA Legal Solutions: The Legal Advocacy Approach</h3>
                 <p className="text-lg leading-relaxed mb-4">
-                  While many apps focus purely on negotiation, AMA Legal Solutions brings a strong legal component to the process. This is particularly useful for salaried individuals who are facing legal notices, arbitration, or potential court cases from major banks.
+                  While many apps focus purely on negotiation, AMA Legal Solutions brings a strong legal component to the process. This is particularly useful for salaried individuals who are facing legal notices, arbitration, or potential court cases from major banks. Disclosure: AMA Legal Solutions is run by the same team as SettleLoans.
                 </p>
                 <p className="text-lg leading-relaxed mb-4">
-                  Their 'Harassment Shield' is one of the most highly rated services in the industry. They provide legal representation and ensure that all interactions with lenders are conducted within the framework of the RBI's fair practice code. For a borrower, having a legal firm in their corner provides immense peace of mind.
+                  Their 'Harassment Shield' service is built around legal support. They provide legal representation and ensure that all interactions with lenders are conducted within the framework of the RBI's fair practice code. For a borrower, having a legal firm in their corner provides immense peace of mind.
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-gray-700">
                   <li>Strong focus on legal protection and notice replies.</li>
@@ -680,58 +604,7 @@ export default function FintechLoanSettlementSalariedPage() {
                 </div>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Arjun P.",
-                    loc: "Software Engineer, Bangalore",
-                    type: "Multiple NBFC Apps",
-                    outcome: "Settled for 58% less",
-                    story: "I got hooked on instant apps during a family crisis. Before I knew it, I was taking one loan to pay another. The fintech app I used consolidated everything and negotiated with 6 different lenders. I am finally breathing again."
-                  },
-                  {
-                    name: "Meera K.",
-                    loc: "Marketing Executive, Delhi",
-                    type: "Credit Card Debt",
-                    outcome: "Debt Free in 8 Months",
-                    story: "The interest rates on my cards were eating up 60 percent of my salary. I couldn't even afford my rent. The debt relief app provided a legal shield that stopped the harassment calls within a week. I saved for 6 months and closed both cards."
-                  },
-                  {
-                    name: "Vikram S.",
-                    loc: "Project Manager, Mumbai",
-                    type: "Personal Loan",
-                    outcome: "50% Waiver Achieved",
-                    story: "I was terrified of the legal notices. SettleLoans guided me to the right platform which provided attorney-led negotiation. They didn't just fix my finances; they gave me back my peace of mind."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Operations Head, Pune",
-                    type: "Medical Emergency Loan",
-                    outcome: "Settled & Closed Fast",
-                    story: "Hospital bills during the second wave left me in a debt trap. The automation in these fintech apps is amazing; they tracked my savings and triggered negotiations at the perfect time. Highly recommend for salaried professionals."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Common Questions About Fintech Loan Settlement</h2>

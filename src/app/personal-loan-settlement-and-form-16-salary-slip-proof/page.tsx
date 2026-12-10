@@ -97,23 +97,11 @@ const jsonLdGraph = {
       "headline": "Form 16, Salary Slips & Hardship Proofs in Personal Loan OTS",
       "description": "Authoritative underwriting guide explaining exactly what income, tax, and financial-hardship documents Indian banks and NBFCs demand from salaried employees during Personal Loan One-Time Settlement (OTS), including Form 16 Part A/B, payslips, 6-month bank statements, and medical or FOIR proofs.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg",
-      "datePublished": "2026-11-11T12:30:00+05:30",
-      "dateModified": "2026-11-11T12:30:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
       "mainEntityOfPage": "https://www.settleloans.in/personal-loan-settlement-and-form-16-salary-slip-proof",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.settleloans.in/images/two-wheeler-loan-settlement.jpg",
+        url: "https://www.settleloans.in/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Two-Wheeler & Bike Loan Settlement",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Two-Wheeler & Bike Loan Settlement | SettleLoans",
     description: "Struggling with two-wheeler or bike loan EMI default? Stop recovery harassment, prevent illegal vehicle seizure, and settle dues with SettleLoans.",
-    images: ["https://www.settleloans.in/images/two-wheeler-loan-settlement.jpg"],
+    images: ["https://www.settleloans.in/og-image.jpg"],
   },
 };
 
@@ -41,25 +41,10 @@ export default function TwoWheelerLoanSettlementPage() {
         "@id": "https://www.settleloans.in/two-wheeler-loan-settlement#article",
         "headline": "Two-Wheeler and Bike Loan Settlement Guide in India",
         "description": "Comprehensive legal and financial guide on two-wheeler and bike loan settlement in India. Learn borrower rights against illegal seizure and OTS negotiation.",
-        "author": { "@type": "Organization", "name": "SettleLoans" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-09-30",
         "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/two-wheeler-loan-settlement" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/two-wheeler-loan-settlement#product",
-        "name": "Two-Wheeler & Bike Loan Settlement Advisory",
-        "description": "Expert legal and financial advisory to negotiate one-time settlements for defaulted two-wheeler and motorcycle loans, stop field harassment, and clear hypothecation.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1420"
-        }
       },
       {
         "@type": "BreadcrumbList",

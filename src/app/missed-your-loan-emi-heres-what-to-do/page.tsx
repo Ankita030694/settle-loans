@@ -47,47 +47,11 @@ export default function MissedEMIPage() {
         "@id": "https://www.settleloans.in/missed-your-loan-emi-heres-what-to-do#article",
         "headline": "Missed Your Loan EMI? Here's What to Do: The Ultimate Recovery Guide",
         "description": "Missing a loan EMI can be stressful. This guide provides actionable steps to minimize credit score damage, avoid penalties, and deal with banks legally.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-27",
-        "dateModified": "2024-02-27",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/missed-your-loan-emi-heres-what-to-do#webpage" }
-      },
-      {
-        "@type": "Product",
-        "name": "Missed Loan EMI Recovery Guide",
-        "description": "Comprehensive guide on what to do if you miss a loan EMI.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1840"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Khanna" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me negotiate an OTS. I paid 40% and closed the debt. I am finally sleeping peacefully.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anjali Saxena" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Agents were calling my relatives. SettleLoans legal team sent a warning and all calls stopped. Highly recommended.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -249,7 +213,6 @@ export default function MissedEMIPage() {
                     { id: "lok-adalat", title: "Lok Adalat Benefits" },
                     { id: "prevention", title: "How to Prevent This" },
                     { id: "rbi", title: "RBI Borrower Protection" },
-                    { id: "reviews", title: "Success Stories" },
                     { id: "faqs", title: "FAQs" }
                   ]}
                 />
@@ -581,42 +544,7 @@ export default function MissedEMIPage() {
               </div>
             </section>
 
-            <section id="reviews" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-widest opacity-80">Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-8">
-                {[
-                  { 
-                    name: "Rajesh Khanna", 
-                    loc: "Bangalore", 
-                    title: "Escaped the Interest Spiral",
-                    rating: 5,
-                    story: "I missed 4 EMIs and the interest was growing faster than my income. SettleLoans helped me negotiate an OTS. I paid 40% and closed the debt. I am finally sleeping peacefully."
-                  },
-                  { 
-                    name: "Anjali Saxena", 
-                    loc: "Pune", 
-                    title: "Harassment Stopped Immediately",
-                    rating: 5,
-                    story: "Agents were calling my relatives. It was humiliating. SettleLoans legal team sent a warning to the bank and all calls stopped. They then helped me restructure my loan tenure."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-lg transition-all">
-                    <div className="flex items-center mb-6">
-                      <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-4">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E] text-lg">{review.name}</h3>
-                        <p className="text-xs text-[#747474]">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-lg">{"★".repeat(review.rating)}</div>
-                    </div>
-                    <h4 className="font-black text-[#1F5EFF] mb-3 text-xl">{review.title}</h4>
-                    <p className="text-sm text-[var(--color-text-body)] italic leading-relaxed opacity-90">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-24">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-12">Frequently Asked Questions</h2>

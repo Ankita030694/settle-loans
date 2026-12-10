@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     question: "What is the statutory deadline for KreditBee to deliver the No Dues Certificate (NDC)?",
-    answer: "Under RBI Circular RBI/2023-24/60, Krazybee Services and its co-lending partners are legally mandated to deliver a stamped No Dues Certificate (NDC) and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within 30 calendar days of receiving the full settlement remittance. If the lender fails to deliver the closure certificate within 30 days without valid justification, it must pay mandatory statutory compensation of ₹5,000 per day of delay directly to the borrower."
+    answer: "For an unsecured app loan there is no RBI-mandated timeline for Krazybee Services or its co-lending partners to issue a No Dues Certificate (NDC). Insist on a written settlement letter before paying, ask for a written closure confirmation or stamped NDC after the final payment, and check all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark). RBI Circular RBI/2023-24/60 (return within 30 days, ₹5,000 per day compensation for lender-caused delay) applies to original property documents on secured loans, not to NDCs for unsecured loans."
   },
   {
     question: "How does settling a KreditBee app loan impact your CIBIL score and how can you rebuild it?",
@@ -200,7 +200,7 @@ export default function KreditBeeLoanSettlementClient() {
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Facing severe repayment distress on your KreditBee personal loan, aggressive automated tele-calling bots, or threats on WhatsApp? Learn how to enforce RBI Digital Lending protections, stop recurring NACH bounce penalties, contest Section 25 PSSA legal notices, and negotiate a formal 40% to 65% debt haircut directly with Krazybee Services NBFC.
+            Facing severe repayment distress on your KreditBee personal loan, aggressive automated tele-calling bots, or threats on WhatsApp? Learn how to enforce RBI Digital Lending protections, stop recurring NACH bounce penalties, contest Section 25 PSSA legal notices, and negotiate a formal debt haircut directly with Krazybee Services NBFC.
           </p>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -211,7 +211,7 @@ export default function KreditBeeLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -277,7 +277,7 @@ export default function KreditBeeLoanSettlementClient() {
                 <span>KreditBee Quick Crux</span>
               </div>
               <p className="text-[11px] leading-relaxed text-blue-800">
-                Defaulting on KreditBee is strictly a civil dispute with Krazybee Services NBFC. Automated calling bots, WhatsApp threats, and contact scraping violate RBI Digital Lending Directives. Stressed accounts past 90 DPD qualify for 40%–65% OTS debt waivers with 100% bounce charge cancellation.
+                Defaulting on KreditBee is strictly a civil dispute with Krazybee Services NBFC. Automated calling bots, WhatsApp threats, and contact scraping violate RBI Digital Lending Directives. Stressed accounts past 90 DPD may be eligible for OTS debt waivers and bounce charge cancellation; the amount depends on the lender and your case.
               </p>
             </div>
           </aside>
@@ -310,7 +310,7 @@ export default function KreditBeeLoanSettlementClient() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 NDC Guarantee:</strong> Under RBI Circular RBI/2023-24/60, Krazybee Services must issue a formal No Dues Certificate and update credit bureaus within 30 days of settlement payment, subject to a ₹5,000/day statutory delay penalty.</span>
+                  <span><strong>Written Closure Proof:</strong> There is no RBI-mandated NDC timeline for unsecured app loans, so insist on a written settlement letter and a formal No Dues Certificate from Krazybee Services, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -555,7 +555,7 @@ export default function KreditBeeLoanSettlementClient() {
                 <strong>2. Criminality of Fake Police Notices &amp; Arrest Threats:</strong> Outsourced collection tele-callers frequently forge court summons, fake police FIR drafts, or fabricated CBI / cybercrime arrest warrants and transmit them over WhatsApp to induce panic. In India, default on an unsecured personal loan is strictly a civil matter. Impersonating public servants and fabricating judicial documents are severe cognizable criminal offenses under the Bharatiya Nyaya Sanhita (BNS) and Section 66D of the Information Technology Act, 2000.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                <strong>3. Regulatory Escalation Mechanisms:</strong> When recovery personnel violate RBI conduct norms, borrowers should preserve call recordings, screenshots of WhatsApp messages, and agent phone numbers. A formal complaint must be lodged with Krazybee&apos;s Principal Nodal Officer (PNO). If the grievance is unresolved within 30 days, it can be escalated to the <strong>RBI Integrated Ombudsman Scheme</strong> (cms.rbi.org.in), which regularly imposes severe compliance penalties on non-compliant NBFCs.
+                <strong>3. Regulatory Escalation Mechanisms:</strong> When recovery personnel violate RBI conduct norms, borrowers should preserve call recordings, screenshots of WhatsApp messages, and agent phone numbers. A formal complaint must be lodged with Krazybee&apos;s Principal Nodal Officer (PNO). If the grievance is unresolved within 30 days, it can be escalated to the <strong>RBI Integrated Ombudsman Scheme</strong> (cms.rbi.org.in).
               </p>
             </section>
 
@@ -635,7 +635,7 @@ export default function KreditBeeLoanSettlementClient() {
                     Official Channel Payment &amp; Enforcing ₹0 NDC Delivery
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement amount exclusively into the designated Krazybee loan account through official banking channels (NEFT/RTGS or in-app payment gateway). Under RBI Circular RBI/2023-24/60, the NBFC is statutorily required to deliver your stamped No Dues Certificate and update credit bureau records within 30 calendar days.
+                    Remit the agreed settlement amount exclusively into the designated Krazybee loan account through official banking channels (NEFT/RTGS or in-app payment gateway). There is no RBI-mandated NDC timeline for unsecured app loans, so ask the NBFC in writing for your stamped No Dues Certificate and check your credit bureau records.
                   </p>
                 </div>
               </div>
@@ -719,10 +719,10 @@ export default function KreditBeeLoanSettlementClient() {
                 In the fintech recovery space, fraudulent collection scams represent a major hazard for distressed borrowers. Rogue third-party collection agents often issue fake settlement discount letters over WhatsApp or demand cash/UPI transfers to personal bank accounts, falsely promising loan closure. If a borrower makes an unverified payment, Krazybee credits the funds against accumulated penal charges, leaving the default open and compounding.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee absolute legal validity, every settlement letter must undergo rigorous forensic verification. The OTS sanction letter must be issued directly on official <strong>Krazybee Services Private Limited</strong> letterhead (CIN: U65100KA2016PTC086990), featuring registered office details in Bengaluru, a unique proposal reference ID, the borrower&apos;s name and loan account number, sanctioned settlement amount, exact payment due dates, and an explicit covenant confirming that upon full payment, the loan balance becomes exactly ₹0 with all legal proceedings withdrawn.
+                To confirm legal validity, every settlement letter must undergo rigorous forensic verification. The OTS sanction letter must be issued directly on official <strong>Krazybee Services Private Limited</strong> letterhead (CIN: U65100KA2016PTC086990), featuring registered office details in Bengaluru, a unique proposal reference ID, the borrower&apos;s name and loan account number, sanctioned settlement amount, exact payment due dates, and an explicit covenant confirming that upon full payment, the loan balance becomes exactly ₹0 with all legal proceedings withdrawn.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under Reserve Bank of India Circular <strong>RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans), Krazybee Services is statutorily mandated to deliver the official stamped <strong>No Dues Certificate (NDC)</strong> and update all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) within <strong>30 calendar days</strong> of receiving full settlement payment. If the lender fails to deliver the NDC within 30 days without lawful justification, it is statutorily liable to pay compensation of <strong>₹5,000 per day of delay</strong> directly to the borrower.
+                Reserve Bank of India Circular <strong>RBI/2023-24/60</strong> (Responsible Lending Conduct – Release of Movable/Immovable Property Documents on Repayment/Settlement of Personal Loans) covers the return of original property documents on secured loans, with <strong>₹5,000 per day</strong> compensation for lender-caused delay beyond 30 days. It does not set a timeline for a <strong>No Dues Certificate (NDC)</strong> on an unsecured app loan, so ask Krazybee Services for a stamped NDC in writing and check all four credit information companies (CIBIL, Experian, Equifax, CRIF High Mark) after closure.
               </p>
             </section>
 
@@ -756,7 +756,7 @@ export default function KreditBeeLoanSettlementClient() {
                 Why Distressed KreditBee Borrowers Trust SettleLoans
               </h2>
               <p className="text-slate-700 leading-relaxed mb-6 text-base md:text-lg">
-                Resolving defaulted digital app loans requires strong legal defense against predatory collection practices and deep expertise in NBFC debt restructuring. SettleLoans shields borrowers by issuing formal cease-and-desist notices to stop abusive recovery calls and WhatsApp harassment, revokes unauthorized electronic NACH mandates, replies to Section 25 PSSA legal notices, and negotiates directly with Krazybee Services Stressed Asset Desks to achieve 40% to 65% debt waivers with 100% authentic No Dues Certificates.
+                Resolving defaulted digital app loans requires strong legal defense against predatory collection practices and deep expertise in NBFC debt restructuring. SettleLoans shields borrowers by issuing formal cease-and-desist notices to stop abusive recovery calls and WhatsApp harassment, revokes unauthorized electronic NACH mandates, replies to Section 25 PSSA legal notices, and negotiates directly with Krazybee Services Stressed Asset Desks to seek debt waivers backed by authentic No Dues Certificates; outcomes depend on the lender and your case.
               </p>
 
               {/* Placement of Reusable CompanySection */}
@@ -845,7 +845,7 @@ export default function KreditBeeLoanSettlementClient() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Online Redressal Portal for Fintech &amp; Digital Lending Harassment
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Online Redressal Portal for Fintech &amp; Digital Lending Harassment
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -956,7 +956,7 @@ export default function KreditBeeLoanSettlementClient() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200+ successful debt compromise negotiations across fintech digital lending platforms and NBFCs including KreditBee (Krazybee), Navi Finserv, Bajaj Finance, Aditya Birla Capital, and leading commercial banks. He specializes in anti-harassment defense under RBI Digital Lending Guidelines and Section 25 PSSA notice conciliation.
+                Ashish has led debt compromise negotiations across fintech digital lending platforms and NBFCs including KreditBee (Krazybee), Navi Finserv, Bajaj Finance, Aditya Birla Capital, and leading commercial banks. He specializes in anti-harassment defense under RBI Digital Lending Guidelines and Section 25 PSSA notice conciliation.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1024,7 +1024,7 @@ export default function KreditBeeLoanSettlementClient() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> Complete legal tracking under RBI Circular RBI/2023-24/60 until your official No Dues Certificate is delivered.
+                    <strong>NDC Follow-up:</strong> Complete legal tracking of your No Dues Certificate request after the final payment.
                   </span>
                 </li>
               </ul>

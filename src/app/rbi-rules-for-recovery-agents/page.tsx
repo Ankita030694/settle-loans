@@ -47,48 +47,11 @@ export default function RBIRulesPage() {
         "@id": "https://www.settleloans.in/rbi-rules-for-recovery-agents#article",
         "headline": "RBI Rules for Recovery Agents: The Definitive 2026 Guide to Borrower Rights",
         "description": "Examine the latest RBI master circulars and 2026 amendments that protect borrowers from aggressive debt collection practices.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Content Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-22",
-        "dateModified": "2024-03-22",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-10",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-rules-for-recovery-agents#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/rbi-rules-for-recovery-agents#product",
-        "name": "Debt Resolution & Protection Services",
-        "description": "Strategic legal protection against illegal recovery practices and professional debt settlement negotiation.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2180"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh K." },
-            "datePublished": "2024-01-20",
-            "reviewBody": "SettleLoans cited the specific RBI rules that stopped my bank's agents within 48 hours. I cannot thank them enough for their legal expertise.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sita M." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Understanding the 8am-7pm rule changed everything. SettleLoans empowered me to stand up for my rights with confidence.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -99,7 +62,7 @@ export default function RBIRulesPage() {
             "name": "What are the new RBI rules for recovery agents in 2026?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The 2026 RBI rules mandate a strict 8:00 AM to 7:00 PM window for all communications, require mandatory IIBF certification for all agents, and hold banks vicariously liable for any harassment by third party agencies."
+              "text": "RBI issued final amendment directions on 6 August 2026 (for example RBI/2026-27/223 for commercial banks and RBI/2026-27/230 for NBFCs). They take effect on 1 January 2027 and allow contact only between 8:00 AM and 7:00 PM unless the borrower authorises otherwise, require IIBF-certified agents and require recovery calls to be recorded. Until then, circular RBI/2022-23/108 already bars recovery calls before 8:00 AM and after 7:00 PM."
             }
           },
           {
@@ -107,7 +70,7 @@ export default function RBIRulesPage() {
             "name": "Can a recovery agent call me after 7 PM?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. According to the 2026 RBI Directions, all forms of contact including calls, messages, and visits are strictly prohibited after 7:00 PM and before 8:00 AM."
+              "text": "No. RBI circular RBI/2022-23/108 (12 August 2022) bars recovery calls before 8:00 AM and after 7:00 PM. The final 2026 amendment directions, effective 1 January 2027, keep the same 8:00 AM to 7:00 PM window unless the borrower authorises otherwise."
             }
           },
           {
@@ -131,7 +94,7 @@ export default function RBIRulesPage() {
             "name": "Can I complain directly to the police about recovery harassment?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. If an agent uses physical force, threats, or enters your property without permission, you can file an FIR under relevant sections of the Indian Penal Code such as Section 503 and 441."
+              "text": "Yes. If an agent uses physical force, threats, or enters your property without permission, you can file an FIR under the Bharatiya Nyaya Sanhita (BNS), such as Section 351 BNS (formerly Sections 503 and 506 IPC, criminal intimidation) and Section 329 BNS (formerly Sections 441 and 447 IPC, criminal trespass)."
             }
           },
           {
@@ -198,7 +161,7 @@ export default function RBIRulesPage() {
               RBI Rules for <br className="hidden md:block" /> Recovery Agents 2026
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Empower yourself with the definitive guide to current RBI regulations. Learn how the 2026 amendments protect you from aggressive, unethical, and illegal recovery practices.
+              Empower yourself with the definitive guide to current RBI regulations. Learn what the current rules require today and what the final 2026 amendment directions change from 1 January 2027.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -235,6 +198,7 @@ export default function RBIRulesPage() {
             <TableOfContents
               items={[
                 { id: "introduction", title: "Introduction" },
+                { id: "rbi-2026-timeline", title: "2026: What Changed and When" },
                 { id: "evolution-of-rules", title: "Evolution of RBI Rules" },
                 { id: "core-guidelines-2026", title: "The 2026 Directions" },
                 { id: "contact-time-rules", title: "Official Timing Rules" },
@@ -244,8 +208,7 @@ export default function RBIRulesPage() {
                 { id: "bank-liability", title: "Vicarious Liability" },
                 { id: "grievance-escalation", title: "Escalation Ladder" },
                 { id: "ombudsman-process", title: "RBI Ombudsman CMS" },
-                { id: "police-and-ipc", title: "IPC Legal Shield" },
-                { id: "success-stories", title: "Success Stories" },
+                { id: "police-and-ipc", title: "BNS (formerly IPC) Legal Shield" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -267,6 +230,27 @@ export default function RBIRulesPage() {
                 </div>
             </section>
             
+            <section id="rbi-2026-timeline" className="scroll-mt-32 mb-12">
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">
+                RBI recovery rules in 2026: what changed and when
+              </h2>
+              <p className="text-lg leading-relaxed mb-6">
+                Several articles said new RBI recovery rules came into effect on 1 July 2026. That date was only proposed in a draft. The actual sequence is:
+              </p>
+              <ul className="space-y-3 text-lg leading-relaxed mb-6 list-disc pl-6">
+                <li><strong>Rules in force today:</strong> RBI circular RBI/2022-23/108 (12 August 2022) bars recovery calls before 8:00 AM and after 7:00 PM. The same rule now sits in para 445 of the Commercial Banks Responsible Business Conduct Directions, 2025. RBI&apos;s 2008 recovery agent guidelines (RBI/2007-2008/296) require agents to complete an IIBF certificate course of at least 100 hours.</li>
+                <li><strong>12 February 2026:</strong> RBI published draft amendment directions on recovery of loans and engagement of recovery agents, with a proposed start date of 1 July 2026.</li>
+                <li><strong>20 May 2026:</strong> RBI issued revised drafts, with a proposed start date of 1 October 2026.</li>
+                <li><strong>6 August 2026:</strong> RBI issued the final amendment directions for nine types of lenders, including RBI/2026-27/223 for commercial banks and RBI/2026-27/230 for NBFCs. They take effect on <strong>1 January 2027</strong>.</li>
+              </ul>
+              <p className="text-lg leading-relaxed mb-6">
+                From 1 January 2027, lenders and their agents may contact borrowers only between 8:00 AM and 7:00 PM unless the borrower authorises otherwise, agents need an IIBF certificate, and recovery calls must be recorded and kept for six months. The NBFC version gives existing agents one year to obtain the certificate. Until 1 January 2027, the existing rules above continue to apply.
+              </p>
+              <p className="text-sm leading-relaxed text-[#747474]">
+                Sources: <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12378&amp;Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">RBI/2022-23/108</a>, <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">Responsible Business Conduct Directions, 2025</a>, <a href="https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=4141&amp;Mode=0" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">2008 recovery agent guidelines</a>, and RBI pages on the 2026 drafts and final directions (<a href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62215" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">1</a>, <a href="https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4892" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">2</a>, <a href="https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5029" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">3</a>, <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63305" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">4</a>, <a href="https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13665" target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF] underline">5</a>). Checked on 10 December 2026.
+              </p>
+            </section>
+
             <section id="evolution-of-rules" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">
                 The Historical Evolution: From RBI Circulars to 2026 Directions
@@ -275,15 +259,15 @@ export default function RBIRulesPage() {
                 The "RBI Rules for Recovery Agents" have evolved significantly over the last two decades. Initially, these guidelines were part of broader "Master Circulars" on customer service in banks. However, due to a rising number of complaints regarding aggressive debt collection, the RBI has moved toward more specific and stringent directions.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                In earlier years, the primary circular was the RBI/2022-23/108 "Master Circular on Recovery Agents of Lending Institutions." This document established the fundamental principles: agents must be trained, banks are liable for their conduct, and harassment is strictly forbidden. While these rules were a solid start, they left some ambiguities that unethical recovery agencies tried to exploit.
+                The rules in force today are RBI&apos;s 2008 recovery agent guidelines (RBI/2007-2008/296) and circular RBI/2022-23/108 (12 August 2022), "Outsourcing of Financial Services: Responsibilities of regulated entities employing Recovery Agents". Together they establish the fundamental principles: agents must be trained, lenders are responsible for their conduct, and harassment is forbidden.
               </p>
               <div className="bg-blue-50/50 p-10 rounded-3xl border border-blue-100 shadow-sm mb-12">
                 <h3 className="text-2xl font-black text-[#2E2E2E] mb-6">The Landmark 2026 Update</h3>
                 <p className="text-lg leading-relaxed text-[#2E2E2E]/80 mb-6">
-                  To address the digital shift and the rise of fintech recovery harassment, the "Reserve Bank of India (Commercial Banks – Responsible Business Conduct) Second Amendment Directions, 2026" was introduced. Set to take full effect on July 1, 2026, these are the most powerful borrower protections India has ever seen.
+                  After draft directions in February 2026 (proposed start 1 July 2026) and revised drafts in May 2026, the RBI issued final amendment directions on 6 August 2026, including the Commercial Banks – Responsible Business Conduct Fourth Amendment Directions, 2026 (RBI/2026-27/223) and the NBFC Third Amendment Directions, 2026 (RBI/2026-27/230). They take effect on 1 January 2027. Until then, the existing rules apply.
                 </p>
                 <p className="text-lg leading-relaxed text-[#2E2E2E]/80">
-                  These directions do not just "advise" banks anymore; they mandate specific technical and operational barriers to harassment. For the first time, lenders are required to implement real time monitoring of recovery interactions. The 2026 rules have effectively eliminated any "grey area" regarding what constitutes harassment.
+                  These directions do not just "advise" banks anymore; they mandate specific technical and operational barriers to harassment. From 1 January 2027, for example, lenders must record recovery calls and keep the recordings for six months.
                 </p>
               </div>
             </section>
@@ -295,13 +279,13 @@ export default function RBIRulesPage() {
                 Section-by-Section: The Core RBI Guidelines for 2026
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                The 2026 directives represent a fundamental shift in debt recovery power dynamics. Previously, the burden of proof was often on the borrower to show they were harassed. Under the new "Responsible Business Conduct" framework, the burden is now on the bank to prove that their recovery agents remained within the legal boundaries.
+                The 2026 directions build on the existing rules rather than replacing their basic principles. Under both, the lender, not just the recovery agency, is answerable for how its loans are recovered.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                One of the most critical aspects of the 2026 directions is the "Vicarious Liability Clause." This states that the primary lending institution (the bank or NBFC) is 100% legally and financially responsible for every action of their third party recovery agents. This means a bank cannot escape consequences by claiming that an external agency performed the harassment. If the agency breaks the law, the bank breaks the law.
+                A core principle of RBI&apos;s recovery agent rules is that the primary lending institution (the bank or NBFC) remains responsible for the actions of its third party recovery agents. This means a bank cannot escape consequences by claiming that an external agency performed the harassment. If the agency breaks the law, the bank breaks the law.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                The RBI has also mandated that every recovery agent must possess a valid certification from the Indian Institute of Banking and Finance (IIBF). This certification requires the agent to undergo 100 hours of training specifically on the code of conduct and legal rights of borrowers. Any agent operating without this certification or with an expired one is a direct violation of the 2026 RBI rules.
+                The RBI has also mandated that every recovery agent must possess a valid certification from the Indian Institute of Banking and Finance (IIBF). Under the 2008 guidelines, this means an IIBF certificate course of at least 100 hours plus a pass in the IIBF exam. The final 2026 directions, effective 1 January 2027, retain the certificate requirement (the NBFC version gives existing agents one year to obtain it).
               </p>
             </section>
 
@@ -319,10 +303,10 @@ export default function RBIRulesPage() {
                 </div>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                There are often claims by agents that "urgent" matters allow for exceptions. According to the 2026 Amendment, there are zero exceptions for general recovery calls. Even if your EMI is overdue by months, the agent has no right to disturb your night or early morning. If you receive a call at 9:00 PM, you should not argue with the agent; you should simply record the timing and use it as prima facie evidence in your complaint to the bank's Nodal Officer.
+                There are often claims by agents that "urgent" matters allow for exceptions. The 2022 circular sets no "urgent matter" exception, and under the final 2026 directions contact outside the window is allowed only if the borrower authorises it. Even if your EMI is overdue by months, the agent has no right to disturb your night or early morning. If you receive a call at 9:00 PM, you should not argue with the agent; you should simply record the timing and use it as prima facie evidence in your complaint to the bank's Nodal Officer.
               </p>
               <p className="text-lg leading-relaxed mb-6">
-                Furthermore, the 2026 rules prohibit constant calling or "bombardment." Calling a borrower 10 times in a single day, even within the 8am-7pm window, can be classified as harassment. The regulator expects a "reasonable" number of contacts, but anything that creates psychological distress through frequency is illegal.
+                Furthermore, the 2022 circular also prohibits persistently calling the borrower. Calling a borrower 10 times in a single day, even within the 8am-7pm window, can be classified as harassment. The regulator expects a "reasonable" number of contacts, but anything that creates psychological distress through frequency is illegal.
               </p>
             </section>
 
@@ -431,7 +415,7 @@ export default function RBIRulesPage() {
                  </div>
               </div>
               <p className="mb-6 text-lg leading-relaxed">
-                The 2026 RBI Directions have also introduced a requirement for banks to provide a "Notice of Assignment" to the borrower before sending a recovery agent. You must be informed in writing about which agency has been assigned to your case and who the primary contact person will be. If an agent from an agency not mentioned in your official bank notice contacts you, it is a privacy leak and a major regulatory violation.
+                RBI&apos;s recovery agent guidelines also expect banks to inform the borrower of the details of the recovery agency when a default case is forwarded to it. If an agent from an agency the bank has not told you about contacts you, raise it with the bank in writing immediately.
               </p>
             </section>
 
@@ -441,7 +425,7 @@ export default function RBIRulesPage() {
                 In the past, lenders often attempted to wash their hands of any harassment by claiming it was the fault of an "independent" third party agency. The RBI has completely shut this loophole. The rule of "Vicarious Liability" is now a cornerstone of the recovery regulatory framework in India.
               </p>
               <p className="mb-6 text-lg leading-relaxed">
-                According to the 2026 directions, the lending institution is solely responsible for the actions of its agents. If an agent uses physical force, abusive language, or violates your privacy, the legal consequences fall directly on the bank. This includes any fines imposed by the RBI or any compensation awarded by a consumer court.
+                Under RBI&apos;s recovery agent rules, the lending institution remains responsible for the actions of its agents. If an agent uses physical force, abusive language, or violates your privacy, the legal consequences fall directly on the bank. This includes any fines imposed by the RBI or any compensation awarded by a consumer court.
               </p>
               <p className="mb-6 text-lg leading-relaxed">
                 This liability extends to the "Board Approved Policy." Banks are required to have a detailed, transparent policy on debt recovery that is approved by their Board of Directors. This policy must be published on the bank's website. If an agent acts in a way that is contrary to this board approved policy, it is considered a failure of the bank's internal controls and is treated with extreme severity by the regulator.
@@ -481,7 +465,7 @@ export default function RBIRulesPage() {
             <section id="ombudsman-process" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Escalating to the RBI Ombudsman: The CMS Portal</h2>
               <p className="mb-6 text-lg leading-relaxed">
-                If the lending institution fails to resolve your grievance within 30 days, or if you are dissatisfied with their response, the RBI provides a powerful independent platform for justice: the Integrated Ombudsman Scheme. This is accessible through the RBI's Complaint Management System (CMS) portal.
+                If the lending institution fails to resolve your grievance within 30 days, or if you are dissatisfied with their response, the RBI provides an independent platform: the Reserve Bank – Integrated Ombudsman Scheme, 2026, in force since 1 July 2026. This is accessible through the RBI's Complaint Management System (CMS) portal at cms.rbi.org.in.
               </p>
               <p className="mb-6 text-lg leading-relaxed">
                 The Ombudsman is not just a mediator; they have the power to investigate the bank's records, call for evidence of the agent's conduct, and pass a binding "Award." This award can include a directive to the bank to stop all recovery efforts, a fine for the regulatory violation, and even financial compensation to the borrower for the mental agony and harassment suffered.
@@ -504,32 +488,32 @@ export default function RBIRulesPage() {
                 </div>
               </div>
               <p className="mb-6 text-lg leading-relaxed">
-                Filing a complaint on the CMS portal is free of cost. You do not need a lawyer, though having professional debt consultants like SettleLoans can help you draft a high-impact complaint that cites the specific clauses of the 2026 RBI Directions. A well-drafted complaint that uses regulatory terminology is much more likely to result in a favorable decision from the Ombudsman.
+                Filing a complaint on the CMS portal is free of cost. You do not need a lawyer, though SettleLoans&apos; in-house advocates can help you draft a complaint that cites the specific RBI circulars and directions that apply to your case. A well-drafted complaint that uses regulatory terminology is much more likely to result in a favorable decision from the Ombudsman.
               </p>
             </section>
 
             <section id="police-and-ipc" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Criminal Shield: Police Protection and the IPC</h2>
+              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Criminal Shield: Police Protection and the BNS (formerly IPC)</h2>
               <p className="mb-6 text-lg leading-relaxed">
-                While the RBI rules provide a regulatory framework, the Indian Penal Code (IPC) provides criminal protection. If a recovery agent's conduct crosses into the territory of threats, physical force, or entering your property without permission, you should involve the local police.
+                While the RBI rules provide a regulatory framework, the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code (IPC) from 1 July 2024, provides criminal protection. If a recovery agent's conduct crosses into the territory of threats, physical force, or entering your property without permission, you should involve the local police.
               </p>
               <p className="mb-6 text-lg leading-relaxed">
                 Many agents believe that they are immune to police action because "debt is a civil matter." This is a dangerous misconception. While the debt itself is civil, the method of collection can be criminal. If an agent threatens you with injury or tries to shame you in your community, they are committing a crime.
               </p>
               <div className="bg-gray-50 border border-gray-200 p-8 rounded-2xl mb-8">
-                 <h3 className="text-xl font-black text-[#2E2E2E] mb-6 tracking-tight italic">Essential IPC Sections for Your Defense</h3>
+                 <h3 className="text-xl font-black text-[#2E2E2E] mb-6 tracking-tight italic">Essential BNS Sections for Your Defense (formerly IPC)</h3>
                  <div className="space-y-6">
                     <div className="flex gap-4">
-                        <div className="font-black text-2xl text-[#1F5EFF] underline">503</div>
-                        <p className="text-sm font-bold text-[#2E2E2E]/70 leading-relaxed"><strong>Criminal Intimidation:</strong> This section applies when someone threatens you with injury to your person, reputation, or property to cause alarm or to force you to do something you are not legally bound to do.</p>
+                        <div className="font-black text-2xl text-[#1F5EFF] underline">351</div>
+                        <p className="text-sm font-bold text-[#2E2E2E]/70 leading-relaxed"><strong>Criminal Intimidation, Section 351 BNS (formerly Sections 503 and 506 IPC):</strong> This section applies when someone threatens you with injury to your person, reputation, or property to cause alarm or to force you to do something you are not legally bound to do.</p>
                     </div>
                     <div className="flex gap-4">
-                        <div className="font-black text-2xl text-[#1F5EFF] underline">441</div>
-                        <p className="text-sm font-bold text-[#2E2E2E]/70 leading-relaxed"><strong>Criminal Trespass:</strong> If an agent enters your home without permission or refuses to leave after being asked, they are violating Section 441. Banks have no right to enter your private dwelling without a court order.</p>
+                        <div className="font-black text-2xl text-[#1F5EFF] underline">329</div>
+                        <p className="text-sm font-bold text-[#2E2E2E]/70 leading-relaxed"><strong>Criminal Trespass, Section 329 BNS (formerly Sections 441 and 447 IPC):</strong> If an agent enters your home without permission or refuses to leave after being asked, they may be committing criminal trespass under Section 329 BNS. Banks have no right to enter your private dwelling without a court order.</p>
                     </div>
                     <div className="flex gap-4">
-                        <div className="font-black text-2xl text-[#1F5EFF] underline">509</div>
-                        <p className="text-sm font-bold text-[#2E2E2E]/70 leading-relaxed"><strong>Insulting Modesty:</strong> If a female borrower is subjected to foul language or suggestive behavior by an agent, this section provides strict protection and can lead to immediate arrest of the agent.</p>
+                        <div className="font-black text-2xl text-[#1F5EFF] underline">79</div>
+                        <p className="text-sm font-bold text-[#2E2E2E]/70 leading-relaxed"><strong>Insulting Modesty, Section 79 BNS (formerly Section 509 IPC):</strong> If a female borrower is subjected to foul language or suggestive behavior by an agent, this section provides strict protection and can lead to immediate arrest of the agent.</p>
                     </div>
                  </div>
               </div>
@@ -538,68 +522,17 @@ export default function RBIRulesPage() {
               </p>
             </section>
             
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Regulatory Success Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Arjun V.",
-                    loc: "Chennai",
-                    type: "Unsecured Personal Loan",
-                    outcome: "Regulatory Victory",
-                    story: "The agents were calling at 9:00 PM. I showed them this guide and cited the 7:00 PM rule. The calls stopped immediately and the bank apologize for the violation."
-                  },
-                  {
-                    name: "Sita D.",
-                    loc: "Kolkata",
-                    type: "Credit Card Debt",
-                    outcome: "Agent Removed",
-                    story: "A recovery agent tried to enter my home. I knew my rights from SettleLoans. I asked for his IIBF ID and authorization. He had neither. I reported it and he was removed from my case."
-                  },
-                  {
-                    name: "Manish P.",
-                    loc: "Delhi",
-                    type: "Business Loan Default",
-                    outcome: "Vicarious Liability Success",
-                    story: "The bank claimed they weren't responsible for the agency's bad language. Our legal team cited the RBI's vicarious liability rule. The bank settled the loan for 50% less to close the matter."
-                  },
-                  {
-                    name: "Kavita R.",
-                    loc: "Mumbai",
-                    type: "Multiple NBFC Dues",
-                    outcome: "Privacy Restored",
-                    story: "They were calling my neighbors. We filed a complaint citing the RBI's Responsible Business Conduct directions. The harassment ended and we're now following a sustainable payment plan."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
               <div className="space-y-4 not-prose">
                 {[
-                  { q: "What are the new RBI rules for recovery agents in 2026?", a: "The 2026 RBI rules mandate a strict 8:00 AM to 7:00 PM window for all communications, require mandatory IIBF certification for all agents, and hold banks vicariously liable for any harassment by third party agencies." },
-                  { q: "Can a recovery agent call me after 7 PM?", a: "No. According to the 2026 RBI Directions, all forms of contact including calls, messages, and visits are strictly prohibited after 7:00 PM and before 8:00 AM." },
+                  { q: "What are the new RBI rules for recovery agents in 2026?", a: "RBI issued final amendment directions on 6 August 2026 (for example RBI/2026-27/223 for commercial banks and RBI/2026-27/230 for NBFCs). They take effect on 1 January 2027 and allow contact only between 8:00 AM and 7:00 PM unless the borrower authorises otherwise, require IIBF-certified agents and require recovery calls to be recorded. Until then, circular RBI/2022-23/108 already bars recovery calls before 8:00 AM and after 7:00 PM." },
+                  { q: "Can a recovery agent call me after 7 PM?", a: "No. RBI circular RBI/2022-23/108 (12 August 2022) bars recovery calls before 8:00 AM and after 7:00 PM. The final 2026 amendment directions, effective 1 January 2027, keep the same 8:00 AM to 7:00 PM window unless the borrower authorises otherwise." },
                   { q: "What should I do if a recovery agent uses abusive language?", a: "Record the conversation and file a formal complaint with the bank's Nodal Officer. If not resolved in 30 days, escalate the matter to the RBI Ombudsman through the CMS portal." },
                   { q: "Is IIBF certification mandatory for all recovery agents?", a: "Yes. Every agent engaged by a bank or NBFC must possess a valid certification from the Indian Institute of Banking and Finance (IIBF) after completing 100 hours of training." },
-                  { q: "Can I complain directly to the police about recovery harassment?", a: "Yes. If an agent uses physical force, threats, or enters your property without permission, you can file an FIR under relevant sections of the Indian Penal Code such as Section 503 and 441." },
+                  { q: "Can I complain directly to the police about recovery harassment?", a: "Yes. If an agent uses physical force, threats, or enters your property without permission, you can file an FIR under the Bharatiya Nyaya Sanhita (BNS), such as Section 351 BNS (formerly Sections 503 and 506 IPC, criminal intimidation) and Section 329 BNS (formerly Sections 441 and 447 IPC, criminal trespass)." },
                   { q: "Does the bank take responsibility for its agents behavior?", a: "Yes. Under the rule of Vicarious Liability, the lending bank is 100% responsible for the conduct of its recovery agents and cannot delegate this liability to third party agencies." },
                   { q: "Can agents contact my family or relatives?", a: "No. RBI rules strictly prohibit agents from contacting third parties who are not involved in the loan. Public shaming or informing neighbors/relatives about your debt is a major violation." },
                   { q: "What is the CMS portal of the RBI?", a: "The Complaint Management System (CMS) is the online portal where borrowers can file complaints with the RBI Ombudsman if their bank does not resolve their grievance within 30 days." },
@@ -622,7 +555,7 @@ export default function RBIRulesPage() {
             </section>
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides regulatory information for educational purposes. We are not a law firm. Always consult with a legal professional for your specific case regarding debt and harassment.</p>
+              <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides regulatory information for educational purposes. It is general information, not advice on your case; our in-house advocates can review your specific situation regarding debt and harassment.</p>
             </div>
 
             {/* Bottom CTA for Mobile */}

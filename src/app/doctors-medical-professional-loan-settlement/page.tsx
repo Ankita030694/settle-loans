@@ -118,120 +118,14 @@ const jsonLdGraph = {
       "headline": "Loan Settlement for Doctors in India: Resolving High-Ticket Clinic Debt & Professional Loans",
       "description": "A comprehensive strategic manual for medical practitioners to settle high-value professional loans, safeguard clinical equipment, protect medical council registration, and secure RBI compromise settlements.",
       "image": "https://www.settleloans.in/images/infographics/doctors-medical-professional-loan-settlement.jpg",
-      "datePublished": "2026-08-26T12:00:00+05:30",
-      "dateModified": "2026-08-26T12:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/doctors-medical-professional-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/doctors-medical-professional-loan-settlement#service",
-      "name": "SettleLoans - Medical Professional Debt Resolution & Doctor Loan Settlement",
-      "description": "Specialized legal and financial advisory for doctors, surgeons, and healthcare entrepreneurs to settle unsecured professional loans, clinic lines of credit, and medical equipment liabilities under RBI compromise frameworks.",
-      "url": "https://www.settleloans.in/doctors-medical-professional-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/doctors-medical-professional-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Anirudh Sen, MS Orthopaedics"
-          },
-          "datePublished": "2026-05-14",
-          "reviewBody": "After expanding my multi-speciality surgical clinic in Bengaluru, delayed TPA insurance clearances and rising equipment lease payments triggered severe cash-flow shortages across three unsecured doctor loans totaling ₹48 Lakhs. Third-party recovery agents began calling my reception and disrupting patient OPD hours. SettleLoans stepped in with immediate legal notices, completely halted the hospital harassment, and negotiated a structured 54% OTS waiver across all lending institutions with official stamped sanction letters and ₹0 balance certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Shweta Kulkarni, MDS"
-          },
-          "datePublished": "2026-06-20",
-          "reviewBody": "My dental implant clinic in Pune was facing severe financial stress due to sudden commercial rent escalations and a ₹22 Lakh professional credit facility default. SettleLoans audited my loan agreements, established that my advanced dental chairs and imaging setups were legally safeguarded, and negotiated a direct one-time settlement with the bank's Stressed Asset Wing for ₹10.5 Lakhs. My clinic remained fully operational throughout the process.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. R. K. Mittal, MD Radiologist"
-          },
-          "datePublished": "2026-07-08",
-          "reviewBody": "Received Section 25 PSSA summons and legal arbitration threats from a major NBFC over a ₹35 Lakh diagnostic equipment shortfall. The legal advocates at SettleLoans represented my matter at the National Lok Adalat, proved bona fide business hardship, and concluded a binding compromise settlement saving over ₹18 Lakhs. Most importantly, my state medical council standing and professional dignity remained completely unblemished.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Dr. Farhan Qureshi, MBBS General Physician"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Outstanding debt restructuring and settlement service. When my clinic cash-flow collapsed following an unexpected partnership split, SettleLoans consolidated four high-interest professional loans and credit cards into a single negotiated settlement path. Their team handled every lender meeting and delivered authentic No Dues Certificates within thirty days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -306,26 +200,12 @@ const jsonLdGraph = {
           "name": "How long does a bank take to issue the No Dues Certificate (NDC) to a doctor after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to issue the formal No Dues Certificate (NDC) and release any pledged documents within 30 calendar days of receiving full settlement payment. Failure to comply makes the lender statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) on an unsecured loan, so insist on a written settlement letter, ask for the NDC in writing after full payment, and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 (13 Sep 2023) requires the lender to return original movable or immovable property documents within 30 days of full repayment or settlement, and to pay ₹5,000 per day for any delay the lender causes."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -380,7 +260,7 @@ export default function DoctorsLoanSettlementPage() {
     },
     {
       question: "How long does a bank take to issue the No Dues Certificate (NDC) to a doctor after settlement?",
-      answer: "Under RBI Circular RBI/2023-24/60, all regulated commercial banks and NBFCs are legally mandated to issue the formal No Dues Certificate (NDC) and release any pledged documents within 30 calendar days of receiving full settlement payment. Failure to comply makes the lender statutorily liable to pay compensation of ₹5,000 per day of delay directly to the borrower."
+      answer: "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) on an unsecured loan, so insist on a written settlement letter, ask for the NDC in writing after full payment, and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 (13 Sep 2023) requires the lender to return original movable or immovable property documents within 30 days of full repayment or settlement, and to pay ₹5,000 per day for any delay the lender causes."
     }
   ];
 
@@ -463,7 +343,7 @@ export default function DoctorsLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -541,7 +421,7 @@ export default function DoctorsLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory ₹0 No Dues Certificate:</strong> Under RBI Circular RBI/2023-24/60, lenders must issue an authentic No Dues Certificate and update bureau records within 30 days of settlement payment.</span>
+                  <span><strong>Written ₹0 No Dues Certificate:</strong> There is no RBI-mandated NDC timeline for unsecured loans, so insist on an authentic written NDC and check your credit report. For secured loans, RBI Circular RBI/2023-24/60 requires property documents to be returned within 30 days.</span>
                 </li>
               </ul>
             </div>
@@ -863,7 +743,7 @@ export default function DoctorsLoanSettlementPage() {
                     Direct Account Remittance &amp; Enforcing the ₹0 No Dues Certificate
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Remit the agreed settlement funds directly into your designated loan account through RTGS/NEFT. Under RBI Circular RBI/2023-24/60, the lender is legally required to deliver your formal No Dues Certificate (NDC) and update all credit bureaus within 30 calendar days.
+                    Remit the agreed settlement funds directly into your designated loan account through RTGS/NEFT. Then ask in writing for your formal No Dues Certificate (NDC) and check your credit report to confirm the account is closed; there is no RBI-mandated NDC timeline for unsecured loans.
                   </p>
                 </div>
               </div>
@@ -882,7 +762,7 @@ export default function DoctorsLoanSettlementPage() {
                 A critical danger encountered by medical professionals in debt recovery involves rogue third-party collection callers making verbal settlement promises or issuing unauthorized PDF letters. If a doctor remits funds based on an unverified promise, the bank credits the money as partial overdue recovery, keeping the default active and compounding penal interest.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                To guarantee absolute legal validity, every settlement agreement must satisfy rigorous forensic standards:
+                To protect its legal validity, every settlement agreement must satisfy rigorous forensic standards:
               </p>
               <ul className="space-y-3 text-slate-700 my-4 text-sm md:text-base">
                 <li className="flex items-start gap-2.5">
@@ -899,7 +779,7 @@ export default function DoctorsLoanSettlementPage() {
                 </li>
               </ul>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Under the Reserve Bank of India&apos;s directive on the release of movable and immovable property documents (Circular RBI/2023-24/60), banks and NBFCs are statutorily required to issue a formal No Dues Certificate (NDC) and update credit bureau records within 30 calendar days of full payment. Lenders failing to deliver the NDC within this timeline without lawful justification are legally mandated to pay the doctor statutory compensation of ₹5,000 per day of delay.
+                The Reserve Bank of India&apos;s directive on the release of movable and immovable property documents (Circular RBI/2023-24/60) requires banks and NBFCs to return original property documents on secured loans within 30 days of full repayment or settlement, and to pay ₹5,000 per day for delay the lender causes. It does not set a timeline for a No Dues Certificate (NDC) on unsecured loans, so insist on a written NDC and check your credit report after payment.
               </p>
             </section>
 
@@ -1173,7 +1053,7 @@ export default function DoctorsLoanSettlementPage() {
                   No Dues Certificate (NDC) Guide
                 </Link>
                 <Link
-                  href="/case-study-25-lakh-multiple-bank-settlement"
+                  href="/multiple-personal-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Multiple Bank Debt Resolution Case Study
@@ -1264,7 +1144,7 @@ export default function DoctorsLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Zero Clinic Harassment Guarantee:</strong> Immediate issuance of formal cease-and-desist notices to halt workplace calling under RBI directives.
+                    <strong>Clinic Harassment Response:</strong> Prompt cease-and-desist notices against workplace calling under RBI directives.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">

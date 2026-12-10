@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agents Seizing Vehicle by Force on Road: Supreme Court Ban, Criminal Extortion Laws & Vehicle Retrieval Guide",
       "description": "Legal guide on illegal vehicle repossession on public roads. Covers Supreme Court rulings, BNS criminal laws, RBI rules, and vehicle loan shortfall settlements.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-snatching-bike-on-road-illegal-repo.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-snatching-bike-on-road-illegal-repo#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-snatching-bike-on-road-illegal-repo#service",
-      "name": "SettleLoans - Illegal Vehicle Repossession Defense & Debt Settlement Advisory",
-      "description": "Legal defense against illegal vehicle seizure on roads. We help you recover seized vehicles and resolve loan shortfall claims.",
-      "url": "https://www.settleloans.in/recovery-agents-snatching-bike-on-road-illegal-repo",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-snatching-bike-on-road-illegal-repo.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Suresh Chawla"
-          },
-          "datePublished": "2026-08-12",
-          "reviewBody": "Three agents stopped my bike near the highway toll gate. They snatched my keys and threatened me. I called SettleLoans right away. Their team helped me file a police complaint for extortion. They also sent a legal notice citing the Shanti Devi Sharma ruling. Within 48 hours, the lender returned my bike for free and restructured my EMIs.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anil Kumar Yadav"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Recovery agents blocked my auto rickshaw on the road. They forced me out and took my vehicle without giving any receipt. SettleLoans filed urgent complaints with the police and RBI Ombudsman. The NBFC branch head apologized, returned my vehicle. And waived all parking fees.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Venkatesh"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "Agents stopped my brother's bike for 2 missed EMIs. They forced him to sign a surrender paper. SettleLoans showed that this broke RBI rules and Section 176 of the Contract Act. The bank returned the bike quickly and settled the remaining loan balance.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gurpreet Singh"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Bank agents towed my car on the main road with my laptop bag inside. SettleLoans sent a strong criminal notice for robbery and illegal confinement. The bank returned my car and belongings within three days and cancelled their shortfall claim.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -315,26 +209,12 @@ const jsonLdGraph = {
           "name": "How long does a bank have to issue a No Dues Certificate after loan settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks must issue a No Dues Certificate and return original papers within 30 days of settlement. If they delay, the bank must pay you ₹5,000 for each day of delay."
+            "text": "Under RBI Circular RBI/2023-24/60, lenders must return original movable or immovable property documents within 30 days of full repayment or settlement, and pay you ₹5,000 for each day of delay they cause. The circular does not set a No Dues Certificate timeline, so ask for the NDC in writing."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -426,7 +306,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -816,7 +696,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue a No Dues Certificate (NDC) and return original documents within 30 days. Delays cost lenders ₹5,000 per day in payout. Once settled, the bank updates credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) to show a ₹0 outstanding balance.
+                Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must return original property documents within 30 days of full repayment or settlement, and pay ₹5,000 per day for delay they cause. The circular sets no No Dues Certificate (NDC) timeline, so ask for the NDC in writing. Once settled, the bank updates credit bureaus (CIBIL, Experian, Equifax, CRIF High Mark) to show a ₹0 outstanding balance.
               </p>
             </section>
 
@@ -1002,7 +882,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
                   Bank Arbitration Notice Defense
                 </Link>
                 <Link
-                  href="/bajaj-finance-personal-loan-settlement"
+                  href="/loan-settlement/bajaj-finance"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bajaj Finance Loan Settlement

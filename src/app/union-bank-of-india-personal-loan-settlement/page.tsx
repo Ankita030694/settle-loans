@@ -124,88 +124,14 @@ const jsonLdGraph = {
       "headline": "Union Bank of India Personal Loan Settlement: SAMB Process, RCC Approval Limits & Special OTS Haircut Matrix",
       "description": "Learn how to settle personal loans with Union Bank of India. Understand SAMB branch rules and Regional Credit Committee limits. Settle debt via Lok Adalat and get an official No Dues Certificate.",
       "image": "https://www.settleloans.in/images/infographics/union-bank-of-india-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-28T10:00:00+05:30",
-      "dateModified": "2026-08-28T10:00:00+05:30",
+      "datePublished": "2026-08-31",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/union-bank-of-india-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/union-bank-of-india-personal-loan-settlement#service",
-      "name": "SettleLoans - Union Bank of India Personal Loan Settlement & Legal Defense",
-      "description": "Legal advisory for settling Union Bank of India personal loans, including Andhra Bank and Corporation Bank legacy loans. Settle debt legally with deep waivers.",
-      "url": "https://www.settleloans.in/union-bank-of-india-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/union-bank-of-india-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Suryanarayana Raju" },
-          "datePublished": "2026-07-11",
-          "reviewBody": "SettleLoans resolved my Andhra Bank loan of ₹11.4 Lakhs with UBI SAMB. They secured a 58% principal cut. I paid ₹4.8 Lakhs with zero penal fees.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Naveen Kulkarni" },
-          "datePublished": "2026-06-19",
-          "reviewBody": "UBI collection calls stopped fast after legal notices. They settled my ₹7.5 Lakhs debt for ₹3.2 Lakhs in National Lok Adalat with a court decree.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Ananya Sen" },
-          "datePublished": "2026-08-04",
-          "reviewBody": "My merged Corporation Bank loan was settled at a 54% discount via UBI Stressed Assets. I got an official stamped letter.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        },
-        {
-          "@type": "Review",
-          "author": { "@type": "Person", "name": "Venkatesh Prasad" },
-          "datePublished": "2026-05-27",
-          "reviewBody": "The branch said no. SettleLoans took the case to the Regional Credit Committee. They won an approved OTS and saved me ₹6 Lakhs.",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -280,7 +206,7 @@ const jsonLdGraph = {
           "name": "What is the statutory timeline for Union Bank of India to issue the No Dues Certificate (NDC)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, Union Bank must issue a ₹0 No Dues Certificate (NDC) within 30 days of full payment. Any delay brings a penalty of ₹5,000 per day paid to the borrower."
+            "text": "There is no RBI-mandated No Dues Certificate timeline for unsecured loans. RBI Circular RBI/2023-24/60 (30-day deadline, ₹5,000 per day for lender-caused delay) covers only the return of original property documents on secured loans. Insist on a written settlement letter and a closure or No Dues confirmation, then check your credit report after the next bureau update."
           }
         },
         {
@@ -293,21 +219,7 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -399,7 +311,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -477,7 +389,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>30-Day NDC Rule:</strong> Under RBI Circular RBI/2023-24/60, the bank must issue a ₹0 No Dues Certificate within 30 days.</span>
+                  <span><strong>Written Closure Proof:</strong> No RBI rule sets an NDC deadline for unsecured loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans), so insist on a written settlement letter and a No Dues confirmation, then check your credit report.</span>
                 </li>
               </ul>
             </div>
@@ -775,7 +687,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                    <span><strong>Litigation Withdrawal:</strong> Guarantees the bank will drop Section 25 PSSA, Section 138. And civil suits.</span>
+                    <span><strong>Litigation Withdrawal:</strong> Commits the bank to withdrawing Section 25 PSSA, Section 138 and civil cases.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -785,7 +697,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
               </div>
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
-                Under <strong>RBI Circular RBI/2023-24/60</strong>, Union Bank must issue your ₹0 No Dues Certificate within 30 days. Any delay costs the bank ₹5,000 per day paid to you. You can raise your credit score past 750 in 18 to 24 months with a secured card.
+                <strong>RBI Circular RBI/2023-24/60</strong> (30 days, ₹5,000 per day for lender-caused delay) covers only the return of property documents on secured loans. For an unsecured personal loan there is no RBI-mandated No Dues Certificate timeline, so insist on a written NDC from Union Bank and check your credit report. You can raise your credit score past 750 in 18 to 24 months with a secured card.
               </p>
             </section>
 
@@ -922,7 +834,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between"
                 >
-                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2021)</span>
+                  <span className="font-semibold text-slate-800">RBI Integrated Ombudsman Scheme (2026)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
                 <a
@@ -951,7 +863,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                   Bank of Baroda Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/sbi-personal-loan-settlement"
+                  href="/loan-settlement/sbi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   SBI Personal Loan Settlement
@@ -969,13 +881,13 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                   Canara Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/hdfc-personal-loan-settlement"
+                  href="/loan-settlement/hdfc-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   HDFC Personal Loan Settlement
                 </Link>
                 <Link
-                  href="/icici-personal-loan-settlement"
+                  href="/loan-settlement/icici-bank"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   ICICI Personal Loan Settlement

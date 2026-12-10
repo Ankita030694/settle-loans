@@ -48,20 +48,10 @@ export default function ProfessionalServicesPage() {
         "@id": "https://www.settleloans.in/which-professional-services-assist-in-negotiating-loan-settlement-terms#article",
         "headline": "Professional Debt Negotiation Services in India: The 2024 Market Analysis",
         "description": "An in-depth look at the professional services that help borrowers negotiate loan settlements. Analysis of Amalegal, CredSettle, and SettleLoans.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/which-professional-services-assist-in-negotiating-loan-settlement-terms#webpage" }
       },
       {
@@ -150,108 +140,9 @@ export default function ProfessionalServicesPage() {
           }
         ]
       },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/which-professional-services-assist-in-negotiating-loan-settlement-terms#product",
-        "name": "Professional Loan Settlement Negotiation Service",
-        "description": "Expert negotiation with banks and NBFCs to reduce debt by up to 70%. Legal and tech-driven resolution in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "1580"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Manish L." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "The bank was trying to seize my property for a small default. Amalegal's legal team stepped in, challenged the notice, and negotiated a fair settlement. I saved my home and my dignity.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Pooja B." },
-            "datePublished": "2024-02-22",
-            "reviewBody": "I had 5 credit cards and zero hope. CredSettle's tech dashboard was amazing. I could see the bank's offers in real-time. We settled for 40% of the total dues in just 3 months.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Arun T." },
-            "datePublished": "2024-02-05",
-            "reviewBody": "When my turnover dropped, the bank refused to listen. SettleLoans assigned me a personal counselor who spoke to the branch manager in a language they understood. Best professional help available.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        },
-        "sameAs": [
-          "https://www.facebook.com/settleloans",
-          "https://twitter.com/settleloans",
-          "https://www.linkedin.com/company/settleloans"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-XXXXXXXXXX",
-          "contactType": "Customer Service",
-          "areaServed": "IN",
-          "availableLanguage": "en"
-        }
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
-
-  const reviews = [
-    {
-      name: "Manish L.",
-      loc: "Mumbai",
-      loan: "Multiple Personal Loans",
-      res: "Amalegal stopped my SARFAESI notice",
-      story: "The bank was trying to seize my property for a small default. Amalegal's legal team stepped in, challenged the notice, and negotiated a fair settlement. I saved my home and my dignity."
-    },
-    {
-      name: "Pooja B.",
-      loc: "Pune",
-      loan: "Credit Card Debt",
-      res: "60% Waiver via CredSettle",
-      story: "I had 5 credit cards and zero hope. CredSettle's tech dashboard was amazing. I could see the bank's offers in real-time. We settled for 40% of the total dues in just 3 months."
-    },
-    {
-      name: "Arun T.",
-      loc: "Kochi",
-      loan: "Business Overdraft",
-      res: "SettleLoans saved my MSME",
-      story: "When my turnover dropped, the bank refused to listen. SettleLoans assigned me a personal counselor who spoke to the branch manager in a language they understood. Best professional help available."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -338,7 +229,7 @@ export default function ProfessionalServicesPage() {
                   Professional loan negotiation services have emerged as the "Equalizing Force" in this ecosystem. These firms don't just ask for discounts; they build cases, challenge illegal recovery practices, and use high-level financial forensics to force banks into compromise. Whether you are dealing with a public sector giant, a private bank, or a predatory Fintech app, having a professional negotiator in your corner changes the conversation from "when will you pay" to "what is the fair amount to settle this dispute."
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6 italic">
-                  This exhaustive guide analyzes the top professional services in India specifically profiling the legal prowess of <Link href="https://amalegalsolutions.com" target="_blank" rel="nofollow noopener noreferrer" className="text-[#1F5EFF] hover:underline font-bold">Amalegal</Link>, the tech transparency of CredSettle, and the human-centric advocacy of SettleLoans. We will delve into how these firms operate, the legal frameworks they leverage, and why hiring a professional is often the difference between a lifetime of debt and a clean financial slate. 
+                  This exhaustive guide analyzes the top professional services in India specifically profiling the legal prowess of <Link href="https://amalegalsolutions.com" target="_blank" rel="nofollow noopener noreferrer" className="text-[#1F5EFF] hover:underline font-bold">Amalegal</Link>, the tech transparency of CredSettle, and the human-centric advocacy of SettleLoans. We will delve into how these firms operate, the legal frameworks they leverage, and why hiring a professional is often the difference between a lifetime of debt and a clean financial slate. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans. 
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-0">
                   By the end of this analysis, you will understand the anatomy of a professional settlement and how to choose the right ally for your specific financial struggle. Financial freedom is not just about having money; it is about having the right representation to protect what you have while clearing what you owe.
@@ -383,7 +274,7 @@ export default function ProfessionalServicesPage() {
                 </ul>
               </div>
               <p className="text-lg leading-relaxed mb-6 font-black text-[#2E2E2E]">
-                This is why DIY settlement attempts often fail. A borrower might settle for a 20% discount, while a professional firm like CredSettle or SettleLoans could have secured 60% using the same facts but better timing and legal leverage.
+                This is why DIY settlement attempts often fail. A borrower negotiating alone may accept the first offer, while a professional firm can often use better timing and legal leverage on the same facts. Settlement amounts still depend on the lender and your case, and nothing is guaranteed.
               </p>
             </section>
 
@@ -627,7 +518,7 @@ export default function ProfessionalServicesPage() {
               </p>
             </section>
 
-            <ReviewSnippets reviews={reviews} title="Real Results from Professional Alliances" />
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-widest text-[#1F5EFF]">Frequently Asked Questions</h2>
@@ -679,7 +570,7 @@ export default function ProfessionalServicesPage() {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
-                    Professional negotiators can save you up to 70% of your debt. Why settle for less?
+                    Professional negotiators can help you seek better terms. Outcomes depend on the lender and your case, and nothing is guaranteed.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Talk to an Expert

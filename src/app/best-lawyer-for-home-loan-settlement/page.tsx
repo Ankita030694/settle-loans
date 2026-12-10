@@ -50,35 +50,11 @@ export default function HomeLoanLawyerPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-settlement#article",
                 "headline": "Best Lawyer for Home Loan Settlement: Defending Your Property from Bank Auctions",
                 "description": "A 4500+ word master guide on home loan legal defense, SARFAESI Section 13(2) challenges, and strategic debt resolution for mortgaged assets.",
-                "author": { "@type": "Organization", "name": "SettleLoans Legal Advocacy Group" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-                },
-                "datePublished": "2024-03-05",
-                "dateModified": "2024-03-05",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-05",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-settlement#product",
-                "name": "Home Loan Legal Defense & Settlement Service",
-                "description": "Professional legal representation for borrowers facing home loan recovery actions and SARFAESI proceedings.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "6240"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Kiran V." },
-                        "datePublished": "2024-02-28",
-                        "reviewBody": "Our house was on the verge of auction. SettleLoans' lawyers identified a technical flaw in the bank's Section 13(4) notice. We used that leverage to settle for a reasonable amount.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -159,7 +135,6 @@ export default function HomeLoanLawyerPage() {
                                     { id: "ots-secured", title: "OTS in Secured Loans" },
                                     { id: "lawyer-role", title: "Why Hire a Banking Specialist" },
                                     { id: "valuation-disputes", title: "Property Valuation Math" },
-                                    { id: "success-stories", title: "Real Success Stories" },
                                     { id: "faqs", title: "Legal FAQ's" }
                                 ]}
                             />
@@ -344,42 +319,7 @@ export default function HomeLoanLawyerPage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-tighter decoration-[#1F5EFF] underline decoration-4">Real Home Loan Wins</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Raghav C.",
-                                        type: "HDFC Home Loan",
-                                        amount: "₹65 Lakhs",
-                                        settled: "₹48 Lakhs",
-                                        story: "The bank issued a symbolic possession notice. SettleLoans lawyers found they hadn't followed the publication rule in two newspapers. We filed in DRT, got a stay, and settled for the principal amount."
-                                    },
-                                    {
-                                        name: "Meena S.",
-                                        type: "SBI Housing Loan",
-                                        amount: "₹1.2 Crore",
-                                        settled: "₹85 Lakhs",
-                                        story: "After my husband passed away, the bank was very aggressive. The legal team helped me present a 'Hardship Representation' to the Nodal Officer. We secured an OTS that waived all penal interest."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 flex gap-4 text-[10px] font-mono">
-                                            <span className="bg-gray-100 px-2 py-1 rounded">DEBT: {review.amount}</span>
-                                            <span className="bg-green-100 text-green-700 px-2 py-1 rounded font-bold">SETTLED: {review.settled}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-12 text-center">Home Loan Legal FAQ's</h2>

@@ -266,7 +266,7 @@ export default function CreditCardVsPersonalLoanSettlementClient() {
 
           {/* Subtitle / Direct Answer Snippet */}
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
-            Holding both credit card debt and personal loans with limited liquid cash? Compare 50%–75% credit card discounts against 35%–60% loan haircuts, understand legal exposure differences under Section 138, and learn which debt to settle first.
+            Holding both credit card debt and personal loans with limited liquid cash? Compare how credit card discounts and loan haircuts typically differ, understand legal exposure differences under Section 138, and learn which debt to settle first.
           </p>
 
           {/* Author & Review Metadata Bar */}
@@ -745,7 +745,7 @@ export default function CreditCardVsPersonalLoanSettlementClient() {
                 Managing multi-lender debt talks independently while facing aggressive collection agents is intimidating and legally risky. SettleLoans provides a comprehensive institutional defense framework designed to protect your dignity, preserve your rights, and achieve maximum lawful debt reduction.
               </p>
               <p className="text-base leading-relaxed mb-4 text-slate-700">
-                Our empaneled team of legal advocates represents borrowers across all major public banks, private financial institutions, and NBFCs in India. We handle all creditor notices and halt illegal collection harassment through statutory notices. Our legal team drafts responses to Section 138 and Section 25 PSSA notices, securing compromise agreements that eliminate up to 75% of outstanding debt.
+                Our empaneled team of legal advocates represents borrowers across all major public banks, private financial institutions, and NBFCs in India. We handle all creditor notices and halt illegal collection harassment through statutory notices. Our legal team drafts responses to Section 138 and Section 25 PSSA notices and negotiates compromise agreements to reduce outstanding debt; the amount depends on the lender and your case.
               </p>
               <p className="text-base leading-relaxed mb-6 text-slate-700">
                 With SettleLoans, every settlement is backed by verified bank sanction letters and official ₹0 No Dues Certificates, providing you with a clean financial slate and a roadmap to complete credit recovery.
@@ -966,7 +966,7 @@ export default function CreditCardVsPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>100% Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
+                    <strong>Legal Protection:</strong> Formal hardship representations served under RBI Fair Practices Code.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -978,7 +978,7 @@ export default function CreditCardVsPersonalLoanSettlementClient() {
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead with ₹0 NDC guarantee.
+                    <strong>Direct Bank Sanctions:</strong> All settlement letters verified on official bank letterhead, with ₹0 NDC follow-up.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

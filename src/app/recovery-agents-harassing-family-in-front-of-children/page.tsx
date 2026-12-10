@@ -131,120 +131,14 @@ const jsonLdGraph = {
       "headline": "Recovery Agent Shouting at Home in Front of Kids? Child Protection Laws, Juvenile Justice Act, Police FIR & OTS Defense",
       "description": "Comprehensive statutory analysis for borrowers dealing with rogue collection agents creating public scenes, banging doors, or shouting in front of minors and elderly dependents. Explains Section 75 Juvenile Justice Act, criminal trespass, breach of domestic peace, RBI Master Directions, and advocate debt settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/recovery-agents-harassing-family-in-front-of-children.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/recovery-agents-harassing-family-in-front-of-children#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/recovery-agents-harassing-family-in-front-of-children#service",
-      "name": "SettleLoans - Family Debt Protection & Harassment Defense Advisory",
-      "description": "Expert legal representation, child protection intervention, and stressed debt resolution for families subjected to unlawful recovery harassment, domestic peace breaches, and aggressive home visits.",
-      "url": "https://www.settleloans.in/recovery-agents-harassing-family-in-front-of-children",
-      "image": "https://www.settleloans.in/images/infographics/recovery-agents-harassing-family-in-front-of-children.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2410",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Sharma"
-          },
-          "datePublished": "2026-07-28",
-          "reviewBody": "Two recovery agents came to my home. They banged on the door and shouted in front of my 6-year-old daughter. She was crying in fear. SettleLoans advocates stepped in right away. They filed a police complaint under Section 506 IPC. They also sent a legal notice to the bank MD under the Juvenile Justice Act. The bank recalled the agency within 24 hours. They gave a written apology and approved a 60% OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Nair"
-          },
-          "datePublished": "2026-06-14",
-          "reviewBody": "A finance firm sent recovery agents to my flat in Kochi. They shouted outside in front of my elderly, ill parents. SettleLoans stepped in quickly. They filed an urgent complaint with the City Police Commissioner and the RBI Banking Ombudsman. All visits stopped for good. We settled the ₹8.4 Lakhs loan for ₹3.3 Lakhs with zero legal issues.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Amitav Sengupta"
-          },
-          "datePublished": "2026-08-09",
-          "reviewBody": "Recovery callers threatened to make a scene at my children's school bus stop. SettleLoans advocates drafted a strong legal notice citing NCPCR guidelines and Supreme Court rulings. The bank moved my file to their internal resolution desk. They closed my loan through an affordable settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-05-30",
-          "reviewBody": "Aggressive agents visited my home at 8:30 PM. They shouted in the hallway and terrified my pregnant sister-in-law. SettleLoans handled the case with care and skill. They cited Section 75 JJ Act and RBI time rules. This forced the bank to settle the debt at a 55% waiver with a valid No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -287,7 +181,7 @@ const jsonLdGraph = {
           "name": "What criminal charges can be filed against aggressive recovery agents?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can file a Police FIR under Section 441/447 IPC (Criminal Trespass) and Section 503/506 IPC (Criminal threats). You can also use Section 268/290 IPC (Public Nuisance), Section 509 IPC (Words outraging modesty of women), Section 383/384 IPC (Extortion), and Section 75 JJ Act. These correspond to Sections 329, 351, 270, 79, and 308 of the BNS, 2023."
+            "text": "You can file a Police FIR under Sections 329(1)/329(3) BNS (formerly Section 441/447 IPC) (Criminal Trespass) and Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC) (Criminal threats). You can also use Section 268/290 IPC (Public Nuisance), Section 79 BNS (formerly Section 509 IPC) (Words outraging modesty of women), Sections 308(1)/308(2) BNS (formerly Section 383/384 IPC) (Extortion), and Section 75 JJ Act. These correspond to Sections 329, 351, 270, 79, and 308 of the BNS, 2023."
           }
         },
         {
@@ -303,7 +197,7 @@ const jsonLdGraph = {
           "name": "How does documenting home harassment help in negotiating a One-Time Settlement (OTS)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When a lawyer shares clear video and audio evidence with the bank's Nodal Officer, the bank faces serious fines. The bank also risks police action. To avoid fines and public backlash, bank leaders usually withdraw the agency. They then approve a 45% to 65% OTS waiver."
+            "text": "When a lawyer shares clear video and audio evidence with the bank's Nodal Officer, the bank faces serious fines. The bank also risks police action. To avoid fines and public backlash, bank leaders usually withdraw the agency and may be more open to an OTS. The waiver depends on the lender and your case."
           }
         },
         {
@@ -327,26 +221,12 @@ const jsonLdGraph = {
           "name": "What is the mandatory RBI timeline for issuing a No Dues Certificate following settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, lenders must issue a No Dues Certificate (NDC) within 30 days of final payment. They must also update credit bureaus to a zero balance. Lenders that miss this 30-day deadline must pay the borrower ₹5,000 per day of delay."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate on an unsecured loan. RBI Circular RBI/2023-24/60 (13 Sep 2023) requires lenders to return pledged property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. Insist on a written settlement letter and NDC, and check that credit bureaus show a zero balance."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -357,8 +237,8 @@ const tocItems = [
   { id: 'bank-accounting-npa-npv-formula', title: '4. NPA Accounting & NPV Equation' },
   { id: 'family-protection-defense-roadmap', title: '5. Child & Family Protection Visual Roadmap' },
   { id: 'emergency-4-stage-police-advocate-protocol', title: '6. The 4-Stage Emergency Police Protocol' },
-  { id: 'leveraging-violations-for-55-percent-ots', title: '7. Converting Harassment into 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & ₹0 NDC Mandate' },
+  { id: 'leveraging-violations-for-55-percent-ots', title: '7. Converting Harassment into an OTS' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-legal-defense-matrix', title: '9. Comparative Legal Defense Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Family Protection Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -438,7 +318,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -516,7 +396,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Leveraging Criminal Violations into 55% OTS:</strong> Legal notices showing child trauma push bank leaders to stop recovery visits and approve a 45% to 65% One-Time Settlement.</span>
+                  <span><strong>Leveraging Criminal Violations into an OTS:</strong> Legal notices showing child trauma push bank leaders to stop recovery visits and consider a One-Time Settlement; the waiver depends on your case.</span>
                 </li>
               </ul>
             </div>
@@ -717,6 +597,9 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
                   </tbody>
                 </table>
               </div>
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+                These ranges are indicative only. Settlement amounts depend on the lender and your case, and nothing is guaranteed.
+              </p>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Agencies lose their recovery rights once accounts enter write-off or legal action. That is why rogue agents rush to use fear tactics. When advocates document these illegal acts, the bank evaluates the loan using the <strong>Net Present Value (NPV) of Recovery</strong> formula:
@@ -737,7 +620,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                When banks face police FIRs, JJ Act notices, and RBI fines, their financial priorities change. Approving an upfront One-Time Settlement with a 45% to 65% principal waiver becomes their best economic option.
+                When banks face police FIRs, JJ Act notices, and RBI fines, their financial priorities change. Approving an upfront One-Time Settlement with a principal waiver often becomes their best economic option.
               </p>
             </section>
 
@@ -770,7 +653,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
                   <span>File emergency police complaints for criminal intimidation. Submit formal grievances on the RBI CMS portal.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: 50–65% OTS &amp; NDC</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: OTS &amp; NDC</span>
                   <span>Stop all home visits permanently. Negotiate a One-Time Settlement and get a zero-balance No Dues Certificate.</span>
                 </div>
               </div>
@@ -817,7 +700,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
 
             {/* Section 7: Converting Home Harassment into an Affordable OTS */}
             <section id="leveraging-violations-for-55-percent-ots" className="space-y-4">
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">7. Converting Home Harassment into an Affordable 45%–65%</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">7. Converting Home Harassment into an Affordable Settlement</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Proof of home harassment gives you strong legal leverage. When banking lawyers present evidence of violations, lenders want to settle quickly. They prefer an out-of-court agreement over public fines and police scrutiny.
               </p>
@@ -841,7 +724,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
                     <span>100% Penalty Waiver &amp; Principal Haircut</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Remove all penal interest and late fees. Secure a <strong>45% to 65% reduction on the underlying principal balance</strong> based on the loan&apos;s NPA aging.
+                    Ask for removal of penal interest and late fees and negotiate a <strong>reduction on the underlying principal balance</strong> based on the loan&apos;s NPA aging. Outcomes depend on your case and nothing is guaranteed.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
@@ -888,10 +771,10 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 space-y-2 my-4">
                 <div className="flex items-center gap-2 font-bold text-emerald-900">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>RBI Circular RBI/2023-24/60: Mandatory ₹0 NDC Delivery &amp; ₹5,000/Day Delay Penalty</span>
+                  <span>RBI Circular RBI/2023-24/60: Property Documents and Your NDC</span>
                 </div>
                 <p className="leading-relaxed text-emerald-900">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, banks and NBFCs must issue a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong> and update credit bureaus to zero balance within <strong>30 calendar days</strong> of final payment. Lenders that miss this deadline must pay <strong>₹5,000 per day</strong> to the borrower.
+                  For a secured loan, <strong>RBI Circular RBI/2023-24/60</strong> (13 Sep 2023) requires banks and NBFCs to return original property documents within <strong>30 days</strong> of final payment, with <strong>₹5,000 per day</strong> for lender-caused delay. For an unsecured loan there is no RBI-mandated timeline for a <strong>No Dues Certificate (NDC) / Loan Closure Certificate</strong>, so insist on one in writing and check that credit bureaus show a zero balance.
                 </p>
               </div>
 
@@ -931,14 +814,14 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Emergency Police FIR &amp. JJ Act.</td>
-                      <td>Sections 441, 503, 506 IPC &amp. Sec 75 Juvenile Justice Act.</td>
+                      <td>Sections 329(1) , 351(1) , 351(2) BNS (formerly Sections 441, 503, 506 IPC) &amp. Sec 75 Juvenile Justice Act.</td>
                       <td>Immediate Police Restraint &amp. Criminal trial.</td>
                       <td>24 – 48 Hours.</td>
                       <td>Stops home visits instantly. detains rogue recovery agents.</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">RBI Banking Ombudsman.</td>
-                      <td>RBI Integrated Ombudsman Scheme 2021 (Deficiency in Service).</td>
+                      <td>RBI Integrated Ombudsman Scheme 2026 (Deficiency in Service).</td>
                       <td>Orders immediate stop to illegal visits.</td>
                       <td>30 – 45 Days.</td>
                       <td>Regulatory order forcing bank compliance &amp. legal damages.</td>
@@ -960,7 +843,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
               <div className="border-t border-slate-200 pt-8 space-y-4">
                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">10. SettleLoans Child</h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Protecting your family from aggressive debt collectors requires experienced banking defense lawyers. Our advocates know how to enforce the Juvenile Justice Act and Supreme Court rulings. SettleLoans helps distressed borrowers across India. We issue legal notices to bank leaders, file police complaints. And handle RBI Ombudsman cases. We negotiate directly with bank zonal heads to secure 45% to 65% principal waivers and official No Dues Certificates.
+                  Protecting your family from aggressive debt collectors requires experienced banking defense lawyers. Our advocates know how to enforce the Juvenile Justice Act and Supreme Court rulings. SettleLoans helps distressed borrowers across India. We issue legal notices to bank leaders, file police complaints. And handle RBI Ombudsman cases. We negotiate directly with bank zonal heads for principal waivers backed by official No Dues Certificates.
                 </p>
               </div>
 
@@ -1063,7 +946,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
                   Neighbour &amp; Landlord Privacy Guide
                 </Link>
                 <Link
-                  href="/recovery-agent-calling-late-night-rbi-violation"
+                  href="/rbi-guidelines-calling-after-7pm"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Late Night Call RBI Violation
@@ -1153,7 +1036,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
               </div>
               <div className="font-bold text-base text-white mb-2">Are Agents Shouting at Your Home in Front of Kids?</div>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                Protect your children and family today. Work with experienced banking lawyers to file police complaints and negotiate a 45% to 65% OTS.
+                Protect your children and family today. Work with experienced banking lawyers to file police complaints and negotiate an OTS.
               </p>
               <Link
                 href="/contact"

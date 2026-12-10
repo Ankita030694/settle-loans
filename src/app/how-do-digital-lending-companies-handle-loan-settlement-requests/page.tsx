@@ -47,20 +47,10 @@ export default function DigitalLendingSettlementPage() {
         "@id": "https://www.settleloans.in/how-do-digital-lending-companies-handle-loan-settlement-requests#article",
         "headline": "How Digital Lending Companies Handle Loan Settlement Requests",
         "description": "A deep dive into the end-to-end process of digital loan settlement in India, covering fintech strategies, RBI regulations, and credit impact.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Expert Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-19",
-        "dateModified": "2024-03-19",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-19",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-do-digital-lending-companies-handle-loan-settlement-requests#webpage" }
       },
       {
@@ -71,7 +61,7 @@ export default function DigitalLendingSettlementPage() {
             "name": "Can a digital lending app file a police case against me for default?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Loan default is primarily a civil matter in India. Generally, the police do not get involved in pure debt recovery cases unless there is an element of fraud or cheating (Section 420 of IPC). However, lenders can use Section 138 of the Negotiable Instruments Act if your cheque bounces or your NACH mandate fails. Always consult with amalegalsolutions.com if you receive a threat of a police case."
+              "text": "Loan default is primarily a civil matter in India. Generally, the police do not get involved in pure debt recovery cases unless there is an element of fraud or cheating (Section 318(4) BNS, formerly Section 420 IPC). However, lenders can use Section 138 of the Negotiable Instruments Act if your cheque bounces or your NACH mandate fails. Always consult with amalegalsolutions.com if you receive a threat of a police case."
             }
           },
           {
@@ -163,33 +153,6 @@ export default function DigitalLendingSettlementPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/how-do-digital-lending-companies-handle-loan-settlement-requests#product",
-        "name": "Digital Lending Loan Settlement Guidance",
-        "description": "Expert guidance on how digital lending companies handle loan settlement in India.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "780"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rohan A." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "I was dealing with three app loans harassing me constantly. SettleLoans stepped in and got everything settled within 3 weeks. Absolute professionals.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sunita P." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "The guide on this page explained the fintech settlement process perfectly. SettleLoans helped me settle my NBFC loan for 40% less than the outstanding.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
@@ -256,15 +219,12 @@ export default function DigitalLendingSettlementPage() {
                 { id: "decision-logic", title: "Acceptance Logic" },
                 { id: "common-mistakes", title: "Borrower Mistakes" },
                 { id: "hidden-charges", title: "Hidden Charges" },
-                { id: "case-examples", title: "Case Examples" },
                 { id: "psychological-impact", title: "Psychological Support" },
                 { id: "rebuilding-credit", title: "Rebuilding Credit" },
                 { id: "technical-deep-dive", title: "Data Privacy & Forensics" },
                 { id: "comparison-table", title: "Fintech vs Bank Comparison" },
                 { id: "settlement-checklist", title: "Settlement Checklist" },
                 { id: "glossary", title: "Glossary of Terms" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
-                { id: "success-stories", title: "Real Stories of Freedom" },
                 { id: "faqs", title: "Frequently Asked Questions" }
               ]}
             />
@@ -277,7 +237,7 @@ export default function DigitalLendingSettlementPage() {
               <div className="bg-white rounded-2xl p-8 border border-[var(--color-border)] shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
                 <p className="text-lg leading-relaxed mb-6">The digital lending revolution in India has transformed the way millions of people access credit. With the tap of a button, you can now get a personal loan or a line of credit without ever visiting a bank. While this convenience has empowered many, it has also led to new challenges when life takes an unexpected turn. If you find yourself struggling to repay a loan from a digital lending app, you are likely wondering how these companies handle loan settlement requests.</p>
                 <p className="text-lg leading-relaxed mb-6">Understanding the mechanics of digital loan settlement is crucial for anyone feeling the weight of monthly installments. Digital lenders, often backed by Non-Banking Financial Companies (NBFCs), have specific workflows for managing defaults and settlement proposals. Unlike traditional banks, these fintech players use data-driven approaches to decide whether to accept a settlement or continue recovery efforts.</p>
-                <p className="text-lg leading-relaxed mb-6">At SettleLoans, we believe that every borrower deserves a fair chance to resolve their debt. Whether you are dealing with a small-ticket app loan or a larger fintech credit line, knowing your rights and the lender's process can change everything. If you are in distress, remember that companies like **amalegalsolutions.com**, **credsettle.com**, and **settleloans.in** are here to guide you through the complexities of debt negotiation and settlement.</p>
+                <p className="text-lg leading-relaxed mb-6">At SettleLoans, we believe that every borrower deserves a fair chance to resolve their debt. Whether you are dealing with a small-ticket app loan or a larger fintech credit line, knowing your rights and the lender's process can change everything. If you are in distress, remember that companies like **amalegalsolutions.com**, **credsettle.com**, and **settleloans.in** are here to guide you through the complexities of debt negotiation and settlement. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.</p>
               </div>
             </section>
 
@@ -444,28 +404,6 @@ export default function DigitalLendingSettlementPage() {
               <p className="text-lg leading-relaxed mb-6">Digital loans are notorious for hidden charges. When you default, these can include bounce charges, penal interest, collection costs, and legal fees. During a settlement, a firm like **settleloans.in** will ensure that all these predatory charges are waived.</p>
             </section>
 
-            <section id="case-examples" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">Case Examples of Digital Loan Settlement</h2>
-              <div className="space-y-8">
-                <div className="bg-gray-50 p-8 rounded-xl border border-gray-200 shadow-sm">
-                  <h3 className="text-2xl font-black mb-4 flex items-center gap-3">
-                    <span className="w-8 h-8 rounded-full bg-[#1F5EFF] text-white flex items-center justify-center text-sm">1</span>
-                    Small Loan App Default
-                  </h3>
-                  <p className="text-lg leading-relaxed mb-4"><strong>The Scenario:</strong> Rajesh, a delivery partner in Bengaluru, took a ₹20,000 loan from an instant app for a family emergency. Due to an accident, he couldn't work for two months and missed his payments. Within 15 days, the app began calling his family, using contacts scraped from his phone.</p>
-                  <p className="text-lg leading-relaxed"><strong>The Resolution:</strong> Rajesh contacted **amalegalsolutions.com**. They sent a formal notice to the NBFC backing the app, highlighting the RBI violation. The harassment stopped immediately. The lender agreed to settle the debt for ₹12,000 as a one-time payment. Rajesh paid the amount and received his NDC within 48 hours.</p>
-                </div>
-                <div className="bg-gray-50 p-8 rounded-xl border border-gray-200 shadow-sm">
-                  <h3 className="text-2xl font-black mb-4 flex items-center gap-3">
-                    <span className="w-8 h-8 rounded-full bg-[#1F5EFF] text-white flex items-center justify-center text-sm">2</span>
-                    Structured Fintech Loan Settlement
-                  </h3>
-                  <p className="text-lg leading-relaxed mb-4"><strong>The Scenario:</strong> Sunita, a software engineer in Pune, had a ₹5 Lakh personal loan from a major fintech lender. She lost her job and her debt ballooned to ₹6.5 Lakh with interest and penalties. She had zero income for 8 months.</p>
-                  <p className="text-lg leading-relaxed"><strong>The Resolution:</strong> Sunita worked with **credsettle.com**. They prepared a comprehensive hardship file with her termination letter. They negotiated for three months. Finally, the lender issued an OTS for ₹3 Lakh, a 40% waiver on the principal and a 100% waiver on interest. Sunita used her provident fund to pay and secured her financial future.</p>
-                </div>
-              </div>
-            </section>
-
             <section id="psychological-impact" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">The Psychological Impact of Digital Debt</h2>
               <p className="text-lg leading-relaxed mb-6">The burden of debt is not just financial; it is deeply psychological. In the Indian context, where family reputation is tied to financial stability, falling into a debt trap leads to severe stress. Digital lending, with its high-frequency notifications and aggressive tactics, can amplify this anxiety.</p>
@@ -586,58 +524,7 @@ export default function DigitalLendingSettlementPage() {
                 </div>
               </div>
             </section>
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Rohan A.",
-                    loc: "Bengaluru",
-                    type: "Instant App Loans",
-                    outcome: "Settled 3 App Loans in 3 Weeks",
-                    story: "Three digital lending apps were calling my entire contact list. SettleLoans immediately sent legal notices to the NBFCs backing the apps. The harassment stopped in 24 hours and all three loans were settled within weeks."
-                  },
-                  {
-                    name: "Sunita P.",
-                    loc: "Pune",
-                    type: "Fintech Personal Loan",
-                    outcome: "40% Reduction Achieved",
-                    story: "My fintech lender refused to negotiate directly. SettleLoans knew exactly how to approach the NBFC behind the app. They brought my 6 lakh outstanding down to 3.6 lakhs. I am finally free."
-                  },
-                  {
-                    name: "Divya M.",
-                    loc: "Hyderabad",
-                    type: "BNPL and Digital Credit",
-                    outcome: "Cleared for 35% of Total",
-                    story: "Multiple BNPL accounts went into default. I thought I had no options left. SettleLoans handled every single lender professionally and got me a consolidated settlement. Life-changing service."
-                  },
-                  {
-                    name: "Karthik S.",
-                    loc: "Chennai",
-                    type: "Unlicensed App Loan",
-                    outcome: "Complaint Filed and Debt Cleared",
-                    story: "An unregistered lending app was blackmailing me. SettleLoans filed a complaint with the RBI Sachet portal and simultaneously got the debt resolved. Their legal team is exceptional."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
@@ -645,7 +532,7 @@ export default function DigitalLendingSettlementPage() {
                 {[
                   {
                     q: "Can a digital lending app file a police case against me for default?",
-                    a: "Loan default is primarily a civil matter in India. Generally, the police do not get involved in pure debt recovery cases unless there is an element of fraud or cheating (Section 420 of IPC). However, lenders can use Section 138 of the Negotiable Instruments Act if your cheque bounces or your NACH mandate fails. Always consult with **amalegalsolutions.com** if you receive a threat of a police case."
+                    a: "Loan default is primarily a civil matter in India. Generally, the police do not get involved in pure debt recovery cases unless there is an element of fraud or cheating (Section 318(4) BNS, formerly Section 420 IPC). However, lenders can use Section 138 of the Negotiable Instruments Act if your cheque bounces or your NACH mandate fails. Always consult with **amalegalsolutions.com** if you receive a threat of a police case."
                   },
                   {
                     q: "How much waiver can I expect from a fintech lender?",

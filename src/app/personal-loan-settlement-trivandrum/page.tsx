@@ -114,12 +114,6 @@ const jsonLdGraph = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Services",
-          "item": "https://www.settleloans.in/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
           "name": "Personal Loan Settlement Advocates in Trivandrum",
           "item": "https://www.settleloans.in/personal-loan-settlement-trivandrum"
         }
@@ -131,41 +125,16 @@ const jsonLdGraph = {
       "headline": "Personal Loan Settlement Advocates in Trivandrum: Confidential Legal Defense, Salary Protection & Bank OTS Relief",
       "description": "An exhaustive legal and financial manual for Technopark IT software engineers, Secretariat and government employees, and commercial merchants in Trivandrum and Kollam. Master Vanchiyoor District Court summons defense, Section 171 banker lien protections, DLSA Thiruvananthapuram Lok Adalat conciliation, and how senior advocates negotiate 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-trivandrum.jpg",
-      "datePublished": "2026-08-30T12:00:00+05:30",
-      "dateModified": "2026-08-30T12:00:00+05:30",
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-trivandrum#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    },
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     {
       "@type": "FAQPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-trivandrum#faq",
@@ -239,7 +208,7 @@ const jsonLdGraph = {
           "name": "What is the mandatory timeline for banks to issue a No Dues Certificate (NDC) under RBI circulars?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, banks and NBFCs must issue a No Dues Certificate (NDC) within 30 days of full settlement. They must also update credit bureaus. If a lender delays without cause, it must pay the borrower ₹5,000 per day of delay."
+            "text": "No RBI rule sets a deadline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 (13 September 2023) covers only the return of original property documents within 30 days after a secured loan is repaid or settled, with ₹5,000 per day compensation for lender-caused delay. Insist on a written settlement letter, ask the lender to confirm closure in writing with an NDC, and check your credit report to confirm the account has been updated."
           }
         },
         {
@@ -248,99 +217,6 @@ const jsonLdGraph = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The bank reports the account to CIBIL and Experian as 'Settled' with a ₹0 balance. This causes a short-term drop of 75 to 150 points. However, it stops overdue reporting. Borrowers can rebuild their score above 750 in 18 to 24 months with good credit habits."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/personal-loan-settlement-trivandrum#service",
-      "name": "SettleLoans - Personal Loan Settlement Advocates in Trivandrum & Legal Defense",
-      "description": "Specialized legal defense, Vanchiyoor court notice representation, salary account protection, and confidential bank One-Time Settlement (OTS) advisory for Technopark IT professionals, government employees, and commercial merchants across Trivandrum and Kollam.",
-      "url": "https://www.settleloans.in/personal-loan-settlement-trivandrum",
-      "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-trivandrum.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "MG Road, Statue, Vanchiyoor",
-        "addressLocality": "Thiruvananthapuram",
-        "addressRegion": "Kerala",
-        "postalCode": "695001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1840",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Karthik R. Pillai"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "I work as a senior software engineer in Technopark Phase 3. Medical bills and fintech loans of ₹18.5 Lakhs caused me heavy stress. Recovery agents messaged my team on LinkedIn. SettleLoans sent cease-and-desist notices to the Vazhuthacaud office. They also defended a Section 25 PSSA notice in Vanchiyoor court. They secured a 62% OTS waiver. The process stayed private, and I got my bank closure letter within 25 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Gopakumar Nambiar"
-          },
-          "datePublished": "2026-07-14",
-          "reviewBody": "I work in a state government department in Thiruvananthapuram. A family crisis led to default on two personal loans worth ₹12 Lakhs. The bank threatened to freeze my salary account under Section 171. SettleLoans protected my salary under Section 60(1) CPC. They drafted legal hardship replies and secured a 55% settlement via the DLSA Lok Adalat at Vanchiyoor.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepa Madhavan"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I was employed at a research unit in Thumba. A layoff left me unable to pay ₹9.2 Lakhs in personal credit lines. SettleLoans negotiated directly with the bank's MG Road Zonal SARB desk. They removed ₹3.4 Lakhs in illegal fines. They closed my loan with a 58% principal waiver and zero office exposure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Shafeeq Ahamed"
-          },
-          "datePublished": "2026-08-11",
-          "reviewBody": "My retail business in Kollam suffered severe cash flow issues. I defaulted on credit lines across two private banks. When Section 138 notices arrived from Trivandrum court, SettleLoans took charge. Their advocates replied promptly, merged the debts. And got an official 65% OTS waiver with genuine No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
           }
         }
       ]
@@ -445,7 +321,7 @@ export default function Page() {
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="w-3.5 h-3.5 text-blue-400" />
-                <span>Updated: August 2026</span>
+                <span>Updated: 10 December 2026</span>
               </span>
               <span className="hidden sm:inline text-slate-500">•</span>
               <span className="flex items-center gap-1.5">
@@ -523,7 +399,7 @@ export default function Page() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                    <span><strong>Mandatory ₹0 NDC in 30 Days.</strong> Under RBI Circular RBI/2023-24/60, banks must issue closure letters within 30 days or pay ₹5,000 daily penalty.</span>
+                    <span><strong>Written ₹0 NDC.</strong> No RBI rule sets an NDC deadline for unsecured personal loans (RBI Circular RBI/2023-24/60 covers only property documents on secured loans). Insist on a written closure or NDC confirmation and check your credit report.</span>
                   </li>
                 </ul>
               </div>
@@ -793,9 +669,9 @@ export default function Page() {
                       5
                     </div>
                     <div>
-                      <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; Mandatory NDC Delivery</h3>
+                      <h3 className="text-base font-bold text-slate-900 mb-1">Sanction Letter Audit &amp; Written NDC</h3>
                       <p className="text-sm text-slate-600 leading-relaxed">
-                        We verify stamped OTS letters before direct RTGS payment. We also ensure fast delivery of your ₹0 No Dues Certificate under RBI rules.
+                        We verify stamped OTS letters before direct RTGS payment. We also follow up for your written ₹0 No Dues Certificate.
                       </p>
                     </div>
                   </div>
@@ -813,7 +689,7 @@ export default function Page() {
                   Never pay money on verbal promises or WhatsApp chats. A valid <strong>OTS Sanction Letter</strong> comes on bank letterhead. It bears the manager&apos;s sign, bank seal, exact waiver sum. And full closure terms.
                 </p>
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
-                  Under <strong>RBI Circular RBI/2023-24/60</strong>, lenders must issue the <strong>No Dues Certificate (NDC)</strong> in 30 days. Unlawful delay requires a penalty of <strong>₹5,000 per day</strong> paid to the borrower. Bureaus update to &apos;Settled&apos. with ₹0 balance. You can rebuild scores above 750 in 18 to 24 months.
+                  <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) requires lenders to return original property documents within <strong>30 days</strong> after a secured loan is repaid or settled, with compensation of <strong>₹5,000 per day</strong> for lender-caused delay. It does not cover <strong>No Dues Certificates (NDC)</strong> for unsecured personal loans, and no RBI rule sets an NDC deadline for them. Insist on a written settlement letter and a closure or NDC confirmation, and check your credit report. Bureaus update to &apos;Settled&apos; with ₹0 balance. You can rebuild scores above 750 in 18 to 24 months.
                 </p>
               </section>
 
@@ -1011,7 +887,7 @@ export default function Page() {
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   <Link
-                    href="/sbi-personal-loan-settlement"
+                    href="/loan-settlement/sbi"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     SBI Personal Loan Settlement
@@ -1029,25 +905,25 @@ export default function Page() {
                     Federal Bank Loan Settlement
                   </Link>
                   <Link
-                    href="/hdfc-personal-loan-settlement"
+                    href="/loan-settlement/hdfc-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     HDFC Loan Settlement
                   </Link>
                   <Link
-                    href="/icici-personal-loan-settlement"
+                    href="/loan-settlement/icici-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     ICICI Loan Settlement
                   </Link>
                   <Link
-                    href="/axis-bank-personal-loan-settlement"
+                    href="/loan-settlement/axis-bank"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Axis Bank Loan Settlement
                   </Link>
                   <Link
-                    href="/bajaj-finance-personal-loan-settlement"
+                    href="/loan-settlement/bajaj-finance"
                     className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                   >
                     Bajaj Finance Settlement

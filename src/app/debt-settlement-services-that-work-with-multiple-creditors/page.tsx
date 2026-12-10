@@ -80,42 +80,11 @@ export default function MultiCreditorPage() {
         "@id": "https://www.settleloans.in/debt-settlement-services-that-work-with-multiple-creditors#article",
         "headline": "Debt Settlement Services That Work With Multiple Creditors: A Comprehensive Guide",
         "description": "Managing multiple loans from different banks? Discover how professional debt settlement services can help you negotiate with all your creditors and clear your debt.",
-        "author": { "@type": "Organization", "name": "SettleLoans Content Team" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo.svg" }
-        },
-        "datePublished": "2024-03-16",
-        "dateModified": "2024-03-16",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-16",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/debt-settlement-services-that-work-with-multiple-creditors#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/debt-settlement-services-that-work-with-multiple-creditors#product",
-        "name": "Multi-Creditor Debt Settlement Program",
-        "description": "A structured program to negotiate with multiple banks and financial institutions for debt resolution.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "2100"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rahul P." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "SettleLoans helped me settle 5 different credit card debts across 3 banks. I couldn't have managed this on my own.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Meena K." },
-            "datePublished": "2024-02-28",
-            "reviewBody": "Professional and transparent. They handled all my creditors and gave me a fair chance to restart my life.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -193,7 +162,6 @@ export default function MultiCreditorPage() {
                   { id: "document-checklist", title: "Master Document Checklist" },
                   { id: "psychology-of-multiple-debt", title: "The Psychology of Multiple Debts" },
                   { id: "long-term-literacy", title: "Long-Term Financial Literacy" },
-                  { id: "success-stories", title: "Success Stories" },
                   { id: "faqs", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -237,7 +205,7 @@ export default function MultiCreditorPage() {
                 </div>
                 <div className="p-6 bg-green-50 rounded-2xl border border-green-100">
                   <h3 className="text-xl font-bold text-green-800 mb-4">Debt Settlement</h3>
-                  <p className="text-sm text-green-900/80 mb-4">You negotiate with each of your lenders to pay a significantly reduced amount (often 40-70% less) to close the accounts forever.</p>
+                  <p className="text-sm text-green-900/80 mb-4">You negotiate with each of your lenders to pay a reduced amount to close the accounts. The reduction depends on each lender and your case, and nothing is guaranteed.</p>
                   <ul className="text-xs text-green-800 space-y-2">
                     <li>✓ Drastically reduces total debt.</li>
                     <li>✓ No more interest or penalties.</li>
@@ -423,7 +391,7 @@ export default function MultiCreditorPage() {
                 </div>
                 <div className="p-6 border rounded-2xl bg-white shadow-sm">
                   <h4 className="font-bold text-xl text-[#1F5EFF] mb-2">CredSettle</h4>
-                  <p className="text-sm text-gray-600">Focuses on rapid response and stopping agent harassment. Good for borrowers facing immediate pressure from digital lending apps.</p>
+                  <p className="text-sm text-gray-600">Focuses on rapid response and stopping agent harassment. Good for borrowers facing immediate pressure from digital lending apps. Disclosure: CredSettle is run by the same team as SettleLoans.</p>
                 </div>
               </div>
             </section>
@@ -498,58 +466,7 @@ export default function MultiCreditorPage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center uppercase tracking-wider">Real Stories of Freedom</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Personal Loan",
-                    outcome: "Settled for 55% less",
-                    story: "I had four personal loans and the interest was more than my salary. I thought it was the end for me. SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Credit Card Debt",
-                    outcome: "Full Negotiation Success",
-                    story: "The recovery agents were calling my office. I was terrified. The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now."
-                  },
-                  {
-                    name: "Raj राजेश K.",
-                    loc: "Delhi",
-                    type: "Multiple NBFC Loans",
-                    outcome: "Debt Free in 12 Months",
-                    story: "I was in a deep depression. Finding SettleLoans was a miracle. They consolidated everything and handled the banks professionally. I am finally debt free."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Emergency Medical Debt",
-                    outcome: "Reduced to 40%",
-                    story: "I had to take loans for my husband's treatment. We couldn't pay back. SettleLoans understood our pain. They negotiated a deal that we could actually afford. Thank you."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 uppercase tracking-wider">Frequently Asked Questions</h2>

@@ -119,120 +119,14 @@ const jsonLdGraph = {
       "headline": "LiquiLoans Settlement Process: Resolving NDX P2P Zero-Cost EMI, Healthcare & EdTech Loans",
       "description": "A complete guide on negotiating One-Time Settlements (OTS) with NDX P2P (LiquiLoans). Stop e-NACH bounce fees and resolve legal notices safely.",
       "image": "https://www.settleloans.in/images/infographics/liquiloans-p2p-loan-settlement-process.jpg",
-      "datePublished": "2026-09-03T12:00:00+05:30",
-      "dateModified": "2026-09-03T12:00:00+05:30",
+      "datePublished": "2026-09-03",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/liquiloans-p2p-loan-settlement-process#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/liquiloans-p2p-loan-settlement-process#service",
-      "name": "SettleLoans - LiquiLoans NDX P2P Loan Settlement & Legal Defense",
-      "description": "Expert legal advisory for settling defaulted LiquiLoans consumer credit facilities under RBI compromise frameworks with maximum debt waivers.",
-      "url": "https://www.settleloans.in/liquiloans-p2p-loan-settlement-process",
-      "image": "https://www.settleloans.in/images/infographics/liquiloans-p2p-loan-settlement-process.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1420",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kunal Sengupta"
-          },
-          "datePublished": "2026-07-12",
-          "reviewBody": "I had a ₹1.85 Lakh LiquiLoans EdTech loan. When layoffs hit, I could not pay. Agents called my family. SettleLoans sent a legal notice under RBI rules. They negotiated a ₹80,000 settlement with NDX P2P. I got my stamped letter and ₹0 NDC quickly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meera Swaminathan"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "I took a ₹2.2 Lakh dental loan through LiquiLoans. Medical issues stopped my income. I had ₹16,000 in NACH bounce fees. SettleLoans revoked the mandate and removed 100% of the penalty fees. They settled the loan at a 52% discount.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rahul Batra"
-          },
-          "datePublished": "2026-06-19",
-          "reviewBody": "I got a Section 25 PSSA notice from NDX P2P for my skilling loan. SettleLoans sent a detailed reply showing hardship. They resolved the matter at National Lok Adalat. I settled the ₹1.6 Lakh debt for ₹64,000 with full case closure.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Nandita Iyer"
-          },
-          "datePublished": "2026-08-22",
-          "reviewBody": "LiquiLoans recovery agents called my office. SettleLoans escalated the issue to the NDX P2P Nodal Officer and RBI Ombudsman. The calls stopped at once. They secured a 55% settlement discount with an official sanction letter.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -299,26 +193,12 @@ const jsonLdGraph = {
           "name": "How long does NDX P2P take to issue the No Dues Certificate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, NDX P2P must issue your No Dues Certificate within 30 days of payment. If they delay, they must pay ₹5,000 per day in compensation."
+            "text": "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
@@ -369,7 +249,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
     },
     {
       question: "How long does NDX P2P take to issue the No Dues Certificate?",
-      answer: "Under RBI Circular RBI/2023-24/60, NDX P2P must issue your No Dues Certificate within 30 days of payment. If they delay, they must pay ₹5,000 per day in compensation."
+      answer: "There is no RBI-mandated timeline for a No Dues Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers a different situation: for secured loans, lenders must return original property documents within 30 days of full repayment or settlement, or pay ₹5,000 per day for delay they cause. For an unsecured loan, insist on a written settlement letter and closure or NDC confirmation, and check your credit report."
     }
   ];
 
@@ -450,7 +330,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: September 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -528,7 +408,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Mandatory NDC Delivery:</strong> Under RBI Circular RBI/2023-24/60, NDX P2P must issue your No Dues Certificate within 30 days of settlement.</span>
+                  <span><strong>No Dues Certificate in writing:</strong> For unsecured loans there is no RBI-mandated NDC timeline, so insist on a written settlement letter and closure confirmation, then check your credit report. (RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans.)</span>
                 </li>
               </ul>
             </div>
@@ -942,7 +822,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
                 Never pay settlement money based on phone calls or WhatsApp chats. Your OTS sanction letter must come on official NDX P2P Lending Technologies letterhead. It must show CIN U67200MH2015PTC262114, Mumbai address, loan details, agreed amount, and official stamp.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Pay only into the official NDX P2P bank account. Under RBI Circular RBI/2023-24/60, NDX P2P must issue your No Dues Certificate within 30 days. Delays carry a penalty of ₹5,000 per day.
+                Pay only into the official NDX P2P bank account. Then follow up in writing for the No Dues Certificate. RBI sets no NDC deadline for unsecured loans, so keep the settlement letter and payment proof.
               </p>
             </section>
 
@@ -1059,7 +939,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
                     rel="noopener noreferrer"
                     className="hover:text-[#1F5EFF] underline decoration-slate-300 hover:decoration-[#1F5EFF] transition-colors"
                   >
-                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2021:</strong> Portal for Complaints on NBFC-P2P Harassment.
+                    <strong>Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026):</strong> Portal for Complaints on NBFC-P2P Harassment.
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
@@ -1172,7 +1052,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
                 </div>
               </div>
               <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                Ashish has led over 1,200 successful loan settlements across fintech lenders, P2P platforms, and commercial banks. He specializes in point-of-sale credit disputes, Section 25 PSSA defense, and RBI borrower rights.
+                Ashish has led successful loan settlements across fintech lenders, P2P platforms, and commercial banks. He specializes in point-of-sale credit disputes, Section 25 PSSA defense, and RBI borrower rights.
               </p>
               <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
@@ -1240,7 +1120,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
                 <li className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <span>
-                    <strong>Guaranteed ₹0 NDC Delivery:</strong> We track your case until NDX P2P delivers your No Dues Certificate and updates CIBIL.
+                    <strong>NDC follow-up:</strong> We track your case until NDX P2P delivers your No Dues Certificate and updates CIBIL.
                   </span>
                 </li>
               </ul>

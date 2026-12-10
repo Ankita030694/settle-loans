@@ -47,48 +47,11 @@ export default function HomeLoanAfterSettlementPage() {
         "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#article",
         "headline": "Home Loan Eligibility After Loan Settlement: The Definitive CIBIL Roadmap",
         "description": "Don't let a past settlement stop you from owning a home. Discover the legal and financial steps to restore your home loan eligibility in India.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans CIBIL Repair Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-27",
-        "dateModified": "2026-03-27",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#product",
-        "name": "Home Loan Eligibility & CIBIL Repair Service",
-        "description": "Expert guidance on qualifying for home loans specifically after a loan settlement or default.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "2150"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Karan M." },
-            "datePublished": "2026-01-20",
-            "reviewBody": "My home loan was rejected because of a settled credit card from 2021. SettleLoans helped me convert the status to closed. My SBI loan is now approved.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepika T." },
-            "datePublished": "2026-03-01",
-            "reviewBody": "Understanding the 7-year CIBIL rule from this guide saved me. We used the joint-loan strategy mentioned and got a flat in Bangalore.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -253,10 +216,7 @@ export default function HomeLoanAfterSettlementPage() {
                 { id: "credit-rebuilding", title: "Rebuilding Your Credit" },
                 { id: "converting-settled", title: "Converting to Closed" },
                 { id: "co-applicant-role", title: "Co-applicant Role" },
-                { id: "secured-card-strategy", title: "Secured Card Strategy" },
-                { id: "required-docs", title: "Necessary Documents" },
                 { id: "settleloans-expert", title: "How SettleLoans Can Help" },
-                { id: "review-snippets-section", title: "Success Stories" },
                 { id: "faqs-section", title: "Common Questions" }
               ]}
             />
@@ -494,31 +454,7 @@ export default function HomeLoanAfterSettlementPage() {
               </div>
             </section>
 
-            <section id="review-snippets-section" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center uppercase tracking-tighter">Verified Recovery Stories</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {[
-                  { name: "Karan M.", loc: "Bangalore", type: "Settled Credit Card", story: "I settled a card for 2 Lakhs back in 2021. When I applied for a home loan in 2024, SBI rejected me. SettleLoans helped me pay the balance and get it closed. HDFC finally approved my loan last month." },
-                  { name: "Deepika T.", loc: "Mumbai", type: "Student Loan Default", story: "My old student loan had a settlement remark. My husband and I applied as joint applicants as suggested here. We got our 1.5 Cr loan from Axis Bank at a decent rate." },
-                  { name: "Amit B.", loc: "Gurgaon", type: "Business Loan Settlement", story: "After my startup failed, I settled all my debts. Two years later, I used the Secured Card strategy for 18 months. My CIBIL rose from 620 to 745. Now living in my own home." },
-                  { name: "Sneha R.", loc: "Hyderabad", type: "Multiple Settlements", story: "I had 3 settlements on my report. It felt impossible. SettleLoans gave me a 2 year roadmap. It took time, but I just signed my home loan agreement with PNB Housing." }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-shadow">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-500 text-sm">★★★★★</div>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             {/* Conclusion */}
             <section className="mb-16">

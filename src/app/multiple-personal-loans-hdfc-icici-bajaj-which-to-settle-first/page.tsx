@@ -97,23 +97,11 @@ const jsonLdGraph = {
       "headline": "Multiple Personal Loans (HDFC, ICICI, Bajaj): Settlement Order",
       "description": "Salaried prioritization playbook for borrowers holding simultaneous unsecured personal loans across HDFC Bank, ICICI Bank, and Bajaj Finance. Compares verified bounce/penal tariffs, salary-account set-off risks, NBFC vs bank escalation velocity, and 9-month lump-sum waterfall settlement sequencing.",
       "image": "https://www.settleloans.in/images/infographics/case-study-25-lakh-multiple-bank-settlement-settleloans.jpg",
-      "datePublished": "2026-11-11T12:00:00+05:30",
-      "dateModified": "2026-11-11T12:00:00+05:30",
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/multiple-personal-loans-hdfc-icici-bajaj-which-to-settle-first",
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -511,7 +499,7 @@ export default function MultiplePersonalLoansWhichToSettleFirstPage() {
                 <li>
                   <strong>Tier 1 (First Lump Sum, Months 3 to 4): Bajaj Finance (or Smallest Quick-Kill NBFC Balance)</strong>
                   <br />
-                  Why first? Bajaj Finance compounds overdue stress fastest: up to 36% p.a. penal charges, Rs. 700 to Rs. 1,200 bounce fees, high call/visit intensity, and rapid online arbitration notices. Simultaneously, NBFCs often entertain pragmatic one-shot OTS closures earlier in the 90 to 150 DPD window than commercial banks. Eliminating your <Link href="/loan-settlement/bajaj-finance" className="text-[#1F5EFF] font-semibold underline">Bajaj Finance personal loan</Link> first immediately cuts 60% of daily collection noise!
+                  Why first? Bajaj Finance compounds overdue stress fastest: up to 36% p.a. penal charges, Rs. 700 to Rs. 1,200 bounce fees, high call/visit intensity, and rapid online arbitration notices. Simultaneously, NBFCs often entertain pragmatic one-shot OTS closures earlier in the 90 to 150 DPD window than commercial banks. Eliminating your <Link href="/loan-settlement/bajaj-finance" className="text-[#1F5EFF] font-semibold underline">Bajaj Finance personal loan</Link> first usually cuts much of the daily collection noise.
                 </li>
                 <li>
                   <strong>Tier 2 (Second Lump Sum, Months 6 to 7): HDFC Bank Personal Loan (+ Any Linked HDFC Card)</strong>

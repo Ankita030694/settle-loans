@@ -49,48 +49,11 @@ export default function LoanArbitrationLawyerPage() {
                 "@id": "https://www.settleloans.in/best-loan-agreement-arbitration-lawyer#article",
                 "headline": "Defending Your Rights in Loan Agreement Arbitration: Interim Relief to Award Challenges",
                 "description": "Comprehensive analysis of the Arbitration and Conciliation Act 1996 in the context of loan agreements, debt recovery, and MSME protections.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-loan-agreement-arbitration-lawyer#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-loan-agreement-arbitration-lawyer#product",
-                "name": "Loan Arbitration Defense Service",
-                "description": "Professional legal representation for borrowers and MSMEs in loan-related arbitration proceedings.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -189,7 +152,6 @@ export default function LoanArbitrationLawyerPage() {
         { id: "msme-sec-18", title: "MSME Mandatory ADR" },
         { id: "section-34-awards", title: "Setting Aside Awards" },
         { id: "enforcement-execution", title: "Enforcement & Execution" },
-        { id: "success-stories", title: "Arbitration Victories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -472,47 +434,7 @@ export default function LoanArbitrationLawyerPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Real Stories of Arbitration Defense</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">M</div>
-                                        <div>
-                                            <h3 className="font-bold text-[#2E2E2E]">MSME Owner, Pune</h3>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">MSEFC Victory</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "My bank started a private arbitration for a 50 lakh business loan. SettleLoans immediately filed a reference under Section 18 of the MSMED Act. They got a stay from the High Court on the private arbitration, arguing that MSME law is supreme. The bank was forced to come to the council where we settled for a much lower amount with zero penalties."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: Private Arbitration Stayed & Settled</div>
-                                </div>
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">A</div>
-                                        <div>
-                                            <h4 className="font-bold text-[#2E2E2E]">Doctor, Delhi</h4>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Unilateral Appointment Defeated</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "An NBFC appointed their own lawyer as the arbitrator for my equipment loan. I didn't know I could fight it. SettleLoans filed a Section 11 petition in the High Court. The court not only removed the biased arbitrator but also warned the NBFC. The bank then settled the case for just the principal amount."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: Arbitrator Removed & Principal Settlement</div>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

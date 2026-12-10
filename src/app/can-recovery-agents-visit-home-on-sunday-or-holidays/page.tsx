@@ -162,120 +162,14 @@ const jsonLdGraph = {
       "headline": "Can Recovery Agents Visit on Sunday or Public Holidays? RBI Rules & Legal Rights",
       "description": "In-depth statutory breakdown examining the illegality of unannounced recovery agent visits on Sundays and festive occasions. Understand RBI Fair Practice guidelines, constitutional privacy protections under Article 21, and actionable debt settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-visit-home-on-sunday-or-holidays.jpg",
-      "datePublished": "2026-08-31T10:00:00+05:30",
-      "dateModified": "2026-08-31T10:00:00+05:30",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-10-27",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-recovery-agents-visit-home-on-sunday-or-holidays#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/can-recovery-agents-visit-home-on-sunday-or-holidays#service",
-      "name": "SettleLoans - Borrower Legal Defense & Debt Resolution Services",
-      "description": "Professional legal defense against aggressive recovery agent weekend visits, holiday harassment, and illegal doorstep coercion, backed by institutional One-Time Settlement (OTS) negotiations across India.",
-      "url": "https://www.settleloans.in/can-recovery-agents-visit-home-on-sunday-or-holidays",
-      "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-visit-home-on-sunday-or-holidays.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2640",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Vikram Sethi"
-          },
-          "datePublished": "2026-07-19",
-          "reviewBody": "Recovery agents showed up at my home on Sunday morning. They rang the bell repeatedly. SettleLoans advocates intervened at once. They filed an emergency notice with the bank Principal Nodal Officer citing RBI rules. All weekend visits stopped. In three weeks, we closed an OTS at a 55% waiver.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Meenakshi Sundaram"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Collection agents visited my home on a holiday. SettleLoans stepped in fast. They issued a notice under Section 329 BNS for trespass. They routed all talks through their legal team. That restored peace to my family.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Arjun Deshmukh"
-          },
-          "datePublished": "2026-06-28",
-          "reviewBody": "Ashish Jhangra gave clear legal guidance. He explained that Sunday visits without consent break RBI rules. Borrowers can lawfully close the door. His team settled my card debts cleanly with No Dues Certificates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Chawla"
-          },
-          "datePublished": "2026-08-18",
-          "reviewBody": "Agents targeted my home on weekends when relatives visited. SettleLoans filed a petition before the Banking Ombudsman. They sent notices to the bank executive committee. The bank withdrew the recovery agency and approved an OTS.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -881,7 +775,7 @@ export default function CanRecoveryAgentsVisitHomeOnSundayOrHolidaysPage() {
                   Can Recovery Agents Enter House Without Permission?
                 </Link>
                 <Link
-                  href="/recovery-agent-calling-late-night-rbi-violation"
+                  href="/rbi-guidelines-calling-after-7pm"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Recovery Agent Calling Late Night RBI Violation
@@ -917,7 +811,7 @@ export default function CanRecoveryAgentsVisitHomeOnSundayOrHolidaysPage() {
                   Can Recovery Agents Take Furniture or Gold?
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

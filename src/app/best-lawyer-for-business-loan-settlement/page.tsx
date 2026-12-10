@@ -53,56 +53,11 @@ export default function BusinessLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-business-loan-settlement#article",
                 "headline": "Best Lawyer for Business Loan Settlement: Protecting MSMEs and Commercial Assets in India",
                 "description": "Comprehensive legal guide on business loan defaults, Debt Recovery Tribunal (DRT) processes, and successful One-Time Settlement (OTS) negotiations.",
-                "author": { "@type": "Organization", "name": "SettleLoans Business Legal Team" },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo.png" }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-business-loan-settlement#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-business-loan-settlement#product",
-                "name": "Business Loan Legal Defence & Advisory",
-                "description": "Professional legal services for corporate and MSME loan settlements, NPA management, and SARFAESI defense.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "2450"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram K." },
-                        "datePublished": "2024-01-15",
-                        "reviewBody": "SettleLoans saved our manufacturing unit from a SARFAESI auction. Their knowledge of MSME restructuring is phenomenal.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Sanjay M." },
-                        "datePublished": "2024-02-10",
-                        "reviewBody": "Highly professional DRT lawyers. They helped us negotiate a 50% haircut on our business CC limit default.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Arun S." },
-                        "datePublished": "2024-03-01",
-                        "reviewBody": "Fast resolution for our hotel property notice. The legal team is top notch.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera D." },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "Saved my home from a personal guarantee claim. I am forever grateful to SettleLoans.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -138,8 +93,6 @@ export default function BusinessLoanSettlementPage() {
         { id: "sarfaesi-defense", title: "SARFAESI Defense" },
         { id: "wilful-defaulter", title: "Wilful Defaulter Tag" },
         { id: "tax-gst", title: "Tax & GST Impact" },
-        { id: "rebuilding-business", title: "Credit Restoration" },
-        { id: "success-stories", title: "Success Stories" },
         { id: "comprehensive-faq", title: "Business Loan FAQs" }
     ];
 
@@ -445,60 +398,7 @@ export default function BusinessLoanSettlementPage() {
                             </p>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 uppercase tracking-tight text-center">
-                                Real Impact: Success Stories in Business Loan Settlement
-                            </h2>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    {
-                                        name: "Vikram K.",
-                                        loc: "Ahmedabad",
-                                        type: "Textile Unit DRT Case",
-                                        outcome: "50% Haircut & Factory Saved",
-                                        story: "The bank had issued an auction notice for our ancestral textile unit. SettleLoans identified that the bank hadn't followed the MSME restructuring protocol. We got a stay from the DRT and later settled the account for half the value."
-                                    },
-                                    {
-                                        name: "Sanjay M.",
-                                        loc: "Bangalore",
-                                        type: "IT Startup CC Limit Default",
-                                        outcome: "OTS in 45 Days",
-                                        story: "Our CC limit of 2 Crore was a burden because of high interest. SettleLoans negotiated a One-Time Settlement based on our genuine business loss due to a lost client. We closed the account and moved on."
-                                    },
-                                    {
-                                        name: "Arun S.",
-                                        loc: "Ludhiana",
-                                        type: "Steel Plant SARFAESI",
-                                        outcome: "Prop. Possession Restored",
-                                        story: "The bank took physical possession of our warehouse. SettleLoans proved the possession notice was legally flawed. We got our premises back and reached a fair settlement via the bank's internal OTS scheme."
-                                    },
-                                    {
-                                        name: "Meera D.",
-                                        loc: "Hyderabad",
-                                        type: "Hotel Personal Guarantee",
-                                        outcome: "Guarantee Discharged",
-                                        story: "The hotel business failed and the bank tried to take my house based on a personal guarantee. SettleLoans proved the guarantee was non-binding due to a technical error in the deed. I saved my home."
-                                    }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                                            <span className="block text-green-700 font-bold">{review.outcome}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="comprehensive-faq" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8">

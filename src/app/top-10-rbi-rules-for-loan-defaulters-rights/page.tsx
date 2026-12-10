@@ -126,120 +126,14 @@ const jsonLdGraph = {
       "headline": "Top 10 RBI Rules for Loan Defaulters Rights: Harassment Ban, Calling Hours & OTS Guidelines",
       "description": "An exhaustive, advocate-reviewed authority pillar detailing the 10 essential Reserve Bank of India rules and circulars protecting loan defaulters in India from unlawful recovery tactics, predatory charges, and unconstitutional criminalization.",
       "image": "https://www.settleloans.in/images/infographics/top-10-rbi-rules-for-loan-defaulters-rights.jpg",
-      "datePublished": "2026-08-26T10:00:00+05:30",
-      "dateModified": "2026-08-26T10:00:00+05:30",
+      "datePublished": "2026-08-26",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/top-10-rbi-rules-for-loan-defaulters-rights#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/top-10-rbi-rules-for-loan-defaulters-rights#service",
-      "name": "SettleLoans - Debt Settlement & Borrower Rights Advisory",
-      "description": "Strategic legal protection and advocate-led loan settlement advisory enforcing RBI Fair Practices Code, stopping recovery harassment, and negotiating maximum One-Time Settlement (OTS) waivers across India.",
-      "url": "https://www.settleloans.in/top-10-rbi-rules-for-loan-defaulters-rights",
-      "image": "https://www.settleloans.in/images/infographics/top-10-rbi-rules-for-loan-defaulters-rights.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Barakhamba Road, Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "2340",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Siddharth Chawla"
-          },
-          "datePublished": "2026-06-18",
-          "reviewBody": "Recovery agents from a major private bank were calling me at 10 PM and threatening to visit my workplace. SettleLoans invoked the RBI Calling Hours circular and Fair Practices Code. The bank immediately reassigned the file and sanctioned a 58% One-Time Settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Priyanka Nambiar"
-          },
-          "datePublished": "2026-07-11",
-          "reviewBody": "An NBFC collection agency sent a fabricated police notice threatening arrest under Section 420 IPC for my personal loan. Ashish Jhangra and his legal team stepped in, filed a formal complaint with the RBI Ombudsman, and secured a full settlement with an official stamped No Dues Certificate.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manish Deshmukh"
-          },
-          "datePublished": "2026-05-24",
-          "reviewBody": "The bank was refusing to return my original property documents even after settling my loan account. SettleLoans cited RBI Circular RBI/2023-24/60 regarding the 30-day document release timeline. The bank released the deeds within 5 business days without any further delay.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Kavita Sengupta"
-          },
-          "datePublished": "2026-08-02",
-          "reviewBody": "Extremely knowledgeable team. They helped me understand my rights regarding penal charges and compound interest capitalisation under RBI rules, saving me over ₹4.5 Lakhs in arbitrary bank penalties during our debt settlement.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -263,7 +157,7 @@ const jsonLdGraph = {
         },
         {
           "@type": "Question",
-          "name": "Can police arrest a borrower or file an FIR under Section 420 IPC for loan default?",
+          "name": "Can police arrest a borrower or file an FIR under Section 318(4) BNS (formerly Section 420 IPC) for loan default?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. Inability to service an unsecured loan or credit card due to genuine financial hardship is strictly a civil breach of contract governed by civil law. The Supreme Court of India has repeatedly held that Section 420 (cheating) cannot be applied unless fraudulent intent existed at the exact moment of loan disbursement. Police cannot register an FIR or arrest borrowers for commercial default."
@@ -306,7 +200,7 @@ const jsonLdGraph = {
           "name": "How can a borrower lodge a formal complaint against recovery agent harassment with the RBI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Borrowers should first submit a written complaint to the bank Principal Nodal Officer. If the bank fails to resolve the grievance within 30 days or rejects the complaint, the borrower can escalate the dispute to the RBI Integrated Ombudsman Scheme via the official CMS portal (cms.rbi.org.in), where the Ombudsman has the power to award relief up to ₹20 Lakhs."
+            "text": "Borrowers should first submit a written complaint to the bank Principal Nodal Officer. If the bank fails to resolve the grievance within 30 days or rejects the complaint, the borrower can escalate the dispute to the RBI Integrated Ombudsman Scheme via the official CMS portal (cms.rbi.org.in), where the Ombudsman can award compensation under the Reserve Bank - Integrated Ombudsman Scheme, 2026."
           }
         },
         {
@@ -327,28 +221,14 @@ const jsonLdGraph = {
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 
 const tocItems = [
   { id: 'regulatory-architecture-borrower-rights', title: '1. Regulatory Architecture of Borrower Rights' },
   { id: 'calling-hours-privacy-harassment-bans', title: '2. Calling Hours, Privacy & Harassment Bans' },
-  { id: 'civil-default-immunity-section-420-myth', title: '3. Civil Immunity & Section 420 IPC Myth' },
+  { id: 'civil-default-immunity-section-420-myth', title: '3. Civil Immunity & Section 318(4) BNS (formerly Section 420 IPC) Myth' },
   { id: 'bank-accounting-npv-recovery-formula', title: '4. Bank NPA Accounting & NPV Recovery Model' },
   { id: 'infographic-top-10-rbi-rules', title: '5. Visual Guide: Top 10 RBI Rules' },
   { id: 'comprehensive-breakdown-top-10-rules', title: '6. Definitive Breakdown of Top 10 RBI Rules' },
@@ -435,7 +315,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-blue-400" />
-              <span>Updated: August 2026</span>
+              <span>Updated: 10 December 2026</span>
             </span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
@@ -505,7 +385,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>Civil Breach vs. Criminal Immunity:</strong> Inability to service debt is purely a civil contractual dispute. The Supreme Court prohibits police involvement or Section 420 IPC charges for bona fide default.</span>
+                  <span><strong>Civil Breach vs. Criminal Immunity:</strong> Inability to service debt is purely a civil contractual dispute. The Supreme Court prohibits police involvement or Section 318(4) BNS (formerly Section 420 IPC) charges for bona fide default.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -576,7 +456,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                     <span>Zero Tolerance for Verbal Abuse</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Use of profane language, derogatory comments regarding caste, gender, or social standing, and threats of physical injury are punishable under IPC Sections 503, 506, and 509.
+                    Use of profane language, derogatory comments regarding caste, gender, or social standing, and threats of physical injury are punishable under Sections 351(1) , 351(2) BNS (formerly IPC Sections 503, 506), and 509.
                   </p>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
@@ -595,15 +475,15 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
 
             <LoanSettlementAssessmentFunnel />
 
-            {/* Section 3: Civil Immunity & Section 420 IPC Myth */}
+            {/* Section 3: Civil Immunity & Section 318(4) BNS (formerly Section 420 IPC) Myth */}
             <section id="civil-default-immunity-section-420-myth" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                3. Protections Against Criminalization: Section 420 Myth
+                3. Protections Against Criminalization: Section 318(4) BNS (formerly Section 420 IPC) Myth
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                A common intimidation tactic involves sending fake police notices or arrest warrants over WhatsApp. Recovery agents often cite Section 420 (Cheating) or Section 406 (Criminal Breach of Trust) of the Indian Penal Code (IPC), threatening imminent imprisonment.</p>
+                A common intimidation tactic involves sending fake police notices or arrest warrants over WhatsApp. Recovery agents often cite Section 420 (Cheating) or Section 406 (Criminal Breach of Trust) of the Indian Penal Code (IPC), now Sections 318(4) and 316(2) of the Bharatiya Nyaya Sanhita (BNS), threatening imminent imprisonment.</p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Under Indian law, financial default arising from inability to pay does not constitute criminal cheating. To establish an offense under Section 420 IPC, fraudulent intent must be proven at the inception of the loan. In genuine default, the dispute remains purely civil.</p>
+                Under Indian law, financial default arising from inability to pay does not constitute criminal cheating. To establish an offense under Section 318(4) BNS (formerly Section 420 IPC), fraudulent intent must be proven at the inception of the loan. In genuine default, the dispute remains purely civil.</p>
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 my-4 space-y-3">
                 <h3 className="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
                   <Gavel className="w-4 h-4 text-[#1F5EFF]" />
@@ -620,12 +500,12 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200">
                     <p className="font-bold text-slate-900">Prof. R.K. Vijayasarathy v. Sudha Seetharam (2019) 16 SCC 739</p>
-                    <p className="text-slate-600 mt-1">The Supreme Court reaffirmed that converting pure civil commercial debt claims into criminal cases represents a gross abuse of the judicial process, liable to be quashed under Section 482 of the CrPC.</p>
+                    <p className="text-slate-600 mt-1">The Supreme Court reaffirmed that converting pure civil commercial debt claims into criminal cases represents a gross abuse of the judicial process, liable to be quashed under Section 528 BNSS (formerly Section 482 of the CrPC).</p>
                   </div>
                 </div>
               </div>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                so, local police stations have no legal authority to intervene in unsecured loan defaults, summon borrowers to police stations for debt talks, or threaten custodial arrest. Forged police summons or fake court notices distributed over digital messaging channels constitute criminal forgery under Section 465 and Section 468 of the IPC, rendering the offending recovery agency liable to immediate criminal prosecution.
+                so, local police stations have no legal authority to intervene in unsecured loan defaults, summon borrowers to police stations for debt talks, or threaten custodial arrest. Forged police summons or fake court notices distributed over digital messaging channels constitute criminal forgery under Section 465 and Section 336(3) BNS (formerly Section 468 of the IPC), rendering the offending recovery agency liable to immediate criminal prosecution.
               </p>
             </section>
 
@@ -731,7 +611,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                     </h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-11">
-                    <strong>Regulatory Basis:</strong> Supreme Court ruling in <em>ICICI Bank v. Prakash Kaur</em> &amp; IPC Sections 383, 503, 506.<br />
+                    <strong>Regulatory Basis:</strong> Supreme Court ruling in <em>ICICI Bank v. Prakash Kaur</em> &amp; Sections 308(1) , 351(1) , 351(2) BNS (formerly IPC Sections 383, 503, 506).<br />
                     Lenders cannot employ musclemen, goons, or unverified recovery agents. Any verbal abuse, physical obstruction, threat of bodily harm, or intimidation constitutes a cognizable offense under criminal law. The bank carries direct vicarious liability for criminal conduct by its outsourced agents.
                   </p>
                 </div>
@@ -797,12 +677,12 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                   <div className="flex items-center gap-3">
                     <span className="w-8 h-8 rounded-full bg-[#1F5EFF] text-white flex items-center justify-center font-bold text-xs flex-shrink-0">8</span>
                     <h3 className="text-sm sm:text-base font-bold text-slate-900">
-                      Direct Escalation to RBI Integrated Ombudsman with ₹20 Lakh relief Power
+                      Direct Escalation to the RBI Integrated Ombudsman
                     </h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-11">
-                    <strong>Regulatory Basis:</strong> Reserve Bank - Integrated Ombudsman Scheme, 2021.<br />
-                    If a bank fails to resolve a harassment complaint within 30 days, the borrower can escalate the dispute to the RBI Integrated Ombudsman via the Complaint Management System (CMS). The Ombudsman possesses statutory powers to penalize the lender and award relief up to ₹20 Lakhs for consequential losses and up to ₹1 Lakh for mental harassment.
+                    <strong>Regulatory Basis:</strong> Reserve Bank - Integrated Ombudsman Scheme, 2026 (in force from 1 July 2026; the 2021 scheme now covers only complaints filed before that date).<br />
+                    If a bank fails to resolve a harassment complaint within 30 days, the borrower can escalate the dispute to the RBI Integrated Ombudsman via the Complaint Management System (cms.rbi.org.in). The Ombudsman can direct the lender to resolve the complaint and award compensation; check the 2026 scheme for current limits (the 2021 scheme allowed up to ₹20 Lakhs for consequential loss and up to ₹1 Lakh for harassment).
                   </p>
                 </div>
 
@@ -816,7 +696,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-11">
                     <strong>Regulatory Basis:</strong> Supreme Court rulings in <em>Dalip Kaur</em> &amp; <em>Hridaya Ranjan Prasad Verma</em>.<br />
-                    Financial inability to pay is strictly a civil breach of contract. Police officers cannot summon, harass, or register FIRs under Section 420 or 406 IPC against genuine borrowers. Any attempt by recovery agents to issue fabricated arrest notices is legally void and subject to criminal counter-action under Section 506 IPC.
+                    Financial inability to pay is strictly a civil breach of contract. Police officers cannot summon, harass, or register FIRs under Sections 318(4) or 316(2) BNS (formerly Section 420 or 406 IPC) against genuine borrowers. Any attempt by recovery agents to issue fabricated arrest notices is legally void and subject to criminal counter-action under Section 351(2) BNS (formerly Section 506 IPC).
                   </p>
                 </div>
 
@@ -825,12 +705,12 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                   <div className="flex items-center gap-3">
                     <span className="w-8 h-8 rounded-full bg-[#1F5EFF] text-white flex items-center justify-center font-bold text-xs flex-shrink-0">10</span>
                     <h3 className="text-sm sm:text-base font-bold text-slate-900">
-                      Mandatory Release of Property Documents &amp; NDC within 30 Days (₹5,000/Day Penalty)
+                      Mandatory Release of Property Documents within 30 Days (₹5,000/Day Compensation)
                     </h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-11">
                     <strong>Regulatory Basis:</strong> RBI Directive RBI/2023-24/60 (DoR.MCS.REC.38/01.01.001/2023-24).<br />
-                    Upon full settlement or repayment, Regulated Entities must release all original property documents and issue a formal No Dues Certificate (NDC) within 30 days. For every day of delay beyond 30 days attributable to the lender, the bank must pay mandatory relief of ₹5,000 per day to the borrower.
+                    Upon full settlement or repayment of a secured loan, Regulated Entities must release all original property documents and remove registered charges within 30 days. The circular does not cover No Dues Certificates; for unsecured loans, insist on a written closure or NDC confirmation and check your credit report. For every day of delay beyond 30 days attributable to the lender, the bank must pay mandatory relief of ₹5,000 per day to the borrower.
                   </p>
                 </div>
 
@@ -879,7 +759,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                 8. Remittance Protocols, 30-Day NDC & CIBIL Reconstruction
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Once the final settlement installment is remitted in strict compliance with the sanction letter schedule, the post-settlement legal phase begins. Under RBI Directive RBI/2023-24/60, the financial institution is legally obligated to execute account closure, issue a physical and digital No Dues Certificate (NDC), and release any pledged security or original title deeds within 30 days.
+                Once the final settlement installment is remitted in strict compliance with the sanction letter schedule, the post-settlement legal phase begins. Under RBI Directive RBI/2023-24/60, the financial institution must release any original title deeds or property documents and remove registered charges within 30 days of settling a secured loan. The circular does not cover No Dues Certificates, so for an unsecured loan insist on written account closure and an NDC, and check your credit report.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 also, lenders are required under CICRA, 2005 to transmit updated account records to credit bureaus. Within 30 days of receiving settlement funds, the bank must update CIBIL, Experian, Equifax, and CRIF High Mark to reflect an outstanding balance of ₹0.</p>
@@ -958,8 +838,8 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                       <td className="font-semibold text-slate-900">Police FIR Threats</td>
                       <td>Supreme Court (Dalip Kaur)</td>
                       <td>Civil summary suit (Order 37 CPC)</td>
-                      <td>Threatening Section 420 IPC arrest or police calls</td>
-                      <td>Cease-and-desist notice &amp; Section 506 IPC counter</td>
+                      <td>Threatening Section 318(4) BNS (formerly Section 420 IPC) arrest or police calls</td>
+                      <td>Cease-and-desist notice &amp; Section 351(2) BNS (formerly Section 506 IPC) counter</td>
                     </tr>
                     <tr>
                       <td className="font-semibold text-slate-900">Secured Asset Recovery</td>
@@ -969,9 +849,9 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                       <td>Section 17 DRT appeal &amp; Lok Adalat settlement</td>
                     </tr>
                     <tr>
-                      <td className="font-semibold text-slate-900">Post-Payment NDC Release</td>
+                      <td className="font-semibold text-slate-900">Post-Payment Document Release</td>
                       <td>RBI/2023-24/60 Circular</td>
-                      <td>Deliver NDC &amp; property deeds within 30 days</td>
+                      <td>Return property deeds within 30 days (secured loans)</td>
                       <td>Delaying deed release or charging extra fees</td>
                       <td>₹5,000/day relief claim via Ombudsman</td>
                     </tr>
@@ -1061,7 +941,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                   <span className="font-semibold text-slate-800">Supreme Court of India (Landmark ICICI Bank &amp; Dalip Kaur Rulings)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
-                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Indian Penal Code, 1860 (Sections 383, 420, 503 &amp; 506)</span></span>
+                <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">Bharatiya Nyaya Sanhita, 2023 (Sections 308(1), 318(4), 351(1) &amp; 351(2); formerly IPC Sections 383, 420, 503 &amp; 506)</span></span>
                 <span className="font-semibold text-slate-800 underline decoration-slate-300"><span className="font-semibold text-slate-800">SARFAESI Act, 2002 (Statutory Demand &amp; Security Enforcement Rules)</span></span>
               </div>
             </section>
@@ -1079,7 +959,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
                   Bank Loan Settlement Guidelines
                 </Link>
                 <Link
-                  href="/bank-fir-for-loan-default-reality-check"
+                  href="/bank-filed-fir-for-loan-default"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank FIR for Loan Default Reality Check

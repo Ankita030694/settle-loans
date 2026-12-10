@@ -49,48 +49,11 @@ export default function DRTCaseDefencePage() {
                 "@id": "https://www.settleloans.in/best-lawyer-for-drt-case-defence-for-bank-loan-recovery#article",
                 "headline": "Mastering the DRT Case Defence: Technical Strategies for SARFAESI and Loan Recovery",
                 "description": "In-depth analysis of legal defenses in the Debt Recovery Tribunal, including challenging NPA classification and stay on auction properties.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Legal Research Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-03",
-                "dateModified": "2024-03-03",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-03",
+                "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-drt-case-defence-for-bank-loan-recovery#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/best-lawyer-for-drt-case-defence-for-bank-loan-recovery#product",
-                "name": "DRT Legal Defence Service",
-                "description": "Premium legal defense for borrowers and MSMEs against bank recovery actions in DRT and SARFAESI proceedings.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "840"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram S." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans treated me with so much kindness. They didn't just fix my finances; they gave me back my sleep.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya M." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "The team at SettleLoans stepped in and stopped the calls the very same day. They are like family to me now.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -189,7 +152,6 @@ export default function DRTCaseDefencePage() {
         { id: "auction-stays", title: "Stopping Property Auctions" },
         { id: "valuation-fraud", title: "Valuation Fraud Defense" },
         { id: "msme-drt-rights", title: "MSME Special Rights" },
-        { id: "success-stories", title: "DRT Victories" },
         { id: "faqs", title: "Common Questions" }
     ];
 
@@ -441,47 +403,7 @@ export default function DRTCaseDefencePage() {
                             </div>
                         </section>
 
-                        <section id="success-stories" className="scroll-mt-32 mb-16">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">Real Case Victories</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">K</div>
-                                        <div>
-                                            <h3 className="font-bold text-[#2E2E2E]">Homeowner, Ahmedabad</h3>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Wrongful NPA Quashed</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "The bank issued a possession notice on my house while I was recovering from surgery. SettleLoans audited my records and proved the bank had ignored a 2 Lakh EMI I paid 15 days before the NPA date. The DRT stayed the possession and eventually quashed the case with 50,000 in costs against the bank."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: Possession Stayed & Case Quashed</div>
-                                </div>
-                                <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
-                                    <div className="flex items-center mb-6">
-                                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center font-bold text-blue-600 mr-4">L</div>
-                                        <div>
-                                            <h4 className="font-bold text-[#2E2E2E]">Logistics CEO, Chennai</h4>
-                                            <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Auction Defeat</p>
-                                        </div>
-                                        <div className="ml-auto text-yellow-400 text-sm flex gap-0.5">
-                                            {[...Array(5)].map((_, j) => (
-                                                <FontAwesomeIcon key={j} icon={faStar} className="w-3.5 h-3.5" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-sm text-gray-600 leading-relaxed mb-6 italic">
-                                        "A private bank was auctioning our warehouse for 3 Crores when the market value was 4.5 Crores. SettleLoans challenged the valuation report and the bank's failure to provide a reasoned reply to our 13(3A) objection. The auction was set aside by the DRT, and the bank was forced to accept a settlement for the principal amount."
-                                    </p>
-                                    <div className="bg-green-50 p-3 rounded-lg text-center text-xs font-black text-green-700 uppercase">Outcome: Auction Set Aside & Principal Settlement</div>
-                                </div>
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>

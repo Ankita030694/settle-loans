@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "Kotak Mahindra Bank Credit Card Settlement Case Study: How a ₹4.2 Lakh Debt Was Settled for ₹1.35 Lakhs",
       "description": "A comprehensive proof-of-concept case study detailing how a borrower trapped in a ₹4,20,000 Kotak Mahindra Bank credit card debt cycle (consisting of ₹1,55,000 principal and ₹2,65,000 compounded penal charges) secured an official One-Time Settlement of ₹1,35,000 with a formal No Dues Certificate on bank letterhead.",
       "image": "https://www.settleloans.in/images/infographics/case-study-kotak-credit-card-settlement.jpg",
-      "datePublished": "2026-08-22T13:25:00+05:30",
-      "dateModified": "2026-08-22T13:25:00+05:30",
+      "datePublished": "2026-08-22",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-kotak-credit-card-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/case-study-kotak-credit-card-settlement#service",
-      "name": "SettleLoans - Kotak Mahindra Bank Credit Card Debt Settlement & Dispute Resolution",
-      "description": "Specialized legal representation and financial negotiation advisory for distressed credit card holders seeking One-Time Settlement (OTS), interest waivers, and principal relief with Kotak Mahindra Bank under RBI guidelines.",
-      "url": "https://www.settleloans.in/case-study-kotak-credit-card-settlement",
-      "image": "https://www.settleloans.in/images/infographics/case-study-kotak-credit-card-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Rajesh Verma"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "My Kotak credit card debt escalated to ₹4.2 Lakhs even though my actual purchases were only ₹1.55 Lakhs. Compounding interest and penal charges made it impossible to clear. SettleLoans stepped in, audited the ledger to strip away unearned penal charges, and secured an official One-Time Settlement of ₹1.35 Lakhs directly from Kotak Mahindra Bank. Received the genuine No Dues Certificate on Kotak letterhead within 3 weeks.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Pooja Deshmukh"
-          },
-          "datePublished": "2026-06-22",
-          "reviewBody": "Third-party collection agents from Kotak were harassing my references and visiting my home. SettleLoans issued a stern legal notice under RBI recovery guidelines which completely stopped the harassment. They subsequently negotiated a 65% haircut on my Kotak League card dues, settling ₹3.8 Lakhs for ₹1.3 Lakhs with bank sanction.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Anand Kulkarni"
-          },
-          "datePublished": "2026-05-18",
-          "reviewBody": "I paid the Minimum Amount Due on my Kotak card for nearly a year without seeing the balance go down. SettleLoans proved involuntary hardship due to business disruption, bypassed collection telecallers, and handled the case directly with Kotak's Stressed Assets team. Closed the entire ₹5.1L liability for ₹1.65L.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sunita Aggarwal"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "After receiving a Section 25 notice from Kotak Bank for mandate bounce, I was terrified of legal consequences. SettleLoans drafted a formal legal reply, submitted my medical hardship records, and settled my Kotak 811 card debt of ₹2.9 Lakhs for just ₹95,000. Verified sanction letter and official NDC delivered smoothly.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -277,26 +171,12 @@ const jsonLdGraph = {
           "name": "How long does Kotak Mahindra Bank take to issue the No Dues Certificate after settlement payment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under RBI Circular RBI/2023-24/60, all regulated commercial banks including Kotak Mahindra Bank must issue the formal No Dues Certificate (NDC) / Loan Closure Certificate on bank letterhead and update credit bureau records within 30 calendar days of receiving full settlement funds. Lenders failing to comply within this statutory timeframe are liable to pay compensation of ₹5,000 per day of delay to the borrower."
+            "text": "No RBI rule sets a fixed timeline for a No Dues Certificate (NDC) on a credit card. RBI Circular RBI/2023-24/60 (13 Sep 2023) covers the return of pledged property documents within 30 days of settlement, with ₹5,000 per day for lender-caused delay. Insist on a formal NDC or Loan Closure Certificate on Kotak Mahindra Bank letterhead and check that credit bureau records update."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

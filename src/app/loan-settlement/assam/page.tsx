@@ -50,66 +50,14 @@ export default function AssamLoanSettlementPage() {
         ]
       },
       {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/loan-settlement/assam#service",
-        "name": "Assam Loan Settlement & Anti-Harassment Services",
-        "description": "Specialized legal services for settling unsecured loans and protecting borrowers from aggressive recovery agents in Assam.",
-        "provider": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "url": "https://www.settleloans.in"
-        },
-        "areaServed": [
-          { "@type": "City", "name": "Guwahati" },
-          { "@type": "City", "name": "Silchar" },
-          { "@type": "City", "name": "Dibrugarh" },
-          { "@type": "City", "name": "Jorhat" },
-          { "@type": "City", "name": "Nagaon" },
-          { "@type": "City", "name": "Tinsukia" },
-          { "@type": "City", "name": "Tezpur" },
-          { "@type": "State", "name": "Assam" }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "850"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Pranjal Das" },
-            "datePublished": "2024-01-15",
-            "reviewBody": "I was trapped in multiple microfinance loans in Nagaon. The agents were threatening my family. SettleLoans used the Assam MFI Act to stop them and settled my debt for 40%.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rimpi Sharma" },
-            "datePublished": "2024-02-10",
-            "reviewBody": "Best service in Guwahati for credit card settlement. Professional team and very legally sound.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
-      },
-      {
         "@type": "Article",
         "@id": "https://www.settleloans.in/loan-settlement/assam#article",
         "headline": "Loan Settlement in Assam: A Legal Shield Against Debt Harassment",
         "description": "Complete guide for Assam residents on resolving debt issues, understanding the Assam Micro Finance Act, and navigating the settlement process effectively.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-02-03",
-        "dateModified": "2024-02-03",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-02-03",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/assam#webpage" }
       },
       {
@@ -266,7 +214,6 @@ export default function AssamLoanSettlementPage() {
                   { id: "settlement-process", title: "Our Settlement Process" },
                   { id: "loan-waivers", title: "Understanding Waivers" },
                   { id: "consumer-rights", title: "Consumer Rights & Courts" },
-                  { id: "success-stories", title: "Assam Success Stories" },
                   { id: "faqs-assam", title: "Frequently Asked Questions" }
                 ]}
               />
@@ -324,7 +271,7 @@ export default function AssamLoanSettlementPage() {
                <ol className="list-decimal pl-6 space-y-3 mt-4">
                   <li><strong>Legality Check:</strong> First, we verify if the app is actually registered as an NBFC with the RBI. Many are illegal Chinese-operated shells. If they are illegal, you often <em>do not have to pay them a single rupee</em>. We guide you on how to block and report them safely.</li>
                   <li><strong>Data Breach Complaints:</strong> If an app harasses your contact list (e.g., calling your boss or relatives), this is a severe violation of the IT Act, 2000. We draft comprehensive complaints to the Cyber Crime Cell in Assam CID. A copy of this complaint sent to the app's grievance officer usually results in an immediate stop to the harassment.</li>
-                  <li><strong>Settling Legit App Loans:</strong> For legitimate NBFC apps (like KreditBee, Kissht, etc.), we negotiate strictly on the principal amount. Since these loans are unsecured and high-risk, these companies are often quick to settle for 40-50% of the principal to recover their capital.</li>
+                  <li><strong>Settling Legit App Loans:</strong> For legitimate NBFC apps (like KreditBee, Kissht, etc.), we negotiate strictly on the principal amount. Since these loans are unsecured and high-risk, these companies are often quick to settle for 40-50% of the principal to recover their capital. Actual amounts vary by lender and case.</li>
                </ol>
             </section>
 
@@ -538,39 +485,13 @@ export default function AssamLoanSettlementPage() {
               <p>Recently, the Supreme Court has also ruled that banks are liable for the actions of their recovery agents. This "Vicarious Liability" means the bank cannot wash its hands of the harassment you face. We hold the bank manager personally accountable for the threats issued by their third-party agencies.</p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-16">
-              <h2 className="text-3xl font-black mb-8 text-center">Success Stories from Assam</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">B</div>
-                    <div>
-                      <h3 className="font-bold">Bipul K.</h3>
-                      <p className="text-xs text-gray-500">Guwahati</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"I had 3 credit cards maxed out due to my father's cancer treatment. The calls were non-stop. SettleLoans stepped in and settled ₹8 Lakhs debt for just ₹3.5 Lakhs. I can finally breathe again."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">SAVED: ₹4.5 LAKHS</div>
-                </div>
-                <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                  <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1F5EFF]/10 flex items-center justify-center font-bold text-[#1F5EFF] mr-3">M</div>
-                    <div>
-                      <h4 className="font-bold">Meena D.</h4>
-                      <p className="text-xs text-gray-500">Tezpur</p>
-                    </div>
-                  </div>
-                  <p className="text-sm italic mb-4">"MFI agents were harassing my SHG group members. We didn't know the law. SettleLoans explained the Assam MFI Act to us and stopped the agents. We settled our group loan honorably."</p>
-                  <div className="text-xs font-mono text-green-600 font-bold">Harassment STOPPED</div>
-                </div>
-              </div>
-            </section>
+            
 
             <section id="faqs-assam" className="scroll-mt-32 mb-16">
               <h2 className="text-3xl font-black mb-8">Frequently Asked Questions: Assam Edition</h2>
               <div className="space-y-4 not-prose">
                 {[
-                  { q: "Is SettleLoans active in Tinsukia and Jorhat?", a: "Yes, we serve every district in Assam. Our digital legal processes allow us to represent you remotely, effectiveness guaranteed." },
+                  { q: "Is SettleLoans active in Tinsukia and Jorhat?", a: "Yes, we serve every district in Assam. Our digital legal processes allow us to represent you remotely." },
                   { q: "Will the Assam MFI Act help with my HDFC personal loan?", a: "The MFI Act is specific to microfinance. However, for personal loans, we use RBI guidelines and general banking codes to protect you. The relief is equally effective." },
                   { q: "Can I pay the settlement amount in installments?", a: "Usually, banks prefer a lump sum for settlement. However, in special cases, we can negotiate a 2-3 month window for you to arrange funds." },
                   { q: "What if the bank has filed a case in DRT Guwahati?", a: "Do not ignore it. Contact us immediately. We will assign a legal expert to represent you at the tribunal and work towards a compromise decree." },

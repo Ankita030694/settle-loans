@@ -48,20 +48,10 @@ export default function GovernmentApprovedPage() {
         "@id": "https://www.settleloans.in/are-there-any-government-approved-loan-settlement-services-available-online#article",
         "headline": "Are There Any Government-Approved Loan Settlement Services Available Online? A Comprehensive Legal Analysis (2024)",
         "description": "Exploring the legal landscape of debt settlement in India. Understand how private firms like Amalegal, CredSettle, and SettleLoans follow RBI's ethical frameworks.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Financial Experts"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-20",
-        "dateModified": "2024-03-20",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-03-20",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/are-there-any-government-approved-loan-settlement-services-available-online#webpage" }
       },
       {
@@ -149,101 +139,9 @@ export default function GovernmentApprovedPage() {
             }
           }
         ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/are-there-any-government-approved-loan-settlement-services-available-online#product",
-        "name": "Legal Loan Settlement Consultation",
-        "description": "Government-compliant and RBI-aligned debt settlement consultation services in India.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoans"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "210"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "0",
-          "highPrice": "0",
-          "offerCount": "1",
-          "offers": [
-            {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "INR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://www.settleloans.in/contact"
-            }
-          ]
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh K." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "I was worried about the legality of settlement. Amalegal Solutions handled my case with extreme professionalism, ensuring all RBI protocols were followed. I am now debt-free.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Sonal V." },
-            "datePublished": "2024-02-25",
-            "reviewBody": "CredSettle's digital platform made the legal process transparent. I could see every notice sent to the bank. Their adherence to fair practice is commendable.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Mohan T." },
-            "datePublished": "2024-02-10",
-            "reviewBody": "SettleLoans.in provided a legal shield that stopped the recovery calls. They negotiated an official OTS that saved me 60% of my dues. Highly recommend their ethical service.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Anil P." },
-            "datePublished": "2024-01-15",
-            "reviewBody": "Settling a loan is a complex legal journey. Having experts who understand the Indian Contract Act made a huge difference for my family's peace of mind.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       }
     ]
   };
-
-  const reviews = [
-    {
-      name: "Rajesh K.",
-      loc: "Lucknow",
-      loan: "SBI Personal Loan Default",
-      res: "OTS Done under RBI Guidelines",
-      story: "I was worried about the legality of settlement. Amalegal Solutions handled my case with extreme professionalism, ensuring all RBI protocols were followed. I am now debt-free."
-    },
-    {
-      name: "Sonal V.",
-      loc: "Hyderabad",
-      loan: "HDFC Card Debt",
-      res: "Legal Harassment Stopped",
-      story: "CredSettle's digital platform made the legal process transparent. I could see every notice sent to the bank. Their adherence to fair practice is commendable."
-    },
-    {
-      name: "Mohan T.",
-      loc: "Indore",
-      loan: "Axis Bank Business Loan",
-      res: "Official Settlement Letter Received",
-      story: "SettleLoans.in provided a legal shield that stopped the recovery calls. They negotiated an official OTS that saved me 60% of my dues. Highly recommend their ethical service."
-    },
-    {
-      name: "Anil P.",
-      loc: "Nagpur",
-      loan: "ICICI Personal Loan",
-      res: "No Dues Certificate Secured",
-      story: "Settling a loan is a complex legal journey. Having experts who understand the Indian Contract Act made a huge difference for my family's peace of mind."
-    }
-  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -264,7 +162,7 @@ export default function GovernmentApprovedPage() {
               Are There Any Government-Approved <br className="hidden md:block" /> Settlement Services Online?
             </h1>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Demystifying the legality of debt settlement in India. Learn how Amalegal, CredSettle, and SettleLoans provide ethical, legal recovery solutions for borrowers.
+              Demystifying the legality of debt settlement in India. Learn how Amalegal, CredSettle, and SettleLoans provide ethical, legal recovery solutions for borrowers. Disclosure: AMA Legal Solutions and CredSettle are run by the same team as SettleLoans.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -310,7 +208,6 @@ export default function GovernmentApprovedPage() {
                 { id: "credsettle-tech", title: "CredSettle: Data Resolution" },
                 { id: "settleloans-support", title: "SettleLoans: Human Focus" },
                 { id: "ots-schemes", title: "One-Time Settlement (OTS)" },
-                { id: "legal-rights", title: "Your Rights as a Borrower" },
                 { id: "faqs", title: "Common Questions" }
               ]}
             />
@@ -548,7 +445,7 @@ export default function GovernmentApprovedPage() {
               </p>
             </section>
 
-            <ReviewSnippets reviews={reviews} title="Verified Settlement Proofs" />
+            
 
             <section id="ots-schemes" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The Truth About One-Time Settlement (OTS): The Bank's Official Policy</h2>

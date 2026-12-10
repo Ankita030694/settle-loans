@@ -47,48 +47,11 @@ export default function PaydayLoanSettlementPage() {
                 "@id": "https://www.settleloans.in/payday-loan-settlement-lawyer#article",
                 "headline": "Payday Loan Settlement: The Criminal Law & RBI Defense Strategy",
                 "description": "A masterclass on fighting back against predatory loan apps, stopping contact list harassment, and negotiating legal settlements.",
-                "author": {
-                    "@type": "Organization",
-                    "name": "SettleLoans Cyber Law Team"
-                },
-                "publisher": {
-                    "@type": "Organization",
-                    "name": "SettleLoans",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://www.settleloans.in/logo/logo.svg"
-                    }
-                },
-                "datePublished": "2024-03-07",
-                "dateModified": "2024-03-07",
+                "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+                "datePublished": "2026-03-07",
+                "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/payday-loan-settlement-lawyer#webpage" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://www.settleloans.in/payday-loan-settlement-lawyer#product",
-                "name": "Online Loan Fraud Defense & Settlement",
-                "description": "Expert legal representation for victims of high-interest payday loan apps facing harassment and data theft.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1200"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Amit V." },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "The loan app agents were calling everyone in my contacts. SettleLoans' legal team stopped them within 12 hours. Best legal help ever.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Meera S." },
-                        "datePublished": "2024-02-05",
-                        "reviewBody": "Was stuck with 5 different apps. They settled all of them for a fraction of the amount and fixed my CIBIL.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",
@@ -107,7 +70,7 @@ export default function PaydayLoanSettlementPage() {
                         "name": "How can a lawyer stop loan app agents from calling my contacts?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Lawyers use the RBI Fair Practices Code and Cyber Laws to issue 'Cease and Desist' notices. If the app is unregistered, we file FIRs under IPC 503 and 506 for criminal intimidation, which usually stops all contact list shaming."
+                            "text": "Lawyers use the RBI Fair Practices Code and Cyber Laws to issue 'Cease and Desist' notices. If the app is unregistered, we file FIRs under Sections 351(1)/351(2) BNS (formerly Sections 503 and 506 IPC) for criminal intimidation, which usually stops all contact list shaming."
                         }
                     },
                     {
@@ -242,13 +205,15 @@ export default function PaydayLoanSettlementPage() {
                                 { id: "forensic-audit", title: "Fraud Audit Steps" },
                                 { id: "legal-representation", title: "The Power of Counsel" },
                                 { id: "document-security", title: "Data Security Guide" },
-                                { id: "case-studies", title: "Success Stories" },
                                 { id: "faqs", title: "Common Questions" }
                             ]}
                         />
                     </aside>
 
                     <article className="w-full lg:w-3/5 flex-1 max-w-none font-sans text-[var(--color-text-body)]">
+                        <div className="my-6 rounded-xl border border-[#DEDEDE] bg-[#F8F9FA] p-5 text-[#2E2E2E]">
+                            <p className="m-0 leading-relaxed"><strong>Quick answer:</strong> Yes. A lawyer can check whether the app&apos;s lender is RBI-registered, act against contact-list shaming, file police complaints for threats (Section 351 BNS, formerly Sections 503/506 IPC), and negotiate a written settlement of legitimate dues. RBI circular RBI/2022-23/108 allows recovery calls only between 8 am and 7 pm. No settlement amount is guaranteed.</p>
+                        </div>
                         <section id="payday-crisis" className="scroll-mt-32 mb-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">
                                 The Payday Debt Trap: <span className="text-black">Why 7 Days Feel Like a Lifetime</span>
@@ -262,7 +227,7 @@ export default function PaydayLoanSettlementPage() {
                                     The pattern is predictable: a borrower takes a small loan of ₹5,000. They receive only ₹3,200 after 'service fees.' Within 7 days, they are asked to repay ₹5,500. When they cannot, the app suggests another app to pay the first one. Within a month, the ₹5,000 debt balloons into ₹1 Lakh across 20 different apps. This is not lending; this is financial extortion.
                                 </p>
                                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
-                                    At SettleLoans, we have handled over 50,000 cases of loan app fraud. We know the players, we know their tactics, and we know exactly how to use the law to shut them down.
+                                    At SettleLoans, our in-house advocates work on loan app harassment and fraud cases. We know the players, we know their tactics, and we know exactly how to use the law to shut them down.
                                 </p>
                             </div>
                         </section>
@@ -308,7 +273,7 @@ export default function PaydayLoanSettlementPage() {
                                 Ending the Psychological Warfare: Stopping App Harassment
                             </h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                The recovery agents for these apps are trained in 'psychological breakdown.' They use spoofed numbers to call you 200 times a day. They create WhatsApp groups with your contacts. They may even send morphed photos to your family. This is a severe violation of the Right to Privacy (Article 21) and constitutes multiple offenses under the IPC and Information Technology Act.
+                                The recovery agents for these apps are trained in 'psychological breakdown.' They use spoofed numbers to call you 200 times a day. They create WhatsApp groups with your contacts. They may even send morphed photos to your family. This is a severe violation of the Right to Privacy (Article 21) and constitutes multiple offenses under the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC from 1 July 2024, and the Information Technology Act.
                             </p>
                             <div className="bg-[#2E2E2E] text-white p-8 rounded-2xl mb-8">
                                 <h3 className="text-2xl font-bold mb-4">The SettleLoans 'Anti-Harassment' Protocol</h3>
@@ -400,15 +365,15 @@ export default function PaydayLoanSettlementPage() {
                             </p>
                             <div className="grid md:grid-cols-2 gap-8 mb-8 font-bold">
                                 <div className="p-5 border border-red-200 rounded-xl bg-red-50/30">
-                                    <span className="block text-red-800 text-lg mb-2">Section 503/506 IPC</span>
+                                    <span className="block text-red-800 text-lg mb-2">Sections 351(1)/351(2) BNS (formerly Section 503/506 IPC)</span>
                                     <p className="text-xs text-gray-500 font-normal">Criminal Intimidation: Used against agents who threaten to shame you or cause harm.</p>
                                 </div>
                                 <div className="p-5 border border-red-200 rounded-xl bg-red-50/30">
-                                    <span className="block text-red-800 text-lg mb-2">Section 384 IPC</span>
+                                    <span className="block text-red-800 text-lg mb-2">Section 308(2) BNS (formerly Section 384 IPC)</span>
                                     <p className="text-xs text-gray-500 font-normal">Extortion: Used when apps demand money beyond the legal agreement under duress.</p>
                                 </div>
                                 <div className="p-5 border border-red-200 rounded-xl bg-red-50/30">
-                                    <span className="block text-red-800 text-lg mb-2">Section 420 IPC</span>
+                                    <span className="block text-red-800 text-lg mb-2">Section 318(4) BNS (formerly Section 420 IPC)</span>
                                     <p className="text-xs text-gray-500 font-normal">Cheating: Used for apps that mislead you about tenure or interest rates.</p>
                                 </div>
                                 <div className="p-5 border border-red-200 rounded-xl bg-red-50/30">
@@ -467,34 +432,7 @@ export default function PaydayLoanSettlementPage() {
                             </div>
                         </section>
 
-                        <section id="case-studies" className="scroll-mt-32 mb-12">
-                            <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center text-[#E11D48]">Victory Reports: Loan App Victims Freed</h2>
-                            <div className="grid md:grid-cols-2 gap-6 not-prose">
-                                {[
-                                    { name: "Rahul J.", loc: "Delhi", type: "Multiple App Debt", savings: "₹1.4 Lakhs", story: "Took one loan of 5k, ended up with 30 apps and 2L debt. SettleLoans stopped the harassment in 1 day and settled everything for 60k." },
-                                    { name: "Sneha G.", loc: "Mumbai", type: "Contact List Shaming", savings: "Complete Waiver", story: "Agents sent fake FIRs to my boss. SettleLoans' lawyer served a criminal notice to the NBFC. All harassment stopped, and the illegal interest was waived." },
-                                    { name: "Kiran R.", loc: "Hyderabad", type: "7-Day App Scam", savings: "Legal Exoneration", story: "Trapped by a Chinese app. SettleLoans helped file a Cyber E-FIR and protected my data. I didn't have to pay a single rupee to the scammers." },
-                                    { name: "Vikram P.", loc: "Bangalore", type: "Instant Loan Trap", savings: "₹85,000 Saved", story: "High interest was eating my salary. SettleLoans negotiated a principal-only settlement. I am finally debt-free after 6 months of hell." }
-                                ].map((review, i) => (
-                                    <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                                        <div className="flex items-center mb-4">
-                                            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                                                {review.name.charAt(0)}
-                                            </div>
-                                            <div>
-                                                <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                                                <p className="text-xs text-gray-400">{review.loc}</p>
-                                            </div>
-                                            <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                                        </div>
-                                        <div className="mb-4 text-xs font-mono bg-blue-50 p-2 rounded border border-blue-100 uppercase tracking-tighter">
-                                            <span className="block text-blue-700 font-bold">{review.savings}</span>
-                                        </div>
-                                        <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                                    </div>
-                                ))}
-                            </div>
-                        </section>
+                        
 
                         <section id="faqs" className="scroll-mt-32 mb-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Payday Loan Legal Help: Your Questions Answered</h2>
@@ -535,7 +473,7 @@ export default function PaydayLoanSettlementPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Trapped in App Debt?</h3>
-                                    <p className="opacity-90 text-sm">Join 50,000+ Indians we've helped escape predatory loan apps.</p>
+                                    <p className="opacity-90 text-sm">Talk to our in-house advocates about escaping predatory loan apps.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

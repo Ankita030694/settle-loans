@@ -79,7 +79,7 @@ const jsonLdGraph = {
           "@type": "ListItem",
           "position": 2,
           "name": "SBI Personal Loan Settlement",
-          "item": "https://www.settleloans.in/sbi-personal-loan-settlement"
+          "item": "https://www.settleloans.in/loan-settlement/sbi"
         }
       ]
     },
@@ -89,120 +89,14 @@ const jsonLdGraph = {
       "headline": "SBI Personal Loan Settlement: OTS Rules, Rin Samadhan Scheme & Lok Adalat",
       "description": "A comprehensive guide on negotiating One-Time Settlements (OTS) with State Bank of India (SBI) for personal loans and Xpress Credit, navigating PSU Rin Samadhan schemes, SARB branch transfers, and Lok Adalat conciliation.",
       "image": "https://www.settleloans.in/images/infographics/sbi-personal-loan-settlement.jpg",
-      "datePublished": "2026-08-21T14:51:54+05:30",
-      "dateModified": "2026-08-21T14:51:54+05:30",
+      "datePublished": "2026-08-21",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/sbi-personal-loan-settlement#webpage"
       },
-      "author": {
-        "@type": "Person",
-        "name": "Ashish Jhangra",
-        "url": "https://www.settleloans.in/authors/ashish-jhangra"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.settleloans.in/logo/logo.svg"
-        }
-      }
-    },
-    {
-      "@type": "FinancialService",
-      "@id": "https://www.settleloans.in/sbi-personal-loan-settlement#service",
-      "name": "SettleLoans - SBI Personal Loan Settlement & Legal Defense",
-      "description": "Specialized legal and financial talks advisory for settling defaulted State Bank of India (SBI) personal loans, Xpress Credit, and credit cards under PSU compromise frameworks with maximum debt waivers.",
-      "url": "https://www.settleloans.in/sbi-personal-loan-settlement",
-      "image": "https://www.settleloans.in/images/infographics/sbi-personal-loan-settlement.jpg",
-      "telephone": "+91-99999-99999",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Connaught Place",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "postalCode": "110001",
-        "addressCountry": "IN"
-      },
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://www.settleloans.in/#organization",
-        "name": "SettleLoans",
-        "url": "https://www.settleloans.in"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Manoj Kulshrestha"
-          },
-          "datePublished": "2026-06-12",
-          "reviewBody": "I had an SBI Xpress Credit personal loan of ₹9.2 Lakhs that turned into NPA after my business collapsed during supply chain shocks. The local SBI branch sent recovery notices and threatened court litigation. SettleLoans stepped in, represented my hardship at the Stressed Assets Recovery Branch (SARB), and structured an OTS under the SBI Rin Samadhan framework for ₹4.1 Lakhs. Received the official stamped sanction letter from the Assistant General Manager and zero dues certificate within 30 days.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Sangeeta Rawat"
-          },
-          "datePublished": "2026-07-15",
-          "reviewBody": "After defaulting for 8 months on my SBI personal loan due to critical medical expenses, SBI issued a notice under Section 25 of the Payment and Settlement Systems Act for NACH dishonor. SettleLoans filed a formal legal response, coordinated our file transfer to the National Lok Adalat session, and secured a court-decreed compromise settlement with a 55% haircut. Transparent and ethical advocates.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Prashant Bhattacharya"
-          },
-          "datePublished": "2026-05-28",
-          "reviewBody": "SBI had started automatic lien sweeps on my savings account under Section 171 of the Contract Act. SettleLoans immediately protected my statutory rights, guided me through the separation of operational accounts, and negotiated directly with the SBI Regional Settlement Committee. We settled my ₹6.8 Lakhs loan for ₹2.9 Lakhs paid in two structured tranches directly into the loan account.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Deepak Venkataraman"
-          },
-          "datePublished": "2026-08-04",
-          "reviewBody": "Public sector bank settlements can be very bureaucratic because SBI managers fear vigilance scrutiny. SettleLoans understood the exact committee approval hierarchy and board-approved compromise guidelines. They prepared our hardship dossier impeccably, ensuring the sanction was processed smoothly without any recovery agent friction.",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        }
-      ]
+      "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
+      "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     },
     {
       "@type": "FAQPage",
@@ -285,26 +179,12 @@ const jsonLdGraph = {
           "name": "How long does SBI take to issue the No Dues Certificate (NDC) after settlement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "under RBI Circular RBI/2023-24/60, all regulated lenders including State Bank of India are legally mandated to complete full account closure and issue an official No Dues Certificate (NDC) / Loan Closure Certificate within 30 calendar days of receiving the final settlement tranche. If SBI fails to issue the certificate or update credit bureau records within 30 days due to internal operational lapses, the bank is legally liable to pay statutory relief of ₹5,000 per day of delay directly to the borrower."
+            "text": "There is no RBI-mandated timeline for issuing a No Dues Certificate (NDC) or Loan Closure Certificate on an unsecured personal loan. RBI Circular RBI/2023-24/60 covers the return of property documents on secured loans, not NDCs. Insist on a written settlement letter, ask State Bank of India for the NDC in writing after the final payment, and check your credit report to confirm closure."
           }
         }
       ]
     },
-    {
-      "@type": "Organization",
-      "@id": "https://www.settleloans.in/#organization",
-      "name": "SettleLoans",
-      "url": "https://www.settleloans.in",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.settleloans.in/logo/logo.svg"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/settleloans",
-        "https://twitter.com/settleloans",
-        "https://www.facebook.com/settleloans"
-      ]
-    }
+    { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
   ]
 };
 

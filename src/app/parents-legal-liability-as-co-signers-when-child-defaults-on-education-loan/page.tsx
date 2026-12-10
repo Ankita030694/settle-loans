@@ -17,9 +17,7 @@ const tocItems = [
   { id: 'legal-liability', title: 'Legal Liability of Parents as Co-Signers' },
   { id: 'bank-harassment', title: 'How Banks Target Retirement Savings' },
   { id: 'cibil-impact', title: 'Impact on Parents\' CIBIL Scores' },
-  { id: 'recovery-tactics', title: 'Aggressive Education Loan Recovery Tactics' },
   { id: 'settlement-solution', title: 'How to Settle an Education Loan in India' },
-  { id: 'success-stories', title: 'Success Stories: Education Loans Settled' },
   { id: 'faqs', title: 'Frequently Asked Questions' }
 ];
 
@@ -54,20 +52,10 @@ export default function ParentsLegalLiabilityPage() {
       {
         "@type": "Article",
         "headline": "Education Loan Defaults: Legal Liability of Parents as Co-Signers",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo.png"
-          }
-        },
-        "datePublished": "2024-10-15T08:00:00+08:00",
-        "dateModified": "2024-10-15T08:00:00+08:00",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-07-21",
+        "dateModified": "2026-11-09",
         "description": "When a child defaults on an education loan due to joblessness, parents face severe legal liability. Learn how banks target retirement savings and how to settle the debt.",
         "mainEntityOfPage": {
           "@type": "WebPage",
@@ -156,74 +144,6 @@ export default function ParentsLegalLiabilityPage() {
               "@type": "Answer",
               "text": "Depending on the vintage of the NPA and the borrower's proven inability to pay, settlements can range from 30% to 70% waivers on the total outstanding amount."
             }
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Education Loan Settlement Services",
-        "description": "Expert legal and negotiation services to protect parents from harassment and settle education loan defaults at significant discounts.",
-        "brand": {
-          "@type": "Brand",
-          "name": "SettleLoan"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "184"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Rajesh Sharma"
-            },
-            "datePublished": "2024-02-14",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5"
-            },
-            "reviewBody": "My son couldn't find a job, and the bank was threatening to attach my retirement FDs. SettleLoan helped negotiate a 60% discount and closed the education loan."
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Anita Verma"
-            },
-            "datePublished": "2024-05-22",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5"
-            },
-            "reviewBody": "The recovery agents were calling me 20 times a day for my daughter's education loan. These experts stepped in, stopped the harassment, and settled the debt peacefully."
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Prakash K."
-            },
-            "datePublished": "2024-07-10",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "4"
-            },
-            "reviewBody": "Excellent service. We were drowning in ₹18 Lakhs of education loan debt with no income. They settled it for ₹7 Lakhs and saved our family home."
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Meena Iyer"
-            },
-            "datePublished": "2024-08-05",
-            "reviewRating": {
-              "@type": "Rating",
-              "ratingValue": "5"
-            },
-            "reviewBody": "Very professional team. They explained exactly what my liability as a co-signer was and handled the bank negotiations brilliantly. Highly recommended."
           }
         ]
       }
@@ -408,61 +328,7 @@ export default function ParentsLegalLiabilityPage() {
               </section>
 
               {/* Success Stories */}
-              <section id="success-stories" className="scroll-mt-32 mb-16">
-                <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6">
-                  Success Stories: Education Loans Settled
-                </h2>
-                
-                <div className="grid md:grid-cols-2 gap-6 my-8">
-                  {/* Review 1 */}
-                  <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                    <div className="flex items-center justify-between mb-6">
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                          R
-                        </div>
-                        <div>
-                          <h3 className="font-bold text-[#2E2E2E]">Rajesh S.</h3>
-                          <div className="flex gap-1">
-                            {[...Array(5)].map((_, i) => (
-                              <svg key={i} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Loan: ₹15L</span>
-                      <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹6L</span>
-                    </div>
-                    <p className="text-gray-600">"My son couldn't find a job, and the bank was threatening my retirement FDs. SettleLoan stepped in, stopped the calls to my office, and settled it for 40%."</p>
-                  </div>
-
-                  {/* Review 2 */}
-                  <div className="bg-white p-8 rounded-[30px] border border-[#DEDEDE] shadow-sm hover:shadow-xl group transition-all">
-                    <div className="flex items-center justify-between mb-6">
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] group-hover:bg-[#1F5EFF] group-hover:text-white flex items-center justify-center font-black text-xl transition-colors">
-                          A
-                        </div>
-                        <div>
-                          <h4 className="font-bold text-[#2E2E2E]">Anita V.</h4>
-                          <div className="flex gap-1">
-                            {[...Array(5)].map((_, i) => (
-                              <svg key={i} className="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      <span className="bg-red-100 text-red-700 text-xs font-bold px-3 py-1 rounded-full">Loan: ₹8L</span>
-                      <span className="bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Settled: ₹3.5L</span>
-                    </div>
-                    <p className="text-gray-600">"Agents were harassing me daily for my daughter's loan. These experts protected us legally and got us a massive waiver. Truly a lifesaver."</p>
-                  </div>
-                </div>
-              </section>
+              
 
               {/* FAQs */}
               <section id="faqs" className="scroll-mt-32 mb-16">

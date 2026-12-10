@@ -47,48 +47,11 @@ export default function AuctionNoticeChallengePage() {
         "@id": "https://www.settleloans.in/auction-notice-challenge#article",
         "headline": "Auction Notice Challenge: How to Stop a Bank Auction Legally",
         "description": "Discover the procedural lapses and legal grounds to challenge a bank auction notice under the SARFAESI Act and save your property from being sold.",
-        "author": {
-          "@type": "Organization",
-          "name": "SettleLoans Legal Research Team"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "SettleLoans",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.settleloans.in/logo/logo.svg"
-          }
-        },
-        "datePublished": "2024-03-24",
-        "dateModified": "2024-03-24",
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
+        "datePublished": "2026-04-02",
+        "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/auction-notice-challenge#webpage" }
-      },
-      {
-        "@type": "Product",
-        "@id": "https://www.settleloans.in/auction-notice-challenge#product",
-        "name": "Auction Notice Legal Support Information",
-        "description": "Expert advice and strategic guidance on challenging SARFAESI auction notices.",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "1940"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh V." },
-            "datePublished": "2024-02-15",
-            "reviewBody": "SettleLoans was my last hope. The auction was just 5 days away. Their team found an error in the newspaper publication and got us a stay from the DRT. Absolutely life saving.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Deepika S." },
-            "datePublished": "2024-03-10",
-            "reviewBody": "The bank was trying to sell our ancestral property for half its value. SettleLoans helped us challenge the reserve price and eventually we settled for a fair amount.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -246,7 +209,6 @@ export default function AuctionNoticeChallengePage() {
                 { id: "obtaining-a-stay", title: "How to Get a Stay Order" },
                 { id: "landmark-judgments", title: "Landmark Court Rulings" },
                 { id: "ots-as-leverage", title: "Settlement as Leverage" },
-                { id: "success-stories", title: "Real Success Stories" },
                 { id: "defective-service", title: "Service of Notice Errors" },
                 { id: "physical-possession-link", title: "Link to Physical Possession" },
                 { id: "protection-strategies", title: "Long Term Protection" },
@@ -555,58 +517,7 @@ export default function AuctionNoticeChallengePage() {
               </p>
             </section>
 
-            <section id="success-stories" className="scroll-mt-32 mb-12">
-              <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8 text-center">Real Stories of Property Protection</h2>
-              <div className="grid md:grid-cols-2 gap-6 not-prose">
-                {[
-                  {
-                    name: "Vikram S.",
-                    loc: "Ahmedabad",
-                    type: "Residential Auction",
-                    outcome: "Stay Granted - Stay Order from DRT",
-                    story: "The bank had sets the auction for our home just 5 days away. SettleLoans found that the bank hadn't published the notice in a Gujarati newspaper as required. The DRT granted an immediate stay, and eventually, we settled the loan through an OTS."
-                  },
-                  {
-                    name: "Priya M.",
-                    loc: "Chennai",
-                    type: "Commercial Shop",
-                    outcome: "Valuation Challenged - Price Reset",
-                    story: "Our shop was worth 2 Crores but the bank set the reserve price at 1.1 Crores. SettleLoans helped us challenge the valuation report in court. The judge agreed with us and forced the bank to conduct a new valuation, giving us the time we needed to refinance."
-                  },
-                  {
-                    name: "Rajesh K.",
-                    loc: "Delhi",
-                    type: "Industrial Plot",
-                    outcome: "Rule 8(6) Violation Win",
-                    story: "The bank served the 30 day notice and published the ad on the same day. This was a clear violation. SettleLoans pointed this out in the DRT and the entire auction was set aside with costs against the bank. We are forever grateful."
-                  },
-                  {
-                    name: "Sunita D.",
-                    loc: "Pune",
-                    type: "Ancestral Home",
-                    outcome: "Right of Redemption Success",
-                    story: "We were ready to pay but the bank was rushing the auction to favor a specific bidder. SettleLoans helped us exercise our Right of Redemption under Section 13(8). We deposited the funds before publication and saved our legacy."
-                  }
-                ].map((review, i) => (
-                  <div key={i} className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                    <div className="flex items-center mb-4">
-                      <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3">
-                        {review.name.charAt(0)}
-                      </div>
-                      <div>
-                        <h3 className="font-bold text-[#2E2E2E]">{review.name}</h3>
-                        <p className="text-xs text-gray-400">{review.loc}</p>
-                      </div>
-                      <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                    </div>
-                    <div className="mb-4 text-xs font-mono bg-green-50 p-2 rounded border border-green-100 uppercase tracking-tighter">
-                      <span className="block text-green-700 font-bold">{review.outcome}</span>
-                    </div>
-                    <p className="text-sm text-gray-600 italic leading-relaxed">"{review.story}"</p>
-                  </div>
-                ))}
-              </div>
-            </section>
+            
 
             <section id="defective-service" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight">
@@ -661,7 +572,7 @@ export default function AuctionNoticeChallengePage() {
                 </p>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                Take a deep breath. The sun will rise tomorrow, and with the right legal strategy, yours will be a morning of hope, not fear. We have stood by 20,000+ borrowers, and we are ready to stand by you.
+                Take a deep breath. The sun will rise tomorrow, and with the right legal strategy, yours will be a morning of hope, not fear. We stand by borrowers facing auction notices, and we are ready to stand by you.
               </p>
             </section>
 
@@ -696,32 +607,7 @@ export default function AuctionNoticeChallengePage() {
             </section>
  
              {/* Review Snippets */}
-             <section id="recent-success" className="scroll-mt-32 mb-16">
-               <h3 className="text-xs font-black uppercase tracking-wider text-[#747474] mb-8 border-b border-[#DEDEDE] pb-2 text-center">Direct Impact: Recent Success Snippets</h3>
-               <div className="grid md:grid-cols-2 gap-4">
-                 {[
-                   { name: "RAKESH V.", loc: "KOLKATA", outcome: "Auction Stopped", story: "The bank auction was stopped just 48 hours before the hammer fell. SettleLoans is incredible." },
-                   { name: "SUMIT G.", loc: "MUMBAI", outcome: "Price Challenged", story: "Challenged the reserve price and saved my shop from being sold for pennies. Truly professional." }
-                 ].map((review, i) => (
-                   <div key={i} className="bg-white p-5 rounded-xl border border-[#DEDEDE] shadow-sm hover:shadow-md transition-all">
-                     <div className="flex items-center mb-3">
-                       <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center font-bold text-blue-600 mr-3 text-sm">
-                         {review.name.charAt(0)}
-                       </div>
-                       <div>
-                         <h4 className="font-bold text-[#2E2E2E] text-sm">{review.name}</h4>
-                         <p className="text-xs text-gray-400">{review.loc}</p>
-                       </div>
-                       <div className="ml-auto text-yellow-400 text-sm">★★★★★</div>
-                     </div>
-                     <div className="mb-2 text-[10px] font-mono bg-green-50 p-1.5 rounded border border-green-100 uppercase tracking-tighter inline-block">
-                       <span className="text-green-700 font-bold">{review.outcome}</span>
-                     </div>
-                     <p className="text-sm text-gray-600 italic leading-relaxed font-medium">"{review.story}"</p>
-                   </div>
-                 ))}
-               </div>
-             </section>
+             
 
             <div className="mt-16 pt-8 border-t border-gray-200 text-center">
               <p className="text-gray-400 text-sm italic">Disclaimer: The content on this page is for informational and educational purposes only and does not constitute legal advice. SARFAESI matters are highly time-sensitive and technical. Always consult with a qualified legal professional immediately upon receiving any notice from your lender.</p>
@@ -732,7 +618,7 @@ export default function AuctionNoticeChallengePage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Auction Deadline Approaching?</h3>
-                  <p className="opacity-90 text-sm">Join the 18,000+ Indians we've helped secure their property rights and financial peace.</p>
+                  <p className="opacity-90 text-sm">Get help to secure your property rights and financial peace.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">
