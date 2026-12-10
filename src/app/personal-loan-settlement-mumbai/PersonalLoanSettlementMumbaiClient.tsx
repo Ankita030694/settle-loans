@@ -834,13 +834,13 @@ export default function PersonalLoanSettlementMumbaiClient() {
                   Section 138 Cheque Bounce Defense
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-services"
+                  href="/services/personal-loan-settlement"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Services
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-company"
+                  href="/services/personal-loan-settlement"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Best Debt Settlement Companies

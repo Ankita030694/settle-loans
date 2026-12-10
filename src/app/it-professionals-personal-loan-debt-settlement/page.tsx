@@ -232,7 +232,7 @@ export default function ITProfessionalsLoanSettlementPage() {
     { id: 'infographic-tech-resolution-framework', title: '5. Visual Tech Resolution Blueprint' },
     { id: 'nach-bounce-section-25-defense', title: '6. NACH Bounce Defense & Magistrate Courts' },
     { id: 'digital-advocate-negotiation-roadmap', title: '7. Digital Advocate Negotiation Roadmap' },
-    { id: 'sanction-letter-audit-ndc-compliance', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-compliance', title: '8. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-recovery-bgv-screening-guide', title: '9. CIBIL Rebuilding & Tech BGV Protection' },
     { id: 'comparative-resolution-matrix', title: '10. Comparative Resolution Matrix' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -608,19 +608,7 @@ export default function ITProfessionalsLoanSettlementPage() {
                 Every month an unsecured tech loan lingers as an active NPA, the bank incurs substantial ongoing financial burdens: capital lock-in, negative risk-weighted asset (RWA) scoring, external advocate fees, court litigation expenses, and administrative overhead. To resolve these stressed assets efficiently, bank Credit Committees evaluate settlement proposals through the Net Present Value (NPV) recovery formula:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future legal recoveries, r is the bank&apos;s hurdle discount rate, and deductions account for 3–5 years of court friction, advocate fees across City Civil Courts, and capital locked in mandatory NPA balance-sheet provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 When a borrower&apos;s advocate presents a documented, verified hardship dossier demonstrating permanent income reduction or job loss, the bank&apos;s algorithmic NPV of litigation drops significantly below 40% of the loan value. Consequently, an immediate lump-sum One-Time Settlement (OTS) paying 35% to 55% of core dues yields a superior economic return for the bank, prompting credit committees to approve substantial debt haircuts.

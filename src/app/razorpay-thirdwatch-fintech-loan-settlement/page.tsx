@@ -531,19 +531,7 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
                 Because merchant cash advances and revenue-based lines are completely unsecured—possessing zero underlying mortgage real estate, hypothecated plant machinery, or liquid pledges—the lender faces acute downside risk upon borrower default. The NBFC&apos;s Stressed Assets Committee must mathematically evaluate any compromise settlement offer against the projected Net Present Value (NPV) of prolonged legal litigation.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 When legal counsel submits a well-documented commercial hardship petition demonstrating severe revenue contraction, depleted cash reserves, and unviable unit economics, the NBFC recognizes that pursuing civil execution across multi-year court timelines will yield negligible returns after accounting for legal retainers and capital provisioning costs. Under these financial constraints, an upfront lump-sum settlement offers the lender immediate balance-sheet recovery and capital write-back, unlocking substantial debt haircuts.
@@ -814,14 +802,14 @@ export default function RazorpayThirdwatchFintechLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Forensic Audit of Sanction Letters &amp; ₹0 NDC Mandate
+                Forensic Audit of Sanction Letters &amp; No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Borrowers must beware of collection agents issuing unauthorized settlement letters. Funds paid against unverified offers are often credited toward penal interest rather than core principal.

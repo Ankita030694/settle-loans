@@ -51,8 +51,8 @@ export default function CheckLoanStatusPANPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-07-24",
-        "dateModified": "2026-10-27",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-check-loan-status-using-pan-card#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-check-loan-status-using-pan-card#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -142,6 +142,7 @@ export default function CheckLoanStatusPANPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               How to Check Loan Status Using <span className="text-[#1F5EFF]">PAN Card</span>
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Are there fake loans running on your PAN card without your knowledge? Learn how to instantly check every active loan tied to your name.
             </p>
@@ -480,7 +481,7 @@ export default function CheckLoanStatusPANPage() {
                 </div>
                 <ul className="space-y-3">
                   <li>
-                    <Link href="/how-to-improve-cibil-score" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/credit-score-improvement" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Improve Your CIBIL Score
                     </Link>

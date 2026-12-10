@@ -452,18 +452,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
               </p>
 
               {/* Recovery Valuation Benchmark Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 The introduction of the ₹100 daily penalty recalibrates this institutional equation. While a single borrower&apos;s daily compensation of ₹100 may appear modest, systemic delays affecting hundreds of settled accounts expose the bank to cumulative multi-lakh penalties and immediate supervisory audits by the RBI Department of Supervision. Furthermore, under RBI consumer protection regulations, banks must disclose unrectified ombudsman complaints in their annual report notes on accounts. Consequently, when a borrower serves an advocate-backed notice invoking the 30-day compensation rule, the bank&apos;s legal and compliance officers mandate expedited bureau tape adjustments to avoid formal regulatory censure.

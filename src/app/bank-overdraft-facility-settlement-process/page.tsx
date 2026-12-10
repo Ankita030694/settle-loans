@@ -218,7 +218,7 @@ const tocItems = [
   { id: 'overdraft-settlement-visual-roadmap', title: '5. Overdraft Facility Settlement Visual Roadmap' },
   { id: 'advocate-led-negotiation-strategy-ots', title: '6. Strategic Legal Defense & Converting Irregular OD to OTS' },
   { id: 'sanction-letter-forensics-legal-finality', title: '7. Forensic Checklist for Watertight OD Sanction Letters' },
-  { id: 'remittance-rbi-ndc-mandate-cibil-recovery', title: '8. Settlement Remittance, RBI ₹0 NDC Mandate & CIBIL Recovery' },
+  { id: 'remittance-rbi-ndc-mandate-cibil-recovery', title: '8. Settlement Remittance, No Dues Certificate & CIBIL Recovery' },
   { id: 'overdraft-resolution-comparative-matrix', title: '9. Overdraft Resolution Comparative Strategy Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Overdraft Resolution' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -567,19 +567,7 @@ export default function BankOverdraftFacilitySettlementPage() {
                 Because clean unsecured overdrafts require an aggressive <strong>100% capital provisioning</strong> once classified in the Doubtful category, every month the account remains unrecovered drains bank capital. When deciding whether to litigate through DRT/Civil Courts or sanction a compromise One-Time Settlement, the bank&apos;s Stressed Asset Management Group (SAMG) applies the <strong>Net Present Value (NPV) Valuation Formula</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Overdraft Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t represents estimated recoveries over time, and r is the bank&apos;s cost of capital discount rate. Deductions account for 3 to 5 years of court delays and advocate retainers. They also factor in court fees, execution friction, and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When experienced debt advocates present an immediate cash settlement backed by audited hardship proof, the bank&apos;s financial model responds favorably. Recovering 40% to 55% of the principal today yields a higher Net Present Value than chasing an unsecured borrower through 4 years of contested litigation.
@@ -729,10 +717,10 @@ export default function BankOverdraftFacilitySettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, RBI NDC Mandate & CIBIL Recovery */}
+            {/* Section 8: Remittance, No Dues Certificate & CIBIL Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil-recovery" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Settlement Remittance, RBI ₹0 NDC Mandate &amp; CIBIL Recovery
+                8. Settlement Remittance, No Dues Certificate &amp; CIBIL Recovery
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Executing the financial settlement by remitting the agreed compromised amount represents a major victory. However, the debt resolution process is complete only when the account is legally closed and credit bureau records reflect zero outstanding liability.</p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

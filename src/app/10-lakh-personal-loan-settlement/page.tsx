@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import TenLakhPersonalLoanSettlementClient from './TenLakhPersonalLoanSettlementClient';
 
 export const metadata: Metadata = {
-  title: 'How to Settle 10 Lakh Personal Loan: Legal Notice Defense & 40-50% Haircut (2026)',
+  title: 'How to Settle 10 Lakh Personal Loan: Legal Notice Defense (2026)',
   description: 'Complete legal guide to 10 Lakh personal loan settlement in India. Handle Section 138 notices, stop harassment, and negotiate a settlement based on your case.',
   keywords: [
     '10 lakh loan settlement process',
@@ -90,7 +90,7 @@ const jsonLdGraph = {
       "description": "A comprehensive strategic guide on resolving a ₹10 Lakh personal loan default in India, managing aggressive collection agency escalation, replying to statutory legal notices under Section 25 PSSA and Section 138 NI Act, and securing a formal bank OTS sanction letter.",
       "image": "https://www.settleloans.in/images/infographics/10-lakh-personal-loan-settlement.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/10-lakh-personal-loan-settlement#webpage"

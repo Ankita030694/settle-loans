@@ -93,7 +93,7 @@ const jsonLdGraph = {
       "description": "An exhaustive, authoritative comparison between taking a debt consolidation loan and negotiating One-Time Settlements (OTS) across multiple personal loans and credit cards in India. Evaluates eligibility barriers, total repayment cash outgo, CIBIL reporting codes, RBI regulatory frameworks, and long-term credit recovery.",
       "image": "https://www.settleloans.in/images/infographics/loan-settlement-vs-debt-consolidation.jpg",
       "datePublished": "2026-08-20",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement-vs-debt-consolidation#webpage"

@@ -133,7 +133,7 @@ export default function KotakPersonalLoanEmiBounceChargesPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/kotak-personal-loan-emi-bounce-charges"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -252,6 +252,7 @@ export default function KotakPersonalLoanEmiBounceChargesPage() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               Kotak Mahindra Bank Personal Loan EMI &amp; NACH Bounce Charges
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Complete salaried guide to Kotak Mahindra Bank&apos;s Rs. 750 (tax-inclusive) EMI dishonour fee, 8% p.a. overdue penal charges, 2nd-and-5th due date payroll collisions, and legal settlement options when debt turns unmanageable.
             </p>

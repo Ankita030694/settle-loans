@@ -591,19 +591,7 @@ export default function CanBankDebitCurrentAccountPage() {
                 When a loan reaches Doubtful status, the bank writes off 100% of the capital. Freezing unrelated accounts is a fast attempt by branch teams to recover funds. When legal counsel challenges the freeze, bank committees evaluate the <strong>Net Present Value (NPV) of Recovery</strong> to choose between court fights and settlements:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  C_t shows expected recovery cash flow. r is the discount rate. Deductions cover court costs, lawyer fees. And regulatory fines.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Fighting an illegal account freeze in court costs banks time and money. Lenders prefer taking 35% to 55% quick cash recovery through a One-Time Settlement rather than facing regulatory fines.
@@ -734,7 +722,7 @@ export default function CanBankDebitCurrentAccountPage() {
               </div>
             </section>
 
-            {/* Section 8: Forensic Sanction Verification & ₹0 NDC Mandate */}
+            {/* Section 8: Forensic Sanction Verification & No Dues Certificate */}
             <section id="sanction-letter-forensics-ndc-compliance" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics &amp; RBI ₹0 NDC</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

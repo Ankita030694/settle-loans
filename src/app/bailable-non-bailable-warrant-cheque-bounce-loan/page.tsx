@@ -918,7 +918,7 @@ export default function BailableNonBailableWarrantChequeBounceLoanPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-white border border-slate-200 rounded-xl hover:border-blue-300 hover:text-[#1F5EFF] transition-all flex items-center justify-between shadow-sm sm:col-span-2"
                 >
-                  <span className="font-semibold text-slate-800">RBI Master Circular (Responsible Lending Conduct – Release of Documents &amp; NDC Mandate)</span>
+                  <span className="font-semibold text-slate-800">RBI Master Circular (Responsible Lending Conduct – Release of Documents &amp; No Dues Certificate)</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                 </a>
               </div>

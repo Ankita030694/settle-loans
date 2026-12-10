@@ -121,7 +121,7 @@ const jsonLdGraph = {
       "description": "An exhaustive statutory and financial comparative analysis detailing the procedural, regulatory, credit bureau, and tax distinctions between early loan foreclosure, part-prepayment, and one-time debt settlement across Indian banks and NBFCs.",
       "image": "https://www.settleloans.in/images/infographics/loan-foreclosure-vs-prepayment-vs-settlement.jpg",
       "datePublished": "2026-08-31",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-foreclosure-vs-prepayment-vs-settlement#webpage"
@@ -516,19 +516,7 @@ export default function LoanForeclosureVsPrepaymentVsSettlementPage() {
                 The choice to foreclose, prepay, or settle depends on recovery math. Banks review settlement offers using the <strong>Net Present Value of Legal Recovery</strong> formula:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation_Costs - Regulatory_Provisioning_Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is the estimated future recovery over time t. And r is the discount rate. Banks deduct 3 to 7 years of court delays, advocate fees. And locked capital under RBI NPA reserves rules (15% to 100%).
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 If your lump-sum settlement offer is higher than net court recovery, the bank committee will accept the deal.

@@ -561,19 +561,7 @@ export default function Page() {
                   Bank Settlement Committees in Meerut and Ghaziabad review OTS offers using Net Present Value (NPV) models. Court battles in Uttar Pradesh take 4 to 7 years. They cost banks high legal fees and lock up capital in NPA reserves.
                 </p>
 
-                {/* Formula Container Box */}
-                <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                  <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                    <Calculator className="w-4 h-4" />
-                    <span>Recovery Valuation Benchmark</span>
-                  </div>
-                  <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                    NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                  </div>
-                  <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                    Where C_t is estimated recovery, r is discount rate. And deductions cover legal fees and locked capital.
-                  </p>
-                </div>
+                
 
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                   A one-time cash settlement frees up bank capital and ends court risks. This allows bank committees to grant <strong>principal waivers</strong> and penal interest relief to distressed borrowers; the amount depends on the case.

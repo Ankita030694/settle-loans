@@ -33,7 +33,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Personal Loan Settlement in Bhopal | SettleLoans',
-  description: 'Learn how to settle personal loans legally in Bhopal. Stop bank recovery harassment and resolve debt with up to 60% OTS waiver via SettleLoans.',
+  description: 'Learn how to settle personal loans legally in Bhopal. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
   keywords: [
     'personal loan settlement advocates in bhopal',
     'loan settlement lawyer bhopal',
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Personal Loan Settlement Advocates in Bhopal: Settle Debt (2026)',
-    description: 'Learn how to settle personal loans legally in Bhopal. Stop bank recovery harassment and resolve debt with up to 60% OTS waiver via SettleLoans.',
+    description: 'Learn how to settle personal loans legally in Bhopal. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-bhopal',
     siteName: 'SettleLoans',
     images: [
@@ -563,19 +563,7 @@ export default function PersonalLoanSettlementBhopalPage() {
                 Under RBI Master Direction DOR.STR.REC.20/21.04.048/2023-24, banks maintain compromise policies. Personal loans have no collateral to seize under SARFAESI. Banks use Net Present Value (NPV) math to evaluate settlement offers:
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected recovery and r is discount rate. Deductions cover 3 to 5 years of legal costs and locked NPA funds.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Our advocates prove that long court trials cost banks money. A fast cash settlement gives banks higher net value. This helps win large principal waivers.
@@ -809,7 +797,7 @@ export default function PersonalLoanSettlementBhopalPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

@@ -73,7 +73,7 @@ export default function EmiPaymentAfterDueDatePage() {
         },
         "mainEntityOfPage": "https://www.settleloans.in/emi-payment-after-due-date-charges-and-solutions",
         "articleSection": "Personal Finance",
-        "keywords": ["late payment penalty personal loan", "waive off late payment charges", "EMI paid after due date CIBIL"]
+        "keywords": ["late payment penalty personal loan", "waive off late payment charges", "EMI paid after due date CIBIL"], "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-07-25", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -178,6 +178,7 @@ export default function EmiPaymentAfterDueDatePage() {
               EMI Payment After Due Date: <br />
               <span className="text-[#1F5EFF]">Charges and Solutions</span>
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Paying your EMI a few days late? Beware of the hidden 'Penal Interest' trap. Learn how to request a penalty waiver from your bank manager.
             </p>

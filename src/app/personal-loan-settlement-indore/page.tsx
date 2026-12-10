@@ -584,19 +584,7 @@ export default function PersonalLoanSettlementIndorePage() {
                 Because unsecured personal loans, credit card balances, and clean business credit lines have no underlying physical collateral (such as real estate or machinery) that can be seized under the SARFAESI Act, a bank must evaluate whether an immediate lump-sum settlement offer yields a superior economic return compared to initiating prolonged civil court litigation in Indore courts.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 When legal counsel demonstrates that legal recovery through civil courts would require 3 to 5 years of litigation retainers, judicial court fees, advocate appearance expenses, and ongoing balance-sheet capital lock-in, the bank&apos;s internal financial model proves that accepting a 45% to 65% cash settlement immediately delivers higher net present value than pursuing an insolvent borrower.
@@ -845,14 +833,14 @@ export default function PersonalLoanSettlementIndorePage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Forensics &amp; NDC Mandate</span>
+                <span>9. Sanction Letter Forensics &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Forensic Verification of Settlement Sanction Letters &amp; Enforcing the ₹0 NDC Mandate
+                Forensic Verification of Settlement Sanction Letters &amp; Enforcing the No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A major hazard encountered by distressed borrowers in Indore involves unauthorized recovery agents issuing fake or fraudulent settlement letters. Third-party agents under pressure to meet monthly targets frequently produce unverified letters or accept verbal assurances, crediting payments as partial recoveries against late fees while leaving the default active and compounding.

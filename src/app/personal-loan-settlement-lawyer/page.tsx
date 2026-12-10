@@ -46,7 +46,7 @@ export default function PersonalLoanSettlementLawyerPage() {
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://www.settleloans.in/personal-loan-settlement-lawyer"
-    }
+    }, "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-08-17", "dateModified": "2026-12-10"
   };
 
   return (

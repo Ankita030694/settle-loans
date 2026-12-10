@@ -52,7 +52,7 @@ export default function DebtConsolidationLoanPage() {
         "@id": "https://www.settleloans.in/debt-consolidation-loan-clear-multiple-overdue-emis/#article",
         "headline": "Debt Consolidation Loan to Clear Multiple Overdue EMIs",
         "description": "Learn how to use a personal loan consolidation strategy to clear multiple overdue EMIs and restructure your debt in India.",
-        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "image": "https://www.settleloans.in/og-image.jpg", "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "datePublished": "2026-07-25", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -127,6 +127,7 @@ export default function DebtConsolidationLoanPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Debt Consolidation Loan to <span className="text-[#1F5EFF]">Clear Multiple Overdue EMIs</span>
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Drowning in 5 different personal loans and credit cards? Find out if a Debt Consolidation Loan is the lifeline you need to clear your overdue EMIs and save your CIBIL score.
             </p>
@@ -596,7 +597,7 @@ export default function DebtConsolidationLoanPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/how-to-improve-cibil-score" className="text-gray-700 hover:text-[#1F5EFF] font-semibold text-sm flex items-center group transition-colors">
+                  <Link href="/credit-score-improvement" className="text-gray-700 hover:text-[#1F5EFF] font-semibold text-sm flex items-center group transition-colors">
                     <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                     CIBIL Score Repair Guide
                   </Link>

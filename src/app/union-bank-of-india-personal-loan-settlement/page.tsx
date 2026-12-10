@@ -233,7 +233,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
     { id: 'ubi-ots-policy-npv-recovery-formula', title: '6. OTS Policy & NPV Recovery Valuation Formula' },
     { id: 'samb-settlement-roadmap-rcc-hierarchy', title: '7. Step-by-Step SAMB Roadmap & RCC Hierarchy' },
     { id: 'lok-adalat-judicial-compromise', title: '8. Special Lok Adalat OTS & Judicial Compromise' },
-    { id: 'sanction-letter-forensics-ndc-cibil', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc-cibil', title: '9. Sanction Letter Forensics & No Dues Certificate' },
     { id: 'comparative-matrix-professional-advocacy', title: '10. Comparative Matrix & Legal Representation' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
   ];
@@ -563,19 +563,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                 Union Bank settles loans using Net Present Value (NPV). SAMB officers weigh fast cash against slow court trials. Quick cash is worth more than long trials:
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t means cash recovered over time. The letter r is the discount rate. The formula cuts out legal costs and bad loan provisions.
-                </p>
-              </div>
+              
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-5">
                 <div className="border border-blue-200 bg-blue-50/50 rounded-xl p-4">
@@ -670,7 +658,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
                 <FileCheck className="w-4 h-4" />
                 <span>9. Sanction Letter Forensics, No Dues Certificate &amp; CIBIL Trajectory</span>
               </div>
-              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Verifying Bank Letterhead Sanctions, ₹0 NDC Mandate, and</h2>
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Verifying Bank Letterhead Sanctions, No Dues Certificate, and</h2>
               
               <div className="border border-slate-200 rounded-xl p-4 bg-white shadow-sm my-5 space-y-2.5">
                 <h3 className="font-bold text-slate-900 text-xs uppercase tracking-wider text-[#1F5EFF]">

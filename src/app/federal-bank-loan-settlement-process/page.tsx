@@ -610,19 +610,7 @@ export default function FederalBankLoanSettlementPage() {
                 For Sub-Standard loans, the bank takes heavy loss provisions. DRT court cases take 3 to 7 years. SAMD teams prefer quick cash via OTS. Long court trials take years.
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Federal Bank Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Court Fees - Provision Cost
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  C_t is future recovery. r is the discount rate. Deductions cover court fees and capital provisions.
-                </p>
-              </div>
+              
             </section>
 
             {/* Section 5: Infographic Banner */}
@@ -823,7 +811,7 @@ export default function FederalBankLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-guarantee" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

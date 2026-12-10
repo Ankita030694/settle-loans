@@ -580,19 +580,7 @@ export default function CasheLoanSettlementProcessPage() {
                 When an unsecured digital loan defaults, Bhanix Finance faces substantial operational frictions: recurring advocate retainers, court filing fees in distant jurisdictions, third-party collection agency commissions (often 15% to 25% of recovered amounts), and mandatory capital provisioning that prevents the NBFC from deploying funds into profitable new lending. The mathematical model governing this institutional calculation is structured as follows:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>NBFC Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries, r denotes the NBFC discount rate, and deductions incorporate 3–5 years of judicial delays, advocate fees, collection agency commissions, and regulatory capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 By presenting a rigorously documented hardship dossier establishing that the borrower has zero unencumbered disposable assets and that settlement funds are being mobilized from external third-party family support, legal counsel demonstrates to Bhanix Finance that an immediate lump-sum settlement of 35% to 60% of principal delivers far greater economic value than years of futile legal recovery.
@@ -822,7 +810,7 @@ export default function CasheLoanSettlementProcessPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

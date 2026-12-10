@@ -50,8 +50,8 @@ export default function DebtSettlementSuccessRatePage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-18",
-        "dateModified": "2026-10-27",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-is-the-success-rate-of-debt-settlement-programs#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-is-the-success-rate-of-debt-settlement-programs#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -159,6 +159,7 @@ export default function DebtSettlementSuccessRatePage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               What is the Success Rate <br className="hidden md:block" /> of Debt Settlement?
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
               Get the facts on debt relief success in 2024-2025. We analyze statistics, average savings, and the real-world chances of becoming debt-free in India today.
             </p>
@@ -493,7 +494,7 @@ export default function DebtSettlementSuccessRatePage() {
             <section id="faqs" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Frequently Asked Questions</h2>
               <div className="space-y-4 not-prose">
-                {jsonLd["@graph"]?.[4] && "mainEntity" in (((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) && ((((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any)?.mainEntity?.map((faq: any, i: number) => (
+                {(((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) && "mainEntity" in (((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) && ((((jsonLd["@graph"] as any[]).find((n: any) => n["@type"] === "FAQPage") ?? {}) as any) as any)?.mainEntity?.map((faq: any, i: number) => (
                   <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">
                     <summary className="flex justify-between items-center p-5 cursor-pointer font-black text-[#2E2E2E] list-none bg-gray-50 group-open:bg-white transition-colors">
                       <span className="text-lg">{i + 1}. {faq.name}</span>

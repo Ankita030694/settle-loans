@@ -118,7 +118,7 @@ const jsonLdGraph = {
       "description": "A comprehensive legal, statutory, and practical guide explaining the 3-year limitation bar on bank loan recovery under the Limitation Act 1963. Details Articles 19 and 55, Section 3 mandatory dismissal of belated suits, debt revival traps under Section 18 and Section 19, Order 37 CPC summary suit defense, and advocate-led resolution protocols for 4-5 year old debts.",
       "image": "https://www.settleloans.in/images/infographics/limitation-act-3-years-time-barred-loan-recovery.jpg",
       "datePublished": "2026-09-03",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/limitation-act-3-years-time-barred-loan-recovery#webpage"

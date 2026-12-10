@@ -93,7 +93,7 @@ const jsonLdGraph = {
       "description": "An exhaustive analytical breakdown of the difference between loan write-offs and loan waivers under Reserve Bank of India prudential norms. Explains why a bank write-off does not extinguish borrower legal liability, how recovery agents continue pursuit, and how to execute a formal compromise settlement for complete debt closure.",
       "image": "https://www.settleloans.in/images/infographics/loan-write-off-vs-loan-waive-off.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-write-off-vs-loan-waive-off#webpage"

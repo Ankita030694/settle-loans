@@ -604,19 +604,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                 Under RBI Master Directions on Compromise Settlements (2023), lenders weigh cash offers against slow court cases. Civil suits and Order 37 CPC summary claims take years to resolve.
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>KrazyBee Recovery Valuation Benchmark.</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - 100% Provisioning Burden.
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  C_t is expected recovery. r is the cost of funds. Deductions include court delays, legal fees, agency costs, and locked capital.
-                </p>
-              </div>
+              
 
               <p className="text-base text-slate-700 leading-relaxed mb-4">
                 App loans range from ₹10,000 to ₹4,00,000. Taking thousands of borrowers to court costs too much money. Court fees quickly exceed the total debt.

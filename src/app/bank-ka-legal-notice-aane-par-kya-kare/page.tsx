@@ -118,7 +118,7 @@ const jsonLdGraph = {
       "description": "Comprehensive legal and financial analysis of bank recovery notices under Indian law, detailing statutory protections under the Civil Procedure Code, RBI Master Directions, and debt settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/bank-ka-legal-notice-aane-par-kya-kare.jpg",
       "datePublished": "2026-08-26",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/bank-ka-legal-notice-aane-par-kya-kare#webpage"
@@ -455,18 +455,7 @@ export default function BankKaLegalNoticeAaneParKyaKarePage() {
               </div>
 
               {/* NPV Valuation Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <div className="space-y-4 text-slate-700 leading-relaxed text-base">
                 <p>

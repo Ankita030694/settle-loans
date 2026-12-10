@@ -558,19 +558,7 @@ export default function Order37SummarySuitDefensePage() {
                 When a borrower successfully obtains Leave to Defend, the summary suit is converted into an ordinary civil suit. This strips the bank of quick recovery and locks the loan in contested litigation for 3 to 5 years. During this period, the bank must maintain 100% capital provisions while incurring advocate fees, court fees, and operational overheads. To avoid this balance sheet drag, the bank&apos;s Stressed Asset Management Group (SAMG) applies the <strong>Net Present Value (NPV) Valuation Formula</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Asset Civil Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoverable cash flows over time, r is the bank&apos;s cost of capital discount rate, and deductions account for 3 to 5 years of City Civil Court friction, advocate retainers, execution friction, and 100% idle capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When experienced advocates present an immediate cash One-Time Settlement (OTS) backed by a verified hardship dossier, the mathematical NPV of receiving 45% of the principal today is vastly superior to the discounted value of chasing an unsecured borrower through 4 years of civil appeals.
@@ -720,7 +708,7 @@ export default function Order37SummarySuitDefensePage() {
             {/* Section 8: Remittance, Order 23 Rule 3 Decree & RBI NDC */}
             <section id="remittance-order-23-rule-3-decree-rbi-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Settlement Remittance, Order 23 Rule 3 Compromise Decree &amp; RBI ₹0 NDC Mandate
+                8. Settlement Remittance, Order 23 Rule 3 Compromise Decree &amp; No Dues Certificate
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Remitting the negotiated settlement funds completes the financial transaction, but absolute legal finality requires closing the judicial record in the Civil Court and updating credit bureaus.

@@ -131,7 +131,7 @@ export default function SbiPersonalLoanEmiBounceChargesPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/sbi-personal-loan-emi-bounce-charges"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -250,6 +250,7 @@ export default function SbiPersonalLoanEmiBounceChargesPage() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               SBI Personal Loan &amp; Xpress Credit EMI Bounce Charges
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Understand State Bank of India&apos;s Rs. 250 (+ 18% GST) Standing Instruction and NACH failure fee, 2.40% to 5.00% p.a. overdue penal tiers, SBI Salary Package account hold sweeps, and legal debt resolution options.
             </p>

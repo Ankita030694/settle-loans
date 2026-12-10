@@ -41,7 +41,7 @@ const jsonLdGraph = {
       "description": "An exhaustive technical and regulatory breakdown detailing minimum CIBIL score requirements for personal loans in India, banking risk models, FOIR calculations, rejection recovery, and debt settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/minimum-cibil-score-for-personal-loan.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/minimum-cibil-score-for-personal-loan",
       "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }

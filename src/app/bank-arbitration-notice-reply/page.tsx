@@ -37,7 +37,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: 'How to Reply to Bank Arbitration Notice: Legal Process, Unilateral Defense & 60% Settlement Guide (2026)',
+  title: 'How to Reply to Bank Arbitration Notice: Legal Process, Unilateral Defense (2026)',
   description: 'Learn how to reply to a bank arbitration notice for personal loans and credit cards. Discover why unilateral arbitrator appointments by ICICI, Axis, HDFC.',
   keywords: [
     'how to reply to bank arbitration notice',
@@ -577,19 +577,7 @@ export default function BankArbitrationNoticeReplyPage() {
                 Once a loan enters the Doubtful stage, the bank has already locked 100% of the loan value in capital reserves. When evaluating whether to litigate an arbitration award to execution or accept a compromise settlement, the bank&apos;s Credit Committee evaluates the <strong>Net Present Value (NPV) of Recovery</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Arbitration Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t represents estimated recoverable cash flows over time, while r is the bank&apos;s discount rate. Deductions account for court execution delays, advocate retainers, arbitrator fees, Section 34 appeal risks, and idle capital provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Enforcing an arbitral award through civil courts takes years and incurs large legal costs. so, a bank&apos;s Stressed Asset Management Group recognizes that recovering 35% to 50% in immediate cash yields a superior financial return over prolonged litigation.

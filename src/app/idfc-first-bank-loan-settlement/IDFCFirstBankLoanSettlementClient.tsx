@@ -188,7 +188,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
           </div>
 
           <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-[34px] font-black text-white mb-3 leading-snug tracking-tight">
-            IDFC First Bank Loan Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">Process, OTS Policy &amp; 60% Haircut</span>
+            IDFC First Bank Loan Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">Process &amp; OTS Policy</span>
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
@@ -524,19 +524,7 @@ export default function IDFCFirstBankLoanSettlementClient() {
                 When an unsecured loan remains delinquent beyond 12 months, IDFC First Bank has already set aside 100% of the loan amount in capital provisions, locking up shareholder equity. At this stage, the bank&apos;s Credit Committee evaluates compromise settlement proposals against an internal <strong>Net Present Value (NPV) Recovery Benchmark</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>IDFC First NPV Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoverable cash flows over time, r is IDFC First&apos;s hurdle cost of capital discount rate, and deductions account for 3–5 years of civil litigation delays, advocate retainer fees, and the drag of idle provisioning capital on the bank&apos;s return on equity.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because pursuing protracted civil recovery against an unsecured debtor yields highly uncertain returns after deducting legal fees and court delays, IDFC First Bank&apos;s Competent Authority frequently concludes that accepting an immediate lump-sum One-Time Settlement yielding 35% to 50% of the principal balance delivers a superior net financial return compared to prolonged litigation.

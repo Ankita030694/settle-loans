@@ -56,7 +56,7 @@ export default function LokAdalatMeLoanSettlementClient() {
     { id: 'on-the-spot-talks-npv-haircut', title: '6. Spot talks Strategy & NPV Formula' },
     { id: 'step-by-step-hearing-day-playbook', title: '7. Step-by-Step Hearing Day Playbook' },
     { id: 'lok-adalat-award-decree-finality', title: '8. Section 21 Award: Finality & Non-Appealability' },
-    { id: 'sanction-letter-audit-ndc-cibil-recovery', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-cibil-recovery', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'comparative-resolution-matrix', title: '10. Comparative Matrix & Legal Advocacy' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
   ];
@@ -451,19 +451,7 @@ export default function LokAdalatMeLoanSettlementClient() {
                 During National Lok Adalat sessions, bank credit committees and SARB officers face pressure to liquidate legacy NPAs. Settling enables them to reverse costly provisioning reserves and recover capital without spending lakhs on litigation advocates. To justify a deep settlement haircut to their internal audit teams and the Central Vigilance Commission (CVC), bank officers use the <strong>Net Present Value (NPV) Recovery Valuation Formula</strong>:
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Presenting a documented hardship dossier proves genuine financial distress. When borrowers provide medical invoices, job termination letters, or business closure filings, recovery officers recognize that prolonged litigation will yield far less than an immediate cash compromise. so, banks systematically agree to:
@@ -568,7 +556,7 @@ export default function LokAdalatMeLoanSettlementClient() {
                 <span>9. Sanction Letter Audit, ₹0 NDC &amp; Credit Score recovery</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Post-Settlement Protocols: RBI 30-Day NDC Mandate and CIBIL Trajectory
+                Post-Settlement Protocols: No Dues Certificate and CIBIL Trajectory
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Concluding the Lok Adalat hearing is only the first part of complete debt freedom; executing flawless post-settlement compliance is equally vital. Borrowers must follow strict verification protocols when remitting the agreed settlement funds:

@@ -574,19 +574,7 @@ export default function InCredPersonalLoanSettlementPage() {
                 Unsecured personal loans have no physical collateral attached. InCred compares an immediate cash settlement against the slow recovery of court cases. Legal battles take years and bring high court costs.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark.</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is estimated recovery, r is the discount rate, and deductions cover 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               {/* Settlement Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic InCred Settlement Haircut Slabs by Product &amp; Aging</h3>
@@ -853,7 +841,7 @@ export default function InCredPersonalLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

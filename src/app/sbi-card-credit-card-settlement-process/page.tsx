@@ -227,7 +227,7 @@ export default function SBICardCreditCardSettlementPage() {
     { id: 'gurugram-legal-notices-pssa-cpc', title: '6. Gurugram Legal Notices, PSSA & CPC' },
     { id: 'lok-adalat-sbi-card-settlement', title: '7. Lok Adalat Conciliation & 60-70% Waivers' },
     { id: 'step-by-step-sbi-card-settlement', title: '8. Step-by-Step Online Settlement Roadmap' },
-    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Forensics & No Dues Certificate' },
     { id: 'cibil-impact-credit-rebuilding', title: '10. CIBIL Trajectory & Score Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -557,19 +557,7 @@ export default function SBICardCreditCardSettlementPage() {
                 SBI Card settles debts using Net Present Value (NPV). Under RBI rules, the lender compares immediate cash recovery against 3 to 6 years of slow court litigation.
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>SBI Card Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is the cash recovered over time. The letter r is the discount rate. Deductions cover court costs and bad loan reserves.
-                </p>
-              </div>
+              
 
               {/* Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic SBI Card Settlement Haircut Matrix by Card Product &amp; Aging</h3>
@@ -798,7 +786,7 @@ export default function SBICardCreditCardSettlementPage() {
             <section id="sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Forensics &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Forensics &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">SBI Card OTS Sanction Letter Forensics</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">

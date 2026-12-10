@@ -554,19 +554,7 @@ export default function Page() {
                 Bank credit committees in Dwaraka Nagar assess offers via <strong>Net Present Value (NPV)</strong>. Civil suits take 4 to 7 years. They also create heavy legal costs. Banks prefer quick cash recovery today over risky court trials.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is estimated recovery and r is discount rate. Deductions cover court fees and blocked capital.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                 An advocate-led settlement saves legal costs for the bank. It frees up blocked capital. Borrowers secure <strong>40% to 65% principal haircuts</strong>. Banks also waive 100% of penal fees.

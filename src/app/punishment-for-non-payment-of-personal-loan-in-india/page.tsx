@@ -38,7 +38,7 @@ export default function PunishmentPage() {
                 "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-26",
-                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india" }
+                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india" }, "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -166,6 +166,7 @@ export default function PunishmentPage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             Actual <span className="text-[#1F5EFF]">Punishment for Non-Payment</span> of Personal Loan in India
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
                             Separate the myths from the reality. Understand the legal landscape of loan defaults, your constitutional rights against harassment, and how to find a way back to financial freedom.
                         </p>

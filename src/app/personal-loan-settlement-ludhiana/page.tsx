@@ -43,7 +43,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Personal Loan Settlement in Ludhiana | SettleLoans',
-  description: 'Learn how to settle personal loans legally in Ludhiana. Stop bank recovery harassment and resolve debt with up to 60% OTS via SettleLoans.',
+  description: 'Learn how to settle personal loans legally in Ludhiana. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
   keywords: [
     'debt settlement advocates in ludhiana punjab',
     'personal loan settlement ludhiana',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Personal Loan Settlement in Ludhiana | Debt Settlement Advocates Punjab',
-    description: 'Learn how to settle personal loans legally in Ludhiana. Stop bank recovery harassment and resolve debt with up to 60% OTS via SettleLoans.',
+    description: 'Learn how to settle personal loans legally in Ludhiana. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-ludhiana',
     siteName: 'SettleLoans',
     images: [
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Personal Loan Settlement in Ludhiana | SettleLoans',
-    description: 'Learn how to settle personal loans legally in Ludhiana. Stop bank recovery harassment and resolve debt with up to 60% OTS via SettleLoans.',
+    description: 'Learn how to settle personal loans legally in Ludhiana. Stop bank recovery harassment and resolve debt with a negotiated one-time settlement via SettleLoans.',
     images: ['https://www.settleloans.in/images/infographics/personal-loan-settlement-ludhiana.jpg'],
   },
 };
@@ -477,18 +477,7 @@ export default function PersonalLoanSettlementLudhianaPage() {
               </p>
 
               {/* Recovery Valuation Benchmark Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is expected recovery and r is discount rate. Deductions cover court delays and locked cash.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 An upfront OTS payment gives the bank faster cash value. It beats multi-year court trials. It also releases locked provisions back to profits.

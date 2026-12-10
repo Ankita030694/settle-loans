@@ -231,7 +231,7 @@ export default function PersonalLoanSettlementDehradunPage() {
     { id: 'infographic-resolution-blueprint', title: '5. Uttarakhand Debt Resolution Blueprint' },
     { id: 'tailored-resolution-strategies', title: '6. Strategies for Govt Staff, Tourism & Students' },
     { id: 'legal-defense-lok-adalat', title: '7. Section 138, Sec 25 PSSA & Lok Adalat' },
-    { id: 'sanction-letter-forensics-ndc', title: '8. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc', title: '8. Sanction Letter Forensics & No Dues Certificate' },
     { id: 'cibil-score-rehabilitation-matrix', title: '9. CIBIL Trajectory & Credit Restoration' },
     { id: 'company-resolution-section', title: '10. Why Uttarakhand Trusts SettleLoans' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -518,17 +518,7 @@ export default function PersonalLoanSettlementDehradunPage() {
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">Banks follow RBI rules on bad loans. Missing three EMIs moves an account past 90 days. The bank marks it as an NPA. This stops future interest income.</p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">As bad loans age, banks must make 100% loss reserves. This locks up bank funds. Bank committees evaluate settlement offers using a Net Present Value formula:</p>
 
-              {/* Clean Turbopack-Safe Formula Container */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark.</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden.
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">Where C_t is estimated cash recovery. r is the discount rate. Deductions cover court delays and locked reserves.</p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">Court cases take four to seven years. They cost money. A quick cash settlement benefits the bank. It frees locked capital. Bank committees can grant 40% to 65% debt waivers.</p>
             </section>

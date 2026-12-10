@@ -73,6 +73,7 @@ export default function JointLoanSettlementPage() {
                         <h1 className="text-3xl md:text-5xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             Settling Joint Loans: <br className="hidden md:block" /> The Ultimate Guide
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
                             Double the liability, double the complexity. Navigate the high-stakes world of co-borrower debt with surgical precision.
                         </p>

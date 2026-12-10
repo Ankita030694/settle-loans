@@ -628,19 +628,7 @@ export default function TrichyLoanSettlementPage() {
                 Lenders approve substantial debt write-offs due to financial accounting rules under the RBI Compromise Settlement Framework. Under Ind AS 109 and IRAC prudential norms, an unsecured credit facility overdue for ninety days enters NPA classification. Banks must make mandatory cash provisions from balance sheet profits, escalating from 25% up to a 100% write-off over subsequent reporting quarters.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Under Net Present Value (NPV) modeling, civil litigation in Trichy courts is uneconomical for lenders. Contested lawsuits require heavy court fees and take 3 to 6 years without guarantee of finding attachable assets. In contrast, an advocate-negotiated cash settlement of 40% to 55% provides immediate capital recovery, releases blocked NPA reserves, and eliminates legal overhead. Bank credit committees routinely approve compromise settlements that maximize net recovery.
@@ -718,7 +706,7 @@ export default function TrichyLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Forensic Audit of Bank Sanction Letters & ₹0 NDC Mandate */}
+            {/* Section 8: Forensic Audit of Bank Sanction Letters & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

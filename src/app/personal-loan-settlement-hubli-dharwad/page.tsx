@@ -586,19 +586,7 @@ export default function HubliDharwadLoanSettlementPage() {
                 Financial institutions agree to waive 40% to 60% of an unsecured loan balance because of mandatory Reserve Bank of India accounting rules. Overdue accounts progress through Special Mention Account stages (SMA-0, SMA-1, SMA-2). Once non-payment crosses 90 days, the loan becomes a Non-Performing Asset (NPA). Under Ind AS 109 Expected Credit Loss norms, banks must allocate 15% to 100% in capital provisions, locking operational liquidity that could otherwise generate profitable credit.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 During settlement evaluations, bank Zonal SARB desks in Hubli apply Net Present Value (NPV) recovery models. Pursuing contested litigation over 3 to 6 years incurs high legal fees and court friction with uncertain returns. An upfront cash settlement of 40% to 55% releases locked capital provisions and cleans bad debt from bank balance sheets immediately. Our advocates utilize this financial calculation to secure optimal terms for borrowers.
@@ -676,7 +664,7 @@ export default function HubliDharwadLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Forensic Audit of Bank Sanction Letters & ₹0 NDC Mandate */}
+            {/* Section 8: Forensic Audit of Bank Sanction Letters & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

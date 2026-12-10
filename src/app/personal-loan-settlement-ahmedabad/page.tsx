@@ -167,7 +167,7 @@ const jsonLdGraph = {
       "description": "An exhaustive analysis of unsecured business and personal loan settlements across Ahmedabad, Surat, and Gujarat commercial hubs. Explains Mirzapur Metropolitan Court procedures, Bhadra City Civil Court litigation defense, GSLSA Lok Adalat settlement mechanisms, and RBI-mandated NPV haircuts.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-ahmedabad.jpg",
       "datePublished": "2026-08-25",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-ahmedabad#webpage"
@@ -501,19 +501,7 @@ export default function PersonalLoanSettlementAhmedabadPage() {
                 When a loan account in Gujarat remains delinquent past 90 days, it is classified as a Non-Performing Asset (NPA). Under RBI guidelines, banks must classify NPAs across three progressive aging categories: Substandard Assets (up to 12 months), Doubtful Assets (1 to 3 years), and Loss Assets. For every stage of delinquency, the bank is legally required to lock away liquid capital as statutory provisioning—ranging from 15% on substandard unsecured debt up to 100% on doubtful and loss assets. Capital tied up in provisions cannot be lent out at profitable interest margins, degrading the bank&apos;s Return on Assets (RoA) and capital adequacy ratios.
               </p>
               
-              {/* Formula Callout Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank OTS Recovery Valuation Benchmark (NPV Model)</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries, r is the bank&apos;s discount rate, and deductions account for 4–6 years of trial court delay in Gujarat, escalating counsel fees, and locked capital provisions under RBI Basel-III norms.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When a skilled loan settlement lawyer presents a structured lump-sum OTS proposal, the bank&apos;s Stressed Asset Management Branch (SAMB) on Ashram Road compares the immediate cash recovery against the discounted Net Present Value of prolonged litigation. Because protracted civil litigation in Ahmedabad courts entails substantial counsel expenses and court friction, accepting an immediate 40% to 55% cash settlement generates a mathematically superior NPV for the bank, enabling them to release locked capital reserves and clean their balance sheet.

@@ -53,7 +53,7 @@ export default function RecoveryHarassmentComplaintPage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agent-harassment-complaint#webpage" }
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agent-harassment-complaint#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       }
     ]
   };
@@ -76,6 +76,7 @@ export default function RecoveryHarassmentComplaintPage() {
             <h1 className="text-3xl md:text-5xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Recovery Agent Harassment Complaint: <br className="hidden md:block" /> Stop the Abuse Today
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
               Are you being threatened or shamed by debt collectors? Learn how to file a formal complaint using RBI guidelines and legal frameworks to protect your dignity.
             </p>

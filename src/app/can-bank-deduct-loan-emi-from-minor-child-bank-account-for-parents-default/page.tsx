@@ -50,8 +50,8 @@ export default function MinorChildAccountDeductionPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-07-22",
-        "dateModified": "2026-10-27",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-bank-deduct-loan-emi-from-minor-child-bank-account-for-parents-default#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-bank-deduct-loan-emi-from-minor-child-bank-account-for-parents-default#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -141,6 +141,7 @@ export default function MinorChildAccountDeductionPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Can the Bank Deduct Loan EMI from a <span className="text-[#1F5EFF]">Minor Child's Bank Account?</span>
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               An emotional and strictly legal guide addressing a highly unethical recovery tactic. Learn why banks deducting money from a child's account is a severe RBI violation.
             </p>

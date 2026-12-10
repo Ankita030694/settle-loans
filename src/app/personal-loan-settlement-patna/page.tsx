@@ -221,7 +221,7 @@ const tocItems = [
   { id: 'patna-settlement-visual-roadmap', title: '5. Visual Settlement Roadmap & Flowchart' },
   { id: 'step-by-step-negotiation-bihar', title: '6. Five-Phase Advocate Negotiation Framework' },
   { id: 'lok-adalat-bslsa-drt-patna-protocols', title: '7. Lok Adalat BSLSA & DRT Patna Protocols' },
-  { id: 'sanction-letter-forensics-rbi-ndc', title: '8. Sanction Letter Forensics & 30-Day NDC Mandate' },
+  { id: 'sanction-letter-forensics-rbi-ndc', title: '8. Sanction Letter Forensics & No Dues Certificate' },
   { id: 'debt-resolution-strategy-matrix', title: '9. Bihar Debt Resolution Comparative Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' }
@@ -571,19 +571,7 @@ export default function PersonalLoanSettlementPatnaPage() {
                 When an unsecured loan turns Doubtful or Loss, the bank locks 100% capital. This hurts bank profits. Under the <strong>RBI Master Direction of June 8, 2023</strong>, bank committees use this formula:
               </p>
 
-              {/* Clean JSX Container for NPV Formula */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Patna Court Litigation Costs - Provisioning Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is future recovery. The letter r is the discount rate. Deductions cover court delays, legal fees. And capital costs.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When our team presents a lump-sum cash offer, the bank saves legal costs. A 50% settlement today gives more value than five years of court cases.
@@ -709,7 +697,7 @@ export default function PersonalLoanSettlementPatnaPage() {
               </div>
             </section>
 
-            {/* Section 8: Forensic Sanction Letter Verification, Direct Bank Remittance & The RBI 30-Day NDC Mandate */}
+            {/* Section 8: Forensic Sanction Letter Verification, Direct Bank Remittance & The No Dues Certificate */}
             <section id="sanction-letter-forensics-rbi-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Audit &amp; NDC in Patna</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

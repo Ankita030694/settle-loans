@@ -161,7 +161,7 @@ const jsonLdGraph = {
       "description": "Detailed statutory guide on reporting auto-dialer spam, virtual VoIP recovery calls, and TRAI DND violations via DoT Chakshu portal and TRAI DND 3.0 app under Indian telecom and banking laws.",
       "image": "https://www.settleloans.in/images/infographics/trai-dnd-violation-complaint-recovery-calls.jpg",
       "datePublished": "2026-09-05",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/trai-dnd-violation-complaint-recovery-calls#webpage"
@@ -612,19 +612,7 @@ export default function TraiDndViolationComplaintRecoveryCallsPage() {
                 When a bank contemplates civil legal recovery through Summary Suits under Order 37 of the Code of Civil Procedure (CPC) or arbitration proceedings, it faces substantial upfront expenditures: court fees ranging from 1% to 3% of the claim, advocate retainers, process fees, and a procedural delay typically spanning three to five years. Furthermore, Section 60 of the CPC explicitly exempts essential household goods, clothing, and primary residential tools from attachment. Recognizing this reality, institutional credit risk committees evaluate distressed debt recovery using a Net Present Value (NPV) recovery valuation model:
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries in year t, r is the bank discount rate, and deductions account for 3–5 years of court friction, legal overhead, and capital locked in mandatory NPA loss provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because lengthy court proceedings drastically diminish the net present value of recovery, financial institutions maintain internal One-Time Settlement (OTS) policies. When an experienced banking advocate challenges their abusive telemarketing practices and presents a verified financial hardship brief, the bank readily agrees to a negotiated settlement. Granting a 40% to 65% waiver allows the lender to recover immediate liquid capital, reverse its locked provisioning reserves back into profits, and close the delinquent file permanently.

@@ -88,7 +88,7 @@ const jsonLdGraph = {
       "description": "An exhaustive investigative guide into loan settlement company fee structures in India. Compare success fee vs enrolled debt models (10–20% of savings), upfront fee scam red flags, RBI fair practices, legal safeguards, and real calculation case studies.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-debt-settlement.jpg",
       "datePublished": "2026-08-19",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-fees#webpage"

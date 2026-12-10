@@ -133,7 +133,7 @@ export default function IndusIndPersonalLoanEmiBounceChargesPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/indusind-personal-loan-emi-bounce-charges"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -252,6 +252,7 @@ export default function IndusIndPersonalLoanEmiBounceChargesPage() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               IndusInd Bank Personal Loan EMI &amp; NACH Bounce Charges
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Complete salaried borrower guide to IndusInd Bank&apos;s Rs. 450 to Rs. 500 (+ 18% GST) EMI dishonour fee, 24% p.a. overdue penal charges, Indus salary account holds vs external NACH double deductions, and structured debt settlement.
             </p>

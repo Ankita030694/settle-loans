@@ -218,7 +218,7 @@ export default function DoctorsLoanSettlementPage() {
     { id: 'infographic-doctor-settlement-blueprint', title: '5. Doctor Debt Resolution Infographic' },
     { id: 'npv-recovery-math-for-banks', title: '6. Bank Accounting & NPV Recovery Math' },
     { id: 'step-by-step-doctor-ots-roadmap', title: '7. Step-by-Step OTS Negotiation Process' },
-    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-mandate', title: '8. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-rehabilitation-medical-professionals', title: '9. CIBIL Score & Practice Recovery' },
     { id: 'comparative-resolution-matrix', title: '10. Legal Avenues Comparative Matrix' },
     { id: 'company-resolution-section', title: '11. SettleLoans Doctor Advocacy' },
@@ -648,19 +648,7 @@ export default function DoctorsLoanSettlementPage() {
                 When an unsecured doctor loan crosses 90 days of non-payment and is classified as a Non-Performing Asset (NPA), Indian Accounting Standard 109 (Ind AS 109) mandates that the lender allocate substantial capital provisioning against its quarterly profits. If the loan defaults further into Substandard (15% provisioning) or Doubtful Asset status (25% to 100% provisioning), the bank&apos;s capital adequacy ratio is heavily strained.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 If a bank files a civil summary suit under Order 37 of the CPC or initiates arbitration against a medical practitioner, the recovery process typically spans 3 to 7 years in Indian courts. During this period, the bank incurs continuous advocate retainers, court fees, and administrative expenses, while the unsecured loan yields zero interest. Consequently, when a doctor offers an immediate, upfront lump-sum payment of 40% to 55% of the outstanding ledger, the bank&apos;s Stressed Asset Committee recognizes that the Net Present Value of the instant cash settlement significantly exceeds the discounted, uncertain future recovery of prolonged litigation.
@@ -749,14 +737,14 @@ export default function DoctorsLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 8: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>7. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>7. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Authenticating Doctor Settlement Letters &amp; Enforcing the RBI 30-Day NDC Mandate
+                Authenticating Doctor Settlement Letters &amp; Enforcing the No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A critical danger encountered by medical professionals in debt recovery involves rogue third-party collection callers making verbal settlement promises or issuing unauthorized PDF letters. If a doctor remits funds based on an unverified promise, the bank credits the money as partial overdue recovery, keeping the default active and compounding penal interest.

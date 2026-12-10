@@ -110,6 +110,7 @@ export default function RbiJuly2026GuidelinesPage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             RBI <span className="text-[#1F5EFF]">2026 Recovery</span> Directions: Borrower Rights
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
                             Complete guide to the new Reserve Bank of India directions for loan recovery agents (final rules issued 6 August 2026, effective 1 January 2027). Learn about the 8 AM to 7 PM rule, privacy laws, and how to stop harassment.
                         </p>

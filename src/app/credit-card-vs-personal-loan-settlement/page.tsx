@@ -93,7 +93,7 @@ const jsonLdGraph = {
       "description": "An exhaustive comparative analysis of credit card debt settlement versus personal loan settlement under Indian banking regulations. Explores why credit cards offer 50%–75% discounts compared to 35%–60% on personal loans, legal risks under Section 138 vs civil recovery, CIBIL reporting differences, and strategic debt triage when facing severe liquidity constraints.",
       "image": "https://www.settleloans.in/images/infographics/credit-card-vs-personal-loan-settlement.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/credit-card-vs-personal-loan-settlement#webpage"

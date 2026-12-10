@@ -39,7 +39,7 @@ export default function LoanRestructuringVsSettlement() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/loan-settlement-vs-loan-restructuring-which-is-better"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -174,6 +174,7 @@ export default function LoanRestructuringVsSettlement() {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight mb-6">
             Loan Restructuring vs Settlement: <span className="text-[#1F5EFF]">Which is Better in India?</span>
           </h1>
+<p className="mt-3 text-sm opacity-80 text-white" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-lg md:text-xl text-[#DEDEDE]/80 mb-10 max-w-3xl leading-relaxed">
               When debt becomes unmanageable, Indian banks offer two primary relief mechanisms. Discover the mathematical trade-offs, RBI guidelines, and CIBIL impacts to make the smartest financial decision.
             </p>

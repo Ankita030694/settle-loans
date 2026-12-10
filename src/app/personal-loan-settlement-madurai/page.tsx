@@ -542,19 +542,7 @@ export default function PersonalLoanSettlementMaduraiPage() {
                 Civil suits and DRT Madurai cases take 4 to 7 years to finish. Banks spend huge legal fees on slow court cases. Because of this, bank credit committees use the <strong>Net Present Value (NPV) recovery rule</strong> to approve cash settlements:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank NPV Recovery Valuation Rule</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Court Costs - Legal Fees - Locked NPA Capital
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected cash, r is the bank cost of funds. And deductions include court delay and locked NPA reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 An immediate cash settlement of 40% to 50% releases 100% of the locked capital back into bank profits. This gives banks a strong reason to grant large debt discounts.
@@ -694,7 +682,7 @@ export default function PersonalLoanSettlementMaduraiPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance Protocols, RBI 30-Day NDC Mandate & CIBIL Bureau Rehabilitation */}
+            {/* Section 8: Remittance Protocols, No Dues Certificate & CIBIL Bureau Rehabilitation */}
             <section id="remittance-rbi-ndc-cibil-restoration" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Settlement Remittance &amp; NDC in Madurai</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

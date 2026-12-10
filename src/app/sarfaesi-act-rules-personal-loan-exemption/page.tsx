@@ -231,7 +231,7 @@ const tocItems = [
   { id: 'sarfaesi-rules-infographic-banner', title: '5. Secured vs Unsecured Legal Defense Roadmap' },
   { id: 'actual-legal-recovery-channels', title: '6. Civil Suits, Order 37 CPC & Section 60 Protections' },
   { id: 'strategic-ots-negotiation-framework', title: '7. Converting Recovery Pressure into a 60% OTS' },
-  { id: 'rbi-ndc-mandate-cibil-recovery', title: '8. Loan Closure, RBI ₹0 NDC Mandate & CIBIL Rebuilding' },
+  { id: 'rbi-ndc-mandate-cibil-recovery', title: '8. Loan Closure, No Dues Certificate & CIBIL Rebuilding' },
   { id: 'comparative-recovery-matrix', title: '9. Dispute Resolution Comparative Matrix' },
   { id: 'settleloans-debt-defense-services', title: '10. SettleLoans Legal Defense & Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -512,19 +512,7 @@ export default function SarfaesiActRulesPersonalLoanExemptionPage() {
                 Because commercial lenders cannot auction assets under summary SARFAESI mechanisms, holding non-performing unsecured assets severely suppresses bank return on assets (RoA) and degrades Tier-1 capital adequacy ratios. Consequently, financial institutions face a stark strategic choice between protracted civil court litigation or sanctioning an immediate compromised One-Time Settlement (OTS). This institutional calculation is evaluated using the Net Present Value recovery benchmark:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank NPV Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents expected court recoveries, r is the discount rate (12%-14%), and deductions account for litigation delays, legal fees, and locked capital. A structured OTS provides banks higher net recovery than prolonged court battles.
-                </p>
-              </div>
+              
             </section>
 
             {/* Section 5: Dedicated Infographic Banner */}
@@ -671,10 +659,10 @@ export default function SarfaesiActRulesPersonalLoanExemptionPage() {
               </div>
             </section>
 
-            {/* Section 8: Loan Closure Protocols: RBI ₹0 NDC Mandate & CIBIL Bureau Restoration */}
+            {/* Section 8: Loan Closure Protocols: No Dues Certificate & CIBIL Bureau Restoration */}
             <section id="rbi-ndc-mandate-cibil-recovery" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Loan Closure Protocols: RBI NDC Mandate &amp; CIBIL Rehabilitation
+                8. Loan Closure Protocols: No Dues Certificate &amp; CIBIL Rehabilitation
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Settlement completion requires formal legal closure. Insist on a formal <strong>No Dues Certificate (NDC) / Loan Closure Letter</strong> and check that credit bureaus are updated. <strong>RBI Circular RBI/2023-24/60</strong> (13 September 2023) sets a <strong>30-day</strong> deadline, with ₹5,000 per day compensation for lender-caused delay, only for returning original property documents on secured loans; no RBI rule sets an NDC deadline for unsecured personal loans.

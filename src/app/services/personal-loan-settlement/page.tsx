@@ -54,7 +54,7 @@ export default function PersonalLoanSettlementPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-01-29",
-        "dateModified": "2026-10-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/services/personal-loan-settlement#webpage" }
       },
       {
@@ -115,6 +115,7 @@ export default function PersonalLoanSettlementPage() {
           <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-6 md:mb-8 leading-[1.1] tracking-tight">
             Personal Loan <br className="hidden md:block"/> Debt Relief & Settlement
           </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
           <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-8 md:mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
             Overwhelmed by high-interest debts? We are a professional <strong>debt settlement company</strong> helping you negotiate directly with banks to settle personal loans for a fraction of the cost.
           </p>

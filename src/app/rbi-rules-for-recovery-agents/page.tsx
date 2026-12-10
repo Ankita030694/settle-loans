@@ -51,7 +51,7 @@ export default function RBIRulesPage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-10",
         "dateModified": "2026-12-10",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-rules-for-recovery-agents#webpage" }
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-rules-for-recovery-agents#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -160,6 +160,7 @@ export default function RBIRulesPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               RBI Rules for <br className="hidden md:block" /> Recovery Agents 2026
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
               Empower yourself with the definitive guide to current RBI regulations. Learn what the current rules require today and what the final 2026 amendment directions change from 1 January 2027.
             </p>

@@ -86,7 +86,7 @@ const jsonLdGraph = {
       "description": "An exhaustive legal analysis of unsecured debt defaults in India. Explains why SARFAESI Act does not apply to personal loans, how Section 60 CPC protects residential houses and essential belongings, and how structured debt settlement eliminates legal risks.",
       "image": "https://www.settleloans.in/images/infographics/can-bank-seize-property-for-personal-loan.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-bank-seize-property-for-personal-loan#webpage"

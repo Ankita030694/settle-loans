@@ -212,7 +212,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
     { id: 'recovery-harassment-defense-rbi-rules', title: '6. Anti-Harassment Protections & Recovery Rules' },
     { id: 'step-by-step-liquiloans-settlement-guide', title: '7. Step-by-Step P2P Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 PSSA, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-score-impact-rehabilitation', title: '10. Credit Bureau Trajectory & Score Recovery' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -544,19 +544,7 @@ export default function LiquiLoansP2PLoanSettlementPage() {
                 LiquiLoans compares fast cash recovery against the high costs and long delays of civil court suits. An upfront settlement offer gives peer lenders the best cash return.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>P2P Capital Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Platform Overheads
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected recovery cash, r is the discount rate, and deductions account for 2 to 4 years of legal delays and collection costs.
-                </p>
-              </div>
+              
 
               {/* Settlement Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic LiquiLoans Settlement Haircut Slabs by Product and Aging</h3>
@@ -811,11 +799,11 @@ export default function LiquiLoansP2PLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & Mandatory ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & Mandatory No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Authenticating LiquiLoans Settlement Sanction Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">

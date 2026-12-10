@@ -41,7 +41,7 @@ export default function ForgotEMIPaymentPage() {
       {
         "@type": "Article",
         "headline": "Forgot EMI Payment? Travel & Festival Grace Periods",
-        "description": "Forgot your EMI date because you were traveling or busy with festivals? See if your bank offers a hidden 'Grace Period' to avoid CIBIL damage."
+        "description": "Forgot your EMI date because you were traveling or busy with festivals? See if your bank offers a hidden 'Grace Period' to avoid CIBIL damage.", "image": "https://www.settleloans.in/og-image.jpg", "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "datePublished": "2026-07-25", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -76,6 +76,7 @@ export default function ForgotEMIPaymentPage() {
               <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                 Forgot EMI Payment? <span className="text-[#1F5EFF]">Travel & Festival</span> Grace Periods
               </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
               <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
                 Forgot your EMI date because you were traveling or busy with festivals? See if your bank offers a hidden 'Grace Period' to avoid CIBIL damage.
               </p>
@@ -356,7 +357,7 @@ export default function ForgotEMIPaymentPage() {
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Why Do EMIs Fail?
                     </Link>
-                    <Link href="/how-to-improve-cibil-score" className="flex items-center text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] group transition-colors">
+                    <Link href="/credit-score-improvement" className="flex items-center text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] group transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       How to Fix CIBIL
                     </Link>

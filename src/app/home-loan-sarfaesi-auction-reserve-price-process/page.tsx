@@ -68,7 +68,7 @@ export default function Page() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/home-loan-sarfaesi-auction-reserve-price-process/#webpage"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-07-25", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -172,6 +172,7 @@ export default function Page() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Home Loan SARFAESI Auction: <span className="text-[#1F5EFF]">Reserve Price Process</span>
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Is the bank trying to auction your house for pennies? Learn how to legally challenge a low 'Reserve Price' and protect your property's true value.
             </p>

@@ -52,7 +52,7 @@ export default function LoanSanctionWithoutConsentPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
-                "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-case-for-loan-sanction-without-consent#webpage" }
+                "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-case-for-loan-sanction-without-consent#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
             },
             {
                 "@type": "FAQPage",
@@ -159,6 +159,7 @@ export default function LoanSanctionWithoutConsentPage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight uppercase">
                             Loan Sanction <br /> Without <span className="text-[#1F5EFF]">Consent</span>
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
                             "Your identity is your most valuable asset. If it's been stolen to create fraudulent debt, we are here to restore your reputation and your credit."
                         </p>

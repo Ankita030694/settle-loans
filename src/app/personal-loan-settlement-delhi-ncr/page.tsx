@@ -90,7 +90,7 @@ const jsonLdGraph = {
       "description": "An authoritative legal and financial guide for distressed borrowers in Delhi, Gurgaon, and Noida. Learn court jurisdiction dynamics in Tis Hazari, Saket, Karkardooma, Rohini, and Dwarka, Section 138 vs Section 25 defense, DSLSA Lok Adalat settlement mechanics, and how seasoned NCR advocates secure 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-delhi-ncr.jpg",
       "datePublished": "2026-08-24",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-delhi-ncr#webpage"

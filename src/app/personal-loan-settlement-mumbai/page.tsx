@@ -55,7 +55,7 @@ const jsonLdGraph = {
       "description": "An authoritative legal and financial guide for distressed borrowers in Mumbai, Thane, and Navi Mumbai. Learn court jurisdiction dynamics in Fort, Esplanade, Bandra, Borivali, and Thane, Section 138 vs Section 25 defense, MSLSA Lok Adalat settlement mechanics, and how seasoned Mumbai advocates secure 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-mumbai.jpg",
       "datePublished": "2026-08-24",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/personal-loan-settlement-mumbai",
       "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }

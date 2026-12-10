@@ -236,7 +236,7 @@ const tocItems = [
   { id: 'experian-dispute-visual-roadmap', title: '5. Experian Dispute & Repair Roadmap' },
   { id: 'step-by-step-experian-dispute-protocol', title: '6. Official Experian Dispute Protocol' },
   { id: 'converting-settled-to-closed-strategy', title: '7. Converting "Settled" to "Closed"' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-matrix-dispute-pathways', title: '9. Comparative Dispute Matrix' },
   { id: 'settleloans-credit-dispute-advisory', title: '10. SettleLoans Multi-Bureau Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -737,7 +737,7 @@ export default function ExperianDisputeSettledStatusRemovalPage() {
               </p>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics &amp; NDC for Experian</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

@@ -25,7 +25,7 @@ export default function BajajFinanceSettlementPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/loan-settlement/bajaj-finance"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -105,6 +105,7 @@ export default function BajajFinanceSettlementPage() {
             <h1 className="text-4xl md:text-7xl font-black mb-8 leading-[1.1]">
               Bajaj Finance <br className="hidden md:block"/> Loan Settlement Guide
             </h1>
+<p className="mt-3 text-sm opacity-80 text-slate-500" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-2xl mx-auto font-medium">
               Resolve Bajaj Finserv personal loans, SuperCards, and EMI cards with professional legal negotiation. Settle for less and reclaim your financial life.
             </p>

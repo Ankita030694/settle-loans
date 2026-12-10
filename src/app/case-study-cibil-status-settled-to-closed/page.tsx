@@ -96,7 +96,7 @@ const jsonLdGraph = {
       "description": "A verified step-by-step case study demonstrating how a borrower removed the 'Settled' tag on their credit report by negotiating residual waiver repayment with the bank, achieving an official 'Closed' status and securing a ₹75 Lakh Home Loan.",
       "image": "https://www.settleloans.in/images/infographics/case-study-cibil-status-settled-to-closed.jpg",
       "datePublished": "2026-08-24",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-cibil-status-settled-to-closed#webpage"

@@ -572,19 +572,7 @@ export default function CredCashPersonalLoanSettlementPage() {
                 Under RBI compromise rules, partner banks assess settlement offers using Net Present Value (NPV) recovery math. Personal credit lines have no physical collateral. So lenders compare quick settlement cash against long court battles, lawyer costs, and bad-loan provisioning loss.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is future money recovered and r is the discount rate. Deductions cover court delays, legal fees, and locked capital.
-                </p>
-              </div>
+              
 
               {/* Settlement Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic CRED Cash Settlement Haircut Slabs by Partner Entity &amp; Aging</h3>
@@ -863,7 +851,7 @@ export default function CredCashPersonalLoanSettlementPage() {
               </p>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-closure" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

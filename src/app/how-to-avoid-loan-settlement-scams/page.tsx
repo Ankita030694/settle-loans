@@ -91,7 +91,7 @@ const jsonLdGraph = {
       "description": "An exhaustive, authoritative guide on identifying fake loan settlement companies, spotting upfront fee traps, forensically verifying bank OTS sanction letters, and navigating legal recourse under Indian law.",
       "image": "https://www.settleloans.in/images/infographics/how-to-avoid-loan-settlement-scams.jpg",
       "datePublished": "2026-08-20",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-avoid-loan-settlement-scams#webpage"

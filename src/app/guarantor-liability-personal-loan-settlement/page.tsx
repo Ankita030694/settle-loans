@@ -521,19 +521,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
                 When a bank contemplates filing a civil suit under Order 37 CPC or starting institutional arbitration against both the borrower and guarantor, its risk officers conduct a Net Present Value (NPV) recovery valuation. starting formal litigation requires depositing 1% to 3% upfront court fees, retaining external legal counsel, and enduring 3 to 5 years of procedural backlog in district courts, with minimal recovery prospects against distressed retail borrowers.
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across time periods t, r is the bank discount rate, and deductions account for multi-year court expenses and regulatory capital locked in mandatory NPA provisioning reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Protracted litigation against guarantors results in negative net present values for lenders. For this reason, bank settlement committees have strong commercial incentive to execute an OTS. They routinely offer 45% to 65% principal waivers in exchange for prompt, lump-sum capital recovery.

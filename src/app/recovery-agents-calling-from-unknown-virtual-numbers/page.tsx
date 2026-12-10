@@ -534,17 +534,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Third-party collection agencies earn high commissions of 12% to 28% on recovered funds. Tele-callers lose payouts when loans enter deep write-off stages. Because of this, they use auto-dialers to pressure debtors. Once lawyers stop the calls, the bank reviews the loan. The bank evaluates the debt using the <strong>Net Present Value (NPV) of Recovery</strong> formula:</p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">Where C_t is the expected recovery cash flow. And r is the discount rate. Deductions account for 3 to 5 years of legal delays, ombudsman fines. And locked capital reserves.</p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Banks realize that pursuing hostile digital collection creates severe legal risks. Sanctioning a settlement with a 45% to 65% principal waiver becomes the bank&apos;s smartest money choice.</p>
             </section>

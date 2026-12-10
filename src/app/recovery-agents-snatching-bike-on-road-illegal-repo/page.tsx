@@ -645,18 +645,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
                 Once the vehicle is sold, <strong>the loan becomes an unsecured bad asset</strong>. Under RBI rules, banks must set aside 100% reserves from their profits. Suing for the shortfall in civil courts takes 3 to 5 years and costs heavy legal fees with low odds of recovery.
               </p>
 
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Shortfall Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-xs sm:text-sm md:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - 100% Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected shortfall cash flow. And r is the discount rate. Court costs and 100% bad loan provisions reduce the net recovery value for the bank.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When faced with police complaints and Supreme Court <em>Shanti Devi Sharma</em> citations, the bank&apos;s Net Present Value turns negative. Bank settlement committees agree to a <strong>₹0 full-and-final shortfall settlement</strong> to close the file cleanly.
@@ -665,7 +654,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
 
             {/* Section 8: Sanction Letter Forensics, No Dues Certificate (NDC) & CIBIL Bureau Restoration */}
             <section id="sanction-letter-ndc-cibil-restoration" className="space-y-4">
-              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Settlement Sanction Letter Forensics, RBI ₹0 NDC Mandate</h2>
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Settlement Sanction Letter Forensics, No Dues Certificate</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Never pay cash to recovery agents or accept verbal settlement offers. Every vehicle loan settlement must be in writing. Get a signed <strong>One-Time Settlement (OTS) Sanction Letter</strong> on official bank letterhead.
               </p>

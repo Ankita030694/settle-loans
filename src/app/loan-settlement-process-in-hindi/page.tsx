@@ -41,7 +41,7 @@ export default function LoanSettlementHindiPage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#webpage" }
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -110,7 +110,7 @@ export default function LoanSettlementHindiPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-      <main className="flex-grow w-full bg-white selection:bg-[#1F5EFF] selection:text-white" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
+      <main lang="hi" className="flex-grow w-full bg-white selection:bg-[#1F5EFF] selection:text-white" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
         {/* Hero Section */}
@@ -122,6 +122,7 @@ export default function LoanSettlementHindiPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight text-balance">
               लोन सेटलमेंट की पूरी प्रक्रिया <br className="hidden md:block" /> हिंदी में (2025 अपडेट)
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
               कर्ज के बोझ को कहें अलविदा। जानिए 2025 के नवीनतम आरबीआई (RBI) नियम, एनपीए (NPA) का सच और कानूनी तरीके से पैसा बचाने के गुप्त तरीके।
             </p>

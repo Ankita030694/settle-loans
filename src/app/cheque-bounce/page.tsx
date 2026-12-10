@@ -85,7 +85,7 @@ export default function ChequeBouncePage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-01-29",
         "dateModified": "2026-12-10",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/cheque-bounce#webpage" }
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/cheque-bounce#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -209,6 +209,7 @@ export default function ChequeBouncePage() {
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
             Cheque Bounce <br className="hidden md:block"/> (Section 138 NI Act)
           </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
           <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
              Facing a legal notice or court summons? Don't panic. Understand your rights, valid defenses, and how to <strong>legally settle</strong> the matter without going to jail.
           </p>

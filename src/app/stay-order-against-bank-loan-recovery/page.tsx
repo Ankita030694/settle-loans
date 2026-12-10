@@ -623,19 +623,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
                 When evaluating whether to maintain active litigation or accept a structured One-Time Settlement, bank credit committees calculate the <strong>Net Present Value (NPV) of Recovery</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t represents estimated recoveries over time, and r is the institutional discount rate. Deductions account for 3–5 years of court friction and advocate retainers. They also include regulatory exposure from Ombudsman inquiries and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Defending a civil injunction suit and litigating recovery costs banks lakhs in legal expenses. In addition, it locks large balance sheet capital in NPA reserves. so, bank credit committees often prefer an upfront lump-sum settlement rather than fighting a borrower protected by a court stay order.
@@ -782,7 +770,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc-cibil-trajectory" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Sanction Letter Forensics, Direct Remittance & ₹0 NDC

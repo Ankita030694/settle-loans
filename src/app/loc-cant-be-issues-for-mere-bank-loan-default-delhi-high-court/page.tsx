@@ -45,7 +45,7 @@ export default function LOCDelhiHighCourtPage() {
                 "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-05-07",
-                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/loc-cant-be-issues-for-mere-bank-loan-default-delhi-high-court" }
+                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/loc-cant-be-issues-for-mere-bank-loan-default-delhi-high-court" }, "dateModified": "2026-12-10"
             },
             {
                 "@type": "FAQPage",
@@ -118,6 +118,7 @@ export default function LOCDelhiHighCourtPage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             LOC Cannot Be Issued for <span className="text-[#1F5EFF]">Mere Bank Loan Default</span>
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
                             Understand your fundamental rights. The Delhi High Court has repeatedly quashed Lookout Circulars issued by banks against borrowers, ruling that financial defaults alone do not justify travel restrictions.
                         </p>

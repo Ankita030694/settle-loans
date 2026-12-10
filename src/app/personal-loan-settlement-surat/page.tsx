@@ -220,7 +220,7 @@ const tocItems = [
   { id: 'surat-loan-settlement-visual-roadmap', title: '5. Surat Loan Settlement Visual Roadmap' },
   { id: 'advocate-led-negotiation-strategy-surat', title: '6. Advocate-Led Defense & Negotiating 45%–65% OTS Waivers' },
   { id: 'sanction-letter-forensics-legal-finality', title: '7. Forensic Checklist for Watertight Bank Sanction Letters' },
-  { id: 'remittance-rbi-ndc-mandate-cibil-recovery', title: '8. Remittance Protocols, RBI ₹0 NDC Mandate & CIBIL Restoration' },
+  { id: 'remittance-rbi-ndc-mandate-cibil-recovery', title: '8. Remittance Protocols, No Dues Certificate & CIBIL Restoration' },
   { id: 'surat-debt-resolution-comparative-matrix', title: '9. Comparative Strategy Matrix: OTS vs Restructuring vs Lok Adalat' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Surat Debt Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -567,19 +567,7 @@ export default function PersonalLoanSettlementSuratPage() {
                 Because clean unsecured personal and business loans carry no collateral backing, commercial banks must provide an aggressive <strong>100% capital reserve</strong> once the loan transitions into the Doubtful category. Every month an unsecured NPA remains unresolved, it ties up valuable Tier-1 regulatory capital. When evaluating whether to initiate protracted civil litigation in Surat courts or sanction an immediate compromise OTS, the bank&apos;s Stressed Asset Management Group (SAMG) applies the mathematical <strong>Net Present Value (NPV) Valuation Formula</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Debt Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoverable cash flows over time, r is the bank&apos;s cost of capital discount rate, and deductions account for 3 to 5 years of Surat court friction, advocate fees, execution challenges on unsecured debtors, and capital locked in 100% idle NPA provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When experienced debt settlement advocates present an upfront compromise payment supported by a verified trade hardship dossier, the bank&apos;s internal financial algorithms prove that recovering 40% to 55% of the principal ledger today yields a substantially higher Net Present Value than pursuing years of uncertain litigation against an unsecured borrower.
@@ -617,7 +605,7 @@ export default function PersonalLoanSettlementSuratPage() {
                   <span>Engage directly with bank Zonal/Regional Stressed Asset desks; secure formal bank-stamped OTS Sanction Letter with 45%–65% haircut.</span>
                 </div>
                 <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Remittance &amp; ₹0 NDC Mandate</span>
+                  <span className="font-bold text-slate-900 block mb-1">Stage 5: Remittance &amp; No Dues Certificate</span>
                   <span>Remit settlement sum directly into the loan account; secure RBI ₹0 No Dues Certificate within 30 days and initiate CIBIL score restoration.</span>
                 </div>
               </div>
@@ -729,7 +717,7 @@ export default function PersonalLoanSettlementSuratPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, RBI NDC Mandate & CIBIL Recovery */}
+            {/* Section 8: Remittance, No Dues Certificate & CIBIL Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil-recovery" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Remittance Protocols, RBI ₹0 No Dues Certificate Mandate &amp; CIBIL Restoration

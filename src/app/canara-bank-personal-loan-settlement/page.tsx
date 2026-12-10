@@ -238,7 +238,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
     { id: 'canara-ots-policy-npv-recovery-formula', title: '6. OTS Policy & NPV Recovery Valuation Formula' },
     { id: 'tier-based-approval-hierarchy-roadmap', title: '7. Tier-Based Haircut Approval Hierarchy' },
     { id: 'lok-adalat-judicial-compromise', title: '8. National Lok Adalat Judicial Compromise' },
-    { id: 'sanction-letter-forensics-ndc-cibil', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc-cibil', title: '9. Sanction Letter Forensics & No Dues Certificate' },
     { id: 'comparative-matrix-professional-advocacy', title: '10. Comparative Matrix & Legal Representation' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
   ];
@@ -619,19 +619,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
                 When a recovery officer submits an OTS proposal to the Competent Authority, they must mathematically demonstrate that accepting an immediate lump-sum settlement or short-term installment plan yields a superior economic return compared to pursuing contested recovery through Civil Courts or Debt Recovery Tribunals (DRT). The valuation formula is expressed as:
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries over time, r is the discount rate (bank cost of capital), and deductions account for 3–5 years of judicial court friction, advocate fees, and locked capital provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Under this economic assessment, Canara Bank bifurcates debt concessions into two distinct categories:
@@ -798,7 +786,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
                 <span>9. Sanction Letter Forensics, No Dues Certificate &amp; CIBIL Trajectory</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Verifying Bank Letterhead Sanctions, ₹0 NDC Mandate, and Credit Repair
+                Verifying Bank Letterhead Sanctions, No Dues Certificate, and Credit Repair
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 A loan settlement is only legally binding if supported by flawless documentation. Borrowers must perform rigorous legal forensics on any settlement letter provided by Canara Bank before making any payments:

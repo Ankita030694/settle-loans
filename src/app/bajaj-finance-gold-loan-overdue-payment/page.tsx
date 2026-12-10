@@ -67,7 +67,7 @@ export default function BajajFinanceGoldLoanOverduePaymentPage() {
                 "mainEntityOfPage": {
                   "@type": "WebPage",
                   "@id": "https://www.settleloans.in/bajaj-finance-gold-loan-overdue-payment"
-                }
+                }, "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-07-24", "dateModified": "2026-12-10"
               },
               {
                 "@context": "https://schema.org",
@@ -168,6 +168,7 @@ export default function BajajFinanceGoldLoanOverduePaymentPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Bajaj Finance Gold Loan <span className="text-[#1F5EFF]">Overdue Payment</span> Rules
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Overdue on your Bajaj Gold Loan? The clock is ticking before your pledged gold is auctioned. Learn your rights to stop the auction.
             </p>

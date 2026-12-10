@@ -98,7 +98,7 @@ export default function HdfcPersonalLoanSettlementClient() {
     { id: 'infographic-resolution-blueprint', title: '5. Visual Resolution Blueprint' },
     { id: 'step-by-step-settlement-process', title: '6. Step-by-Step Settlement Roadmap' },
     { id: 'ots-vs-restructuring-vs-lok-adalat', title: '7. Comparative Resolution Avenues' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '8. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-recovery', title: '9. CIBIL Score Trajectory & recovery' },
     { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -789,7 +789,7 @@ export default function HdfcPersonalLoanSettlementClient() {
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>7. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>7. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Critical Checklist for HDFC Settlement Sanction Letters &amp; ₹0 NDC Verification

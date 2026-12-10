@@ -90,7 +90,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
     { id: 'recovery-harassment-rbi-protections', title: '6. Recovery Agent Harassment & Statutory Rights' },
     { id: 'legal-actions-notices-court-reality', title: '7. Legal Notices, Section 25 PSSA & Court Reality' },
     { id: 'one-time-settlement-60-70-haircut', title: '8. 60%–70% OTS Compromise Settlement Math' },
-    { id: 'sanction-letter-audit-zero-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-zero-ndc', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-score-trajectory-rehabilitation', title: '10. CIBIL Score Rehabilitation Roadmap' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -739,18 +739,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
                 Lenders understand that pursuing civil litigation against an unsecured debtor involves substantial legal retainer costs, court stamp duties, external agency commissions, and 5 to 7 years of court delays with zero guarantee of asset realization. Consequently, banks prefer recovering a guaranteed lump-sum or structured payment immediately rather than carrying dead assets on their books.
               </p>
 
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank NPV Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the bank discount rate, and deductions account for 3–5 years of court friction, advocate fees, and capital locked in 100% NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 During an advocate-led OTS negotiation:
@@ -771,7 +760,7 @@ export default function CreditCardBillNaBharneKeNuksanClient() {
               </ul>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-zero-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

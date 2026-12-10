@@ -90,7 +90,7 @@ const jsonLdGraph = {
       "description": "A comprehensive proof-of-concept case study detailing how a distressed small business owner settled an ₹15,00,000 Axis Bank unsecured commercial loan for ₹5,50,000 (a 63.3% haircut) after commercial venture failure, ensuring full protection against personal asset attachment.",
       "image": "https://www.settleloans.in/images/infographics/case-study-axis-bank-business-loan-settlement.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/case-study-axis-bank-business-loan-settlement#webpage"

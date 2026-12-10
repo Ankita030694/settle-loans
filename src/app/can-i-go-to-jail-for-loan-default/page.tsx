@@ -76,7 +76,7 @@ const jsonLdGraph = {
       "description": "An exhaustive, authoritative legal breakdown of personal loan defaults in India. Explains why inability to pay is purely a civil dispute, dismantles recovery agent arrest threats, analyzes Section 138 NI Act and Section 25 PSSA, and details structured debt settlement as the ultimate clean exit.",
       "image": "https://www.settleloans.in/images/infographics/can-i-go-to-jail-for-loan-default.jpg",
       "datePublished": "2026-08-20",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default#webpage"

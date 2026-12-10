@@ -533,17 +533,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Collection agencies earn high commissions of 15% to 30% on recovered funds. Because their payouts drop as loans age into deeper NPA brackets, rogue agents resort to harsh tactics. (The haircut ranges in the table above are indicative only and nothing is guaranteed.) Once bank leadership receives a formal legal notice detailing criminal abuse, the bank evaluates the case using the <strong>Net Present Value (NPV) of Recovery</strong> model:</p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">Where C_t is the expected recovery amount. And r is the discount rate. Deductions include 3 to 5 years of legal costs, ombudsman fines. And locked capital reserves.</p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Banks know that fighting criminal allegations and ombudsman complaints costs more than settling the debt. Sanctioning a settlement with a 45% to 65% principal waiver is the bank&apos;s most profitable choice.</p>
             </section>
@@ -646,7 +636,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics, Direct Remittance & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics, Direct Remittance & No Dues Certificate */}
             <section id="sanction-letter-forensics-rbi-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics &amp; NDC for Women Borrowers</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Debtors must be careful when accepting a loan settlement. Rogue agents often share fake settlement letters on WhatsApp to collect quick funds. Never transfer any money until your legal counsel verifies the sanction letter.</p>

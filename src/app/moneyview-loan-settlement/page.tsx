@@ -350,7 +350,7 @@ export default function MoneyViewLoanSettlementPage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-black leading-tight tracking-tight text-white mb-5">
-            MoneyView Loan Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">OTS Rules, Harassment Shield &amp; 50%–60% Haircut Guide (2026)</span>
+            MoneyView Loan Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">OTS Rules &amp; Harassment Protection Guide (2026)</span>
           </h1>
 
           <div className="text-xs text-slate-300 border-b border-slate-700 max-w-xl mx-auto pb-3 mb-5 flex flex-wrap items-center justify-center gap-4">
@@ -573,18 +573,7 @@ export default function MoneyViewLoanSettlementPage() {
                 Once a loan enters Stage 3 NPA classification, continuing litigation in civil courts requires high upfront advocate fees, filing charges, court process delays of 3 to 6 years, and severe capital lock-in. When evaluating whether to accept a compromise One-Time Settlement, the NBFC&apos;s Credit Committee utilizes a Net Present Value (NPV) recovery valuation model:
               </p>
 
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>NBFC Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across future periods t, r represents the NBFC&apos;s internal discount rate (cost of capital), and subtractions account for court filing fees, advocate honorariums, and capital adequacy reserves locked in NPA provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Because an immediate, lump-sum OTS payment yields a significantly higher and more certain cash-in-hand Net Present Value compared to prolonged, uncertain recovery litigation against an insolvent individual, NBFCs are financially incentivized under RBI Master Direction DOR.STR.REC.20/21.04.048/2023-24 to consider substantive debt write-downs. The final amount depends on your case and is not guaranteed.
@@ -742,7 +731,7 @@ export default function MoneyViewLoanSettlementPage() {
                 <span>8. Statutory NDC &amp; Credit Rehabilitation</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Remittance Protocols, RBI 30-Day ₹0 NDC Mandate &amp; CIBIL Rehabilitation
+                Remittance Protocols, RBI 30-Day No Dues Certificate &amp; CIBIL Rehabilitation
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Once the authentic OTS sanction letter is secured, the agreed compromised sum must be remitted strictly within the validity timeline specified in the sanction letter. Payment should be executed via direct Real Time Gross Settlement (RTGS), National Electronic Funds Transfer (NEFT), or through the official MoneyView payment portal directly credited to the lending NBFC&apos;s virtual account. Never hand over cash or transfer funds into individual UPI IDs.

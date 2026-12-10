@@ -120,7 +120,7 @@ const jsonLdGraph = {
       "description": "A comprehensive statutory, regulatory, and tactical legal defense manual explaining how victims of fraudulent 7-day instant loan apps can immediately register cyber crime complaints, lodge police FIRs under the Bharatiya Nyaya Sanhita and IT Act, block predatory callers on the Chakshu portal, and invoke RBI Digital Lending Guidelines to establish complete legal immunity.",
       "image": "https://www.settleloans.in/images/infographics/cyber-crime-complaint-illegal-loan-apps-blackmail.jpg",
       "datePublished": "2026-08-31",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cyber-crime-complaint-illegal-loan-apps-blackmail#webpage"

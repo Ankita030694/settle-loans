@@ -617,19 +617,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
                 When a SARB recovery officer prepares a compromise proposal for the Zonal Credit Committee, they must satisfy clear financial criteria. They must prove that an immediate lump-sum settlement or milestone payment yields a higher net present value than pursuing multi-year litigation in Civil Courts or Debt Recovery Tribunals (DRT). The valuation benchmark is mathematically calculated as follows:
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 Based on this NPV valuation framework, Bank of Baroda structures its debt waiver parameters across two distinct components:

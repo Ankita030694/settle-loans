@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Loan Settlement: Salaried vs Self-Employed | SettleLoans',
-    description: 'Learn how salaried employees and self-employed proprietors navigate bank OTS negotiations differently to secure 45% to 70% principal waivers.',
+    description: 'Learn how salaried employees and self-employed proprietors navigate bank OTS negotiations differently to secure a one-time settlement.',
     images: ['https://www.settleloans.in/images/infographics/loan-settlement-for-salaried-vs-self-employed.jpg'],
   },
 };
@@ -556,19 +556,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
                 When evaluating an OTS offer from either a salaried employee or a self-employed business owner, the bank credit committee applies a financial benchmarking calculation known as the <strong>Net Present Value (NPV) of Recovery</strong>:
               </p>
 
-              {/* JSX Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Credit Committee Recovery Valuation Model</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoverable cash flows over time, r is the bank&apos;s internal hurdle discount rate, and deductions account for 3–5 years of judicial court friction, advocate retainers, recovery agency commissions, and capital locked in non-yielding NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 For a salaried employee, if the bank realizes that pursuing civil litigation will yield only limited garnishable funds under Section 60 CPC wage exemptions while incurring significant advocate costs, the NPV of an upfront 50% cash settlement is far higher than prolonged litigation. For a defunct business enterprise, the NPV of litigation is virtually negative, forcing the credit committee to accept steep 55% to 70% haircuts to recover liquid capital immediately.
@@ -685,7 +673,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
               </p>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Sanction Letter Forensics, Direct Remittance, ₹0 NDC Checks &amp; CIBIL Trajectory

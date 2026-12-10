@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Loan Settlement Process in India: Complete Guide',
-    description: 'The definitive guide to the loan settlement process in India. Learn about OTS negotiation stages, RBI rules 2024, and how to get a 100% waiver on interest.',
+    description: 'The definitive guide to the loan settlement process in India. Learn about OTS negotiation stages, RBI rules 2024, and how penal charges are waived on interest.',
     url: 'https://www.settleloans.in/loan-settlement-process-in-india',
     type: "article",
     images: ['https://www.settleloans.in/og-image.jpg'],
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: 'Loan Settlement Process in India: Complete Guide',
-    description: 'The definitive guide to the loan settlement process in India. Learn about OTS negotiation stages, RBI rules 2024, and how to get a 100% waiver on interest.',
+    description: 'The definitive guide to the loan settlement process in India. Learn about OTS negotiation stages, RBI rules 2024, and how penal charges are waived on interest.',
     images: ['https://www.settleloans.in/og-image.jpg'],
   },
 };
@@ -53,8 +53,8 @@ export default function LoanSettlementProcessPage() {
                 "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-05",
-                "dateModified": "2026-10-27",
-                "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-india#webpage" }
+                "dateModified": "2026-12-10",
+                "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
             },
             {
                 "@type": "FAQPage",
@@ -95,6 +95,7 @@ export default function LoanSettlementProcessPage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             Loan Settlement Process <br className="hidden md:block" /> In India: Master Guide
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
                             Navigate the complex journey from default to debt-free status. A detailed, research-backed walkthrough of India's settlement mechanics.
                         </p>

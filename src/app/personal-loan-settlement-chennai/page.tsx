@@ -616,19 +616,7 @@ export default function Page() {
                   When an unsecured personal loan defaults, the lending institution faces significant financial friction. If the bank initiates civil recovery proceedings through an Order 37 summary suit in a Chennai Civil Court or approaches a Debt Recovery Tribunal (DRT for debts exceeding ₹20 Lakhs), it must pay substantial ad-valorem court fees (typically 1% to 3% of the claim), retain senior legal counsel, and endure 4 to 7 years of court delays. Furthermore, because unsecured loans lack hypothecated collateral, the final probability of cash recovery through asset attachment remains minimal.
                 </p>
 
-                {/* Formula Container Box */}
-                <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                  <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                    <Calculator className="w-4 h-4" />
-                    <span>Recovery Valuation Benchmark</span>
-                  </div>
-                  <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                    NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                  </div>
-                  <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                    Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                  </p>
-                </div>
+                
 
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                   When a borrower presents an immediate lump-sum or structured OTS payment through qualified legal advocates, the bank eliminates protracted litigation expenses, recovers liquid capital, and immediately writes back 100% of its locked regulatory provisions into its quarterly profit ledger. As a result of this commercial calculation, bank credit committees routinely approve compromise settlements granting <strong>40% to 65% principal haircuts</strong>, along with complete 100% waivers of all accumulated penal interest, late fees, and bounce charges.

@@ -190,7 +190,7 @@ Yours faithfully,
       question: "Can a bank or recovery agent send the police to arrest me for unpaid EMIs?",
       answer: (
         <p>
-          <strong>No, absolutely not. The police have zero jurisdiction to intervene in standard civil loan defaults or arrest borrowers for missed EMIs.</strong> Police officers cannot register an FIR for non-payment of an unsecured loan. Any recovery agent claiming they are calling from a police station or arriving with police escorts is engaging in <em>Criminal Intimidation (Section 506 IPC / Section 351 BNS)</em> and <em>Extortion (Section 384 IPC / Section 308 BNS)</em>, both of which are severely punishable under Indian law.
+          <strong>Not for genuine inability to repay.</strong> Missing EMIs on an unsecured loan is a civil matter, so default by itself is not a crime and does not lead to arrest. Police become involved only where a separate offence is alleged, such as cheating or a bounced cheque. Any recovery agent claiming they are calling from a police station or arriving with police escorts is engaging in <em>Criminal Intimidation (Section 506 IPC / Section 351 BNS)</em> and <em>Extortion (Section 384 IPC / Section 308 BNS)</em>, both of which are severely punishable under Indian law.
         </p>
       )
     },
@@ -766,7 +766,7 @@ Yours faithfully,
               <div className="bg-slate-100 border-t border-slate-200 py-3 px-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span><strong>Key Takeaway:</strong> Inability to pay personal loans is a civil contract breach; you cannot be jailed. Settle your debt cleanly with 40%–70% waivers.</span>
+                  <span><strong>Key Takeaway:</strong> Genuine inability to repay a personal loan is a civil matter, not a crime, so default alone does not lead to jail. Criminal provisions apply only to things like cheque bounce (Section 138 NI Act) or fraud, and settlement terms depend on the lender.</span>
                 </div>
                 <Link href="/contact" className="text-[#1F5EFF] font-bold hover:underline">
                   Get Free Case Evaluation &rarr;
@@ -1181,7 +1181,7 @@ Yours faithfully,
                   Settlement vs Restructuring
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-services"
+                  href="/services/personal-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Personal Loan Settlement Services

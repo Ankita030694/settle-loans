@@ -475,19 +475,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
                 When an unsecured retail loan crosses 90 days overdue, it becomes a Non-Performing Asset (NPA) under RBI IRACP norms. This requires banks to stop recognizing interest income and allocate mandatory capital provisions from operating profits—starting at 15% to 25% and rising to 100% over time. Bank credit committees evaluate settlements against prolonged recovery friction using Net Present Value (NPV):
               </p>
 
-              {/* Formula JSX Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Litigation under Order 37 CPC or Section 138 NI Act takes 3 to 5 years, incurring heavy legal retainers and locking capital. When an advocate proves recovery agents violated RBI calling hours, the bank&apos;s risk escalates. To avoid Ombudsman sanctions, lenders routinely accept a One-Time Settlement (OTS), waiving 40% to 65% of outstanding dues.

@@ -571,19 +571,7 @@ export default function PersonalLoanSettlementBhubaneswarPage() {
                 Banks review settlement proposals using RBI Net Present Value (NPV) rules. Unsecured loans carry no collateral. Banks compare settlement cash against slow court lawsuits. Order 37 CPC suits take 3 to 5 years in court. They involve high legal costs and locked bad loan funds. An early settlement gives banks better net cash value.
               </p>
 
-              {/* JSX Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is recovered cash. The letter r is discount rate. Deductions cover court costs and locked capital.
-                </p>
-              </div>
+              
 
               {/* Settlement Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic Settlement Haircut Slabs by Product &amp; Aging in Bhubaneswar</h3>

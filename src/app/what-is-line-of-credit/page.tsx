@@ -58,7 +58,7 @@ export default function WhatIsLineOfCredit() {
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/what-is-line-of-credit"
-      }
+      }, "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-07-24", "dateModified": "2026-12-10"
     },
     {
       "@context": "https://schema.org",
@@ -161,6 +161,7 @@ export default function WhatIsLineOfCredit() {
           <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
             What is a <span className="text-[#1F5EFF]">Line of Credit</span>?
           </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
           <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
             Is a 'Line of Credit' better than a Personal Loan? Understand how this revolving credit facility can give you financial flexibility and save you thousands in interest.
           </p>
@@ -381,7 +382,7 @@ export default function WhatIsLineOfCredit() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/how-to-improve-cibil-score" className="group flex items-center text-sm font-semibold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/credit-score-improvement" className="group flex items-center text-sm font-semibold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Improve Credit Score
                     </Link>

@@ -124,7 +124,7 @@ const jsonLdGraph = {
       "description": "Comprehensive legal and cyber defense protocol detailing criminal provisions under BNS, IT Act 2000, RBI Digital Lending Master Directions, and national cyber grievance redressal portals against fraudulent lending apps.",
       "image": "https://www.settleloans.in/images/infographics/instant-loan-app-harassment-se-kaise-bache.jpg",
       "datePublished": "2026-08-26",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/instant-loan-app-harassment-se-kaise-bache#webpage"

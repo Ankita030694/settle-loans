@@ -86,7 +86,7 @@ export default function BajajFinancePersonalLoanSettlementClient() {
     { id: 'recovery-agent-rules-anti-harassment', title: '6. Recovery Practices & RBI Harassment Defense' },
     { id: 'step-by-step-bajaj-settlement', title: '7. Step-by-Step NBFC Settlement Roadmap' },
     { id: 'section-25-pssa-lok-adalat-defense', title: '8. Section 25 Notices, Section 138 & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-recovery', title: '10. CIBIL Score Trajectory & recovery' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -764,11 +764,11 @@ export default function BajajFinancePersonalLoanSettlementClient() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Authenticating Bajaj Settlement Letters & Enforcing NDC

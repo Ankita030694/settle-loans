@@ -588,19 +588,7 @@ export default function UnfairContractTermsLoanAgreementsPage() {
                 When you challenge unfair loan terms under Section 2(46), banks check their recovery costs. They face court delays, fee cuts. And high legal bills:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Unfair Contract Risk &amp; Recovery NPV Formula</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Contractual Risk - Penal Deductions - Legal Costs
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  C_t is future cash. r is capital cost. Deductions cover court fee cuts and lost fines.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Fighting loan contracts in consumer court brings public risk. Courts often strike out bad fees. Thus, banks prefer deep OTS discounts for fast cash closure.

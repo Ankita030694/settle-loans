@@ -42,7 +42,7 @@ export default function PersonalLoanDebtSettlementPage() {
     "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
     "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-10-27", "image": "https://www.settleloans.in/og-image.jpg",
   };
 
   return (

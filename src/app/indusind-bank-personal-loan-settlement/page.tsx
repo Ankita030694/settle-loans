@@ -589,19 +589,7 @@ export default function IndusIndBankPersonalLoanSettlementPage() {
                 Once an unsecured personal loan crosses 12 months in default, IndusInd Bank has fully provisioned 100% of the principal against its capital reserves. At this stage, the bank evaluates any compromise proposal against an internal <strong>Net Present Value (NPV) Recovery Benchmark</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>IndusInd Bank Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoverable cash flows over time, r is IndusInd Bank&apos;s internal discount hurdle rate, and deductions account for 3–5 years of judicial delay in civil summary suits, advocate retainers, and the capital drag of locked NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because unsecured civil litigation under Order 37 of the Code of Civil Procedure (CPC) involves substantial advocate fees and protracted court schedules, IndusInd Bank&apos;s Credit Committee frequently finds that accepting an immediate lump-sum settlement of 35% to 55% of the principal balance delivers a higher net economic yield than multi-year legal pursuit.

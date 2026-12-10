@@ -58,8 +58,8 @@ export default function ExperianCreditHistoryPage() {
               "headline": "Experian Credit History vs CIBIL | Check & Fix Errors Free",
               "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
               "datePublished": "2026-07-23",
-              "dateModified": "2026-11-09",
-              "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
+              "dateModified": "2026-12-10",
+              "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "image": "https://www.settleloans.in/og-image.jpg"
             },
             {
               "@context": "https://schema.org",
@@ -162,6 +162,7 @@ export default function ExperianCreditHistoryPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Understanding Your <span className="text-[#1F5EFF]">Experian</span> Credit History
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Your CIBIL is fine but your loan got rejected? The bank might be looking at your Experian report. Here's how to check it and fix errors.
             </p>

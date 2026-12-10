@@ -36,7 +36,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'One Time Settlement OTS Kaise Le: Bank NPA Strategy & ₹0 NDC Guide',
-  description: 'One Time Settlement OTS kaise le? Learn how to approach bank NPA Stressed Asset management, draft an OTS proposal, secure 40-70% waivers, and get a ₹0 NDC.',
+  description: 'One Time Settlement OTS kaise le? Learn how to approach bank NPA Stressed Asset management, draft an OTS proposal, secure a one-time settlement, and get a ₹0 NDC.',
   keywords: [
     'one time settlement ots kaise le',
     'one time settlement ots kaise kare',
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'One Time Settlement (OTS) Kaise Kare | SettleLoans',
-    description: 'One Time Settlement OTS kaise le? Learn how to approach bank NPA Stressed Asset management, draft an OTS proposal, secure 40-70% waivers, and get a ₹0 NDC.',
+    description: 'One Time Settlement OTS kaise le? Learn how to approach bank NPA Stressed Asset management, draft an OTS proposal, secure a one-time settlement, and get a ₹0 NDC.',
     url: 'https://www.settleloans.in/one-time-settlement-ots-kaise-kare',
     siteName: 'SettleLoans',
     images: [
@@ -466,18 +466,7 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
               </div>
 
               {/* NPV Valuation Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <div className="space-y-4 text-slate-700 leading-relaxed text-base">
                 <p>

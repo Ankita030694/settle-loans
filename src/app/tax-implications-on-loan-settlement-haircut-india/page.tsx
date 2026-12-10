@@ -220,7 +220,7 @@ const tocItems = [
   { id: 'tax-implications-infographic-visual-guide', title: '5. Infographic: Loan Waiver Tax Decision Matrix & Defense Framework' },
   { id: 'advocate-protocol-post-settlement-tax-immunity', title: '6. The 4-Stage Legal Protocol for Post-Settlement Tax Immunity' },
   { id: 'negotiating-tax-safe-one-time-settlement-ots', title: '7. Structuring Tax-Safe One-Time Settlement (OTS) Terms with Lenders' },
-  { id: 'sanction-forensics-rbi-ndc-mandate-cibil', title: '8. Sanction Forensics, Direct Remittance, RBI ₹0 NDC Mandate & Bureau Trajectory' },
+  { id: 'sanction-forensics-rbi-ndc-mandate-cibil', title: '8. Sanction Forensics, Direct Remittance, No Dues Certificate & Bureau Trajectory' },
   { id: 'comparative-tax-matrix-loan-categories', title: '9. Comprehensive Tax Matrix Across Loan Categories & Legal Forums' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Comprehensive Financial Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions: Loan Haircut Taxability in India' },
@@ -663,10 +663,10 @@ export default function TaxImplicationsLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics, Direct Remittance, RBI NDC Mandate & CIBIL */}
+            {/* Section 8: Sanction Letter Forensics, Direct Remittance, No Dues Certificate & CIBIL */}
             <section id="sanction-forensics-rbi-ndc-mandate-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Sanction Forensics, Direct Remittance, RBI ₹0 NDC Mandate &amp; Bureau Trajectory
+                8. Sanction Forensics, Direct Remittance, No Dues Certificate &amp; Bureau Trajectory
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A critical danger during debt resolution is executing settlements based on unauthorized or forged letters issued by unauthorized third-party recovery telecallers. Borrowers must verify every settlement document through four forensic checkpoints before remitting funds:

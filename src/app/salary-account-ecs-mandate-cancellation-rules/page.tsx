@@ -598,19 +598,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                 When an unsecured loan stays unpaid for 90 days, the bank must set aside capital in reserves. Bank credit committees evaluate settlements using the <strong>Net Present Value (NPV) Recovery Formula</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  In this formula, C_t is expected cash recovery. And r is the discount rate. Deductions cover court trials, lawyer fees. And capital locked in NPA reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Section 25 PSSA court cases take years and cost banks heavy fees. Banks often prefer an immediate settlement to recover cash quickly.
@@ -741,7 +729,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics &amp; NDC for Mandate Debt</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

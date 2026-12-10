@@ -26,7 +26,7 @@ export default function FibeSettlementPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-16",
-        "dateModified": "2026-10-27",
+        "dateModified": "2026-12-10",
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/loan-settlement/fibe"
@@ -100,6 +100,7 @@ export default function FibeSettlementPage() {
             <h1 className="text-4xl md:text-7xl font-black mb-8 leading-[1.1] text-[#FF9F00]">
               Fibe (EarlySalary) <br className="hidden md:block"/> Loan Settlement Guide
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#FF9F00]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-xl md:text-2xl opacity-90 mb-10 max-w-2xl mx-auto font-medium text-slate-600">
               Struggling with high-interest app loans? Navigate the Fibe OTS process with expert legal backup; the waiver depends on your case.
             </p>

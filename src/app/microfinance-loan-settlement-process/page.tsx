@@ -560,19 +560,7 @@ export default function MicrofinanceLoanSettlementPage() {
                 Institutional compromise settlements in the microfinance domain are not arbitrary concessions; they are mathematically determined under the <em>RBI Master Direction on Compromise Settlements and Technical Write-offs (2023)</em>. When an MFI Stressed Asset Management Committee evaluates a hardship petition, it compares immediate cash recovery against the Net Present Value (NPV) of protracted recovery litigation:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Microfinance Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Friction - ECL Capital Provisioning
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future field collections, r is the institution&apos;s cost of capital, and deductions account for 3 to 5 years of legal enforcement costs against collateral-free borrowers and capital frozen in 100% bad-debt provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Because microfinance exposures typically range between ₹25,000 and ₹1,50,000 per borrower, pursuing contested civil court litigation across rural jurisdictions is economically unviable for lending institutions. Filing civil suits under Order 37 of the Code of Civil Procedure (CPC) or initiating arbitration requires court fees, advocate retainers, and prolonged hearings that quickly exceed the total loan value. Consequently, when presented with a robust legal hardship dossier, NBFC-MFIs prioritize immediate compromise settlements that release capital provisions and eliminate balance-sheet drag.

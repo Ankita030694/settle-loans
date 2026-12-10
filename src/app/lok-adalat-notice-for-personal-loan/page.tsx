@@ -54,7 +54,7 @@ const jsonLdGraph = {
       "description": "An exhaustive, forensic legal guide for Indian borrowers receiving Lok Adalat notices for personal loan defaults. Discover why attendance is voluntary, why no arrest warrants can be issued, how Section 21 of the Legal Services Authorities Act makes settlements final, and step-by-step negotiation tactics.",
       "image": "https://www.settleloans.in/images/infographics/lok-adalat-notice-for-personal-loan.jpg",
       "datePublished": "2026-08-20",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": "https://www.settleloans.in/lok-adalat-notice-for-personal-loan",
       "author": { "@type": "Person", "@id": "https://www.settleloans.in/authors/ashish-jhangra#person", "name": "Ashish Jhangra", "url": "https://www.settleloans.in/authors/ashish-jhangra" },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }

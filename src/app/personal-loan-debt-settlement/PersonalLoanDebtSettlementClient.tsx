@@ -61,6 +61,7 @@ export default function PersonalLoanDebtSettlementClient() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 leading-tight">
             Personal Loan Debt Settlement: <span className="text-[#2D68FF]">A Complete Guide</span>
           </h1>
+<p className="mt-3 text-sm opacity-80 text-slate-500" data-byline="true">By <a href="/authors/ashish-jhangra" className="underline underline-offset-2">Ashish Jhangra</a> · Updated <time dateTime="2026-10-27">27 October 2026</time></p>
           <p className="text-lg text-slate-300 max-w-2xl mb-10 leading-relaxed">
             Struggling with mounting personal loan EMIs? Discover how debt settlement and consolidation can help you regain financial freedom, understand RBI guidelines, and protect yourself from recovery harassment.
           </p>

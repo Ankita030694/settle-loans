@@ -570,19 +570,7 @@ export default function Page() {
                   Bank committees on MG Road assess OTS offers. They use the <strong>Net Present Value (NPV) formula</strong>. They weigh quick cash against years of slow court recovery.
                 </p>
 
-                {/* Formula Container Box */}
-                <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                  <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                    <Calculator className="w-4 h-4" />
-                    <span>Recovery Valuation Benchmark</span>
-                  </div>
-                  <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                    NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                  </div>
-                  <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                    Here C_t is expected yearly recovery. The symbol r is the discount rate. Deductions cover court costs and locked NPA funds.
-                  </p>
-                </div>
+                
 
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                   Court battles tie up bank funds and incur legal fees. A cash OTS gives quick liquidity to the lender. Under RBI rules, bank committees approve <strong>40% to 70% principal waivers</strong>. They also waive 100% of penal interest and late fees.

@@ -99,7 +99,7 @@ export default function TwoLakhPersonalLoanSettlementClient() {
     { id: 'step-by-step-settlement-roadmap', title: '6. Step-by-Step Settlement Roadmap' },
     { id: 'legal-exposure-section-138-pssa-civil-action', title: '7. Section 138, Section 25 & Police Myths' },
     { id: 'bilateral-ots-vs-lok-adalat-vs-restructuring', title: '8. Comparative Resolution Avenues' },
-    { id: 'sanction-letter-audit-ndc-mandate', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-mandate', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-score-trajectory-rebuilding', title: '10. CIBIL Trajectory & Credit Rebuilding' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -669,14 +669,14 @@ export default function TwoLakhPersonalLoanSettlementClient() {
               </p>
             </section>
 
-            {/* Section 9: The OTS Sanction Letter Audit: Mandatory Clauses & The ₹0 NDC Mandate */}
+            {/* Section 9: The OTS Sanction Letter Audit: Mandatory Clauses & The No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                The OTS Sanction Letter Audit: Mandatory Clauses &amp; The ₹0 NDC Mandate
+                The OTS Sanction Letter Audit: Mandatory Clauses &amp; The No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A major hazard in settling small-ticket loans is falling victim to unauthorized recovery agent fraud. In countless instances, borrowers transfer funds based on verbal promises or fraudulent WhatsApp receipts, only to discover that the bank credited the payment toward partial overdue interest while keeping the ₹2 Lakh loan delinquent.

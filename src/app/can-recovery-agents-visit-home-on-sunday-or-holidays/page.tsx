@@ -163,7 +163,7 @@ const jsonLdGraph = {
       "description": "In-depth statutory breakdown examining the illegality of unannounced recovery agent visits on Sundays and festive occasions. Understand RBI Fair Practice guidelines, constitutional privacy protections under Article 21, and actionable debt settlement strategies.",
       "image": "https://www.settleloans.in/images/infographics/can-recovery-agents-visit-home-on-sunday-or-holidays.jpg",
       "datePublished": "2026-09-01",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/can-recovery-agents-visit-home-on-sunday-or-holidays#webpage"
@@ -481,19 +481,7 @@ export default function CanRecoveryAgentsVisitHomeOnSundayOrHolidaysPage() {
                 Civil suits for ₹3 Lakhs to ₹25 Lakhs cost heavy fees and take 3 to 5 years. Unsecured loans have no collateral to seize. Household items are safe under Section 60 of the Code of Civil Procedure, 1908 (CPC). Banks judge recovery via Net Present Value (NPV):
               </p>
 
-              {/* Recovery Valuation Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is expected cash inflow over time t. The letter r is the bank discount rate. Deductions cover legal fees and locked capital.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Civil court cases yield low returns. Thus, banks prefer a fast One-Time Settlement (OTS). A 40% to 65% waiver gives the bank quick cash. It frees locked capital. Sunday visits are cheap scare tactics before settlement talks.

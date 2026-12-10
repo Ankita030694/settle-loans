@@ -575,19 +575,7 @@ export default function HowToGetPenalInterestWaivedInLoanSettlementPage() {
                 Because uncollected penal charges have already been reversed from operating income and 100% provisioned on the balance sheet, recovering non-principal charges holds zero tangible economic value for the bank. When deciding whether to accept a compromise settlement, the bank&apos;s Stressed Asset Resolution Committee evaluates the <strong>Net Present Value (NPV) of Recovery</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction, advocate retainers, civil stamp duties, and capital locked in idle NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Litigating an unsecured loan claim in civil court to chase inflated penal charges incurs heavy court fees and takes years. Conversely, accepting an immediate One-Time Settlement (OTS) anchored strictly to discounted core principal releases locked provisioning capital back into the bank&apos;s distributable profit reserves.
@@ -758,7 +746,7 @@ export default function HowToGetPenalInterestWaivedInLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, NDC Mandate & CIBIL */}
+            {/* Section 8: Remittance, No Dues Certificate & CIBIL */}
             <section id="remittance-rbi-ndc-mandate-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Settlement Remittance, Written No Dues Certificate &amp; CIBIL Bureau Trajectory

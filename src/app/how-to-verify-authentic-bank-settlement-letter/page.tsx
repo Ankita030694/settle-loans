@@ -560,18 +560,7 @@ export default function VerifyAuthenticBankSettlementLetterPage() {
                 When a genuine One-Time Settlement proposal is evaluated, the bank&apos;s Credit Committee compares the immediate lump-sum settlement offer against the <strong>Net Present Value (NPV) of Estimated Recovery</strong> through formal litigation:
               </p>
 
-              {/* Clean JSX Formula Container */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank OTS Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t represents estimated recoverable cash flows over time, while r is the bank&apos;s discount rate. Deductions account for advocate retainers, court fees, multi-year execution delays, and capital locked in mandatory provisioning.</p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because an authentic OTS involves writing off bank capital, only designated Credit Committees have the legal and statutory authority to approve the compromise and issue an official sanction letter. Frontline recovery agents who claim they have &quot;personally approved&quot; your discount are committing blatant fraud.
@@ -761,7 +750,7 @@ export default function VerifyAuthenticBankSettlementLetterPage() {
             {/* Section 8: Safe Remittance Protocols & CIBIL Recovery */}
             <section id="safe-remittance-ndc-cibil-recovery" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Safe Remittance, RBI ₹0 NDC Mandate & CIBIL Update
+                8. Safe Remittance, No Dues Certificate & CIBIL Update
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Once the One-Time Settlement sanction letter has passed all 7 forensic verification checks, executing the settlement payment requires absolute procedural discipline. Adhere strictly to the following three safe remittance channels:

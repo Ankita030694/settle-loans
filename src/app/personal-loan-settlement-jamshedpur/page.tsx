@@ -553,19 +553,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
                 As bad debts age from Substandard to Doubtful categories, RBI mandates compel lenders to lock away regulatory capital reserves between 15% and 100%. Carrying delinquent unsecured assets depresses the lender Capital Adequacy Ratio (CAR). Consequently, bank recovery committees evaluate settlement proposals using an institutional Net Present Value (NPV) recovery formula:
               </p>
 
-              {/* Clean Turbopack-Safe Formula Container */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents projected cash recovery, r is the institutional discount rate, and deductions account for multi-year court delays and tied-up capital provisioning reserves.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Litigating unsecured loans through local civil courts or DRT Ranchi routinely consumes four to seven years in legal fees and administrative overhead. Because unsecured loans carry no underlying physical assets to auction, banks recognize that immediate cash recovery holds greater net value than prolonged court disputes. This economic reality enables legal advocates to secure 40% to 65% debt waivers for qualifying borrowers.
@@ -710,7 +698,7 @@ export default function PersonalLoanSettlementJamshedpurPage() {
               </p>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-letter-forensics-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

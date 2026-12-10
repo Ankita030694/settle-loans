@@ -5,7 +5,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
     title: "What Percentage Do Banks Accept in Loan Settlement? | 2026 Guide",
-    description: "Learn what percentage banks accept in loan settlement in India. Our 5500+ word guide covers typical 30-60% waiver ranges, RBI guidelines, and negotiation secrets.",
+    description: "Learn what percentage banks accept in loan settlement in India. Our 5500+ word guide covers typical settlement ranges and what drives them, RBI guidelines, and negotiation secrets.",
     alternates: {
         canonical: "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement",
     },
@@ -50,8 +50,8 @@ export default function BankSettlementPercentagePage() {
                 "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-12",
-                "dateModified": "2026-10-27",
-                "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement#webpage" }
+                "dateModified": "2026-12-10",
+                "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-percentage-do-banks-accept-in-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
             },
             {
                 "@type": "FAQPage",
@@ -156,6 +156,7 @@ export default function BankSettlementPercentagePage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             What Percentage Do Banks <br className="hidden md:block" /> Accept in Loan Settlement?
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
                             Unlock the secrets of the banking system. Learn how to calculate your settlement offer and negotiate for a waiver as high as 70%.
                         </p>

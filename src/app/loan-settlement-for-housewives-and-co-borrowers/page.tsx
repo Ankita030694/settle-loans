@@ -225,7 +225,7 @@ const tocItems = [
   { id: 'infographic-visual-roadmap', title: '5. Visual Legal Defense & Settlement Map' },
   { id: 'rbi-anti-harassment-female-protections', title: '6. RBI Anti-Harassment Mandates for Women' },
   { id: 'advocate-ots-negotiation-strategy', title: '7. 4-Stage Advocate OTS Strategy (45%–65%)' },
-  { id: 'sanction-forensics-ndc-cibil-recovery', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-ndc-cibil-recovery', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-defense-matrix', title: '9. Comparative Legal Matrix: Myth vs Law' },
   { id: 'company-resolution-section', title: '10. SettleLoans Non-Earning Member Defense' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -435,19 +435,7 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
                 Under Order 21 Rule 37 CPC, civil courts cannot jail a debtor who has no money to pay. You can submit certified bank records and zero-income affidavits. This builds a clear <strong>Zero-Asset Defense</strong>. It shows the court that you face real financial hardship rather than wilful default.
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-4 my-4 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-1.5">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark (NPV Recovery Equation)</span>
-                </div>
-                <div className="text-center py-2.5 my-1.5 bg-slate-800/80 rounded-xl font-mono text-xs sm:text-sm text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-1.5">
-                  Here, C_t is the estimated recovery, and r is the discount rate. Court cases take 3 to 5 years and cost banks heavy legal fees. When a co-borrower has no assets, the bank cannot recover funds. The lender prefers a quick 45% to 65% OTS payout instead.
-                </p>
-              </div>
+              
             </section>
 
             {/* Section 5: Visual Infographic Banner */}
@@ -518,10 +506,10 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics, RBI NDC Mandate & CIBIL Recovery */}
+            {/* Section 8: Sanction Letter Forensics, No Dues Certificate & CIBIL Recovery */}
             <section id="sanction-forensics-ndc-cibil-recovery" className="space-y-3">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                8. Sanction Forensics &amp; RBI ₹0 NDC Mandate
+                8. Sanction Forensics &amp; No Dues Certificate
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 An authentic settlement letter must come on official bank letterhead. It must list both borrowers and their PAN numbers. It should state the exact settlement amount and confirm full debt closure. Always pay directly into the official bank loan account.

@@ -42,7 +42,7 @@ export default function SundayRecoveryRulesPage() {
         publisher: { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         datePublished: "2026-07-22",
         dateModified: "2026-12-10",
-        mainEntityOfPage: { "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#webpage" },
+        mainEntityOfPage: { "@id": "https://www.settleloans.in/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays#webpage" }, "image": "https://www.settleloans.in/og-image.jpg",
       },
       {
         "@type": "FAQPage",

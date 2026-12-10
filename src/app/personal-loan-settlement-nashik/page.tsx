@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.settleloans.in/personal-loan-settlement-nashik',
   },
   openGraph: {
-    title: 'Loan Settlement Services in Nashik: Legal Defense & 40%–70% OTS',
+    title: 'Loan Settlement Services in Nashik: Legal Defense',
     description:
       'Learn how to settle personal loans legally in Nashik. Stop bank recovery harassment and resolve debt with up to 60% OTS waiver via SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-nashik',
@@ -560,19 +560,7 @@ export default function PersonalLoanSettlementNashikPage() {
                 When a lawyer submits an OTS offer, the bank compares two choices. It checks if taking an immediate discounted lump sum is better than fighting a slow 5-year court case under Order 37 CPC.
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected recovery, r is the bank discount rate, and deductions cover court fees, lawyer costs, and locked NPA reserves under Ind AS 109.
-                </p>
-              </div>
+              
 
               <p>
                 Unsecured personal loans have no property collateral. Taking a borrower to civil court takes 4 to 7 years. The bank must spend large sums on court fees and lawyers with no guaranteed outcome.

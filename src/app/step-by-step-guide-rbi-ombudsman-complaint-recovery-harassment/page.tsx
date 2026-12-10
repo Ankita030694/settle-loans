@@ -602,19 +602,7 @@ export default function RbiOmbudsmanComplaintRecoveryHarassmentPage() {
                 Lenders act fast under Ombudsman review. Under RBI rules, banks must set aside funds for unpaid loans. An active Ombudsman complaint adds regulatory risk. Banks judge recovery value using Net Present Value (NPV):
               </p>
 
-              {/* Recovery Valuation Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected recovery over time t, r is the bank discount rate. And deductions cover court costs and locked capital.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 An active Ombudsman case cuts recovery value. Facing a possible compensation award and supervisory scrutiny, banks often prefer to pull back agents and may become more open to a One-Time Settlement.

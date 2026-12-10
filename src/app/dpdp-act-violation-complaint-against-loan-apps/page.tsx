@@ -163,7 +163,7 @@ const jsonLdGraph = {
       "description": "An exhaustive statutory analysis of borrower data privacy rights against illegal phonebook access by fintech applications in India. Explains DPDP Act 2023 compliance, Data Protection Board procedures, RBI digital lending mandates, and cybercrime defense.",
       "image": "https://www.settleloans.in/images/infographics/dpdp-act-violation-complaint-against-loan-apps.jpg",
       "datePublished": "2026-09-01",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/dpdp-act-violation-complaint-against-loan-apps#webpage"
@@ -586,19 +586,7 @@ export default function DpdpActViolationComplaintAgainstLoanAppsPage() {
                 Civil suits are too slow and costly for small loans. Court fees and litigation delay profits. Lenders therefore evaluate recovery with this formula:
               </p>
 
-              {/* Recovery Valuation Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Fintech Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - DPDP Penalty Exposure - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is expected cash recovery. And r is the discount rate. Deductions include legal fees, loan provisioning, and DPDP fines up to ₹250 Crores.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 A DPDP legal notice alters the risk balance. The threat of a ₹250 Crore fine exceeds the loan balance. Lenders may then be more open to a One-Time Settlement (OTS) and data deletion; the waiver depends on your case.

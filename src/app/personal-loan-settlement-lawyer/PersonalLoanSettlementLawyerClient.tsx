@@ -68,6 +68,7 @@ export default function PersonalLoanSettlementLawyerClient() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight mb-6 text-white">
             Hire a Personal Loan Settlement Lawyer to <span className="text-[#2D68FF] bg-clip-text">Stop Harassment</span>
           </h1>
+<p className="mt-3 text-sm opacity-80 text-white" data-byline="true">By <a href="/authors/ashish-jhangra" className="underline underline-offset-2">Ashish Jhangra</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
           <p className="text-lg md:text-xl text-slate-300 max-w-3xl mb-10 leading-relaxed font-medium">
             Are recovery agents crossing the line? Have you received a legal notice for defaulting on your personal loan? Protect your rights, act to stop the harassment, and negotiate a favorable settlement with the help of specialized debt relief advocates in India.
           </p>
@@ -481,7 +482,7 @@ export default function PersonalLoanSettlementLawyerClient() {
                 <Link href="/how-to-stop-loan-recovery-harassment" className="px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 rounded-full text-white text-xs font-bold uppercase tracking-wider transition-colors">
                   Stop Harassment
                 </Link>
-                <Link href="/personal-loan-settlement-services" className="px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 rounded-full text-white text-xs font-bold uppercase tracking-wider transition-colors">
+                <Link href="/services/personal-loan-settlement" className="px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 rounded-full text-white text-xs font-bold uppercase tracking-wider transition-colors">
                   Settlement Services
                 </Link>
               </div>

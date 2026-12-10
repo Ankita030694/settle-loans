@@ -93,7 +93,7 @@ const jsonLdGraph = {
       "description": "An exhaustive analysis of credit card settlement for balances exceeding ₹1 Lakh under Indian banking law. Covers violent interest compounding from 42%–48% APR, phantom balance deconstruction, bank provisioning rules, 60%–70% settlement discounts, and formal No Dues Certificate procedures.",
       "image": "https://www.settleloans.in/images/infographics/credit-card-settlement-above-1-lakh.jpg",
       "datePublished": "2026-08-22",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/credit-card-settlement-above-1-lakh#webpage"

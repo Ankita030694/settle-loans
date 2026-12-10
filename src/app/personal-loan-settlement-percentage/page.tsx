@@ -91,7 +91,7 @@ const jsonLdGraph = {
       "description": "An exhaustive, authoritative guide explaining what percentage banks and NBFCs accept for personal loan settlement in India. Covers average 30%–50% settlement benchmarks, RBI NPA provisioning formulas, bank-by-bank negotiation flexibility, and fund planning blueprints.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-percentage.jpg",
       "datePublished": "2026-08-19",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-percentage#webpage"

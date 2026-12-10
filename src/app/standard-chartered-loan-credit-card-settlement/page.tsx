@@ -590,19 +590,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                 When an unsecured credit card or personal loan defaults, Standard Chartered evaluates two competing paths: pursuing protracted civil litigation (filing summary suits under Order 37 CPC or Section 25 PSSA complaints in Magistrate Courts) versus accepting an immediate lump-sum cash compromise. Civil litigation in Indian judicial forums entails extensive legal retainers, court fee disbursements, process service delays, and an average resolution timeline of 3 to 7 years. During this prolonged period, the bank must maintain 100% provisioning on the non-performing asset, locking up valuable regulatory capital.
               </p>
 
-              {/* Clean NPV Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Standard Chartered Compromise Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future judicial recoveries across time t, r is the bank&apos;s weighted average cost of capital, and deductions account for direct legal advocate fees, court expenses, and the commercial cost of capital locked under 100% NPA balance-sheet provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Because unsecured credit lines lack underlying mortgage collateral, the bank&apos;s realistic probability of recovering 100% of the ledger balance through civil execution is extremely low. When a distressed borrower presents a credible, advocate-backed One-Time Settlement proposal offering immediate cash remittance (typically between <strong>35% and 60% of the total ledger balance</strong>, or <strong>50% to 70% of core principal</strong>), the discounted cash flow of the OTS significantly exceeds the Net Present Value of uncertain long-term litigation. Consequently, the bank&apos;s Stressed Asset Committee sanctions substantial principal haircuts while recording the remainder as an authorized compromise write-off.
@@ -732,7 +720,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

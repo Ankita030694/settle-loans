@@ -109,7 +109,7 @@ const MSMEAndBusinessLoansPage = () => {
                                 "headline": "Protect Your MSME: The Ultimate Legal Guide to Business Loan Default Defense",
                                 "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
-                                "datePublished": "2026-03-03"
+                                "datePublished": "2026-03-03", "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-12-10"
                             }
                         })
                     }}
@@ -124,6 +124,7 @@ const MSMEAndBusinessLoansPage = () => {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                             Best Lawyer for MSME <br className="hidden md:block" /> & Business Loan Defense
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-4xl mx-auto leading-[1.2] font-normal">
                             Don't let bank recovery destroy your business dreams. Leverage the power of the MSMED Act 2006 to stop SARFAESI, fight harassment, and restructure your debts legally.
                         </p>

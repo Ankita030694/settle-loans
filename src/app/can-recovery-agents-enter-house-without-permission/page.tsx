@@ -562,19 +562,7 @@ export default function CanRecoveryAgentsEnterHouseWithoutPermissionPage() {
                 Filing a civil suit for an unsecured personal loan of ₹5 Lakhs to ₹20 Lakhs costs money. The bank must pay court fees of 1% to 3%, hire lawyers. And wait 3 to 5 years. Household items cannot be seized due to Section 60 CPC exemptions. Thus, court recovery yields a low return. Banks evaluate settlements using Net Present Value (NPV):
               </p>
 
-              {/* Recovery Valuation Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is estimated recovery over years t, r is the bank discount rate. And deductions cover court fees and locked capital.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because long court cases lower NPV, banks prefer a negotiated One-Time Settlement (OTS). By granting a 40% to 65% waiver, the bank gets fast cash and releases locked provisions back into profits. Doorstep visits are just cheap pressure tactics before files move to the settlement team.

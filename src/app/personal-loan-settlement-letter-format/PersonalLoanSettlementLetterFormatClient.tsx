@@ -1304,7 +1304,7 @@ PAN: [Your PAN]`;
                   Loan Settlement vs Restructuring
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-company"
+                  href="/services/personal-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Company

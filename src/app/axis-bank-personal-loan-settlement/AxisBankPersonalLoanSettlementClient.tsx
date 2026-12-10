@@ -98,7 +98,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
     { id: 'infographic-resolution-blueprint', title: '5. Visual Resolution Blueprint' },
     { id: 'axis-ots-policy-haircut-formula', title: '6. OTS Haircut Policy & NPV Valuation Formula' },
     { id: 'step-by-step-settlement-process', title: '7. Step-by-Step SARB Settlement Roadmap' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '8. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '8. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-recovery', title: '9. CIBIL Score Trajectory & recovery' },
     { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -570,19 +570,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
                 When a loan transitions into an NPA, Axis Bank is legally mandated to set aside regulatory capital provisions. On unsecured credit lines, this provisioning burden reaches 25% within 12 months, 40%–50% within 24 months, and 100% for Loss Assets. If Axis Bank pursues civil recovery through Order 37 summary suits or DRT cases, it faces major hurdles. It must pay court fees (typically 1% to 3% of claim value) and senior advocate retainers. It also endures 4 to 7 years of litigation with zero guarantee of asset discovery against an unsecured borrower.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                 An immediate cash settlement under OTS releases 100% of locked regulatory provisioning and eliminates legal overheads. so, the bank&apos;s Credit Committee routinely approves settlements offering <strong>40% to 65% debt waivers</strong> on principal debt. In addition, it approves a 100% waiver of unaccrued interest, penal levies, and late fees.
@@ -669,7 +657,7 @@ export default function AxisBankPersonalLoanSettlementClient() {
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Sanction Letter Forensics &amp; Mandatory ₹0 NDC Protocol

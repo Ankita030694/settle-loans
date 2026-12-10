@@ -53,8 +53,8 @@ export default function CreditScoreDropPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-28",
-        "dateModified": "2026-11-09",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -180,6 +180,7 @@ export default function CreditScoreDropPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Why Does My Credit Score Drop <br className="hidden md:block" /> Even Though I Pay on Time?
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
               It is one of the most frustrating experiences in modern finance. You are disciplined, you never miss a deadline, yet your score is in the red. We uncover the hidden technicalities that are hurting your credit health.
             </p>
@@ -677,7 +678,7 @@ export default function CreditScoreDropPage() {
             {/* Credibility Badge */}
             <div className="bg-gray-50 p-6 rounded-2xl flex items-center gap-4 border border-gray-100 opacity-60">
                 <FontAwesomeIcon icon={faScaleBalanced} className="text-gray-400 text-2xl" />
-                <p className="text-[10px] uppercase font-black tracking-widest text-gray-400">Trusted by 10k+ Indians</p>
+                <p className="text-[10px] uppercase font-black tracking-widest text-gray-400">Free first consultation</p>
             </div>
 
           </aside>

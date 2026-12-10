@@ -104,7 +104,7 @@ const jsonLd = {
       "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "datePublished": "2026-02-03",
-      "dateModified": "2026-10-27"
+      "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
     },
     {
       "@type": "FAQPage",
@@ -138,6 +138,7 @@ const Page = () => {
                     <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                         Empowering Meghalaya Borrowers with Strategic Loan Settlement
                     </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                     <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
                         Struggling with debt in Shillong, Tura, or Jowai? Leverage the Meghalaya Transfer of Land Act and RBI guidelines to achieve up to 60% debt waivers legally and with dignity.
                     </p>

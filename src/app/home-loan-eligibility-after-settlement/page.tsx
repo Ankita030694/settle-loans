@@ -50,8 +50,8 @@ export default function HomeLoanAfterSettlementPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-27",
-        "dateModified": "2026-10-27",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -168,6 +168,7 @@ export default function HomeLoanAfterSettlementPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Home Loan Eligibility <br className="hidden md:block" /> After Loan Settlement
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
               Is your past debt settlement blocking your dream of owning a home? Navigate the CIBIL recovery process, understand the 7-year rule, and discover the strategic path to a home loan approval.
             </p>

@@ -231,7 +231,7 @@ export default function AmericanExpressCreditCardSettlementPage() {
     { id: 'gurugram-legal-notices-pssa-cpc', title: '6. Gurugram Legal Notices, PSSA & CPC' },
     { id: 'arbitration-lok-adalat-conciliation', title: '7. Unilateral Arbitration & Lok Adalat' },
     { id: 'step-by-step-amex-settlement', title: '8. Step-by-Step Amex Settlement Roadmap' },
-    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-rebuilding', title: '10. CIBIL Trajectory & Score Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -567,19 +567,7 @@ export default function AmericanExpressCreditCardSettlementPage() {
                 When an Amex card defaults, the bank estimates court delays of 3 to 7 years. It adds legal fees and the drag of locked capital under 100% NPA reserves. If a borrower offers an immediate lump sum that beats this net recovery value, the Amex Credit Committee approves a large waiver.
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Amex Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is the expected recovery in year t. The letter r is the bank cost of funds. Long court delays and locked capital reduce returns. This makes an early cash settlement far better for the bank.
-                </p>
-              </div>
+              
 
               {/* Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic American Express Settlement Haircut Matrix by Card Product &amp; Aging</h3>

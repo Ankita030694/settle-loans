@@ -133,7 +133,7 @@ export default function AdityaBirlaFinanceEmiBounceChargesPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/aditya-birla-finance-emi-bounce-charges"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -252,6 +252,7 @@ export default function AdityaBirlaFinanceEmiBounceChargesPage() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               Aditya Birla Finance Personal Loan EMI &amp; NACH Bounce Charges
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Complete salaried borrower guide to Aditya Birla Finance (ABFL / Aditya Birla Capital / ABCD) Rs. 750 to Rs. 1,000 + GST bounce fees, up to 3% monthly penal charges, fintech co-lending mandates, and structured debt settlement.
             </p>

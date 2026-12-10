@@ -238,7 +238,7 @@ const tocItems = [
   { id: 'residential-harassment-defense-roadmap', title: '5. Harassment Defense Visual Roadmap' },
   { id: 'emergency-4-stage-advocate-protocol', title: '6. The 4-Stage Emergency Legal Protocol' },
   { id: 'forcing-compromise-settlement-ots', title: '7. Converting Harassment into 55% OTS' },
-  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & RBI ₹0 NDC Mandate' },
+  { id: 'sanction-forensics-rbi-ndc-mandate', title: '8. Sanction Forensics & No Dues Certificate' },
   { id: 'comparative-legal-defense-matrix', title: '9. Comparative Legal Defense Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -539,17 +539,7 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Third-party agents earn commissions only if they recover cash quickly. This drives rogue agents to use social shaming. When an advocate steps in, bank committees evaluate the file using the <strong>Net Present Value (NPV) of Recovery</strong> model.</p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">Here C_t is the expected cash recovery. And r is the discount rate. Deductions include court costs, lawyer fees, Ombudsman fines. And funds locked in NPA reserves.</p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Notices documenting slander, trespass. and RBI violations show the bank its legal risks. Fighting complaints costs more than settling the loan. Accepting a 40% to 55% settlement payment through an official One-Time Settlement becomes the bank&apos;s best money choice.</p>
             </section>
@@ -652,7 +642,7 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics &amp; NDC for Harassed Borrowers</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Debtors facing harsh collection agencies must stay alert during settlement. Collectors sometimes share fake letters on WhatsApp or ask for cash. Never transfer money until an advocate reviews and confirms the sanction letter.</p>

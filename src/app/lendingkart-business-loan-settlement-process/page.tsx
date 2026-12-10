@@ -211,7 +211,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
     { id: 'recovery-tactics-rbi-anti-harassment-defense', title: '6. Recovery Practices & RBI Harassment Shield' },
     { id: 'step-by-step-lendingkart-settlement', title: '7. Step-by-Step Compromise Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 PSSA, Sole Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-commercial-cibil-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-commercial-cibil-ndc', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '11. Frequently Asked Questions' },
   ];
@@ -543,19 +543,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
                 Under RBI Master Directions (DOR.STR.REC.20/21.04.048/2023-24), Lendingkart evaluates settlement proposals using Net Present Value (NPV) recovery benchmarks. Because MSME credit lines are unsecured, Lendingkart cannot invoke SARFAESI asset repossession. Pursuing recovery through civil suits involves court delays of 3 to 6 years, continuous legal costs, and trapped capital. A lump-sum compromise settlement yields a superior Net Present Value compared to uncertain judicial execution.
               </p>
 
-              {/* Clean Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic Lendingkart Settlement Haircut Slabs by Product &amp; Aging</h3>
               <div className="overflow-x-auto my-4">
@@ -825,7 +813,7 @@ export default function LendingkartBusinessLoanSettlementPage() {
             <section id="sanction-letter-audit-commercial-cibil-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Authenticating Settlement Letters &amp; PAN Liabilities

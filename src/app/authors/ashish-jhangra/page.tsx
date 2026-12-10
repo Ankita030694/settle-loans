@@ -111,7 +111,7 @@ export default function AshishJhangraProfile() {
             <p className="text-sm text-slate-500 mb-4">
               SettleLoans and AMA Legal Solutions are run by the same team. Read more <Link href="/about" className="text-[#2D68FF] hover:underline">about SettleLoans</Link> and our <Link href="/editorial-policy" className="text-[#2D68FF] hover:underline">editorial policy</Link>.
             </p>
-            <Link href="/personal-loan-settlement-services" className="text-[#2D68FF] font-bold hover:underline inline-flex items-center gap-2">
+            <Link href="/services/personal-loan-settlement" className="text-[#2D68FF] font-bold hover:underline inline-flex items-center gap-2">
               ← Back to Settle Loans
             </Link>
           </div>

@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Hero Fincorp Loan Settlement: Process, OTS Rules & Legal Defense (2026)',
-    description: 'Learn how to settle defaulted Hero Fincorp personal loans. Stop recovery calls, invoke RBI compromise frameworks, and negotiate 40% to 60% debt haircuts.',
+    description: 'Learn how to settle defaulted Hero Fincorp personal loans. Stop recovery calls, invoke RBI compromise frameworks, and negotiate a one-time settlement.',
     url: 'https://www.settleloans.in/hero-fincorp-personal-loan-settlement',
     siteName: 'SettleLoans',
     images: [
@@ -226,7 +226,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
     { id: 'recovery-agent-rules-anti-harassment', title: '6. Recovery Practices & RBI Harassment Defense' },
     { id: 'step-by-step-hero-fincorp-settlement', title: '7. Step-by-Step NBFC Settlement Roadmap' },
     { id: 'section-25-pssa-arbitration-lok-adalat', title: '8. Section 25 Notices, Arbitration & Lok Adalat' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-rehabilitation', title: '10. CIBIL Score Trajectory & Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Representation' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -557,19 +557,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
                 Under RBI Master Directions (2023), Hero FinCorp reviews OTS offers using Net Present Value (NPV). Since personal loans have no security, HFCL prefers fast cash today over years of slow court battles.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-5 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-2.5 my-2 bg-slate-800/80 rounded-xl font-mono text-xs sm:text-sm text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is expected recovery money, r is the discount rate, and deductions cover court costs and locked NPA funds.
-                </p>
-              </div>
+              
 
               {/* Settlement Haircut Slabs Table */}
               <h3 className="text-base font-bold text-slate-900 mb-2">Realistic Hero FinCorp Settlement Haircut Slabs by Aging</h3>
@@ -820,11 +808,11 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-10">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-3 leading-tight">Authenticating Hero FinCorp Settlement Letters</h2>
               <p className="text-slate-700 leading-relaxed mb-3 text-sm sm:text-base">

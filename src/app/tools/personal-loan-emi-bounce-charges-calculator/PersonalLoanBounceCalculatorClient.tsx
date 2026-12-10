@@ -729,7 +729,7 @@ export default function PersonalLoanBounceCalculatorClient() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/tools/personal-loan-emi-bounce-charges-calculator"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -856,6 +856,7 @@ export default function PersonalLoanBounceCalculatorClient() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               Personal Loan EMI Bounce &amp; Penal Charges Calculator
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Select your bank or NBFC to calculate exact NACH bounce fees, 18% GST, savings-bank return deductions, non-capitalized penal charges, and your 3-to-6-month overdue cost projection using verified lender schedules.
             </p>

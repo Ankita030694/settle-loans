@@ -562,19 +562,7 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                 Banks therefore evaluate One-Time Settlement proposals through a strict financial formula known as the <strong>Net Present Value (NPV) of Realizable Recovery</strong>:
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across time t, r is the bank discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions. When an advocate presents an immediate lump-sum settlement offer that exceeds the discounted NPV of protracted litigation, the Bank Credit Committee is economically and procedurally incentivized to approve a 40% to 70% debt haircut.
-                </p>
-              </div>
+              
             </section>
 
             {/* Section 8: Anti-Harassment Protections */}
@@ -843,13 +831,13 @@ export default function PersonalLoanSettlementDelhiNcrClient() {
                   Section 138 Cheque Bounce Defense
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-services"
+                  href="/services/personal-loan-settlement"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Services
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-company"
+                  href="/services/personal-loan-settlement"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Best Debt Settlement Companies

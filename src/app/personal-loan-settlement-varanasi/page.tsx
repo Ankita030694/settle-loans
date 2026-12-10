@@ -470,19 +470,7 @@ export default function PersonalLoanSettlementVaranasiPage() {
                 Our advocates submit an OTS file to the Settlement Committee. The bank compares fast OTS cash with slow civil suits using an NPV formula:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Recovery Valuation &amp; Haircut Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is expected recovery and r is discount rate. Court fees and locked NPA funds reduce bank returns.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Unsecured loans have no pledged property for SARFAESI auction. Civil suits in Varanasi take years and cost high stamp fees. Showing high Net Present Value wins our clients 40% to 70% principal cuts.

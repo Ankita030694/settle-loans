@@ -594,19 +594,7 @@ export default function RblBankCreditCardSettlementPage() {
                 A common misconception among defaulting cardholders is that bank settlements are arbitrary or based on sympathetic plea bargaining. In institutional reality, RBL Bank’s Central Stressed Asset Committee evaluates settlement proposals using rigorous Net Present Value (NPV) recovery algorithms. Because credit card debt lacks physical asset security, the bank calculates whether accepting an immediate cash settlement yields a higher net return than incurring protracted legal recovery expenses.
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>RBL Bank Credit Committee NPV Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation_Costs - Provisioning_Burden - Opportunity_Cost
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across time t, r is the bank&apos;s internal discount rate, and deductions account for 3–5 years of civil court friction, advocate fees, and capital blocked in non-yielding NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4">
                 When legal representation proves that the borrower lacks attachable liquid assets and suffers genuine financial hardship, RBL Bank&apos;s credit risk models indicate that continuing litigation will yield negative net present value. Based on our extensive case data across thousands of settled RBL credit card accounts, typical settlement haircut benchmarks operate as follows:

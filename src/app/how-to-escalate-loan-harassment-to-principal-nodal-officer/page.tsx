@@ -128,7 +128,7 @@ const jsonLdGraph = {
       "description": "A comprehensive regulatory and legal blueprint detailing how aggrieved borrowers can bypass unhelpful branch staff, file formal statutory representations directly with the bank's Principal Nodal Officer (PNO) under RBI Master Directions, trigger mandatory Internal Ombudsman scrutiny, legally freeze third-party recovery operations, and convert institutional exposure into a structured One-Time Settlement.",
       "image": "https://www.settleloans.in/images/infographics/how-to-escalate-loan-harassment-to-principal-nodal-officer.jpg",
       "datePublished": "2026-09-02",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/how-to-escalate-loan-harassment-to-principal-nodal-officer#webpage"

@@ -88,7 +88,7 @@ export default function SbiPersonalLoanSettlementClient() {
     { id: 'why-sbi-prefers-lok-adalat', title: '6. SBI Preference for Lok Adalat' },
     { id: 'legal-defense-sbi-notices', title: '7. Legal Defense & Summons' },
     { id: 'step-by-step-settlement-roadmap', title: '8. Step-by-Step OTS Protocol' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter & No Dues Certificate' },
     { id: 'cibil-impact-credit-recovery', title: '10. CIBIL Trajectory & Repair' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -722,7 +722,7 @@ export default function SbiPersonalLoanSettlementClient() {
                 <span>9. Sanction Letter Audit &amp; ₹0 NDC Verification</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-3 leading-tight">
-                Sanction Letter Audit Checklist &amp; Statutory ₹0 NDC Mandate
+                Sanction Letter Audit Checklist &amp; Statutory No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-3 text-base">
                 Never pay against verbal assurances or agent letters. Payments made without a validated sanction are treated as routine interest part-payments, leaving the default active.

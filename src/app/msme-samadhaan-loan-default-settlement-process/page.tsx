@@ -120,7 +120,7 @@ const jsonLdGraph = {
       "description": "An exhaustive statutory, financial, and legal analysis explaining how micro, small, and medium enterprises registered under Udyam can navigate working capital distress, leverage the MSMED Act and MSEFC Samadhaan portal, enforce RBI Prudential Restructuring Frameworks, and secure deep One-Time Settlements without forfeiting essential plant and machinery.",
       "image": "https://www.settleloans.in/images/infographics/msme-samadhaan-loan-default-settlement-process.jpg",
       "datePublished": "2026-09-01",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/msme-samadhaan-loan-default-settlement-process#webpage"
@@ -524,16 +524,7 @@ export default function MSMESamadhaanLoanDefaultSettlementPage() {
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">Banks compare an upfront cash offer against the slow outcome of SARFAESI auctions. Plant auctions often fail for lack of buyers. Reserve prices must be cut by 10% to 20%. and DRT court case can last 3 to 7 years.</p>
 
               {/* Recovery Valuation Benchmark Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">Expected future auction recovery is discounted against court costs, lawyer fees. And locked capital reserves.</p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">When our lawyers show that a 45% cash OTS gives better net recovery than 5 years in court, the bank&apos. s Zonal Committee has full regulatory justification to approve the settlement.</p>
             </section>

@@ -100,7 +100,7 @@ export default function PersonalLoanSettlementPuneClient() {
     { id: 'npv-haircut-valuation-formula', title: '6. NPV Formula & 40–70% Waivers' },
     { id: 'pune-district-court-lok-adalat', title: '7. Shivajinagar Court & Lok Adalat' },
     { id: 'step-by-step-settlement-roadmap', title: '8. Step-by-Step Resolution Roadmap' },
-    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter & No Dues Certificate' },
     { id: 'cibil-score-rebuilding-plan', title: '10. CIBIL Score Rehabilitation' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Shield in Pune' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -584,19 +584,7 @@ export default function PersonalLoanSettlementPuneClient() {
                 Institutional debt settlement is not a subjective barter; it is a structured financial calculation governed by the <strong>RBI Master Direction on Compromise Settlements and Technical Write-offs (2023)</strong>. Bank Credit Approval Committees in Pune assess settlement proposals using a mathematical Net Present Value (NPV) Recovery Benchmark.
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries over time, r is the bank&apos;s discount rate, and deductions account for 3–5 years of court friction in Pune District Courts alongside capital locked in mandatory NPA provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Because unsecured personal loans carry zero underlying collateral to auction, the bank&apos;s projected judicial recovery after deducting legal retainers and court fees is minimal. Consequently, an immediate lump-sum settlement of 30% to 50% of the book debt yields a higher Net Present Value for the lender than prolonged litigation.
@@ -694,14 +682,14 @@ export default function PersonalLoanSettlementPuneClient() {
               </ul>
             </section>
 
-            {/* Section 9: OTS Sanction Letter Forensics & The Mandatory ₹0 NDC Mandate */}
+            {/* Section 9: OTS Sanction Letter Forensics & The Mandatory No Dues Certificate */}
             <section id="sanction-letter-forensics-ndc" className="scroll-mt-24">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
                 <span>8. Document Verification &amp; Closure Certification</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                The OTS Sanction Letter Audit: Mandatory Clauses &amp; The ₹0 NDC Mandate
+                The OTS Sanction Letter Audit: Mandatory Clauses &amp; The No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 A major hazard for distressed borrowers in Pune is falling victim to unauthorized collection agent promises. Frequently, collection executives ask borrowers to deposit partial amounts into their accounts under the verbal assurance of loan closure, only for the bank to adjust the funds against accumulated penal interest while keeping the principal debt active.

@@ -498,18 +498,7 @@ export default function FakeCourtNoticeWhatsAppPage() {
                 Filing a civil court case costs 1% to 3% in fees and takes 3 to 5 years. Because unsecured loans have no collateral, court litigation yields poor returns. Banks evaluate cases using the Net Present Value (NPV) recovery formula:
               </p>
 
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is expected recovery, and r is the discount rate. Deductions include court fees, lawyer retainers, and funds locked in NPA reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Settling the loan gives the bank a better return than court action. A 40% to 65% One-Time Settlement (OTS) unlocks cash and clears provisions. Agents send fake notices in a rush to claim commissions before the bank settles the account.

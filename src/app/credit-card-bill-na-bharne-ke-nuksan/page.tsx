@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Credit Card Bill Na Bharne Ke Nuksan: Legal Guide',
-    description: 'Technical and legal manual for managing defaulted credit card debt across Indian banks, stopping recovery harassment, and securing 60%–70% OTS waivers.',
+    description: 'Technical and legal manual for managing defaulted credit card debt across Indian banks, stopping recovery harassment, and securing a one-time settlement.',
     images: ['https://www.settleloans.in/images/infographics/credit-card-bill-na-bharne-ke-nuksan.jpg'],
   },
 };

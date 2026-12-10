@@ -126,7 +126,7 @@ const jsonLdGraph = {
       "description": "A comprehensive legal blueprint detailing how aggrieved borrowers can file a consumer court case against banks and NBFCs for coercive recovery tactics under the Consumer Protection Act 2019, establish deficiency in service, claim substantial compensation for mental agony, and leverage proceedings into a favorable debt settlement.",
       "image": "https://www.settleloans.in/images/infographics/consumer-court-complaint-against-bank-harassment.jpg",
       "datePublished": "2026-08-26",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/consumer-court-complaint-against-bank-harassment#webpage"
@@ -587,19 +587,7 @@ export default function ConsumerCourtBankHarassmentPage() {
                 When a borrower files a consumer complaint in DCDRC claiming ₹10 Lakhs to ₹25 Lakhs in damages, the bank&apos;s risk assessment changes dramatically. Instead of treating the loan as a standard retail recovery matter, the bank&apos;s legal and credit risk committee evaluates the <strong>Net Present Value (NPV) of Recovery</strong> factoring in legal exposure:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Consumer Dispute Recovery NPV Valuation Model</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - DCDRC Damages Exposure - Legal Defense Costs - NPA Provision Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future debt recoveries, r is the regulatory cost of capital, and deductions account for judicial damage awards under CPA Section 39, advocate retainers, brand reputation impairment, and 100% locked capital provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because defending a severe harassment complaint before a District Consumer Commission involves extensive advocate fees, executive depositions, and the imminent danger of adverse judicial strictures, the net expected return of continued litigation turns sharply negative for the bank. Consequently, bank zonal managers prefer resolving the dispute through an upfront 35% to 50% cash compromise settlement.

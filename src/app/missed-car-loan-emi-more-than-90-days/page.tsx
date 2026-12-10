@@ -53,7 +53,7 @@ export default function MissedCarLoanEmiPage() {
         "@id": "https://www.settleloans.in/missed-car-loan-emi-more-than-90-days/#article",
         "headline": "Missed Car Loan EMI More Than 90 Days? Stop Illegal Vehicle Seizure",
         "description": "Comprehensive guide on what happens when you miss 3 months of car loan EMIs, RBI guidelines on repossession, and how to stop unlawful recovery agents.",
-        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
+        "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "image": "https://www.settleloans.in/og-image.jpg", "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "datePublished": "2026-07-23", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -171,6 +171,7 @@ export default function MissedCarLoanEmiPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Missed Car Loan EMI <span className="text-[#1F5EFF]">More Than 90 Days?</span> Know Your Rights
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Missed your car loan EMI for 3 months? The bank might seize your vehicle tomorrow. Learn how to stop illegal towing and protect your asset.
             </p>

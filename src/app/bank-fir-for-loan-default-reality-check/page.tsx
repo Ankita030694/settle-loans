@@ -496,19 +496,7 @@ export default function BankFirForLoanDefaultRealityCheckPage() {
                 When a bank starts a civil lawsuit, it must pay 1% to 3% upfront court fees and retain external counsel. It also faces a 36 to 60-month courtroom trajectory with low probability of recovery on unsecured debt. so, institutional risk committees evaluate recovery using a Net Present Value (NPV) model:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across time periods t, r represents the institutional cost of capital discount rate, and deductions account for protracted civil litigation costs and locked regulatory provisioning capital.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because protracted litigation yields a negative Net Present Value on unsecured debt, banks have strong commercial incentive to execute an OTS. They routinely waive 45% to 65% of the ledger balance to release locked regulatory provisions and recover immediate liquidity.

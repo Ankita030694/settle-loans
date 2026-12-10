@@ -776,7 +776,7 @@ SARFAESI Act Property Defense: If you get a Section 13(2) notice, your lawyer fi
             <section id="sanction-letter-audit-zero-balance-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Forensics &amp; NDC Mandate</span>
+                <span>8. Sanction Letter Forensics &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">OTS Sanction Letter Forensic Checklist</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">Always check your Avanse OTS Sanction Letter against four key points to avoid fraud:</p>

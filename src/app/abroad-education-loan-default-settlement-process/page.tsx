@@ -517,18 +517,7 @@ export default function AbroadEducationLoanDefaultSettlementPage() {
               </p>
 
               {/* NPV Recovery Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Education Debt NPV Recovery Formula</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Cross_Border_Litigation_Costs - Provisioning_Capital_Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t is the money recovered from parents over time. The letter r is the bank cost of funds. Long court delays of 3 to 6 years and locked capital reduce bank returns. This makes an early cash settlement far more attractive to the lender.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When legal advocates submit a formal OTS with proof of foreign job loss, banks look at the numbers. An instant cash payment gives a higher <strong>Net Present Value (NPV)</strong> than years of court delay. This financial reality gives borrowers strong negotiation leverage.

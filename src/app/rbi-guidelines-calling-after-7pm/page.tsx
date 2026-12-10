@@ -51,7 +51,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-28",
         "dateModified": "2026-12-10",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#webpage" }
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -160,6 +160,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Recovery Agent <br className="hidden md:block" /> Calling After 7 PM
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
               Does your phone ring at dinner time? Is a debt collector disturbing your sleep? Understand the strict RBI laws that make night calls illegal and learn how to fight back.
             </p>
@@ -226,7 +227,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
                   The clock strikes seven. For most people, this is the time for family, for rest, and for a slow transition away from the stress of the workday. But for millions of Indian borrowers, 7:00 PM is when the anxiety peaks. They wait for the phone to vibrate, fearing the voice on the other end demanding money.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6">
-                  Please understand this right now: Every call, message, or visit that happens after 7:00 PM is a violation of Indian law. You are not "late" for a call just because you defaulted on a loan. You are a citizen with a right to privacy and a right to undisturbed rest. The Reserve Bank of India has built a wall around your time from 7:00 PM to 8:00 AM.
+                  Please understand this right now: under RBI rules, recovery calls to borrowers are not allowed before 8:00 AM or after 7:00 PM. From 1 January 2027 RBI's new directions extend that window to all recovery contact. You are not "late" for a call just because you defaulted on a loan. You are a citizen with a right to privacy and a right to undisturbed rest. The Reserve Bank of India has built a wall around your time from 7:00 PM to 8:00 AM.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
                   If you are being chased into the night by aggressive recovery agents, you have reached the right place. We are here to help you rebuild that wall and settle your debts on your terms, not theirs.

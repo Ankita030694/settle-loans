@@ -119,7 +119,7 @@ const jsonLdGraph = {
       "description": "An exhaustive constitutional litigation manual explaining the jurisdiction of State High Courts under Article 226 to protect borrowers from predatory debt recovery, direct police commissioners to provide personal security, hold bank executives accountable in contempt, and force institutional compromise settlements.",
       "image": "https://www.settleloans.in/images/infographics/high-court-writ-petition-against-bank-recovery-harassment.jpg",
       "datePublished": "2026-09-01",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/high-court-writ-petition-against-bank-recovery-harassment#webpage"
@@ -525,17 +525,7 @@ export default function HighCourtWritBankHarassmentPage() {
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed"> Filing a High Court writ forces the bank to spend heavy legal fees. Senior executives must appear and file sworn sworn statements. This risks court penalties and public criticism for the bank. </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Constitutional Dispute Recovery NPV Valuation Model</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - High Court Litigation Overhead - Contempt Exposure - NPA Provision Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2"> Where C_t is estimated recovery, r is discount rate. and deductions cover High Court advocate costs, reputation risks. and locked capital reserves. </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed"> Fighting a writ petition costs banks significant money and time. To avoid court strictures, bank zonal heads prefer approving a <strong>One-Time Settlement (OTS)</strong>. This offers 50% to 70% principal waivers and a clean No Dues Certificate. </p>
             </section>

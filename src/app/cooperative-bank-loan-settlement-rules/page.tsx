@@ -749,7 +749,7 @@ export default function CooperativeBankLoanSettlementRulesPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, RBI NDC Mandate, Share Capital Refund & CIBIL */}
+            {/* Section 8: Remittance, No Dues Certificate, Share Capital Refund & CIBIL */}
             <section id="remittance-rbi-ndc-share-capital-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Settlement Remittance, Share Capital Adjustment, Document Release, NDC &amp; CIBIL Bureau Restoration

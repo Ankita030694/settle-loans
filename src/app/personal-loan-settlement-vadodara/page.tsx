@@ -546,19 +546,7 @@ export default function PersonalLoanSettlementVadodaraPage() {
                 SARB officers must show that taking cash today brings more than years of court trials. Banks work out recovery value using this formula:
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is expected cash inflow and r is the discount rate. Reductions cover legal costs and locked NPA reserves.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-sm sm:text-base">
                 This math gives borrowers two big gains: a 100% waiver of penal interest, plus a 40% to 60% principal debt cut.

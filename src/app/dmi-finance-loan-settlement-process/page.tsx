@@ -575,19 +575,7 @@ export default function DMIFinanceLoanSettlementPage() {
                 DMI Finance&apos;s Stressed Asset Committee evaluates settlement proposals using a mathematical Net Present Value (NPV) recovery benchmark. If prolonged legal recovery over 3 to 5 years incurs high advocate retainers, court filing expenses, recovery agency commissions, and balance-sheet capital locking, an upfront cash settlement yields higher economic value for the institution.
               </p>
 
-              {/* NPV Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>DMI Finance Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future recoveries across time period t, r is the NBFC cost-of-capital discount rate, and deductions account for 3–5 years of court friction, third-party recovery commissions, and capital locked under RBI ECL provisioning rules.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 The achievable settlement percentage (debt haircut) is dictated by delinquency aging, loan type, and documentation quality. The comparative matrix below outlines typical OTS benchmarks across DMI Finance facilities:

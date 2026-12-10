@@ -120,7 +120,7 @@ const jsonLdGraph = {
       "description": "An exhaustive analytical and legal comparison of 100% full loan closure, One-Time Compromise Settlement (OTS), and balance sheet technical write-offs under RBI Master Directions and the Indian Contract Act.",
       "image": "https://www.settleloans.in/images/infographics/full-and-final-settlement-vs-compromise-settlement.jpg",
       "datePublished": "2026-08-26",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/full-and-final-settlement-vs-compromise-settlement#webpage"
@@ -485,18 +485,7 @@ export default function FullAndFinalVsCompromiseSettlementPage() {
                 If the bank rejects an immediate compromise settlement, it must pursue protracted recovery through the Debt Recovery Tribunal (DRT), Civil Courts, or Lok Adalat. This legal pathway entails heavy litigation expenses, advocate retainers, court fee disbursements, process service expenses, and significant time value erosion over a 3 to 7 year litigation lifecycle. Furthermore, the bank incurs continuous opportunity costs by maintaining 100% capital provisioning against the defaulted asset.
               </p>
 
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries in year t, r is the bank&apos;s internal discount rate or hurdle rate (typically 12% to 15%), and statutory deductions account for 3–5 years of court friction, advocate fees, execution expenses, and capital locked in regulatory NPA reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When an advocate presents a well-structured financial hardship dossier proving that the borrower lacks attachable unencumbered assets, the bank&apos;s mathematical model reveals that receiving a guaranteed lump-sum settlement of 35% to 50% today yields a superior Net Present Value compared to chasing an uncertain 100% through 5 years of contested court proceedings.

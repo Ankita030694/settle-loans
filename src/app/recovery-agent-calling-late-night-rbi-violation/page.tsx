@@ -239,7 +239,7 @@ const tocItems = [
   { id: 'infographic-timing-regulations', title: '5. Visual Guide: RBI Recovery Timing Window' },
   { id: 'ombudsman-restraining-orders-fir', title: '6. Securing Ombudsman Restraining Orders & FIRs' },
   { id: 'converting-harassment-into-ots', title: '7. Converting Timing Violations into 55% OTS' },
-  { id: 'sanction-letter-forensics-ndc', title: '8. Sanction Letter Forensics & ₹5,000/Day NDC Mandate' },
+  { id: 'sanction-letter-forensics-ndc', title: '8. Sanction Letter Forensics & No Dues Certificate' },
   { id: 'comparative-recovery-matrix', title: '9. Comparative Matrix: Legal vs Illegal Recovery' },
   { id: 'settleloans-defense-advisory', title: '10. SettleLoans Anti-Harassment Defense' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },
@@ -551,18 +551,7 @@ export default function RecoveryAgentCallingLateNightPage() {
               </p>
 
               {/* Recovery Valuation JSX Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  C_t is recovery cash flow. r is discount rate. Court fees and locked funds reduce bank returns.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When a lawyer proves night calling violations, bank risk rises. Lenders face Ombudsman fines of up to ₹20 Lakhs and public scrutiny.
@@ -675,7 +664,7 @@ export default function RecoveryAgentCallingLateNightPage() {
               </p>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & ₹5,000/Day NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-letter-forensics-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Forensic Sanction Letter Verification</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

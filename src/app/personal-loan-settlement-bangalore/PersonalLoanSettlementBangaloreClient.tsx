@@ -575,19 +575,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                 Banks therefore evaluate One-Time Settlement proposals through a strict financial formula known as the <strong>Net Present Value (NPV) of Realizable Recovery</strong>:
               </p>
 
-              {/* Formula Callout Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries, r is the discount rate, and deductions account for 3–5 years of Bangalore court friction and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-base text-slate-700 leading-relaxed">
                 When an advocate presents a credible OTS proposal backed by verified hardship, an immediate lump-sum cash recovery of 30% to 50% yields a demonstrably higher Net Present Value for the bank than uncertain, prolonged litigation. This financial reality gives our team room to negotiate debt waivers for qualifying borrowers; the amount depends on the lender and your case.

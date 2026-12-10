@@ -120,7 +120,7 @@ const jsonLdGraph = {
       "description": "An exhaustive technical analysis of post-settlement credit bureau dynamics under RBI Master Directions and CICRA 2005, guiding borrowers through NDC verification, secured card utilization, and legal status upgrades.",
       "image": "https://www.settleloans.in/images/infographics/cibil-score-kaise-sudhare-settlement-ke-baad.jpg",
       "datePublished": "2026-08-26",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/cibil-score-kaise-sudhare-settlement-ke-baad#webpage"

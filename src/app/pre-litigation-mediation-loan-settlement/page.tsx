@@ -570,19 +570,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
                 When a bank receives a pre-litigation mediation notice from the DLSA, its Stressed Asset Committee performs an internal financial calculation comparing the immediate cash recovery under mediation against the net yield of litigating through civil courts or Debt Recovery Tribunals (DRT). The bank evaluates the <strong>Net Present Value (NPV) of Litigation Recovery</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank NPV Litigation Recovery Formula</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries, r is the bank&apos;s cost of capital discount rate, and deductions incorporate 3–5 years of judicial court delays, senior advocate retainers, execution petition friction, and capital locked in non-earning NPA reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because pursuing an unsecured debtor through civil litigation takes several years with substantial legal expenditure and uncertain realization, receiving a structured cash payment through a single DLSA session delivers a far higher financial return for the bank than dragging out adversarial lawsuits.
@@ -732,7 +720,7 @@ export default function PreLitigationMediationLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, RBI ₹0 NDC Mandate & Credit Recovery */}
+            {/* Section 8: Remittance, No Dues Certificate & Credit Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Loan Remittance, ₹0 No Dues Certificate &amp; CIBIL Bureau Trajectory

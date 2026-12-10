@@ -25,7 +25,7 @@ export default function LoanDefaultPassportVisaPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/does-loan-default-affect-passport-renewal-and-visa-application"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-07-21", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -170,6 +170,7 @@ export default function LoanDefaultPassportVisaPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Does a Loan Default Affect Passport Renewal and Visa Applications in India?
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
               Understand the legal reality behind loan defaults. We bust the myths surrounding travel bans, CIBIL scores, and immigration plans for Indian borrowers.
             </p>

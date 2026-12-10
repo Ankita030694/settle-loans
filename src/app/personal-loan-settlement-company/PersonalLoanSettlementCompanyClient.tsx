@@ -50,6 +50,7 @@ export default function PersonalLoanSettlementCompanyClient() {
             Finding the Best Personal <br/>
             Loan Settlement Company
           </h1>
+<p className="mt-3 text-sm opacity-80 text-[#F8FAFC]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
           <p className="text-[17px] md:text-[19px] text-slate-300/90 mb-10 max-w-[850px] leading-relaxed font-normal">
             An exhaustive, expertly-researched guide to navigating the debt relief industry. Learn how to identify trustworthy partners, understand complex fee structures, recognize red flags, and safely eliminate your unsecured personal loan debt in India.
           </p>
@@ -67,7 +68,7 @@ export default function PersonalLoanSettlementCompanyClient() {
         {/* Breadcrumbs */}
         <div className="text-sm text-slate-500 mb-8 font-medium">
           <Link href="/" className="hover:text-slate-900 transition-colors">Home</Link> <span className="mx-2 text-slate-300">/</span>
-          <Link href="/personal-loan-settlement-services" className="hover:text-slate-900 transition-colors">Debt Settlement Services</Link> <span className="mx-2 text-slate-300">/</span>
+          <Link href="/services/personal-loan-settlement" className="hover:text-slate-900 transition-colors">Debt Settlement Services</Link> <span className="mx-2 text-slate-300">/</span>
           <span className="text-slate-900 font-bold">Best Settlement Company Guide</span>
         </div>
 
@@ -539,7 +540,7 @@ export default function PersonalLoanSettlementCompanyClient() {
                 <Link href="/how-to-stop-loan-recovery-harassment" className="border-2 border-[#2D68FF] text-[#2D68FF] hover:bg-[#2D68FF] hover:text-white font-bold py-3.5 px-10 rounded-xl transition-colors text-sm text-center">
                   Stop Recovery Harassment
                 </Link>
-                <Link href="/personal-loan-settlement-services" className="border-2 border-[#2D68FF] text-[#2D68FF] hover:bg-[#2D68FF] hover:text-white font-bold py-3.5 px-10 rounded-xl transition-colors text-sm text-center">
+                <Link href="/services/personal-loan-settlement" className="border-2 border-[#2D68FF] text-[#2D68FF] hover:bg-[#2D68FF] hover:text-white font-bold py-3.5 px-10 rounded-xl transition-colors text-sm text-center">
                   Debt Settlement Services
                 </Link>
               </div>

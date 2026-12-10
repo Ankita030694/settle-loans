@@ -17,7 +17,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: "Loan Settlement in Himachal Pradesh | Legal Debt Relief",
-  description: 'Struggling with debt in Himachal Pradesh? Expert loan settlement services to stop bank harassment, reduce debt by up to 50%, and settle legally.',
+  description: 'Struggling with debt in Himachal Pradesh? Expert loan settlement services to stop bank harassment, reduce what you owe, and settle legally.',
   alternates: {
     canonical: 'https://www.settleloans.in/loan-settlement/himachal-pradesh',
   },
@@ -99,7 +99,7 @@ const jsonLd = {
       "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "datePublished": "2026-02-03",
-      "dateModified": "2026-10-27"
+      "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
     },
     {
       "@type": "FAQPage",
@@ -133,6 +133,7 @@ const Page = () => {
                     <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                         Legal Loan Settlement Solutions <br className="hidden md:block"/> for Residents of Himachal Pradesh
                     </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                     <p className="text-lg md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
                         Empowering borrowers in Shimla, Dharamshala, and Solan with strategic debt resolution. expert guidance on HP specific laws and RBI regulations to settle your debts with dignity.
                     </p>

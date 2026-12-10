@@ -531,19 +531,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
                 When reviewing an OTS proposal, bank committees use the <strong>Net Present Value (NPV) recovery formula</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Asset NPV Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Court_Litigation_Costs - Agency_Commissions - Capital_Provisioning_Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t is estimated recovery. The letter r is the discount rate. Deductions cover court fees and locked capital funds.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Long court trials in Kamrup Metro bring high fees and slow returns. An upfront cash settlement yields much better value for the lender.

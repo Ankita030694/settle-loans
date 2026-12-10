@@ -93,7 +93,7 @@ const jsonLdGraph = {
       "description": "An authoritative legal and financial guide for distressed salaried tech professionals and entrepreneurs in Bangalore. Learn court jurisdiction dynamics in Mayo Hall, City Civil Court, ACMM Nrupathunga Road, Section 171 banker lien defenses, KSLSA Lok Adalat settlement mechanics, and how seasoned Bangalore advocates secure 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-bangalore.jpg",
       "datePublished": "2026-08-24",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-bangalore#webpage"

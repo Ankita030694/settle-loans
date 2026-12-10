@@ -572,19 +572,7 @@ export default function RecoveryAgentsContactingPreviousEmployerOrCollegePage() 
                 Agencies earn 10% to 25% fees only if they collect debt quickly. That is why agents turn to scraping. When lawyers expose these acts, banks use the <strong>Net Present Value (NPV) Equation</strong>:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is estimated cash recovery. And r is the discount rate. Deductions include court costs, lawyer fees, DPBI fines. And locked NPA funds.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Facing privacy notices and RBI fines, banks know court fights lose money. Approving a 35% to 55% waiver becomes the bank&apos;s best financial choice.
@@ -721,7 +709,7 @@ export default function RecoveryAgentsContactingPreviousEmployerOrCollegePage() 
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Forensics, Direct Bank Remittance</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

@@ -627,19 +627,7 @@ export default function PnbPersonalLoanSettlementPage() {
                 When evaluating an OTS petition, PNB does not act on sentiment; it applies a rigorous <strong>Net Present Value (NPV) Recovery Benchmark</strong> mandated by RBI Master Directions. The bank compares the guaranteed immediate cash recovery of a compromise offer against the discounted net recovery of prolonged litigation in Civil Courts or DRTs over 3 to 7 years.
               </p>
 
-              {/* Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>PNB Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries in year t, r is PNB&apos;s cost of capital discount rate, and deductions account for multi-year court expenses, advocate retainers, and regulatory capital locked in 100% NPA balance-sheet provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Because an unsecured personal loan lacks tangible collateral that can be attached under SARFAESI, PNB recognizes that prolonged civil litigation yields low recovery efficiency. When an advocate presents a credible hardship dossier demonstrating that the borrower&apos;s insolvency is irreversible, PNB&apos;s settlement committee regularly approves substantial principal haircuts (40% to 65%) combined with a total 100% waiver of accrued penal interest.
@@ -770,7 +758,7 @@ export default function PnbPersonalLoanSettlementPage() {
             <section id="lok-adalat-sanction-letter-audit-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <Scale className="w-4 h-4" />
-                <span>9. Lok Adalat, Sanction Audit &amp; ₹0 NDC Mandate</span>
+                <span>9. Lok Adalat, Sanction Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 National Lok Adalat Resolution, Sanction Forensics &amp; Mandatory NDC Timeline

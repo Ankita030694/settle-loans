@@ -222,7 +222,7 @@ const tocItems = [
   { id: 'shortfall-resolution-roadmap', title: '5. Shortfall Defense Roadmap' },
   { id: 'advocate-led-legal-defense', title: '6. Advocate Strategy & Notice Reply' },
   { id: 'sanction-letter-contract-forensics', title: '7. Contract Law & Sanction Forensics' },
-  { id: 'zero-rupee-settlement-ndc-cibil', title: '8. ₹0 Settlement & RBI NDC Mandate' },
+  { id: 'zero-rupee-settlement-ndc-cibil', title: '8. ₹0 Settlement & No Dues Certificate' },
   { id: 'dispute-resolution-matrix', title: '9. Dispute Resolution Matrix' },
   { id: 'company-resolution-section', title: '10. SettleLoans Legal Defense Advisory' },
   { id: 'faqs', title: '11. Frequently Asked Questions' },

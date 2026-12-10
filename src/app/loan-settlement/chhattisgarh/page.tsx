@@ -18,7 +18,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Loan Settlement in Chhattisgarh | Stop Bank Harassment & Settle Debt',
-  description: 'Struggling with debt in Chhattisgarh? Professional loan settlement services in Raipur, Bilaspur & Bhilai. Stop recovery harassment, reduce debt by up to 50% legally.',
+  description: 'Struggling with debt in Chhattisgarh? Professional loan settlement services in Raipur, Bilaspur & Bhilai. Stop recovery harassment, reduce what you owe legally.',
   alternates: {
     canonical: 'https://www.settleloans.in/loan-settlement/chhattisgarh',
   },
@@ -100,7 +100,7 @@ const jsonLd = {
       "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "datePublished": "2026-02-03",
-      "dateModified": "2026-10-27"
+      "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
     },
     {
       "@type": "FAQPage",
@@ -134,6 +134,7 @@ const Page = () => {
                     <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-[#F5F5F5] mb-8 leading-[1.1] tracking-tight">
                         Achieve Financial Freedom with <br className="hidden md:block"/> Loan Settlement in Chhattisgarh
                     </h1>
+<p className="mt-3 text-sm opacity-80 text-[#F5F5F5]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                     <p className="text-lg md:text-2xl text-[#F5F5F5]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
                         Empowering residents of Raipur, Bilaspur, and Bhilai to overcome debt traps. Strategically resolve your loans, stop illegal harassment, and rebuild your life with our expert legal guidance.
                     </p>

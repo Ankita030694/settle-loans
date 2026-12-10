@@ -88,7 +88,7 @@ const jsonLdGraph = {
       "description": "Comprehensive legal and commercial guide on settling multiple unsecured personal loans and credit cards across multiple banks and NBFCs simultaneously in India.",
       "image": "https://www.settleloans.in/images/infographics/best-personal-loan-settlement-company.jpg",
       "datePublished": "2026-08-19",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/multiple-personal-loan-settlement#webpage"

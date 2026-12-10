@@ -41,7 +41,7 @@ const tocItems = [
   { id: 'rbi-fair-practices-anti-harassment', title: '6. Statutory Borrower Protections & RBI Rules' },
   { id: 'step-by-step-kreditbee-settlement', title: '7. Step-by-Step KreditBee Settlement Roadmap' },
   { id: 'section-25-pssa-lok-adalat-defense', title: '8. Section 25 PSSA, NI Act & Lok Adalat' },
-  { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Forensics & ₹0 NDC Mandate' },
+  { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Forensics & No Dues Certificate' },
   { id: 'cibil-impact-credit-rehabilitation', title: '10. CIBIL Score Impact & 18-Month Recovery' },
   { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Representation' },
   { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -294,7 +294,7 @@ export default function KreditBeeLoanSettlementClient() {
               <ul className="space-y-2.5 text-sm text-slate-700">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
-                  <span><strong>Statutory Compromise Rights:</strong> Defaulting on a KreditBee app loan is strictly a civil contractual dispute. Under RBI Master Directions on Compromise Settlements, borrowers experiencing financial distress hold clear statutory rights to negotiate an authorized One-Time Settlement (OTS).</span>
+                  <span><strong>Statutory Compromise Rights:</strong> Defaulting on a KreditBee app loan is strictly a civil contractual dispute. RBI's framework on compromise settlements (June 2023) requires lenders to have a board-approved policy for them, so a borrower in genuine distress can ask for a One-Time Settlement (OTS). Whether to accept is still the lender's decision.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1F5EFF] flex-shrink-0 mt-0.5" />
@@ -442,7 +442,7 @@ export default function KreditBeeLoanSettlementClient() {
                 Concurrently, KreditBee&apos;s automated treasury systems often present electronic National Automated Clearing House (NACH) mandates multiple times in a single billing cycle. Each failed auto-debit attempt results in the destination bank debiting between ₹250 and ₹590 in return charges, while Krazybee levies separate internal bounce fees. This dual penalty mechanism rapidly drains borrower savings accounts without reducing a single rupee of core principal debt.
               </p>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
-                Distressed borrowers can permanently halt this drain by exercising their statutory rights under National Payments Corporation of India (NPCI) circulars to cancel or revoke the e-NACH mandate through their home bank branch or mobile banking portal. Furthermore, under the RBI Fair Lending Practices circular on Penal Charges in Loan Accounts (2023/2024), lenders are prohibited from compounding penal charges or capitalizing them into principal dues. During One-Time Settlement negotiations, legal representation ensures 100% of accumulated bounce penalties and late charges are completely expunged.
+                Borrowers can ask their bank to revoke an e-NACH mandate under NPCI's mandate-management rules, but revoking it does not cancel the debt, and the lender may treat it as a further default, so take advice first. Furthermore, under the RBI Fair Lending Practices circular on Penal Charges in Loan Accounts (2023/2024), lenders are prohibited from compounding penal charges or capitalizing them into principal dues. During One-Time Settlement negotiations, legal representation ensures 100% of accumulated bounce penalties and late charges are completely expunged.
               </p>
             </section>
 
@@ -462,19 +462,7 @@ export default function KreditBeeLoanSettlementClient() {
                 Civil recovery suits in Indian courts entail substantial legal advocacy retainer fees, court filing fees, process serving expenses, and typical procedural delays spanning 3 to 5 years. For an unsecured loan with zero mortgage collateral, the legal recovery yield is exceptionally low. Consequently, an upfront lump-sum OTS payment provides the NBFC with immediate capital relief, allows regulatory provision write-backs, and eliminates non-performing asset drag.
               </p>
 
-              {/* Clean JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>NBFC Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries over time, r is the NBFC hurdle discount rate, and significant deductions account for 3–5 years of civil court litigation friction, advocate fees, and capital locked in non-accrual NPA balance-sheet provisioning.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Based on this financial calculus, Krazybee Services Credit Committees establish internal settlement discount matrices. While initial collection calls may only offer token 10% to 15% interest discounts, seasoned legal advocates presenting a verifiable hardship dossier can systematically achieve <strong>40% to 65% principal haircuts</strong> alongside 100% cancellation of all penal interest and bounce penalties.
@@ -706,14 +694,14 @@ export default function KreditBeeLoanSettlementClient() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Forensics & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Forensics &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Forensics &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
-                Authenticating KreditBee OTS Sanction Letters &amp; Enforcing the ₹0 NDC Mandate
+                Authenticating KreditBee OTS Sanction Letters &amp; Enforcing the No Dues Certificate
               </h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 In the fintech recovery space, fraudulent collection scams represent a major hazard for distressed borrowers. Rogue third-party collection agents often issue fake settlement discount letters over WhatsApp or demand cash/UPI transfers to personal bank accounts, falsely promising loan closure. If a borrower makes an unverified payment, Krazybee credits the funds against accumulated penal charges, leaving the default open and compounding.

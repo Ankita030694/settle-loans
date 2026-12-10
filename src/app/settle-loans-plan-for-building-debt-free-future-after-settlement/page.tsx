@@ -51,8 +51,8 @@ export default function DebtFreeFuturePlanPage() {
                 "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-28",
-                "dateModified": "2026-10-27",
-                "mainEntityOfPage": { "@id": "https://www.settleloans.in/settle-loans-plan-for-building-debt-free-future-after-settlement#webpage" }
+                "dateModified": "2026-12-10",
+                "mainEntityOfPage": { "@id": "https://www.settleloans.in/settle-loans-plan-for-building-debt-free-future-after-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
             },
             {
                 "@type": "FAQPage",
@@ -160,6 +160,7 @@ export default function DebtFreeFuturePlanPage() {
                         <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight uppercase">
                             SettleLoans <span className="text-[#1F5EFF]">Plan</span> <br /> For a Debt-Free Life
                         </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
                              Settlement is the exit, rebuilding is the entrance. Follow the definitive SettleLoans roadmap to clear your past and secure your future with Amalegal Solutions.
                         </p>

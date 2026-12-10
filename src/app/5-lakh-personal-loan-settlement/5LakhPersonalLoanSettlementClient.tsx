@@ -671,11 +671,11 @@ export default function FiveLakhPersonalLoanSettlementClient() {
               </p>
             </section>
 
-            {/* Section 9: The OTS Sanction Letter Audit: Mandatory Clauses & The ₹0 NDC Mandate */}
+            {/* Section 9: The OTS Sanction Letter Audit: Mandatory Clauses & The No Dues Certificate */}
             <section id="sanction-letter-audit-ndc-mandate" className="scroll-mt-24">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 OTS Sanction Letter Audit: Mandatory Clauses &amp; ₹0 NDC

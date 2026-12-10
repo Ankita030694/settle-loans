@@ -512,19 +512,7 @@ export default function RbiOmbudsmanComplaintPage() {
                 Commercial banks evaluate delinquent retail portfolios through a cold quantitative mathematical model known as Net Present Value (NPV) Recovery Modeling. Under normal situations, lenders evaluate whether to pursue aggressive third-party agency collections, file summary civil suits under Order 37 CPC, or start arbitration cases. However, the introduction of a formal RBI Ombudsman complaint dramatically destabilizes the bank&apos;s expected financial return by introducing heavy regulatory friction costs and supervisory penalties:
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation &amp; Regulatory Friction Model</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden - Regulatory Penalty Risk
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here C_t represents estimated recoveries over time, and r is the internal discount rate. Deductions account for multi-year litigation costs, locked Tier-1 capital reserves, and the imminent risk of RBI regulatory fines or relief awards.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When a borrower files documented proof of harassment with the Ombudsman, the bank&apos;s risk committee must formally answer to the RBI. Defending an open regulatory inquiry exceeds the residual value of a delinquent balance. so, bank stressed-asset managers shift from aggressive recovery to compromise. They frequently authorize 45% to 65% principal haircuts to achieve a swift settlement and close the regulatory docket.
@@ -642,7 +630,7 @@ export default function RbiOmbudsmanComplaintPage() {
               </p>
             </section>
 
-            {/* Section 8: Conciliation, OTS Haircuts & ₹0 NDC Mandates */}
+            {/* Section 8: Conciliation, OTS Haircuts & No Dues Certificates */}
             <section id="conciliation-ots-compromise-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Ombudsman Conciliation & Settlement Closure Documents
@@ -981,7 +969,7 @@ export default function RbiOmbudsmanComplaintPage() {
                   rel="noopener noreferrer"
                   className="p-3 bg-slate-50 hover:bg-blue-50/50 border border-slate-200 rounded-xl flex items-center justify-between transition-colors group"
                 >
-                  <span className="font-semibold text-slate-800 group-hover:text-blue-600">RBI Circular: Release of Property Documents &amp; NDC Mandate</span>
+                  <span className="font-semibold text-slate-800 group-hover:text-blue-600">RBI Circular: Release of Property Documents &amp; No Dues Certificate</span>
                   <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-blue-600" />
                 </a>
               </div>

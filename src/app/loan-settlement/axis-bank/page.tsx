@@ -60,7 +60,7 @@ export default function AxisBankSettlementPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-14",
-        "image": "https://www.settleloans.in/og-image.jpg"
+        "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-11-11"
       },
       {
         "@type": "FAQPage",
@@ -125,6 +125,7 @@ export default function AxisBankSettlementPage() {
             <h1 className="text-3xl font-black text-white mb-8 leading-[0.9] tracking-tighter text-balance">
                The Axis Bank <br/> Settlement Blueprint
             </h1>
+<p className="mt-3 text-sm opacity-80 text-white" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-3xl text-white/90 mb-10 max-w-5xl mx-auto leading-[1.3] font-light">
                Navigating the unique recovery workflows of Axis Bank, from Citi card migration to MSME non-discretionary OTS and Mumbai-based escalation protocols.
             </p>

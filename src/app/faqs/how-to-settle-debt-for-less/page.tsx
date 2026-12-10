@@ -4,7 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: "How to Settle Debt for Less: 30-70% Waiver Guide (2026) | SettleLoans",
+  title: "How to Settle Debt for Less: A Practical Guide (2026) | SettleLoans",
   description: "Learn how to settle your debt for less in India. Professional negotiation tactics for credit cards and personal loans. Get a 50% waiver legally with our guide.",
   alternates: {
     canonical: "https://www.settleloans.in/faqs/how-to-settle-debt-for-less",
@@ -57,8 +57,8 @@ export default function SettleDebtForLessPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-02",
-        "dateModified": "2026-10-27",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/how-to-settle-debt-for-less#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/faqs/how-to-settle-debt-for-less#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -167,6 +167,7 @@ export default function SettleDebtForLessPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               How to Settle Your Debt <br className="hidden md:block"/> for Less in India
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
               Learn the exact negotiation tactics and legal strategies to settle your credit cards and personal loans for 30% to 60% of what you owe.
             </p>

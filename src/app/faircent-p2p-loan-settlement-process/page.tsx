@@ -583,19 +583,7 @@ export default function FaircentP2PLoanSettlementPage() {
                 Litigating an unsecured consumer loan in Indian courts incurs heavy friction: advocate retainers, court process fees, Section 25 PSSA complaint filings, arbitration administrative charges, and execution petition delays spanning 3 to 7 years. also, with inflation eroding monetary value, recovering nominal dues half a decade later yields a severely depressed real economic return.
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>P2P Stressed Asset Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation_Costs - Administrative_Overhead
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across time t, r is the opportunity discount rate (12%–15%), and deductions account for direct advocate filing fees, process service expenses, and platform administrative drag.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 An experienced banking advocate can present a documented hardship brief showing insolvency, job loss, or illness. When presented with this proof, the platform&apos;s algorithm recognizes that litigation yields lower net returns than an immediate cash compromise. This economic reality allows distressed borrowers to negotiate legitimate principal haircuts; the size depends on the lender and the case. The liability is then settled in a single consolidated escrow remittance.
@@ -807,7 +795,7 @@ export default function FaircentP2PLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="p2p-sanction-letter-ndc-verification" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />

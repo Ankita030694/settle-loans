@@ -91,7 +91,7 @@ const jsonLdGraph = {
       "description": "An authoritative legal and financial guide for distressed borrowers in Hyderabad, Secunderabad, and Cyberabad. Learn court jurisdiction dynamics in Nampally, Purani Haveli, L.B. Nagar, Kukatpally, and Secunderabad, Section 138 vs Section 25 defense, TSLSA Lok Adalat settlement mechanics, and how seasoned Hyderabad advocates secure 40% to 70% debt waivers.",
       "image": "https://www.settleloans.in/images/infographics/personal-loan-settlement-hyderabad.jpg",
       "datePublished": "2026-08-24",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/personal-loan-settlement-hyderabad#webpage"

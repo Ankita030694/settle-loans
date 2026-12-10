@@ -119,7 +119,7 @@ const jsonLdGraph = {
       "description": "An exhaustive statutory, regulatory, and legal guide examining cross-border credit bureau reporting frameworks between India and major expat destinations including the United States, United Kingdom, Canada, and the United Arab Emirates. Clarifies data sovereignty protections under CICRA 2005, foreign credit bureau isolation, immigration and visa renewal impacts, and advocate-led remote loan settlement procedures.",
       "image": "https://www.settleloans.in/images/infographics/nri-credit-bureau-mapping-cibil-overseas-default.jpg",
       "datePublished": "2026-08-26",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-10",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/nri-credit-bureau-mapping-cibil-overseas-default#webpage"
@@ -514,19 +514,7 @@ export default function NriCreditBureauMappingPage() {
                 To evaluate whether to pursue an NRI borrower legally or accept a compromise settlement, bank recovery committees and ARCs utilize a Net Present Value (NPV) recovery formula. They calculate the discounted cash flow of attempting cross-border litigation versus accepting an immediate lump-sum settlement:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>NRI Cross-Border Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Cross_Border_Litigation_Costs - Capital_Provisioning_Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents projected net recoveries across future time periods, r is the bank&apos;s internal hurdle discount rate, and deductions account for 5–8 years of judicial friction across multiple jurisdictions, foreign advocate retainers, consular attestation expenses, and 100% non-performing asset capital provisioning locks.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Because prosecuting an offshore borrower across international jurisdictions costs millions of rupees and takes nearly a decade with uncertain recovery prospects, an Indian bank or ARC faces a deeply negative recovery calculation. When an NRI presents a structured, advocate-negotiated cash settlement offer backed by verified hardship documentation, the bank&apos;s settlement committee can instantly release 100% frozen provisions, eliminate bad debt from their audit books, and realize immediate capital recovery. This economic leverage is precisely why NRIs routinely achieve massive <strong>50% to 75% principal haircuts</strong> on unsecured loans and credit cards.

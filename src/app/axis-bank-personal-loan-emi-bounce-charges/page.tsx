@@ -131,7 +131,7 @@ export default function AxisBankPersonalLoanEmiBounceChargesPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/axis-bank-personal-loan-emi-bounce-charges"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -250,6 +250,7 @@ export default function AxisBankPersonalLoanEmiBounceChargesPage() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               Axis Bank Personal Loan EMI &amp; NACH Dishonour Charges
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Complete salaried breakdown of Axis Bank&apos;s Rs. 339 to Rs. 500 (+ 18% GST) EMI return fees, 8% per annum non-capitalized penal charges, early-morning salary account sweeps, and structured debt settlement options.
             </p>

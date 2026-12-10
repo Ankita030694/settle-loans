@@ -1061,7 +1061,7 @@ Residential Address: [Your Full Postal Address]`;
             {/* Section 9 */}
             <section id="sanction-letter-audit-ndc-protocol" className="scroll-mt-28 mb-14">
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">
-                9. Sanction Letter Audit & RBI 30-Day NDC Mandate
+                9. Sanction Letter Audit & No Dues Certificate
               </h2>
               <p className="text-base md:text-lg leading-relaxed mb-5 text-slate-700">
                 Many borrowers who attempt settlement independently fall victim to payment traps. Many transfer funds based on phone calls or WhatsApp messages from recovery agents, only to discover the bank credited the money as part-payment without closing the loan account.</p>

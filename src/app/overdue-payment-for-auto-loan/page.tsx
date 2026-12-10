@@ -71,7 +71,7 @@ export default function Page() {
               "mainEntityOfPage": {
                 "@type": "WebPage",
                 "@id": "https://www.settleloans.in/overdue-payment-for-auto-loan"
-              }
+              }, "image": "https://www.settleloans.in/og-image.jpg", "datePublished": "2026-07-24", "dateModified": "2026-10-27"
             },
             {
               "@context": "https://schema.org",
@@ -175,6 +175,7 @@ export default function Page() {
               <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
                 The True Cost of <span className="text-[#1F5EFF]">Auto Loan Overdue</span>
               </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-10-27">27 October 2026</time></p>
               <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.3] font-normal">
                 Falling behind on your car loan payments? Understand the strict timeline before the bank sends recovery agents to seize your vehicle.
               </p>

@@ -584,19 +584,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
                 Suing in court takes 3 to 5 years. Banks must pay court fees and lawyer costs. Under Section 60 of the Code of Civil Procedure (CPC), essential clothes, beds. And tools cannot be seized. Banks use a Net Present Value (NPV) recovery formula:
               </p>
 
-              {/* Recovery Valuation Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  C_t is recovery cash flow over time t. r is the discount rate. Court delays reduce bank returns.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Court suits offer low net returns. Banks prefer structured One-Time Settlements (OTS). A 40% to 65% waiver gives quick cash and frees locked provisions.
@@ -861,7 +849,7 @@ export default function RecoveryAgentHarassmentMentalAgonyPage() {
                   Bank One-Time Settlement OTS Policy
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-company"
+                  href="/services/personal-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Best Personal Loan Settlement Company

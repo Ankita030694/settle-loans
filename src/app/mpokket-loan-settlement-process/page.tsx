@@ -226,7 +226,7 @@ export default function MPokketLoanSettlementPage() {
     { id: 'digital-recovery-harassment-defense', title: '6. Anti-Harassment & Contact Shield' },
     { id: 'step-by-step-settlement-roadmap', title: '7. Step-by-Step NBFC Settlement Roadmap' },
     { id: 'whatsapp-summons-pssa-defense', title: '8. WhatsApp Notices & Section 25 Defense' },
-    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-forensics-ndc', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-score-trajectory-recovery', title: '10. CIBIL Trajectory for Young Borrowers' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -544,19 +544,7 @@ export default function MPokketLoanSettlementPage() {
                 For an unsecured digital micro-loan of ₹10,000 to ₹50,000, initiating formal civil litigation, serving physical summons across diverse states, and paying legal counsel fees costs Maybright between ₹15,000 and ₹35,000 per case. When balanced against several years of court delays, balance-sheet capital lock-in, and regulatory provisioning costs, recovering an immediate lump-sum settlement of 40% to 60% of the principal yields a significantly higher economic return than prolonged legal recovery.
               </p>
 
-              {/* Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>NBFC Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated future cash recoveries, r is Maybright&apos;s hurdle cost of capital, and deductions account for 2–4 years of judicial enforcement friction, third-party agency commissions, and balance-sheet capital locked in mandatory NPA loss provisions.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 When a borrower submits a professionally documented hardship petition evidencing genuine insolvency (such as medical records, unemployment proof, or academic gap certifications), Maybright&apos;s Credit Committee recognizes that the NPV of an immediate OTS compromise far exceeds the net recoverable yield of prolonged collection efforts. This economic reality enables distressed borrowers to achieve legally secure debt haircuts ranging from 40% to 60% of their outstanding principal.
@@ -725,7 +713,7 @@ export default function MPokketLoanSettlementPage() {
                 <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
                   <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1F5EFF] font-black text-sm flex items-center justify-center border border-blue-200">6</span>
-                    Direct Account Remittance &amp; Enforcing the ₹0 NDC Mandate
+                    Direct Account Remittance &amp; Enforcing the No Dues Certificate
                   </h3>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
                     Remit the agreed settlement funds directly into your designated Maybright loan account via authorized banking channels (NEFT/IMPS or the official mPokket app). Then ask for a written closure or No Dues confirmation and check your credit report after the next bureau update. RBI Circular RBI/2023-24/60 sets a 30-day deadline only for returning property documents on secured loans; there is no RBI-mandated NDC timeline for unsecured loans.
@@ -802,11 +790,11 @@ export default function MPokketLoanSettlementPage() {
               </div>
             </section>
 
-            {/* Section 9: Sanction Letter Audit & ₹0 NDC Mandate */}
+            {/* Section 9: Sanction Letter Audit & No Dues Certificate */}
             <section id="sanction-letter-forensics-ndc" className="scroll-mt-24 mb-12">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>9. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>9. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">
                 Authenticating Maybright OTS Letters &amp; Enforcing the Mandatory ₹0 No Dues Certificate

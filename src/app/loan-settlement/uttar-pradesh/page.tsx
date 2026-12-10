@@ -4,7 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
-  title: "Legal Loan Settlement Services in Uttar Pradesh | 40-70% Debt Waiver",
+  title: "Legal Loan Settlement Services in Uttar Pradesh",
   description: "Struggling with debt in Lucknow, Kanpur, or Noida? Expert legal representation for loan settlement in Uttar Pradesh. Settle credit cards & personal loans.",
   alternates: {
     canonical: "https://www.settleloans.in/loan-settlement/uttar-pradesh",
@@ -57,8 +57,8 @@ export default function UttarPradeshLoanSettlementPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-02",
-        "dateModified": "2026-10-27",
-        "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/uttar-pradesh#webpage" }
+        "dateModified": "2026-12-10",
+        "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/uttar-pradesh#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -167,6 +167,7 @@ export default function UttarPradeshLoanSettlementPage() {
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-[#DEDEDE] mb-8 leading-[1.1] tracking-tight">
               Legal Loan Settlement <br className="hidden md:block"/> Services in Uttar Pradesh
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-3xl mx-auto leading-[1.2] font-normal">
               Empowering residents from Lucknow to Noida to break the cycle of debt. Expert legal negotiation, UP Regulation of Money Lending Act protection, and a direct path to financial freedom.
             </p>

@@ -62,7 +62,7 @@ export default function PersonalLoanSettlementServicesClient() {
         "publisher": {
           "@id": "https://www.settleloans.in/#organization"
         },
-        "reviewedBy": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
+        "reviewedBy": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "datePublished": "2026-08-17", "dateModified": "2026-12-10"
       }
     ]
   };
@@ -83,6 +83,7 @@ export default function PersonalLoanSettlementServicesClient() {
             Personal Loan Settlement<br/>
             Services in India
           </h1>
+<p className="mt-3 text-sm opacity-80 text-[#F8FAFC]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
           <p className="text-[17px] md:text-[19px] text-slate-300/90 mb-10 max-w-[850px] leading-relaxed font-normal">
             Settle your unpayable personal loans legally with expert legal advocates. Halt recovery harassment, negotiate debt haircuts, and work toward formal debt closure.
           </p>

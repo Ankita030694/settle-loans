@@ -188,7 +188,7 @@ export default function NaviAppLoanSettlementClient() {
           </div>
 
           <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-[34px] font-black text-white mb-3 leading-snug tracking-tight">
-            Navi App Personal Loan Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">OTS Process, NACH Bounce Defense &amp; 50-65% Haircut</span>
+            Navi App Personal Loan Settlement: <span className="text-[#3b82f6] md:text-[#60a5fa]">OTS Process &amp; NACH Bounce Defense</span>
           </h1>
 
           <p className="text-xs sm:text-sm md:text-base text-slate-300 mb-5 max-w-2xl mx-auto leading-relaxed font-normal">
@@ -427,19 +427,7 @@ export default function NaviAppLoanSettlementClient() {
                 Consequently, Navi Finserv&apos;s Credit Committee evaluates compromise settlement proposals against the mathematical <strong>Net Present Value (NPV) Recovery Formula</strong>:
               </p>
 
-              {/* NPV Math Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Fintech Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents projected net cash flows recovered across time periods t, r is Navi Finserv&apos;s cost of capital discount rate, and deductions account for legal court expenditures, recovery agent commissions (15%–25%), and statutory balance-sheet provisioning lock-in.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When experienced debt settlement advocates demonstrate that litigating will yield a negative NPV due to documented borrower insolvency, Navi Finserv&apos;s Stressed Asset Committee finds it economically superior to accept an immediate 35% to 50% cash recovery via One-Time Settlement, release 100% of the locked provisioning back into their capital reserves, and permanently close the distressed asset file.
@@ -588,7 +576,7 @@ export default function NaviAppLoanSettlementClient() {
               </div>
             </section>
 
-            {/* Section 8: Remittance, RBI ₹0 NDC Mandate & CIBIL Recovery */}
+            {/* Section 8: Remittance, No Dues Certificate & CIBIL Recovery */}
             <section id="remittance-rbi-ndc-mandate-cibil-recovery" className="scroll-mt-24 md:scroll-mt-28 space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Loan Remittance, RBI ₹0 No Dues Certificate Mandate &amp; CIBIL Credit Score Repair

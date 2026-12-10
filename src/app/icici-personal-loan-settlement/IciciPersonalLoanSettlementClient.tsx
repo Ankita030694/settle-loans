@@ -83,7 +83,7 @@ export default function IciciPersonalLoanSettlementClient() {
     { id: 'infographic-resolution-blueprint', title: '6. Visual Resolution Blueprint' },
     { id: 'step-by-step-settlement-process', title: '7. Step-by-Step Settlement Roadmap' },
     { id: 'ots-vs-restructuring-vs-lok-adalat', title: '8. Comparative Resolution Avenues' },
-    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & ₹0 NDC Mandate' },
+    { id: 'sanction-letter-audit-ndc-verification', title: '9. Sanction Letter Audit & No Dues Certificate' },
     { id: 'cibil-impact-credit-recovery', title: '10. CIBIL Score Trajectory & recovery' },
     { id: 'company-resolution-section', title: '11. SettleLoans Legal Defense & Advisory' },
     { id: 'faqs', title: '12. Frequently Asked Questions' },
@@ -733,7 +733,7 @@ export default function IciciPersonalLoanSettlementClient() {
             <section id="sanction-letter-audit-ndc-verification" className="scroll-mt-24 mb-10">
               <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1F5EFF] uppercase tracking-wider mb-2">
                 <FileCheck className="w-4 h-4" />
-                <span>8. Sanction Letter Audit &amp; ₹0 NDC Mandate</span>
+                <span>8. Sanction Letter Audit &amp; No Dues Certificate</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-3 leading-tight">
                 ICICI Settlement Sanction Letters & ₹0 NDC Checklist

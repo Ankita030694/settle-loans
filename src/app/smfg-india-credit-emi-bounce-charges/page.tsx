@@ -133,7 +133,7 @@ export default function SmfgIndiaCreditEmiBounceChargesPage() {
         "mainEntityOfPage": {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/smfg-india-credit-emi-bounce-charges"
-        }
+        }, "image": "https://www.settleloans.in/og-image.jpg"
       },
       {
         "@type": "FAQPage",
@@ -252,6 +252,7 @@ export default function SmfgIndiaCreditEmiBounceChargesPage() {
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black text-[#DEDEDE] mb-6 leading-[1.12] tracking-tight">
               SMFG India Credit Personal Loan EMI &amp; NACH Bounce Charges
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-11-11">11 November 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/85 mb-8 max-w-3xl mx-auto leading-relaxed font-normal">
               Complete salaried borrower guide to SMFG India Credit (formerly Fullerton India) Rs. 500 + 18% GST EMI dishonour fees, 2% monthly day-to-day penal charges, strict lock-in rules, and structured settlement options.
             </p>

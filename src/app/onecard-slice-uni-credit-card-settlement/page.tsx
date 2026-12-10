@@ -605,19 +605,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 Fintech cards are unsecured debts. Filing civil suits under Order 37 CPC for ₹1 Lakh to ₹5 Lakhs is costly for partner banks. Court cases take 3 to 5 years and bring high lawyer fees. Instead, banks use Net Present Value (NPV) models to evaluate settlement offers.
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Fintech Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is the expected recovery and r is the discount rate. Deductions include litigation costs and locked capital reserves.
-                </p>
-              </div>
+              
 
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 When you prove financial hardship, the NPV model shows that accepting a 40% to 55% settlement gives the bank higher recovery than waiting years in court. This allows large principal waivers.
@@ -746,7 +734,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                 <FileCheck className="w-4 h-4" />
                 <span>9. Partner Bank Sanction Letter &amp; ₹0 NDC</span>
               </div>
-              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Sanction Letter Audit &amp; ₹0 NDC Mandate</h2>
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-4 leading-tight">Sanction Letter Audit &amp; No Dues Certificate</h2>
               <p className="text-slate-700 leading-relaxed mb-4 text-base md:text-lg">
                 Never pay money on informal messages or phone calls. A genuine OTS letter must meet six key points:
               </p>

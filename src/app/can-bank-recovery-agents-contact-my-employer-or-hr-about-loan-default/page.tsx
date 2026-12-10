@@ -59,7 +59,7 @@ export default function WorkplaceHarassmentPage() {
       "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
       "datePublished": "2026-07-22",
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
     },
     {
       "@context": "https://schema.org",
@@ -92,6 +92,7 @@ export default function WorkplaceHarassmentPage() {
             <h1 className="text-3xl md:text-5xl lg:text-7xl font-black text-[#DEDEDE] mb-6 leading-[1.1] tracking-tight">
               Can Bank Recovery Agents Contact My <span className="text-[#1F5EFF]">Employer or HR</span> About My Personal Loan Default?
             </h1>
+<p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-xl text-[#DEDEDE]/80 mb-8 max-w-3xl mx-auto leading-[1.3] font-normal">
               Understand the strict RBI guidelines protecting your workplace privacy. Stop recovery agents calling your workplace and threatening your job with a legal cease-and-desist notice.
             </p>

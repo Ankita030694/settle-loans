@@ -474,19 +474,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
                 Jab borrower 90 din tak EMI nahi bharta, to account Non-Performing Asset (NPA) ban jata hai. Bank ko Substandard NPA me 15% aur Doubtful asset me 100% mandatory provisioning karni padti hai. Kyunki civil court me 3-5 saal lagte hain, bank Net Present Value (NPV) recovery formula se settlement evaluate karte hain:
               </p>
 
-              {/* NPV Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Institutional Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoveries across time periods t, r is the bank discount rate, and deductions account for 3 to 5 years of litigation expenses and locked regulatory capital reserves.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Is commercial model ke karan bank 50% se 65% principal discount par One-Time Settlement (OTS) karne ke liye taiyar ho jate hain, jisse unka blocked capital release ho jata hai.

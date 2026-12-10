@@ -585,19 +585,7 @@ export default function PersonalLoanSettlementVijayawadaPage() {
                 Civil suits under Order 37 CPC take 3 to 7 years in court. They require heavy legal fees and tie up bank capital. An immediate settlement delivers higher net cash value.
               </p>
 
-              {/* JSX Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is recovered cash. The letter r is discount rate. Deductions cover court costs and locked capital.
-                </p>
-              </div>
+              
 
               {/* Settlement Haircut Slabs Table */}
               <h3 className="text-lg font-bold text-slate-900 mb-3">Realistic Settlement Haircut Slabs by Product &amp; Aging in Vijayawada</h3>

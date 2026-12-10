@@ -595,19 +595,7 @@ export default function BankSendingLegalNoticeToEmployerPage() {
                 Because third-party recovery agents earn high commissions (often 10% to 25% of recovered amounts) only if they extract payments before the loan moves into write-off buckets, rogue tele-callers resort to illegal workplace harassment. When an advocate confronts the bank with regulatory violations, bank credit committees step in and evaluate the dispute using the <strong>Net Present Value (NPV) of Recovery</strong> formula:
               </p>
 
-              {/* JSX Formula Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Where C_t represents estimated recoverable cash flows, r is the discount rate, and deductions account for 3–5 years of civil court delays, advocate retainers, regulatory risk from Ombudsman complaints, and capital locked in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 When faced with formal advocate notices citing criminal defamation and RBI violations, lenders recognize that continuing illegal workplace pressure exposes them to severe Ombudsman penalties. An upfront compromise recovery of 35% to 55% via a negotiated One-Time Settlement becomes the bank&apos;s most rational financial outcome.
@@ -744,7 +732,7 @@ export default function BankSendingLegalNoticeToEmployerPage() {
               </div>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-forensics-rbi-ndc-mandate" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
                 8. Sanction Letter Forensics, Direct Remittance, ₹0 NDC Checks &amp; CIBIL Recovery

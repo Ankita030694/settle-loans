@@ -620,7 +620,7 @@ export default function PoliceFirWithCallRecordingPage() {
               </p>
             </section>
 
-            {/* Section 8: Sanction Letter Forensics & RBI NDC Mandate */}
+            {/* Section 8: Sanction Letter Forensics & No Dues Certificate */}
             <section id="sanction-letter-forensics-ndc" className="scroll-mt-28 space-y-4">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 flex items-center gap-2 border-b border-slate-200 pb-3">
                 <Landmark className="w-6 h-6 text-[#1F5EFF]" />

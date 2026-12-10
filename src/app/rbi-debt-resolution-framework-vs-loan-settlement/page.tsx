@@ -564,19 +564,7 @@ export default function RbiDebtResolutionFrameworkVsLoanSettlementPage() {
                 To decide whether to accept an OTS offer or proceed with recovery, the bank calculates recovery value using the NPV formula:
               </p>
 
-              {/* JSX Formula Container Box */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation_Costs - Provisioning_Burden - Collateral_Depreciation
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is estimated cash recovered in year t. The discount rate r reflects the bank&apos;s cost of funds. Deductions include 3 to 6 years of DRT court delays, lawyer fees, auction price cuts. And frozen capital in NPA provisions.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Court litigation in Indian tribunals is slow and expensive. Therefore, the present value of future legal recovery is often lower than an immediate cash settlement. This mathematical rule allows lawyers to secure 50% to 75% principal haircuts for insolvent borrowers.

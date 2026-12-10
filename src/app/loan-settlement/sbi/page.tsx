@@ -60,7 +60,7 @@ export default function SBILoanSettlementPage() {
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-14",
-        "image": "https://www.settleloans.in/og-image.jpg"
+        "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-12-10"
       },
       {
         "@type": "FAQPage",
@@ -165,6 +165,7 @@ export default function SBILoanSettlementPage() {
             <h1 className="text-3xl font-black text-white mb-8 leading-[0.9] tracking-tighter text-balance">
                Mastering SBI <br/> Debt Resolution
             </h1>
+<p className="mt-3 text-sm opacity-80 text-white" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-3xl text-white/90 mb-10 max-w-5xl mx-auto leading-[1.3] font-light">
                This is a comprehensive technical analysis of navigating SBI loan and credit card settlements. We provide the legal framework and strategic insights to help you negotiate a settlement. Outcomes depend on SBI's policy and your case, and nothing is guaranteed.
             </p>
@@ -497,8 +498,8 @@ export default function SBILoanSettlementPage() {
                
                <div className="bg-[#004687] rounded-[60px] p-16 text-white text-center shadow-3xl overflow-hidden relative group">
                   <div className="absolute top-0 left-0 w-full h-full bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                  <div className="text-3xl font-black mb-6 italic tracking-tighter">70%</div>
-                  <p className="text-sm font-black uppercase tracking-widest opacity-60 mb-10 leading-relaxed">Maximum Potential SBI Settlement Discount in 2026</p>
+                  <div className="text-3xl font-black mb-6 italic tracking-tighter">SBI OTS</div>
+                  <p className="text-sm font-black uppercase tracking-widest opacity-60 mb-10 leading-relaxed">Find out whether a settlement makes sense for your loan</p>
                   <Link href="/contact" className="block w-full bg-white text-[#004687] font-black py-6 rounded-3xl hover:bg-[#ED2326] hover:text-white transition-all shadow-2xl text-xl">
                      Verify Your Eligibility
                   </Link>

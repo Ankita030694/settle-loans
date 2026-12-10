@@ -532,19 +532,7 @@ export default function Page() {
                   Bank compromise decisions depend on financial recovery mathematics. When assessing One-Time Settlement offers, bank Zonal Settlement Committees in Civil Lines, Prayagraj utilize a standardized Net Present Value (NPV) recovery valuation formula. Because unsecured personal loans lack collateral, pursuing years of court litigation consumes substantial legal fees and ties up regulatory capital.
                 </p>
 
-                {/* Formula Container Box */}
-                <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                  <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                    <Calculator className="w-4 h-4" />
-                    <span>Recovery Valuation Benchmark</span>
-                  </div>
-                  <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                    NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Litigation Costs - Provisioning Burden
-                  </div>
-                  <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                    Where C_t represents estimated recoveries, r is the discount rate, and deductions account for 3–5 years of court friction and capital locked in NPA provisions.
-                  </p>
-                </div>
+                
 
                 <p className="text-slate-700 leading-relaxed text-base md:text-lg">
                   When a borrower offers an upfront lump-sum payment, the bank frees provisioned capital and eliminates litigation overhead. Because prolonged civil suits yield lower net returns, bank committees often approve <strong>principal waivers</strong> and waive accumulated penal interest; the amount depends on the case.

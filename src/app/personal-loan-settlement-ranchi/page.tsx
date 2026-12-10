@@ -31,7 +31,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 export const metadata: Metadata = {
   title: 'Personal Loan Settlement in Ranchi | SettleLoans',
-  description: 'Learn how to settle personal loans legally in Ranchi. Stop bank recovery agent calls and resolve debt with up to 60% OTS waiver via SettleLoans.',
+  description: 'Learn how to settle personal loans legally in Ranchi. Stop bank recovery agent calls and resolve debt with a negotiated one-time settlement via SettleLoans.',
   keywords: [
     'personal loan settlement company in ranchi jharkhand',
     'personal loan settlement ranchi',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Personal Loan Settlement in Ranchi, Jharkhand: Advocate Defense & Bank OTS Guide',
-    description: 'Learn how to settle personal loans legally in Ranchi. Stop bank recovery agent calls and resolve debt with up to 60% OTS waiver via SettleLoans.',
+    description: 'Learn how to settle personal loans legally in Ranchi. Stop bank recovery agent calls and resolve debt with a negotiated one-time settlement via SettleLoans.',
     url: 'https://www.settleloans.in/personal-loan-settlement-ranchi',
     siteName: 'SettleLoans',
     images: [
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Personal Loan Settlement in Ranchi | SettleLoans',
-    description: 'Learn how to settle personal loans legally in Ranchi. Stop bank recovery agent calls and resolve debt with up to 60% OTS waiver via SettleLoans.',
+    description: 'Learn how to settle personal loans legally in Ranchi. Stop bank recovery agent calls and resolve debt with a negotiated one-time settlement via SettleLoans.',
     images: ['https://www.settleloans.in/images/infographics/personal-loan-settlement-ranchi.jpg'],
   },
 };
@@ -575,19 +575,7 @@ export default function PersonalLoanSettlementRanchiPage() {
                 When an unsecured personal loan in Ranchi becomes a Doubtful or Loss asset, the bank has already set aside 100% of the funds in reserve. This locked capital hurts the bank&apos;s Capital to Risk-Weighted Assets Ratio (CRAR). Bank credit committees review OTS offers using the Net Present Value formula. This follows the <strong>RBI Master Direction on Compromise Settlements and Technical Write-offs (June 8, 2023)</strong>:
               </p>
 
-              {/* Clean JSX Container for NPV Formula */}
-              <div className="bg-slate-900 text-white rounded-2xl p-5 my-6 shadow-md border border-slate-800">
-                <div className="flex items-center gap-2 text-blue-400 font-bold text-xs uppercase tracking-wider mb-2">
-                  <Calculator className="w-4 h-4" />
-                  <span>Bank Stressed Asset Recovery Valuation Benchmark</span>
-                </div>
-                <div className="text-center py-3 my-2 bg-slate-800/80 rounded-xl font-mono text-sm sm:text-base text-blue-200 border border-slate-700">
-                  NPV_Recovery = ∑ [ C_t / (1 + r)^t ] - Ranchi Court Litigation Costs - Provisioning Drag
-                </div>
-                <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  Here, C_t is the expected future cash recovery. The letter r is the bank discount rate. Deductions cover 3 to 5 years of court delay in Ranchi Civil Courts, lawyer fees. And balance sheet drag.
-                </p>
-              </div>
+              
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                 Our lawyers present a verified cash settlement offer. The bank&apos;s math shows that accepting 50% cash today gives more value. It beats fighting an unsecured claim for five years in Jharkhand courts.
@@ -713,7 +701,7 @@ export default function PersonalLoanSettlementRanchiPage() {
               </div>
             </section>
 
-            {/* Section 8: Forensic Sanction Letter Verification, Direct Bank Remittance & The RBI 30-Day NDC Mandate */}
+            {/* Section 8: Forensic Sanction Letter Verification, Direct Bank Remittance & The No Dues Certificate */}
             <section id="sanction-letter-forensics-rbi-ndc" className="space-y-4">
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">8. Sanction Letter Audit &amp; NDC in Ranchi</h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
