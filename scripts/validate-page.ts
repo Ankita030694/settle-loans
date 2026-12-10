@@ -30,7 +30,10 @@ function validate() {
     // 3. Rich Results (Schema)
     if (!content.includes('"@type": "Article"')) errors.push('Missing Article Schema');
     if (!content.includes('"@type": "FAQPage"')) errors.push('Missing FAQPage Schema');
-    if (!content.includes('"@type": "Review"') && !content.includes('"@type": "Product"')) errors.push('Missing Review/Product Schema');
+    // Self-serving Product / AggregateRating / Review markup is forbidden (Google review-snippet policy; AGENTS.md).
+    if (/"@type":\s*"(Review|Product|AggregateRating)"/.test(content) || content.includes('aggregateRating')) {
+        errors.push('Forbidden Product / AggregateRating / Review schema found.');
+    }
     if (!content.includes('"@type": "BreadcrumbList"')) errors.push('Missing BreadcrumbList Schema');
 
     // 4. FAQs count
@@ -38,12 +41,6 @@ function validate() {
     const faqCount = faqMatches ? faqMatches.length : 0;
     console.log(`FAQ Count: ${faqCount}`);
     if (faqCount < 10) errors.push(`Only ${faqCount} FAQs found, need at least 10.`);
-
-    // 5. Review snippets count
-    const reviewMatches = content.match(/@type": "Review"/g);
-    const reviewCount = reviewMatches ? reviewMatches.length : 0;
-    console.log(`Review Count: ${reviewCount}`);
-    if (reviewCount < 5) errors.push(`Only ${reviewCount} review snippets found, need at least 5.`);
 
     // 6. Check for em dashes
     if (content.includes('—')) {

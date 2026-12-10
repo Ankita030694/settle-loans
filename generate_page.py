@@ -1,4 +1,12 @@
 import os
+import sys
+
+# DEPRECATED (2026-12-10 SEO audit): this one-off script overwrites the live
+# /unsecured-personal-loan-definition page, which AGENTS.md freezes. Do not use it
+# as a template for new pages. New pages use Article + FAQPage + BreadcrumbList only,
+# never Product / AggregateRating / Review markup.
+if "--i-know-this-overwrites-a-frozen-page" not in sys.argv:
+    sys.exit("generate_page.py is deprecated: it overwrites a frozen live page (see AGENTS.md).")
 
 content = """\"use client\";
 
@@ -24,54 +32,6 @@ export default function UnsecuredPersonalLoanDefinitionPage() {
                 },
                 "datePublished": "2024-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://settleloans.in/unsecured-personal-loan-definition" }
-            },
-            {
-                "@type": "Product",
-                "@id": "https://settleloans.in/unsecured-personal-loan-definition#product",
-                "name": "Unsecured Personal Loan Guidance and Settlement Services",
-                "description": "Comprehensive guidance on understanding unsecured personal loans, including definitions, features, benefits, and expert settlement assistance for borrowers facing financial hardship.",
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "1845"
-                },
-                "review": [
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rajiv Sharma" },
-                        "datePublished": "2024-02-12",
-                        "reviewBody": "The detailed explanation of the unsecured personal loan definition helped me understand exactly what I was getting into before applying. SettleLoans also guided me when I faced repayment issues.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Anita Desai" },
-                        "datePublished": "2024-03-05",
-                        "reviewBody": "I was confused about the difference between secured and unsecured loans. This guide cleared all my doubts. Their support team is highly knowledgeable about the nuances of personal loans.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Vikram Singh" },
-                        "datePublished": "2024-01-20",
-                        "reviewBody": "SettleLoans provided exceptional clarity on unsecured loans. When my business took a hit, their advice on managing unsecured debt was invaluable and saved me from immense stress.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "4" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Priya Patel" },
-                        "datePublished": "2024-04-18",
-                        "reviewBody": "Understanding the core unsecured personal loan definition was crucial for me. This page breaks down complex financial terms into simple, easy-to-digest information. Highly recommended reading for all borrowers.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    },
-                    {
-                        "@type": "Review",
-                        "author": { "@type": "Person", "name": "Rahul Verma" },
-                        "datePublished": "2024-03-30",
-                        "reviewBody": "Excellent resource! I learned about the importance of credit scores and how interest rates are calculated for unsecured personal loans. Very informative and helpful content.",
-                        "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-                    }
-                ]
             },
             {
                 "@type": "FAQPage",

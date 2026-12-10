@@ -124,7 +124,7 @@ def verify_page(
     file_path: str,
     sitemap_path: str,
     footer_path: str,
-    no_fake_ratings: bool = False,
+    no_fake_ratings: bool = True,
     check_sitemap_footer: bool = False,
     min_words: int = 3000,
 ):
@@ -307,14 +307,7 @@ def verify_page(
                 print(
                     "Schema check passed: Article + FAQPage + BreadcrumbList present, zero fake ratings."
                 )
-        else:
-            if (
-                not re.search(
-                    r'["\']@type["\']\s*:\s*["\']Product["\']', combined_content
-                )
-                or "aggregateRating" not in combined_content
-            ):
-                issues.append("Review/Product schema missing.")
+        # Legacy mode no longer requires Product / aggregateRating (2026-12-10 SEO audit).
 
     # 6. Check FAQs & <details name="faq-accordion">
     details_tags = re.findall(r"<details\b[^>]*>", combined_content)
@@ -350,15 +343,8 @@ def verify_page(
         )
 
     # 7. Legacy review snippets OR differentiation-lane funnel & RBI date check
-    if not no_fake_ratings:
-        review_entries = re.findall(r'name:\s*".*?",\s*loc:', combined_content)
-        if len(review_entries) < 5:
-            issues.append(
-                f"Found only {len(review_entries)} review snippets, need at least 5."
-            )
-        else:
-            print(f"Review count check passed: {len(review_entries)} reviews.")
-    else:
+    # Legacy mode no longer requires review snippets (2026-12-10 SEO audit).
+    if no_fake_ratings:
         if "LoanSettlementAssessmentFunnel" not in combined_content:
             issues.append("LoanSettlementAssessmentFunnel not embedded on page.")
         if re.search(r"\bJuly\s+1,?\s+2026\b|\b1\s+July\s+2026\b|\bJuly\s+2026\b", combined_content, re.IGNORECASE):
@@ -408,7 +394,14 @@ if __name__ == "__main__":
     parser.add_argument(
         "--no-fake-ratings",
         action="store_true",
-        help="Exempt differentiation-lane pages from Product/aggregateRating schema and enforce strict new-page compliance.",
+        default=True,
+        help="Forbid Product/AggregateRating/Review schema and enforce strict new-page compliance (now the default; flag kept for backward compatibility).",
+    )
+    parser.add_argument(
+        "--legacy",
+        dest="no_fake_ratings",
+        action="store_false",
+        help="Run the legacy checks used for pre-2026-11 pages (no longer requires rating or review markup).",
     )
     parser.add_argument(
         "--check-sitemap-footer",
