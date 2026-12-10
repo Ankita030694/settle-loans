@@ -12,64 +12,12 @@ export default function AboutUs() {
             <span className="text-[var(--color-secondary)]">Ethical Debt Resolution Service</span>
           </div>
           <p className="text-base md:text-lg text-gray-600 leading-relaxed mb-6">
-            As the most trusted name in debt settlement across India, we dedicate ourselves to removing the heavy burden of unsecured loans. We empower families and business owners to regain financial stability through legal and effective debt reduction strategies.
+            We dedicate ourselves to removing the heavy burden of unsecured loans. We empower families and business owners to regain financial stability through legal and effective debt reduction strategies.
           </p>
           <div className="h-0.5 w-16 bg-[var(--color-primary)] mx-auto rounded-full opacity-20"></div>
           <p className="mt-6 text-sm text-gray-500 max-w-2xl mx-auto">
              We go beyond simple negotiation. We execute RBI compliant settlements that legally halt recovery agent harassment and create a dignified, clear roadmap to your debt free life.
           </p>
-        </div>
-
-        {/* 2. Social Proof & Media Bar - Monochrome */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-16 border-y border-[var(--color-border)] bg-white py-8 px-6 lg:px-12 items-center">
-            
-            {/* Google Reviews */}
-            <div className="lg:col-span-3 flex flex-col items-center justify-center text-center space-y-2 group">
-               <div className="flex items-center gap-1">
-                 {[1,2,3,4,5].map(i => (
-                    <svg key={i} className="w-5 h-5 text-black fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                 ))}
-               </div>
-               <div className="font-bold text-xl text-black">4.8/5 <span className="font-normal text-gray-500 text-sm">Customer Rating</span></div>
-               <div className="flex items-center gap-2 text-sm font-semibold text-gray-700">
-                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M21.35 11.1h-5.98l.98-4.06c.05-.2.02-.4-.08-.58-.1-.17-.28-.28-.48-.28H9.3c-.3 0-.58.17-.7.44L4.35 15.9c-.06.13-.05.27.02.4.08.13.22.2.38.2H11l-.98 4.06c-.05.2-.02.4.08.58.1.17.28.28.48.28H17c.3 0 .58-.17.7-.44l4.25-9.25c.06-.13.05-.27-.02-.4-.08-.13-.22-.2-.38-.2z"/></svg> 
-                  Google Reviews
-               </div>
-               <div className="text-xs text-gray-400">Trusted by 5000+ Indians</div>
-            </div>
-
-            {/* Media Separator - Desktop */}
-            <div className="hidden lg:block w-px h-16 bg-neutral-200 mx-auto"></div>
-
-            {/* Media Logos */}
-            <div className="lg:col-span-4 flex flex-col items-center justify-center space-y-4">
-                <p className="text-xs font-bold text-gray-400 uppercase tracking-widest">Featured In Major Finance News</p>
-                <div className="flex flex-wrap justify-center gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
-                    <span className="font-serif font-bold text-xl text-black">Financial Express</span>
-                    <span className="font-serif font-bold text-xl text-black">Mint</span>
-                    <span className="font-serif font-bold text-xl text-black">Economic Times</span>
-                </div>
-            </div>
-
-            {/* Media Separator - Desktop */}
-            <div className="hidden lg:block w-px h-16 bg-neutral-200 mx-auto"></div>
-
-             {/* Trustpilot Reviews */}
-             <div className="lg:col-span-3 flex flex-col items-center justify-center text-center space-y-2 group">
-               <div className="flex items-center gap-1">
-                 <div className="bg-[#00b67a] p-0.5 rounded-sm"><svg className="w-4 h-4 text-white fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div>
-                 <div className="bg-[#00b67a] p-0.5 rounded-sm"><svg className="w-4 h-4 text-white fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div>
-                 <div className="bg-[#00b67a] p-0.5 rounded-sm"><svg className="w-4 h-4 text-white fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div>
-                 <div className="bg-[#00b67a] p-0.5 rounded-sm"><svg className="w-4 h-4 text-white fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div>
-                 <div className="bg-[#00b67a] p-0.5 rounded-sm"><svg className="w-4 h-4 text-white fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div>
-               </div>
-               <div className="font-bold text-xl text-black">4.7/5 <span className="font-normal text-gray-500 text-sm">Excellent</span></div>
-               <div className="flex items-center gap-2 text-sm font-semibold text-gray-700">
-                  <span className="text-black font-bold">Trustpilot</span> Verified
-               </div>
-               <div className="text-xs text-gray-400">High Success Rate</div>
-            </div>
-
         </div>
 
         {/* 3. The Timeline Story */}

@@ -7,27 +7,24 @@ const CompanyComparison: React.FC = () => {
     return (
         <section id="top-companies" className="scroll-mt-32 mb-16">
             <div className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight text-center uppercase tracking-tighter">
-                Top Loan Settlement Companies in India (2025)
+                Loan Settlement Companies in India
             </div>
-            <p className="text-center text-lg text-gray-600 mb-12">Who are the players you can trust with your financial recovery?</p>
+            <p className="text-center text-lg text-gray-600 mb-4">Some of the companies borrowers compare when looking for settlement help.</p>
+            <p className="text-center text-sm text-gray-500 mb-12">Disclosure: this list is published by SettleLoans. AMA Legal Solutions and CredSettle are run by the same team as SettleLoans, so this is not an independent review.</p>
 
             {/* Company 1: SettleLoans */}
             <div className="bg-white border-2 border-[#1F5EFF] rounded-3xl p-8 mb-12 shadow-xl hover:shadow-2xl transition-all relative overflow-hidden group">
-                <div className="absolute top-0 right-0 bg-[#1F5EFF] text-white px-6 py-2 rounded-bl-3xl font-bold uppercase tracking-widest text-xs">Recommended Leader</div>
-                <div className="flex flex-col md:flex-row gap-8 items-start">
+                                <div className="flex flex-col md:flex-row gap-8 items-start">
                     <div className="md:w-1/4">
                         <div className="w-24 h-24 bg-[#1F5EFF]/10 rounded-2xl flex items-center justify-center mb-4">
                             <span className="text-4xl font-black text-[#1F5EFF]">01</span>
                         </div>
                         <div className="text-2xl font-black text-[#2E2E2E] mb-2 uppercase tracking-tight">SettleLoans</div>
-                        <div className="flex text-yellow-500 mb-4">
-                            {[...Array(5)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-4 h-4" />)}
-                        </div>
                     </div>
                     <div className="md:w-3/4">
-                        <div className="text-xl font-bold text-[#1F5EFF] mb-4">Best Overall for Technology and Results</div>
+                        <div className="text-xl font-bold text-[#1F5EFF] mb-4">Technology-led settlement support</div>
                         <p className="text-gray-700 leading-relaxed mb-6">
-                            SettleLoans stands out as the premier destination for debt resolution in India. Unlike many traditional agencies, SettleLoans combines cutting-edge technology with deep legal expertise to provide a seamless experience for the borrower. They have established a reputation for achieving some of the highest waiver percentages in the industry, often helping clients settle their debts for 40 to 60 percent of the total outstanding.
+                            Unlike many traditional agencies, SettleLoans combines cutting-edge technology with deep legal expertise to provide a seamless experience for the borrower. They have established a reputation for achieving some of the highest waiver percentages in the industry, often helping clients settle their debts for 40 to 60 percent of the total outstanding.
                         </p>
                         <div className="grid grid-cols-2 gap-4 mb-6">
                             <div className="bg-gray-50 p-3 rounded-xl border border-gray-100 flex items-center">
@@ -62,9 +59,6 @@ const CompanyComparison: React.FC = () => {
                             <span className="text-3xl font-black text-gray-400">02</span>
                         </div>
                         <div className="text-2xl font-black text-[#2E2E2E] mb-2 uppercase tracking-tight">AMA Legal Solutions</div>
-                        <div className="flex text-yellow-500 mb-4">
-                            {[...Array(5)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="w-4 h-4" />)}
-                        </div>
                     </div>
                     <div className="md:w-3/4">
                         <div className="text-xl font-bold text-gray-800 mb-4">Best for Serious Legal Challenges</div>
@@ -86,9 +80,6 @@ const CompanyComparison: React.FC = () => {
                             <span className="text-3xl font-black text-gray-400">03</span>
                         </div>
                         <div className="text-2xl font-black text-[#2E2E2E] mb-2 uppercase tracking-tight">Freed</div>
-                        <div className="flex text-yellow-500 mb-4">
-                            {[...Array(4)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="text-[#FFB400] w-4 h-4" />)}
-                        </div>
                     </div>
                     <div className="md:w-3/4">
                         <div className="text-xl font-bold text-gray-800 mb-4">Best for Fintech-Driven Debt Management</div>
@@ -107,9 +98,6 @@ const CompanyComparison: React.FC = () => {
                             <span className="text-3xl font-black text-gray-400">04</span>
                         </div>
                         <div className="text-2xl font-black text-[#2E2E2E] mb-2 uppercase tracking-tight">CredSettle</div>
-                        <div className="flex text-yellow-500 mb-4">
-                            {[...Array(4)].map((_, i) => <FontAwesomeIcon key={i} icon={faStar} className="text-[#FFB400] w-4 h-4" />)}
-                        </div>
                     </div>
                     <div className="md:w-3/4">
                         <div className="text-xl font-bold text-gray-800 mb-4">Best for Transparent Negotiations</div>

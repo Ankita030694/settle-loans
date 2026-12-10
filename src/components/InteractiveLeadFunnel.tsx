@@ -70,7 +70,7 @@ const EMERGENCY_ISSUES: IssueOption[] = [
     title: 'Credit Card Debt Trap',
     desc: 'Stuck in 42%+ APR, endless minimum dues cycle',
     icon: <CreditCard className="w-5 h-5 text-blue-500" />,
-    tag: 'Up to 70% Waiver'
+    tag: 'Settlement may be possible'
   },
   {
     id: 'personal_loan',
