@@ -72,21 +72,32 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://www.settleloans.in/#organization",
     "name": "SettleLoans",
     "url": "https://www.settleloans.in",
-    "logo": "https://www.settleloans.in/logo.png",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.settleloans.in/logo/logo1.png",
+      "width": 192,
+      "height": 192
+    },
+    "email": "info@settleloans.in",
+    "telephone": "+91-98212-19819",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ground Floor, Platina Tower, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "postalCode": "122002",
+      "addressCountry": "IN"
+    },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+91-XXXXXXXXXX", // Update with actual contact
+      "telephone": "+91-98212-19819",
       "contactType": "customer service",
       "areaServed": "IN",
       "availableLanguage": "en"
-    },
-    "sameAs": [
-      "https://www.facebook.com/settleloans",
-      "https://twitter.com/settleloans",
-      "https://www.linkedin.com/company/settleloans"
-    ]
+    }
   };
 
   return (
