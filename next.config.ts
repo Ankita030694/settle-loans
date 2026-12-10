@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   },
   reactCompiler: true,
   images: {
+    formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 2592000,
     remotePatterns: [
       {
         protocol: 'https',
@@ -55,6 +57,15 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Long-lived caching for static files served from /public (not pages, not /_next).
+      {
+        source: '/:path((?!_next/).+\\.(?:svg|png|jpg|jpeg|webp|avif|gif|ico|woff2))',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=31536000' }],
+      },
+      {
+        source: '/(.*)',
+        headers: [{ key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' }],
+      },
       // Utility routes that must never be indexed (2026-12-10 SEO audit).
       {
         source: '/admin',
@@ -89,6 +100,144 @@ const nextConfig: NextConfig = {
           },
         ],
         destination: 'https://www.settleloans.in/:path*',
+        permanent: true,
+      },
+      // 2026-12-10 SEO audit: consolidate same-intent pages into the strongest URL.
+      // Client case-study pages retired (owner decision 2026-12-10: no testimonials on the site).
+      {
+        source: '/case-study-hdfc-personal-loan-settlement',
+        destination: '/loan-settlement/hdfc-bank',
+        permanent: true,
+      },
+      {
+        source: '/case-study-icici-credit-card-settlement',
+        destination: '/loan-settlement/icici-bank',
+        permanent: true,
+      },
+      {
+        source: '/case-study-kotak-credit-card-settlement',
+        destination: '/loan-settlement/kotak-bank',
+        permanent: true,
+      },
+      {
+        source: '/case-study-bajaj-finance-harassment-stopped',
+        destination: '/loan-settlement/bajaj-finance',
+        permanent: true,
+      },
+      {
+        source: '/case-study-axis-bank-business-loan-settlement',
+        destination: '/loan-settlement/axis-bank',
+        permanent: true,
+      },
+      {
+        source: '/case-study-cibil-status-settled-to-closed',
+        destination: '/remove-settled-status-from-cibil',
+        permanent: true,
+      },
+      {
+        source: '/case-study-25-lakh-multiple-bank-settlement',
+        destination: '/multiple-personal-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/case-study-multiple-app-loan-settlement',
+        destination: '/app-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/case-study-nri-loan-settlement-from-dubai',
+        destination: '/nri-personal-loan-settlement-india',
+        permanent: true,
+      },
+      {
+        source: '/case-study-sbi-lok-adalat-settlement',
+        destination: '/loan-settlement/sbi',
+        permanent: true,
+      },
+      // RBI's final recovery directions take effect 1 Jan 2027 (issued 6 Aug 2026); the 'July 2026' pages described a draft as law.
+      {
+        source: '/rbi-new-recovery-guidelines-july-2026',
+        destination: '/rbi-rules-for-recovery-agents',
+        permanent: true,
+      },
+      {
+        source: '/rbi-july-2026-recovery-guidelines',
+        destination: '/rbi-rules-for-recovery-agents',
+        permanent: true,
+      },
+      {
+        source: '/can-recovery-agents-visit-home-on-sunday-or-holidays',
+        destination: '/recovery-agent-home-visit-rules',
+        permanent: true,
+      },
+      {
+        source: '/is-it-legal-for-recovery-agents-to-visit-home-on-sundays-or-public-holidays',
+        destination: '/recovery-agent-home-visit-rules',
+        permanent: true,
+      },
+      {
+        source: '/rbi-guidelines-calling-after-7pm-complaint',
+        destination: '/rbi-guidelines-calling-after-7pm',
+        permanent: true,
+      },
+      {
+        source: '/recovery-agent-calling-late-night-rbi-violation',
+        destination: '/rbi-guidelines-calling-after-7pm',
+        permanent: true,
+      },
+      {
+        source: '/can-i-go-to-jail-for-loan-default-in-india',
+        destination: '/can-i-go-to-jail-for-loan-default',
+        permanent: true,
+      },
+      {
+        source: '/can-police-arrest-you-for-personal-loan-or-credit-card-default-in-india',
+        destination: '/can-i-go-to-jail-for-loan-default',
+        permanent: true,
+      },
+      {
+        source: '/bank-fir-for-loan-default-reality-check',
+        destination: '/bank-filed-fir-for-loan-default',
+        permanent: true,
+      },
+      {
+        source: '/5-lakh-personal-loan-settlement',
+        destination: '/5-lakhs-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/10-lakh-personal-loan-settlement',
+        destination: '/10-lakhs-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/krazybee-services-nbfc-loan-settlement',
+        destination: '/kreditbee-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-by-bank/krazybee',
+        destination: '/kreditbee-loan-settlement',
+        permanent: true,
+      },
+      {
+        source: '/loan-settlement-by-bank/bajaj-fin',
+        destination: '/loan-settlement/bajaj-finance',
+        permanent: true,
+      },
+      {
+        source: '/how-to-remove-settled-status-from-cibil-report-by-paying-outstanding-dues',
+        destination: '/remove-settled-status-from-cibil',
+        permanent: true,
+      },
+      {
+        source: '/remove-post-write-off-settled-remark-cibil',
+        destination: '/remove-settled-status-from-cibil',
+        permanent: true,
+      },
+      {
+        source: '/personal-loan-settle-kaise-kare',
+        destination: '/loan-settlement-process-in-hindi',
         permanent: true,
       },
       {
@@ -708,11 +857,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/loan-settlement-by-city/:slug',
-        destination: '/services/personal-loan-settlement',
-        permanent: true,
-      },
-      {
         source: '/loan-settlement-by-city',
         destination: '/services/personal-loan-settlement',
         permanent: true,
@@ -1209,18 +1353,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/about',
-        destination: '/contact',
-        permanent: true,
-      },
-      {
         source: '/service/personal-loan',
         destination: '/services/personal-loan-settlement',
         permanent: true,
       },
       {
         source: '/20-lakh-personal-loan-settlement',
-        destination: '/10-lakh-personal-loan-settlement',
+        destination: '/10-lakhs-loan-settlement',
         permanent: true,
       },
       {
@@ -1255,7 +1394,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/bank-filed-fir-for-loan-default-reality-check',
-        destination: '/bank-fir-for-loan-default-reality-check',
+        destination: '/bank-filed-fir-for-loan-default',
         permanent: true,
       },
       {
@@ -1475,7 +1614,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/difference-between-settled-and-written-off-cibil',
-        destination: '/remove-post-write-off-settled-remark-cibil',
+        destination: '/remove-settled-status-from-cibil',
         permanent: true,
       },
       {
