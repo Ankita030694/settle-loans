@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Gold Loan Settlement & Resolution Near Me',
   description: 'Searching for a gold loan near me? Compare local pawnbrokers, nationalized banks, and 24x7 doorstep gold loan services like Muthoot and Manappuram.',
   alternates: {
@@ -55,116 +56,6 @@ export default function GoldLoanNearMePage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/gold-loan-near-me#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/gold-loan-near-me#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is a doorstep gold loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A doorstep gold loan is a service where the bank sends a representative to your home for gold valuation and documentation, and the loan is disbursed instantly to your bank account."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it safer to take a loan from a bank or a local pawnbroker?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks are generally safer as they follow RBI mandates for secure storage and insurance. Pawnbrokers may offer more speed but often lack transparent contracts and insurance."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I find a 24/7 gold loan service near me?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Most organized lenders like Muthoot Gold Loan@Home operate during extended hours, but truly 24/7 services are rare. Check for 'Evening Branch' hours in metropolitan cities."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the documents needed for a local gold loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You typically only need an Aadhaar card, PAN card, and a passport-size photograph. Some local lenders may ask for a local electricity bill as proof of residence."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I get a gold loan if I'm not in my home city?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, as long as you have valid KYC documents and the lender has a branch in your current location. National banks allow inter-city gold loanning with ease."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How is gold valued at my home during a doorstep loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The lender carries a portable testing kit (including nitric acid and touchstones or XRF machines) to verify the purity of your gold in your presence."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are doorstep gold loans more expensive?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In some cases, yes. Lenders may charge an additional 'conveyance' or 'convenience fee' for the home visit, though interest rates remain similar to branch rates."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if the gold is lost during transit in a doorstep loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Reputable lenders provide fully insured transit. Once the valuation is done and the gold is sealed in your presence, the risk passes to the lender."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I verify if a local jeweler is a registered lender?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Check for their Money Lending License issued by the State Government or their certificate of registration as an NBFC with the RBI."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I take back part of my gold from a local lender?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, this is called partial release. You pay back the principal proportional to the gold you want to take back, and the interest is recalculated for the remainder."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I check if a doorstep agent is real?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The lender app will usually show the agent's photo and name. Always ask for an official ID card and a 'Unique Tracking Link' sent to your registered mobile number."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the hidden charges in local pawn shops?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Local shops often charge for 'Documentation', 'Safe keeping', and 'Notice fees'. Organized lenders consolidate these into a single processing fee."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are gold loans available on Sundays?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Most banks are closed, but many NBFC branches and doorstep services operate on Sundays to provide emergency liquidity to customers."
-                        }
-                    }
-                ]
             }
         ]
     };

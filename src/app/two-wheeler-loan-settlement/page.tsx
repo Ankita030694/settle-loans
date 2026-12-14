@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Two-Wheeler & Bike Loan Settlement | SettleLoans",
   description: "Struggling with two-wheeler or bike loan EMI default? Stop recovery harassment, prevent illegal vehicle seizure, and settle dues with SettleLoans.",
   alternates: {
@@ -519,7 +520,7 @@ export default function TwoWheelerLoanSettlementPage() {
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-4 rounded-[12px] hover:scale-105 transition-all shadow-md group-hover:shadow-2xl">
                     Protect My Bike Now
                   </Link>
-                  <p className="mt-6 text-[10px] text-[#DEDEDE]/60 uppercase tracking-[0.3em] font-black">RBI Compliant Legal Relief</p>
+                  <p className="mt-6 text-[10px] text-[#DEDEDE]/60 uppercase tracking-[0.3em] font-black">Private consultation</p>
                 </div>
               </div>
 

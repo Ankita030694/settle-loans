@@ -44,6 +44,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Stop Recovery Agents Harassing Family | SettleLoans',
   description: 'Recovery agents shouting at home in front of children? Protect your family under child protection laws and file a police FIR with SettleLoans.',
   keywords: [
@@ -323,7 +324,7 @@ export default function RecoveryAgentsHarassingFamilyInFrontOfChildrenPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Supreme Court &amp; RBI Compliant</span>
+              <span>Covers: Supreme Court &amp; RBI</span>
             </span>
           </div>
 

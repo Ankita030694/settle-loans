@@ -511,7 +511,7 @@ export default function StopLoanHarassmentPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to End the Fear?</h3>
-                  <p className="opacity-90 text-sm">Join thousands of Indians who have stopped harassment and found financial freedom with us.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">
@@ -553,7 +553,7 @@ export default function StopLoanHarassmentPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/recovery-agents-calling-family-members" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/recovery-agents-calling-family-members-law" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Family Harassment Law
                     </Link>

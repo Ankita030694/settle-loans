@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Unsecured Personal Loan Definition & Guide",
   description: "Understand the full unsecured personal loan definition. Learn about eligibility, interest rates, benefits, risks, and debt relief options in India.",
   alternates: {

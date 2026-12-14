@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Does Closing a Loan Early Hurt Your Credit Score? | CIBIL Impact",
   description: "Will paying off your loan years early actually HURT your CIBIL score? The answer will shock you. Learn about the prepaying loan CIBIL impact and early closure credit history.",
   alternates: {

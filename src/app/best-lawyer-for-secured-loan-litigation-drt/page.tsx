@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Best Lawyer for Secured Loan DRT Litigation',
   description: 'Expert legal representation for secured loan defaults. Challenge SARFAESI notices, stop bank auctions, and defend property in DRT.',
   alternates: {

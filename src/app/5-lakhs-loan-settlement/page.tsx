@@ -53,92 +53,6 @@ export default function FiveLakhsLoanSettlementPage() {
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/5-lakhs-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
             },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/5-lakhs-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a 5 lakh personal loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, you can settle a 5 lakh personal loan in India if you are facing genuine financial hardship. Banks typically consider settlement offers after several months of default."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How much can I expect as a settlement for a 5 lakh loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For a 5 lakh loan, settlement amounts typically range from 40% to 70% of the outstanding balance, depending on your negotiation and the duration of the default."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens to my CIBIL score after settling 5 lakhs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Your CIBIL score will drop significantly, usually by 75 to 150 points. The loan will be marked as 'Settled' on your credit report for seven years."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it better to settle or default on a 5 lakh loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Settlement is always better than a total default or write-off, as it legally closes the debt and stops the recovery process, even though it impacts your credit score."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do I need a lawyer for a 5 lakh loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While not mandatory, having a lawyer or a debt settlement consultant can help you navigate complex legal terms and protect you from recovery agent harassment."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank refuse my settlement offer for 5 lakhs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a bank can refuse if they believe you have the capacity to pay or if the offer is too low. Genuine proof of financial hardship is crucial for approval."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will I get an NDC after settling a 5 lakh loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, once the settlement amount is paid, the bank must issue a No Dues Certificate (NDC), which is proof that all claims against that loan have been resolved."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can recovery agents come to my house for a 5 lakh loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI guidelines allow recovery agents to visit, but they must follow strict protocols, including no harassment or visiting at odd hours. Settlement usually stops these visits."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documentation do I need for settling 5 lakhs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You will need the original loan agreement, proof of financial distress like salary slips or medical bills, bank statements, and a formal settlement request letter."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does the 5 lakh loan settlement process take?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The entire process, from application to receiving the NDC, can take anywhere from 30 to 90 days, depending on the bank's internal policies."
-                        }
-                    }
-                ]
-            },
             { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
         ]
     };
@@ -499,7 +413,7 @@ export default function FiveLakhsLoanSettlementPage() {
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                                         Consult for Free
                                     </Link>
-                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Safe</p>
+                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
                                 </div>
                             </div>
 

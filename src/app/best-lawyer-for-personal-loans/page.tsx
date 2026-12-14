@@ -43,27 +43,6 @@ export default function PersonalLoanLawyerPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-personal-loans" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer help in personal loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a specialized lawyer can negotiate with banks using RBI guidelines, handle legal notices, and ensure you get the maximum possible waiver while protecting you from harassment."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the RBI rules for recovery agents 2025?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI mandates that recovery agents cannot call before 8 AM or after 7 PM, cannot use abusive language, and must respect the borrower's privacy. Harassment can lead to heavy penalties for the bank."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },

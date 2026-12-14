@@ -397,7 +397,7 @@ export default function NachBouncePage() {
                   {[
                     { title: "Stop Recovery Agents Harassment", href: "/rbi-rules-for-recovery-agents" },
                     { title: "Personal Loan Settlement Guide", href: "/services/personal-loan-settlement" },
-                    { title: "RBI Guidelines on Loan Default", href: "/bank-loan-settlement-guidelines" },
+                    { title: "RBI Guidelines on Loan Default", href: "/loan-settlement-rules-india" },
                     { title: "How Section 138 Works", href: "/section-138-cheque-bounce-loan-default" },
                     { title: "EMI Bounce Charges Calculator", href: "/tools/personal-loan-emi-bounce-charges-calculator" },
                     { title: "HDFC Personal Loan Bounce Fees", href: "/hdfc-personal-loan-emi-bounce-charges" },

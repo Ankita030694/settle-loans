@@ -282,7 +282,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Direction &amp; Fair Practices Compliant</span>
+              <span>Covers: RBI Master Direction &amp; Fair Practices</span>
             </span>
           </div>
 
@@ -692,7 +692,7 @@ export default function RbiGuidelinesCallingAfter7pmComplaintPage() {
                   Escalate to Principal Nodal Officer
                 </Link>
                 <Link
-                  href="/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment"
+                  href="/rbi-ombudsman-complaint-loan-recovery-harassment"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   RBI Ombudsman Complaint Guide

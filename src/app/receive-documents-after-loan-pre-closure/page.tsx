@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Receive Documents After Loan Pre-Closure | RBI Rules",
   description: "Pre-closed your home loan but the bank is holding your original property documents hostage? Claim ₹5000/day penalty under new RBI rules.",
   alternates: {
@@ -399,7 +400,7 @@ export default function ReceiveDocumentsPreClosurePage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Civil vs Criminal Liability
                     </Link>

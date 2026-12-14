@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Key Benefits and Drawbacks of Pursuing a Loan Settlement in India (2026)",
   description: "Explore the comprehensive guide on the benefits and drawbacks of loan settlement in India. Understand the impact on CIBIL scores, legal protections.",
   alternates: {
@@ -52,92 +53,6 @@ export default function LoanSettlementBenefitsDrawbacksPage() {
         "datePublished": "2026-03-19",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What exactly is a loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A loan settlement is a mutual agreement between a borrower and a lender where the lender agrees to accept a one-time lump sum payment that is less than the total outstanding balance. Once paid, the loan is considered closed in the bank's books, although it is reported as 'Settled' on credit reports."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much impact will it have on my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A loan settlement typically leads to a significant drop in your CIBIL score, often ranging from 75 to 150 points. This happens because you are not fulfilling the original repayment contract. The 'Settled' status remains on your report for up to seven years."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it better to settle or default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Settling is generally better than a long-term default. A settlement legally ends the debt obligation and replaces aggressive recovery with a compromise. While it hurts your credit score, it provides a definitive resolution compared to an open default which can lead to legal suits."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get a new loan after settling an old one?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It becomes very challenging to get new loans from major banks for 2 to 4 years post-settlement. However, you can start rebuilding your credit with secured credit cards or gold loans, and as your score improves, your eligibility for larger loans will return."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are there tax implications for the waived amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under Section 194R and other provisions of the Income Tax Act, the amount waived by the bank can sometimes be treated as taxable income or a 'perquisite' if it relates to a business loan. For personal loans, it is usually not taxed, but you should consult a chartered accountant."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do banks always agree to a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Banks only agree to a settlement when they are convinced that the borrower is in genuine financial distress and has no capacity to pay back the full amount. This usually happens after the loan has been in default for 180 days or more."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents should I get after a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You must ensure you receive a formal 'Settlement Offer Letter' on the bank's letterhead BEFORE paying. AFTER paying, you must obtain a 'No Dues Certificate' (NDC) or 'Settlement Letter' confirming the account is closed."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a debt settlement agency really help?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, professional agencies like SettleLoans provide legal protection from harassment, handle all communication with the bank, and use their expertise to negotiate a much lower settlement amount than an individual might achieve on their own."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does a settlement affect my job prospects?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Generally, it does not affect most job sectors. However, some high-level roles in finance, banking, or roles requiring security clearances might perform deep credit checks where a settlement could be a point of discussion."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I attempt a settlement myself?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While you can, banks and their recovery departments are highly aggressive. Having a legal buffer helps you avoid psychological pressure and ensures that the final settlement is legally sound and correctly reported."
-            }
-          }
-        ]
       }
     ]
   };
@@ -573,7 +488,7 @@ export default function LoanSettlementBenefitsDrawbacksPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the thousands of Indians we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

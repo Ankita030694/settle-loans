@@ -38,6 +38,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How to File RBI Ombudsman Complaint for Recovery Harassment: Legal Guide & Compensation (2026)',
   description: 'Learn how to file an RBI Ombudsman complaint for recovery agent harassment on the CMS portal and claim relief for mental agony.',
   keywords: [
@@ -1102,7 +1103,7 @@ export default function RbiOmbudsmanComplaintPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RB-IOS 2026 &amp; Supreme Court Compliant</span>
+                  <span>Covers: RB-IOS 2026 &amp; Supreme Court</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

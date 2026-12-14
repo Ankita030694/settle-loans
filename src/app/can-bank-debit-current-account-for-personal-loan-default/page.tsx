@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Can Bank Debit Current Account for Loan? | SettleLoans',
   description: 'Can banks debit your current account for personal loan default? Understand banker lien rights and legal protections with SettleLoans.',
   keywords: [
@@ -320,7 +321,7 @@ export default function CanBankDebitCurrentAccountPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Regulatory &amp; Corporate Law Compliant</span>
+              <span>Covers: RBI Regulatory &amp; Corporate Law</span>
             </span>
           </div>
 

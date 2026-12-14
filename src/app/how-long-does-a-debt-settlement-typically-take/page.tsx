@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How Long Does Debt Settlement Typically Take? | India Roadmap 2026",
   description: "Learn the exact timeline for debt settlement in India. From NPA status to NOC issuance, understand the 18 to 48 month journey to a debt-free life.",
   alternates: {

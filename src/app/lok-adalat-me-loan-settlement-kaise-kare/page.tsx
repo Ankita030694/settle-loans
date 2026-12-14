@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import LokAdalatMeLoanSettlementClient from './LokAdalatMeLoanSettlementClient';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lok Adalat Me Loan Settlement Kaise Kare: Notice Rules, Process & Spot OTS (2026)',
   description: 'Received a National Lok Adalat notice? Learn how Lok Adalat loan settlement works in India, notice rules, voluntary attendance, zero court fee benefits.',
   keywords: [

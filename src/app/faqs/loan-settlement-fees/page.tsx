@@ -59,20 +59,6 @@ export default function LoanSettlementFeesPage() {
         "priceCurrency": "INR",
         "unitText": "of outstanding debt",
         "provider": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/faqs/loan-settlement-fees#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Do I have to pay the 35% to the bank immediately?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Not necessarily. Once we negotiate the amount, banks usually give 15-30 days to pay. In some cases, we can even negotiate a 3-month EMI plan."
-            }
-          }
-        ]
       }
     ]
   };

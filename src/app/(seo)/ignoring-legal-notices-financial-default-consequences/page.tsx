@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Ignoring Legal Notices: Financial & Default Consequences",
   description: "Throwing bank notices in the trash? Discover what happens if you ignore bank notices, Section 138 notices, and the risks of an Ex-Parte order for loan default.",
   alternates: {

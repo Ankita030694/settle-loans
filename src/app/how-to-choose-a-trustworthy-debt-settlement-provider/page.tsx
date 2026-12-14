@@ -383,7 +383,7 @@ export default function ChooseTrustworthyProviderPage() {
                 </div>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                When you choose a provider, you are essentially hiring their collective experience and their network of relationships within the financial industry. This "institutional knowledge" is what often makes the difference between a 20% discount and a 60% discount. Companies like SettleLoans have built this knowledge over years of handling thousands of cases, giving their clients a significant advantage.
+                When you choose a provider, you are essentially hiring their collective experience and their network of relationships within the financial industry. This "institutional knowledge" is what often makes the difference between a 20% discount and a 60% discount. An experienced negotiator will know these ranges for each lender.
               </p>
             </section>
 

@@ -6,6 +6,7 @@ import { faFileShield, faGavel, faBuildingColumns, faUserShield, faScaleBalanced
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for DRT Loan Assignment Dispute Defence | ARC Recovery Help",
     description: "Get expert legal defense against loan assignment disputes in DRT. Challenge ARC actions, assignment deeds, and stay recovery orders with India's top DRT lawyers. Protect your assets from Asset Reconstruction Companies today.",
     alternates: {
@@ -54,92 +55,6 @@ export default function DRTLoanAssignmentPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-drt-loan-assignment-dispute-defence-in-drt#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-drt-loan-assignment-dispute-defence-in-drt#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can I challenge the assignment of my loan to an ARC?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, you can challenge a loan assignment in the DRT on several grounds, including invalid assignment deeds, non-compliance with RBI guidelines, improper NPA classification by the original bank, or failure to provide proper notice of assignment under the Transfer of Property Act."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is Section 5 of the SARFAESI Act?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Section 5 of the SARFAESI Act governs the acquisition of financial assets by Asset Reconstruction Companies. It specifies how loans can be transferred from banks to ARCs and the 'deeming provision' that allows the ARC to step into the lender's shoes."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if the original bank wrongly classified my account as an NPA?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If the bank wrongly classified your account as an NPA, the entire foundation of the loan assignment and subsequent SARFAESI actions becomes legally weak. You can challenge this in the DRT to stay recovery proceedings and even seek a restoration of your account status."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does an ARC need my consent to buy my loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, generally banks do not require the borrower's consent to assign a loan to an ARC. However, they must follow internal policies and RBI guidelines for the sale of stressed assets, and they must formally notify you of the assignment after it is executed."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can an ARC be substituted in a pending DRT case?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, an ARC can apply for substitution in a pending case under Section 5(5) of the SARFAESI Act. However, they must prove the validity of the assignment and obtain the necessary orders from the Tribunal to continue the recovery process."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is an Assignment Deed?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "An Assignment Deed is the legal document that formalizes the transfer of the loan from the bank to the ARC. It must be properly stamped and registered to be admissible as evidence in court. Flaws in this document are a common ground for defense."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I negotiate a settlement with the ARC?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. ARCs are often more flexible than banks because they buy loans at a discount. A professional DRT lawyer can help you negotiate a One-Time Settlement (OTS) that is significantly lower than the total claimed amount."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the 'Fresh Start' process for debt relief?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under the Insolvency and Bankruptcy Code (IBC), a 'Fresh Start' process allows certain low-income individuals with small debts to have their liabilities discharged. This is separate from DRT but is an important legal remedy for those in extreme distress."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will a stay order stop the ARC from auctioning my property?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a stay order from the DRT can temporarily halt any auction or possession proceedings while your dispute is being heard. This gives you time to build your defense and negotiate a resolution."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I choose the best DRT lawyer for an ARC dispute?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Look for a lawyer with specific experience in SARFAESI Section 5 challenges and ARC litigation. They should have a deep understanding of RBI guidelines on the sale of stressed assets and a track record of successful stays in the DRT."
-                        }
-                    }
-                ]
             }
         ]
     };

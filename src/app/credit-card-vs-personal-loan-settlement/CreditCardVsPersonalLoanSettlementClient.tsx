@@ -830,13 +830,13 @@ export default function CreditCardVsPersonalLoanSettlementClient() {
               </h4>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/loan-settlement-vs-debt-consolidation"
+                  href="/debt-settlement-vs-debt-consolidation"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Loan Settlement vs Debt Consolidation
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-vs-restructuring"
+                  href="/loan-settlement-vs-loan-restructuring-which-is-better"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Personal Loan Settlement vs Restructuring
@@ -854,7 +854,7 @@ export default function CreditCardVsPersonalLoanSettlementClient() {
                   How to Settle Credit Card Debt
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Personal Loan Settlement Percentage

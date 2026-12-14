@@ -41,27 +41,6 @@ export default function ArcLoanAssignmentPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-arc-loan-assignment-dispute" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can I challenge the assignment of my loan to an ARC?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, loan assignments can be challenged on multiple grounds including non-compliance with Section 5 of SARFAESI Act, defective assignment deeds, violation of RBI Master Directions 2021, and improper NPA classification before assignment."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is my consent required for the bank to sell my loan to an ARC?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Generally, no. Banks have a statutory right to assign loans under Section 5 of the SARFAESI Act. However, you must be formally notified of the assignment, and the assignment must strictly follow RBI's 'Transfer of Loan Exposures' guidelines."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
@@ -473,7 +452,7 @@ export default function ArcLoanAssignmentPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
                                             <span className="w-2 h-2 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors flex-shrink-0"></span>
                                             MSME Loan Defense
                                         </Link>

@@ -807,7 +807,7 @@ export default function CibilDisputeWrongOverdueEntryClient() {
                   Personal Loan Legal Notice
                 </Link>
                 <Link
-                  href="/loan-settlement-vs-debt-consolidation"
+                  href="/debt-settlement-vs-debt-consolidation"
                   className="py-1.5 px-3 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Settlement vs Consolidation

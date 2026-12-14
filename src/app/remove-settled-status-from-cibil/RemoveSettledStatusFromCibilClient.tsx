@@ -1006,13 +1006,13 @@ export default function RemoveSettledStatusFromCibilClient() {
                   Personal Loan Settlement CIBIL Impact
                 </Link>
                 <Link
-                  href="/bank-loan-settlement-rules"
+                  href="/loan-settlement-rules-india"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Bank Loan Settlement Rules
                 </Link>
                 <Link
-                  href="/cibil-dispute-wrong-overdue-entry-filing-process"
+                  href="/cibil-dispute-wrong-overdue-entry"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   CIBIL Wrong Overdue Dispute Process

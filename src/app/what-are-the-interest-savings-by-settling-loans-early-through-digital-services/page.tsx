@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Interest Savings by Settling Loans Early Through Digital Services in India",
   description: "Calculate and maximize your interest savings by settling loans early using digital platforms. Learn how Amalegal, CredSettle, and SettleLoans help you save lakhs in interest.",
   alternates: {

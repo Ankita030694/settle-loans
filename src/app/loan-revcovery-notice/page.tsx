@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Recovery Notice Reply: Spot Fakes & Know When to Ignore",
   description: "Received a terrifying loan recovery notice? Learn how to verify if it's a fake recovery notice, when you can ignore a bank legal notice.",
   alternates: {

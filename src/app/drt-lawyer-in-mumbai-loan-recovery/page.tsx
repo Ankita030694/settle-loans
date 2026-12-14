@@ -41,19 +41,6 @@ export default function MumbaiDrtLawyerPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/drt-lawyer-in-mumbai-loan-recovery" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Where are the DRTs located in Mumbai?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "DRT 1 and 2 are located at Telephone Bhavan, Colaba. DRT 3 is located in Vashi, Navi Mumbai. Depending on your bank's branch or the property location, your case will be filed in one of these three tribunals."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },

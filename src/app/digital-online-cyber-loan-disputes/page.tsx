@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Digital Online Cyber Loan Disputes India | Stop Harassment & Legal Help",
     description: "Expert legal help for digital online cyber loan disputes in India. Stop loan app harassment, understand RBI guidelines, and protect your data privacy with our technical guide.",
     alternates: {
@@ -52,92 +53,6 @@ export default function DigitalLoanDisputePage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/digital-online-cyber-loan-disputes#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/digital-online-cyber-loan-disputes#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "How do I identify a fake loan app?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Fake apps often ask for upfront fees, access your contacts/gallery immediately, and are not linked to an RBI registered NBFC or Bank. Always check the RBI's public directory of legitimate DLAs."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the RBI guidelines for recovery agents of digital loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI prohibits harassment, intimidation, and calling before 8 AM or after 7 PM. Agents must disclose their identity and the lender they represent before contacting the borrower."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a loan app access my contacts legally?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under RBI's Digital Lending Guidelines, apps are prohibited from accessing sensitive data like contacts, call logs, or media files, except for a one time consent for onboarding purposes with clear disclosure."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the 'Cooling-off Period' in digital lending?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is a mandatory window (minimum 1 day) during which a borrower can exit the loan by paying only the principal and a proportionate processing fee, without any penalty."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can I stop harassment from loan app recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Stop all communication, record evidence, and file a complaint on the National Cybercrime Reporting Portal (cybercrime.gov.in) and with the RBI Ombudsman."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is my data protected under law if I use a loan app?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, the Digital Personal Data Protection (DPDP) Act 2023 and the IT Act protect your privacy. Apps must collect only necessary data and store it within India."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What legal sections apply to loan app blackmail?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Section 503 (Criminal Intimidation), Section 384 (Extortion), and Section 66E of the IT Act (Privacy Violation) are commonly applicable in such cases."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a digital loan if the interest is too high?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, professional intervention can help negotiate a settlement, especially if the app has charged interest exceeding the Fair Practices Code or used unethical recovery tactics."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Where do I find registered DLAs in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The RBI maintains a public directory on its website. Legitimate apps must also list their Regulated Entity (NBFC/Bank) partner clearly on the app store and in the app."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does SettleLoans help victims of cyber loan fraud?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "We provide legal assistance in filing complaints, drafting legal notices to stop harassment, and representing you in negotiations to settle legitimate debts or challenge fraudulent claims."
-                        }
-                    }
-                ]
             }
         ]
     };

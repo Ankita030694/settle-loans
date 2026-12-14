@@ -45,6 +45,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Report Fake Police Recovery Calls | SettleLoans',
   description: 'Recovery agent pretending to be a police officer or court bailiff? File an immediate police impersonation FIR under Section 204 BNS with SettleLoans.',
   keywords: [
@@ -324,7 +325,7 @@ export default function RecoveryAgentFakePoliceCallComplaintPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Supreme Court &amp; RBI Compliant.</span>
+              <span>Covers: Supreme Court &amp; RBI</span>
             </span>
           </div>
 

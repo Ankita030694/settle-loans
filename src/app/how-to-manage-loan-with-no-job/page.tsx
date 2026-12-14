@@ -508,7 +508,7 @@ export default function HowToManageLoanNoJobPage() {
             <div className="mt-24 p-16 bg-[#1F5EFF] rounded-[64px] text-center text-white relative overflow-hidden shadow-2xl">
               <div className="relative z-10">
                 <h3 className="text-4xl md:text-5xl font-black mb-6">Reclaim Your Freedom Today</h3>
-                <p className="text-white/80 mb-12 max-w-2xl mx-auto text-xl font-medium">Don't let debt define your life. Join thousands who have successfully navigated job loss with our legal expertise.</p>
+                <p className="text-white/80 mb-12 max-w-2xl mx-auto text-xl font-medium">Don't let debt define your life. Talk to our team about your options.</p>
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-6 px-16 rounded-3xl hover:bg-[#DEDEDE] transition-all text-2xl shadow-xl shadow-black/10">
                   Book a Legal Shield Call
                 </Link>

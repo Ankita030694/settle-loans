@@ -42,68 +42,6 @@ export default function LoanSettlementHindiPage() {
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-process-in-hindi#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "क्या लोन सेटलमेंट गैरकानूनी है?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "नहीं, लोन सेटलमेंट पूरी तरह से कानूनी है। यह बैंक और ग्राहक के बीच एक आपसी समझौता है जिसे आरबीआई (RBI) भी मान्यता देता है।"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "धारा 138 और धारा 25 में क्या अंतर है?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "धारा 138 फिजिकल चेक बाउंस के लिए है, जबकि धारा 25 डिजिटल NACH/ECS बाउंस के लिए है। 2025 के नियमों के अनुसार दोनों में ई-फाइलिंग अनिवार्य हो गई है।"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "लोक अदालत 2025 कब है?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2025 की मुख्य तारीखें 8 मार्च, 10 मई, 13 सितंबर और 13 दिसंबर हैं। यह सेटलमेंट के सबसे बड़े मौके होते हैं।"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "सेटलमेंट के लिए कितना डिस्काउंट मिल सकता है?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "आमतौर पर 40% से 70% तक का डिस्काउंट मिल सकता है, बशर्ते आपकी आर्थिक तंगी का प्रमाण सही हो।"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "क्या सेटलमेंट के बाद पुलिस घर आएगी?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "नहीं, लोन डिफॉल्ट एक सिविल मामला है। पुलिस इसमें दखल नहीं दे सकती।"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "सेटलमेंट लेटर की पहचान कैसे करें?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "हमेशा बैंक के लेटरहेड पर, मुहर और साइन के साथ होना चाहिए। कभी भी मौखिक वादे पर पैसा न दें।"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "क्या सेटलमेंट पर टैक्स लगता है?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "हाँ, आयकर विभाग माफ की गई राशि को कुछ स्थितियों में इनकम मानकर टैक्स लगा सकता है, विशेषकर बिज़नेस लोन में।"
-            }
-          }
-        ]
       }
     ]
   };
@@ -686,7 +624,7 @@ export default function LoanSettlementHindiPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/support-for-loan-settlement-during-medical-emergencies" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/loan-settlement-during-medical-emergency" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       मेडिकल इमरजेंसी लोन
                     </Link>

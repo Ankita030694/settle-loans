@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Bank Delaying Loan Closure Confirmation? Get NOC Under RBI Rules",
   description: "Paid your final EMI but the bank is delaying your loan closure confirmation or NOC? Learn how to use RBI rules to force them to issue it and claim compensation.",
   alternates: {

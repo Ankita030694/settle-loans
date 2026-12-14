@@ -1148,7 +1148,7 @@ export default function PersonalLoanLegalNoticeClient() {
               </h4>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/bank-loan-settlement-rules"
+                  href="/loan-settlement-rules-india"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Bank Loan Settlement Rules

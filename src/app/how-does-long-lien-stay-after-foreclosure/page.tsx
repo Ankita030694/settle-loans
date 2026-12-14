@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How Long Does a Lien Stay on Property After Foreclosure or Closure?",
   description: "Closed your loan but the bank's 'Lien' is still marked on your property or car? Stop harassment & settle debt legally with SettleLoans.",
   alternates: {
@@ -380,7 +381,7 @@ export default function LienRemovalPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Civil vs Criminal Liability
                     </Link>

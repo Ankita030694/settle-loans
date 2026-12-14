@@ -4,6 +4,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "What is an Arrear EMI? Meaning, Overdue Differences & How to Clear",
   description: "Your bank statement shows an 'Arrear EMI'—what does this actually mean? Stop harassment & settle debt legally with SettleLoans.",
   alternates: {
@@ -444,7 +445,7 @@ export default function ArrearEMIPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/penalty-waiver-request-letter" className="group flex items-center text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/loan-penalty-waiver-request" className="group flex items-center text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Penalty Waiver Formats
                     </Link>

@@ -47,6 +47,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Stop Recovery Calls from Virtual Numbers | SettleLoans',
   description: 'Recovery agents calling from unknown virtual VoIP numbers? Learn how to trace digital harassment and file DOT complaints with SettleLoans.',
   keywords: [
@@ -326,7 +327,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>TRAI, DoT &amp; RBI Compliant</span>
+              <span>Covers: TRAI, DoT &amp; RBI</span>
             </span>
           </div>
 
@@ -869,7 +870,7 @@ export default function RecoveryAgentsVirtualNumbersPage() {
                   ICICI Bank Loan Settlement
                 </Link>
                 <Link
-                  href="/credit-card-settlement-above-1-lakh"
+                  href="/services/credit-card-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Credit Card Settlement Guide

@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "SettleLoans Plan for Building Debt-Free Future After Settlement | 2026 Strategy",
     description: "Master your financial future after loan settlement. Learn the SettleLoans plan for rebuilding credit, securing your legal rights with Amalegal Solutions, and building wealth.",
     alternates: {

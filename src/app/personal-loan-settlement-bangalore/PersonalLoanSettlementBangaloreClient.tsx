@@ -865,7 +865,7 @@ export default function PersonalLoanSettlementBangaloreClient() {
                   Section 138 Cheque Bounce Defense
                 </Link>
                 <Link
-                  href="/credit-card-settlement-above-1-lakh"
+                  href="/services/credit-card-settlement"
                   className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-medium transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Credit Card Settlement Above 1 Lakh

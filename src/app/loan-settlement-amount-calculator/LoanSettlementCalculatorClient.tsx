@@ -55,28 +55,6 @@ export default function LoanSettlementCalculatorClient() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-amount-calculator#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/loan-settlement-amount-calculator#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "How is the loan settlement amount calculated in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The settlement amount is typically based on the outstanding principal, unpaid interest, and penalties. Banks usually offer a range based on these inputs and the borrower's hardship."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'hardship discount' in loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is a waiver granted by the bank on interest and penalties, often extending to the principal, when a borrower proves severe financial crisis."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -399,11 +377,6 @@ export default function LoanSettlementCalculatorClient() {
                                         <div className="w-12 h-1 bg-green-500"></div>
                                         <p className="font-bold text-sm">18-Month Recovery: Back to 700+ (New Credit)</p>
                                     </div>
-                                </div>
-                                <div className="p-8 bg-[#2E2E2E] text-white rounded-[40px] text-center shadow-2xl relative">
-                                    <div className="text-6xl font-black text-[#1F5EFF] mb-4">70%</div>
-                                    <div className="hidden md:block w-1.5 h-12 bg-[#1F5EFF] mx-auto mb-4"></div>
-                                    <p className="text-sm font-black uppercase tracking-[0.2em] opacity-80">Credit Worthiness Recoverable within 2 years of settlement.</p>
                                 </div>
                             </div>
                         </section>

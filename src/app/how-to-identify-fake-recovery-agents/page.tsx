@@ -52,92 +52,6 @@ export default function FakeRecoveryAgentsPage() {
         "datePublished": "2026-03-28",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-identify-fake-recovery-agents#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/how-to-identify-fake-recovery-agents#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How do I know if a recovery agent is genuine?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A genuine agent will always have an ID card from the bank or agency and a formal authorization letter from the lender. They will never ask for payment into a personal account or UPI ID."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the allowed calling hours for recovery agents?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "According to RBI guidelines, recovery agents can only call or visit between 8:00 AM and 7:00 PM. Any calls outside this window are a violation of the Fair Practice Code."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent contact my friends or family?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. RBI rules strictly prohibit agents from contacting your relatives, friends, or colleagues to shame you. They can only contact the borrower and the co-borrower or guarantor."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I pay an agent in cash?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Never pay in cash unless you are at a physical bank branch and receive an official printed receipt immediately. It is always safer to pay through the official bank portal or app."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if a fake agent threatens me with violence?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Record the call, take down their details, and immediately file a police complaint (FIR). You should also report the incident to the bank they claim to represent and the National Cybercrime Helpline (1930)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it legal for agents to use WhatsApp to send notices?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While banks may send reminders via WhatsApp, a formal legal notice must be sent via registered post or official email. Agents sending 'court orders' or 'FIR copies' on WhatsApp are usually scammers."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I verify if my loan is with a specific agency?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Contact your bank's official customer care number found on their website. Ask them if they have assigned your case to an external agency and request the agency's name."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is digital shaming in debt recovery?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Digital shaming involves threatening to share your photos or loan details with your contacts or on social media. This is strictly illegal and the RBI has taken severe action against apps doing this."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I complain to the RBI about recovery harassment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. First, file a complaint with the bank's grievance officer. If you don't get a satisfactory response within 30 days, you can escalate it to the RBI Ombudsman online."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent have me arrested?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Recovery agents have no power to arrest anyone. Arrests for financial defaults can only happen through a valid court warrant and police action in cases of criminal intent or fraud."
-            }
-          }
-        ]
       }
     ]
   };
@@ -705,7 +619,7 @@ export default function FakeRecoveryAgentsPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2 italic">Had Enough of the Calls?</h3>
-                  <p className="opacity-90 text-sm">Join thousands of Indians who have reclaimed their peace with SettleLoans.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

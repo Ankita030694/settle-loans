@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Can Banks Attach Provident Fund (EPF) and Gratuity for Loan Recovery?",
   description: "Is the bank threatening to seize your EPF or Gratuity funds for loan default? Learn about Section 60 CPC and EPF Act protections against attachment.",
   alternates: {
@@ -390,7 +391,7 @@ export default function EPFAndGratuityProtectionPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Civil vs Criminal Liability
                     </Link>

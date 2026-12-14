@@ -208,7 +208,7 @@ export default function NaviAppLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending &amp; Fair Practices Compliant</span>
+              <span>Covers: RBI Digital Lending &amp; Fair Practices</span>
             </span>
           </div>
 
@@ -696,7 +696,7 @@ export default function NaviAppLoanSettlementClient() {
             <section id="company-resolution-section" className="scroll-mt-24 md:scroll-mt-28 space-y-6">
               <div className="space-y-4">
                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                  10. SettleLoans: India&apos;s Leading Legal Defense &amp; Debt Settlement Advisory
+                  10. How SettleLoans Can Help
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Navigating an institutional dispute against a tech-driven digital lender like Navi Finserv requires seasoned legal advocates who understand both digital lending regulations and RBI compromise settlement frameworks. SettleLoans provides comprehensive legal defense for distressed borrowers across India—stopping unlawful collection bot harassment, drafting formal replies to Section 25 PSSA summons, and negotiating directly with Navi Finserv&apos;s Stressed Asset Desks to achieve the deepest possible debt haircuts backed by authentic, bank-stamped No Dues Certificates.
@@ -794,7 +794,7 @@ export default function NaviAppLoanSettlementClient() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/instant-app-loan-settlement"
+                  href="/app-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Instant App Loan Settlement
@@ -926,7 +926,7 @@ export default function NaviAppLoanSettlementClient() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>100% RBI Fair Practices Compliant</span>
+                  <span>Covers: RBI Fair Practices</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

@@ -40,6 +40,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Can Recovery Agents Enter Your House? | SettleLoans',
   description: 'Can loan recovery agents enter your house without consent? Learn house trespass laws under Section 329 BNS and RBI rules with SettleLoans.',
   keywords: [
@@ -277,7 +278,7 @@ export default function CanRecoveryAgentsEnterHouseWithoutPermissionPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices &amp; Constitutional Privacy Compliant</span>
+              <span>Covers: RBI Fair Practices &amp; Constitutional Privacy</span>
             </span>
           </div>
 

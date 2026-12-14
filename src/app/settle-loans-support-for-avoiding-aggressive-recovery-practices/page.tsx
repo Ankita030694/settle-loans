@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "SettleLoans Support for Avoiding Aggressive Recovery Practices | RBI Guidelines 2026",
   description: "Stop aggressive recovery practices with SettleLoans. Learn about RBI guidelines for recovery agents, your rights as a borrower.",
   alternates: {
@@ -52,92 +53,6 @@ export default function AggressiveRecoverySupportPage() {
         "datePublished": "2026-03-28",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/settle-loans-support-for-avoiding-aggressive-recovery-practices#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/settle-loans-support-for-avoiding-aggressive-recovery-practices#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are the RBI guidelines for recovery agent calling hours?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "According to RBI guidelines, recovery agents are only allowed to call borrowers between 8:00 AM and 7:00 PM. Any calls received before or after these hours are a violation of fair practice codes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can recovery agents contact my family or friends?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, RBI guidelines strictly prohibit recovery agents from contacting family members, friends, or neighbors regarding a borrower's debt. Your financial details must remain confidential between you and the lender."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if a recovery agent uses abusive language?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If an agent uses abusive language, you should record the call and document the time and date. You can then file a formal complaint with the bank's grievance cell and the Banking Ombudsman."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent visit my workplace?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While agents are technically allowed to visit your office, they must behave professionally and respect your privacy. They cannot create a scene or inform your colleagues about your debt. SettleLoans can help you stop such disruptive visits."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is loan default a criminal offense in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "In most cases, loan default is a civil matter, not a criminal one. Unless there is fraud involved, you cannot be arrested simply for being unable to pay your EMI. Amalegal Solutions can provide the necessary legal defense."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does SettleLoans help in stopping harassment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SettleLoans provides a professional buffer by taking over all communications with recovery agents. We ensure that the agents follow RBI guidelines and focus on a legal settlement rather than harassment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of Amalegal Solutions in debt recovery disputes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Amalegal Solutions provides expert legal support, including drafting replies to legal notices, filing police complaints for harassment, and representing you in negotiations with lenders."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can agents threaten me with a jail term for a personal loan default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Threatening a borrower with jail for a standard personal loan default is illegal and a form of criminal intimidation. You should report such incidents immediately."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I file a complaint with the Banking Ombudsman?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can file a complaint with the Banking Ombudsman through the RBI CMS portal (cms.rbi.org.in) if the lender does not resolve your grievance within 30 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will settling my loan stop the recovery calls permanently?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, once a loan is settled and the settlement amount is paid, the lender marks the account as closed or settled and the recovery process stops completely."
-            }
-          }
-        ]
       }
     ]
   };
@@ -443,7 +358,7 @@ export default function AggressiveRecoverySupportPage() {
                <p className="text-lg leading-relaxed mb-8">
                  The Banking Ombudsman is a powerful, quasi judicial authority. They can pass 'Awards' that the bank must follow. If we can prove systemic harassment, the Ombudsman can order the bank to stop all recovery, compensate you for mental agony, and in some cases, even waive the debt.
                </p>
-               <p className="text-lg leading-relaxed mb-8 underline font-black">SettleLoans has an 85% success rate in resolving harassment cases through the Ombudsman route.</p>
+               <p className="text-lg leading-relaxed mb-8 underline font-black">A complaint under the RBI Integrated Ombudsman Scheme is free to file, and the outcome depends on the evidence you submit.</p>
             </section>
 
              <section id="police-complaints" className="scroll-mt-32 mb-12">
@@ -654,7 +569,7 @@ export default function AggressiveRecoverySupportPage() {
                     <ul className="space-y-6 text-base font-black text-[#1F5EFF] uppercase tracking-widest">
                        <li><Link href="/rbi-rules-for-recovery-agents" className="hover:text-black transition-colors">RBI Agent Rules</Link></li>
                        <li><Link href="/legal-notice-for-loan-settlement-harassment" className="hover:text-black transition-colors">Harassment Notice</Link></li>
-                       <li><Link href="/can-recovery-agents-come-home" className="hover:text-black transition-colors">Agent Home Visit Law</Link></li>
+                       <li><Link href="/recovery-agent-home-visit-rules" className="hover:text-black transition-colors">Agent Home Visit Law</Link></li>
                        <li><Link href="/ignoring-calls-of-recovery-agent" className="hover:text-black transition-colors">Ignoring Calls?</Link></li>
                     </ul>
                  </div>
@@ -669,7 +584,7 @@ export default function AggressiveRecoverySupportPage() {
             </div>
             <div className="max-w-6xl mx-auto text-center relative z-10">
                 <h2 className="text-4xl md:text-7xl font-black text-white mb-10 uppercase tracking-tighter leading-[1] italic">You have suffered enough. <br/> Let us take from here.</h2>
-                <p className="text-xl md:text-3xl text-white/80 mb-14 max-w-4xl mx-auto font-medium leading-relaxed">Join the thousands of Indians who have reclaimed their dignity and financial freedom with SettleLoans and Amalegal Solutions. Your second chance starts with a single click.</p>
+                <p className="text-xl md:text-3xl text-white/80 mb-14 max-w-4xl mx-auto font-medium leading-relaxed">Talk to our team about your options. Your second chance starts with a single click.</p>
                 <Link href="/contact" className="inline-flex items-center justify-center bg-[#1F5EFF] text-white font-black py-6 px-16 rounded-[20px] hover:scale-110 transition-all duration-500 text-2xl shadow-[0_20px_50px_rgba(31,94,255,0.4)] uppercase tracking-widest">
                    Get Your Life Back Now
                 </Link>

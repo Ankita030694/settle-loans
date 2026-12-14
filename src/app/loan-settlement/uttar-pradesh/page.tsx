@@ -348,7 +348,7 @@ export default function UttarPradeshLoanSettlementPage() {
 
             <section className="mt-16 bg-[#1F5EFF] rounded-3xl p-10 text-center text-white shadow-2xl">
               <h2 className="text-3xl md:text-4xl font-black mb-4">Start Your Debt Free Life in Uttar Pradesh Today</h2>
-              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">Join the thousands of families across Uttar Pradesh who have successfully settled their loans with us. Your journey to financial freedom is just one consultation away.</p>
+              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">Talk to our team about your options. Your journey to financial freedom is just one consultation away.</p>
               <div className="flex justify-center">
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl hover:scale-105 transition-all text-xl shadow-lg">
                   Get Your Free Analysis

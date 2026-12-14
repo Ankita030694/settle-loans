@@ -299,7 +299,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Compromise Settlement Compliant</span>
+              <span>Covers: RBI Compromise Settlement</span>
             </span>
           </div>
 
@@ -956,7 +956,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
                   Bank OTS Policy Guidelines
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Settlement Letter Format Audit
@@ -1059,7 +1059,7 @@ export default function PersonalLoanSettleKaiseKarePage() {
               <div className="space-y-2.5 text-xs">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>100% RBI Compliant:</strong> Settlements executed solely under official RBI compromise frameworks.</span>
+                  <span><strong>Framework:</strong> We negotiate under the RBI framework for compromise settlements.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />

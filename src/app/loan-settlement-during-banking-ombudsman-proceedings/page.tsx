@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Settle Loan During RBI Ombudsman | SettleLoans',
   description: 'Learn how to settle a loan during an RBI Ombudsman complaint: the CMS portal process, the 30-day rule and how conciliation can support settlement talks. Outcomes vary by case.',
   keywords: [
@@ -276,7 +277,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RB-IOS 2026 &amp; RBI Fair Lending Compliant</span>
+              <span>Covers: RB-IOS 2026 &amp; RBI Fair Lending</span>
             </span>
           </div>
 
@@ -855,7 +856,7 @@ export default function LoanSettlementBankingOmbudsmanPage() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment"
+                  href="/rbi-ombudsman-complaint-loan-recovery-harassment"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Step-by-Step Ombudsman Guide

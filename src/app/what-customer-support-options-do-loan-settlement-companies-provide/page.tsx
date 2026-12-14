@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Settlement Customer Support Options: Direct Access to Experts",
   description: "Explore the customer support options provided by loan settlement companies in India. From dedicated case managers to 24/7 legal support and harassment relief services.",
   alternates: {
@@ -503,7 +504,7 @@ export default function SupportOptionsPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/how-to-avoid-debt-settlement-scams-in-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/how-to-avoid-loan-settlement-scams" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Anti-Scam Guide
                     </Link>

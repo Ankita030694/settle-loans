@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "How Does Settling a Loan Impact My CIBIL Credit Score | 2026 Guide",
     description: "Deep-dive into how loan settlement affects your CIBIL score in India. Learn recovery timelines, rebuilding strategies, and the difference between closed and settled status.",
     alternates: {
@@ -619,7 +620,7 @@ export default function CibilImpactPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/faqs/what-documents-do-i-need-to-prepare-for-a-loan-settlement-proposal" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                                        <Link href="/what-documents-are-required-for-loan-settlement-with-a-professional-service" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                                             Document Checklist
                                         </Link>

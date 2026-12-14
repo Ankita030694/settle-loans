@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "NBFC Education Loan Default: Legal Action by HDFC Credila, Avanse, and InCred",
   description: "Facing HDFC Credila or Avanse loan recovery harassment? Learn what happens if you don't pay an NBFC education loan and how to settle it.",
   alternates: {

@@ -19,7 +19,7 @@ export default function DelhiLoanSettlementPage() {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement/delhi#webpage",
         "url": "https://www.settleloans.in/loan-settlement/delhi",
-        "name": "Legal Loan Settlement Services in Delhi | 40-70% Waiver Experts - SettleLoans",
+        "name": "Legal Loan Settlement Services in Delhi - SettleLoans",
         "description": "Struggling with debt in Delhi? Get expert legal representation at Saket, Tis Hazari & Dwarka courts. Settle credit cards & personal loans with 70% waiver. 800+ success stories.",
         "breadcrumb": { "@id": "https://www.settleloans.in/loan-settlement/delhi#breadcrumb" },
         "mainEntity": { "@id": "https://www.settleloans.in/loan-settlement/delhi#service" },
@@ -353,7 +353,7 @@ export default function DelhiLoanSettlementPage() {
 
             <section className="mt-16 bg-[#1F5EFF] rounded-3xl p-10 text-center text-white shadow-2xl">
               <h2 className="text-3xl md:text-4xl font-black mb-4">Start Your Debt Free Life Today</h2>
-              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">Join the 800+ families in Delhi NCR who have successfully settled their loans with us. Your journey to financial freedom is just one call away.</p>
+              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">Talk to our team about your loans and the options open to you. The first conversation is free.</p>
               <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl hover:scale-105 transition-all text-xl shadow-lg">
                 Get Your Free Analysis
               </Link>

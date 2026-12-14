@@ -55,28 +55,6 @@ export default function EmiNotPaidPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-happens-if-loan-emi-not-paid#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/what-happens-if-loan-emi-not-paid#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Will I go to jail for not paying my loan EMI in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Loan default is primarily a civil offense, not a criminal one. You cannot be jailed just for being unable to pay. However, criminal proceedings can start if your payment cheque bounces (Section 138 NI Act) or if you committed fraud."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How many missed EMIs lead to an NPA classification?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "As per RBI rules, if the interest or principal remains overdue for more than 90 consecutive days, the account is classified as a Non-Performing Asset (NPA)."
-                        }
-                    }
-                ]
             }
         ]
     };

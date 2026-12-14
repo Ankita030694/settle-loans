@@ -82,28 +82,6 @@ export default function CreditCardSettlementPage() {
         "datePublished": "2026-01-29",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/services/credit-card-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/services/credit-card-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is credit card settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Credit card settlement is a process where the bank agrees to accept a lump-sum payment that is less than the total amount you owe, effectively closing the account and forgiving the remaining debt."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does settlement affect my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, it will reflect as 'Settled' in your report, which temporarily lowers your score. However, it is better than a permanent default, and you can rebuild your score over time."
-            }
-          }
-        ]
       }
     ]
   };

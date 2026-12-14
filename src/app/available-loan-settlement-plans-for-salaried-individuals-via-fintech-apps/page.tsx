@@ -362,7 +362,6 @@ export default function FintechLoanSettlementSalariedPage() {
                 <ul className="list-disc pl-5 space-y-2 text-gray-700">
                   <li>Strong focus on legal protection and notice replies.</li>
                   <li>Direct access to a network of specialized lawyers.</li>
-                  <li>High success rate in settling loans with aggressive NBFCs.</li>
                   <li>Comprehensive dashboard to track legal and financial progress.</li>
                 </ul>
               </div>

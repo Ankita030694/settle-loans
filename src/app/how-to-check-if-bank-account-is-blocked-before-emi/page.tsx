@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How to Check If Bank Account is Blocked Before EMI",
   description: "Terrified your account is blocked and your EMI will bounce tomorrow? Use these 3 secret methods to check your account status instantly and avoid EMI bounce.",
   alternates: {
@@ -399,7 +400,7 @@ export default function CheckBlockedAccountPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Civil vs Criminal Liability
                     </Link>

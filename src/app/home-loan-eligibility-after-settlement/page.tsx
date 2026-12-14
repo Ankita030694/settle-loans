@@ -52,100 +52,6 @@ export default function HomeLoanAfterSettlementPage() {
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/home-loan-eligibility-after-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I get a home loan after a loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, but it is challenging. You usually need to wait for 1-2 years while actively rebuilding your CIBIL score. Lenders like NBFCs and Housing Finance Companies (HFCs) are more likely to approve such cases compared to traditional PSBs or private banks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a 'Settled' status stay in my CIBIL report?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The 'Settled' remark remains on your credit report for a period of up to 7 years. This status indicates a past default where the bank waived part of the amount, which negatively impacts your eligibility for new low-interest home loans."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the difference between 'Settled' and 'Closed' status?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "'Settled' means you paid less than the full amount and the bank closed the file with a loss. 'Closed' (or Post-Settlement Closure) means you paid the total outstanding (including the waived part) later on, which is much more positive for your credit history."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much CIBIL score is required for a home loan after settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While 750 is ideal, some lenders may consider scores as low as 650-700 for home loans, especially if you have a stable job, high income-to-EMI ratio, and can provide a larger down payment (30% or more)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a co-applicant help in getting a home loan after settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely. Adding a co-applicant (like a spouse or parent) who has a clean credit history and stable income significantly improves your approval odds. In many cases, the bank might ignore your 'settled' status if the primary applicant's profile is strong."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I pay the waived amount to convert 'Settled' to 'Closed'?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, if you need a home loan urgently from a Tier-1 bank (like SBI, HDFC, or ICICI), paying the originally waived amount is the most effective way to clear your record and restore your creditworthiness."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which banks give home loans with low CIBIL scores?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "NBFCs such as Shriram Housing Finance, PNB Housing, and Aadhaar Housing Finance are generally more flexible. Private banks like YES Bank or IDFC First might also consider such cases at slightly higher interest rates."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does a settlement on a credit card impact home loan eligibility?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a settlement on any form of credit (credit cards, personal loans, consumer durable loans) impacts your overall CIBIL score. Home loan lenders look at your entire credit history, and a single 'settled' card can lead to rejection or higher interest rates."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the 7-year CIBIL rule in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "This rule implies that credit bureaus like CIBIL, Equifax, and Experian keep your historical repayment data for 7 years. After 7 years, the negative records are theoretically removed, but your 'current' credit behavior is always more important for home loan approvals."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I improve my CIBIL score faster after a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Get a secured credit card against a Fixed Deposit (FD), use it for small transactions, and pay 100% of the bill on time. Additionally, avoid applying for multiple loans simultaneously and keep your credit utilization below 30%."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will my home loan interest rate be higher after a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, lenders typically charge a risk premium for borrowers with a past settlement. You might pay 1% to 2% higher interest compared to a borrower with a perfect 800+ CIBIL score."
-            }
-          }
-        ]
       }
     ]
   };
@@ -446,12 +352,6 @@ export default function HomeLoanAfterSettlementPage() {
                     <li>✓ High-level coordination with bank nodal officers.</li>
                   </ul>
                 </div>
-                <div className="w-full md:w-[300px]">
-                   <div className="bg-[#1F5EFF] p-6 rounded-2xl text-center">
-                      <span className="text-4xl font-bold">5000+</span>
-                      <p className="text-xs mt-2 uppercase">Families helped in achieving home ownership after debt stress.</p>
-                   </div>
-                </div>
               </div>
             </section>
 
@@ -551,7 +451,7 @@ export default function HomeLoanAfterSettlementPage() {
                   <Link href="/faqs/joint-loan-settlement-co-borrower-implications" className="text-sm text-blue-600 hover:underline">Settling a Joint Loan</Link>
                   <Link href="/best-apps-for-managing-and-settling-unsecured-loans" className="text-sm text-blue-600 hover:underline">CIBIL Repair Apps</Link>
                   <Link href="/rbi-rules-for-recovery-agents" className="text-sm text-blue-600 hover:underline">Know Your Rights</Link>
-                  <Link href="/faqs/can-i-get-loan-after-settlement" className="text-sm text-blue-600 hover:underline">Loans Post-Settlement</Link>
+                  <Link href="/can-you-get-a-loan-again-after-settling-a-previous-loan" className="text-sm text-blue-600 hover:underline">Loans Post-Settlement</Link>
                 </nav>
               </div>
 

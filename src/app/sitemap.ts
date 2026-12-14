@@ -1,4 +1,8 @@
 import { MetadataRoute } from 'next';
+import prune from '@/data/seo-prune.json';
+
+// Pages merged, removed or set to noindex on 2026-12-14 stay out of the sitemap.
+const pruned = new Set<string>([...Object.keys(prune.redirects), ...prune.gone, ...prune.noindex]);
 
 // Generated 2026-12-10 from the route tree: every static, indexable page, no redirect sources,
 // no noindex templates. lastModified is the page's real last substantive change.
@@ -6,7 +10,7 @@ import { MetadataRoute } from 'next';
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.settleloans.in';
 
-  return [
+  const entries: MetadataRoute.Sitemap = [
     { url: `${baseUrl}`, lastModified: '2026-09-29' },
     { url: `${baseUrl}/1-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/10-crore-loan-settlement`, lastModified: '2026-12-10' },
@@ -676,4 +680,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/working-capital-loan-legal-help`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/zestmoney-dmi-loan-settlement-process`, lastModified: '2026-12-10' },
   ];
+
+  return entries.filter((entry) => !pruned.has(entry.url.slice(baseUrl.length)));
 }

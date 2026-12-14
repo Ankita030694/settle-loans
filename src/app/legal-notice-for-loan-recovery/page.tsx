@@ -55,116 +55,6 @@ export default function LegalNoticeForLoanRecoveryPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-10-27",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-notice-for-loan-recovery#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/legal-notice-for-loan-recovery#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What should I do immediately after receiving a bank legal notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Check the date of receipt and the specific law mentioned (SARFAESI or NI Act). Do not ignore it. Note down the 'Reason for Default' stated and immediately consult a lawyer to draft a formal reply within the stipulated time (usually 15 or 60 days)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is a legal notice through WhatsApp valid?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In certain jurisdictions and under specific circumstances, Indian courts have recognized WhatsApp service as valid. However, the bank usually sends a physical copy via Registered Post to satisfy the 'Proof of Service' requirement needed for court action."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I challenge a Section 13(2) notice if only one EMI was missed?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. A Section 13(2) notice typically requires an account to be an NPA (90 days past due). If the bank issued a SARFAESI notice for a single EMI default, it is a procedural violation and can be challenged as illegal."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I don't reply to a loan recovery notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Silence is often treated as an admission of debt. Failure to reply allows the bank to move to the next stage—such as taking physical possession of property or filing a criminal case for cheque bounce—without further warnings."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the consequence of an NI Act 138 notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "This is a criminal notice for a bounced cheque. If you don't pay the amount within 15 days of notice receipt, the bank can file a criminal case. Punishment can include imprisonment up to 2 years and a fine of double the cheque amount."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How is a Section 13(4) notice different from 13(2)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Section 13(2) is a demand notice (60 days). Section 13(4) is a 'Possession Notice'. Once 13(4) is issued, the bank has the legal right to take physical control of your property and proceed with an auction."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I reply to a notice myself or do I need a lawyer?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While you can reply yourself, it is discouraged. A lawyer knows how to 'Protect the Record'—meaning they ensure you don't accidentally admit to things that hurt your case in the Debt Recovery Tribunal later."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'Condonation of Delay' in notice replies?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If you miss the deadline to reply to a notice, you can sometimes file a late reply with a valid reason (like medical emergency). This is called condoning the delay, but it is purely at the discretion of the court or bank."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a legal notice be sent for an unsecured personal loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but banks cannot use SARFAESI for unsecured loans. They must use the 'Notice of Default' followed by a civil suit for recovery or proceedings under the NI Act 138 if you provided security cheques."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I verify if the legal notice is genuine or fake from an agent?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Check if the notice is on an advocate's letterhead OR the bank's letterhead. It must have a reference number, the name of the authorized officer, and a clear office address. Fake notices often lack these and use threatening, non-legal language."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'Summons' vs a 'Legal Notice'?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A Legal Notice is sent by the bank/lawyer. A Summons is sent by a Court. You can choose to reply to a notice, but you MUST attend a Summons, or a warrant may be issued."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a notice be served only via email?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Following recent Supreme Court rulings, service of legal notice via Email and WhatsApp is considered valid for initiating recovery and criminal proceedings."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there a specific 'Language' a notice must use?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, but it must be clear. However, if you don't understand English/Hindi, you can legally demand a copy in your regional language for a 'Fair Opportunity' to respond."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -514,7 +404,7 @@ export default function LegalNoticeForLoanRecoveryPage() {
                                     <Link href="/loan-settlement-process-in-india" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight italic">
                                         OTS Rules Dashboard
                                     </Link>
-                                    <Link href="/what-happens-if-loan-emi-not-paid" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight italic">
+                                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight italic">
                                         Default Recovery Timeline
                                     </Link>
                                 </div>

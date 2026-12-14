@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Handling Loan Default & Recovery Harassment During Maternity Leave",
   description: "Comprehensive legal guide targeting women who face drastic income drops during unpaid maternity leave or pregnancy complications. Learn to file for a moratorium.",
   alternates: {
@@ -518,7 +519,7 @@ export default function HandlingLoanDefaultMaternityPage() {
                       </Link>
                    </li>
                     <li>
-                      <Link href="/loan-settlement-during-job-loss" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] font-bold transition-colors">
+                      <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] font-bold transition-colors">
                         <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3"></span>
                         EMI Default During Job Loss
                       </Link>

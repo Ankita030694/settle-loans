@@ -212,7 +212,7 @@ export default function MultipleAppLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending Guidelines Compliant</span>
+              <span>Covers: RBI Digital Lending Guidelines</span>
             </span>
           </div>
 
@@ -777,7 +777,7 @@ export default function MultipleAppLoanSettlementClient() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/instant-app-loan-settlement"
+                  href="/app-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Instant App Loan Settlement

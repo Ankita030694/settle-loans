@@ -21,6 +21,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: 'Best Lawyer for Company Loan Matters in India | Corporate Debt Defense',
     description: 'Expert legal counsel for company loan defaults, NCLT, IBC proceedings, and corporate debt restructuring. Protect your business with India\'s top corporate lawyers.',
     alternates: {
@@ -445,7 +446,7 @@ const CompanyLoanMattersPage = () => {
                                 <div className="text-sm font-black uppercase tracking-wider text-[#747474] mb-4 border-b border-[#DEDEDE] pb-2">Business Recovery</div>
                                 <ul className="space-y-4 text-sm font-bold">
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                                             MSME & Business Loans
                                         </Link>

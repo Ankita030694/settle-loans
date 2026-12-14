@@ -6,6 +6,7 @@ import { faGavel, faScaleBalanced, faShieldHalved, faHandshake, faLandmark, faCi
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for Loan Settlement by DRT | Debt Recovery Tribunal Defense",
     description: "Facing a DRT case? Connect with the best lawyer for loan settlement by DRT in India. Expert defense for SARFAESI, SA filing, and bank settlement through tribunal.",
     alternates: {
@@ -54,92 +55,6 @@ export default function DRTLoanSettlementPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-settlement-by-drt#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-settlement-by-drt#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is the function of the Debt Recovery Tribunal (DRT)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The DRT is a special tribunal created for the speedy recovery of debts due to banks and financial institutions. It handles cases above Rs. 20 Lakhs and provides a forum for both banks to file recovery suits and borrowers to challenge bank actions."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can a lawyer help in a DRT case?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A specialized DRT lawyer can file a Securitization Application (SA) to challenge bank notices, seek interim stay orders against asset possession, and identify legal flaws in the bank's recovery process to force a favorable settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can DRT cases lead to a loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a significant number of DRT cases are resolved through One Time Settlements (OTS). Legal pressure in the DRT often makes banks more willing to negotiate a lower payoff amount rather than engaging in prolonged litigation."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a Securitization Application (SA)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "An SA is the primary legal mechanism for a borrower to challenge actions taken by a bank under the SARFAESI Act. It is filed in the DRT to contest illegal possession or auction of properties."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I don't appear in the DRT after receiving a summons?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If you fail to appear, the DRT may pass an 'Ex-Parte' order against you, allowing the bank to proceed with recovery without your defense. Having a lawyer ensure representation is critical."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a stay order be obtained in the DRT?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, if you can demonstrate a prima facie case of legal violation by the bank or prove that irreparable harm will occur, the Presiding Officer of the DRT can grant a stay order against the bank's recovery actions."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the common grounds for defense in DRT?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Common grounds include incorrect interest calculations, violation of mandatory notice periods, failure to account for payments already made, and non-compliance with the procedures laid down in the SARFAESI Act."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does a DRT proceeding take?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While intended to be fast, DRT cases can take 1 to 3 years. However, the legal leverage gained during this period is what often leads to an earlier settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there an appeal against DRT orders?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, orders from the DRT can be appealed in the Debt Recovery Appellate Tribunal (DRAT). However, appeals usually require a pre-deposit of a percentage of the debt claimed."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why choose SettleLoans for DRT defense?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "SettleLoans connects you with seasoned DRT advocates who understand the technicalities and tactical aspects of tribunal work. We focus on getting you the stay orders you need while simultaneously pursuing a final settlement."
-                        }
-                    }
-                ]
             }
         ]
     };

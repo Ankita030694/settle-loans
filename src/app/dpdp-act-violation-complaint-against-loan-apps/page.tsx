@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'DPDP Act Complaint Against Loan Apps | SettleLoans',
   description: 'Loan apps accessing your phone contacts illegally? File a Data Protection Board complaint under the DPDP Act 2023 with SettleLoans.',
   keywords: [
@@ -280,7 +281,7 @@ export default function DpdpActViolationComplaintAgainstLoanAppsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>DPDP Act 2023 &amp; RBI Digital Lending Compliant</span>
+              <span>Covers: DPDP Act 2023 &amp; RBI Digital Lending</span>
             </span>
           </div>
 

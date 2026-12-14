@@ -485,7 +485,7 @@ export default function SalaryCutRestructuringVsSettlementPage() {
                 3. How RBI Personal Loan Restructuring Works for Salaried Staff
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                For a general conceptual overview of credit scores across modification options, you can also review our <Link href="/personal-loan-settlement-vs-restructuring" className="text-[#1F5EFF] font-semibold underline">foundational settlement vs restructuring comparison</Link>. Specifically for <strong>salaried pay-cut cases</strong>, banks operate under the Reserve Bank of India&apos;s <em>Prudential Framework for Resolution of Stressed Assets</em>. Three strict operational rules govern whether a bank will restructure your personal loan:
+                For a general conceptual overview of credit scores across modification options, you can also review our <Link href="/loan-settlement-vs-loan-restructuring-which-is-better" className="text-[#1F5EFF] font-semibold underline">foundational settlement vs restructuring comparison</Link>. Specifically for <strong>salaried pay-cut cases</strong>, banks operate under the Reserve Bank of India&apos;s <em>Prudential Framework for Resolution of Stressed Assets</em>. Three strict operational rules govern whether a bank will restructure your personal loan:
               </p>
               <ol className="list-decimal pl-5 space-y-2.5 text-sm sm:text-base text-slate-700">
                 <li><strong>You Must Apply Before Deep Delinquency (0 to 30 DPD):</strong> Retail loan restructuring desks only entertain tenure extensions or step-up EMI schedules while your account is classified as Standard or early SMA-0. Once you miss three EMIs and cross 90 DPD into Non-Performing Asset (NPA) status, retail restructuring portals lock out and only recovery or compromise settlement options remain.</li>
@@ -853,7 +853,7 @@ export default function SalaryCutRestructuringVsSettlementPage() {
                 Related Salaried Personal Loan &amp; Restructuring Guides
               </h3>
               <div className="flex flex-wrap gap-2">
-                <Link href="/personal-loan-settlement-vs-restructuring" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement-vs-loan-restructuring-which-is-better" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Settlement vs Restructuring Overview
                 </Link>
                 <Link href="/loan-settlement-for-salaried-people" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

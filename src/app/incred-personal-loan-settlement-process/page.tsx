@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'InCred Personal Loan Settlement | SettleLoans',
   description: 'Learn how to settle InCred personal and education loans legally. Handle advocate notices and negotiate compromise OTS with SettleLoans.',
   keywords: [
@@ -359,7 +360,7 @@ export default function InCredPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI NBFC Master Direction Compliant</span>
+              <span>Covers: RBI NBFC Master Direction</span>
             </span>
           </div>
 
@@ -1005,13 +1006,13 @@ export default function InCredPersonalLoanSettlementPage() {
                   Bank One-Time Settlement (OTS) Policy
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Letter Format
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Percentage

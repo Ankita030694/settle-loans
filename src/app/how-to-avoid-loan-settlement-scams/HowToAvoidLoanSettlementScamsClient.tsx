@@ -1105,13 +1105,13 @@ export default function HowToAvoidLoanSettlementScamsClient() {
                   Personal Loan Settlement Company
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Loan Settlement Percentage
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-fees"
+                  href="/faqs/loan-settlement-fees"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Personal Loan Settlement Fees
@@ -1123,7 +1123,7 @@ export default function HowToAvoidLoanSettlementScamsClient() {
                   Personal Loan Settlement Lawyer
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Settlement Letter Format
@@ -1135,7 +1135,7 @@ export default function HowToAvoidLoanSettlementScamsClient() {
                   Personal Loan Debt Settlement
                 </Link>
                 <Link
-                  href="/cannot-pay-personal-loan-emi"
+                  href="/missed-your-loan-emi-heres-what-to-do"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Cannot Pay Personal Loan EMI

@@ -415,7 +415,7 @@ export default function PersonalBankruptcyIndia() {
                   {[
                     { name: "Debt Settlement vs Bankruptcy", link: "/debt-settlement-vs-bankruptcy" },
                     { name: "Stop Recovery Harassment", link: "/how-to-stop-loan-recovery-harassment" },
-                    { name: "What Happens If EMI Not Paid", link: "/what-happens-if-loan-emi-not-paid" },
+                    { name: "What Happens If EMI Not Paid", link: "/missed-your-loan-emi-heres-what-to-do" },
                     { name: "Check Active Loans", link: "/how-to-check-active-loan-on-your-name-in-india-stepbystep-guide" }
                   ].map((item, i) => (
                     <li key={i}>

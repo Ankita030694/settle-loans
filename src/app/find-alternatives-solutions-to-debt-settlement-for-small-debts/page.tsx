@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Alternatives to Debt Settlement for Small Debts | Guide 2025",
   description: "Explore effective alternatives to debt settlement for loans under 2 lakhs in India. Learn about debt consolidation, snowball method, and credit counseling.",
   alternates: {

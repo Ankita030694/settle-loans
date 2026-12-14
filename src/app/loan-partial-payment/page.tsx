@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Partial Payment: How to Reduce Your Loan Principal Faster",
   description: "Want to crush your debt faster? Learn the mathematical secret of how a partial payment in a personal loan can shave years off your loan and maximize part payment benefits.",
   alternates: {
@@ -502,7 +503,7 @@ export default function LoanPartialPaymentPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/arrear-emi-meaning-vs-overdue" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/what-is-arrear-emi" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Understanding EMIs
                     </Link>

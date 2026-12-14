@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Is a Digital Signature or E-Sign Valid for a Personal Loan Agreement in India?",
   description: "Learn how to challenge the validity of e-sign in a loan agreement. Understand the IT Act and Section 65B Evidence Act defenses against forged digital signatures by loan apps.",
   alternates: {
@@ -392,7 +393,7 @@ export default function DigitalSignatureValidityPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       Civil vs Criminal Liability
                     </Link>

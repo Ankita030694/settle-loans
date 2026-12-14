@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Steps Before Negotiating Loan Settlement Guide',
   description: 'Critical steps to take before starting loan settlement negotiations. Learn about financial audits, hardship documentation, and 2024-25 RBI protocols.',
   alternates: {
@@ -55,28 +56,6 @@ export default function NegotiationStepsPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "When is the best time to start settlement negotiations?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The ideal window is after 90 days of default when the loan becomes an NPA, but before the bank initiates aggressive legal action. This is when the bank's provisioning costs are highest."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documents are mandatory for a hardship claim?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You must have bank statements for 6 months, latest ITR, medical reports (if applicable), termination letters, or business closure certificates to prove inability to pay."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -409,7 +388,7 @@ export default function NegotiationStepsPage() {
                                         { name: "Bank Negotiation Strategy", href: "/how-to-settle-loan-with-bank" },
                                         { name: "Settlement Calculator", href: "/loan-settlement-amount-calculator" },
                                         { name: "Home Loan Legal Help", href: "/best-lawyer-for-home-loan-settlement" },
-                                        { name: "MSME Relief Strategy", href: "/best-lawyer-for-msme-and-business-loans" }
+                                        { name: "MSME Relief Strategy", href: "/best-lawyer-for-msme-business-loan-dispute" }
                                     ].map((item, i) => (
                                         <li key={i}>
                                             <Link href={item.href} className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">

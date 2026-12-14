@@ -402,7 +402,7 @@ export default function BangaloreDebtReliefPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2 uppercase tracking-wide">Ready to Reclaim Freedom?</h3>
-                  <p className="opacity-90 text-sm">Join the thousands of Bangalore professionals we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">
@@ -454,11 +454,6 @@ export default function BangaloreDebtReliefPage() {
                 </ul>
               </div>
 
-              {/* Trust Badge */}
-              <div className="bg-white p-6 rounded-2xl border border-[#DEDEDE] shadow-sm text-center">
-                <p className="text-4xl font-black text-[#1F5EFF] mb-1">94%+</p>
-                <p className="text-[10px] font-black uppercase tracking-widest text-[#747474]">Success Rate in Karnataka</p>
-              </div>
 
             </div>
           </aside>

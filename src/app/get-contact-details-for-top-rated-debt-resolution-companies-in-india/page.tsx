@@ -52,92 +52,6 @@ export default function ContactDetailsPage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-21",
         "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/get-contact-details-for-top-rated-debt-resolution-companies-in-india#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Where is the head office of AMA Legal Solutions?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "AMA Legal Solutions is headquartered in Sector 57, Gurugram, at 2493AP, Block G, Sushant Lok 2, Haryana 122001."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the toll-free number for SettleLoans?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can reach SettleLoans at their toll-free number 1800-309-1902 for expert loan settlement assistance."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I contact CredSettle for mobile recovery harassment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "CredSettle offers a specialized legal helpline to stop recovery agent harassment. You can visit their Gurgaon office at Sector 57 for a face-to-face consultation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are there debt resolution companies in Mumbai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, many firms like Moneylife Foundation and legal experts have presence in Mumbai. Most top firms like SettleLoans provide services pan-India through digital platforms."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it safe to share my loan numbers with these companies?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, sharing your basic loan details helps these firms calculate your settlement potential. Registered firms maintain strict data confidentiality."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the email for submitting settlement queries to Amalegal?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can email AMA Legal Solutions at notify@amalegalsolutions.com for legal settlement queries."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which debt resolution company is best for personal loans?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Firms like SettleLoans and CredSettle are highly rated for personal loan settlements due to their specialized negotiation scripts for private banks and NBFCs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I visit the office of SettleLoans in person?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can visit the SettleLoans office at Mehrauli-Gurgaon Road, DLF Phase 1, Gurugram, after booking an appointment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do top-rated companies provide free legal advice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most companies provide a free initial consultation. Continued legal drafting and representation usually involve a professional service fee."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I verify if a debt resolution company is genuine?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Check for physical office addresses, verified contact numbers, and client reviews on platforms like Trustpilot or Google Reviews."
-            }
-          }
-        ]
       }
     ]
   };
@@ -161,7 +75,7 @@ export default function ContactDetailsPage() {
             </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Connect with the most trusted names in Indian debt settlement. Find verified addresses, phone numbers, and expert consultation links all in one place.
+              Find addresses, phone numbers, and expert consultation links all in one place.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">

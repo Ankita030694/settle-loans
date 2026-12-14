@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Auction Notice: Stop, Postpone, or Cancel Options",
   description: "Auction date announced? You still have options. Discover the 3 legal methods to postpone, cancel, or indefinitely delay a bank auction under SARFAESI.",
   alternates: {

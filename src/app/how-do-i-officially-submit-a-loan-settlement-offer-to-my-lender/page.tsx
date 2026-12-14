@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How to Officially Submit a Loan Settlement Offer to Your Lender in India",
   description: "A step-by-step guide on officially submitting a loan settlement offer to banks or NBFCs in India. Learn about assessment, documentation, negotiation, and templates.",
   alternates: {
@@ -53,93 +54,7 @@ export default function SubmitLoanSettlementOfferPage() {
         "datePublished": "2026-03-21",
         "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
       },
-      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/how-do-i-officially-submit-a-loan-settlement-offer-to-my-lender#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "When is the best time to submit a settlement offer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The best time is usually after 90 to 180 days of default, once the loan is classified as an NPA. Banks are more receptive to settlements when they realize regular recovery is unlikely."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I submit a settlement offer via email?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can initiate the process via email to the bank's nodal officer or recovery department, but it is always recommended to also send a physical copy via Speed Post with acknowledgement due for legal records."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents should I attach with the settlement offer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Attach proof of financial hardship such as a job resignation letter, medical reports, bank statements showing low balance, or business closure certificates."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I pay the settlement amount before getting the letter?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "NEVER pay anything before receiving a formal settlement letter on the bank's official letterhead that clearly states the waiver and the finality of the closure."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much of a discount can I ask for in a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Typically, you can start by offering 25% to 30% of the total outstanding. Most settlements conclude between 40% and 60% of the total dues, depending on the loan type and bank policy."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a 'No Dues Certificate' (NDC)?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "An NDC is an official document issued by the bank after full payment of the settled amount, confirming that you no longer owe any money to the institution."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the bank accept a settlement for a home loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Banks rarely settle home loans because they have the property as collateral. They prefer auctioning the property. Settlement is mostly for unsecured loans like personal loans and credit cards."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a settlement offer be rejected?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, banks can reject an offer if they believe you have the capacity to pay or if the offer is too low. In such cases, you need to revise your offer and provide stronger proof of hardship."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does a settlement affect my future loan eligibility?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, it will be marked as 'Settled' on your CIBIL report, which negative impacts your score. Rebuilding your credit takes 1 to 2 years of disciplined financial behavior thereafter."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I hire a lawyer for a settlement offer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While not mandatory, having a professional service or lawyer helps in drafting a legally sound proposal and protecting you from aggressive recovery tactics."
-            }
-          }
-        ]
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
 

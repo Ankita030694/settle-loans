@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck, faShieldHalved, faScaleBalanced
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Steps to Apply for a Loan Settlement Through a Financial Service Provider | 2026 Guide",
     description: "Learn the professional steps to apply for a loan settlement in India. Master the process from financial audit to final 'No Dues Certificate' with expert guidance.",
     alternates: {
@@ -562,7 +563,7 @@ export default function SettlementStepsPage() {
                                 <div className="text-sm font-bold uppercase tracking-wider text-[var(--color-text-muted)] mb-4 border-b border-gray-100 pb-2">Step-by-Step</div>
                                 <ul className="space-y-4 text-sm font-medium">
                                     <li>
-                                        <Link href="/faqs/what-documents-do-i-need-to-prepare-for-a-loan-settlement-proposal" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                                        <Link href="/what-documents-are-required-for-loan-settlement-with-a-professional-service" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                                             Document Checklist
                                         </Link>

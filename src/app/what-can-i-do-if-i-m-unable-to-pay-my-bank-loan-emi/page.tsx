@@ -52,44 +52,6 @@ export default function UnableToPayEMIPage() {
         "datePublished": "2026-02-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-can-i-do-if-i-m-unable-to-pay-my-bank-loan-emi#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/what-can-i-do-if-i-m-unable-to-pay-my-bank-loan-emi#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the first thing I should do if I can't pay my EMI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The first step is communication. Contact your bank immediately and inform them of your financial distress. Being proactive shows 'good intent' and can prevent the bank from labeling you a wilful defaulter."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get a moratorium on my loan in 2024?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While there is no blanket RBI-mandated moratorium like during COVID-19, individual banks still have the power to award 'EMI Holidays' for 3-6 months on a case-to-case basis due to medical emergencies or job loss."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the new RBI rule on penal interest?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Starting June 2025 (and already implemented for many new loans), RBI has abolished 'Penal Interest' (capitalized interest). Banks can now only charge 'Penal Charges' which must be reasonable and cannot be used to earn extra interest on interest."
-            }
-          },
-          {
-             "@type": "Question",
-             "name": "How does loan restructuring work?",
-             "acceptedAnswer": {
-               "@type": "Answer",
-               "text": "Restructuring involves the bank changing your loan terms. Typically, they extend your tenure (e.g., from 3 to 5 years) to reduce the monthly EMI amount, making it easier for you to pay from your reduced income."
-             }
-          }
-        ]
       }
     ]
   };

@@ -4,6 +4,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Overdue Payment Consequences for Auto Loans | SettleLoan',
   description: 'Falling behind on your car loan payments? Understand the strict timeline before the bank sends recovery agents to seize your vehicle.',
   alternates: {

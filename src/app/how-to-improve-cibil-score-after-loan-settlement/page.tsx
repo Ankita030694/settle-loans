@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Improve CIBIL Score After Loan Settlement Guide',
   description: "Learn the exact steps to rebuild your credit score after a loan settlement. Discover how to convert 'Settled' to 'Closed' and boost your CIBIL rating...",
   alternates: {
@@ -40,91 +41,6 @@ export default function ImproveCibilAfterSettlementPage() {
                 "datePublished": "2026-05-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/how-to-improve-cibil-score-after-loan-settlement" }
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "How long does it take to improve CIBIL score after loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It typically takes 12 to 24 months of consistent, disciplined financial behavior to see a significant improvement. However, small increases can start appearing within 6 months of starting a secured credit history."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I get a new loan after settling a previous one?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but initially you will likely only qualify for secured loans or loans from fintech platforms. Once your score crosses 700 again, traditional banks will be more willing to lend to you."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a settled status ever disappear from the CIBIL report?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The settled remark remains for seven years. However, you can remove it by paying the balance amount and converting the status to 'Closed' with a No Dues Certificate."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the fastest way to increase credit score post-settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The fastest way is to open a secured credit card against a fixed deposit, use it for small amounts, and pay the bill in full every single month without fail."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Should I pay the remaining balance of a settled loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If you plan to take a large loan like a home loan in the future, yes. Converting 'Settled' to 'Closed' is the only way to satisfy the strict eligibility criteria of major banks."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does credit utilization affect my score recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Keeping utilization below 30% tells the bureau you are not credit hungry. High utilization can keep your score low even if you pay on time."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will a gold loan help improve my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a gold loan is a secured loan. Timely repayment of a gold loan adds positive data to your credit report and helps rebuild trust with lenders."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does checking my own CIBIL score reduce it?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, checking your own score is a 'soft inquiry' and has zero impact on your credit rating. You should monitor it regularly."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a third party remove 'settled' status for a fee?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Be wary of scams. Only the original lender can update the status with CIBIL. Professional services can help you negotiate, but they cannot magically delete records."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How many credit cards should I have to improve my score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "One or two well-managed cards are enough. Having too many cards can lead to accidental overspending or missing payment dates."
-                        }
-                    }
-                ]
             },
             {
                 "@type": "BreadcrumbList",

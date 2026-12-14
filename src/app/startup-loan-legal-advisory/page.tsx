@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Startup Loan Legal Advisory India | Funding & Compliance Support",
     description: "Expert legal advisory for startup loans in India. Understand funding structures, government schemes like Startup India, compliance requirements.",
     alternates: {
@@ -52,92 +53,6 @@ export default function StartupLoanLegalAdvisoryPage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/startup-loan-legal-advisory#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/startup-loan-legal-advisory#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What are the legal requirements for a startup to get a loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Startups must be registered entities (Pvt Ltd, LLP, or Partnership) and should ideally be DPIIT recognized to avail of government schemes. They need proper incorporation documents, PAN, GST registration, and a viable business plan."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the Credit Guarantee Scheme for Startups (CGSS)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "CGSS provides credit guarantees to banks and NBFCs for loans extended to DPIIT recognized startups. This allows startups to get collateral free loans up to 20 crore rupees."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is equity financing better than debt financing for a startup?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Equity financing doesn't require repayment but dilutes ownership. Debt financing retains ownership but creates a repayment obligation. The best choice depends on your startup's stage, cash flow, and long term goals."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the common legal risks in startup funding?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Common risks include non compliance with FEMA (for foreign funding), restrictive covenants in loan agreements, and personal liability or 'founder guarantees' that can put personal assets at risk."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a startup be closed down if it cannot pay its loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but the Insolvency and Bankruptcy Code (IBC) provides a 'Fast Track' process for startups with simple debt structures, allowing them to wind up within 90 days."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does the RBI have specific rules for startup loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The RBI has issued guidelines that categorize startup loans as 'Priority Sector Lending', making it easier for banks to lend to this sector. They also provide flexibility in external commercial borrowings (ECB)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'Founder Guarantee' and why is it risky?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A founder guarantee makes the individual founder personally liable for the company's debt. If the startup fails, the bank can recover the money from the founder's personal savings and property."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can legal advisory help in the early stages of a startup?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Legal advisory ensures proper company structure, IP protection, compliant funding agreements, and risk mitigation, preventing costly legal battles in the future."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are there tax benefits for startups taking loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The interest paid on a business loan is fully tax deductible as a business expense. Startups under the Startup India initiative may also qualify for other income tax exemptions."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can SettleLoans assist startups in debt negotiation?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, SettleLoans provides specialized legal representation for startups in negotiations with lenders, helping them manage debt distress and reach sustainable settlements."
-                        }
-                    }
-                ]
             }
         ]
     };

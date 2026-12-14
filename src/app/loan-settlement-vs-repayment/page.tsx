@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Loan Settlement vs Repayment: Which is Better?',
   description: 'Understand key differences between loan settlement and repayment. Learn the impact on CIBIL scores, future credit eligibility, and OTS terms.',
   alternates: {
@@ -39,91 +40,6 @@ export default function LoanSettlementVsRepaymentPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/loan-settlement-vs-repayment" }, "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is loan settlement better than repayment?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Repayment is always better as it closes the loan and improves your credit score. Settlement is a last resort that significantly damages your credit for years."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does settlement remove the debt entirely?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, once the settled amount is paid, the lender will not pursue you for the remaining balance, but the account will be marked as 'Settled' on your CIBIL report."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does a 'Settled' status stay on a CIBIL report?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A settled status typically remains on your credit history for seven years, affecting your ability to get new loans during this period."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I get a home loan after settling a personal loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is extremely difficult. Most banks will reject applications from borrowers with a 'Settled' status. You may need to wait several years and rebuild your score first."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between a loan write-off and a settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A write-off is an internal accounting action by the bank when they lose hope of recovery. A settlement is an agreement where you pay a portion of the debt to close the account."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I convert a 'Settled' status to 'Closed' later?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, by paying the remaining balance (the amount that was waived during settlement) along with any applicable interest, you can request the bank to update the status to 'Closed'."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is settlement possible for secured loans like home loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is rare because banks can recover the money by selling the asset. Settlement is much more common for unsecured loans like credit cards or personal loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will settlement stop recovery agent calls?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, once the settlement agreement is signed and the payment is made, the bank and its agents must stop all recovery efforts."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What percentage of the total debt do banks accept in a settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It varies widely from 25% to 50% of the principal amount, depending on the age of the debt and the borrower's hardship case."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is the settled amount considered taxable income?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under some circumstances, the amount waived by the bank can be treated as 'income from other sources' and may be taxable. It is best to consult a tax expert."
-                        }
-                    }
-                ]
             },
             {
                 "@type": "BreadcrumbList",

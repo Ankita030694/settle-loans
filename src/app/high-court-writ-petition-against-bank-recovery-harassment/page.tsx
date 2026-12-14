@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Writ Petition for Recovery Harassment | SettleLoans',
   description: 'File an Article 226 High Court writ petition to stop illegal bank recovery harassment and secure police protection orders with SettleLoans.',
   keywords: [

@@ -33,6 +33,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Indifi Business Loan Settlement Process | SettleLoans',
   description: 'Learn the Indifi business loan settlement process. MSMEs, Amazon sellers, and cloud kitchens can stop collection calls and settle debt legally.',
   keywords: [
@@ -361,7 +362,7 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending Guidelines Compliant</span>
+              <span>Covers: RBI Digital Lending Guidelines</span>
             </span>
           </div>
 
@@ -992,13 +993,13 @@ export default function IndifiBusinessLoanSettlementProcessPage() {
                   Bank One-Time Settlement (OTS) Policy
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Letter Format
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Percentage

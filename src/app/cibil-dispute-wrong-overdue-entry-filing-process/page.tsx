@@ -52,61 +52,6 @@ export default function CibilDisputePage() {
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/cibil-dispute-wrong-overdue-entry-filing-process/#webpage" },
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "author": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How long does it take to resolve a CIBIL dispute?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Typically, a CIBIL dispute takes about 30 days to resolve once you file it online and CIBIL notifies the concerned bank." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it free to file a CIBIL dispute online?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, filing a dispute directly on the official CIBIL website is completely free of charge for consumers." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I remove a false overdue from CIBIL if the bank refuses?",
-            "acceptedAnswer": { "@type": "Answer", "text": "If the bank rejects your dispute despite proof, you can escalate the matter to the RBI Ombudsman with your evidence to force a correction." }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents do I need to dispute an overdue entry?",
-            "acceptedAnswer": { "@type": "Answer", "text": "You will need bank account statements showing the payment was made, NOCs (No Objection Certificates), and loan closure letters." }
-          },
-          {
-            "@type": "Question",
-            "name": "Why did the bank update wrong CIBIL data?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Banks often update wrong CIBIL data due to system glitches, manual data entry errors, or a delay in updating their reporting software." }
-          },
-          {
-            "@type": "Question",
-            "name": "Will a settled loan show as overdue?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No, a settled loan should show a 'Settled' status with a zero balance, not an overdue status. If it shows overdue, it is a reporting error." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I file multiple disputes at the same time?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, you can select and dispute multiple inaccurate fields or entries in a single dispute application." }
-          },
-          {
-            "@type": "Question",
-            "name": "How much will my CIBIL score increase after removing the false overdue?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Depending on the severity of the overdue, score improvements can range from 20 to 100+ points immediately after the correction." }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I check the status of my CIBIL dispute?",
-            "acceptedAnswer": { "@type": "Answer", "text": "You can track the status by logging into your account on the CIBIL website and navigating to the Dispute Status section." }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a Control Number in a CIBIL report?",
-            "acceptedAnswer": { "@type": "Answer", "text": "A Control Number (CN) is a 9-digit unique number generated when a CIBIL report is pulled. You need it to file a dispute." }
-          }
-        ]
       }
     ]
   };

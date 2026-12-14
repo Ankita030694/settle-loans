@@ -19,7 +19,7 @@ export default function UttarakhandLoanSettlementPage() {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement/uttarakhand#webpage",
         "url": "https://www.settleloans.in/loan-settlement/uttarakhand",
-        "name": "Expert Loan Settlement Services in Uttarakhand | 40-70% Waiver Experts",
+        "name": "Expert Loan Settlement Services in Uttarakhand",
         "description": "Struggling with debt in Uttarakhand? Get expert legal representation in Dehradun, Haridwar & Haldwani. Settle credit cards & personal loans with 70% waiver.",
         "breadcrumb": { "@id": "https://www.settleloans.in/loan-settlement/uttarakhand#breadcrumb" },
         "mainEntity": { "@id": "https://www.settleloans.in/loan-settlement/uttarakhand#service" },

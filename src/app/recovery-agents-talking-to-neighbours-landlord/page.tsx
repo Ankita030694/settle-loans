@@ -44,6 +44,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Stop Recovery Calls to Neighbours | SettleLoans',
   description: 'Recovery agents defaming you to neighbours and landlords? Stop third-party shaming with Supreme Court privacy rulings and SettleLoans.',
   keywords: [
@@ -323,7 +324,7 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Supreme Court &amp; RBI Compliant</span>
+              <span>Covers: Supreme Court &amp; RBI</span>
             </span>
           </div>
 
@@ -816,7 +817,7 @@ export default function RecoveryAgentsTalkingToNeighboursLandlordPage() {
                   Stop Bank Recovery Harassment
                 </Link>
                 <Link
-                  href="/recovery-agents-calling-relatives-friends"
+                  href="/recovery-agents-calling-family-members-law"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Recovery Calling Relatives &amp; Friends

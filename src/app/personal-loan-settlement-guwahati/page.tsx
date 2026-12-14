@@ -316,7 +316,7 @@ export default function PersonalLoanSettlementGuwahatiPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Gauhati HC &amp; RBI Fair Practices Compliant</span>
+              <span>Covers: Gauhati HC &amp; RBI Fair Practices</span>
             </span>
           </div>
 

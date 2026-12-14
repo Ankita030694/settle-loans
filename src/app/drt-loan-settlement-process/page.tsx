@@ -37,6 +37,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'DRT Loan Settlement Process in India: High-Ticket Legal Procedure, OA Defense & OTS Guide (2026)',
   description: 'Master the DRT loan settlement process in India for debts exceeding ₹20 Lakhs. Learn how to contest bank Original Applications (OA).',
   keywords: [
@@ -318,7 +319,7 @@ export default function DRTLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RDB Act &amp; RBI Prudential Compliant</span>
+              <span>Covers: RDB Act &amp; RBI Prudential</span>
             </span>
           </div>
 

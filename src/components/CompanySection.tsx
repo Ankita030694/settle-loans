@@ -10,7 +10,7 @@ export default function CompanySection() {
         <div className="mb-4 flex justify-center md:justify-start">
           <Image 
             src="/logo/logo.svg" 
-            alt="Settle Loan" 
+            alt="SettleLoans" 
             width={140} 
             height={40} 
             className="h-9 w-auto"
@@ -18,21 +18,9 @@ export default function CompanySection() {
         </div>
 
         {/* Company Description */}
-        <p className="text-slate-600 leading-relaxed text-sm mb-6 text-center md:text-left">
-          Settle Loan is India's trusted debt relief and loan settlement platform. We help borrowers overcome financial distress by negotiating with banks and NBFCs to legally settle personal loans and credit card debts. With our transparent, performance-based approach, you can achieve debt freedom and regain your financial peace of mind.
+        <p className="text-slate-600 leading-relaxed text-sm mb-2 text-center md:text-left">
+          SettleLoans is a loan settlement service based in Gurugram. We negotiate with banks and NBFCs on behalf of borrowers who can no longer keep up with personal loan and credit card repayments. Outcomes depend on the lender, the account and your circumstances, and our fee is explained before any work starts.
         </p>
-
-        {/* Media Mentions */}
-        <div className="text-center mt-6 mb-4">
-          <div className="text-base font-bold text-slate-800 mb-4">Media Mentions</div>
-          <div className="flex flex-wrap justify-center gap-6 md:gap-8 items-center opacity-75 grayscale hover:grayscale-0 transition-all duration-300">
-            {/* CSS-Recreated Logos so they look like images */}
-            <div className="h-8 flex items-center justify-center font-serif font-bold text-xl tracking-tighter text-slate-800">The Times</div>
-            <div className="h-8 flex items-center justify-center font-sans font-black text-lg tracking-tight text-slate-900"><span className="text-slate-900">ENTR</span><span className="text-orange-500">A</span><span className="text-slate-900">CKR</span></div>
-            <div className="h-8 flex items-center justify-center bg-slate-900 text-white font-bold text-[9px] px-2 py-1 leading-tight text-left">EXPRESS<br/>COMPUTER</div>
-            <div className="h-8 flex items-center justify-center font-sans font-semibold text-sm tracking-wide text-slate-800">Finance Today</div>
-          </div>
-        </div>
       </div>
 
       {/* Bottom Solutions Section */}

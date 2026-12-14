@@ -47,28 +47,6 @@ export default function BengaluruLoanSettlementPage() {
             "item": "https://www.settleloans.in/loan-settlement/bengaluru"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/bengaluru#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are the 2026 Lok Adalat dates in Bengaluru?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The National Lok Adalats for 2026 in Bengaluru and across Karnataka are scheduled for: March 14, May 9, September 12, and December 12. These sessions are organized by KSLSA for settling bank disputes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is free legal aid available in Karnataka for loan issues?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. If your annual income is below ₹3,00,000, you are eligible for free legal aid from the Karnataka State Legal Services Authority (KSLSA) to defend your rights against lenders."
-            }
-          }
-        ]
       }
     ]
   };
@@ -306,11 +284,6 @@ export default function BengaluruLoanSettlementPage() {
                     <p className="text-[#1F5EFF] font-black text-4xl mb-4 italic">180</p>
                     <p className="text-xs font-black uppercase tracking-widest text-gray-600">Days to NPA</p>
                     <p className="text-[10px] text-gray-400 mt-2">The critical window where banks begin to offer deep waivers.</p>
-                 </div>
-                 <div className="p-8 bg-gray-50 rounded-2xl border border-gray-100">
-                    <p className="text-[#1F5EFF] font-black text-4xl mb-4 italic">60%+</p>
-                    <p className="text-xs font-black uppercase tracking-widest text-gray-600">Average Waiver</p>
-                    <p className="text-[10px] text-gray-400 mt-2">Achieved through high-level Zonal negotiation in MG Road.</p>
                  </div>
                  <div className="p-8 bg-gray-50 rounded-2xl border border-gray-100">
                     <p className="text-[#1F5EFF] font-black text-4xl mb-4 italic">Zero</p>

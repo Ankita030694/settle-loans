@@ -495,7 +495,7 @@ export default function IARCPage() {
                 <ul className="space-y-5">
                   {[
                     { title: "Loan Settlement Guide", href: "/loan-settlement" },
-                    { title: "Manage Loan with No Job", href: "/how-to-manage-loan-with-no-job" },
+                    { title: "Manage Loan with No Job", href: "/unable-to-pay-personal-loan-emi-due-to-job-loss" },
                     { title: "Personal Loan Relief", href: "/services/personal-loan-settlement" },
                     { title: "Stop Bank Harassment", href: "/ignoring-calls-of-recovery-agent" },
                     { title: "Fix CIBIL Score", href: "/credit-score-improvement" }

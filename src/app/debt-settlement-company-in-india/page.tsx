@@ -346,7 +346,7 @@ export default function DebtSettlementCompanyIndiaPage() {
             {/* Bottom CTA within main content */}
             <section className="bg-blue-50 p-8 rounded-2xl border border-blue-100 mt-16 text-center">
               <h3 className="text-2xl font-bold text-blue-900 mb-4">Ready to Reclaim Your Financial Freedom?</h3>
-              <p className="text-blue-800 mb-6 font-medium">Join thousands who have trusted our debt settlement company in India to absolutely stop harassment and completely eliminate massive loans.</p>
+              <p className="text-blue-800 mb-6 font-medium">Talk to our team about your options.</p>
               <Link href="/contact" className="inline-block bg-blue-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-blue-700 transition-colors">
                 Get Free Consultation Now
               </Link>

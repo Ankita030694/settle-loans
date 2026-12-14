@@ -52,27 +52,6 @@ export default function DebtConsolidationBanksPage() {
         "datePublished": "2026-02-19",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/which-banks-offer-debt-consolidation-loans-in-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which bank is best for debt consolidation in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SBI, HDFC Bank, and ICICI Bank are top choices due to competitive interest rates and reliable processing. The best bank for you depends on your existing credit score and relationship with the bank."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get a debt consolidation loan with a low CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is difficult but possible through gold loans or loans against property. For unsecured consolidation loans, most banks require a CIBIL score of 750 or above."
-            }
-          }
-        ]
       }
     ]
   };
@@ -398,7 +377,7 @@ export default function DebtConsolidationBanksPage() {
                 <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-5 transition-opacity"></div>
                 <h3 className="text-2xl md:text-5xl font-black mb-8">Ready to Simplify <br/>Your Financial Life?</h3>
                 <p className="text-lg opacity-80 mb-10 max-w-2xl mx-auto leading-relaxed">
-                  Join thousands of Indians who have successfully escaped the debt trap through strategic consolidation. Get your free debt map today.
+                  Talk to our team about your options. Get your free debt map today.
                 </p>
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl">
                   Talk to a Debt Expert

@@ -38,6 +38,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Property Loan (LAP) Shortfall Settlement | SettleLoans',
   description: 'Facing residual loan shortfall after property auction? Learn how to settle post-SARFAESI unsecured debt legally with SettleLoans.',
   keywords: [

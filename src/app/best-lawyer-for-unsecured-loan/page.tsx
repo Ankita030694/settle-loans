@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Best Lawyer for Unsecured Loan Settlement India',
   description: 'Expert legal help for unsecured loan defaults in India. Stop recovery harassment, negotiate OTS settlements, and defend court summons.',
   alternates: {

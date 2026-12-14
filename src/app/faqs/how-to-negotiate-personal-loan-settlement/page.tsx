@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "How to Negotiate a Personal Loan Settlement with Lenders | 2026 Guide",
     description: "Master the art of personal loan settlement negotiation in India. Get expert tips, learn RBI guidelines, avoid common mistakes, and understand what affects the final settlement amount.",
     alternates: {

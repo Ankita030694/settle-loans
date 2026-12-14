@@ -320,7 +320,7 @@ export default function SeniorCitizenPensionerLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Section 60 CPC &amp; RBI Circular Compliant</span>
+              <span>Covers: Section 60 CPC &amp; RBI Circular</span>
             </span>
           </div>
 

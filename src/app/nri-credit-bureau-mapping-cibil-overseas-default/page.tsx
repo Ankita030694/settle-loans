@@ -31,6 +31,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Will Indian Loan Default Affect Overseas Credit Score? NRI CIBIL Guide',
   description: 'Will an Indian loan default affect your overseas credit score in the US, UK, Canada, or UAE? Understand cross-border credit reporting laws.',
   keywords: [
@@ -962,7 +963,7 @@ export default function NriCreditBureauMappingPage() {
                   Bank Arbitration Notice Reply
                 </Link>
                 <Link
-                  href="/cannot-pay-personal-loan-emi"
+                  href="/missed-your-loan-emi-heres-what-to-do"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Cannot Pay Personal Loan EMI

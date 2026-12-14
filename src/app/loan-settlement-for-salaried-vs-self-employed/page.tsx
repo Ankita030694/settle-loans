@@ -324,7 +324,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Regulatory &amp; CPC Compliant</span>
+              <span>Covers: RBI Regulatory &amp; CPC</span>
             </span>
           </div>
 
@@ -872,7 +872,7 @@ export default function LoanSettlementSalariedVsSelfEmployedPage() {
                   Bank Salary Account Freeze Guide
                 </Link>
                 <Link
-                  href="/bank-loan-settlement-guidelines"
+                  href="/loan-settlement-rules-india"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank Loan Settlement Guidelines

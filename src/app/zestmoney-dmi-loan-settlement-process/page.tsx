@@ -33,6 +33,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'ZestMoney Loan Default Settlement Guide | SettleLoans',
   description: 'Settle defaulted ZestMoney loans backed by DMI Finance & Aditya Birla. Stop recovery notices, waive penalty fees, and negotiate 50% to 60% OTS.',
   keywords: [
@@ -362,7 +363,7 @@ export default function ZestmoneyDmiLoanSettlementProcessPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending &amp; NBFC Master Direction Compliant</span>
+              <span>Covers: RBI Digital Lending &amp; NBFC Master Direction</span>
             </span>
           </div>
 

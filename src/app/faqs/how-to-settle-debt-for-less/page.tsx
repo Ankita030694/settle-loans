@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How to Settle Debt for Less: A Practical Guide (2026) | SettleLoans",
   description: "Learn how to settle your debt for less in India. Professional negotiation tactics for credit cards and personal loans. Get a 50% waiver legally with our guide.",
   alternates: {
@@ -495,7 +496,7 @@ export default function SettleDebtForLessPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/can-i-get-loan-after-settlement" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/can-you-get-a-loan-again-after-settling-a-previous-loan" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-2 h-2 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Life After Debt
                     </Link>

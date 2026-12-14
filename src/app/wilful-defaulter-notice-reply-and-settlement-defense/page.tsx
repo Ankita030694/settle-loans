@@ -35,6 +35,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Wilful Defaulter Notice Reply Defense | SettleLoans',
   description: 'Received a wilful defaulter identification notice? Learn how to submit a 21-day legal representation and settle debt with SettleLoans.',
   keywords: [
@@ -314,7 +315,7 @@ export default function WilfulDefaulterNoticeReplyPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Prudential &amp; Supreme Court Compliant</span>
+              <span>Covers: RBI Prudential &amp; Supreme Court</span>
             </span>
           </div>
 
@@ -1036,7 +1037,7 @@ export default function WilfulDefaulterNoticeReplyPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI Master Directions (2024-2026) Compliant</span>
+                  <span>Covers: RBI Master Directions (2024-2026)</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

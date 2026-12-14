@@ -45,6 +45,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'File Police FIR for Recovery Harassment | SettleLoans',
   description: 'How to file a police FIR using recovery agent call recordings. Ensure electronic evidence compliance under Section 63 BSA with SettleLoans.',
   keywords: [
@@ -323,7 +324,7 @@ export default function PoliceFirWithCallRecordingPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>BSA &amp; RBI Master Direction Compliant.</span>
+              <span>Covers: BSA &amp; RBI Master Direction</span>
             </span>
           </div>
 

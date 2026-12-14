@@ -512,7 +512,7 @@ export default function PlatformReviewsPage() {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
-                    Join thousands of Indians who have successfully reclaimed their financial peace with our expert help.
+                    Talk to our team about your options.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Talk to an Expert

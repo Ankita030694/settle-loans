@@ -33,6 +33,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Freo MoneyTap Credit Line Settlement | SettleLoans',
   description: 'Learn how to settle Freo MoneyTap credit line debt legally. Stop mounting late charges and negotiate a structured OTS with SettleLoans.',
   keywords: [
@@ -974,7 +975,7 @@ export default function FreoMoneyTapCreditLineSettlementPage() {
                   Bank One-Time Settlement (OTS) Policy.
                 </Link>
                 <Link
-                  href="/recovery-agents-calling-relatives-friends"
+                  href="/recovery-agents-calling-family-members-law"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Recovery Agents Calling Contacts Defense.

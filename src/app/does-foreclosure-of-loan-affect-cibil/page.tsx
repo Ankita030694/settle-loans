@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Does Loan Foreclosure Affect CIBIL Score? Guide',
   description: 'Understand how loan foreclosure impacts your CIBIL score. Learn the difference between prepayment and default, the benefits of foreclosing, and how to...',
   alternates: {
@@ -39,91 +40,6 @@ export default function LoanForeclosureCibilPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-05-07",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/does-foreclosure-of-loan-affect-cibil" }, "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Does loan foreclosure improve CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, in the long run, foreclosing a loan is beneficial. It reduces your total debt burden and improves your debt-to-income ratio, which are positive factors for your credit score."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between loan foreclosure and loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Loan foreclosure means paying the entire outstanding amount before the tenure ends, which is a positive event. Loan settlement means paying only a part of the debt because you cannot afford the full amount, which severely damages your CIBIL score."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why did my CIBIL score drop after foreclosure?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A small, temporary dip can occur because closing an account reduces the 'average age' of your credit accounts or changes your 'credit mix'. This is normal and usually recovers quickly."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there a penalty for loan foreclosure in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For floating-rate home loans, RBI has banned foreclosure charges. However, for fixed-rate loans or personal loans, banks may charge a fee, usually ranging from 2% to 5% of the outstanding principal."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does it take for foreclosure to reflect in CIBIL?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks typically report to credit bureaus once a month. It usually takes 30 to 45 days for the 'Closed' status to appear on your CIBIL report."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do I need an NOC after foreclosing my loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. A No Objection Certificate (NOC) or No Dues Certificate is the legal proof that you have paid off the loan in full. Without it, you cannot clear any future disputes on your credit report."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I get a new loan immediately after foreclosure?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, since foreclosure indicates you are a responsible borrower with enough liquidity, lenders often view you more favorably for future loan applications."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does foreclosing an old loan hurt my score more than a new one?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Closing an older account has a larger impact on the 'average age' of your credit history. However, the benefit of reducing your debt often outweighs this minor negative impact."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is foreclosure better than continuing the EMI?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "From a financial perspective, foreclosure saves you a significant amount in interest. From a credit perspective, it shows high repayment capacity. Both are usually better than dragging a high-interest loan."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank refuse my foreclosure request?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under Indian banking law, you have the right to prepay your loan. However, you must follow the bank's procedure, which includes a formal request and clearing all outstanding dues including interest and penalties."
-                        }
-                    }
-                ]
             },
             {
                 "@type": "BreadcrumbList",

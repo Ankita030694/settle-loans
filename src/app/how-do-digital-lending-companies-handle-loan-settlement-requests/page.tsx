@@ -569,7 +569,7 @@ export default function DigitalLendingSettlementPage() {
             <div className="sticky top-32 space-y-8">
               <div className="bg-[#2E2E2E] p-8 rounded-2xl border border-[#1F5EFF]/20 shadow-xl">
                 <div className="text-xl font-black text-[#DEDEDE] mb-4">Struggling with App Loans?</div>
-                <p className="text-sm text-[#DEDEDE]/70 mb-6">Our legal experts have helped thousands settle their digital debts fairly.</p>
+                <p className="text-sm text-[#DEDEDE]/70 mb-6">Talk to our team about your options.</p>
                 <Link href="/contact" className="block w-full text-center bg-[#1F5EFF] text-white font-bold py-3 px-4 rounded-lg hover:scale-105 transition-all">Free Consultation</Link>
               </div>
               <div className="bg-[#1F5EFF]/5 p-8 rounded-2xl border border-[#DEDEDE]">

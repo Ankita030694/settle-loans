@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Best Lawyer for Loan Recovery Cases in India',
   description: 'Expert legal defense for loan recovery in India. Resolve Order 37 summary suits, Section 138 cheque bounce cases, and SARFAESI actions.',
   alternates: {
@@ -58,28 +59,6 @@ export default function LoanRecoveryCasesPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-cases#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-cases#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is the fastest way to recover a commercial loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The fastest routes are a Summary Suit under Order 37 of the CPC for written contracts and criminal action under Section 138 of the NI Act for dishonored cheques."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lender recover a loan if there is no written agreement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but it becomes an 'Ordinary Suit' instead of a summary one. Recovery can be based on bank transfer records, email acknowledgments, and witness testimony."
-                        }
-                    }
-                ]
             }
         ]
     };

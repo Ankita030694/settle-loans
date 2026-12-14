@@ -53,93 +53,7 @@ export default function GenuineSettlementOfferPage() {
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
-      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/how-to-check-if-a-loan-settlement-offer-is-genuine-on-digital-platforms#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How can I verify a loan settlement offer from a digital app?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Call the official customer care number of the bank or visit the branch. Verify the settlement letter's unique reference number and ensure all payments are made only to the bank's official account."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do banks ask for upfront fees for a loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, genuine banks and NBFCs never ask for 'processing fees' or 'GST' to initiate a settlement. All charges are included in the final settlement amount."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I trust a settlement offer received on WhatsApp?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Only if it is from a verified business account with a green tick. Even then, verify by calling the official bank hotline before making any payment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I look for in a settlement letter?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A genuine letter must have the bank's letterhead, a unique reference number, your correct loan account details, the agreed settlement amount, and a clear payment deadline."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it safe to pay a settlement amount to a third-party agent?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely not. Always pay directly into the bank's account or through their official website/app. Never use an agent's personal UPI ID or bank account."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the RBI Sachet portal?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The RBI Sachet portal is an official platform where you can verify if an NBFC is registered and also report fraudulent financial offers or illegal lending apps."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will a genuine settlement offer include a No Dues Certificate?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a genuine settlement process always culminates in the issuance of a 'No Dues Certificate' (NDC) or 'No Objection Certificate' (NOC) after you make the final payment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I know if the email I received is from the actual bank?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Check the sender's email address domain. It should be the official domain of the bank (e.g., @icicibank.com) and not a generic one like @gmail.com or @outlook.com."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a scammer promise to fix my CIBIL score after settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, this is a common scam tactic. Only lenders can update CIBIL records. No third party has the authority to 'clean' or 'remove' defaults from your credit report."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if I have already paid a scammer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Report the fraud immediately to the National Cyber Crime Portal (1930) and file a complaint with your local police and the banking ombudsman."
-            }
-          }
-        ]
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
 
@@ -560,7 +474,7 @@ export default function GenuineSettlementOfferPage() {
                 <div className="text-sm font-black uppercase tracking-wider text-[#747474] mb-4 border-b border-[#DEDEDE] pb-2">Essential Resources</div>
                 <ul className="space-y-4 text-sm font-bold">
                   <li>
-                    <Link href="/how-to-avoid-debt-settlement-scams-in-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/how-to-avoid-loan-settlement-scams" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Avoiding Scams Guide
                     </Link>

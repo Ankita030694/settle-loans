@@ -55,7 +55,7 @@ export default function FAQsPage() {
               "@type": "ListItem",
               "position": 1,
               "name": "Can I Get a Loan After Settlement?",
-              "url": "https://www.settleloans.in/faqs/can-i-get-loan-after-settlement"
+              "url": "https://www.settleloans.in/can-you-get-a-loan-again-after-settling-a-previous-loan"
             },
             {
               "@type": "ListItem",
@@ -115,13 +115,13 @@ export default function FAQsPage() {
               "@type": "ListItem",
               "position": 12,
               "name": "Benefits and Drawbacks of Settlement",
-              "url": "https://www.settleloans.in/faqs/benefits-and-drawbacks-of-loan-settlement"
+              "url": "https://www.settleloans.in/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement"
             },
             {
               "@type": "ListItem",
               "position": 13,
               "name": "Income Tax on Settled Debt",
-              "url": "https://www.settleloans.in/faqs/income-tax-implications-of-loan-settlement-india"
+              "url": "https://www.settleloans.in/what-are-the-income-tax-implications-of-a-settled-debt-amount"
             },
             {
               "@type": "ListItem",
@@ -157,7 +157,7 @@ export default function FAQsPage() {
               "@type": "ListItem",
               "position": 20,
               "name": "Professional Debt Settlement Companies",
-              "url": "https://www.settleloans.in/faqs/which-companies-offer-professional-debt-settlement-services-for-personal-loans"
+              "url": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india"
             },
             {
               "@type": "ListItem",
@@ -169,13 +169,13 @@ export default function FAQsPage() {
               "@type": "ListItem",
               "position": 22,
               "name": "Debt Settlement with Effective Negotiation",
-              "url": "https://www.settleloans.in/faqs/find-debt-settlement-services-known-for-effective-negotiation"
+              "url": "https://www.settleloans.in/find-debt-settlement-services-known-for-effective-negotiation"
             },
             {
               "@type": "ListItem",
               "position": 23,
               "name": "How to Choose a Trustworthy Debt Settlement Company",
-              "url": "https://www.settleloans.in/faqs/how-to-choose-trustworthy-debt-settlement-company-to-assist-me"
+              "url": "https://www.settleloans.in/how-to-choose-a-trustworthy-debt-settlement-provider"
             },
             {
               "@type": "ListItem",
@@ -187,7 +187,7 @@ export default function FAQsPage() {
               "@type": "ListItem",
               "position": 25,
               "name": "Loan Write-off vs. Settlement",
-              "url": "https://www.settleloans.in/faqs/difference-between-loan-write-off-and-loan-settlements"
+              "url": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement"
             },
             {
               "@type": "ListItem",
@@ -199,7 +199,7 @@ export default function FAQsPage() {
               "@type": "ListItem",
               "position": 27,
               "name": "Alternatives to Loan Settlement",
-              "url": "https://www.settleloans.in/faqs/what-alternatives-exist-to-loan-settlement-services-for-debt-relief-online"
+              "url": "https://www.settleloans.in/faqs/alternatives-to-loan-settlement-managing-debt"
             },
             {
               "@type": "ListItem",
@@ -277,7 +277,7 @@ export default function FAQsPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Card 1 */}
-            <Link href="/faqs/can-i-get-loan-after-settlement" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/can-you-get-a-loan-again-after-settling-a-previous-loan" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
               </div>
@@ -431,7 +431,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 12 */}
-            <Link href="/faqs/what-documents-do-i-need-to-prepare-for-a-loan-settlement-proposal" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/what-documents-are-required-for-loan-settlement-with-a-professional-service" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
               </div>
@@ -445,7 +445,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 13 */}
-            <Link href="/faqs/benefits-and-drawbacks-of-loan-settlement" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-orange-50 text-orange-600 flex items-center justify-center mb-6 group-hover:bg-orange-600 group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
               </div>
@@ -459,7 +459,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 14 */}
-            <Link href="/faqs/income-tax-implications-of-loan-settlement-india" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/what-are-the-income-tax-implications-of-a-settled-debt-amount" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center mb-6 group-hover:bg-amber-600 group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
               </div>
@@ -557,7 +557,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 21: Professional Debt Settlement Services (Page 1) */}
-            <Link href="/faqs/which-companies-offer-professional-debt-settlement-services-for-personal-loans" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/faqs/which-companies-offer-loan-settlement-services-in-india" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
               </div>
@@ -585,7 +585,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 23: Effective Negotiation Services (Page 3) */}
-            <Link href="/faqs/find-debt-settlement-services-known-for-effective-negotiation" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/find-debt-settlement-services-known-for-effective-negotiation" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
               </div>
@@ -599,7 +599,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 24: How to Choose Trustworthy Company (Page 4) */}
-            <Link href="/faqs/how-to-choose-trustworthy-debt-settlement-company-to-assist-me" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/how-to-choose-a-trustworthy-debt-settlement-provider" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
               </div>
@@ -613,7 +613,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 25: Contact Details for Top-Rated Debt Resolution Companies */}
-            <Link href="/faqs/contact-details-top-rated-debt-resolution-companies-india" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/get-contact-details-for-top-rated-debt-resolution-companies-in-india" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
               </div>
@@ -641,7 +641,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 27: User Reviews for Popular Settlement Platforms */}
-            <Link href="/faqs/user-reviews-popular-loan-settlement-platforms" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/what-are-user-reviews-for-popular-loan-settlement-platforms" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.382-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
               </div>
@@ -655,7 +655,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 28: Best Deal on Vehicle Loan Settlement */}
-            <Link href="/faqs/best-settlement-deal-vehicle-loan-online-services" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/how-to-get-the-best-settlement-deal-on-a-vehicle-loan-using-online-services" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
               </div>
@@ -683,7 +683,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 30: Write-off vs Settlement (New) */}
-            <Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
               </div>
@@ -711,7 +711,7 @@ export default function FAQsPage() {
             </Link>
 
             {/* Card 32: Alternatives (New) */}
-            <Link href="/faqs/what-alternatives-exist-to-loan-settlement-services-for-debt-relief-online" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+            <Link href="/faqs/alternatives-to-loan-settlement-managing-debt" className="group flex flex-col h-full bg-white rounded-2xl border border-[#DEDEDE] p-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="w-12 h-12 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-[#1F5EFF] group-hover:text-white transition-colors">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
               </div>

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Can the Bank Send a Legal Notice to My Native Place or Village?",
   description: "Learn how to stop banks from sending loan recovery notices or agents to your native village or parents' address, and how to redirect all communication legally.",
   alternates: {

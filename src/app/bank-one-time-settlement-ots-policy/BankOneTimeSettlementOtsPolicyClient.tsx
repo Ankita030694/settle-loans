@@ -113,7 +113,7 @@ function CopyableTemplateBox({
           <Info className="w-3.5 h-3.5 text-[#1F5EFF]" />
           <span>Replace all placeholder brackets like <strong>[Your Full Name]</strong> before formal submission.</span>
         </span>
-        <span className="font-semibold text-slate-700">RBI Master Direction Compliant</span>
+        <span className="font-semibold text-slate-700">Covers: RBI Master Direction</span>
       </div>
     </div>
   );
@@ -1264,19 +1264,19 @@ Residential Address: [Your Full Postal Address]`;
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Letter Format
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Percentage
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-vs-restructuring"
+                  href="/loan-settlement-vs-loan-restructuring-which-is-better"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Loan Settlement vs Restructuring

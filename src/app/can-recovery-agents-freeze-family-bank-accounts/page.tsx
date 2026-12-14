@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Can Agents Freeze Family Bank Accounts? | SettleLoans',
   description: 'Can recovery agents freeze bank accounts of family members? Learn third-party account immunity and separate PAN protections with SettleLoans.',
   keywords: [
@@ -322,7 +323,7 @@ export default function FamilyBankAccountFreezeDefensePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Regulatory &amp; Civil Law Compliant</span>
+              <span>Covers: RBI Regulatory &amp; Civil Law</span>
             </span>
           </div>
 

@@ -52,92 +52,6 @@ export default function RecoveryAgentsCallingFamilyPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agents-calling-family-members#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/recovery-agents-calling-family-members#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is it legal for recovery agents to call my family members?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, it is strictly illegal under RBI guidelines. Recovery agents are only permitted to contact the borrower or the guarantor. Contacting third parties like family, friends, or colleagues to discuss your debt or pressure you is a violation of the Fair Practices Code."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the RBI rules for recovery agents in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "RBI rules mandate that agents must respect privacy, use polite language, call only between 8 AM and 7 PM, and never use threats or physical force. They must also carry ID cards and authorization letters from the bank."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I file a police complaint against a recovery agent for calling my mother?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can file an FIR for criminal intimidation, harassment, or defamation under relevant sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the Indian Penal Code from 1 July 2024, if an agent targets your family members."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do recovery agents get the numbers of my relatives?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Agents often use illegal methods like phone book hacking, social media scraping, or contact harvesting from loan apps. This is a serious privacy breach and can be reported to the authorities."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if an agent threatens my family on WhatsApp?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Take screenshots of the messages, block the number, and file a complaint with the bank's Nodal Officer and the Cyber Cell of the police. Also, report the matter to the RBI Ombudsman."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent come to my sister's house?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, visiting a third-party's house is a violation of RBI rules. They are only authorized to visit your registered residence or workplace."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does SettleLoans help in stopping calls to family members?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, we provide legal and representative services where we take over communication with the bank and ensuring that all illegal recovery tactics, including calling family, are stopped immediately."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the penalty for banks if their agents harass family members?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "RBI can impose heavy financial penalties on banks and may even suspend their recovery operations in specific regions if systemic harassment is proven."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I report a recovery agent to the RBI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You must first file a complaint with the bank. If they don't resolve it within 30 days, you can lodge a complaint online at the RBI CMS portal (cms.rbi.org.in)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I sue the bank for mental agony caused by recovery calls to my parents?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can approach the Consumer Forum or Civil Court to claim damages for mental harassment and breach of privacy if the bank fails to control its agents."
-            }
-          }
-        ]
       }
     ]
   };
@@ -837,7 +751,7 @@ export default function RecoveryAgentsCallingFamilyPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Stop the Calls Today</h3>
-                  <p className="opacity-90 text-sm">Join thousands of Indians who have reclaimed their privacy with SettleLoans.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

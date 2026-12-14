@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from '@/components/LoanSettlementAssessmentFunnel';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Why EMI Payment Keep Failing | NACH & Auto Debit Bounce Reasons",
   description: "Are your EMI auto-debits constantly failing despite having balance? Learn the top NACH mandate failure reasons and how to stop illegal ECS bounce charges.",
   alternates: {
@@ -418,7 +419,7 @@ export default function WhyEmiFailsPage() {
                 <div className="text-sm font-black uppercase tracking-widest text-gray-400 border-b pb-4 mb-6">Related Resources</div>
                 <ul className="space-y-4">
                   <li>
-                    <Link href="/bank-loan-settlement-guidelines" className="flex items-center text-gray-600 hover:text-[#1F5EFF] transition-colors group text-sm font-bold">
+                    <Link href="/loan-settlement-rules-india" className="flex items-center text-gray-600 hover:text-[#1F5EFF] transition-colors group text-sm font-bold">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3"></span>
                       RBI Settlement Guidelines
                     </Link>
@@ -430,7 +431,7 @@ export default function WhyEmiFailsPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/what-happens-if-loan-emi-not-paid" className="flex items-center text-gray-600 hover:text-[#1F5EFF] transition-colors group text-sm font-bold">
+                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="flex items-center text-gray-600 hover:text-[#1F5EFF] transition-colors group text-sm font-bold">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3"></span>
                       What if EMI is Unpaid?
                     </Link>

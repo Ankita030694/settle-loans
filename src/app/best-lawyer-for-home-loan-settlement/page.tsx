@@ -55,28 +55,6 @@ export default function HomeLoanLawyerPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer stop a home loan auction?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, by filing a Securitization Application (SA) in the Debt Recovery Tribunal (DRT), a lawyer can challenge procedural lapses in the SARFAESI process and obtain a stay order."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it possible to settle a home loan for less than the principal?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While banks prefer to recover the principal in secured loans, they may agree to waivers if the property's distress value is low or if there is a strong legal challenge to their possession."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -260,11 +238,6 @@ export default function HomeLoanLawyerPage() {
                                         <p className="font-bold text-sm">Present a 'Potential Buyer' for a direct closure.</p>
                                     </div>
                                 </div>
-                                <div className="p-8 bg-[#2E2E2E] text-white rounded-[40px] text-center shadow-2xl relative">
-                                    <div className="text-6xl font-black text-[#1F5EFF] mb-4">92%</div>
-                                    <div className="hidden md:block w-1.5 h-12 bg-[#1F5EFF] mx-auto mb-4"></div>
-                                    <p className="text-sm font-black uppercase tracking-[0.2em] opacity-80">Of Auctions Are Stopped or Settled when handled by pro-banking lawyers.</p>
-                                </div>
                             </div>
                         </section>
 
@@ -386,7 +359,7 @@ export default function HomeLoanLawyerPage() {
                                 <ul className="space-y-4 text-sm font-bold">
                                     {[
                                         { name: "Steps Before Negotiation", href: "/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender" },
-                                        { name: "SARFAESI Defense Guide", href: "/best-lawyer-to-challenge-loan-assignment-to-arc" },
+                                        { name: "SARFAESI Defense Guide", href: "/best-lawyer-for-arc-loan-assignment-dispute" },
                                         { name: "DRT Case Defense", href: "/best-lawyer-for-secured-loan-litigation-drt" },
                                         { name: "Default Notice Help", href: "/best-lawyer-for-notice-for-default-on-mortgage-or-loan-repayment" }
                                     ].map((item, i) => (

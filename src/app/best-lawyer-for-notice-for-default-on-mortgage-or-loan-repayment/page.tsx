@@ -6,6 +6,7 @@ import { faFileShield, faScaleBalanced, faShieldHalved, faEnvelopeOpenText, faLa
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for Notice for Default on Mortgage or Loan Repayment | Legal Help",
     description: "Received a default notice on your mortgage? Get expert legal help. Best lawyer for loan repayment default notices in India. SARFAESI & Recall notice defense.",
     alternates: {
@@ -54,92 +55,6 @@ export default function MortgageDefaultNoticePage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-default-on-mortgage-or-loan-repayment#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-default-on-mortgage-or-loan-repayment#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is a 13(2) notice under the SARFAESI Act?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A 13(2) notice is a 'Demand Notice' issued by a bank after a loan account is classified as NPA. It gives the borrower 60 days to pay the entire outstanding amount, failing which the bank can take possession of the mortgage property."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How should I respond to a bank's default notice for my mortgage?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The response must be a formal legal objection under Section 13(3A) of the SARFAESI Act. It should challenge the accuracy of the debt, the legality of the NPA classification, and any procedural lapses by the bank."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer stop a bank from taking possession of my house?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, by filing a Securitization Application in the DRT. A lawyer can obtain a stay on the possession notice if there are valid grounds of dispute or if the bank hasn't followed the law's strict procedures."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'Recall Notice' for a loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A recall notice is a formal letter where the bank demands the immediate repayment of the entire loan principal plus interest, usually because of a default in EMI or a breach of loan terms."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I challenge my account being marked as NPA?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. NPA classification must follow strict RBI guidelines regarding the 90-day period and specific criteria. If the bank missed these rules, the entire recovery process can be declared illegal."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I ignore a default notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Ignoring it is dangerous. After the notice period expires, the bank gains the right to issue a 13(4) possession notice and eventually auction your property without going to court."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How much time do I have after receiving a default notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under SARFAESI, you have 60 days from the date of the notice. For non-SARFAESI notices, the timeline depends on the specific contract, but usually ranges from 7 to 30 days."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can the bank send a notice if I have only missed one EMI?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks often send simple reminder notices for one EMI. However, for a formal recall or SARFAESI notice, the account usually needs to be in 'default' for at least 90 days."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the importance of a Section 13(3A) representation?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is your mandatory right to object. The bank is legally bound to reply to your representation within 15 days. If they fail to reply or give an unsatisfactory reply, it becomes a ground for staying their further actions in the DRT."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Should I hire a lawyer even for a preliminary notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. A well-drafted legal reply to even a preliminary notice shows the bank that you are aware of your rights, which often makes them more willing to discuss a restructuring or settlement."
-                        }
-                    }
-                ]
             }
         ]
     };

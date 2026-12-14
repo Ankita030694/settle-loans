@@ -46,15 +46,6 @@ export default function AlternativesToSettlementPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-22",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/what-alternatives-exist-to-loan-settlement-services-for-debt-relief-online#faq",
-                "mainEntity": [
-                    { "@type": "Question", "name": "Is debt consolidation better than settlement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, if you can afford the new EMI. Consolidation protects your credit score, while settlement damages it for several years." } },
-                    { "@type": "Question", "name": "What is RBI debt restructuring?", "acceptedAnswer": { "@type": "Answer", "text": "It is a formal process where banks modify loan terms (EMI, tenure) to help borrowers during temporary financial hardship without a settlement tag." } },
-                    { "@type": "Question", "name": "Can I use credit counseling to avoid settlement?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Counselors help you create a budget and negotiate lower interest rates with lenders, often avoiding the need for a legal settlement." } }
-                ]
             }
         ]
     };

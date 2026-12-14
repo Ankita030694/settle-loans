@@ -55,28 +55,6 @@ export default function LoanSettlementProcessPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-process-in-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/loan-settlement-process-in-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is loan settlement legal according to the RBI?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, loan settlement (One Time Settlement or OTS) is a legal and recognized process under RBI's 'Prudential Framework for Resolution of Stressed Assets.' Banks are required to have board-approved policies for such settlements."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the typical percentage for a loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For unsecured loans (Credit Cards/Personal Loans), settlements typically happen at 25% to 50% of the total outstanding amount. For secured loans, the percentage is lower, usually based on the valuation of the asset."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -375,7 +353,7 @@ export default function LoanSettlementProcessPage() {
                             <div className="bg-white border border-[#DEDEDE] rounded-2xl p-6 shadow-sm">
                                 <div className="font-black text-[#2E2E2E] mb-4 uppercase text-xs tracking-widest border-b pb-2">Must Read Guides</div>
                                 <div className="space-y-4">
-                                    <Link href="/what-happens-if-loan-emi-not-paid" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight">
                                         Consequences of EMI Default
                                     </Link>
                                     <Link href="/what-steps-should-i-take-before-negotiating-a-loan-settlement-with-my-lender" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight">

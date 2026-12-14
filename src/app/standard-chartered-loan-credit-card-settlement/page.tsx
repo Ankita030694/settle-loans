@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Standard Chartered Loan & Credit Card Settlement: Central Hub Process & OTS Rules (2026)',
   description: 'Exhaustive guide to Standard Chartered Bank credit card and personal loan settlement in India. Learn how to negotiate with the Central Collections Hub.',
   keywords: [
@@ -350,7 +351,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Compromise Settlement Framework Compliant</span>
+              <span>Covers: RBI Compromise Settlement Framework</span>
             </span>
           </div>
 
@@ -950,7 +951,7 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 <Link
-                  href="/credit-card-settlement-above-1-lakh"
+                  href="/services/credit-card-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Credit Card Settlement Above 1 Lakh
@@ -968,13 +969,13 @@ export default function StandardCharteredLoanCreditCardSettlementPage() {
                   Bank One-Time Settlement (OTS) Policy
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Percentage
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Letter Format

@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Alternatives to Loan Settlement in India | Managing Overwhelming Debt 2026",
     description: "Explorer alternatives to loan settlement like debt consolidation, DMPs, and asset refinancing. Save your CIBIL score while clearing debt in 2024-25.",
     alternates: {
@@ -118,7 +119,7 @@ export default function AlternativesToSettlementPage() {
                         "name": "Can I negotiate interest waivers on my own?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes, by writing to the bank manager. However, professional firms like SettleLoans often have better success rates due to established relationships."
+                            "text": "Yes, by writing to the bank manager. A professional firm can handle the paperwork and follow-up for you."
                         }
                     },
                     {
@@ -507,7 +508,7 @@ export default function AlternativesToSettlementPage() {
                                     { q: "What is a Debt Management Plan (DMP)?", a: "A structured program where an agency negotiates reduced interest or longer tenure without asking for principal waivers." },
                                     { q: "Does a tenure extension affect my CIBIL score?", a: "No, as long as it's agreed upon before a default occurs, it keeps your account 'Standard'." },
                                     { q: "Should I use my EPF money to pay off my loans?", a: "A risky choice; clearing 40% interest debt is good, but it ruins your retirement corpus. Only use as a last resort before settlement." },
-                                    { q: "Can I negotiate interest waivers on my own?", a: "Yes, by writing to the bank manager. However, professional firms like SettleLoans often have better success rates due to established relationships." },
+                                    { q: "Can I negotiate interest waivers on my own?", a: "Yes, by writing to the bank manager. A professional firm can handle the paperwork and follow-up for you." },
                                     { q: "What happens to my co-applicant if I choose consolidation?", a: "They are freed from the old liability as it is paid in full. The new loan will have its own terms." },
                                     { q: "Are there free debt advice services in India?", a: "Yes, NGOs and organizations like BPN provide counseling. Some banks also have internal debt counseling centers." },
                                     { q: "Can I consolidate my student loans?", a: "Yes, education loan refinance packages allow grouping multiple student loans at lower interest rates." },

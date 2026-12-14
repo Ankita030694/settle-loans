@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Microfinance Loan Settlement Lawyer in India | Legal Debt Relief Experts",
     description: "Find the best microfinance loan settlement lawyer in India. Expert legal help for MFI debt resolution, stopping recovery agent harassment.",
     alternates: {
@@ -52,92 +53,6 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                 "datePublished": "2026-03-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-microfinance-loan-settlement-lawyer#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-microfinance-loan-settlement-lawyer#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Why do I need a specialized lawyer for microfinance loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Microfinance loans (MFI) have unique regulatory structures governed by specific RBI guidelines. A specialized lawyer understands these rules, the role of Self Regulatory Organizations (SROs) like MFIN, and how to effectively stop the aggressive ground level recovery tactics often used by MFIs."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can MFI recovery agents enter my house?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While agents can visit for collection, they must follow a strict code of conduct. They cannot enter your house without permission, use abusive language, or visit at odd hours. If they cross these boundaries, a lawyer can help you file a formal complaint or police FIR."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there a limit on interest rates for microfinance loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, the RBI has a harmonized regulatory framework for microfinance loans which includes guidelines on pricing. While it is not a fixed 'cap,' lenders must have a board approved policy that ensures interest rates are not usurious and are transparently communicated."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does a lawyer negotiate with an MFI?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A lawyer communicates with the MFI's legal department or Nodal Officer. They cite your financial hardship, highlight any regulatory violations by the MFI, and propose a settlement amount based on your actual repayment capacity."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I be sued for defaulting on a microfinance loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "MFIs can technically initiate civil recovery suits or use arbitration. However, due to the small loan sizes, they often prefer group pressure or settlement. A lawyer ensures that if any legal action is taken, you are properly represented and defended."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of MFIN in loan disputes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "MFIN (Microfinance Institutions Network) is an RBI recognized SRO. They have a grievance redressal mechanism that a lawyer can leverage to resolve disputes without going to court, especially in cases of ethical violations by lenders."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documents should I give to my settlement lawyer?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You should provide your loan agreement, repayment schedule, bank statements showing previous payments, any notices received, and evidence of your current financial hardship (like medical bills or business loss reports)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How much does it cost to hire an MFI settlement lawyer?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Fees vary based on the complexity and the number of loans. At SettleLoans, we offer transparent pricing that is a fraction of the amount you would save through a successful negotiation. We focus on being affordable for those in distress."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer help if I have multiple MFI loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. Multiple 'overlapping' loans are a common problem in microfinance. A lawyer can help consolidate your defense and negotiate with multiple lenders simultaneously to create a holistic repayment or settlement plan."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will hiring a lawyer stop the calls from MFI agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Once a lawyer issues a formal notice of representation to the MFI, the lender is legally required to communicate through the lawyer or follow professional channels. This drastically reduces or completely stops the direct, aggressive calls to the borrower."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -416,7 +331,7 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                                 <ul className="space-y-3 text-sm opacity-90">
                                     <li className="flex items-center gap-2">✓ Deep understanding of 2022 RBI Microfinance Framework.</li>
                                     <li className="flex items-center gap-2">✓ Experts in stopping ground level recovery agent harassment.</li>
-                                    <li className="flex items-center gap-2">✓ High success rate in negotiating interest waivers and OTS.</li>
+                                    <li className="flex items-center gap-2">✓ Negotiation of interest waivers and one-time settlements.</li>
                                     <li className="flex items-center gap-2">✓ Affordable, transparent fee structure tailored for MFI borrowers.</li>
                                     <li className="flex items-center gap-2">✓ Multilingual support to help you in your local language.</li>
                                 </ul>
@@ -448,7 +363,7 @@ export default function MicrofinanceLoanSettlementLawyerPage() {
                                     { q: "What should I do if an agent threatens me on WhatsApp?", a: "Save the screenshots immediately. Do not delete them. This is vital evidence. A lawyer can use these screenshots to file a formal complaint with the RBI and the police, which can be massive leverage during settlement." },
                                     { q: "Do these lawyers help with 'Online Loan Apps' too?", a: "Yes. Many microfinance companies provide loans through apps. The same RBI rules apply to them. We are experts in dealing with both physical MFIs and Digital Lending Apps." },
                                     { q: "Can I settle multiple loans with one single lawyer?", a: "Yes, and that is often the best strategy. Having a single lawyer handle all your lenders ensures a consistent story and prevents you from being overwhelmed by different negotiation timelines." },
-                                    { q: "Is the lawyer's fee refundable if the settlement fails?", a: "Our success rate is extremely high because we only take cases where we believe a resolution is possible. Our fee structure is transparent and shared upfront during the consultation." }
+                                    { q: "Is the lawyer's fee refundable if the settlement fails?", a: "Our fee structure is transparent and shared upfront during the consultation." }
                                 ].map((faq, i) => (
                                     <details key={i} className="group bg-white border border-[#DEDEDE] rounded-xl overflow-hidden hover:shadow-md transition-all border-b-4 border-b-[#1F5EFF]/20">
                                         <summary className="flex justify-between items-center p-5 cursor-pointer font-black text-[#2E2E2E] list-none bg-gray-50 group-open:bg-white transition-colors">

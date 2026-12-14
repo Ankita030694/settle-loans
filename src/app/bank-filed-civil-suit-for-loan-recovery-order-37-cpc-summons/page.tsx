@@ -382,7 +382,7 @@ export default function Order37SummonsPage() {
                 <div className="text-sm font-black uppercase tracking-widest text-gray-400 border-b pb-4 mb-4">Legal Resources</div>
                 <ul className="space-y-4">
                   <li>
-                    <Link href="/how-to-reply-sarfaesi-notice" className="group flex items-center text-sm font-bold text-gray-700 hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/how-to-reply-to-sarfaesi-act-section-13-2-notice-to-save-property-from-auction" className="group flex items-center text-sm font-bold text-gray-700 hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       SARFAESI Act Notice Guide
                     </Link>

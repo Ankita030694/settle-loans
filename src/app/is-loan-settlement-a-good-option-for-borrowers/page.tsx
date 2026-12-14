@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Is Loan Settlement a Good Option for Borrowers? | Full Guide 2026",
     description: "Wondering if loan settlement is a good option? Explore the pros, cons, legal rights, and CIBIL impact of settling your debt in India with This guide.",
     alternates: {

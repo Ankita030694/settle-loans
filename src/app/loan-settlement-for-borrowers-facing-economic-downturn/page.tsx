@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Loan Settlement for Borrowers Facing Economic Downturn | 2026 Guide",
     description: "Expert guide on loan settlement for borrowers facing economic downturn in India. Learn about RBI guidelines 2026, compromise settlement policies, and legal rights.",
     alternates: {
@@ -559,7 +560,7 @@ export default function EconomicDownturnSettlementPage() {
                                 <div className="absolute top-0 right-0 w-24 h-24 bg-blue-50/50 rounded-bl-[60px] -mr-4 -mt-4 z-0"></div>
                                 <div className="text-xs font-black uppercase tracking-[0.3em] text-[#1F5EFF] mb-8 border-b border-blue-50 pb-4 relative z-10">Downturn Tools</div>
                                 <nav className="space-y-5 relative z-10">
-                                    <Link href="/how-to-manage-loan-with-no-job" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic decoration-[#1F5EFF]/20 underline underline-offset-4">Manage Loan with No Job</Link>
+                                    <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic decoration-[#1F5EFF]/20 underline underline-offset-4">Manage Loan with No Job</Link>
                                     <Link href="/dont-have-job-cant-pay-emi" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic decoration-[#1F5EFF]/20 underline underline-offset-4">Unable to Pay EMI Help</Link>
                                     <Link href="/rbi-rules-for-recovery-agents" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic decoration-[#1F5EFF]/20 underline underline-offset-4">RBI Recovery Rules</Link>
                                     <Link href="/loan-settlement-process-in-india" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic decoration-[#1F5EFF]/20 underline underline-offset-4">Settlement Process 2025</Link>

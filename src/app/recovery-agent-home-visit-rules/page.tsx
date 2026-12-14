@@ -573,7 +573,7 @@ export default function RecoveryHomeVisitRulesPage() {
                   <Link href="/recovery-agent-harassment-complaint" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Harassment Complaint Guide</Link>
                   <Link href="/rbi-rules-for-recovery-agents" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">RBI Rules for Agents</Link>
                   <Link href="/how-to-identify-fake-recovery-agents" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Spotting Fake Agents</Link>
-                  <Link href="/can-recovery-agents-come-home" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Legal Rights for Home Visits</Link>
+                  <Link href="/recovery-agent-home-visit-rules" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Legal Rights for Home Visits</Link>
                   <Link href="/rbi-guidelines-calling-after-7pm" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">7 PM Calling Rules</Link>
                   <Link href="/ignoring-calls-of-recovery-agent" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Should You Ignore Calls?</Link>
                 </nav>

@@ -345,7 +345,7 @@ export default function TrichyLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Compromise Settlement Framework Compliant</span>
+              <span>Covers: RBI Compromise Settlement Framework</span>
             </span>
           </div>
 
@@ -935,7 +935,7 @@ export default function TrichyLoanSettlementPage() {
                   Bank One-Time Settlement (OTS) Policy
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Loan Settlement Percentage Guide

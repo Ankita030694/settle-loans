@@ -52,92 +52,6 @@ export default function LoanSettlementInstallmentsPage() {
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/is-loan-settlement-in-installments-possible#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/is-loan-settlement-in-installments-possible#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is it possible to settle a loan in installments in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, many banks and NBFCs allow borrowers to pay the settled amount in 3 to 6 installments if they can prove genuine financial hardship like job loss or medical emergency."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How many installments do banks usually allow for settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Typically, banks allow between 3 to 6 monthly installments. In exceptional cases of severe distress, some lenders might extend this up to 12 months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if I miss a settlement installment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you miss even one installment, the settlement agreement usually becomes void. The bank may revert to the original full outstanding amount and deduct your previous payments as penalties."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does an installment settlement affect my credit score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, your credit report will be marked as 'Settled', which negatively impacts your score for about seven years. However, it stops further damage from ongoing defaults."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need a written letter before starting installment payments?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely. Never pay a single rupee without a formal Settlement Offer Letter on the bank's letterhead that clearly lists all installment dates and amounts."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle my credit card debt in installments?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, credit card debt is unsecured, making banks more willing to settle, even in installments, if they see it as the best way to recover some of the funds."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will recovery agents stop calling once I start installments?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Once a formal settlement letter is issued and you start paying as per the schedule, the bank's recovery process should pause. If harassment continues, you can use the letter as proof of agreement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of RBI in loan settlements?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The RBI provides guidelines for fair practice and empowers banks to offer relief through settlements to distressed borrowers. It also protects borrowers from harassment through the Banking Ombudsman."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a settled loan better than a defaulted loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. While both impact your score, a settlement provides a legal end to the debt, stops interest accumulation, and allows you to eventually start rebuilding your credit."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can SettleLoans help me get an installment settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, we specialize in professional negotiation and legal shielding, helping you secure the lowest possible settlement amount in manageable installments."
-            }
-          }
-        ]
       }
     ]
   };
@@ -507,7 +421,7 @@ export default function LoanSettlementInstallmentsPage() {
 
             <section id="methodology-deep-dive" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">The SettleLoans Methodology: A Deep Dive</h2>
-              <p className="text-lg mb-6 leading-relaxed">At SettleLoans, we follow a rigorous methodology to ensure the highest success rates for our clients. We start with a forensic audit, analyzing your entire credit profile to find discrepancies in reporting or violations of RBI guidelines. We then help you construct a compelling hardship narrative, proving your situation with concrete documentation. Our multi-tiered negotiation approach involves escalating proposals directly to the Nodal Officers and Zonal Managers who have the actual authority to approve large waivers and long-term installment plans.</p>
+              <p className="text-lg mb-6 leading-relaxed">We start with a forensic audit, analyzing your entire credit profile to find discrepancies in reporting or violations of RBI guidelines. We then help you construct a compelling hardship narrative, proving your situation with concrete documentation. Our multi-tiered negotiation approach involves escalating proposals directly to the Nodal Officers and Zonal Managers who have the actual authority to approve large waivers and long-term installment plans.</p>
               <p className="text-lg mb-6 leading-relaxed">During this entire process, we act as your legal shield. We handle the calls, reply to the legal notices, and ensure you are never intimidated into signing a document that is not in your best interest. We believe that every person deserves a second chance, and our professional reputation helps ensure that your case is heard and respected by the banks.</p>
             </section>
 
@@ -560,7 +474,7 @@ export default function LoanSettlementInstallmentsPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the thousands of Indians we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

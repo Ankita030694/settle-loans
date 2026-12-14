@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Business & Corporate Loan Matters India | IBC, NCLT & Debt Resolution",
     description: "Expert legal guidance on business corporate loan matters in India. Stop harassment & settle debt legally with SettleLoans.",
     alternates: {
@@ -52,92 +53,6 @@ export default function BusinessCorporateLoanPage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/business-corporate-loan-matters#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/business-corporate-loan-matters#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is the threshold for initiating CIRP under IBC?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "As per current regulations, the minimum default amount required to initiate the Corporate Insolvency Resolution Process (CIRP) is 1 Crore INR."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a financial creditor initiate IBC proceedings?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, under Section 7 of the IBC 2016, a financial creditor can file an application before the NCLT for initiating CIRP against a corporate debtor upon default."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of the Committee of Creditors (CoC)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The CoC is composed of financial creditors who make critical decisions during the CIRP, including approving the resolution plan with a 66% majority vote."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is a personal guarantor liable for corporate debt?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, the Supreme Court has upheld that personal guarantors can be held liable, and insolvency proceedings can be initiated against them alongside the corporate debtor."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a moratorium under IBC Section 14?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A moratorium prohibits the institution of suits, continuation of legal proceedings, and enforcement of any security interest against the corporate debtor during the CIRP period."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does the CIRP process take?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The IBC mandates a 180 day timeline for resolution, extendable by 90 days, with a mandatory overall limit of 330 days including legal delays."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can operational creditors file for insolvency?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, under Section 9 of the IBC, operational creditors (suppliers, employees, etc.) can initiate CIRP after serving a 10 day demand notice."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between NCLT and DRT for business loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "NCLT handles corporate insolvency under IBC, while DRT handles debt recovery for banks against individuals and firms under the RDDBFI Act."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if no resolution plan is approved?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If the CoC does not approve a plan within the timeline, the NCLT passes an order for the liquidation of the corporate debtor."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can SettleLoans assist in corporate debt restructuring?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, we provide expert legal advisory for out of court settlements, restructuring proposals, and represent clients in IBC related negotiations."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -162,7 +77,7 @@ export default function BusinessCorporateLoanPage() {
                         </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-                            Strategic resolution for complex corporate debt. Navigate IBC 2016, NCLT proceedings, and cross-border insolvency with India's leading legal advisory.
+                            Strategic resolution for complex corporate debt. Navigate IBC 2016, NCLT proceedings, and cross-border insolvency.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">

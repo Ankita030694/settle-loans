@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Check Loan Settlement Eligibility | Am I Eligible? - SettleLoans",
   description: 'Unsure if you qualify for loan settlement? Use our eligibility guide to understand the 4 core criteria, NPA rules, and required documentation.',
   alternates: {
@@ -702,7 +703,7 @@ export default function EligibilityCheckerPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/faqs/can-i-get-loan-after-settlement" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                  <Link href="/can-you-get-a-loan-again-after-settling-a-previous-loan" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                     <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                     Post-Settlement Loans
                   </Link>

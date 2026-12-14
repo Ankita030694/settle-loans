@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Instant Loan App Harassment: Can They Legally Access My Contacts and Photo Gallery?",
   description: "A critical crisis-management guide for victims of illegal '7-day' digital lending apps. Learn how to stop Chinese loan app harassment.",
   alternates: {

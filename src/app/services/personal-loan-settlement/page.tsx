@@ -56,44 +56,6 @@ export default function PersonalLoanSettlementPage() {
         "datePublished": "2026-01-29",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/services/personal-loan-settlement#webpage" }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/services/personal-loan-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I settle a personal loan legally in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, personal loan settlement is 100% legal. It is a mutual agreement (contract) between the borrower and the lender to close the loan account for a reduced amount due to genuine financial inability to pay."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if my ECS bounces during settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ECS/Cheque bounces can lead to criminal charges under Section 138 of the Negotiable Instruments Act. We advise clients to maintain a minimum balance or stop the mandate legally to avoid this while the settlement is in progress."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much discount can I get on a personal loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For unsecured personal loans, waivers typically range from 30% to 50% of the principal + interest. In cases of job loss or critical illness, banks may agree to even higher waivers on a case-by-case basis."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the bank seize my assets?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Personal loans are 'unsecured', meaning they are not backed by collateral like your house or car. Banks cannot directly seize your assets without a court order, which is rare for small to medium personal loan amounts."
-            }
-          }
-        ]
       }
     ]
   };

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Settlement for Traders in India | Settle CC, OD & Business Loans",
   description: "Expert loan settlement services for traders in India. Get help settling Cash Credit (CC), Overdraft (OD), and business loans; outcomes depend on your lender and case.",
   alternates: {
@@ -52,92 +53,6 @@ export default function LoanSettlementForTradersPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-traders#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-for-traders#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can a trader settle an exhausted CC or OD limit?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, traders can settle Cash Credit (CC) and Overdraft (OD) accounts through a One-Time Settlement (OTS) if they are unable to repay the outstanding amount due to genuine business distress. Banks often prefer OTS over lengthy legal battles."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much discount can a trader get in a loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depending on the age of the default and the type of lender, traders can often negotiate a settlement below the total outstanding amount; many settlements fall in the 40% to 70% range, but nothing is guaranteed. Secured loans may have different parameters compared to unsecured ones."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will a loan settlement affect my business credit score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a settlement will be reflected as 'Settled' on your CIBIL report, which can temporary lower your score. However, it is a much better alternative than a long term default or a legal decree that can freeze your assets."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents are needed for trader loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Typical documents include the last three years of audited financial statements, stock registers, bank statements, and a detailed hardship letter explaining why the business failed to meet its obligations."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can banks seize my shop inventory if I default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under the SARFAESI Act for secured loans, banks can potentially seize hypothecated inventory. However, legal protections exist to ensure the process is transparent and fair. Professional negotiation can often prevent such extreme measures."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of MSME Samadhaan for traders?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If a trader's default is caused by delayed payments from their own clients, they can use the MSME Samadhaan portal to recover those funds, which can then be used to clear bank dues or negotiate a settlement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it better to restructure or settle a business loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Restructuring is better if the business is still viable and just needs more time. Settlement is a final exit strategy when the debt has become completely unmanageable and closure is the only logical path."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does the trader loan settlement process take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The process typically takes 3 to 6 months. It involves multiple rounds of negotiation, document verification by the bank, and final approval from the bank's committee."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a loan if the bank has already filed a case in DRT?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, settlement can still be reached even after a case is filed in the Debt Recovery Tribunal (DRT). Many banks are open to Lok Adalats or out-of-court settlements to save time and legal costs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens after I pay the settlement amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "After the final payment, the bank should issue a No Dues Certificate (NDC) or a No Objection Certificate (NOC), release any collateral held, and update the credit bureaus. Get these commitments in writing in the settlement letter."
-            }
-          }
-        ]
       }
     ]
   };
@@ -579,7 +494,7 @@ export default function LoanSettlementForTradersPage() {
             <div className="lg:hidden mt-16 px-4">
               <div className="bg-[#1F5EFF] rounded-[2.5rem] p-10 text-center text-white shadow-2xl shadow-[#1F5EFF]/30">
                   <h3 className="text-3xl font-black mb-4">Start Your New Chapter</h3>
-                  <p className="text-white/80 mb-8 text-lg">Join thousands of traders who have reclaimed their peace of mind. Free consultation for a limited time.</p>
+                  <p className="text-white/80 mb-8 text-lg">Talk to our team about your options. Free consultation for a limited time.</p>
                   <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-10 rounded-2xl hover:scale-105 transition-all text-xl shadow-lg">
                       Talk to an Expert
                   </Link>

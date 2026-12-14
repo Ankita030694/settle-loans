@@ -1,5 +1,13 @@
 import type { NextConfig } from "next";
 import path from "path";
+import fs from "fs";
+
+// 2026-12-14 prune list (see src/data/seo-prune.json). Read here so redirects, 410s and the sitemap share one source.
+const prune: { redirects: Record<string, string>; gone: string[]; noindex: string[] } = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), "src/data/seo-prune.json"), "utf8"),
+);
+const goneSet = new Set(prune.gone);
+type RedirectRule = Awaited<ReturnType<NonNullable<NextConfig["redirects"]>>>[number];
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -82,15 +90,20 @@ const nextConfig: NextConfig = {
     ];
   },
   async rewrites() {
-    return [
-      {
-        source: '/sitemap',
-        destination: '/html-sitemap',
-      }
-    ];
+    return {
+      // Retired location pages answer 410 Gone through the existing /loan-settlement-by-city/[slug] handler.
+      beforeFiles: prune.gone.map((source) => ({ source, destination: '/loan-settlement-by-city/gone' })),
+      afterFiles: [
+        {
+          source: '/sitemap',
+          destination: '/html-sitemap',
+        },
+      ],
+      fallback: [],
+    };
   },
   async redirects() {
-    return [
+    const legacy: RedirectRule[] = [
       {
         source: '/:path*',
         has: [
@@ -2424,6 +2437,17 @@ const nextConfig: NextConfig = {
       },
     ];
 
+    // Older redirects must not chain into a page that was merged or removed on 2026-12-14:
+    // re-point them at the final URL, and drop the ones whose target is now 410.
+    const resolved = legacy
+      .filter((rule) => !goneSet.has(rule.destination))
+      .map((rule) => (prune.redirects[rule.destination] ? { ...rule, destination: prune.redirects[rule.destination] } : rule));
+    const merged: RedirectRule[] = Object.entries(prune.redirects).map(([source, destination]) => ({
+      source,
+      destination,
+      permanent: true,
+    }));
+    return [...resolved, ...merged];
   },
 };
 

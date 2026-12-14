@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Can Recovery Agents Shame Defaulters on Social Media or WhatsApp?",
   description: "Learn your legal rights if recovery agents threaten to post your loan default on Facebook, LinkedIn, or your housing society WhatsApp group. Fight defamation today.",
   alternates: {

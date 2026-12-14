@@ -330,7 +330,7 @@ export default function HDFCBankSettlementPage() {
               </p>
               <div className="bg-[#f0f7ff] p-8 rounded-2xl border-l-8 border-[#004c94] mb-12">
                 <p className="text-lg font-medium text-[#004c94]">
-                   At SettleLoans, we have helped thousands of Indians successfully close their HDFC accounts. Our approach is rooted in transparency, legal protection, and aggressive negotiation to ensure you get the best possible deal while being shielded from the aggressive tactics of recovery agents.
+                   Our approach is rooted in transparency, legal protection, and aggressive negotiation to ensure you get the best possible deal while being shielded from the aggressive tactics of recovery agents.
                 </p>
               </div>
             </section>

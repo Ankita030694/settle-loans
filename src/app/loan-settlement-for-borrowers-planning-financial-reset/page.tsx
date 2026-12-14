@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Settlement for Borrowers Planning Financial Reset | Path to Freedom",
   description: "A comprehensive 5000-word guide on loan settlement for borrowers planning a financial reset. Learn how to negotiate with banks, rebuild your CIBIL score.",
   alternates: {
@@ -134,7 +135,7 @@ export default function LoanSettlementFinancialResetPage() {
             "name": "What is the success rate of SettleLoans?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SettleLoans has a very high success rate in negotiating substantial waivers for clients who follow the structured settlement plan."
+              "text": "We do not publish a success rate. The outcome depends on the lender, how old the default is and what you can pay as a lump sum."
             }
           }
         ]
@@ -551,7 +552,7 @@ export default function LoanSettlementFinancialResetPage() {
                   { q: "What documents are needed for a settlement?", a: "You typically need income proof, a list of all current debts, bank statements, and a hardship letter explaining why you are unable to pay the full amount." },
                   { q: "Can I settle a home loan?", a: "Secured loans like home loans are harder to settle because there is collateral involved. However, if the property value is less than the debt or if there are legal hurdles, settlements are still possible." },
                   { q: "How long does the reset process take?", a: "A typical settlement negotiation can take anywhere from 3 to 9 months, depending on the lender and the complexity of the case." },
-                  { q: "What is the success rate of SettleLoans?", a: "SettleLoans has a very high success rate in negotiating substantial waivers for clients who follow the structured settlement plan." },
+                  { q: "What is the success rate of SettleLoans?", a: "We do not publish a success rate. The outcome depends on the lender, how old the default is and what you can pay as a lump sum." },
                   { q: "Will the bank call me after I hire SettleLoans?", a: "Once we take on your case and inform the bank, most professional lenders will redirect their communication to our team. However, some recovery agents might still try to contact you, and we provide you with the tools to handle them legally." },
                   { q: "Can a settled status be removed from CIBIL?", a: "Generally, no. It stays for seven years. However, its impact on your score decreases over time as you add new, healthy credit history to your profile." }
                 ].map((faq, i) => (
@@ -579,7 +580,7 @@ export default function LoanSettlementFinancialResetPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready for your Reset?</h3>
-                  <p className="opacity-90 text-sm">Join thousands who have reclaimed their peace of mind.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

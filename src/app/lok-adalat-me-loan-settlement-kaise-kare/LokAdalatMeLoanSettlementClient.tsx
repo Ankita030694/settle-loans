@@ -197,7 +197,7 @@ export default function LokAdalatMeLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; NALSA Compliant</span>
+              <span>Covers: RBI &amp; NALSA</span>
             </span>
           </div>
 

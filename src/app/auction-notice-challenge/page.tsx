@@ -52,92 +52,6 @@ export default function AuctionNoticeChallengePage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/auction-notice-challenge#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/auction-notice-challenge#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is an auction notice under the SARFAESI Act?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "An auction notice is a public invitation by a bank to sell a property they have taken possession of due to loan default. It is usually issued under Rule 8(6) and Rule 9(1) of the Security Interest (Enforcement) Rules, 2002."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I stop a bank auction after the notice is published?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can stop a bank auction by filing a Securitisation Application (SA) in the Debt Recovery Tribunal (DRT) and proving procedural errors, or by paying the full dues before the auction happens (Right of Redemption)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much time do I have to challenge an auction notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You have exactly 45 days from the date the 'measure' is taken (usually the date of the auction notice or possession notice) to file a case in the DRT under Section 17."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the common mistakes banks make in auction notices?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Common mistakes include failing to provide a 30 day notice to the borrower, not publishing in two newspapers (one in a local language), incorrect property description, or setting a reserve price without a proper valuation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Rule 8(6)?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Rule 8(6) requires the bank to give a 30 day notice to the borrower before selling the secured asset. This 30 day period is mandatory for the first auction."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Right of Redemption?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Right of Redemption (Section 13(8)) allows a borrower to save their property by paying the full outstanding amount along with expenses before the bank publishes the notice for public auction/tender."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it mandatory to deposit money in the DRT for a stay?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Often, the DRT grants a 'conditional stay,' requiring the borrower to deposit a certain percentage (usually 10% to 25%) of the dues to show their commitment to repaying the debt."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I challenge the reserve price of the auction property?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, if the bank sets a reserve price significantly lower than the market value, you can challenge the valuation report in the DRT to invalidate the auction notice."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if no one buys the property in the auction?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If the auction fails, the bank may issue a second auction notice, but they must still follow the procedural rules, including a 15 day notice period in some cases."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle the loan during the auction process?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, banks are often open to a One Time Settlement (OTS) even during the auction process, as it is a faster way for them to recover money compared to a litigated sale."
-            }
-          }
-        ]
       }
     ]
   };
@@ -690,7 +604,7 @@ export default function AuctionNoticeChallengePage() {
         <section className="w-full bg-[#1F5EFF] py-16 px-4 md:px-8 lg:px-16 text-center">
             <h2 className="text-3xl md:text-5xl font-black text-white mb-8 leading-tight">Every Minute Counts in an Auction Crisis</h2>
             <p className="text-white/80 text-lg md:text-xl max-w-3xl mx-auto mb-10">
-                The hammer hasn't fallen yet. Our team is ready to identify procedural lapses, file your DRT stay application, and protect your sanctuary. Join thousands who fought back and won.
+                The hammer hasn't fallen yet. Our team is ready to identify procedural lapses, file your DRT stay application, and protect your sanctuary. Talk to our team about your options.
             </p>
             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
                 Get Your Emergency Call Now

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Does Director Loan Default Affect Company MSME Loans?",
   description: "Learn how a single director's personal loan default can impact a Private Limited Company's MSME loan and working capital eligibility.",
   alternates: {

@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Best Lawyer for Loan Contract Disputes | India',
   description: 'Expert legal drafting and review for loan agreements in India. Ensure compliance with Indian Contract Act and RBI guidelines.',
   alternates: {

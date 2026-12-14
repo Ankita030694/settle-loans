@@ -5,6 +5,7 @@ import { Metadata } from 'next';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'What is Deferred Payment? Meaning, Moratorium & BNPL Vs Deferred Payment',
   description: 'Understand deferred payment loan meaning, moratorium rules, and key differences between BNPL and deferred credit to avoid loan defaults.',
   alternates: {
@@ -398,7 +399,7 @@ export default function WhatIsDeferredPayment() {
                 <div className="text-sm font-black uppercase tracking-widest text-gray-400 border-b pb-4 mb-4">Related Guides</div>
                 <ul className="space-y-4">
                   {[
-                    { text: "What Happens if EMI Not Paid", link: "/what-happens-if-loan-emi-not-paid" },
+                    { text: "What Happens if EMI Not Paid", link: "/missed-your-loan-emi-heres-what-to-do" },
                     { text: "Loan Settlement Process", link: "/loan-settlement-process-in-india" },
                     { text: "Stop Recovery Harassment", link: "/how-to-stop-loan-recovery-harassment" },
                     { text: "RBI Rules for Agents", link: "/rbi-rules-for-recovery-agents" },

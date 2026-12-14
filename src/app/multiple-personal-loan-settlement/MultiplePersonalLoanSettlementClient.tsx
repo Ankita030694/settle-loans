@@ -165,7 +165,7 @@ export default function MultiplePersonalLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-600">•</span>
             <span className="flex items-center gap-1.5 text-slate-300">
               <Scale className="w-3.5 h-3.5 text-emerald-400" />
-              Legally Reviewed & RBI Compliant
+              Based on RBI rules
             </span>
             <span className="hidden sm:inline text-slate-600">•</span>
             <span className="flex items-center gap-1.5 text-slate-400">
@@ -456,7 +456,7 @@ export default function MultiplePersonalLoanSettlementClient() {
                       </span>
                     </div>
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
-                      RBI Compliant Protocol
+                      Settlement protocol
                     </span>
                   </div>
 

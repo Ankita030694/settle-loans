@@ -33,6 +33,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'LenDenClub P2P Loan Settlement | SettleLoans',
   description: 'Learn how to settle LenDenClub P2P loans legally. Stop collection notices, handle partner NBFCs, and settle debt with SettleLoans.',
   keywords: [
@@ -360,7 +361,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI P2P Master Directions Compliant.</span>
+              <span>Covers: RBI P2P Master Directions</span>
             </span>
           </div>
 
@@ -1001,7 +1002,7 @@ export default function LenDenClubP2PLoanSettlementPage() {
                   Section 25 PSSA Notice Defense.
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Percentage.

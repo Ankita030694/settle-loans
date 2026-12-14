@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Bad Loan Recovery Strategy in India | Expert Legal Debt Resolution Guide",
     description: "Comprehensive guide on bad loan recovery strategies in India. Learn about SARFAESI Act, DRT, Lok Adalats, and RBI guidelines.",
     alternates: {
@@ -52,92 +53,6 @@ export default function BadLoanRecoveryStrategyPage() {
                 "datePublished": "2026-03-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/bad-loan-recovery-strategy#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/bad-loan-recovery-strategy#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is considered a bad loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In India, a loan is generally classified as a 'bad loan' or Non Performing Asset (NPA) when the interest or principal installment remains overdue for more than 90 days for banks. For NBFCs, the duration can vary but is moving towards a uniform 90 day norm."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can banks seize my property without a court order?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under the SARFAESI Act of 2002, banks can seize and auction secured assets (like your home or factory) without going to a civil court, provided the loan is an NPA and they follow the mandatory 60 day notice period and other procedural requirements."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of Debt Recovery Tribunals (DRT)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "DRTs are specialized courts established for fast track recovery of debts owed to banks and financial institutions. They handle cases where the debt amount is usually above 20 lakh rupees and offer a speedier resolution than traditional civil courts."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does the Insolvency and Bankruptcy Code (IBC) affect bad loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The IBC provides a time bound process for resolving insolvency. For corporate debtors, it can lead to a resolution plan where the company is saved, or liquidation where assets are sold to pay off creditors. Individual insolvency processes are also evolving under IBC."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What rights do I have during the recovery process?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Borrowers have the right to receive proper legal notices, the right to object to bank claims, the right to a fair valuation of their assets, and the absolute right to be treated with dignity. Harassment by recovery agents is strictly prohibited by RBI guidelines."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a bad loan for a lower amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, banks often prefer a 'One Time Settlement' (OTS) over long legal battles. A settlement allows you to pay a portion of the outstanding amount and close the loan account permanently, though it does impact your credit score."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if a recovery agent harasses me?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If a recovery agent uses abusive language, calls at odd hours, or threatens you, it is a violation of RBI's Fair Practice Code. You can file a complaint with the bank's Nodal Officer and escalate it to the Banking Ombudsman."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is Lok Adalat a good option for loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lok Adalats are an excellent forum for amicable settlement. If you receive a notice for Lok Adalat, it means the bank is willing to negotiate. The settlements reached here have the status of a civil court decree and are final."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a bad loan recovery status stay on my CIBIL forever?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A settled or written off status stays on your credit report for about 7 years. However, its negative impact reduces over time as you build new, healthy credit history. It is a temporary hurdle on the path to financial recovery."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can SettleLoans help in bad loan recovery cases?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "SettleLoans provides expert legal and strategic advisory. We help you analyze the bank's recovery strategy, identify legal loopholes, stop harassment, and negotiate the best possible settlement terms to save your assets and peace of mind."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -521,7 +436,7 @@ export default function BadLoanRecoveryStrategyPage() {
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                                         Talk to an Expert
                                     </Link>
-                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Safe</p>
+                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
                                 </div>
                             </div>
 

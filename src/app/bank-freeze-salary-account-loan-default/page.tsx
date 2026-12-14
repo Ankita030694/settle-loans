@@ -321,7 +321,7 @@ export default function BankFreezeSalaryAccountPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Regulatory &amp; CPC Compliant</span>
+              <span>Covers: RBI Regulatory &amp; CPC</span>
             </span>
           </div>
 

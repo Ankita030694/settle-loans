@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Credit Card Partial Payment: Why It's a Massive Debt Trap",
   description: "Making partial payments on your credit card? You are falling into a massive debt trap. Read the brutal truth about compounding interest and minimum due vs partial payment.",
   alternates: {

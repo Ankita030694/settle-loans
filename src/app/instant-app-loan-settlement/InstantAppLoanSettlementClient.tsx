@@ -275,7 +275,7 @@ export default function InstantAppLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending Guidelines Compliant</span>
+              <span>Covers: RBI Digital Lending Guidelines</span>
             </span>
           </div>
 

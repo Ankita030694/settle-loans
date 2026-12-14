@@ -320,7 +320,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Direction Compliant</span>
+              <span>Covers: RBI Master Direction</span>
             </span>
           </div>
 
@@ -941,7 +941,7 @@ export default function Top10RbiRulesForLoanDefaultersRightsPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/bank-loan-settlement-guidelines"
+                  href="/loan-settlement-rules-india"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Bank Loan Settlement Guidelines

@@ -52,92 +52,6 @@ export default function PaydayLoanSettlementPage() {
                 "datePublished": "2026-03-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/payday-loan-settlement-lawyer#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/payday-loan-settlement-lawyer#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is it possible to settle payday loans from apps in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, online payday loans can be settled. However, the approach varies significantly between 'registered' NBFC apps and 'illegal' Chinese apps. We use different legal strategies for each to ensure debt closure."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can a lawyer stop loan app agents from calling my contacts?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lawyers use the RBI Fair Practices Code and Cyber Laws to issue 'Cease and Desist' notices. If the app is unregistered, we file FIRs under Sections 351(1)/351(2) BNS (formerly Sections 503 and 506 IPC) for criminal intimidation, which usually stops all contact list shaming."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I be arrested for not paying a payday loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. Defaulting on a loan is a civil matter. Arrest threats from recovery agents are illegal and constitute criminal intimidation. Only a court can issue a warrant, which is extremely rare for small payday loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the settlement percentage for payday loan apps?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For legitimate apps, settlements often range from 30% to 50% of the principal + interest. For illegal predatory apps, we fight for a complete waiver of the illegal interest and a zero-penalty closure."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do payday loans affect my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Registered apps report to credit bureaus and definitely affect your score. Illegal apps do not have access to CIBIL reporting, but they use shaming as their recovery tool instead of credit reporting."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documents do I need to fight a payday loan scam?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You need screenshots of the loan agreement, transaction history from your bank, recordings of harassing calls, and screenshots of any threatening WhatsApp messages sent to you or your contacts."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it legal for loan apps to access my contacts and gallery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI's latest digital lending guidelines prohibit apps from accessing gallery or contact lists. Any app doing so is in violation of RBI rules and the Information Technology Act."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can SettleLoans handle multiple loan apps at once?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, we specialize in 'Debt Consolidation & Settlement.' We take over the communications for ALL your active apps, serving as your single point of legal defense."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the '7-day loan app' scam?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "These are illegal apps that offer 7-day loans with 40% upfront deduction as 'service fees.' They use blackmail and edited photos to recover money. We provide specialized criminal law defense against these entities."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I file a complaint with the RBI against a loan app?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You can file a complaint on the RBI CMS portal. However, for faster relief against harassment, a police cyber cell complaint combined with a lawyer's notice to the lending NBFC is more effective."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -161,7 +75,7 @@ export default function PaydayLoanSettlementPage() {
                         </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
                         <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-                            Trapped by high-interest loan apps? Stop the harassment, protect your contacts, and settle your debt legally with India's leading cyber-debt experts.
+                            Trapped by high-interest loan apps? Stop the harassment, protect your contacts, and settle your debt legally with legal support.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">

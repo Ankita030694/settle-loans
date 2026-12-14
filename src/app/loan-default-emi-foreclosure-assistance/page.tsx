@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Loan Default EMI Foreclosure Assistance India | Stop Bank Action",
     description: "Get professional legal help for loan default and EMI foreclosure in India. Understand your rights under RBI guidelines, stop SARFAESI possession.",
     alternates: {
@@ -52,108 +53,6 @@ export default function LoanDefaultEMIAsistancePage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-default-emi-foreclosure-assistance#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/loan-default-emi-foreclosure-assistance#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What happens after I miss 3 consecutive EMIs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "After 90 days of non payment, your account is classified as a Non Performing Asset (NPA). Lenders can then initiate recovery actions under the SARFAESI Act for secured loans or file civil suits for unsecured loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank take my house without a court order?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under the SARFAESI Act, banks can take symbolic and physical possession of secured assets without a traditional civil court order, provided they follow the mandatory notice procedures and the borrower doesn't obtain a stay from the DRT."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are my rights against recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You have the right to dignity and privacy. Agents cannot call before 8 AM or after 7 PM, cannot use abusive language, and cannot enter your home without permission. Any harassment should be reported to the bank and the RBI."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is loan restructuring?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Restructuring involves changing the terms of your loan, such as extending the tenure to reduce EMI, providing a temporary moratorium, or adjusting the interest rate to help you manage repayment during financial hardship."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does the RBI provide any relief to loan defaulters?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The RBI mandates banks to have a 'Board Approved Policy' for stressed assets. They also set strict guidelines for fair recovery practices and provide the Banking Ombudsman for grievance redressal."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a Section 13(2) notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is a demand notice sent under the SARFAESI Act giving you 60 days to clear your dues. This is your most critical window to respond legally and prevent the bank from taking possession of your property."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is loan default a criminal offense in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, loan default is primarily a civil matter. However, it can become a criminal case if there is evidence of fraud, cheating, or if a cheque issued for EMI payment bounces (Section 138 of NI Act)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a loan for less than the total outstanding amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, through a One Time Settlement (OTS), you can negotiate with the bank to pay a reduced lump sum to close the account forever. This is common for accounts that have been NPAs for a long duration."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'Reasonable Notice' period?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks must provide adequate time for you to reply to notices. For recovery of assets, a 60 day notice is mandatory under SARFAESI, followed by a 30 day sale notice before auctioning the property."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does a default impact my future borrowing?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A default negatively impacts your CIBIL score. However, once you settle the loan and obtain a 'No Dues Certificate', you can work on rebuilding your credit health over time."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I stop a bank auction at the last minute?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, by filing a Securitization Application (SA) in the DRT and proving procedural lapses by the bank, or by paying the 'Reserve Price' or a substantial part of it, you can seek a stay on the auction."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can SettleLoans assist with foreclosure?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "We provide legal representation in the DRT, draft replies to demand notices, stop agent harassment, and negotiate with the bank's senior management to reach a final settlement or restructuring plan."
-                        }
-                    }
-                ]
             }
         ]
     };

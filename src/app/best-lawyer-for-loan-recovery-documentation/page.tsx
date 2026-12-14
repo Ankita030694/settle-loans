@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lawyer for Loan Recovery Documentation | Help',
   description: 'Expert legal guidance on loan recovery documentation, SARFAESI notices, DRT procedures, and building a robust paper trail for debt recovery in India.',
   alternates: {
@@ -39,27 +40,6 @@ export default function LoanRecoveryDocumentationPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-loan-recovery-documentation" }, "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What are the essential documents for loan recovery in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The core documents include the signed Loan Agreement, Promissory Note, Mortgage Deed (if secured), certified Statement of Accounts under the Bankers' Books Evidence Act, and copies of all legal notices sent to the borrower with proof of service."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How important is the 'Paper Trail' in debt recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A robust paper trail is everything. Without documented proof of fund transfer and persistent follow-ups, civil money recovery suits or DRT filings can be dismissed even if the debt is genuine due to lack of evidence or limitation issues."
-                        }
-                    }
-                ]
             },
             {
                 "@type": "BreadcrumbList",
@@ -485,7 +465,7 @@ export default function LoanRecoveryDocumentationPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
                                             <span className="w-3 h-3 bg-[#DEDEDE] rounded-full mr-4 group-hover:bg-[#1F5EFF] transition-colors flex-shrink-0"></span>
                                             MSME Loan Defense
                                         </Link>

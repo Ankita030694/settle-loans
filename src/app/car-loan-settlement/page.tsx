@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Car Loan Settlement Process in India | SettleLoans",
   description: "Unable to pay your car loan EMI? Settle car loans legally with banks, stop recovery threats, clear NPA dues, and obtain RTO NOC with SettleLoans.",
   alternates: {

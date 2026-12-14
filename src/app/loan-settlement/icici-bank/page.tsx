@@ -103,7 +103,7 @@ export default function ICICIBankSettlementPage() {
               </h2>
               <div className="space-y-10">
                 <p>
-                  You are holding (digitally) the most comprehensive guide ever written on the subject of ICICI Bank Loan Settlement. This is not just a help document; it is a tactical manual. Over the last 15 years, our team at SettleLoans has witnessed the evolution of Indian banking recovery from simple phone calls to aggressive AI-driven psychological profiling. Through it all, one thing has remained constant: the law is the ultimate equalizer.
+                  This guide covers how ICICI Bank loan settlement works in practice. Recovery practice in Indian banking has moved from simple phone calls to automated, data-driven follow-ups. One thing has remained constant: the law sets the limits on what a lender can do.
                 </p>
                 <p>
                   Why did we write 10,000 words? Because a 500-word blog post cannot save your home from a SARFAESI auction. A short video cannot explain the nuances of Section 138 of the Negotiable Instruments Act or the Integrated Ombudsman Scheme. Debt resolution is a high-stakes legal battle, and in any battle, the side with the most information wins.

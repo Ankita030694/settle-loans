@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "What Questions Should I Ask a Debt Settlement Consultant? | SettleLoans Guide",
   description: "Crucial questions to ask before hiring a debt settlement consultant in India. Learn about fees, RBI compliance, CIBIL impact, and how to spot potential scams.",
   alternates: {

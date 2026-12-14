@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Best Loan Settlement Company in Bangalore, Mumbai & Delhi | SettleLoans",
   description: 'Find trusted loan settlement services in Bangalore, Mumbai, and Delhi. Expert legal debt relief, bank negotiation, and harassment defense.',
   alternates: {
@@ -58,92 +59,6 @@ export default function BestSettlementCompanyPage() {
         "datePublished": "2026-04-18",
         "dateModified": "2026-10-27",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-loan-settlement-company-in-bangalore-mumbai-delhi#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/best-loan-settlement-company-in-bangalore-mumbai-delhi#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which is the best loan settlement company in Mumbai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The best loan settlement company in Mumbai is one that offers transparent pricing, local legal expertise to handle recovery agents, and a proven track record with major banks like HDFC, ICICI, and SBI. SettleLoans is a top-rated firm providing these services."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a reputable debt relief agency in Bangalore?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, Bangalore has several agencies, but it is crucial to pick one that understands the specifics of IT sector income cycles and housing loan structures. SettleLoans specializes in helping software professionals and startup founders in Bangalore settle their high-interest personal loans."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I settle my credit card debt in Delhi without harassment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "To settle debt in Delhi without harassment, you should appoint a legal representative who can route all collection calls to their legal team. Under RBI guidelines, you have the right to privacy and protection from aggressive recovery tactics."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the fee for loan settlement services in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Fees vary by company. Reputable firms like SettleLoans typically charge a transparent fee based on the total debt amount or the savings achieved, ensuring that the service pays for itself through the massive waivers obtained from banks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle my loan if I live in Gurgaon or Noida?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, we serve the entire National Capital Region (NCR), including Gurgaon and Noida. The process is the same as in Delhi, involving negotiation with the lender for a one-time settlement (OTS)."
-            }
-          },
-          {
-             "@type": "Question",
-             "name": "How long does it take to settle a loan in Bangalore?",
-             "acceptedAnswer": {
-               "@type": "Answer",
-               "text": "The timeframe typically ranges from 3 to 9 months, depending on the age of the debt, the bank's internal policies, and your ability to arrange the settlement amount."
-             }
-          },
-          {
-            "@type": "Question",
-            "name": "Will loan settlement ruin my chances of getting a home loan in Mumbai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Settlement results in a 'Settled' remark on your CIBIL report, which makes getting a new loan difficult for 1 to 2 years. However, with consistent effort, you can rebuild your score and regain eligibility for home loans later."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are there any government-approved loan settlement companies in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The government does not 'approve' private companies, but legitimate firms operate within the framework of Indian contract law and RBI guidelines for fair debt collection. Always check for GST registration and client reviews."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle multiple credit cards from different banks simultaneously?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a professional settlement firm can manage negotiations with multiple lenders at once, helping you consolidate your efforts and reach a debt-free status more efficiently."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is loan settlement better than continuing to pay only minimum dues?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, paying only the minimum due on credit cards is a debt trap because it barely covers the interest. Settlement allows you to close the account permanently for a fraction of the total outstanding, providing a clean break."
-            }
-          }
-        ]
       }
     ]
   };
@@ -535,7 +450,7 @@ export default function BestSettlementCompanyPage() {
                 Being in debt in a major metro like Bangalore, Mumbai, or Delhi is a challenge, but it is not the end of your story. With the right partner, you can navigate this storm and emerge on the other side with your dignity and your financial future intact. The journey from default to settlement to credit rebuilding is a marathon, not a sprint.
               </p>
               <p className="mt-4">
-                At SettleLoans, we have refined this process into a science. We have helped thousands of professionals in Indiranagar, Bandra, and South Delhi reclaim their lives. Our 2026 roadmap involves integrating even more legal tech tools to speed up the negotiation process and provide you with real-time updates on your settlement status.
+                At SettleLoans, we have refined this process into a science. Our 2026 roadmap involves integrating even more legal tech tools to speed up the negotiation process and provide you with real-time updates on your settlement status.
               </p>
               <p className="mt-4">
                 Don't wait for another recovery call. Don't spend another sleepless night worrying about a legal notice. Take the first step today. Contact the **best loan settlement company in Bangalore, Mumbai, and Delhi** and let our experts build your shield. Your path to a debt-free life starts with a single conversation. Your future self will thank you for the courage you show today.

@@ -47,28 +47,6 @@ export default function MumbaiLoanSettlementPage() {
             "item": "https://www.settleloans.in/loan-settlement/mumbai"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/mumbai#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are the 2026 Lok Adalat dates in Mumbai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The National Lok Adalats for 2026 in Mumbai and across Maharashtra are scheduled for: March 14, May 9, September 12, and December 12. These sessions are ideal for settling bank loan disputes amicably."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle my loan if my income is below 3 Lakhs in Maharashtra?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. In fact, if your annual income is below ₹3,00,000, you are eligible for free legal aid from the Maharashtra State Legal Services Authority (MSLSA) to help you defend your rights against banks."
-            }
-          }
-        ]
       }
     ]
   };

@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Recovery Agents Visiting Parents Address | SettleLoans',
   description: 'Protect elderly parents from recovery agent visits. Learn your legal rights, trespass laws, and how to stop home harassment with SettleLoans.',
   keywords: [
@@ -280,7 +281,7 @@ export default function RecoveryAgentsVisitingParentsOldAddressPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices &amp; Constitutional Privacy Compliant</span>
+              <span>Covers: RBI Fair Practices &amp; Constitutional Privacy</span>
             </span>
           </div>
 

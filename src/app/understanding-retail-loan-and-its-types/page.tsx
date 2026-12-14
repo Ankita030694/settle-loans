@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Understanding Retail Loan and Its Types | Complete Guide",
     description: "Learn the exact retail loan meaning, explore the different types of retail banking loans available, and understand how consumer loans in India affect your rights.",
     alternates: {

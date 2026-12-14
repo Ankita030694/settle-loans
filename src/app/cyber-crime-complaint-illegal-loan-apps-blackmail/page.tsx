@@ -311,7 +311,7 @@ export default function CyberCrimeComplaintIllegalLoanAppsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>BNS 2023, IT Act 2000 &amp; RBI Digital Lending Compliant</span>
+              <span>Covers: BNS 2023, IT Act 2000 &amp; RBI Digital Lending</span>
             </span>
           </div>
 
@@ -968,7 +968,7 @@ export default function CyberCrimeComplaintIllegalLoanAppsPage() {
                   Stop Recovery Harassment
                 </Link>
                 <Link
-                  href="/instant-app-loan-settlement"
+                  href="/app-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Instant App Loan Settlement
@@ -992,7 +992,7 @@ export default function CyberCrimeComplaintIllegalLoanAppsPage() {
                   Recording Agent Calls Evidence
                 </Link>
                 <Link
-                  href="/recovery-agents-calling-relatives-friends"
+                  href="/recovery-agents-calling-family-members-law"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Agents Calling Relatives Protection

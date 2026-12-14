@@ -55,28 +55,6 @@ export default function LoanSettlementRulesIndiaPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-rules-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/loan-settlement-rules-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is the cooling-off period after a loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "According to the RBI's June 2023 framework, a borrower must wait a minimum of 12 months for non-farm credit before being eligible for fresh loans. For fraud or wilful default cases, this period is 5 years."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can banks settle with wilful defaulters?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, the June 2023 RBI framework explicitly allows Regulated Entities to undertake compromise settlements with wilful defaulters and fraud accounts, without prejudice to existing criminal proceedings."
-                        }
-                    }
-                ]
             }
         ]
     };

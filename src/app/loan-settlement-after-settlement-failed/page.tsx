@@ -52,92 +52,6 @@ export default function LoanSettlementFailedPage() {
         "datePublished": "2026-02-05",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-after-settlement-failed#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-after-settlement-failed#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What happens if I miss a payment in a loan settlement agreement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Missing a payment typically voids the One-Time Settlement (OTS) agreement. The lender usually reinstates the original outstanding amount, including all previously waived interest and penalties. Legal proceedings may also resume immediately."
-            }
-          },
-          {
-             "@type": "Question",
-             "name": "Who is IARC and why do they have my loan?",
-             "acceptedAnswer": {
-               "@type": "Answer",
-               "text": "IARC stands for International Asset Reconstruction Company. They are an ARC that buys non-performing assets (NPAs) from banks. If your bank sold your debt, IARC is now your legal creditor and is responsible for recovering the dues."
-             }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I renegotiate after a settlement has already failed?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, it is possible to renegotiate, especially with ARCs like IARC. You will need to show genuine financial hardship and provide a realistic repayment plan. However, the lender may be stricter the second time around."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does a failed settlement lead to a cheque bounce case?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you issued post-dated cheques as part of the settlement and they bounce, the lender can file a criminal case under Section 138 of the Negotiable Instruments Act."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the impact of a failed OTS on my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A failed OTS is extremely damaging. Not only does the original 'default' status remain, but the breach of contract reflects poorly on your creditworthiness, potentially dropping your score by another 50-100 points."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a 'settled' status stay on a credit report?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A settled status typically remains on your CIBIL report for 7 years from the date of settlement or the last payment, significantly affecting future loan approvals."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can IARC take my property if the settlement fails?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For secured loans, ARCs have powers under the SARFAESI Act to seize and sell the collateral after following due process. For unsecured loans, they must obtain a court order or decree for attachment of assets."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it better to restructuring a loan than settling it?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Restructuring (lowering EMIs by increasing tenure) is better for your credit score than settlement, as the account is marked as 'Restructured' rather than 'Settled' or 'Defaulted'."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a third-party agency help if my settlement failed?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, professional debt settlement agencies like SettleLoans can mediate between you and the ARC/bank to find a middle ground and stop harassment while a new agreement is reached."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do first if I realize I cannot pay the settlement amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Immediately contact the lender or the ARC. Proactively explaining your situation before the deadline might allow for a small extension or revision of the terms rather than an outright breach."
-            }
-          }
-        ]
       }
     ]
   };
@@ -482,7 +396,7 @@ export default function LoanSettlementFailedPage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/how-to-manage-loan-with-no-job" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-all">
+                  <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-all">
                     <div className="w-2 h-2 bg-gray-200 rounded-full mr-3 group-hover:bg-[#1F5EFF] group-hover:scale-125 transition-all"></div>
                     Manage Loan with No Job
                   </Link>

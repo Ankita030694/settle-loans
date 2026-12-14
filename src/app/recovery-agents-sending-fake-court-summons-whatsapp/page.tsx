@@ -40,6 +40,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Fake Court Summons on WhatsApp Rules | SettleLoans',
   description: 'Received fake court summons or police notice on WhatsApp from recovery agents? Learn Section 336 BNS forgery laws and action with SettleLoans.',
   keywords: [
@@ -300,7 +301,7 @@ export default function FakeCourtNoticeWhatsAppPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices &amp; High Court Precedent Compliant</span>
+              <span>Covers: RBI Fair Practices &amp; High Court Precedent</span>
             </span>
           </div>
 

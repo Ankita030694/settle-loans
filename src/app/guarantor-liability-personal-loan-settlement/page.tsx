@@ -38,6 +38,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Guarantor & Co-Applicant Liability in Personal Loan Settlement: Section 128 Protections & Full OTS Discharge',
   description: 'Worried about guarantor liability in personal loan default? Understand Section 128 Indian Contract Act co-extensive liability.',
   keywords: [
@@ -309,7 +310,7 @@ export default function GuarantorLiabilityPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; Indian Contract Act Compliant</span>
+              <span>Covers: RBI &amp; Indian Contract Act</span>
             </span>
           </div>
 

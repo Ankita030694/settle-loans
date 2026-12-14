@@ -52,92 +52,6 @@ export default function P2PCryptoScamUnfreezePage() {
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/p2p-crypto-scam-unfreeze-bank-account#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/p2p-crypto-scam-unfreeze-bank-account#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why is my bank account frozen after a P2P crypto sell trade?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your account is likely frozen because the buyer who sent you money was involving 'dirty money' from a cybercrime victim. The victim filed a complaint on the 1930 portal, and the Cyber Cell tracked the money to your account, resulting in a lien or freeze under Section 106 of the BNSS."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Section 106 of the BNSS in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Section 106 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) replaces Section 102 of the CrPC. It empowers police officers to seize or freeze property (including bank accounts) found under circumstances which create suspicion of the commission of any offence or fraud."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I unfreeze my bank account without visiting the Cyber Police Station?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, in many cases, you can submit a written representation with all supporting evidence (P2P screenshots, bank statements, KYC) via email or registered post to the Investigating Officer (IO). If they are satisfied with your innocent buyer status, they may issue an NOC to the bank remotely."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does it take for a Cyber Cell to unfreeze a bank account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The process varies by state. Typically, it takes 15 to 45 days if you provide all the required documents promptly and the IO moves the application through the internal hierarchy. If you go through the Magistrate court, it might take 30 to 60 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents are required to prove innocence in a P2P crypto scam?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You need the transaction ID from the crypto platform (like Binance), screenshots of the P2P order, a Copy of your PAN and Aadhaar, 6 months of bank statements, and a notarized affidavit explaining the legitimate nature of the trade."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can the bank freeze the entire account for a small disputed amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Legally, only the disputed amount should be marked as a lien. However, most banks perform a full freeze due to technical limitations or abundance of caution. You have a legal right to approach the High Court to demand that only the disputed amount be frozen, allowing access to the rest of your funds."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the 1930 portal complaint?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "1930 is the National Cyber Crime Helpline. When a victim loses money to a scam, they report it here. The portal automatically alerts the bank to freeze the trail of funds, which often leads to innocent P2P traders' accounts being flagged."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Section 503 of the BNSS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Section 503 of the BNSS (formerly Section 457 CrPC) allows you to file an application before a Magistrate for the release of seized property. You can use this to request a court order to unfreeze your bank account if the police are not cooperating."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are P2P transactions illegal in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "P2P transactions themselves are not illegal. However, crypto trading in India is unregulated and involves high risk. You must pay relevant taxes (TDS and 30% tax on gains) to stay compliant with the Income Tax Department."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I avoid getting my account frozen while trading P2P crypto?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Only trade with 'Verified Merchants' who have high completion rates and long history. Avoid transfers from third parties (the bank account name must match the platform user name). Keep detailed logs of every trade and never release crypto until money is fully cleared in your account."
-            }
-          }
-        ]
       }
     ]
   };
@@ -569,7 +483,7 @@ export default function P2PCryptoScamUnfreezePage() {
               <div className="bg-white rounded-2xl border border-[#DEDEDE] shadow-sm p-6">
                 <div className="text-sm font-bold uppercase tracking-wider text-[#2E2E2E] mb-4">Related Guides</div>
                 <nav className="flex flex-col gap-3">
-                  <Link href="/how-to-avoid-debt-settlement-scams-in-india" className="text-sm text-blue-600 hover:underline">How to Avoid Financial Scams</Link>
+                  <Link href="/how-to-avoid-loan-settlement-scams" className="text-sm text-blue-600 hover:underline">How to Avoid Financial Scams</Link>
                   <Link href="/digital-online-cyber-loan-disputes" className="text-sm text-blue-600 hover:underline">Cyber Loan Dispute Guide</Link>
                   <Link href="/loan-default-recovery-freeze-defense" className="text-sm text-blue-600 hover:underline">Recovery Freeze Defense</Link>
                   <Link href="/rbi-rules-for-recovery-agents" className="text-sm text-blue-600 hover:underline">RBI Rules for Agents</Link>

@@ -52,53 +52,6 @@ export default function LoanDefaultJailPage() {
                 "datePublished": "2026-03-10",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default-in-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/can-i-go-to-jail-for-loan-default-in-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is loan default a criminal offense in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, simple loan default is a civil dispute, not a criminal offense. You cannot be sent to jail for simply being unable to repay a loan due to financial hardship."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "In what cases can I go to jail for debt?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Jail time can only occur if there is criminal intent, such as: 1. Cheque bounce (Section 138 NI Act), 2. Fraudulent documentation, 3. Willful default where you have the money but refuse to pay, or 4. Contempt of court orders."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can recovery agents arrest me?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely not. Recovery agents have zero legal authority to arrest or detain anyone. Only the police can make an arrest, and that too only with a valid warrant in criminal cases."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What should I do if a bank threatens me with jail?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Stay calm and record the conversation. Threats of jail for a civil loan are illegal. You can report this to the bank's grievance cell, the RBI Ombudsman, or file a police complaint for criminal intimidation."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does Section 138 of the NI Act apply to personal loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, if you have issued a post-dated cheque for repayment and it bounces, the bank can file a case under Section 138. This is the most common reason for legal trouble in loan defaults."
-                        }
-                    }
-                    // More FAQs will be added in the content body
-                ]
             }
         ]
     };
@@ -297,7 +250,7 @@ export default function LoanDefaultJailPage() {
                                     <ul className="space-y-2 text-sm text-gray-600">
                                         <li>• <strong>Tele-MANAS:</strong> 24/7 free mental health support (Government of India)</li>
                                         <li>• <strong>Vandrevala Foundation:</strong> 9999 666 555 (Confidential Support)</li>
-                                        <li>• <strong>SettleLoans Community:</strong> Join thousands of others who are successfully navigating debt.</li>
+                                        <li>• <strong>SettleLoans Community:</strong> Talk to our team about your options.</li>
                                     </ul>
                                 </div>
                             </div>

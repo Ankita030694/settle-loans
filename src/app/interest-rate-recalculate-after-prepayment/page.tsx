@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Interest Rate Recalculate After Prepayment: How It Works",
   description: "Learn how interest is calculated after part payment, the loan recalculation formula, and how to maximize your part payment interest savings.",
   alternates: {

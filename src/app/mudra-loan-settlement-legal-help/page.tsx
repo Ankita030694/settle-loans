@@ -52,92 +52,6 @@ export default function MudraLoanSettlementPage() {
                 "datePublished": "2026-03-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/mudra-loan-settlement-legal-help#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/mudra-loan-settlement-legal-help#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is it possible to settle a Mudra loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, Mudra loans (PMMY) can be settled through One-Time Settlement (OTS) schemes or through individual negotiations with the lending bank, especially if the account has been classified as a Non-Performing Asset (NPA)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can the bank seize my home for a Mudra loan default?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Mudra loans are generally collateral-free. However, if the loan was part of a larger credit facility where property was pledged, or if the bank moves through a court decree, assets can be targeted. Direct seizure is rare for pure Shishu/Kishor loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the Shishu, Kishor, and Tarun limit in Mudra?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Shishu: Up to ₹50,000; Kishor: ₹50,001 to ₹5 Lakhs; Tarun: ₹5 Lakhs up to ₹10 Lakhs (now extended up to ₹20 Lakhs in TarunPlus)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do Mudra loans have a subsidy or waiver?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Mudra loans do not have a direct 'waiver' by default. However, some categories (like Shishu) have seen interest subvention schemes. 'Settlement' is different from a 'waiver' as it requires negotiation."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does Mudra loan default affect my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A default will lead to a 'Written-off' or 'NPA' status on your CIBIL report, drastically reducing your score and making it almost impossible to get future business or personal credit."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What legal action can a bank take for Mudra loan default?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks can file civil suits, approach the Debt Recovery Tribunal (for larger amounts), or issue notices under Section 138 (if checks bounced) or Section 25 (if ECS/NACH failed)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are recovery agents allowed to visit my home for Mudra loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While they can visit, they must follow RBI's Fair Practices Code. They cannot use brute force, harassment, or visit at odd hours. Any violation is a legal ground for a complaint."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the One-Time Settlement (OTS) scheme for Mudra?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "OTS is a scheme where the bank agrees to accept a portion of the total dues (often the principal amount) and waives the remaining interest and penalties to close the account forever."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I apply for a fresh Mudra loan after settling an old one?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is difficult. A 'Settled' status on your credit report is a red flag. However, after a cooling period of 2-3 years and score improvement, you may regain eligibility."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can a lawyer help in Mudra loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A lawyer can audit your loan documents, handle bank communications to prevent harassment, negotiate a lower settlement amount, and ensure you get a valid No Dues Certificate (NDC)."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -493,7 +407,7 @@ export default function MudraLoanSettlementPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                                             MSME Legal Experts
                                         </Link>

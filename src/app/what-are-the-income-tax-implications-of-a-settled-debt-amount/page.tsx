@@ -52,92 +52,6 @@ export default function TaxImplicationsPage() {
         "datePublished": "2026-03-19",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-income-tax-implications-of-a-settled-debt-amount#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/what-are-the-income-tax-implications-of-a-settled-debt-amount#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is a loan waiver from a bank taxable for a salaried person?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Generally, no. For a salaried individual, a personal loan waiver for personal use (like medical or travel) is considered a capital receipt and does not form part of taxable income under the Indian Income Tax Act."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is Section 41(1) of the Income Tax Act?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "This section states that if you previously claimed a tax deduction for a business liability and that liability is later waived or remitted, the waiver amount is treated as taxable business income in the year it occurs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Did the Finance Act 2023 change the rules for loan waivers in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, it amended Section 28(iv) to explicitly include benefits received in cash. Now, any business-related loan waiver, even for capital assets, is likely taxable as business income effective from Assessment Year 2024-25."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need to pay TDS on my loan settlement amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. While Section 194R requires TDS on business benefits, the CBDT has specifically exempted one-time settlements (OTS) and loan waivers offered by banks and specified financial institutions from this requirement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the Income Tax Department know about my loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Banks report high-value transactions and debt waivers through the Annual Information Statement (AIS) and the Insight Portal, making them visible to the tax authorities."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a credit card settlement lead to an income tax notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It can, especially for high settlement amounts. The tax department may use it as a trigger to verify if your lifestyle matches your reported income or attempt to classify the waiver as 'income from other sources'."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the waiver of interest taxable differently from the principal?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For businesses, both are generally taxable if the interest was previously claimed as an expense. For individuals on personal loans, the interest waiver is usually treated as a non-taxable capital receipt."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if I get a tax notice regarding a settled loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You should consult a professional firm like amalegalsolutions.com immediately. They can help draft a response backed by legal precedents and documentation showing the capital nature of the receipt."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does GST apply to loan settlement waivers in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, a loan waiver is not considered a 'supply of service' under the GST Act and therefore does not attract any GST liability for the borrower or the bank."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are there any tax exemptions for MSMEs during debt settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There are no direct exemptions, but MSMEs can set off the deemed income from a waiver against their current year or brought-forward business losses, effectively reducing the actual tax outgo."
-            }
-          }
-        ]
       }
     ]
   };
@@ -521,7 +435,7 @@ export default function TaxImplicationsPage() {
                 <ul className="space-y-4">
                   <li><Link href="/loan-settlement-process-in-india" className="text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">• Loan Settlement Process</Link></li>
                   <li><Link href="/best-apps-for-managing-and-settling-unsecured-loans" className="text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">• Debt Management Apps</Link></li>
-                  <li><Link href="/how-to-avoid-debt-settlement-scams-in-india" className="text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">• Avoiding Settlement Scams</Link></li>
+                  <li><Link href="/how-to-avoid-loan-settlement-scams" className="text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">• Avoiding Settlement Scams</Link></li>
                   <li><Link href="/compare-debt-settlement-fees-and-success-rate" className="text-sm font-medium text-gray-600 hover:text-[#1F5EFF] transition-colors">• Compare Settlement Fees</Link></li>
                 </ul>
               </div>

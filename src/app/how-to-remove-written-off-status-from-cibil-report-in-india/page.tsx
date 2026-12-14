@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How to Remove a 'Written-Off' Status from Your CIBIL Report",
   description: "Bank wrote off your personal loan? Discover the severe consequences of a written-off status and learn exactly how to convert written-off to closed CIBIL status.",
   alternates: {

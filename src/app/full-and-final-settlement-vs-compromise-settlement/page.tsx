@@ -34,6 +34,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Full and Final Settlement vs Compromise Settlement: Complete Guide (2026)',
   description: 'Understand the key differences between full loan closure, compromise settlement (OTS), and loan write-offs under RBI guidelines.',
   keywords: [
@@ -305,7 +306,7 @@ export default function FullAndFinalVsCompromiseSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Directions &amp; ICA 1872 Compliant</span>
+              <span>Covers: RBI Master Directions &amp; ICA 1872</span>
             </span>
           </div>
 
@@ -914,7 +915,7 @@ export default function FullAndFinalVsCompromiseSettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI June 2023 OTS Framework Compliant</span>
+                  <span>Covers: RBI June 2023 OTS Framework</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

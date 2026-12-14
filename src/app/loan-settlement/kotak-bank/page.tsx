@@ -58,28 +58,6 @@ export default function KotakBankSettlementPage() {
         "datePublished": "2026-02-14",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/kotak-bank#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/kotak-bank#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is Kotak Bank loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is a One Time Settlement (OTS) where Kotak Mahindra Bank agrees to waive a portion of your debt due to financial hardship, allowing you to close the account for a lower amount."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Kotak Bank offer OTS for credit cards?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, Kotak Bank offers OTS for credit cards, especially after the account has been defaulted for 90+ days or classified as an NPA."
-            }
-          }
-        ]
       }
     ]
   };

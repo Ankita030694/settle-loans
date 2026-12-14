@@ -38,6 +38,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Instant Loan App Harassment Se Kaise Bache: Emergency Cyber Shield',
   description: 'Instant loan app harassment se kaise bache? Defend against 7-day Chinese loan apps, morphed photo threats, contact list calling, cybercrime.',
   keywords: [
@@ -1083,7 +1084,7 @@ export default function InstantLoanAppHarassmentSeKaiseBachePage() {
               <div className="space-y-2.5 text-xs">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>100% Legal &amp; Cyber Compliant:</strong> Representation under Bharatiya Nyaya Sanhita, IT Act &amp; RBI Rules.</span>
+                  <span><strong>Legal basis:</strong> Representation under Bharatiya Nyaya Sanhita, IT Act &amp; RBI Rules.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />

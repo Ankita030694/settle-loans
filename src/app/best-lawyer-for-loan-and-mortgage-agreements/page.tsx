@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lawyer for Loan & Mortgage Agreements | India',
   description: 'Professional legal drafting and review of loan and mortgage agreements in India. Ensure compliance with Transfer of Property Act, Stamp Act, and...',
   alternates: {
@@ -58,28 +59,6 @@ export default function LoanMortgageAgreementsPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-and-mortgage-agreements#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-and-mortgage-agreements#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between an equitable mortgage and a simple mortgage?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "An equitable mortgage involves the deposit of title deeds with the lender, while a simple mortgage is a formal deed that requires registration and does not necessarily involve handing over the physical deeds."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is registration compulsory for all mortgage agreements in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under Section 17 of the Registration Act, instruments that create or transfer an interest in immovable property valued over Rs. 100 must be registered. This applies to most mortgage deeds."
-                        }
-                    }
-                ]
             }
         ]
     };

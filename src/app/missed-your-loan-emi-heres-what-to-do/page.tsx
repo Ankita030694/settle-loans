@@ -52,92 +52,6 @@ export default function MissedEMIPage() {
         "datePublished": "2026-02-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/missed-your-loan-emi-heres-what-to-do#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/missed-your-loan-emi-heres-what-to-do#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How long is the grace period for a missed EMI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most banks in India offer a small grace period of 3 to 5 days. However, this is not a legal right, and late payment fees or penal interest might still apply from the very first day. It is always best to check your specific loan agreement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does missing one EMI ruin my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Missing a single EMI will not 'ruin' your score permanently, but it will cause an immediate drop of 50 to 70 points. If you pay within 30 days, the damage is minimal. Beyond 30 days, it is reported as a delay (DPD), which has a more significant negative impact."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are bounce charges and penal interest?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Bounce charges (ECS/NACH bounce) occur when your bank account has insufficient funds, typically ranging from ₹250 to ₹500 per attempt. Penal interest is an additional interest (usually 2% per month) charged on the overdue amount, not the whole loan."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I be arrested for missing a loan EMI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Non-payment of a loan is a civil matter, not a criminal one. You cannot be arrested just for being unable to pay. However, if your cheque bounces or your ECS mandate fails, the bank can file a case under Section 138 of the Negotiable Instruments Act, which is a criminal offense."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if I cannot pay the EMI due to job loss?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Immediately inform your bank and provide your termination letter. You can request a 'moratorium' or EMI holiday for 3 to 6 months. Most banks are willing to help genuine borrowers with a good past repayment history."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I request for EMI restructuring?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can request loan restructuring. This involves extending the loan tenure to reduce the monthly EMI amount. While this increases the total interest cost, it makes the monthly payments more manageable."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I stop recovery agent harassment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "RBI guidelines strictly prohibit harassment. Agents cannot call before 8 AM or after 7 PM, cannot use abusive language, and cannot contact your friends or relatives. You can file a formal complaint with the bank's Nodal Officer or the RBI Ombudsman."
-            }
-          },
-          {
-             "@type": "Question",
-             "name": "Is it better to take another loan to pay an EMI?",
-             "acceptedAnswer": {
-               "@type": "Answer",
-               "text": "No, this is a debt trap. Taking a new loan to pay an existing one only increases your total debt burden. It is better to liquidate assets, borrow from family at zero interest, or talk to the bank for a settlement."
-             }
-          },
-          {
-            "@type": "Question",
-            "name": "What is an NPA in loan terms?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A loan account is classified as a Non-Performing Asset (NPA) when payments are overdue for more than 90 days. At this stage, the bank loses hope of regular recovery and may initiate legal or settlement processes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the bank seize my house for a missed personal loan EMI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Personal loans are usually unsecured, meaning there is no collateral. The bank cannot directly seize your house or car. However, they can obtain a court order to attach your assets or salary if the matter goes to litigation."
-            }
-          }
-        ]
       }
     ]
   };
@@ -608,7 +522,7 @@ export default function MissedEMIPage() {
                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-2xl hover:scale-105 transition-all shadow-lg text-xl">
                       Protect My Rights
                     </Link>
-                    <p className="mt-6 text-xs text-gray-400 font-bold uppercase tracking-widest"> 100% Legal & Ethical</p>
+                    <p className="mt-6 text-xs text-gray-400 font-bold uppercase tracking-widest"> Private consultation</p>
                   </div>
                 </div>
 

@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Recovery Agent Calling From Police Station: Legal Rights, Fake Notice Verification & Anti-Extortion Guide (2026)',
   description: 'Received a fake police call or Crime Branch notice from a loan recovery agent? Learn your legal protections, how to verify FIR status.',
   keywords: [
@@ -313,7 +314,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Supreme Court &amp; RBI Master Direction Compliant</span>
+              <span>Covers: Supreme Court &amp; RBI Master Direction</span>
             </span>
           </div>
 
@@ -1051,7 +1052,7 @@ export default function PoliceStationCallForLoanDefaultPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>Supreme Court Precedent Compliant</span>
+                  <span>Covers: Supreme Court Precedent</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

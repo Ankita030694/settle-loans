@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Find Certified Financial Planners for Debt Restructuring & Settlement in India",
   description: "Locate Certified Financial Planners (CFPs) specializing in debt restructuring and loan settlement in India. Get expert advice on managing debt.",
   alternates: {
@@ -269,7 +270,7 @@ export default function CFPDebtPlanningPage() {
                 </div>
               </div>
               <p className="text-lg leading-relaxed mb-6">
-                This audit allows us to create a "Hardship Profile" that banks cannot ignore. When we present your case, we are not asking for a favor; we are presenting a mathematical reality that proves a restructuring is the most logical path for the bank to recover its funds. This data-driven approach is why our success rates in settlement negotiations remain among the highest in the country.
+                This audit allows us to create a "Hardship Profile" that banks cannot ignore. When we present your case, we are not asking for a favor; we are presenting a mathematical reality that proves a restructuring is the most logical path for the bank to recover its funds.
               </p>
             </section>
 

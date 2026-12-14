@@ -42,20 +42,6 @@ export default function TenCroreLoanSettlementPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/10-crore-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/10-crore-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is Large Credit Exposure (LCE) in 10 Crore settlements?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "LCE refers to debt that equals or exceeds 10% of a bank's capital base. At 10 Crore, you are often managed by the Stressed Asset Resolution Branch (SARB) under Head Office monitoring."
-                        }
-                    }
-                ]
             }
         ]
     };

@@ -34,6 +34,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Ring App (PayWithRing) Loan Default & Settlement: Stop Calling & OTS Guide (2026)',
   description:
     'Trapped in Ring app (PayWithRing) revolving debt? Learn how to stop automated calling bots, halt NACH bounce penalties, invoke RBI Digital Lending.',
@@ -382,7 +383,7 @@ export default function RingAppLoanDefaultSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending Guidelines Compliant</span>
+              <span>Covers: RBI Digital Lending Guidelines</span>
             </span>
           </div>
 

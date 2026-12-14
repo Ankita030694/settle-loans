@@ -52,92 +52,6 @@ export default function RecoveryAgentCallingReferencesPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/recovery-agent-calling-references#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/recovery-agent-calling-references#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent call the references I provided during the loan application?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Strictly no. According to RBI guidelines updated in 2022 and 2026, recovery agents are prohibited from contacting any third party, including friends, family, and references, to discuss a debt or put pressure on the borrower. They can only contact the borrower or the guarantor."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is calling references considered harassment under RBI rules?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, contacting references to discuss a borrower's default is a clear violation of privacy and a form of harassment. RBI's Fair Practice Code explicitly forbids shaming or intimidating borrowers through third parties."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should my references say if they receive a call from a recovery agent?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your references should state that they are not party to the loan agreement and that contacting them is a violation of RBI norms. They should record the call, note the agent's name and organization, and refuse to provide any information about you."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I file a police complaint if recovery agents call my references?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. If the calls involve abuse, threats, or defamation, you can file an FIR for criminal intimidation and harassment. You should also file a formal complaint with the bank's Nodal Officer and the RBI Ombudsman."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do recovery agents get the numbers of my references?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Agents typically get these numbers from the loan application form you signed. In some cases, digital lending apps illegally scrape your contact list from your phone, which is a severe violation of data privacy laws."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the permissible timings for recovery calls?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Recovery agents can only call or visit between 8:00 AM and 7:00 PM. Any contact outside these hours, even to the borrower directly, is considered harassment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent visit my reference's house?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Visiting a reference's house is an illegal act of trespass and privacy violation. Agents have no legal right to approach anyone other than the borrower or guarantor at their registered addresses."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does SettleLoans help stop calls to references?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, our first priority is to stop harassment. We send formal legal notices to the bank and recovery agencies, reminding them of RBI's strict prohibitions on third-party contact. This usually stops illegal calls immediately."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will settling my loan stop future calls to references?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Once a settlement is reached and the NOC is issued, the recovery process ends entirely. The bank is legally required to update your record and stop all collection activities."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is contacting an employer the same as calling a reference?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, and it is even more serious. Calling your workplace or boss is a form of defamation and intent to cause professional harm. This is strictly illegal and can lead to severe penalties for the bank."
-            }
-          }
-        ]
       }
     ]
   };
@@ -547,7 +461,7 @@ export default function RecoveryAgentCallingReferencesPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Refuse to be Shamed</h3>
-                  <p className="opacity-90 text-sm">Join thousands of Indians who have reclaimed their dignity with SettleLoans.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">
@@ -589,7 +503,7 @@ export default function RecoveryAgentCallingReferencesPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/recovery-agents-calling-family-members" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/recovery-agents-calling-family-members-law" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Calling Family Members
                     </Link>

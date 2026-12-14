@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Hero FinCorp Loan Settlement Guide | SettleLoans',
   description: 'Learn how to settle Hero FinCorp personal loans legally. Stop agent harassment and negotiate formal OTS debt compromise with SettleLoans.',
   keywords: [
@@ -357,7 +358,7 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI NBFC Master Direction Compliant</span>
+              <span>Covers: RBI NBFC Master Direction</span>
             </span>
           </div>
 
@@ -936,10 +937,10 @@ export default function HeroFincorpPersonalLoanSettlementPage() {
                 <Link href="/bank-one-time-settlement-ots-policy" className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition border border-slate-200">
                   Bank OTS Policy
                 </Link>
-                <Link href="/personal-loan-settlement-letter-format" className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition border border-slate-200">
+                <Link href="/loan-settlement-letter-format-noc-format" className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition border border-slate-200">
                   Settlement Letter Format
                 </Link>
-                <Link href="/personal-loan-settlement-percentage" className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition border border-slate-200">
+                <Link href="/what-percentage-do-banks-accept-in-loan-settlement" className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition border border-slate-200">
                   Settlement Percentage
                 </Link>
                 <Link href="/unsecured-business-loan-settlement" className="py-1.5 px-3 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition border border-slate-200">

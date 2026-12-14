@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Legal Help for Loan Settlement in India | Guide',
   description: 'Struggling with debt? Get legal help for loan settlement in India. Learn borrower rights, RBI rules, and how lawyers negotiate OTS waivers.',
   alternates: {
@@ -55,116 +56,6 @@ export default function LegalHelpForLoanSettlementPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-help-for-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/legal-help-for-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer help me get a lower loan settlement amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a specialized loan settlement lawyer understands bank internal policies and RBI mandates. They can highlight your genuine financial hardship and push for a 40-70% waiver on the total outstanding amount."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are my rights against recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under RBI's Fair Practice Code, recovery agents cannot use abusive language, threats, or physical force. They must only call between 7 AM and 7 PM and must show valid ID cards during visits."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is loan settlement legal in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. Loan settlement (OTS) is a formal banking procedure where the lender agrees to accept a reduced amount to close the account. It is recognized by the RBI as a tool to manage NPAs."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does a lawyer protect me from SARFAESI Act notices?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lawyers can file a reply to the Section 13(2) notice within 60 days, raising technical errors or procedural lapses, which can delay property possession and provide time for negotiation."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does legal help affect the final settlement cost?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While there are legal fees, a lawyer often saves you much more by securing a higher waiver and avoiding hidden charges or predatory interest math that banks might otherwise impose."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a loan that is in Lok Adalat?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, Lok Adalat is one of the best places for settlement. It provides a platform for mutually agreed closure, and the 'award' of Lok Adalat is legally binding with no appeal, ensuring finality."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of a No Dues Certificate?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The No Dues Certificate (NDC) is the most critical document post-settlement. It proves that you have discharged your entire liability and prevents the bank from ever claiming the 'waived' amount in the future."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if the bank refuses my settlement offer?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If a bank refuses, a lawyer can review their board-approved settlement policy. Banks cannot arbitrarily deny settlement if you fit the criteria of genuine financial distress."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer help with credit score repair after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A lawyer can't 'remove' a settled status, but they can ensure that once the settlement is paid, the bank updates CIBIL within 30 days. This allows you to start the 7-year rehabilitation process immediately."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it better to settle as an individual or through a debt company?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Legal representation is often superior because lawyers have a duty to the court and the law, providing a layer of security and professional ethics that commercial debt companies might lack."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of a 'Consent Decree' in settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A Consent Decree is a court-approved settlement. It is the strongest legal protection as it has the same force as a final judgment, meaning the bank can never reopen the case."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer handle settlements for multiple loans together?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, this is called 'Consolidated Debt Negotiation'. A lawyer can approach multiple creditors simultaneously to create a holistic repayment and settlement plan."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What if the bank files a criminal case during negotiation?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A lawyer can file for 'Anticipatory' or 'Regular Bail' and then move the court for 'Quashing' or 'Compounding' of the offense once the settlement is paid."
-                        }
-                    }
-                ]
             }
         ]
     };

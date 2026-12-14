@@ -43,62 +43,6 @@ export default function KisetsuSaisonSettlementPage() {
         "datePublished": "2026-02-16",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/kisetsu-saison-finance#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/kisetsu-saison-finance#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is Kisetsu Saison Finance India?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Kisetsu Saison Finance India, also known as Credit Saison India, is a leading Japanese NBFC providing various digital lending products including personal and business loans." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a loan from a Kisetsu Saison partner app?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, regardless of whether the loan was taken directly or through a partner app, Kisetsu Saison is the primary lender and we can negotiate a settlement with them." }
-          },
-          {
-            "@type": "Question",
-            "name": "How much waiver does Kisetsu Saison offer in OTS?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Depending on the duration of default and financial hardship, waivers can range from 30% to 70% of the total outstanding amount." }
-          },
-          {
-             "@type": "Question",
-             "name": "How to stop harassment from Kisetsu Saison recovery agents?",
-             "acceptedAnswer": { "@type": "Answer", "text": "By appointing SettleLoans as your legal representative, we issue a formal notice to the lender to route all communications through us, effectively stopping harassment." }
-          },
-          {
-            "@type": "Question",
-            "name": "Is Kisetsu Saison registered with RBI?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, Kisetsu Saison Finance India is a systemically important non-deposit taking NBFC registered with the RBI." }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need a lawyer to settle with Kisetsu Saison?",
-            "acceptedAnswer": { "@type": "Answer", "text": "While not mandatory, having legal experts like SettleLoans ensures your rights are protected and you get the best possible discount from their credit committee." }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens to my CIBIL after Kisetsu settlement?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The account is marked as 'Settled'. While this initially flags your score, it is a critical step to stop further interest accumulation and begin credit repair." }
-          },
-          {
-            "@type": "Question",
-            "name": "Can Kisetsu Saison file a case for personal loan default?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Like all lenders, they have the right to civil recovery suits. Settlement is the preferred proactive way to resolve the debt and avoid litigation." }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does the Credit Saison settlement take?",
-            "acceptedAnswer": { "@type": "Answer", "text": "A standard negotiation cycle typically takes between 4 to 10 weeks to reach a final agreed OTS letter." }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents are required for Kisetsu OTS?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Proof of financial hardship (income loss, medical bills), bank statements, and ID proofs are essential for the bank's waiver approval process." }
-          }
-        ]
       }
     ]
   };

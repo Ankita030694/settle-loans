@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Is It Legal to Record Phone Calls of Bank Recovery Agents in India?",
   description: "Learn if recording recovery agent calls is legal in India. Discover how to use call recording as proof in DRT to prove bank harassment and stop abuse.",
   alternates: {

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Loan EMI Settlement Lawyer in India | Expert Debt Relief Lawyer",
     description: "Looking for the best loan EMI settlement lawyer in India? Get expert legal help for personal loan EMI settlement, business debt negotiation.",
     alternates: {
@@ -52,92 +53,6 @@ export default function LoanEMISettlementLawyerPage() {
                 "datePublished": "2026-03-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-loan-emi-settlement-lawyer#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-loan-emi-settlement-lawyer#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Why do I need a lawyer for EMI settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A lawyer provides legal protection from harassment, understands complex RBI guidelines, and possesses the negotiation skills to get you a better deal than you could get on your own. They move the dispute from a collection issue to a legal one."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer stop bank recovery agents from visiting my home?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Once a lawyer issues a formal 'Cease and Desist' notice or a notice of representation, recovery agents are legally required to stop direct contact. Any further harassment can be met with police complaints and legal action for contempt of RBI guidelines."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the best time to hire a settlement lawyer?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The ideal time is when you have missed 2 to 3 EMIs and your loan is approaching NPA status. Early intervention allows the lawyer to negotiate restructuring or a settlement before the bank initiates aggressive legal proceedings like SARFAESI or DRT cases."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How much waiver can a lawyer get on my total loan amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Waivers typically range from 30% to 70% of the total outstanding amount, including interest and penalties. The exact percentage depends on your financial hardship, the type of loan (unsecured vs. secured), and the bank's internal policies."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is an EMI settlement legal in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, 'Compromise Settlement' or 'One Time Settlement' (OTS) is a recognized legal way to resolve stressed assets in the Indian banking system, often encouraged by the RBI to clean up bank balance sheets."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will a settlement lawyer help with my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A lawyer's primary role is to settle the debt and stop legal harassment. They also ensure the bank issues a No Dues Certificate and correctly reports the status as 'Settled' to credit bureaus, which is the first step toward eventually rebuilding your score."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I be jailed for defaulting on an EMI?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, loan default is a civil matter. You cannot be jailed for simple inability to pay. However, if you have committed fraud or if your cheques (Section 138) have bounced, criminal proceedings can be initiated, which a lawyer can help defend."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between a lawyer and a settlement agency?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lawyers offer 'Attorney-Client Privilege' (confidentiality), can represent you in court, and have the legal standing to issue formal notices. Agencies are often just consultants who lack the legal power to stop court proceedings or handle police matters."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a lawyer handle multiple loans simultaneously?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a specialized settlement lawyer can handle all your credit card, personal loan, and business loan EMIs together, creating a holistic debt management strategy and preventing you from being overwhelmed by multiple creditors."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I choose the 'best' lawyer for EMI settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Look for experience specifically in banking law, a track record of successful settlements, transparent fee structures, and the ability to provide both legal defense and strategic negotiation. SettleLoans is recognized as a leader in this niche."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -302,7 +217,7 @@ export default function LoanEMISettlementLawyerPage() {
                                 The most painful part of an EMI default is not the money-it's the harassment. Recovery agents calling every 30 minutes, visiting your workplace, or shaming you in front of your family is a gross violation of your human rights. The RBI's 'Fair Practices Code' for lenders and the 'Customer Protection' guidelines are very clear: banks cannot use threats, verbal abuse, or harassment to recover debt.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                Once you hire SettleLoans, we issue a formal 'Notice of Representation.' This informs the bank and its agents that all future communication must be through our legal office. If they continue to harass you after this, we help you file police FIRs and escalate the matter to the RBI Ombudsman. In 95% of our cases, direct harassment stops within 48 hours of our intervention.
+                                Once you hire SettleLoans, we issue a formal 'Notice of Representation.' This informs the bank and its agents that all future communication must be through our legal office. If they continue to harass you after this, we help you file police FIRs and escalate the matter to the RBI Ombudsman.
                             </p>
                         </section>
 
@@ -405,7 +320,7 @@ export default function LoanEMISettlementLawyerPage() {
                                     <li className="flex items-center gap-2">✓ Proven track record with 10,000+ successful settlements.</li>
                                     <li className="flex items-center gap-2">✓ 24/7 Harassment Defense Hotline for our clients.</li>
                                     <li className="flex items-center gap-2">✓ Transparent, results-oriented fee structure.</li>
-                                    <li className="flex items-center gap-2">✓ 100% Legal & RBI-Complaint methodologies.</li>
+                                    <li className="flex items-center gap-2">✓ Negotiation within the lender's own settlement policy.</li>
                                 </ul>
                             </div>
                         </section>
@@ -461,7 +376,7 @@ export default function LoanEMISettlementLawyerPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                                     <h3 className="text-2xl font-black mb-2">Claim Your Freedom</h3>
-                                    <p className="opacity-90 text-sm">Join the thousands of Indians who have escaped the debt trap with our legal help.</p>
+                                    <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                                 </div>
                                 <div className="p-8 text-center text-[#DEDEDE]">
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

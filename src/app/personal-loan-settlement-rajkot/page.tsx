@@ -314,7 +314,7 @@ export default function PersonalLoanSettlementRajkotPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices &amp; MSME Statutory Shield Compliant</span>
+              <span>Covers: RBI Fair Practices &amp; MSME Statutory Shield</span>
             </span>
           </div>
 

@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Best Lawyer for Business Loan Settlement India',
   description: 'Expert legal representation for business loan settlements. MSME debt restructuring, SARFAESI commercial property defense, and NPA resolution.',
   alternates: {
@@ -58,28 +59,6 @@ export default function BusinessLoanSettlementPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-business-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-business-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a business settle a loan for less than the principal?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, through a One-Time Settlement (OTS) policy, businesses can settle for a reduced amount, especially if the bank realizes that the cost of prolonged litigation in the DRT outweighs the immediate recovery."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of the MSME Act in debt recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The MSME Act provides special protections, including mandatory restructuring consultations before an account is declared NPA, which can be used as a primary defense against recovery actions."
-                        }
-                    }
-                ]
             }
         ]
     };

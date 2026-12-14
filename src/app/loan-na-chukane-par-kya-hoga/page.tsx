@@ -37,6 +37,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Loan Na Chukane Par Kya Hota Hai? Police Threat Myths, Civil Law & Legal Settlement',
   description: 'Bank ka loan na chukane par kya hota hai? Understand your legal rights against recovery harassment, why police cannot arrest you for loan default.',
   keywords: [
@@ -308,7 +309,7 @@ export default function LoanNaChukaneParKyaHogaPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Compliant</span>
+              <span>Covers: RBI</span>
             </span>
           </div>
 

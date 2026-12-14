@@ -542,7 +542,7 @@ export default function MedicalEmergenciesSettlementPage() {
           <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
             <div className="bg-[#1F5EFF] p-6 text-center text-white">
               <h3 className="text-2xl font-black mb-2 leading-tight">Get Your Life Back</h3>
-              <p className="opacity-90 text-sm">Join the thousands who found freedom during crisis.</p>
+              <p className="opacity-90 text-sm">Talk to our team about your options.</p>
             </div>
             <div className="p-8 text-center text-[#DEDEDE]">
               <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

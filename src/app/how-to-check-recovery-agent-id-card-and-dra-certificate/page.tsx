@@ -44,6 +44,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Check Recovery Agent ID & DRA Certificate | SettleLoans',
   description: 'How to verify bank recovery agent ID cards and IIBF DRA certificates at your doorstep. Protect your borrower rights with SettleLoans.',
   keywords: [
@@ -321,7 +322,7 @@ export default function CheckRecoveryAgentIdCardAndDraCertificatePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Supreme Court &amp; RBI Compliant</span>
+              <span>Covers: Supreme Court &amp; RBI</span>
             </span>
           </div>
 

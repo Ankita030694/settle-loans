@@ -40,6 +40,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'TRAI DND Recovery Call Complaint Guide | SettleLoans',
   description: 'Stop recovery agents calling from multiple virtual numbers. File TRAI DND 3.0 and DoT Chakshu portal complaints to disconnect numbers legally.',
   keywords: [
@@ -280,7 +281,7 @@ export default function TraiDndViolationComplaintRecoveryCallsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>TRAI TCCCPR &amp; RBI Master Direction Compliant</span>
+              <span>Covers: TRAI TCCCPR &amp; RBI Master Direction</span>
             </span>
           </div>
 

@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Business Loan Foreclosure Letter Format | Request MSME Loan Closure',
   description: 'Download the legally vetted Business Loan Foreclosure Letter Format to request the foreclosure of your business or MSME loan and ensure the bank doesn\'t stall the process.',
   alternates: {

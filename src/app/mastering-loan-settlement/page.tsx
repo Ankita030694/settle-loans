@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Mastering Loan Settlement: Tips to Negotiate Your Debt Wisely",
   description: "Unlock the secrets to mastering loan settlement with our expert tips! Negotiate your debt wisely and gain financial freedom today.",
   alternates: {
@@ -52,35 +53,6 @@ export default function MasteringLoanSettlementPage() {
         "datePublished": "2026-02-19",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/mastering-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the primary benefit of loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The primary benefit is reducing the total amount of debt you owe, providing immediate financial relief and psychological peace of mind."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does loan settlement affect your credit score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Loan settlement can negatively impact your credit score because it indicates that you did not pay the full original amount owed. However, it is often better than permanent default or bankruptcy."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are common loans eligible for settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Credit card debt, personal loans, and medical bills are the most common types of debt that can be negotiated for a reduced settlement."
-            }
-          }
-        ]
       }
     ]
   };

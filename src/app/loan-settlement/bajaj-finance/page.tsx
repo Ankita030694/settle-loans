@@ -26,59 +26,6 @@ export default function BajajFinanceSettlementPage() {
           "@type": "WebPage",
           "@id": "https://www.settleloans.in/loan-settlement/bajaj-finance"
         }, "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-12-10"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I settle a Bajaj Finance personal loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, Bajaj Finance offers One-Time Settlement (OTS) for personal loans, typically after the account has been defaulted for more than 90 days and classified as an NPA. Waivers can range from 40% to 70% of the total outstanding."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the settlement percentage for Bajaj Finserv EMI cards?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For Bajaj Insta EMI cards, settlements usually happen at 50% to 60% of the total dues, depending on the age of the default and the borrower's documented financial hardship."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will Bajaj Finance file a police case against me for default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, loan default is a civil matter in India. Threatening with police action for an unsecured loan default is a violation of RBI guidelines and the Fair Practices Code."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How to stop Bajaj Finance collection calls to my office?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can appoint a legal representative like SettleLoans, and a formal notice of representation asks the lender to route communication through your representative. RBI rules already bar recovery harassment and calls before 8 AM or after 7 PM (circular of 12 August 2022), and RBI's final recovery directions issued in August 2026 take effect on 1 January 2027."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does settling a Bajaj loan impact my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a settlement is marked as 'Settled' on your CIBIL report, which is better than an 'Active Default' but lower than 'Closed'. It takes about 18-24 months to rebuild your score post-settlement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a Bajaj loan through Lok Adalat?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, Bajaj Finance frequently participates in Lok Adalats for mass settlements. This is a legally sound way to settle as the decree has the force of a civil court order."
-            }
-          }
-        ]
       }
     ]
   };

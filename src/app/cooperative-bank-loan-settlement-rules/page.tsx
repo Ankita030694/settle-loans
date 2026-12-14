@@ -33,6 +33,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Cooperative Bank Loan Settlement Rules 2026: UCB & DCCB OTS Process Guide',
   description: 'Master cooperative bank loan settlement in India. Learn how One-Time Settlement (OTS) works in UCBs and DCCBs under RBI directives.',
   keywords: [
@@ -307,7 +308,7 @@ export default function CooperativeBankLoanSettlementRulesPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; State Cooperative Societies Act Compliant</span>
+              <span>Covers: RBI &amp; State Cooperative Societies Act</span>
             </span>
           </div>
 
@@ -1079,7 +1080,7 @@ export default function CooperativeBankLoanSettlementRulesPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI &amp; State Co-op Acts Compliant</span>
+                  <span>Covers: RBI &amp; State Co-op Acts</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

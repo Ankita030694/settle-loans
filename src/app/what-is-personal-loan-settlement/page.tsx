@@ -52,92 +52,6 @@ export default function WhatIsPersonalLoanSettlementPage() {
         "datePublished": "2026-02-19",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/what-is-personal-loan-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the exact definition of personal loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Personal loan settlement is a formal agreement where a lender agrees to accept a portion of the total outstanding amount as a full and final payment, effectively closing the debt for less than what was originally owed."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does settlement affect my CIBIL score in the long run?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It typically drops the score by 75 to 100 points and leaves a 'Settled' remark for seven years. However, this is often better than a permanent default status."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a loan if I am still paying EMIs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Technically, yes, if you can prove imminent financial disaster. Banks usually wait for the loan to become a Non Performing Asset (NPA) before considering settlement offers."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of RBI in loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The RBI provides guidelines on fair practice codes, prohibiting harassment and ensuring that banks have board-approved policies for compromises and settlements."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a settled loan better than a written off loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a settled loan means the legal liability is closed. A written off loan is just an accounting entry for the bank, but the borrower still owes the money legally."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does the negotiation process take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The process can take anywhere from three to nine months, depending on the bank and the severity of the financial hardship."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can recovery agents contact my relatives during settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, RBI guidelines strictly prohibit agents from discussing your debt with third parties or harassing relatives."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need a No Dues Certificate after settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a No Dues Certificate (NDC) or a Closure Letter is essential to prove that the debt has been legally resolved."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I rebuild my credit score after a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, by using secured credit cards and maintaining perfect payment history, you can rebuild your score over eighteen to twenty-four months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if I miss a settlement instalment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you miss an agreed instalment, the settlement usually becomes void, and the bank may demand the full original outstanding amount again."
-            }
-          }
-        ]
       }
     ]
   };
@@ -623,7 +537,7 @@ export default function WhatIsPersonalLoanSettlementPage() {
              <div className="absolute inset-0 bg-[#1F5EFF] opacity-0 group-hover:opacity-5 transition-opacity"></div>
              <h3 className="text-3xl md:text-5xl font-black mb-6">Ready to Take Control?</h3>
              <p className="text-xl opacity-80 mb-10 max-w-2xl mx-auto">
-               Stop the cycle of debt today. Talk to our legal experts and get a free analysis of your loan portfolio. We have helped thousands of families regain their peace.
+               Stop the cycle of debt today. Talk to our legal experts and get a free analysis of your loan portfolio. 
              </p>
              <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all text-xl shadow-2xl">
                Start Your Journey to Freedom
@@ -642,7 +556,7 @@ export default function WhatIsPersonalLoanSettlementPage() {
              <div className="bg-[#2E2E2E] rounded-3xl p-8 text-center text-white border border-white/10 shadow-2xl overflow-hidden relative group">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[#1F5EFF]/20 rounded-bl-full group-hover:scale-150 transition-transform"></div>
                 <div className="text-2xl font-black mb-4 relative z-10">Struggling with EMI?</div>
-                <p className="text-white/70 text-sm mb-6 relative z-10">Our experts have settled over 500 Crore Plus in debt for thousands of clients across India.</p>
+                <p className="text-white/70 text-sm mb-6 relative z-10">Talk to our team about your options.</p>
                 <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white font-black py-4 rounded-xl hover:bg-[#1F5EFF]/90 transition-colors shadow-lg">Get Free Advice</Link>
              </div>
 

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How Can I Initiate a Full and Final Settlement Discussion with My Bank? (2026 Guide)",
   description: "Comprehensive guide on initiating a full and final loan settlement with your bank in India. Learn the process, documentation, and negotiation strategies for debt relief.",
   alternates: {
@@ -53,93 +54,7 @@ export default function InitiateSettlementPage() {
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-can-i-initiate-a-full-and-final-settlement-discussion-with-my-bank#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
-      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/how-can-i-initiate-a-full-and-final-settlement-discussion-with-my-bank#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Who should I contact first to start a settlement discussion?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Start by contacting the bank's recovery department or the Nodal Officer. You can also visit your base branch and speak with the branch manager."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "When is the best time to initiate a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The most effective time is usually after 6 months of consecutive defaults when the bank classifies the loan as an NPA (Non-Performing Asset)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents are required for settlement initiation?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You will need your ID proof, last 6-12 months' bank statements, a formal hardship letter, and proof of your financial crisis (like a termination letter or medical reports)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I negotiate the settlement amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, negotiation is a key part of the process. Banks often start with a high offer, and you can counter offer based on your genuine lump-sum capacity."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a verbal promise of settlement enough?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Never. Always insist on a formal settlement letter on the bank's letterhead before making any payment. Verbal promises are NOT legally binding."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a 'Full and Final' settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is a legal agreement where the borrower pays a lump sum, and the lender agrees to discharge the remaining debt and close the account."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the bank accept a 50% settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depending on the loan type and your hardship, banks often accept between 40% and 60% of the total outstanding amount for unsecured loans."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does F&F settlement affect my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The account will be marked as 'Settled' on your report, which will lower your score initially. However, it is a better long-term solution than an active default."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need a lawyer to initiate settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While not legally mandatory, having a professional debt settlement firm or lawyer can significantly improve your chances and ensure a better deal."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a No Dues Certificate (NDC)?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The NDC is the official document issued by the bank after full payment, confirming that you have no more outstanding dues and the loan is closed."
-            }
-          }
-        ]
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
 
@@ -588,7 +503,7 @@ export default function InitiateSettlementPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/what-documents-are-needed-for-debt-settlement-services" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/what-documents-are-required-for-loan-settlement-with-a-professional-service" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Document Prep 101
                     </Link>

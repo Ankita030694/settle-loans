@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "The Hidden Consequences of the Personal Loan Settlement Process",
   description: "Learn the crucial difference between closing and settling a personal loan. Understand the severe long-term consequences of a 'Settled' CIBIL status.",
   alternates: {
@@ -392,7 +393,7 @@ export default function PersonalLoanSettlementConsequencesPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/what-happens-if-loan-emi-not-paid" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       What Happens if EMI is Unpaid?
                     </Link>

@@ -7,6 +7,7 @@ import { faTriangleExclamation, faStar, faCheck, faShieldHalved, faHandshake, fa
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "How Peer-to-Peer (P2P) Lending Platforms Handle Loan Settlements | India 2026",
     description: "Discover how P2P platforms like Faircent and Lendbox handle loan settlements. Learn about individual lender negotiations, RBI recovery guidelines, and settlement strategies.",
     alternates: {
@@ -46,92 +47,6 @@ export default function P2PLoanSettlementPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-22",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/how-do-peer-to-peer-lending-platforms-handle-loan-settlements#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a P2P loan directly with the platform?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, you can initiate a settlement with the platform (like Faircent or Lendbox). They act as a mediator between you and the multiple individual lenders who funded your loan. The platform will usually present your offer to the lenders for approval."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are P2P settlements more flexible than bank settlements?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Often, yes. Since P2P loans are funded by individuals, they might be more willing to accept a settlement to recover their principal, especially if they see a genuine financial hardship. However, this depends on the collective consensus of the lenders."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do P2P platforms use recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, RBI-registered NBFC-P2P platforms are allowed to engage professional recovery agents, but they must strictly follow the RBI Fair Practice Code, meaning no harassment or unethical tactics."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of an escrow account in P2P settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Settlement payments in P2P are usually routed through a trustee-controlled escrow account to ensure transparency. This protects both the borrower (ensuring the money reaches lenders) and the lenders (guaranteeing the receipt of funds)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does a P2P settlement affect my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Like any other loan settlement, it will be reported to CIBIL as 'Settled', which will negatively impact your credit score. However, it resolves the 'default' status, which is a necessary first step towards financial recovery."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if some lenders agree to a settlement and others don't?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "This represents a complex situation. Usually, the platform tries to reach a majority consensus or settles on behalf of all lenders. If a few lenders refuse, the platform may distribute the settled amount proportionately."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I be sued by P2P lenders for default?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Lenders, through the platform, can initiate legal proceedings under the Negotiable Instruments Act (Section 138 for cheque bounce) or file a civil recovery suit. This is why a settlement is often the preferred path."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documents are required for P2P loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You'll need a formal settlement request letter, proof of financial hardship (medical bills, job termination), and bank statements for the last 6 months to prove your inability to pay the full EMI."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there a cooling-off period before I can settle a P2P loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Technically no, but platforms usually don't consider settlement unless you've missed at least 3-6 EMIs and the loan has aged significantly without any recovery signs."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I use a debt settlement agency for P2P loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. Professional agencies like SettleLoans have experience dealing with P2P platforms and can help navigate the unique multi-lender environment to get you the best possible waiver."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -580,7 +495,7 @@ export default function P2PLoanSettlementPage() {
                                 <ul className="space-y-4 text-sm font-medium">
                                     <li><Link href="/faqs/how-to-negotiate-personal-loan-settlement" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors"><span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)]"></span>Personal Loan Tips</Link></li>
                                     <li><Link href="/faqs/joint-loan-settlement-co-borrower-implications" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors"><span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)]"></span>Joint Loan FAQ</Link></li>
-                                    <li><Link href="/faqs/difference-between-loan-write-off-and-loan-settlements" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors"><span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)]"></span>Write-off Guide</Link></li>
+                                    <li><Link href="/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors"><span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)]"></span>Write-off Guide</Link></li>
                                 </ul>
                             </div>
                         </div>

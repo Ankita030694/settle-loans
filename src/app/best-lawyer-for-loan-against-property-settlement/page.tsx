@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lawyer for Loan Against Property Settlement',
   description: 'Expert legal representation for Loan Against Property (LAP) settlement. Challenge SARFAESI notices, stop bank auctions, and negotiate OTS.',
   alternates: {
@@ -58,28 +59,6 @@ export default function LAPSettlementPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-loan-against-property-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-loan-against-property-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank sell my property without a court case?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, under the SARFAESI Act, 2002, banks can take possession and sell secured assets without court intervention if they follow the mandatory notification procedure under Section 13."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it possible to settle a property loan for less than the total dues?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, through a One-Time Settlement (OTS), borrowers can pay a lump sum that is less than the total outstanding to close the account permanently."
-                        }
-                    }
-                ]
             }
         ]
     };

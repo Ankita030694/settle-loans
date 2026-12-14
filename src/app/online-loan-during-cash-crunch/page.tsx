@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Online Loan During Cash Crunch: Avoid Illegal Instant Loan Apps',
   description: 'Desperate for an instant cash loan emergency? Read this before using 7-day loan apps during a cash crunch. Learn how to identify safe online loans in India.',
   alternates: {

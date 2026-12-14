@@ -437,7 +437,7 @@ export default function RecoveryAgentsCallingFamilyMembersLawPage() {
                             <div className="bg-white rounded-2xl p-8 border border-[#DEDEDE] shadow-sm">
                                 <div className="text-sm font-black uppercase tracking-wider text-[#747474] mb-4 border-b border-[#DEDEDE] pb-2 italic leading-none">Privacy Resources</div>
                                 <nav className="space-y-4">
-                                    <Link href="/can-recovery-agents-come-home" className="group flex items-center text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">
+                                    <Link href="/recovery-agent-home-visit-rules" className="group flex items-center text-[11px] font-black text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic uppercase tracking-tighter">
                                         <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                                         Home Visit Laws
                                     </Link>

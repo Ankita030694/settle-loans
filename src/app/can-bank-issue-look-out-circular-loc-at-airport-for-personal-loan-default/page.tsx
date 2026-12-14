@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Can Banks Issue an LOC at the Airport for a Personal Loan Default?",
   description: "Are you afraid of being stopped at the airport for loan default? Learn if banks can issue an LOC (Look Out Circular) or seize your passport for unpaid personal loans.",
   alternates: {

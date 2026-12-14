@@ -6,6 +6,7 @@ import { faGavel, faScaleBalanced, faShieldHalved, faHandshake, faBuildingShield
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for Consortium Loan Recovery Defence | Multi-Bank Debt Resolution",
     description: "Facing recovery from multiple banks? Consult the best lawyer for consortium loan recovery defence in India. Expert help for ICA, SARFAESI, and DRT cases.",
     alternates: {
@@ -54,92 +55,6 @@ export default function ConsortiumLoanDefencePage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-consortium-loan-recovery-defence#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-consortium-loan-recovery-defence#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is a consortium loan in the context of debt recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A consortium loan is an arrangement where multiple banks join together to lend to a single borrower under a common set of documents and an inter-creditor agreement. In recovery, this means you are facing a syndicate of lenders usually led by one 'Lead Bank'."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does an Inter-Creditor Agreement (ICA) affect a borrower's defense?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The ICA governs how banks coordinate their recovery actions. If banks initiate recovery without following the ICA protocols or without the mandatory consent percentage, a lawyer can challenge the validity of their joint recovery notice in the DRT."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a borrower negotiate with individual banks in a consortium?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Generally, banks in a consortium act together. However, a specialized lawyer can identify leverage points to negotiate a settlement that all banks can agree upon, or sometimes find ways to settle with specific lenders if the ICA allows it."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the 60 percent rule in consortium recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under various RBI frameworks and the SARFAESI Act, certain recovery actions require the consent of lenders holding a significant percentage (often 60% or more) of the outstanding debt. Failure to have this consent makes the recovery action legally void."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer stop a joint SARFAESI notice from a consortium?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, by filing a Securitization Application (SA) in the DRT. Grounds for challenge include improper coordination between banks, incorrect individual account statements, and procedural errors in the joint notice."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of the Lead Bank in a dispute?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The Lead Bank typically manages the communication and documentation. If the Lead Bank fails to fulfill its fiduciary duties or makes errors in the data sharing, it can provide a strong legal ground for the borrower to contest the recovery."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does IBC affect a consortium loan dispute?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If a consortium bank files an insolvency petition in the NCLT, the entire dynamic changes. A lawyer helps you navigate the Corporate Insolvency Resolution Process (CIRP) and protect your interests as a promoter or corporate debtor."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can we restructure a consortium loan legally?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, through the RBI Pru Framework or by proposing a resolution plan. A lawyer works with financial experts to create a plan that is legally robust and acceptable to the majority of the consortium members."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if banks in a consortium have conflicting interests?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Conflict between banks is a significant advantage for the borrower. An expert lawyer uses these internal disagreements to delay recovery or force a more favorable settlement deal."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why is SettleLoans better for consortium disputes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Consortium disputes are complex and require a mix of litigation and deep negotiation. We provide high-level legal advocates who specialize in multi-bank matters and have a track record of handling high-value corporate debt."
-                        }
-                    }
-                ]
             }
         ]
     };

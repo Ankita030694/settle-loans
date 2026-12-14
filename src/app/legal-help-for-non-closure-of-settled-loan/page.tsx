@@ -52,92 +52,6 @@ export default function NonClosureSettledLoanPage() {
                 "datePublished": "2026-03-07",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/legal-help-for-non-closure-of-settled-loan#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/legal-help-for-non-closure-of-settled-loan#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is non-closure of a settled loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Non-closure occurs when a bank or NBFC fails to officially mark a loan account as 'closed' in their internal records or credit bureau (CIBIL) files after a settlement agreement has been fulfilled and the agreed amount paid."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long should it take for a bank to issue an NOC after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Typically, a bank should issue a No Objection Certificate (NOC) or No Dues Certificate (NDC) within 15 to 30 working days of the final settlement payment clearing. Recent RBI guidelines have made this process even more time bound."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I sue a bank if they don't update my CIBIL after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, you can initiate legal action. Under the Credit Information Companies (Regulation) Act, 2005, and the Consumer Protection Act, banks are liable for inaccuracies. Before suing, it is recommended to file an RBI Ombudsman complaint."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the penalty for a bank's delay in updating credit records?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The RBI has introduced a compensation framework where lenders must pay a penalty of ₹100 per day to the borrower if credit records are not updated within a specified timeframe (typically 30 days) after a grievance is filed."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documents do I need to prove a loan was settled?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You need the official 'Settlement Letter' issued by the bank, proof of payment (bank statements or receipts), and any correspondence (emails/letters) confirming the settlement terms."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I file a complaint with the Banking Ombudsman?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You can file a complaint online via the RBI's Complaint Management System (CMS) portal. You must first have filed a formal complaint with the bank and waited at least 30 days for their response (or received an unsatisfactory response)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What if the bank says the settlement was unauthorized?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If you have a settlement letter on the bank's letterhead signed by an authorized official, the bank is legally bound. Legal help is essential here to challenge the bank's internal errors that shouldn't affect the borrower."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I get compensation for a denied loan due to incorrect CIBIL reporting?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, Consumer Courts and the RBI Ombudsman can award compensation for 'deficiency in service' and 'mental agony' if a bank's negligence in updating records led to financial loss or credit denial."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does 'settled' status differ from 'closed' status on CIBIL?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "'Closed' means the full amount was paid. 'Settled' means the bank accepted a partial payment to close the account. Both stop legal action, but 'settled' has a more negative impact on your future credit eligibility."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can SettleLoans help with non-closure issues?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "We provide legal auditing of your documents, issue formal legal notices to banks, draft and file RBI Ombudsman complaints, and represent you in Consumer Courts if necessary to ensure your credit integrity is restored."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -450,7 +364,7 @@ export default function NonClosureSettledLoanPage() {
                         </section>
 
                         <div className="mt-16 pt-8 border-t border-gray-200 text-center">
-                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides strategic legal and credit consultancy. While we have a near-perfect success rate in forcing loan closures through regulatory channels, the final credit score impact depends on various factors including other credit accounts and individual bank policies.</p>
+                            <p className="text-gray-400 text-sm italic">Disclaimer: SettleLoans provides strategic legal and credit consultancy. The final credit score impact depends on various factors including other credit accounts and individual bank policies.</p>
                         </div>
 
                         {/* Mobile CTA */}
@@ -483,7 +397,7 @@ export default function NonClosureSettledLoanPage() {
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                                         Speak to an Expert
                                     </Link>
-                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">RBI Compliant Process</p>
+                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Settlement, step by step</p>
                                 </div>
                             </div>
 

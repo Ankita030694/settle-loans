@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Trading Loan Settlement: Legal Help & Options',
   description: 'Learn about trading loan settlement in India. Expert advice on settling Margin Trading Facility (MTF), Loan Against Securities, and broker dues.',
   alternates: {

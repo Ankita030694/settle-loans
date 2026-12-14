@@ -489,7 +489,7 @@ export default function SMELoanDisputePage() {
                                 <nav className="space-y-4">
                                     <Link href="/business-corporate-loan-matters" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic">Corporate Loan Matters</Link>
                                     <Link href="/best-lawyer-for-msme-business-loan-dispute" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic">MSME Loan Dispute Lawyer</Link>
-                                    <Link href="/best-lawyer-for-msme-and-business-loans" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic">SME & Business Lawyer</Link>
+                                    <Link href="/best-lawyer-for-msme-business-loan-dispute" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic">SME & Business Lawyer</Link>
                                     <Link href="/best-lawyer-for-msme-loan-recovery-defence" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic">Recovery Defense Experts</Link>
                                     <Link href="/working-capital-loan-legal-help" className="block text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight italic">Working Capital Help</Link>
                                 </nav>

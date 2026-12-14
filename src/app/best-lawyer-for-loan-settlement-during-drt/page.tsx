@@ -379,7 +379,7 @@ export default function LoanSettlementDRTPage() {
                                 Most of our clients choose a 'Mixed Strategy'. We file a robust DRT defense to show the bank that we aren't afraid of a long battle. Once the bank sees our 'Written Statement' full of technical objections, we use that momentum to switch to the OTS track. This is the most effective way to get the bank to drop their interest and penalty demands.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                At SettleLoans, we provide a 'Feasibility Report' for every case. We look at the bank's documents and tell you honestly whether you should fight for a win or negotiate for a settlement. This transparency is why we are considered the most trusted name in DRT legal consultancy.
+                                At SettleLoans, we provide a 'Feasibility Report' for every case. We look at the bank's documents and tell you honestly whether you should fight for a win or negotiate for a settlement.
                             </p>
                         </section>
 

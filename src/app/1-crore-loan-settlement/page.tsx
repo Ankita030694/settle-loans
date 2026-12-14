@@ -54,52 +54,6 @@ export default function OneCroreLoanSettlement() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/1-crore-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a 1 Crore loan be settled?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but loans of 1 Crore and above are categorized as Ultra-High Value assets and require specialized approval from the bank Zonal or Head Office."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it legal to settle a 1 Crore loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Settling a loan is a legal, negotiated process where the bank agrees to accept a portion of the debt as a one-time payment to close the account permanently."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the typical haircut for a 1 Crore settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For unsecured debts of 1 Crore, haircuts can range from 40% to 70%. For secured debts, it is usually lower, focusing on interest waivers."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does the SARFAESI Act apply to 1 Crore loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, if the loan is secured by property and the default exceeds 100,000 INR, the bank can initiate SARFAESI proceedings."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle while an NCLT case is pending?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, settlements can be reached through the 'Section 12A withdrawal' process under the IBC, provided 90% of the Committee of Creditors agrees."
-                        }
-                    }
-                ]
             }
         ]
     };

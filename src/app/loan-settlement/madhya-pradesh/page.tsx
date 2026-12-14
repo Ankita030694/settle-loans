@@ -341,7 +341,7 @@ const Page = () => {
                             </div>
                             <div className="flex gap-3">
                                <span className="text-[#1F5EFF]">✓</span>
-                               <span className="text-xs font-bold">RBI Compliant Processes</span>
+                               <span className="text-xs font-bold">Private consultation</span>
                             </div>
                          </div>
                       </div>

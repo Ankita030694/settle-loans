@@ -360,7 +360,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI NBFC Master Direction Compliant.</span>
+              <span>Covers: RBI NBFC Master Direction</span>
             </span>
           </div>
 
@@ -956,7 +956,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mb-6 leading-tight">Why Borrowers in Distressed Borrowers Choose SettleLoans</h2>
 
               <p className="text-base text-slate-700 leading-relaxed mb-4">
-                SettleLoans is India&apos;s leading legal debt resolution advisory. We protect borrowers against aggressive fintech collection practices. We negotiate institutional settlements.
+                SettleLoans is a loan settlement service based in Gurugram. We represent borrowers against aggressive fintech collection practices. We negotiate institutional settlements.
               </p>
 
               <p className="text-base text-slate-700 leading-relaxed mb-6">
@@ -1094,13 +1094,13 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                   Section 25 PSSA Notice Defense.
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Personal Loan Settlement Letter Format.
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-percentage"
+                  href="/what-percentage-do-banks-accept-in-loan-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Loan Settlement Percentage Guide.
@@ -1112,7 +1112,7 @@ export default function KrazyBeeServicesNBFCLoanSettlementPage() {
                   Bank Arbitration Notice Reply.
                 </Link>
                 <Link
-                  href="/recovery-agents-calling-relatives-friends"
+                  href="/recovery-agents-calling-family-members-law"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Recovery Agents Calling Relatives Rules.

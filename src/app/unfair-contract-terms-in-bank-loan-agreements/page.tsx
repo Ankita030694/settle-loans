@@ -41,6 +41,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Unfair Bank Loan Agreement Terms | SettleLoans',
   description: 'Challenging unfair loan terms in bank agreements under Consumer Protection Act Section 2(46). Protect your borrower rights with SettleLoans.',
   keywords: [
@@ -318,7 +319,7 @@ export default function UnfairContractTermsLoanAgreementsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>CPA 2019 &amp; RBI Regulatory Compliant</span>
+              <span>Covers: CPA 2019 &amp; RBI Regulatory</span>
             </span>
           </div>
 

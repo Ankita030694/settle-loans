@@ -41,6 +41,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Settlement for Housewives & Co-Borrowers | SettleLoans',
   description: 'Non-earning housewives and co-borrowers facing recovery harassment? Understand Stridhan protections and legal debt relief with SettleLoans.',
   keywords: [
@@ -310,7 +311,7 @@ export default function LoanSettlementHousewivesCoBorrowersPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Supreme Court &amp; RBI Compliant</span>
+              <span>Covers: Supreme Court &amp; RBI</span>
             </span>
           </div>
 

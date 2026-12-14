@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Working Capital Loan Legal Help in India | Recovery & Settlement Support",
     description: "Expert legal help for working capital loan disputes in India. Navigate RBI recovery guidelines, legal settlement procedures.",
     alternates: {
@@ -52,92 +53,6 @@ export default function WorkingCapitalLoanLegalHelpPage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/working-capital-loan-legal-help#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/working-capital-loan-legal-help#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is a working capital loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A working capital loan is a credit facility that helps businesses manage their daily operational costs such as salaries, rent, and raw material purchases. It handles the gap between accounts receivable and accounts payable."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if my business defaults on a working capital loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Defaulting can lead to your account being marked as an NPA, recovery actions under SARFAESI Act for secured loans, or civil suits for unsecured loans. It also severely impacts your business credit score (CIBIL Rank)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are there RBI guidelines against recovery agent harassment for business loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, RBI guidelines strictly prohibit physical force, verbal abuse, or calling at odd hours (before 8 AM or after 7 PM). Lenders must respect the privacy and dignity of human beings during the recovery process."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a working capital loan for a reduced amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, banks often consider 'One Time Settlement' (OTS) for businesses facing genuine financial hardship. Professional negotiators can help you reach a settlement that reduces the total payout significantly."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it possible to restructure a working capital loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, banks can restructure loans by extending the tenure, reducing the interest rate, or providing a moratorium period, especially if the business has a viable turnaround plan."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of DRT in working capital loan recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The Debt Recovery Tribunal (DRT) handles cases where the loan amount exceeds 20 lakh rupees. It provides a specialized forum for banks to recover dues and for borrowers to defend their legal rights."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a loan settlement affect my future borrowing capacity?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a settled loan appears on your credit report and can make it difficult to get new loans in the short term. However, it is often better than a long term default that keeps accumulating interest."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank seize my machinery for a working capital loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If the loan is secured by hypothecation of machinery, the bank can technically take possession under the SARFAESI Act after following the proper legal procedure, including a 60 day notice."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I deal with a legal notice from a bank?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Do not ignore it. Consult a legal expert to draft a proper reply. Replying within the stipulated time shows your intent to resolve the matter and can prevent further escalation."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can SettleLoans help with MSME loan disputes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, SettleLoans specializes in representing MSMEs and business owners in negotiations with banks and NBFCs, helping them reach sustainable settlements and stopping harassment."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -351,7 +266,7 @@ export default function WorkingCapitalLoanLegalHelpPage() {
                                 </p>
                                 <div className="flex gap-2">
                                     <span className="px-3 py-1 bg-blue-50 text-blue-600 rounded-md text-xs font-bold">Harassment Protection</span>
-                                    <span className="px-3 py-1 bg-green-50 text-green-600 rounded-md text-xs font-bold">RBI Compliant</span>
+                                    <span className="px-3 py-1 bg-green-50 text-green-600 rounded-md text-xs font-bold">RBI framework</span>
                                 </div>
                             </div>
                         </section>
@@ -628,7 +543,7 @@ export default function WorkingCapitalLoanLegalHelpPage() {
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                                         Request Review
                                     </Link>
-                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Safe</p>
+                                    <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
                                 </div>
                             </div>
 

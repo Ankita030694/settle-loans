@@ -63,92 +63,6 @@ export default function LoanSettlementCompaniesPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-21",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/which-companies-offer-loan-settlement-services-in-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can any loan be settled in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Most unsecured loans like personal loans, credit card debts, and business loans can be settled. Secured loans like home loans or car loans are generally not eligible for settlement because the bank can seize the asset."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How much of a waiver can I expect?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A typical waiver ranges between 40 to 60 percent of the total outstanding amount. In extreme hardship cases, it might go higher, but anything below 30 percent is rare for a recent debt."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will settlement ruin my credit score forever?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, it will not ruin it forever. It will negatively impact your score for a few years, but you can start rebuilding your score through secured credit products after the settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is the settlement amount taxable?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under current Indian tax laws, the waved-off amount can sometimes be treated as notional income, but there are exceptions. It is best to consult with a tax professional."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle my loan if the bank has already filed a court case?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, it is possible to settle even then. Lok Adalats frequently encourage such compromises. Having a legal firm represent you is highly beneficial in these scenarios."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do I have to pay the settlement fee upfront?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Most reputable agencies charge a small registration fee and then a success fee based on the amount saved. Avoid agencies that demand the entire fee before any negotiation."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I miss a payment of the settled amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If you miss the deadline in your sanction letter, the settlement becomes void and the bank will revert to demanding the full original amount including all penalties."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will recovery agents stop calling after I join a settlement agency?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, once a professional agency represents you, they notify the bank to communicate through them. Any further harassment can be reported under RBI guidelines."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a loan that is not yet an NPA?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Technically, banks only settle once an account is an NPA (90+ days default). Settlement is intended for those facing genuine hardship who can no longer afford EMIs."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I know if a settlement letter is real?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A real letter is on official bank letterhead with an authorized signature and stamp. You should also verify the letter by visiting your home branch or calling customer care."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -502,7 +416,7 @@ export default function LoanSettlementCompaniesPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Exit the Debt Cycle Today</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                                    Join thousands of users who have reclaimed their financial freedom with SettleLoans. Let the experts fight your legal and negotiation battles.
+                                    Talk to our team about your options. Let the experts fight your legal and negotiation battles.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Start Free Case Analysis

@@ -35,6 +35,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'One Time Settlement OTS Kaise Le: Bank NPA Strategy & ₹0 NDC Guide',
   description: 'One Time Settlement OTS kaise le? Learn how to approach bank NPA Stressed Asset management, draft an OTS proposal, secure a one-time settlement, and get a ₹0 NDC.',
   keywords: [
@@ -270,7 +271,7 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; Banking Regulations Compliant</span>
+              <span>Covers: RBI &amp; Banking Regulations</span>
             </span>
           </div>
 

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Loan Settlement Near Me | Expert Debt Relief Services Across India",
     description: "Find the best loan settlement services near you. Expert legal help for personal loans, credit cards, and business debt resolution across all Indian states and cities.",
     alternates: {
@@ -42,28 +43,6 @@ export default function LoanSettlementNearMePage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-near-me#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/loan-settlement-near-me#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "How do I find the best loan settlement company near me?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Look for firms with a national presence but local expertise, verified reviews, and a clear understanding of RBI guidelines. Avoid companies that ask for full fees upfront."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does SettleLoans offer services in smaller cities?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, SettleLoans provides hybrid services (online and offline) across all 28 states and 8 Union Territories in India."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -423,34 +402,17 @@ export default function LoanSettlementNearMePage() {
                         <h2 className="text-3xl md:text-5xl font-black text-[#2E2E2E] mb-12 text-center tracking-tighter uppercase">Localities We Serve Across India</h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
                             {[
-                                { state: "Andhra Pradesh", href: "/loan-settlement/andhra-pradesh", cities: "Anantapur, Guntur, Kakinada, Nellore, Rajahmundry, Tirupati, Vijayawada, Visakhapatnam" },
                                 { state: "Arunachal Pradesh", href: null, cities: "Itanagar, Naharlagun, Pasighat, Tawang, Ziro" },
-                                { state: "Assam", href: "/loan-settlement/assam", cities: "Guwahati, Dibrugarh, Jorhat, Nagaon, Silchar, Tinsukia" },
-                                { state: "Bihar", href: "/loan-settlement/bihar", cities: "Arrah, Bhagalpur, Bihar Sharif, Darbhanga, Gaya, Muzaffarpur, Patna, Purnia" },
-                                { state: "Chhattisgarh", href: "/loan-settlement/chhattisgarh", cities: "Bhilai, Bilaspur, Durg, Korba, Raipur, Rajnandgaon" },
                                 { state: "Delhi", href: "/loan-settlement/delhi", cities: "Central Delhi, East Delhi, New Delhi, North Delhi, South Delhi, West Delhi" },
-                                { state: "Goa", href: "/loan-settlement/goa", cities: "Panaji, Margao, Vasco da Gama, Mapusa, Ponda" },
-                                { state: "Gujarat", href: "/loan-settlement/gujarat", cities: "Ahmedabad, Bhavnagar, Gandhidham, Jamnagar, Junagadh, Rajkot, Surat, Vadodara" },
-                                { state: "Haryana", href: "/loan-settlement/haryana", cities: "Ambala, Faridabad, Gurugram, Hisar, Karnal, Panipat, Rohtak, Sonipat" },
-                                { state: "Himachal Pradesh", href: "/loan-settlement/himachal-pradesh", cities: "Shimla, Manali, Dharamshala, Solan, Mandi, Baddi" },
-                                { state: "Jharkhand", href: "/loan-settlement/jharkhand", cities: "Ranchi, Jamshedpur, Dhanbad, Bokaro, Hazaribagh, Deoghar" },
-                                { state: "Karnataka", href: "/loan-settlement/karnataka", cities: "Belagavi, Bengaluru, Davanagere, Hubli-Dharwad, Mangaluru, Mysuru, Shivamogga, Tumakuru" },
                                 { state: "Kerala", href: "/loan-settlement/kerala", cities: "Thiruvananthapuram, Kochi, Kozhikode, Thrissur, Kollam, Palakkad" },
-                                { state: "Madhya Pradesh", href: "/loan-settlement/madhya-pradesh", cities: "Bhopal, Indore, Gwalior, Jabalpur, Ujjain, Sagar, Dewas" },
-                                { state: "Maharashtra", href: "/loan-settlement/maharashtra", cities: "Ahmednagar, Aurangabad, Jalgaon, Kalyan-Dombivli, Kolhapur, Mumbai, Nagpur, Nashik, Pune, Solapur, Thane" },
                                 { state: "Manipur", href: null, cities: "Imphal, Bishnupur, Thoubal, Churachandpur" },
-                                { state: "Meghalaya", href: "/loan-settlement/meghalaya", cities: "Shillong, Tura, Jowai, Nongstoin" },
                                 { state: "Mizoram", href: null, cities: "Aizawl, Lunglei, Champhai, Serchhip" },
                                 { state: "Nagaland", href: null, cities: "Kohima, Dimapur, Mokokchung, Tuensang" },
                                 { state: "Odisha", href: "/loan-settlement/odisha", cities: "Bhubaneswar, Cuttack, Rourkela, Berhampur, Sambalpur, Puri" },
                                 { state: "Punjab", href: "/loan-settlement/punjab", cities: "Amritsar, Bathinda, Jalandhar, Ludhiana, Patiala, Mohali" },
-                                { state: "Rajasthan", href: "/loan-settlement/rajasthan", cities: "Ajmer, Alwar, Bikaner, Jaipur, Jodhpur, Kota, Udaipur" },
                                 { state: "Sikkim", href: null, cities: "Gangtok, Namchi, Gyalshing, Mangan" },
                                 { state: "Tamil Nadu", href: "/loan-settlement/tamil-nadu", cities: "Chennai, Coimbatore, Erode, Madurai, Salem, Tiruchirappalli, Tirunelveli, Tiruppur, Vellore" },
-                                { state: "Telangana", href: "/loan-settlement/telangana", cities: "Hyderabad, Karimnagar, Khammam, Nizamabad, Ramagundam, Warangal" },
                                 { state: "Tripura", href: null, cities: "Agartala, Udaipur, Dharmanagar, Kailashahar" },
-                                { state: "Uttar Pradesh", href: "/loan-settlement/uttar-pradesh", cities: "Agra, Aligarh, Bareilly, Firozabad, Ghaziabad, Gorakhpur, Jhansi, Kanpur, Lucknow, Mathura, Meerut, Moradabad, Noida, Prayagraj, Saharanpur, Varanasi" },
-                                { state: "Uttarakhand", href: "/loan-settlement/uttarakhand", cities: "Dehradun, Haridwar, Rishikesh, Haldwani, Roorkee, Kashipur" },
                                 { state: "West Bengal", href: "/loan-settlement/west-bengal", cities: "Asansol, Bardhaman, Durgapur, Kolkata, Maheshtala, Rajpur Sonarpur, Siliguri" },
                                 { state: "Union Territories", href: null, cities: "Andaman & Nicobar Islands, Chandigarh, Dadra & Nagar Haveli and Daman & Diu, Jammu & Kashmir, Ladakh, Lakshadweep, Puducherry" }
                             ].map((item, idx) => (

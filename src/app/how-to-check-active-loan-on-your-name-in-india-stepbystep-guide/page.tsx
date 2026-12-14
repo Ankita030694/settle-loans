@@ -53,92 +53,6 @@ export default function CheckActiveLoansGuidePage() {
         "datePublished": "2026-03-28",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/how-to-check-active-loan-on-your-name-in-india-stepbystep-guide#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/how-to-check-active-loan-on-your-name-in-india-stepbystep-guide#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How can I check all loans on my PAN card for free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can check all loans linked to your PAN card for free by visiting official credit bureau websites like CIBIL, Experian, CRIF, or Equifax. Each bureau provides one free full report per year. Additionally, fintech apps like OneScore or Cred offer free credit score checks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a government website to check loans on my name?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Income Tax Annual Information Statement (AIS) portal is a powerful government tool to track financial transactions, including loan disbursements. You can log in to the e-filing portal (incometax.gov.in) and access the AIS section to see loan repayment and disbursement details."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if I find a fake loan on my credit report?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Immediately contact the lender and file a formal internal complaint. Simultaneously, raise a data inaccuracy dispute with the credit bureau (e.g., CIBIL). It is also advisable to file a complaint on the National Cyber Crime Reporting Portal (cybercrime.gov.in) or call 1930."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How often should I check my active loans?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Experts recommend checking your credit report at least once every three months. With the rise of digital lending fraud, monthly monitoring using free fintech apps is even better to catch unauthorized activities early."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I check my loans using my mobile number?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While bureaus use your mobile number for OTP verification, the primary identifier for fetching loan data is your PAN number. Apps like Experian or CIBIL will require both to provide an accurate list of active loans."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do closed loans also show up on the credit report?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, credit reports maintain a history of both active and closed loans. Closed accounts usually stay on your report for 7 to 10 years and contribute to your overall credit profile history."
-          }
-          },
-          {
-              "@type": "Question",
-              "name": "What is the RBI's role in loan disputes?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "The RBI regulates lenders and credit bureaus. If a lender does not resolve your unauthorized loan dispute within 30 days, you can escalate the matter to the RBI Banking Ombudsman through the CMS portal."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Can unauthorized loans affect my future home loan approval?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Absolutely. Any loan, even a fake one, that shows defaults or high utilization on your report will lower your CIBIL score and could lead to your home loan application being rejected."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "How do I remove an incorrect loan from CIBIL?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "You must go to the CIBIL website's 'Dispute Resolution' section, identify the incorrect account, and submit a dispute request. CIBIL will then coordinate with the reporting bank to verify and correct the information."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Are there apps that notify me of new loans immediately?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Many fintech apps like OneScore or Cred offer credit monitoring services that notify you whenever a new enquiry or a new loan account is added to your credit report."
-              }
-          }
-        ]
       }
     ]
   };
@@ -561,7 +475,7 @@ export default function CheckActiveLoansGuidePage() {
                 <p className="text-sm text-teal-900 leading-relaxed mb-6">
                   If you are being harassed by recovery agents for a loan you never took, do not let their words get to you. They are trained to use pressure as a tool. Remember, the law is on your side. If you feel overwhelmed, talk to a mental health professional or join a support group of victims of financial fraud. You are not defined by a clerical error or a criminal act committed against you.
                 </p>
-                <p className="text-sm text-teal-900 font-bold italic">At SettleLoans, we offer a safe space for you to discuss your situation without any judgment. We have helped thousands of people regain their peace of mind.</p>
+                <p className="text-sm text-teal-900 font-bold italic">At SettleLoans, we offer a safe space for you to discuss your situation without any judgment. </p>
               </div>
             </section>
 
@@ -759,7 +673,7 @@ export default function CheckActiveLoansGuidePage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/can-recovery-agents-come-home" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/recovery-agent-home-visit-rules" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Your Legal Protection
                     </Link>

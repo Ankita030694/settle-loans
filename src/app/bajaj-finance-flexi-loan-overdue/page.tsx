@@ -4,6 +4,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Bajaj Finance Flexi Loan Overdue Plan | SettleLoans',
   description: 'Trapped in a Bajaj Flexi Loan overdue cycle? Learn about flexi loan default consequences, overdue charges, the recovery process, and how to negotiate a settlement.',
   alternates: { canonical: 'https://www.settleloans.in/bajaj-finance-flexi-loan-overdue' },
@@ -491,7 +492,7 @@ export default function Page() {
                       </Link>
                     </li>
                     <li>
-                      <Link href="/what-happens-if-loan-emi-not-paid" className="text-gray-700 hover:text-[#1F5EFF] text-sm font-medium flex items-center group transition-colors">
+                      <Link href="/missed-your-loan-emi-heres-what-to-do" className="text-gray-700 hover:text-[#1F5EFF] text-sm font-medium flex items-center group transition-colors">
                         <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                         EMI Default Consequences
                       </Link>

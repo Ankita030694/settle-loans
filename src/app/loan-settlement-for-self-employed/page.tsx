@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Settlement for Self-Employed in India | Business Debt Relief Guide",
   description: "Are you self-employed and struggling with business debt? Learn the legal process of loan settlement for entrepreneurs. Get experts tips on business loan.",
   alternates: {
@@ -52,92 +53,6 @@ export default function LoanSettlementSelfEmployedPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-self-employed#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-for-self-employed#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is it legal for self-employed people to settle bank loans in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, loan settlement is a legal and recognized process by the RBI for both salaried and self-employed individuals to resolve debt when there is a genuine financial crisis."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does settlement affect a business's credit rating?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Settlement leads to a 'Settled' remark on your CIBIL report, which drops your score and makes future business loans difficult for a few years. It should be used as a last resort."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a business loan without closing my company?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can settle your debt while keeping your business active. However, the bank will require proof that your business is currently facing severe losses and you have no other way to pay."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What documents do I need for self-employed loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You will need the last 2-3 years' ITR, 12 months' bank statements, GST filings (if any), proof of business loss, and any medical records if relevant."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will recovery agents come to my business place?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Recovery agents may visit your business location, but they must follow strict RBI guidelines. They cannot use abuse, force, or harass your customers or employees."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much reduction can I get on a business loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Depending on the lender and your situation, you can expect a reduction of 40% to 70% of the total outstanding amount, including interest and penalties."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the MSME Samadhaan portal help with bank loans?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "MSME Samadhaan is primarily for delayed payments from buyers. For bank loan disputes, you may need to use the MSME Act's provisions or professional debt consultants like SettleLoans."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle multiple credit cards and a business loan together?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can initiate settlement for all your debts simultaneously. This is often better as it gives a clear picture of your total debt to each creditor."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the impact on a business partner in a joint loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If it is a joint loan, both partners' CIBIL scores will be affected by a settlement. Both must agree to the terms for a successful resolution."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I wait for a legal notice before starting the settlement process?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, it is always better to pro-actively contact the bank once you realize you cannot pay. This shows your honesty and may prevent aggressive legal actions like SARFAESI or DRT cases."
-            }
-          }
-        ]
       }
     ]
   };
@@ -572,7 +487,7 @@ export default function LoanSettlementSelfEmployedPage() {
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Talk to an Expert
                   </Link>
-                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Safe</p>
+                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
                 </div>
               </div>
 
@@ -587,7 +502,7 @@ export default function LoanSettlementSelfEmployedPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/what-happens-if-loan-emi-not-paid" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       EMI Default Rules
                     </Link>
@@ -616,7 +531,7 @@ export default function LoanSettlementSelfEmployedPage() {
         <section className="w-full bg-[#1F5EFF] py-16 px-4 md:px-8">
             <div className="max-w-4xl mx-auto text-center">
                 <h2 className="text-3xl md:text-5xl font-black text-white mb-6">Ready to Reclaim Your Peace?</h2>
-                <p className="text-white/90 text-lg md:text-xl mb-10">Join thousands of Indian business owners who have successfully settled their loans and secured their family's future.</p>
+                <p className="text-white/90 text-lg md:text-xl mb-10">Talk to our team about your options.</p>
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
                     Get Free Legal Advice Now
                 </Link>

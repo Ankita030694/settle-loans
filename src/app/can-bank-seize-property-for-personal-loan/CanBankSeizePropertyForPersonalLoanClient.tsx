@@ -961,13 +961,13 @@ export default function CanBankSeizePropertyForPersonalLoanClient() {
                   Personal Loan Settlement CIBIL Impact
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Settlement Sanction Letter Format
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-fees"
+                  href="/faqs/loan-settlement-fees"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Loan Settlement Fee Structure

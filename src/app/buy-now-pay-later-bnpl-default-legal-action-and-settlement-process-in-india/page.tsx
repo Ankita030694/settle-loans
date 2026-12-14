@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "BNPL Defaults: Legal Action & Settlement",
   description: "Learn about the consequences of defaulting on BNPL apps like Amazon Pay Later, Simpl, or ZestMoney. Understand legal actions, CIBIL score drop.",
   alternates: {

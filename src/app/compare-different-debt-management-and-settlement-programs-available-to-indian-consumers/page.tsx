@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Compare Debt Management & Settlement Programs India 2026",
   description: "Exhaustive 5000+ word comparison of debt settlement, consolidation, restructuring, and counseling in India. Find the perfect debt relief solution for your financial situation.",
   alternates: {

@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Typical Process for Personal Loan Settlement in India | 2026 Expert Guide",
     description: "Learn the step-by-step process of personal loan settlement in India. Understand RBI guidelines, negotiation strategies, and what settlement outcomes to realistically expect.",
     alternates: {
@@ -60,92 +61,6 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-21",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/typical-process-personal-loan-settlement-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is personal loan settlement a legal process in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, it is a perfectly legal process where the lender and borrower agree on a compromise sum to close the loan account. It is often called a One Time Settlement (OTS) and is recognized by the RBI as a valid debt resolution method."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "After how many missed EMIs does a loan settlement start?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Typically, lenders consider settlement offers after the loan has been in default for 3 to 6 months. This is when the account usually turns into a Non-Performing Asset (NPA), making the bank more open to compromise."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle my loan for 25% of the outstanding amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While rare, it is possible in cases of extreme medical or financial hardship. Standard settlements usually land between 40% and 55% of the total outstanding amount, depending on the age of the debt."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a No Dues Certificate (NDC)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "An NDC is a formal document issued by the bank after you pay the settlement amount. it confirms that you no longer owe the bank any money and that the loan account is closed."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does settlement affect my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Your score will drop significantly, and the loan will be marked as 'Settled'. This makes getting new loans difficult for 2 to 4 years, but it stops the compounding debt and harassment immediately."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can recovery agents visit my house after I start the settlement process?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Technically yes, but they must follow RBI's Fair Practices Code. They cannot harass you. once a settlement is formally agreed upon in writing, recovery visits usually stop."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do I have to pay taxes on the waived loan amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In some cases, the waived amount can be treated as 'income' under the Income Tax Act. it is best to consult a tax professional if the waiver is a very large amount."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a loan if the case is in Lok Adalat?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, Lok Adalat is actually the best place to settle. Agreements made in Lok Adalat have the same force as a legal decree and are final and binding."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I don't have the lump sum money for settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Some banks allow 'Short Term Settlements' where you pay the settled amount in 2 to 3 monthly installments. However, true lump sum offers usually get the highest waivers."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Should I tell the bank I am using a professional negotiator?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, disclosing professional representation often makes the bank take your request more seriously. Firms like SettleLoans handle the communication formally via legal and financial channels."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -767,7 +682,7 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-6xl font-black mb-8 leading-[0.95] tracking-tighter uppercase italic">Break the cycle <br /> of debt today</h2>
                                 <p className="text-lg md:text-3xl opacity-90 max-w-3xl mx-auto mb-12 leading-tight font-light">
-                                    Join thousands of debt-free Indians who chose professional representation over constant harassment.
+                                    Talk to our team about your options.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-6 px-16 rounded-[12px] text-2xl hover:bg-blue-600 transition-all shadow-[0_10px_30px_rgba(31,94,255,0.4)] hover:-translate-y-2 uppercase tracking-wide">
                                     Free Consultation
@@ -785,12 +700,6 @@ export default function TypicalProcessPersonalLoanSettlementPage() {
                             <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#DEDEDE]/10 group">
                                 <div className="bg-[#1F5EFF] p-4 text-center">
                                     <div className="text-lg font-black text-white uppercase tracking-wider italic">Expert Help</div>
-                                    <div className="flex justify-center gap-1 mt-1">
-                                        {[...Array(5)].map((_, i) => (
-                                            <FontAwesomeIcon key={i} icon={faStar} className="text-yellow-300 text-[8px]" />
-                                        ))}
-                                        <span className="text-[10px] text-white/80 ml-1 font-bold">4.9/5</span>
-                                    </div>
                                 </div>
                                 <div className="p-8 text-center text-white">
                                     <p className="mb-8 text-sm text-[#DEDEDE]/80 leading-relaxed font-normal">

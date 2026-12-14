@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'MobiKwik Zip Pay Later Settlement | SettleLoans',
   description: 'Learn how to settle MobiKwik ZIP Pay Later debt legally. Stop penalty interest compounding and negotiate formal closure via SettleLoans.',
   keywords: [
@@ -347,7 +348,7 @@ export default function MobiKwikZipPayLaterSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending Guidelines Compliant</span>
+              <span>Covers: RBI Digital Lending Guidelines</span>
             </span>
           </div>
 

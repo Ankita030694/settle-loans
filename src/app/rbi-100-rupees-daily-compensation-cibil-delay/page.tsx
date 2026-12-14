@@ -39,6 +39,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'RBI ₹100 Daily CIBIL Delay Compensation | SettleLoans',
   description: 'Claim RBI ₹100 per day compensation for delayed CIBIL updates. Learn statutory 30-day resolution rules, dispute filing steps, and legal claim rights.',
   keywords: [
@@ -279,7 +280,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI DoR.FIN.REC.48 &amp; CICRA 2005 Compliant</span>
+              <span>Covers: RBI DoR.FIN.REC.48 &amp; CICRA 2005</span>
             </span>
           </div>
 
@@ -784,7 +785,7 @@ export default function Rbi100RupeesDailyCompensationCibilDelayPage() {
                   Wilful Defaulter Norms
                 </Link>
                 <Link
-                  href="/step-by-step-guide-rbi-ombudsman-complaint-recovery-harassment"
+                  href="/rbi-ombudsman-complaint-loan-recovery-harassment"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   RBI Ombudsman Complaint Guide

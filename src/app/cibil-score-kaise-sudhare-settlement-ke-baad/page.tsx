@@ -34,6 +34,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'CIBIL Score Kaise Sudhare Settlement Ke Baad (550 to 750+ Guide 2026)',
   description: 'Loan settlement ke baad CIBIL score kaise sudhare? Complete legal and financial guide on converting Settled status to Closed, secured credit cards, and credit mix.',
   keywords: [
@@ -254,7 +255,7 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; CICRA Compliant</span>
+              <span>Covers: RBI &amp; CICRA</span>
             </span>
           </div>
 

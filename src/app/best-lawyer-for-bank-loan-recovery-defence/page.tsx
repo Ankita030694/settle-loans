@@ -6,6 +6,7 @@ import { faStar } from "@fortawesome/free-solid-svg-icons";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for Bank Loan Recovery Defence India | 2026 Legal Guide",
     description: "Expert legal defence against bank loan recovery actions. Protect your assets from SARFAESI, DRT, and IBC proceedings. Technical legal audits and lender liability strategies.",
     alternates: {

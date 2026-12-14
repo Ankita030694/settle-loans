@@ -564,7 +564,7 @@ export default function DebtSettlementSuccessRatePage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/how-to-avoid-debt-settlement-scams-in-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/how-to-avoid-loan-settlement-scams" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Avoiding Fraudulent Help
                     </Link>

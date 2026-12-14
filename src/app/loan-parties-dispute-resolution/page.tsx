@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Loan Parties Dispute Resolution India | Legal Help for Recovery Conflicts",
     description: "Expert legal advisory for loan party disputes in India. Navigate DRT procedures, Banking Ombudsman complaints, and ADR mechanisms.",
     alternates: {
@@ -52,107 +53,6 @@ export default function LoanPartiesDisputeResolutionPage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-parties-dispute-resolution#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/loan-parties-dispute-resolution#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What constitutes a loan dispute in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A loan dispute arises when there is a disagreement between the lender and borrower regarding interest rates, repayment terms, collateral valuation, or service deficiencies. It can also involve disputes between co borrowers or guarantors."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Who is the Banking Ombudsman?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The Banking Ombudsman is a senior official appointed by the RBI to redress customer complaints against certain services provided by banks. It is a cost free and fast track mechanism for dispute resolution."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I challenge a SARFAESI notice in court?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, you can challenge a Section 13(2) notice by sending a representation to the bank. If they proceed to 13(4) possession, you can file a Securitization Application in the Debt Recovery Tribunal (DRT)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the role of the Debt Recovery Tribunal (DRT)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "DRTs are specialized courts established for the speedy recovery of debts due to banks and financial institutions. They typically handle cases where the outstanding amount is 20 lakh rupees or more."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is Alternative Dispute Resolution (ADR) in banking?",
-                        "acceptedAnswer": {
-                            "@type": { "@type": "Answer", "text": "ADR includes methods like Arbitration, Mediation, and Lok Adalats. These allow parties to resolve loan conflicts outside of traditional court rooms, often saving time and legal costs." }
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is mediation mandatory before filing a loan recovery case?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While not always mandatory, recent RBI guidelines and the Mediation Act 2023 strongly encourage pre litigation mediation. Many courts also refer loan disputes to mediation to seek amicable settlements."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a co borrower be held liable if the primary borrower defaults?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, in most loan agreements, co borrowers are 'jointly and severally' liable. This means the lender can recover the entire debt from any of the parties involved in the contract."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are Consumer Courts and how do they help in loan disputes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Consumer courts handle cases involving 'deficiency in service' by banks. If a bank charges hidden fees, fails to return documents, or engages in unfair trade practices, you can seek compensation through these forums."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a loan dispute affect my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, if the dispute leads to non payment, the bank will report it as a default. However, if the dispute is resolved or proven to be the bank's error, you can request a correction of your credit record."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can SettleLoans help in resolving party disputes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "SettleLoans provides expert legal representation, drafts replies to notices, represents you in DRT/Ombudsman proceedings, and conducts high level negotiations to reach a final settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is Lok Adalat and its benefits for loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lok Adalats are informal forums where parties can reach a settlement through compromise. The benefits include zero court fees and a final, non appealable award that has the same status as a civil court decree."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if a bank ignores my ombudsman complaint?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The Ombudsman has the power to pass an 'Award' against the bank. If the bank fails to follow it, the RBI can impose penalties. You also retain the right to approach higher courts if you are unsatisfied with the award."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -312,7 +212,7 @@ export default function LoanPartiesDisputeResolutionPage() {
                                 Disputes also frequently occur over the 'valuation of collateral'. When a loan enters the stressed category, banks often use auditors to revalue the property or assets. If these valuations are unfairly low, it can lead to immediate recovery actions. Technical disputes regarding the 'Drawing Power' in business loans or the 're-fixation of limits' also consume significant time and require specialized technical and legal expertise to resolve.
                             </p>
                             <p className="text-lg leading-relaxed mb-6">
-                                Furthermore, service deficiencies such as the failure to return original property documents after loan closure or incorrect reporting to CIBIL create long term damages for borrowers. At SettleLoans, we have handled thousands of such cases. We understand that while a bank sees a 'loan account number', you see your life's earnings and its future. We bring a human perspective to these technical conflicts, ensuring that the resolution is not just legal, but also fair.
+                                Furthermore, service deficiencies such as the failure to return original property documents after loan closure or incorrect reporting to CIBIL create long term damages for borrowers. We understand that while a bank sees a 'loan account number', you see your life's earnings and its future. We bring a human perspective to these technical conflicts, ensuring that the resolution is not just legal, but also fair.
                             </p>
                             <div className="bg-blue-50 p-8 rounded-xl border border-blue-200 mb-8">
                                 <h3 className="text-xl font-bold mb-4 text-blue-900">The Anatomy of an Interest Dispute</h3>

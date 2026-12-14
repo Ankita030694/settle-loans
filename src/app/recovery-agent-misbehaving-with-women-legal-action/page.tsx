@@ -40,6 +40,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Action on Recovery Agents Misbehaviour | SettleLoans',
   description: 'Recovery agent misbehaving with female borrowers? Learn strict RBI rules, Section 74 BNS criminal actions, and NCW remedies with SettleLoans.',
   keywords: [
@@ -319,7 +320,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>NCW &amp; RBI Master Directive Compliant</span>
+              <span>Covers: NCW &amp; RBI Master Directive</span>
             </span>
           </div>
 
@@ -836,7 +837,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
                   Agent Talking to Neighbors Defense
                 </Link>
                 <Link
-                  href="/recovery-agents-calling-relatives-friends"
+                  href="/recovery-agents-calling-family-members-law"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Agents Calling Relatives Defense
@@ -934,7 +935,7 @@ export default function RecoveryAgentMisbehavingWithWomenPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI Fair Practices Code Compliant</span>
+                  <span>Covers: RBI Fair Practices Code</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

@@ -269,7 +269,7 @@ export default function UnsecuredBusinessLoanSettlementClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Compromise Settlement Compliant</span>
+              <span>Covers: RBI Compromise Settlement</span>
             </span>
           </div>
 
@@ -860,7 +860,7 @@ export default function UnsecuredBusinessLoanSettlementClient() {
                   Settlement CIBIL Impact
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="text-xs font-semibold py-1.5 px-3 rounded-xl bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 transition-colors border border-slate-200"
                 >
                   Sanction Letter Verification

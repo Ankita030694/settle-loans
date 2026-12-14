@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import NoDuesCertificateAfterLoanSettlementClient from './NoDuesCertificateAfterLoanSettlementClient';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How to Get No Dues Certificate After Loan Settlement: Verification, RBI Rules & Legal Guide (2026)',
   description: 'Paid your loan settlement? Learn how to get and verify an authentic No Dues Certificate (NDC/NOC), RBI 30-day rules, ₹5,000/day compensation penalty, and avoid recovery scams.',
   keywords: [

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Settlement for Startup Founders in India | Venture Debt Relief",
   description: "Are you a startup founder struggling with personal guarantees and venture debt? Stop harassment & settle debt legally with SettleLoans.",
   alternates: {
@@ -52,92 +53,6 @@ export default function LoanSettlementStartupFoundersPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-startup-founders#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-for-startup-founders#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the biggest risk for startup founders with bank debt in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The personal guarantee is the biggest risk. Most Indian banks require founders to sign a personal guarantee, making them personally liable for the company's debt with their own assets."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle startup debt if my company is already being liquidated?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, but it is better to settle the personal guarantee component separately with the bank while the company liquidation proceeds in court or through the IBC."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does CGTMSE coverage help founders in loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If the loan is under CGTMSE, the bank is already covered by the government for up to 85% of the loss. This makes the bank much more willing to settle the remaining balance for a smaller amount from the founder."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will a loan settlement prevent me from starting a new company in the future?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It will not prevent you from starting a business, but it will significantly lower your and your company's CIBIL score, making it difficult to get bank credit for a few years. You will likely rely on equity funding during this period."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 'co-extensive liability' for founders?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under Section 128 of the Indian Contract Act, a guarantor is just as liable as the company. The bank can legally demand payment from the founder even before exhausting all efforts to collect from the company."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can venture debt from private funds be settled like bank loans?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, venture debt funds are often more flexible and can agree to settlements, especially if you show them a clear path of business failure and an honest offer for what can be recovered."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a founder's loan settlement process take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The timeframe is usually 6 to 9 months. It involves auditing the debt, presenting hardship evidence, and multiple rounds of negotiation with the bank's recovery head."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it possible to settle a business loan without impacting my co-founder?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Usually, all guarantors are jointly and severally liable. If you settle, the bank may still pursue the co-founder unless the settlement agreement clearly specifies that the entire account is closed for all parties."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I fear jail time for startup loan default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Simple startup failure is not a crime. However, if there was any fraud or misrepresentation in getting the loan, or if you ignore a court summon from a DRT, you could face legal consequences."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why hire SettleLoans for startup debt instead of a regular lawyer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SettleLoans combines legal expertise with specialized banking negotiation skills. We understand both the lawyer's notice and the bank manager's internal pressure to clear NPA files, ensuring a faster, cheaper resolution."
-            }
-          }
-        ]
       }
     ]
   };

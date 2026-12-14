@@ -55,28 +55,6 @@ export default function GoldLoanSettlementProcessPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/gold-loan-settlement-process#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/gold-loan-settlement-process#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "How is the reserve price calculated for a gold auction?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI rules state that the reserve price must be at least 85% of the average closing price of 22-carat gold over the last 30 working days. Starting April 2026, this floor will rise to 90%."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I stop a gold auction after the notice is published?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, as long as the physical auction has not commenced, you can settle the full dues (including auction costs) and reclaim your gold ornaments."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -364,7 +342,7 @@ export default function GoldLoanSettlementProcessPage() {
                             <div className="bg-white border border-[#DEDEDE] rounded-2xl p-6 shadow-sm">
                                 <div className="font-black text-[#2E2E2E] mb-4 uppercase text-xs tracking-widest border-b pb-2">Gold Recovery Links</div>
                                 <div className="space-y-4 text-justify">
-                                    <Link href="/what-happens-if-loan-emi-not-paid" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight">
                                         EMI Default Rules
                                     </Link>
                                     <Link href="/loan-settlement-process-in-india" className="block text-sm font-bold text-[#4A4A4A] hover:text-[#1F5EFF] transition-colors leading-tight">

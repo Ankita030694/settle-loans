@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Order 37 CPC Summary Suit for Loan Recovery: 10-Day Defense & OTS Guide',
   description: 'Bank filed a Summary Suit under Order 37 CPC for loan recovery? Learn how to enter appearance in 10 days, file Leave to Defend, raise triable issues, and negotiate an OTS.',
   keywords: [
@@ -297,7 +298,7 @@ export default function Order37SummarySuitDefensePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>CPC Order XXXVII &amp; RBI Master Norms Compliant</span>
+              <span>Covers: CPC Order XXXVII &amp; RBI Master Norms</span>
             </span>
           </div>
 

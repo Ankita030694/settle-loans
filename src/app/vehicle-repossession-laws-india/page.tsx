@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Vehicle Repossession Laws in India | SettleLoans",
   description: "Facing vehicle seizure or recovery harassment? Understand Supreme Court repossession judgments, RBI borrower rules, and emergency legal protections.",
   alternates: {

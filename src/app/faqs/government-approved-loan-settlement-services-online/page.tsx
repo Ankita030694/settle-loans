@@ -418,13 +418,13 @@ export default function GovernmentApprovedFAQ() {
                                 <div className="text-sm font-bold uppercase tracking-wider text-[var(--color-text-muted)] mb-4 border-b border-gray-100 pb-2">Top Resources</div>
                                 <ul className="space-y-4 text-sm font-medium">
                                     <li>
-                                        <Link href="/faqs/contact-details-top-rated-debt-resolution-companies-india" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                                        <Link href="/get-contact-details-for-top-rated-debt-resolution-companies-in-india" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                                             Company Directory
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/faqs/best-settlement-deal-vehicle-loan-online-services" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                                        <Link href="/how-to-get-the-best-settlement-deal-on-a-vehicle-loan-using-online-services" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                                             Vehicle Settlement
                                         </Link>

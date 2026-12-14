@@ -37,6 +37,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Union Bank Personal Loan Settlement | SettleLoans',
   description: 'Learn how to settle Union Bank of India personal loans legally. Navigate SAMB procedures and negotiate special OTS waivers with SettleLoans.',
   keywords: [
@@ -316,7 +317,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Direction Compliant</span>
+              <span>Covers: RBI Master Direction</span>
             </span>
           </div>
 
@@ -964,7 +965,7 @@ export default function UnionBankOfIndiaPersonalLoanSettlementPage() {
               <div className="space-y-2 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>100% RBI Fair Practices Compliant</span>
+                  <span>Covers: RBI Fair Practices</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

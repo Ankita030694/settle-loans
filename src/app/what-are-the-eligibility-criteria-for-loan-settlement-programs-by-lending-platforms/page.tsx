@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Eligibility Criteria for Loan Settlement Programs by Lending Platforms in India",
   description: "Explore the comprehensive eligibility criteria for loan settlement programs in India. Stop harassment & settle debt legally with SettleLoans.",
   alternates: {
@@ -53,93 +54,7 @@ export default function LoanSettlementEligibilityPage() {
         "datePublished": "2026-03-21",
         "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
       },
-      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/what-are-the-eligibility-criteria-for-loan-settlement-programs-by-lending-platforms#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the primary factor for loan settlement eligibility?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The primary factor is genuine financial hardship. You must prove that your inability to pay is due to a real crisis like job loss or medical emergency, not a lack of intent."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does every defaulter qualify for a settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Banks evaluate your total asset profile and CIBIL history. If you have the means to pay but are choosing not to, you will be considered a 'Willful Defaulter' and will not be eligible for settlement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a settled loan better than a default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. While both harm your credit score, a settlement provides legal finality and stops the accumulation of interest and harassment from recovery agents."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are car loans eligible for settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Rarely. Car loans are secured. Banks prefer to repossess and auction the vehicle to recover their dues rather than offering a waiver."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long must a loan be overdue before settlement becomes an option?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Most banks only consider settlement after the loan becomes an NPA, which typically happens after 90 days of missed EMIs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do fintech apps offer settlement programs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, many fintech apps are partnered with NBFCs and offer settlement options for small ticket loans once they realize it is more expensive to pursue recovery."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a loan if a court case is pending?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can settle out of court, and the bank will then file a petition to withdraw the case once the settled amount is paid."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of CIBIL in eligibility?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "CIBIL shows your entire credit history. If the bank sees that you are paying other luxuries but defaulting on them, they will reject your settlement request."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there an age limit for loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There is no formal age limit, but senior citizens facing medical issues often find it easier to get waivers on empathetic grounds."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I wait for the bank to offer a settlement or initiate it myself?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is always better to proactively initiate. It shows your intent to resolve the matter and allows you to negotiate from a position of relative control."
-            }
-          }
-        ]
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
 

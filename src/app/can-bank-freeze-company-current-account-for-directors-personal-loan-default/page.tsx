@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Can a Bank Freeze a Company Current Account for a Director's Personal Loan Default?",
   description: "Learn why a bank cannot legally freeze a Private Limited Company or MSME current account to recover a director's personal loan default. Understand the corporate veil.",
   alternates: {

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Bank Recovery Agent Threatening Me | Legal Rights & RBI Rules 2026",
   description: "Are you being threatened by a bank recovery agent? Learn your legal rights under RBI rules, how to stop harassment, and steps to file a complaint.",
   alternates: {
@@ -52,92 +53,6 @@ export default function BankRecoveryAgentThreateningMePage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/bank-recovery-agent-threatening-me#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/bank-recovery-agent-threatening-me#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can a bank recovery agent enter my house without permission?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. A recovery agent cannot enter your house without your permission. If they do, it is considered trespassing. They must respect your privacy and can only visit between 8 AM and 7 PM."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if a recovery agent threatens me with jail?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Debt default is a civil matter, not a criminal one. Threatening someone with jail for a loan default is illegal. You should record the call and file a complaint with the bank and the police."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can recovery agents call my family or neighbors?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. RBI guidelines strictly prohibit recovery agents from contacting your family members, friends, or neighbors to discuss your debt. This is a violation of your privacy rights."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is verbal abuse by recovery agents allowed?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely not. The use of abusive, foul, or threatening language is a serious violation of the RBI Fair Practice Code. Such behavior can lead to heavy penalties for the bank."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the permissible hours for recovery agents to call?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "According to RBI guidelines, recovery agents can only call or visit you between 8:00 AM and 7:00 PM. Any calls before or after these hours constitute harassment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I sign any documents given by a recovery agent?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You should never sign any document without reading it thoroughly. It is best to avoid signing anything in a high-pressure situation and consult a legal expert first."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I verify if a recovery agent is genuine?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Every authorized recovery agent must carry a valid ID card issued by the bank and an authorization letter. You have the right to demand to see these before speaking with them."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I file an FIR against a threatening recovery agent?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. If an agent uses physical force, threats of violence, or criminal intimidation, you can and should file an FIR at your local police station under the relevant sections of the Bharatiya Nyaya Sanhita (BNS), which replaced the IPC from 1 July 2024."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of the RBI Ombudsman in recovery harassment?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If the bank does not resolve your harassment complaint within 30 days, you can escalate the matter to the RBI Ombudsman, who has the power to order the bank to pay compensation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can SettleLoans help stop recovery agent calls?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. SettleLoans provides professional debt management and negotiation services. Once you enroll, we handle all communication with the bank and agents, effectively stopping the harassment."
-            }
-          }
-        ]
       }
     ]
   };
@@ -230,7 +145,7 @@ export default function BankRecoveryAgentThreateningMePage() {
                   If you have reached this page because you just hung up a phone call filled with threats, or because there is an aggressive stranger standing at your door, please take a moment to breathe. The fear you are feeling right now is exactly what these agents rely on to control you. But knowledge is the ultimate antidote to fear. When you know your rights, the power dynamic shifts balance in your favor.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6">
-                  At SettleLoans, we have helped thousands of individuals who were in your exact position. We have seen people paralyzed by the thought of social shame, job loss, or even physical harm. We want to tell you clearly: Debt is a financial contract, not a criminal offense. Failing to pay a loan does not make you a criminal, and it certainly does not give anyone the right to strip you of your dignity.
+                  We have seen people paralyzed by the thought of social shame, job loss, or even physical harm. We want to tell you clearly: Debt is a financial contract, not a criminal offense. Failing to pay a loan does not make you a criminal, and it certainly does not give anyone the right to strip you of your dignity.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
                   Do not let the silence consume you. We are here to stand with you against harassment. Together, we will navigate this storm and bring you back to a life of peace and financial freedom.
@@ -614,7 +529,7 @@ export default function BankRecoveryAgentThreateningMePage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Safe and Confidential</h3>
-                  <p className="opacity-90 text-sm">Join thousands who have found peace of mind with our protection.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">
@@ -641,7 +556,7 @@ export default function BankRecoveryAgentThreateningMePage() {
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Talk to us for Free
                   </Link>
-                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Private</p>
+                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
                 </div>
               </div>
 
@@ -668,7 +583,7 @@ export default function BankRecoveryAgentThreateningMePage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/recovery-agents-calling-family-members" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/recovery-agents-calling-family-members-law" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Protecting Your Family
                     </Link>

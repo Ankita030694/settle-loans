@@ -48,15 +48,6 @@ export default function VehicleLoanFAQ() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-22",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/best-settlement-deal-vehicle-loan-online-services#faq",
-                "mainEntity": [
-                    { "@type": "Question", "name": "Can a bank take my car if I miss 3 EMIs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, after 3 consecutive missed payments, the account is classified as an NPA, and the bank can initiate repossession procedures. However, they must follow the due process of law." } },
-                    { "@type": "Question", "name": "What is the RTO process after loan settlement?", "acceptedAnswer": { "@type": "Answer", "text": "After settlement, the bank issues an NOC (No Objection Certificate). You must submit this to the RTO to remove the 'Hypothecation' from your vehicle's RC." } },
-                    { "@type": "Question", "name": "Can I settle a commercial vehicle loan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, commercial vehicle (truck, taxi) loans can also be settled, though banks often look at the business's current operating status before agreeing." } }
-                ]
             }
         ]
     };

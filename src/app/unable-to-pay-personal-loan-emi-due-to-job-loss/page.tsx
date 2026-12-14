@@ -409,7 +409,7 @@ export default function UnableToPayPersonalLoanEmiJobLossPage() {
                 In India&apos;s mid-to-senior hiring market, background verification, multi-round technical loops, and joining windows routinely stretch 90 to 180 days. If your household rent, school fees, utilities, and groceries cost Rs. 55,000 per month and you also carry Rs. 62,000 in combined personal loan EMIs across two or three lenders, allowing automatic debits to run unchecked drains Rs. 1.86 Lakhs of irreplaceable cash in 90 days without reducing your loan principal by even 10%.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Unlike post-default guides that start 6 months after unemployment (covered separately in our <Link href="/job-loss-loan-settlement-process" className="text-[#1F5EFF] font-semibold underline">post-NPA job-loss settlement dossier guide</Link>), this page focuses exclusively on your <strong>first 90 days from the moment HR communicates your last working day (LWD)</strong>. Before your corporate SSO login and HRMS portal access are revoked, download and store offline:
+                Unlike post-default guides that start 6 months after unemployment (covered separately in our <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="text-[#1F5EFF] font-semibold underline">post-NPA job-loss settlement dossier guide</Link>), this page focuses exclusively on your <strong>first 90 days from the moment HR communicates your last working day (LWD)</strong>. Before your corporate SSO login and HRMS portal access are revoked, download and store offline:
               </p>
               <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-slate-700">
                 <li><strong>Official Termination / Workforce Reduction / Relieving Communication:</strong> Save the exact email or HR letter confirming redundancy, role elimination, or business restructuring (even if HR asks for a mutual separation resignation format, preserve the preceding HR email trail or severance calculation sheet).</li>
@@ -674,7 +674,7 @@ export default function UnableToPayPersonalLoanEmiJobLossPage() {
                 If 90 days pass and you either remain between jobs or secure a role at a compressed compensation package that cannot service legacy EMIs, your personal loans cross 90 DPD into Non-Performing Asset (NPA) status. Because you protected your F&amp;F severance in Week 1, avoided draining your EPF on futile partial EMIs, and documented your layoff hardship cleanly in writing, you enter NPA negotiations from a position of strength rather than desperation.
               </p>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                At this stage, credit committees evaluate the Net Present Value (NPV) of an immediate lump-sum compromise against a multi-year unsecured recovery cycle against an unemployed borrower. Once your loans cross 90 DPD, continue straight to our post-NPA execution playbooks: <Link href="/job-loss-loan-settlement-process" className="text-[#1F5EFF] font-semibold underline">Job-Loss Loan Settlement Dossier &amp; OTS Process</Link> and <Link href="/loan-settlement-during-job-loss" className="text-[#1F5EFF] font-semibold underline">Loan Settlement During Job Loss Overview</Link>. Remember: never pay a single rupee toward any compromise offer without first verifying an official bank letterhead OTS Sanction Letter confirming full waiver of residual principal, interest, bounce fees, and penal charges.
+                At this stage, credit committees evaluate the Net Present Value (NPV) of an immediate lump-sum compromise against a multi-year unsecured recovery cycle against an unemployed borrower. Once your loans cross 90 DPD, continue straight to our post-NPA execution playbooks: <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="text-[#1F5EFF] font-semibold underline">Job-Loss Loan Settlement Dossier &amp; OTS Process</Link> and <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="text-[#1F5EFF] font-semibold underline">Loan Settlement During Job Loss Overview</Link>. Remember: never pay a single rupee toward any compromise offer without first verifying an official bank letterhead OTS Sanction Letter confirming full waiver of residual principal, interest, bounce fees, and penal charges.
               </p>
             </section>
 
@@ -899,10 +899,10 @@ export default function UnableToPayPersonalLoanEmiJobLossPage() {
                 Related Salaried Layoff &amp; Personal Loan Guides
               </h3>
               <div className="flex flex-wrap gap-2">
-                <Link href="/job-loss-loan-settlement-process" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Post-NPA Job-Loss Settlement Process
                 </Link>
-                <Link href="/loan-settlement-during-job-loss" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Loan Settlement During Job Loss
                 </Link>
                 <Link href="/bank-freeze-salary-account-loan-default" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

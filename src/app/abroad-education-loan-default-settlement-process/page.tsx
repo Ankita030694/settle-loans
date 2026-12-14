@@ -33,6 +33,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Abroad Education Loan Default Options | SettleLoans',
   description: 'Defaulting on international student loans? Learn how to protect Indian co-signers and settle abroad education debt with SettleLoans.',
   keywords: [
@@ -295,7 +296,7 @@ export default function AbroadEducationLoanDefaultSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices &amp; Senior Citizen Protection Compliant</span>
+              <span>Covers: RBI Fair Practices &amp; Senior Citizen Protection</span>
             </span>
           </div>
 
@@ -990,7 +991,7 @@ export default function AbroadEducationLoanDefaultSettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>Senior Citizens Act &amp; RBI Compliant</span>
+                  <span>Covers: Senior Citizens Act &amp; RBI</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

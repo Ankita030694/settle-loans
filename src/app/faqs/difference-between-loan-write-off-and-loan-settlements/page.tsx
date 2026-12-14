@@ -46,15 +46,6 @@ export default function LoanWriteOffVsSettlementPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-22",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/difference-between-loan-write-off-and-loan-settlements#faq",
-                "mainEntity": [
-                    { "@type": "Question", "name": "Does a write-off mean I don't have to pay?", "acceptedAnswer": { "@type": "Answer", "text": "No. A write-off is an internal accounting move by the bank for tax purposes. You are still legally liable to pay the debt, and interest continues to accumulate." } },
-                    { "@type": "Question", "name": "What is the CIBIL status for a write-off?", "acceptedAnswer": { "@type": "Answer", "text": "The status will show as 'Written-Off'. This is considered highly negative by lenders and will prevent you from getting any new credit." } },
-                    { "@type": "Question", "name": "Can I settle a loan after it has been written off?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it is actually one of the best times to settle. Since the bank has already provisioned for the loss, they are often more open to a lump-sum compromise settlement." } }
-                ]
             }
         ]
     };

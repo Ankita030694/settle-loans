@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Can Banks Block Your PAN Card or Aadhaar Card for a Personal Loan Default?",
   description: "Are recovery agents threatening to block your PAN or Aadhaar card for a loan default? Learn the truth. Banks have zero legal authority to block your ID proofs.",
   alternates: {

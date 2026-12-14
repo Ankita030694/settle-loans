@@ -35,6 +35,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Home Loan After Personal Loan Settlement | SettleLoans',
   description: 'Can you get a home loan after settling personal loans? Discover the credit score rebuilding roadmap and lender approval rules via SettleLoans.',
   keywords: [
@@ -368,7 +369,7 @@ export default function GettingHomeLoanAfterPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; NHB Underwriting Compliant</span>
+              <span>Covers: RBI &amp; NHB Underwriting</span>
             </span>
           </div>
 

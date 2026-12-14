@@ -52,92 +52,6 @@ export default function RecoveryAgentCallingAfter7PMPage() {
         "datePublished": "2026-03-28",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/rbi-guidelines-calling-after-7pm#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are the allowed timings for recovery agents to call borrowers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "As per the RBI Master Circular, recovery agents can only call or visit a borrower between 8:00 AM and 7:00 PM. Any contact outside this window is a direct violation of RBI guidelines."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a recovery agent call me on a Sunday or public holiday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While RBI doesn't explicitly ban Sunday calls, the 8 AM to 7 PM rule still applies. However, constant calls on a holiday can be classified as harassment if the intent is to cause distress during a rest day."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is calling at 7:05 PM considered a violation?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The 7:00 PM deadline is strict. A single minute past the window is theoretically a violation, and repeated calls after 7 PM build a strong case for formal complaint against the lender."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I block a recovery agent's number if they call at night?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely. You have no legal obligation to entertain illegal calls. You should block the number but first take a screenshot of the call log as evidence of the time of the call."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if a recovery agent visits my home after 7 PM?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Do not open the door. Record a video of the agent at your gate or door, showing the time. Call the local police immediately as a night-time visit is an act of trespass and criminal intimidation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is WhatsApp or SMS allowed after 7 PM?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The RBI guidelines cover all forms of communication. Sending debt-related messages after 7 PM is treated the same as an illegal phone call."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the 7 PM rule apply to digital lending apps too?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, it applies to all RBI-regulated entities, including Fintech apps and their collection partners. Rogue apps that violate this rule are increasingly being banned by authorities."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a bank be fined for night-time recovery calls?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The RBI has the power to impose heavy monetary penalties on banks and NBFCs for 'deficient service' and violation of the Fair Practice Code regarding recovery timings."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the best way to prove that calls happened at night?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The incoming call log in your phone's dialer app is primary evidence. For better security, use a call recorder app that time-stamps the recordings, or have a second phone record the call screen showing the clock."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does SettleLoans stop late-night calls?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We issue a formal Cease and Desist notice to the bank's legal department. We clearly state that any further contact after 7 PM will result in a formal complaint to the RBI Ombudsman and a potentially multi-crore lawsuit for violation of the Right to Privacy."
-            }
-          }
-        ]
       }
     ]
   };
@@ -509,7 +423,7 @@ export default function RecoveryAgentCallingAfter7PMPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Reclaim Your Peace</h3>
-                  <p className="opacity-90 text-sm">Join thousands of Indians who have stopped late-night harassment with SettleLoans.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Loan Guarantor Legal Liability When Borrower Defaults',
   description: "A critical guide for individuals who signed as a guarantor for a friend or relative's loan in India, covering co-extensive liability and CIBIL impact.",
   alternates: {

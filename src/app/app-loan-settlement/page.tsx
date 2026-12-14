@@ -87,92 +87,6 @@ export default function AppLoanSettlementPage() {
         "datePublished": "2026-01-29",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/app-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/app-loan-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I settle a loan from apps like KreditBee or MoneyView?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Most popular loan apps like KreditBee, MoneyView, Navi, and CASHe are backed by RBI-registered NBFCs. They have legal provisions for 'One Time Settlement' (OTS) if you are facing genuine financial hardship. We negotiate with them directly to reduce your debt burden, typically achieving waivers of 40-50% on the outstanding amount."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I handle harassment from illegal/Chinese loan apps?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Illegal apps engaging in blackmail (morphed photos, calling contacts) are committing cybercrimes. You should NOT pay them out of fear. The solution is filing a Cyber Crime Complaint immediately. We assist you in drafting and filing these complaints to stop the harassment. Paying them only leads to further extortion."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will loan apps send agents to my home?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Legal RBI-registered apps can send agents, but they must follow strict limitations: visits only between 7 AM - 7 PM, valid ID cards required, and no misbehavior. Illegal apps usually do not have physical agents; they operate virtually through threats. If anyone threatens violence, it is a police matter."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does settling a loan app debt affect my CIBIL?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If the app is RBI-registered (e.g., Navi, Kissht), yes, settlement will be reported to CIBIL as 'Settled' or 'Written Off', and your score will drop. However, illegal apps often do not report to CIBIL at all. We help you identify which is which before you decide to pay."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get a refund of processing fees if I close the loan early?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, processing fees are usually non-refundable as they cover the cost of loan origination. However, if you are settling, we negotiate on the 'Principal Outstanding' amount, effectively waiving off interest and penalty charges, which often exceeds the processing fee amount."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does the settlement process take for apps?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For legal apps like MoneyView, it typically takes 30-45 days. The first step is stopping harassment, which happens within 48-72 hours of us taking over. The negotiation for the final amount takes longer as we wait for the loan to age and for the lender to offer the best discount."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What if the app threatens to block my PAN/Aadhaar?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Loan apps DO NOT have the authority to block your PAN or Aadhaar. Only government authorities can do that. This is a common scare tactic used by recovery agents. Ignore such threats. We can file a complaint against them for spreading misinformation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it safe to share my settlement letter with you?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, absolutely. We need to verify the settlement letter before you make any payment. Many fraudulent agents issue fake settlement letters to steal money. We verify the authenticity of the letter with the lender's central team to ensure your payment actually closes the loan."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does KreditBee initiate legal action for small amounts?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For small amounts (e.g., < ₹10,000), legal action is rare due to the cost involved. However, they may still send legal notices to pressure you. For larger amounts, they can initiate arbitration. We handle all such legal correspondence for you."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle multiple loans at once?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. If you have 5-6 app loans, we recommend a consolidated settlement strategy. We prioritize the most aggressive lenders and those with the highest interest rates. We can help you plan a monthly budget to settle them one by one."
-            }
-          }
-        ]
       }
     ]
   };
@@ -627,9 +541,7 @@ Regards,<br/>
             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 text-center">
               Major Apps We Settle
             </h2>
-            <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
-              We have successfully negotiated settlements for thousands of clients with these RBI-registered digital lenders.
-            </p>
+            <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Talk to our team about your options.</p>
             
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {["KreditBee", "MoneyView", "Navi", "Kissht", "CASHe", "mPokket", "SmartCoin (Olyv)", "Nira", "PaySense", "Fibe (EarlySalary)", "LazyPay", "Simple", "Home Credit", "Stashfin", "Cred", "Slice"].map((app, i) => (

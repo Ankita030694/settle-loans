@@ -55,92 +55,6 @@ export default function RecoveryAgentsCallFamilyPage() {
                 "datePublished": "2026-04-18",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-recovery-agents-call-family-colleagues#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/can-recovery-agents-call-family-colleagues#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is it legal for recovery agents to call my family members?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. Under the RBI's Master Circular on Fair Practice Code, recovery agents are strictly prohibited from contacting third parties, including family members, unless they are co-applicants or guarantors. Contacting relatives to discuss your debt is a violation of privacy and classified as harassment."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a recovery agent call my office or HR department?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. Calling a borrower's workplace, colleagues, or superiors is a severe violation of RBI guidelines and can be grounds for significant penalties against the bank. This action is intended to shame the borrower and is legally actionable."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the allowed calling hours for recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "As per RBI guidelines, recovery agents can only call borrowers between 8:00 AM and 7:00 PM. Any call received after 7:00 PM or before 8:00 AM is considered a violation of the Fair Practice Code."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do agents get the numbers of my friends and relatives?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Agents often use unethical 'scraping' techniques on social media or access contact lists if you have granted permissions to predatory lending apps. This is a breach of data privacy laws in India."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What can I do if an agent threatens my family over the phone?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Immediately record the call and note the agent's name and frequency of calls. File a police complaint for criminal intimidation (Section 351 BNS, formerly Sections 503/506 IPC) and report the harassment to the bank's Nodal Officer and the RBI Ombudsman."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I sue a bank for my colleagues finding out about my loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. You can file a civil suit for defamation and damages for mental agony. Disclosing your debt status to your employer or colleagues is a breach of the confidentiality clause in your loan agreement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do recovery agents have the right to enter my house without permission?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Agents can visit your home for legitimate recovery purposes, but they cannot enter without your consent. They must respect your privacy and cannot engage in any behavior that humiliates you in front of neighbors."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are digital lending apps also bound by these recovery rules?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. The RBI's Digital Lending Guidelines 2022 explicitly state that Regulated Entities (banks/NBFCs) are responsible for the conduct of their Lending Service Providers (LSPs) and recovery agents. The same rules apply to app-based loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will settling my loan stop the harassment?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. A formal settlement ends the recovery process. However, you should ensure that the harassment stops during the negotiation phase by engaging a professional service like SettleLoans to handle all communications."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the penalty for a bank if their agent harasses me?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The RBI can impose heavy monetary penalties on banks. In some cases, the RBI has banned banks from using recovery agents for specific periods due to repeated violations of harassment guidelines."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -483,7 +397,7 @@ export default function RecoveryAgentsCallFamilyPage() {
                         <section id="role-of-settleloans" className="scroll-mt-32 mb-16 mt-16">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-8 leading-tight">The Role of SettleLoans: Your Professional Shield</h2>
                             <p className="text-lg leading-relaxed mb-6">
-                                Why do thousands of Indians choose SettleLoans? Because we speak the language the banks understand. When you represent yourself, agents see a victim. When SettleLoans represents you, they see a legal firewall.
+                                Why work with SettleLoans? Because we speak the language the banks understand. When you represent yourself, agents see a victim. When SettleLoans represents you, they see a legal firewall.
                             </p>
                             <div className="p-10 bg-[#F8FAFC] rounded-[50px] border border-[#1F5EFF]/20">
                                 <h3 className="text-2xl font-black text-[#2E2E2E] mb-6">How We Stop Third-Party Calls:</h3>

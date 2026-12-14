@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Settlement of Personal Loan Immediately with Low Funds | SettleLoans",
   description: "Struggling with debt? Learn how to negotiate a settlement of personal loan immediately even with low funds. Expert legal advice to stop harassment; the final amount depends on your lender and case.",
   alternates: {
@@ -52,92 +53,6 @@ export default function PersonalLoanSettlementImmediatelyPage() {
         "datePublished": "2026-04-18",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/settlement-of-personal-loan-immediately-with-low-funds#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/settlement-of-personal-loan-immediately-with-low-funds#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How to settle a personal loan when I have no money?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If you have almost zero funds, you must focus on extreme hardship documentation. Banks will only accept deep discounts (up to 70-80% in rare cases) if you prove that you have no assets, no income, and severe medical or personal crises. Seeking help from family or liquidating very small assets is often the only way to generate the lump sum needed."
-            }
-          },
-          {
-              "@type": "Question",
-              "name": "Can I settle my loan immediately after one missed EMI?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Technically, banks prefer waiting until the loan becomes a Non-Performing Asset (90 days overdue). However, if you can prove that you will never be able to pay again (e.g., permanent job loss), some banks may initiate discussions earlier to avoid the cost of recovery."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "What is the minimum settlement percentage banks accept?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Most banks start discussions at 50-60% of the principal. With strong negotiation and proof of low funds, you can often bring this down to 30-40% of the total outstanding amount. Rare cases see even lower results."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Will I go to jail if I cannot pay the settlement amount?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No, personal loan default is a civil matter, not a criminal one. However, if you have signed security cheques that 'bounce,' the bank can file a case under Section 138 of the Negotiable Instruments Act, which is criminal. Settlement usually involves withdrawing such cases."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "How does personal loan settlement affect my credit score for 2026?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A settlement will drop your score by 75-100 points and leave a 'Settled' tag on your CIBIL report for 7 years. However, this is temporary and you can start rebuilding your score after 6 months using secured credit cards."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Is it better to settle or just stop paying?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Stopping payment lead to legal notices, court cases, and constant harassment. Settlement is 'damage control' that gives you a legal exit and mental peace, making it a far superior choice to perpetual default."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Can I negotiate settlement through a lawyer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, using a specialized firm like SettleLoans ensures that all communication is legal, documentation is professional, and you are protected from the aggressive tactics often used against individual borrowers."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "What documents do I need to prove low funds to the bank?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "You need termination letters, bank statements showing zero balance, medical bills, proof of other debts, and a detailed letter explaining your total insolvency."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Does a settlement letter mean I am off the hook legally?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, provided the letter is genuine and you follow the payment terms exactly. It is a legally binding contract that bars the bank from further recovery for that specific account."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "How long does the 'Settled' status stay on CIBIL?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It remains in the credit history for 7 years from the date of settlement. However, its negative impact on score diminishes over time as you build new, positive credit history."
-              }
-          }
-        ]
       }
     ]
   };

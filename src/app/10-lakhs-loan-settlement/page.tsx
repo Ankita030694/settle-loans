@@ -52,92 +52,6 @@ export default function TenLakhsLoanSettlementPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/10-lakhs-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/10-lakhs-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Why is 10 lakhs a critical amount for loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "10 lakhs often triggers higher committee approvals at banks. It requires a more robust hardship case and better documentation than smaller loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the typical settlement percentage for a 10 lakh loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For 10 lakhs, banks usually look for 45% to 65% of the principal, but higher discounts are possible with expert negotiation and genuine hardship proof."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a 10 lakh loan in multiple installments?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, for larger amounts like 10 lakhs, banks are often more flexible, allowing 3 to 6 installments over 90 days to ensure the total recovery."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does 10 lakhs debt impact my career in finance or government?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A default or settlement of this size can be a roadblock for certain jobs requiring high creditworthiness. Settlement is the first step to clearing your record."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Should I wait for a 10 lakh loan to become an NPA?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks only consider settlement once the loan is an NPA (90+ days of default). However, you should prepare your settlement strategy long before that."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank file a case for 10 lakhs recovery?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, banks can file a civil suit or move to the Lok Adalat. Settlement is the most common way to avoid these legal proceedings effectively."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is 10 lakhs covered under the IBC Fresh Start process?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Currently, the Fresh Start process has lower limits. For 10 lakhs, a negotiated settlement or individual insolvency process is the standard route."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What if my 10 lakh loan is from multiple lenders?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "This requires debt consolidation or a synchronized settlement strategy across all lenders to prevent one from taking legal action while you settle another."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Will 10 lakhs settlement affect my family members?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Only if they are co-borrowers or guarantors. Their credit scores will also be impacted. Settlement closes the door for future claims against them too."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I start the 10 lakh settlement process?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Start by stopping all communication with agents and drafting a formal hardship letter to the bank's Nodal Officer or specialized settlement department."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -326,7 +240,7 @@ export default function TenLakhsLoanSettlementPage() {
                                 <div className="bg-white p-8 rounded-2xl border border-[#DEDEDE] shadow-sm">
                                     <h3 className="text-2xl font-bold text-[#1F5EFF] mb-4">The 'Staggered Settlement' Strategy</h3>
                                     <p className="mb-4">
-                                        While banks prefer a single lump sum, they are often more flexible for large amounts like 10 lakhs. We have a high success rate in negotiating staggered settlements. This involves paying, for example, 5 lakhs in three installments over 90 days.
+                                        While banks prefer a single lump sum, they are often more flexible for large amounts like 10 lakhs. This involves paying, for example, 5 lakhs in three installments over 90 days.
                                     </p>
                                     <p className="mb-4 text-gray-700">
                                         The key is to offer the first installment immediately upon receiving the sanction letter. This 'Good Faith' payment builds trust with the bank's committee. Ensure your sanction letter explicitly mentions this installment plan and that the account will be closed only after the final payment.

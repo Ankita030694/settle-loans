@@ -52,100 +52,6 @@ export default function BanksBlacklistAfterSettlementPage() {
                 "datePublished": "2026-03-12",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/will-banks-blacklist-you-after-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/will-banks-blacklist-you-after-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "1. Is there a common blacklist shared by all banks?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "There is no single 'blacklist' shared by all banks. However, all banks report to CIBIL and other credit bureaus. If you settle with one bank, others can see the 'Settled' status on your credit report."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "2. Can I get a credit card from the same bank I settled with?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Highly unlikely. Most banks maintain 'internal negative lists'. If you settle with Bank A, they will likely never issue you a new unsecured loan or credit card for many years."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "3. Can I settle a loan and then immediately get a loan from a different bank?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. All banks check CIBIL. It takes time (usually 12-24 months) to rebuild trust through small repayment behaviors before a new bank will take a risk on you."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "4. When does the 'Settled' status disappear from CIBIL?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In India, most credit bureaus keep account history for 7 years. After this, if the debt is reported as closed/settled, it may be removed or weighted significantly less."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "5. If I pay the remaining 'waived' amount later, will the blacklist be removed?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. This is called 'Settlement to Closure'. If you pay the waived amount, the bank will update your status to 'Closed' or 'Post-Settlement No Dues'."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "6. Can a bank freeze my savings account if I settled another loan with them?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Usually no, once the settlement is finalized and NDC is issued, the legal dispute ends. Post-settlement, they cannot legally freeze your new funds."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "7. Will my credit card limit ever increase after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Not on the same card (which will be closed). On new cards, limits start low and will only increase after 12-18 months of perfect usage."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "8. How do I know if I am on an internal blacklist?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If your CIBIL score is high (>750) but a specific bank rejects you with a reason like 'Internal Policy', it means you are on their negative list."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "9. Can SettleLoans help me get off a blacklist?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "We help you negotiate a 'Settlement to Closure' deal or ensure your CIBIL is updated correctly. We provide the legal roadmap to becoming creditworthy again."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "10. Does settling a gold loan lead to blacklisting?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Settling a secured loan is rare. If you settle, it's still reported, but since it's secured, the impact is slightly less severe than an unsecured card settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "11. Will my NRI status be affected by loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No, settlement is a civil matter. It does not affect your passport or visa status unless there is a specific 'Look-Out Circular' for multi-crore fraud."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -558,7 +464,7 @@ export default function BanksBlacklistAfterSettlementPage() {
                         <section id="human-impact" className="scroll-mt-32 mb-12 border-t border-[#DEDEDE] pt-12">
                             <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mb-6 leading-tight uppercase">The Human Impact: Why SettleLoans Cares</h2>
                             <p className="mb-6 leading-relaxed">
-                                At SettleLoans, we have seen thousands of people walk through our doors with the weight of the world on their shoulders. They aren't just worried about a number on a screen; they are worried about their ability to provide for their children, their standing in their community, and their own sense of self-worth.
+                                They aren't just worried about a number on a screen; they are worried about their ability to provide for their children, their standing in their community, and their own sense of self-worth.
                             </p>
                             <div className="bg-gray-900 text-white p-12 rounded-[50px] mb-12 shadow-2xl relative overflow-hidden">
                                 <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#1F5EFF] opacity-10 rounded-full -mb-48 -mr-48 blur-3xl"></div>

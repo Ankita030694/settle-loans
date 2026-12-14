@@ -356,7 +356,7 @@ export default function AndhraPradeshLoanSettlementPage() {
 
             <section className="mt-16 bg-[#1F5EFF] rounded-3xl p-10 text-center text-white shadow-2xl">
               <h2 className="text-3xl md:text-4xl font-black mb-4">Reclaim Your Financial Freedom in Andhra Pradesh</h2>
-              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">From Visakhapatnam to Tirupati, we have helped thousands of families settle their debts with dignity. Your fresh start is just a call away.</p>
+              <p className="mb-8 text-lg opacity-90 max-w-2xl mx-auto">From Visakhapatnam to Tirupati, Your fresh start is just a call away.</p>
               <div className="flex justify-center">
                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl hover:scale-105 transition-all text-xl shadow-lg">
                   Get Your Free Analysis

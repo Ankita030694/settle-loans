@@ -42,92 +42,6 @@ export default function SettleWithoutLawyerPage() {
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/can-i-settle-my-loan-without-a-lawyer#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is it legal to settle a loan without a lawyer in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, loan settlement is a mutual agreement between a borrower and a lender. There is no legal requirement to hire a lawyer for the negotiation process."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the latest RBI guidelines for 2025 regarding loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "RBI mandates transparent OTS frameworks, a minimum 30 day notice period before legal action, and strict anti-harassment codes for recovery agents."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does Section 138 differ from Section 25 in 2025?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Section 138 applies to physical cheque bounces, while Section 25 applies to electronic NACH/ECS bounces. Both carry similar potential criminal penalties, but 2025 rules favor e-filing and 90 day disposal."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "When is the next National Lok Adalat in 2025?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The 2025 schedule includes March 8, May 10, September 13, and December 13. These dates are prime opportunities for high discount settlements."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the bank stop calling me if I initiate settlement talks?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Once formal negotiations begin, recovery calls typically pause. Any harassment after that violates RBI's 2025 Fair Practice Code."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need a written letter before paying the settlement amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Absolutely. Never make a payment without a formal Settlement Offer Letter on the bank's letterhead stating it is a full and final settlement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does a settlement affect my CIBIL score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your score will be marked as 'Settled', reducing it by 75-100 points initially. However, it stops the zero interest compounding and ongoing default cycles."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle a loan that is still classified as 'Standard'?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Settlement usually begins after an account becomes an NPA, which is 90 days of non payment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a No Dues Certificate mandatory after settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, the No Dues Certificate (NDC) is your final legal proof of debt closure."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the floor for settlement discounts?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While there is no fixed rule, most banks aim for at least 30-40% of the principal, meaning waivers can reach 60-70% of the total outstanding."
-            }
-          }
-        ]
       }
     ]
   };
@@ -489,7 +403,7 @@ export default function SettleWithoutLawyerPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the thousands of Indians we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

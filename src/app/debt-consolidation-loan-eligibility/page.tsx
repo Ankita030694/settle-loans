@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Debt Consolidation Loan Eligibility & Options',
   description: 'Learn debt consolidation loan eligibility criteria in India. Master credit score requirements, income thresholds, and lender approval steps.',
   alternates: {

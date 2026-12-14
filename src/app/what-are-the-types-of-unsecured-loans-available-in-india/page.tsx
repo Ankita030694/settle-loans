@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "What Are the Types of Unsecured Loans Available in India?",
     description: "Looking for money without pledging your assets? Discover the complete list of unsecured loans available in India today, including personal loans and credit cards.",
     alternates: {
@@ -432,7 +433,7 @@ export default function TypesOfUnsecuredLoansPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/bank-loan-settlement-rules" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                                        <Link href="/loan-settlement-rules-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors flex-shrink-0"></span>
                                             Legal Rights of Defaulters
                                         </Link>

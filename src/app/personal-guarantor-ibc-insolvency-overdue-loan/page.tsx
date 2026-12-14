@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Personal Guarantor IBC Insolvency for Overdue Loans",
   description: "Did you stand as a personal guarantor for a failed corporate loan? The bank can now drag you into personal insolvency. Understand your risks under the IBC.",
   alternates: {

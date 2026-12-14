@@ -42,28 +42,6 @@ export default function RbiJuly2026GuidelinesPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/rbi-july-2026-recovery-guidelines" }
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What are the RBI recovery agent calling hours?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under RBI circular RBI/2022-23/108 (12 August 2022), recovery agents must not call borrowers before 8:00 AM or after 7:00 PM. The final 2026 RBI directions, issued on 6 August 2026 and effective from 1 January 2027, keep contact to between 8:00 AM and 7:00 PM unless the borrower authorises otherwise."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can recovery agents call my friends or family under the new 2026 guidelines?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. RBI's recovery-agent rules (circular RBI/2022-23/108) bar harassment of any kind, including acts meant to humiliate the borrower publicly or intrude on the privacy of the borrower's family members, referees and friends."
-                        }
-                    }
-                    // More FAQs will be added in the component
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
@@ -553,7 +531,7 @@ export default function RbiJuly2026GuidelinesPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/bank-loan-settlement-rules" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                        <Link href="/loan-settlement-rules-india" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
                                             <span className="w-2 h-2 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors flex-shrink-0"></span>
                                             Loan Settlement Rules
                                         </Link>

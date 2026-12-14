@@ -398,7 +398,7 @@ export default function BankersRightOfSetOffPage() {
                   <ul className="space-y-4">
                     {[
                       { text: "RBI Guidelines on Loan Recovery", link: "/rbi-rules-for-recovery-agents" },
-                      { text: "What to Do If EMI is Missed", link: "/what-happens-if-loan-emi-not-paid" },
+                      { text: "What to Do If EMI is Missed", link: "/missed-your-loan-emi-heres-what-to-do" },
                       { text: "Can Police Arrest for Loan?", link: "/can-i-go-to-jail-for-loan-default" },
                       { text: "How to Stop Harassment", link: "/how-to-stop-loan-recovery-harassment" }
                     ].map((item, i) => (

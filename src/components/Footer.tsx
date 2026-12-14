@@ -87,7 +87,7 @@ export default function Footer() {
               <Link href="/faqs/how-to-settle-loan" className="text-blue-600 hover:text-blue-800 text-base">How to Settle Loan</Link>
               <Link href="/faqs/ots-full-form" className="text-blue-600 hover:text-blue-800 text-base">OTS Full Form</Link>
               <Link href="/faqs/how-to-settle-debt-for-less" className="text-blue-600 hover:text-blue-800 text-base">Settle Debt for Less</Link>
-              <Link href="/faqs/can-i-get-loan-after-settlement" className="text-blue-600 hover:text-blue-800 text-base">Loan After Settlement</Link>
+              <Link href="/can-you-get-a-loan-again-after-settling-a-previous-loan" className="text-blue-600 hover:text-blue-800 text-base">Loan After Settlement</Link>
               <Link href="/faqs/eligibility-checker-for-loan-settlement" className="text-blue-600 hover:text-blue-800 text-base">Eligibility Checker</Link>
               <Link href="/faqs/free-consultation-loan-settlement" className="text-blue-600 hover:text-blue-800 text-base">Free Consultation</Link>
               <Link href="/faqs/loan-settlement-fees" className="text-blue-600 hover:text-blue-800 text-base">Settlement Fees</Link>
@@ -118,50 +118,19 @@ export default function Footer() {
           <div className="text-xl font-bold text-gray-900 mb-8 uppercase tracking-wider text-sm opacity-70">States & Cities We Serve</div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-x-4 gap-y-3">
             {[
-              { name: "Andaman & Nicobar", href: "/loan-settlement/andaman-and-nicobar" },
-              { name: "Andhra Pradesh", href: "/loan-settlement/andhra-pradesh" },
-              { name: "Arunachal Pradesh", href: "/loan-settlement/arunachal-pradesh" },
-              { name: "Assam", href: "/loan-settlement/assam" },
               { name: "Bengaluru", href: "/loan-settlement/bengaluru" },
-              { name: "Bihar", href: "/loan-settlement/bihar" },
               { name: "Chandigarh", href: "/loan-settlement/chandigarh" },
-              { name: "Chhattisgarh", href: "/loan-settlement/chhattisgarh" },
               { name: "Chennai", href: "/loan-settlement/chennai" },
-              { name: "Dadra & Nagar Haveli", href: null },
-              { name: "Daman & Diu", href: null },
               { name: "Delhi", href: "/loan-settlement/delhi" },
-              { name: "Goa", href: "/loan-settlement/goa" },
-              { name: "Gujarat", href: "/loan-settlement/gujarat" },
               { name: "Gurgaon", href: "/loan-settlement/gurgaon" },
-              { name: "Haryana", href: "/loan-settlement/haryana" },
               { name: "HDFC Bank Settlement", href: "/loan-settlement/hdfc-bank" },
               { name: "ICICI Bank Settlement", href: "/loan-settlement/icici-bank" },
-              { name: "Himachal Pradesh", href: "/loan-settlement/himachal-pradesh" },
-              { name: "Jammu & Kashmir", href: null },
-              { name: "Jharkhand", href: "/loan-settlement/jharkhand" },
-              { name: "Karnataka", href: "/loan-settlement/karnataka" },
               { name: "Kerala", href: "/loan-settlement/kerala" },
-              { name: "Ladakh", href: null },
-              { name: "Lakshadweep", href: null },
-              { name: "Madhya Pradesh", href: "/loan-settlement/madhya-pradesh" },
-              { name: "Maharashtra", href: "/loan-settlement/maharashtra" },
-              { name: "Manipur", href: null },
-              { name: "Meghalaya", href: "/loan-settlement/meghalaya" },
-              { name: "Mizoram", href: null },
               { name: "Mumbai", href: "/loan-settlement/mumbai" },
-              { name: "Nagaland", href: null },
-              { name: "Noida", href: "/loan-settlement/noida" },
               { name: "Odisha", href: "/loan-settlement/odisha" },
-              { name: "Puducherry", href: null },
               { name: "Punjab", href: "/loan-settlement/punjab" },
               { name: "Pune", href: "/loan-settlement/pune" },
-              { name: "Rajasthan", href: "/loan-settlement/rajasthan" },
-              { name: "Sikkim", href: null },
               { name: "Tamil Nadu", href: "/loan-settlement/tamil-nadu" },
-              { name: "Telangana", href: "/loan-settlement/telangana" },
-              { name: "Tripura", href: null },
-              { name: "Uttar Pradesh", href: "/loan-settlement/uttar-pradesh" },
-              { name: "Uttarakhand", href: "/loan-settlement/uttarakhand" },
               { name: "West Bengal", href: "/loan-settlement/west-bengal" },
               { name: "EMI Bounce Calculator", href: "/tools/personal-loan-emi-bounce-charges-calculator" },
               { name: "HDFC EMI Bounce Charges", href: "/hdfc-personal-loan-emi-bounce-charges" },

@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Loan Settlement vs Restructuring: Comparison',
   description: 'A stark comparative analysis of loan restructuring vs settlement. Discover how to convert personal loan to EMI, RBI loan restructuring guidelines, and...',
   alternates: {

@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'RBI Debt Resolution vs Loan Settlement | SettleLoans',
   description: 'Compare RBI Debt Resolution Framework restructuring with one-time loan settlement. Choose the right debt relief path with SettleLoans.',
   keywords: [
@@ -303,7 +304,7 @@ export default function RbiDebtResolutionFrameworkVsLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Prudential Framework &amp; Master Directions Compliant</span>
+              <span>Covers: RBI Prudential Framework &amp; Master Directions</span>
             </span>
           </div>
 
@@ -1081,7 +1082,7 @@ export default function RbiDebtResolutionFrameworkVsLoanSettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI Prudential Framework Compliant</span>
+                  <span>Covers: RBI Prudential Framework</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

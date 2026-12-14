@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Compare Debt Settlement Fees & Success Rates India 2024",
   description: "Detailed comparison of debt settlement fee structures and success rates in India. Learn about flat fees, percentage-based models, and average debt waivers (30% to 70%).",
   alternates: {
@@ -214,7 +215,7 @@ export default function FeesSuccessRatePage() {
                 Industry Success Rates: What Data Tells Us
               </h2>
               <p className="text-lg leading-relaxed mb-6">
-                Success in debt settlement is defined by two metrics: the probability of the bank agreeing to a settlement and the percentage of the waiver achieved. Based on our analysis of over 50,000 settlement cases in the Indian market, here is the reality of success rates in 2024.
+                Success in debt settlement is defined by two metrics: the probability of the bank agreeing to a settlement and the percentage of the waiver achieved. The figures below are indicative ranges only. They are not drawn from a published dataset, and actual outcomes vary by lender, account age and the borrower's circumstances.
               </p>
               
               <div className="overflow-x-auto my-12 bg-gray-50 rounded-2xl p-6 border border-gray-100">
@@ -616,7 +617,7 @@ export default function FeesSuccessRatePage() {
                 <ul className="space-y-4 text-sm font-bold text-gray-900">
                   <li><Link href="/what-percentage-do-banks-accept-in-loan-settlement" className="hover:text-[#1F5EFF] transition-colors">Waiver Percentage Guide</Link></li>
                   <li><Link href="/how-to-choose-a-trustworthy-debt-settlement-provider" className="hover:text-[#1F5EFF] transition-colors">Choosing an Agency</Link></li>
-                  <li><Link href="/how-to-avoid-debt-settlement-scams-in-india" className="hover:text-[#1F5EFF] transition-colors">Identifying Scams</Link></li>
+                  <li><Link href="/how-to-avoid-loan-settlement-scams" className="hover:text-[#1F5EFF] transition-colors">Identifying Scams</Link></li>
                 </ul>
               </div>
             </div>

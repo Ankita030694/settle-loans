@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Missed Car Loan EMI More Than 90 Days? RBI Rules on Vehicle Seizure",
   description: "Have you missed your car loan EMI for more than 90 days? Learn about RBI vehicle seizure rules, auto loan default consequences, and how to stop illegal towing.",
   alternates: {

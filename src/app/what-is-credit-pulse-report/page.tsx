@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "What is Credit Pulse Report? Meaning & How to Check",
   description: "Banks use a secret 'Credit Pulse' algorithm to decide your loan approval. Learn the Credit Pulse report meaning, how it differs from CIBIL.",
   alternates: {

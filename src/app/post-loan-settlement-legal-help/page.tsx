@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Post Loan Settlement Legal Help | NOC, Credit Repair & Bank Help",
     description: "Expert legal help after loan settlement in India. Navigate NOC collection, credit score repair, and stop bank harassment with our technical masterclass.",
     alternates: {
@@ -52,92 +53,6 @@ export default function PostLoanSettlementPage() {
                 "datePublished": "2026-03-06",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/post-loan-settlement-legal-help#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/post-loan-settlement-legal-help#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "How long does it take to get an NOC after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Typically, banks issue the No Objection Certificate (NOC) or No Dues Certificate (NDC) within 15 to 30 working days after the final settlement payment is cleared."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a settlement permanently ruin my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While it causes an immediate drop, it is not permanent. With disciplined financial behavior and correct credit rebuilding strategies, you can restore your score over 24 to 36 months."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What if the bank still calls me after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "This is a violation of the RBI Fair Practices Code. You should immediately send a legal notice with proof of settlement and file a complaint with the Banking Ombudsman."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I remove the 'Settled' status from my credit report?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You cannot remove it if it is accurate, but you can 'close' the account by paying the remaining balance (waived amount) later if you wish to clean the record completely. This is called 'Settled to Closed' transition."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What documents are required for post-settlement verification?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You must keep the Settlement Letter, payment receipts, and the final NOC/NDC received from the bank as your primary legal defense."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is a settled loan better than a default?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a settled loan shows that you intended to pay and reached a mutual agreement, whereas a default indicates a total failure to pay, which is viewed much more harshly by lenders."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How do I file a complaint against post-settlement harassment?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You can use the RBI CMS portal (cms.rbi.org.in) to file a complaint against the bank for continued harassment after the settlement agreement is honored."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I lose my NOC document?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You must file an FIR and then apply to the bank for a duplicate NOC. They may charge a small administrative fee for this service."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I get a credit card after settling a loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You might get a secured credit card (against a fixed deposit) immediately. Unsecured cards usually require a waiting period of 1 to 2 years of clean credit history post-settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a 'Closure Letter'?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A Closure Letter is a formal document from the lender stating that the loan account is closed in their books and no further dues are outstanding as per the agreed terms."
-                        }
-                    }
-                ]
             }
         ]
     };

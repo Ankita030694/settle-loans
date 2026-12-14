@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import PersonalLoanSettlementCibilImpactClient from './PersonalLoanSettlementCibilImpactClient';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Does Personal Loan Settlement Affect CIBIL? Score Drop & Recovery Guide (2026)',
   description: 'Does personal loan settlement affect CIBIL? Discover the exact score drop (75-150 pts), how long "Settled" status lasts (7 years), RBI guidelines.',
   alternates: {

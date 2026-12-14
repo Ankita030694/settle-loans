@@ -41,19 +41,6 @@ export default function HomeLoanCheckBouncePage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-home-loan-check-bounce-case" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Is cheque bounce a criminal offense in home loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, under Section 138 of the Negotiable Instruments Act, 1881, a cheque bounce for discharge of a legally enforceable debt is a criminal offense punishable with imprisonment up to 2 years or a fine up to double the cheque amount."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },

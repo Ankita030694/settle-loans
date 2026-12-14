@@ -557,7 +557,7 @@ export default function RecoveryHarassmentComplaintPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Stop the Stress?</h3>
-                  <p className="opacity-90 text-sm">Join thousands of Indians who have successfully reclaimed their peace of mind.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">
@@ -594,7 +594,7 @@ export default function RecoveryHarassmentComplaintPage() {
                 <nav className="flex flex-col gap-3">
                   <Link href="/rbi-rules-for-recovery-agents" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">RBI Rules for Recovery Agents</Link>
                   <Link href="/how-to-identify-fake-recovery-agents" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Identify Fake Recovery Agents</Link>
-                  <Link href="/can-recovery-agents-come-home" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Can Agents Come Home?</Link>
+                  <Link href="/recovery-agent-home-visit-rules" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Can Agents Come Home?</Link>
                   <Link href="/rbi-guidelines-calling-after-7pm" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Calling After 7 PM Rules</Link>
                   <Link href="/ignoring-calls-of-recovery-agent" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Should You Ignore Calls?</Link>
                   <Link href="/legal-notice-for-loan-settlement-harassment" className="text-sm font-bold text-gray-600 hover:text-[#1F5EFF] transition-colors leading-tight">Legal Notice for Harassment</Link>

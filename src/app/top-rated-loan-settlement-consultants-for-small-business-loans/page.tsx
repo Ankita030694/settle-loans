@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Top Rated Loan Settlement Consultants for Small Business Loans India",
   description: "Discover top-rated loan settlement consultants for MSME business loans in India. Compare legal expertise, fees, and negotiation track records.",
   alternates: {
@@ -161,7 +162,7 @@ export default function BusinessLoanSettlementPage() {
             </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Managing MSME debt is a professional challenge, not a personal failure. Connect with India's best consultants to settle your small business loans legally and maintain your operational dignity.
+              Managing MSME debt is a professional challenge, not a personal failure. Understand how consultants settle small business loans and what to check before hiring one.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">

@@ -420,7 +420,7 @@ export default function LoanSettlementMedicalEmergencyPage() {
                 <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                   Talk to an Expert
                 </Link>
-                <p className="mt-6 text-[10px] opacity-40 uppercase tracking-widest font-black">100% Legal & Private</p>
+                <p className="mt-6 text-[10px] opacity-40 uppercase tracking-widest font-black">Private consultation</p>
               </div>
             </div>
 
@@ -428,7 +428,7 @@ export default function LoanSettlementMedicalEmergencyPage() {
               <div className="text-sm font-black uppercase tracking-wider text-[#747474] mb-6 border-b border-[#DEDEDE] pb-2">Related Reading</div>
               <ul className="space-y-4 text-sm font-bold">
                 <li><Link href="/charities-that-pay-off-debt-in-india" className="text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors flex items-center gap-2 decoration-[#1F5EFF] underline decoration-2">NGO Support in India</Link></li>
-                <li><Link href="/how-to-manage-loan-with-no-job" className="text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors flex items-center gap-2 decoration-[#1F5EFF] underline decoration-2">Managing with No Job</Link></li>
+                <li><Link href="/unable-to-pay-personal-loan-emi-due-to-job-loss" className="text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors flex items-center gap-2 decoration-[#1F5EFF] underline decoration-2">Managing with No Job</Link></li>
                 <li><Link href="/punishment-for-non-payment-of-personal-loan-in-india" className="text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors flex items-center gap-2 decoration-[#1F5EFF] underline decoration-2">Legal Consequences</Link></li>
                 <li><Link href="/credit-score-improvement" className="text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors flex items-center gap-2 decoration-[#1F5EFF] underline decoration-2">Score Improvement</Link></li>
               </ul>
@@ -441,7 +441,7 @@ export default function LoanSettlementMedicalEmergencyPage() {
         <div className="w-full bg-[#2E2E2E] py-20 px-4 mt-20 text-center border-t border-[#1F5EFF]/20">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-5xl font-black text-white mb-6">Stop Waiting. Start Healing.</h2>
-            <p className="text-[#DEDEDE]/80 text-xl mb-10">Thousands of Indians have found their way back to financial health with our support. It is your turn now.</p>
+            <p className="text-[#DEDEDE]/80 text-xl mb-10">It is your turn now.</p>
             <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-5 px-12 rounded-xl hover:scale-105 transition-all shadow-xl text-xl">
               Book Your Free Call
             </Link>

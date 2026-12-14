@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Application to Unblock Bank Account for Loan EMI | Legal Format",
   description: "Bank froze account illegally? Get the exact letter format to unfreeze bank account and unblock account for EMI payment before other cheques bounce.",
   alternates: {
@@ -464,7 +465,7 @@ Sincerely,
                     </Link>
                   </li>
                   <li>
-                    <Link href="/what-happens-if-loan-emi-not-paid" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
+                    <Link href="/missed-your-loan-emi-heres-what-to-do" className="text-sm text-gray-600 hover:text-[#1F5EFF] flex items-center group">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                       If Loan EMI is Unpaid
                     </Link>

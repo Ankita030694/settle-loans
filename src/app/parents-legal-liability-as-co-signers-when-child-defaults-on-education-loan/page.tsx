@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Education Loan Defaults: Legal Liability of Parents as Co-Signers",
   description: "When a child defaults on an education loan due to joblessness, parents face severe legal liability. Learn how banks target retirement savings and how to settle the debt.",
   alternates: {
@@ -436,7 +437,7 @@ export default function ParentsLegalLiabilityPage() {
                   </div>
                   <ul className="space-y-4">
                     <li>
-                      <Link href="/can-recovery-agents-come-home" className="group flex items-center text-gray-700 hover:text-[#1F5EFF] transition-colors text-sm font-medium">
+                      <Link href="/recovery-agent-home-visit-rules" className="group flex items-center text-gray-700 hover:text-[#1F5EFF] transition-colors text-sm font-medium">
                         <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3 transition-colors"></span>
                         Stop Recovery Agent Harassment
                       </Link>

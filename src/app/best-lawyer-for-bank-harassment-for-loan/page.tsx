@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lawyer for Bank Harassment for Loan Recovery',
   description: 'Stop recovery agent harassment legally. Consult top banking lawyers using RBI guidelines and legal notices to protect your peace of mind.',
   alternates: {

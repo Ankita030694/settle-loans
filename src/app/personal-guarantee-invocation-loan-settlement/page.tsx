@@ -41,6 +41,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Personal Guarantee Invocation Rules | SettleLoans',
   description: 'Personal guarantee invoked for business loan default? Understand Section 128 Indian Contract Act defenses and settle debt with SettleLoans.',
   keywords: [
@@ -320,7 +321,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Compromise Settlement &amp; DRT Compliant</span>
+              <span>Covers: RBI Compromise Settlement &amp; DRT</span>
             </span>
           </div>
 
@@ -887,13 +888,13 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
                   Bank OTS Policy Blueprint
                 </Link>
                 <Link
-                  href="/10-crore-loan-settlement"
+                  href="/1-crore-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   10 Crore Corporate Debt Settlement
                 </Link>
                 <Link
-                  href="/5-crore-loan-settlement"
+                  href="/1-crore-loan-settlement"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   5 Crore Business Debt Settlement
@@ -995,7 +996,7 @@ export default function PersonalGuaranteeInvocationLoanSettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>Supreme Court Precedent Compliant</span>
+                  <span>Covers: Supreme Court Precedent</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

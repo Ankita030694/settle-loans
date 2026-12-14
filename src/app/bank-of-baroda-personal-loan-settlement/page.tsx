@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Bank of Baroda Personal Loan Settlement: SARB Process, OTS Rules & Haircut Matrix (2026)',
   description: 'Exhaustive legal guide to Bank of Baroda personal loan settlement. Master BOB Stressed Assets Recovery Branch (SARB) procedures.',
   keywords: [
@@ -323,7 +324,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Direction Compliant</span>
+              <span>Covers: RBI Master Direction</span>
             </span>
           </div>
 
@@ -1074,7 +1075,7 @@ export default function BankOfBarodaPersonalLoanSettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>100% RBI Fair Practices Compliant</span>
+                  <span>Covers: RBI Fair Practices</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

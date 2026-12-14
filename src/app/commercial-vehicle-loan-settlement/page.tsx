@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Commercial Vehicle Loan Settlement | SettleLoans",
   description: "Resolve commercial vehicle, truck, bus, and tractor loan defaults legally. Stop highway repossession and negotiate one-time settlement with lenders.",
   alternates: {

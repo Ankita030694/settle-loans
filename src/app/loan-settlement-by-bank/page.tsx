@@ -19,6 +19,7 @@ function slugify(text: string) {
 }
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Settlement for Banks in India | SettleLoans",
   description: "Banks and NBFCs in India with links to their loan settlement guides, official contact details and how the settlement process works.",
   alternates: {

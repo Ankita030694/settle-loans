@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Loan Foreclosure and Prepayment Charges Waiver Guide",
   description: "Don't pay the 4% foreclosure penalty! Discover the negotiation tactics you can use to get the branch manager to waive your pre-closure charges.",
   alternates: {

@@ -43,27 +43,6 @@ export default function MSMELoanLawyerPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-msme-personal-loan" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What is the 45-day payment rule for MSMEs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under the MSMED Act 2006, every buyer must pay the MSME supplier within 45 days. Failure to do so triggers penal interest at 3 times the RBI bank rate."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can MSMEs challenge SARFAESI notices in DRT?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, MSMEs can file a Securitization Application (SA) under Section 17 of the SARFAESI Act in the Debt Recovery Tribunal to challenge illegal possession or auction of their assets."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
@@ -417,7 +396,7 @@ export default function MSMELoanLawyerPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                                             Loan Defense
                                         </Link>

@@ -635,7 +635,7 @@ export default function PreNPASettlementPage() {
              <div className="absolute inset-0 bg-[#1F5EFF] opacity-0 group-hover:opacity-5 transition-opacity"></div>
              <h3 className="text-3xl md:text-5xl font-black mb-6">Ready to Take Control?</h3>
              <p className="text-xl opacity-80 mb-10 max-w-2xl mx-auto">
-               Stop the cycle of debt today. Talk to our legal experts and get a free analysis of your loan portfolio. We have helped thousands of families regain their peace.
+               Stop the cycle of debt today. Talk to our legal experts and get a free analysis of your loan portfolio. 
              </p>
              <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all text-xl shadow-2xl">
                Start Your Journey to Freedom
@@ -654,7 +654,7 @@ export default function PreNPASettlementPage() {
              <div className="bg-[#2E2E2E] rounded-3xl p-8 text-center text-white border border-white/10 shadow-2xl overflow-hidden relative group">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[#1F5EFF]/20 rounded-bl-full group-hover:scale-150 transition-transform"></div>
                 <div className="text-2xl font-black mb-4 relative z-10">Struggling with EMI?</div>
-                <p className="text-white/70 text-sm mb-6 relative z-10">Our experts have settled over 500 Crore Plus in debt for thousands of clients across India.</p>
+                <p className="text-white/70 text-sm mb-6 relative z-10">Talk to our team about your options.</p>
                 <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white font-black py-4 rounded-xl hover:bg-[#1F5EFF]/90 transition-colors shadow-lg">Get Free Advice</Link>
              </div>
 
@@ -680,7 +680,7 @@ export default function PreNPASettlementPage() {
                       </Link>
                    </li>
                    <li>
-                      <Link href="/penalty-waiver-request-letter" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] font-bold transition-colors">
+                      <Link href="/loan-penalty-waiver-request" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] font-bold transition-colors">
                         <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3"></span>
                         Negotiate Penal Charges
                       </Link>

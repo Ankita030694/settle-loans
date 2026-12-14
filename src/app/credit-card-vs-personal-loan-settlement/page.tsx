@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import CreditCardVsPersonalLoanSettlementClient from './CreditCardVsPersonalLoanSettlementClient';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Credit Card vs Personal Loan Settlement: Difference & Priority (2026)',
   description:
     'Confused between credit card vs personal loan settlement? Compare 50%–75% card haircuts vs 35%–60% loan discounts, legal risks, CIBIL impact.',

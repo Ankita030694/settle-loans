@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "How to Settle Loan with Bank legally in India | Step-by-Step Guide",
     description: "Learn how to settle loan with bank legally in India. Access expert negotiation tips, current RBI guidelines, and a step-by-step process to resolve debt.",
     alternates: {

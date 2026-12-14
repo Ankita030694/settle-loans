@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Property Auction Settlement Process & Loan Recovery Rules Explained",
   description: "Is the bank threatening to auction your property? Learn the strict legal DRT auction settlement process and discover how to stop bank auction loan recovery.",
   alternates: {

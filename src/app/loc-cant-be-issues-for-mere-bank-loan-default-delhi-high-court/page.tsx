@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Delhi HC: No LOC for Mere Bank Loan Default",
   description: "Delhi High Court rules banks cannot issue Lookout Circulars (LOC) solely for loan defaults. Understand your right to travel and remedies under Article 21.",
   alternates: {

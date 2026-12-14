@@ -500,7 +500,7 @@ export default function AppraisalIncrementRestructureOrSettlePage() {
                 4. Quantitative Formula: Restructuring vs ₹3L+ Settlement
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Use this exact four-row decision test 60 days ahead of your appraisal cycle (building on our <Link href="/personal-loan-settlement-vs-restructuring" className="text-[#1F5EFF] font-semibold underline">core restructuring vs settlement comparison</Link>):
+                Use this exact four-row decision test 60 days ahead of your appraisal cycle (building on our <Link href="/loan-settlement-vs-loan-restructuring-which-is-better" className="text-[#1F5EFF] font-semibold underline">core restructuring vs settlement comparison</Link>):
               </p>
               <div className="overflow-x-auto">
                 <table>
@@ -848,7 +848,7 @@ export default function AppraisalIncrementRestructureOrSettlePage() {
                 <Link href="/salary-cut-personal-loan-emi-restructuring-vs-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Salary Cut: Restructuring vs OTS
                 </Link>
-                <Link href="/personal-loan-settlement-vs-restructuring" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
+                <Link href="/loan-settlement-vs-loan-restructuring-which-is-better" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">
                   Settlement vs Restructuring Overview
                 </Link>
                 <Link href="/new-job-background-verification-after-loan-settlement" className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all">

@@ -52,92 +52,6 @@ export default function ConvertSettledToClosedPage() {
         "datePublished": "2026-03-27",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/can-i-convert-settled-to-closed-later#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/can-i-convert-settled-to-closed-later#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is it possible to change 'Settled' status to 'Closed' in CIBIL?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can change a 'Settled' status to 'Closed' by paying the remaining waived-off amount to the bank. Once the bank receives the full dues, they issue a 'No Dues Certificate' and update the status with credit bureaus."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does it take for CIBIL to show 'Closed' after paying the balance?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Typically, it takes 30 to 45 days for the bank to report the update and for CIBIL to reflect the 'Closed' status on your credit report."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will my credit score increase immediately after converting to 'Closed'?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The increase isn't always immediate, but 'Closed' is a positive status compared to 'Settled.' Over 6-12 months of disciplined financial behavior, your score will see a significant improvement."
-            }
-          },
-          {
-                "@type": "Question",
-                "name": "Do I need to pay interest on the waived-off amount to close the loan?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "In most cases, you only need to pay the principal balance that was waived. However, banks may sometimes ask for a nominal interest. It is best to negotiate this with the lender before making the payment."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What document proves my loan is converted to 'Closed'?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The 'No Dues Certificate' (NDC) or a 'Loan Closure Letter' is the official document that proves the loan is fully repaid and closed."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can SettleLoans assist me in this conversion process?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Absolutely. We specialize in negotiating with banks and ensuring that the legal documentation for status conversion is correctly handled so your credit report reflects the change accurately."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What if the bank refuses to update the status to 'Closed'?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "If you have paid the full dues and have an NDC, but the status isn't updated, you can raise a dispute with CIBIL or approach the Banking Ombudsman for resolution."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Does 'Settled' stay on my report forever?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "A 'Settled' status remains on your credit report for seven years. Converting it to 'Closed' replaces this negative mark with a positive one, significantly helping your future loan prospects."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I get a new credit card while a loan is 'Settled'?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "It is difficult but not impossible. Many premium lenders will reject your application. Converting the status to 'Closed' makes you much more attractive to banks for new credit products."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is there any tax impact of paying the waived amount?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Typically, paying back a debt doesn't have a negative tax impact. In fact, if the bank had reported the waiver as 'income' (rare for individuals), paying it back might clarify your tax position."
-                }
-            }
-        ]
       }
     ]
   };
@@ -640,7 +554,7 @@ export default function ConvertSettledToClosedPage() {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
-                    Join thousands of Indians who have restored their credit with our expert legal negotiation.
+                    Talk to our team about your options.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Speak to an Expert

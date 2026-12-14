@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import NriPersonalLoanSettlementIndiaClient from './NriPersonalLoanSettlementIndiaClient';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How NRI Can Settle Personal Loan in India: Remote OTS & Legal Defense (2026)',
   description: 'Can an NRI settle a personal loan in India remotely? Learn how to settle bank debt from abroad via Consular Power of Attorney (POA).',
   alternates: {

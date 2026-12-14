@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Initiate Loan Settlement via Bank Online Portal | Guide",
   description: "Learn how to start your loan settlement process online. Step-by-step guide for SBI, HDFC, ICICI, and Axis Bank portals. Discover the documents needed.",
   alternates: {

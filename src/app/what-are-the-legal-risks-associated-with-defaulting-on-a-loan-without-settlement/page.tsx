@@ -52,92 +52,6 @@ export default function LegalRisksLoanDefaultPage() {
         "datePublished": "2026-03-20",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/what-are-the-legal-risks-associated-with-defaulting-on-a-loan-without-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/what-are-the-legal-risks-associated-with-defaulting-on-a-loan-without-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I go to jail for defaulting on a personal loan in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Loan default is primarily a civil matter. You cannot be arrested just for being unable to pay. However, criminal charges can occur if there is fraud involved or if a cheque associated with the loan repayment bounces under Section 138 of the NI Act."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens after 180 days of loan default?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "By 180 days, the loan is fully classified as a Loss Asset. The bank will likely escalate to legal proceedings, such as a civil recovery suit or invoking the SARFAESI Act for secured loans, and may sell the debt to an Asset Reconstruction Company (ARC)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will the police arrest me for not paying credit card bills?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, the police do not handle simple credit card defaults as they are civil disputes. Banks must follow court procedures. Police only get involved in cases of proven financial fraud or if ordered by a court in specific criminal proceedings."
-            }
-          },
-          {
-                "@type": "Question",
-                "name": "What is a 'Wilful Defaulter'?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A wilful defaulter is defined by the RBI as someone who has the capacity to pay but chooses not to, or has diverted the loan funds for purposes other than what was originally sanctioned. This can lead to criminal charges."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can banks file a case for personal loan default?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, banks can file a civil suit for recovery in a civil court or approach the Debt Recovery Tribunal (DRT) if the outstanding amount exceeds Rs. 20 Lakhs."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What are my rights against recovery agents?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "According to RBI guidelines, recovery agents cannot harass you, use physical force, or call before 8 AM and after 7 PM. They must also respect your privacy and not shame you in front of neighbors."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Does loan settlement clear my CIBIL score?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Loan settlement closes the account but it is marked as 'Settled' rather than 'Closed' or 'Paid'. This impacts your score negatively for several years but is better than a chronic default."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What is the SARFAESI Act?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "The SARFAESI Act allows banks to seize and auction collateral for secured loans without court intervention if the loan has been an NPA for more than 90 days."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I settle a loan during a court case?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, you can always propose an out of court settlement or enter into a One-Time Settlement (OTS) scheme with the bank even if a suit is pending."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What should I do if I get a legal notice?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "You should consult a legal professional or a debt settlement expert immediately. Do not ignore the notice, as it may lead to an ex-parte decree against you in court."
-                }
-              }
-        ]
       }
     ]
   };
@@ -614,7 +528,7 @@ export default function LegalRisksLoanDefaultPage() {
                 <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                   Talk to a Lawyer
                 </Link>
-                <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Private</p>
+                <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
               </div>
             </div>
 

@@ -139,7 +139,7 @@ const CTA = () => {
           <p 
             className="text-center text-[16px] md:text-[20px] font-light leading-[1.4] md:leading-[23px] w-full text-neutral-400 max-w-[500px]"
           >
-            Stop harassment, reduce your debt by up to 50%, and regain your financial freedom with India&apos;s most trusted legal debt settlement team.
+            Talk to our team about recovery calls, settlement options and what a realistic outcome looks like for your loans.
           </p>
         </div>
 

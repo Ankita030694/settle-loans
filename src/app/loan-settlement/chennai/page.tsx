@@ -47,28 +47,6 @@ export default function ChennaiLoanSettlementPage() {
             "item": "https://www.settleloans.in/loan-settlement/chennai"
           }
         ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/chennai#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are the 2026 Lok Adalat dates in Chennai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The National Lok Adalats for 2026 in Chennai and across Tamil Nadu are scheduled for: March 14, May 9, September 12, and December 12. These sessions are organized by TNSLSA for settling bank disputes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is free legal aid available in Tamil Nadu for loan issues?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. If your annual income is below ₹3,00,000, you are eligible for free legal aid from the Tamil Nadu State Legal Services Authority (TNSLSA) to defend your rights against lenders."
-            }
-          }
-        ]
       }
     ]
   };
@@ -303,7 +281,7 @@ export default function ChennaiLoanSettlementPage() {
                   </div>
                 </div>
               </div>
-              <p className="mb-8">At SettleLoans, we don't just wait for the Lok Adalat to arrive. We start the "Pre-Adalat Negotiation" three months in advance. By the time the session starts on Mount Road or high court premises, we already have a written technical agreement with the bank's Nodal Officer. The Lok Adalat then serves as the final legal seal on that agreement, making the settlement permanent, binding, and non-appealable. This proactive strategy ensures that our Chennai clients get the maximum possible waiver (often up to 70% of the total dues) with the full backing of the judiciary.</p>
+              <p className="mb-8">At SettleLoans, we don't just wait for the Lok Adalat to arrive. We start the "Pre-Adalat Negotiation" three months in advance. By the time the session starts on Mount Road or high court premises, we already have a written technical agreement with the bank's Nodal Officer. The Lok Adalat then serves as the final legal seal on that agreement, making the settlement permanent, binding, and non-appealable. This proactive strategy ensures that our Chennai clients get the maximum possible waiver with the full backing of the judiciary.</p>
             </section>
 
             

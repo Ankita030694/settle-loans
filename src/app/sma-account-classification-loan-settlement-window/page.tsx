@@ -31,6 +31,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'SMA Account & Loan Settlement Window | SettleLoans',
   description: 'Understand SMA-0, SMA-1, and SMA-2 pre-NPA account classification. Settle overdue loans during the 90-day window with SettleLoans.',
   keywords: [
@@ -301,7 +302,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Prudential Framework &amp; Fair Lending Compliant</span>
+              <span>Covers: RBI Prudential Framework &amp; Fair Lending</span>
             </span>
           </div>
 
@@ -922,7 +923,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
               </h3>
               <div className="flex flex-wrap gap-2">
                 <Link
-                  href="/arrear-emi-meaning-vs-overdue"
+                  href="/what-is-arrear-emi"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Arrear EMI vs Overdue Guide
@@ -940,7 +941,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
                   Loan Penalty Waiver Guide
                 </Link>
                 <Link
-                  href="/cannot-pay-personal-loan-emi"
+                  href="/missed-your-loan-emi-heres-what-to-do"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Cannot Pay Personal Loan EMI
@@ -1045,7 +1046,7 @@ export default function SmaAccountClassificationLoanSettlementWindowPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI Prudential Framework Compliant</span>
+                  <span>Covers: RBI Prudential Framework</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

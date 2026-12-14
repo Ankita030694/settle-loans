@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Illegal Vehicle Repossession Rules | SettleLoans',
   description: 'Recovery agents snatching your bike or car on the road? Understand Supreme Court bans on forceful repossession and get legal help with SettleLoans.',
   keywords: [
@@ -311,7 +312,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices Code Compliant</span>
+              <span>Covers: RBI Fair Practices Code</span>
             </span>
           </div>
 
@@ -964,7 +965,7 @@ export default function RecoveryAgentsSnatchingBikeOnRoadPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>Supreme Court Precedent Compliant</span>
+                  <span>Covers: Supreme Court Precedent</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

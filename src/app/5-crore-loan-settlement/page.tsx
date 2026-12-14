@@ -42,28 +42,6 @@ export default function FiveCroreLoanSettlementPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/5-crore-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/5-crore-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can a 5 Crore loan be settled without a forensic audit?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Almost never. Banks mandate a third-party forensic audit for all settlements above 5 Crore to rule out fund diversion or willful default."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Who approves a 5 Crore settlement in a PSU bank?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It usually requires approval from the Management Committee of the Board (MCB) or the Executive Director level at the Head Office."
-                        }
-                    }
-                ]
             }
         ]
     };

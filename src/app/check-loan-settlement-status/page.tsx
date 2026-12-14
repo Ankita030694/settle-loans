@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Check Loan Settlement Status: How to Track & Get NOC Online",
   description: "Waiting for your settlement NOC? Learn how to legally check loan settlement status online, track your NOC, and force the bank to update your CIBIL.",
   alternates: {

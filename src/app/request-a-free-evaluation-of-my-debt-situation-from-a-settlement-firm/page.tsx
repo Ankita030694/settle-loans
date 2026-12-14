@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Request a Free Evaluation of My Debt Situation from a Settlement Firm",
   description: "Get a professional, 360-degree audit of your debt. Learn how to qualify for loan settlement, calculate your DTI ratio, and avoid predatory scams in India.",
   alternates: {
@@ -164,7 +165,7 @@ export default function DebtEvaluationPage() {
             </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-2xl mx-auto leading-[1.2] font-normal">
-              Before you settle, you must evaluate. Get a professional, no-obligation audit of your financial health from India's top debt settlement experts.
+              Before you settle, you must evaluate. Get a no-obligation review of your debts before you decide anything.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -575,7 +576,7 @@ export default function DebtEvaluationPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/are-there-any-government-approved-loan-settlement-services-available-online" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/faqs/government-approved-loan-settlement-services-online" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors"></span>
                       Govt Approved Services
                     </Link>

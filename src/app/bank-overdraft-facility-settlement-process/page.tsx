@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How to Settle Bank Overdraft Loan: Unsecured & Dropline OD OTS Guide (2026)',
   description: 'Learn how to settle bank overdraft loans, unsecured OD limits, and dropline credit facilities in India. Discover how to freeze compounding interest.',
   keywords: [
@@ -305,7 +306,7 @@ export default function BankOverdraftFacilitySettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI IRACP &amp; Fair Lending Compliant</span>
+              <span>Covers: RBI IRACP &amp; Fair Lending</span>
             </span>
           </div>
 
@@ -1042,7 +1043,7 @@ export default function BankOverdraftFacilitySettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI IRACP Norms Compliant</span>
+                  <span>Covers: RBI IRACP Norms</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

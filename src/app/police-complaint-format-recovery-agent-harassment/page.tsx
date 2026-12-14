@@ -37,6 +37,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Police Complaint Against Recovery Agent Format | Legal Draft & Rights',
   description: 'Facing recovery agent harassment? Access the statutory police complaint format against loan recovery agents under Section 351(2) BNS (formerly IPC Sections 506).',
   keywords: [
@@ -308,7 +309,7 @@ export default function PoliceComplaintFormatRecoveryAgentHarassmentPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Fair Practices Code Compliant</span>
+              <span>Covers: RBI Fair Practices Code</span>
             </span>
           </div>
 

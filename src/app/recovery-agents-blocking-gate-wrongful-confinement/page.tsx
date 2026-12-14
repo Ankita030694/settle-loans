@@ -41,6 +41,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Recovery Agents Blocking House Gate | SettleLoans',
   description: 'Recovery agents blocking your house gate or vehicle? File wrongful restraint and confinement charges under Section 127 BNS with SettleLoans.',
   keywords: [
@@ -278,7 +279,7 @@ export default function RecoveryAgentsBlockingGateWrongfulConfinementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>BNS &amp; RBI Fair Practice Compliant Legal Defense</span>
+              <span>Covers: BNS &amp; RBI Fair Practice</span>
             </span>
           </div>
 

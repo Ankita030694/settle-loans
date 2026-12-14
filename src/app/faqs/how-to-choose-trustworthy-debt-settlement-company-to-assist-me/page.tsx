@@ -579,7 +579,7 @@ export default function TrustworthyCompanyPage() {
                             <div className="relative z-10">
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter">Your Safety is Our Priority</h2>
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-10 leading-tight font-normal">
-                                    Experience the security of working with India's most trusted debt resolution agency. Start your safe journey to freedom today.
+                                    Have questions about how we work or what we charge? Ask us before you decide.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
                                     Request Transparency Audit

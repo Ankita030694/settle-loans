@@ -52,92 +52,6 @@ export default function PossessionNoticeChallengePage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/possession-notice-challenge#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/possession-notice-challenge#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is a SARFAESI possession notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A SARFAESI possession notice is a legal measure taken by a bank under Section 13(4) of the SARFAESI Act. It indicates that the bank has taken symbolic or physical control of the secured asset (property) because the borrower failed to repay the debt despite a 60-day demand notice."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I challenge a possession notice in court?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can challenge a possession notice by filing a Securitisation Application (SA) before the Debt Recovery Tribunal (DRT) under Section 17 of the SARFAESI Act. This must be done within 45 days of the notice."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the difference between symbolic and physical possession?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Symbolic possession means the bank has legal control on paper and can publish the news in newspapers, but you may still live in the house. Physical possession means you are legally required to vacate the premises, often with the help of a court commissioner or police."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can the bank take my home without going to court?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, the SARFAESI Act allows banks to take possession of secured assets without direct intervention from a civil court. However, you have the right to appeal this action at the specialized Debt Recovery Tribunal (DRT)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I get a stay order on a bank auction?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "To get a stay order, you must file an Interim Application (IA) along with your Securitisation Application (SA) in the DRT. You must prove procedural errors by the bank or show your commitment to settle the dues."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a Section 13(2) notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "This is a demand notice sent by the bank once an account becomes an NPA. It gives the borrower 60 days to pay the full outstanding amount. You have 15 days to file an objection to this notice."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What if the bank doesn't reply to my objection notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under Section 13(3A), the bank is legally required to provide a reasoned reply to your objections within 15 days. Failure to do so is a major procedural flaw that can be used to set aside their possession notice in the DRT."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much time do I have to file a case in the DRT?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You have exactly 45 days from the date of the measure taken (like the date of the possession notice) to file your case in the DRT. Missing this deadline makes it very difficult to stop the bank's actions."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it possible to settle the loan after receiving a possession notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, many borrowers successfuly negotiate a One-Time Settlement (OTS) even after possession notices are issued. The legal pressure of a well drafted DRT case can often make banks more willing to settle for a reasonable amount."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of the District Magistrate in bank possession?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under Section 14, the bank can apply to the District Magistrate (DM) or Chief Metropolitan Magistrate (CMM) for help in taking physical possession of the property. The DM/CMM only verifies if the bank has followed the procedural requirements of notice service."
-            }
-          }
-        ]
       }
     ]
   };
@@ -549,7 +463,7 @@ export default function PossessionNoticeChallengePage() {
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
                     Talk to an Expert
                   </Link>
-                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">100% Legal & Secured</p>
+                  <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Private consultation</p>
                 </div>
               </div>
 
@@ -593,7 +507,7 @@ export default function PossessionNoticeChallengePage() {
         <section className="w-full bg-[#1F5EFF] py-16 px-4 md:px-8 lg:px-16 text-center">
             <h2 className="text-3xl md:text-5xl font-black text-white mb-8">Do Not Wait Until the Guard is at Your Door</h2>
             <p className="text-white/80 text-lg md:text-xl max-w-3xl mx-auto mb-10">
-                The faster you act, the more legal options we have to protect your home. Join thousands of Indians who have successfully challenged possession notices and won back their peace of mind.
+                The faster you act, the more legal options we have to protect your home. Talk to our team about your options.
             </p>
             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
                 Claim Your Free Strategy Session

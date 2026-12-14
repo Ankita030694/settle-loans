@@ -31,6 +31,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: '3-Year Limitation Act Loan Recovery | SettleLoans',
   description: 'Understand the 3-year Limitation Act for bank loan recovery in India. Learn legal defenses against time-barred debts with SettleLoans.',
   keywords: [
@@ -309,7 +310,7 @@ export default function LimitationActThreeYearsLoanRecoveryPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Limitation Act 1963 &amp; RBI Fair Practices Compliant</span>
+              <span>Covers: Limitation Act 1963 &amp; RBI Fair Practices</span>
             </span>
           </div>
 

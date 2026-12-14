@@ -6,6 +6,7 @@ import { faHouseLock, faLockOpen, faBuildingColumns, faGavel, faScaleBalanced, f
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Settling Secured vs Unsecured Loans in India | 2026 Expert Guide",
     description: "Can you settle a home loan? Discover the differences between secured and unsecured loan settlements in India. Master SARFAESI and negotiation tactics.",
     alternates: {
@@ -60,92 +61,6 @@ export default function SecuredVsUnsecuredPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-21",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/settling-secured-vs-unsecured-loans-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a Home Loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but it is extremely difficult. Since the bank holds the property as collateral, they prefer auctioning the property to settle the full dues. Settlement is only possible if the property value has depreciated significantly below the loan amount or there are legal issues in auctioning."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the typical waiver for unsecured loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For unsecured loans like credit cards or personal loans, banks often offer waivers between 40% to 70% of the total outstanding. This is because they have no collateral to fall back on and wish to recover whatever is possible."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why is it easier to settle an Unsecured Loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In unsecured loans, the bank has zero leverage. Recovery via courts takes years and costs money. Therefore, banks prefer a quick settlement to clean their books and move on from a 'loss' account."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does the SARFAESI Act apply to Unsecured Loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. The SARFAESI Act is specifically for secured creditors. It allows them to take possession of collateral without court intervention. Unsecured creditors must follow the slower route of civil suits or arbitration."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a Loan Against Property (LAP)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Similar to home loans, LAP is a secured debt. Banks will first try to invoke SARFAESI. A settlement only occurs if the bank finds it hard to sell the property or if the borrower finds a third-party buyer willing to pay a slightly discounted lump sum."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is Gold Loan settlement possible?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Gold loan settlement is virtually non-existent. Gold is a highly liquid asset. If you don't pay, the NBFC or bank will simply auction the gold in the open market to recover their principal and interest immediately."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a car loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Car loans are secured by the vehicle. Banks usually repossess the car first. If the sale of the car doesn't cover the full loan amount, the 'residual balance' becomes unsecured, and you can negotiate a settlement for that remaining part."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is 'Short Sale' in secured loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A short sale is a type of settlement where the bank allows you to sell the property to a buyer for less than the loan amount, and they accept the sale proceeds as full and final settlement, waiving the rest."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do banks treat SBI home loans differently for settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Nationalized banks like SBI have very strict One-Time Settlement (OTS) schemes. For secured loans, they rarely offer heavy waivers unless it's a very old NPA and the legal cost of auctioning is very high."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Which type of loan is best to settle first?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Always prioritize settling unsecured loans (Credit Cards/Personal Loans) first if you have limited funds. This stops the high-interest growth. For secured loans, focus on 'regularization' (paying back EMIs) instead of settlement to save your asset."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -493,13 +408,13 @@ export default function SecuredVsUnsecuredPage() {
                                 <div className="text-xs font-black uppercase tracking-widest text-[var(--color-text-muted)] mb-6 border-b border-gray-100 pb-3">Authority Guides</div>
                                 <ul className="space-y-5 text-xs font-bold font-sans">
                                     <li>
-                                        <Link href="/faqs/income-tax-implications-of-loan-settlement-india" className="group flex items-start text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-all">
+                                        <Link href="/what-are-the-income-tax-implications-of-a-settled-debt-amount" className="group flex items-start text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-all">
                                             <span className="w-1.5 h-1.5 bg-[var(--color-primary)] rounded-full mr-3 mt-1 opacity-20 group-hover:opacity-100 transition-all"></span>
                                             Tax Implications Guide
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/faqs/benefits-and-drawbacks-of-loan-settlement" className="group flex items-start text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-all">
+                                        <Link href="/what-are-the-key-benefits-and-drawbacks-of-pursuing-a-loan-settlement" className="group flex items-start text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-all">
                                             <span className="w-1.5 h-1.5 bg-[var(--color-primary)] rounded-full mr-3 mt-1 opacity-20 group-hover:opacity-100 transition-all"></span>
                                             Benefits & Drawbacks
                                         </Link>

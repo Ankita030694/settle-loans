@@ -891,7 +891,7 @@ export default function CaseStudyKotakCreditCardSettlementClient() {
                   How to Settle Credit Card Debt
                 </Link>
                 <Link
-                  href="/credit-card-settlement-above-1-lakh"
+                  href="/services/credit-card-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Credit Card Settlement Above 1 Lakh

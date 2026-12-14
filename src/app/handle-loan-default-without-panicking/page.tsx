@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How to Handle Loan Default Without Panicking | RBI Guidelines 2026 & Your Rights",
   description: 'Struggling with loan default? Learn how to handle debt calmly. Explore RBI guidelines, borrower rights, recovery rules, and legal remedies.',
   alternates: {
@@ -235,7 +236,7 @@ export default function HandleLoanDefaultPage() {
                   In India, millions of people face debt difficulties every year. Whether it is a business setback, a medical crisis, or a sudden change in employment, financial volatility is a part of life. Banks and financial institutions expect a certain percentage of defaults; it is a calculated risk in their business model. They have established systems to handle these situations, and more importantly, the law has established systems to protect you.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
-                  Remember, your life and your worth are not defined by your debt. We have seen thousands of people navigate these waters and come out stronger on the other side.
+                  Remember, your life and your worth are not defined by your debt. 
                 </p>
               </div>
             </section>
@@ -438,25 +439,6 @@ export default function HandleLoanDefaultPage() {
               <p className="mb-6 text-lg">
                 If full repayment is impossible, a One-Time Settlement (OTS) is your best exit strategy. This is a process where the bank agrees to accept a portion of the total dues and close the account forever. This is often the final step in how to handle loan default without panicking.
               </p>
-              <div className="bg-[#2E2E2E] text-white p-8 rounded-2xl mb-8">
-                <h3 className="text-2xl font-bold mb-4">How much can you save?</h3>
-                <p className="mb-6 opacity-80 text-lg">While every case is unique, a well-negotiated settlement for unsecured loans can look like this:</p>
-                <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
-                  <div className="text-center">
-                    <div className="text-3xl font-black text-[#1F5EFF]">40%</div>
-                    <div className="text-xs opacity-60">Minimum Waiver</div>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-3xl font-black text-[#1F5EFF]">60%</div>
-                    <div className="text-xs opacity-60">Average Waiver</div>
-                  </div>
-                  <div className="text-center">
-                    <div className="text-3xl font-black text-[#1F5EFF]">80%</div>
-                    <div className="text-xs opacity-60">Maximum Potential</div>
-                  </div>
-                </div>
-                <p className="mt-8 text-xs opacity-50 italic text-center">Note: Settlement is based on principal amount and severity of hardship. It will impact your CIBIL score.</p>
-              </div>
               <p className="mb-6">
                 When negotiating a settlement, never show all your cards at once. If you tell the bank you have 1 lakh saved, they will ask for 1.2 lakhs. Start low and justify your offer with proof of your current financial hardship. It is also vital to get the settlement letter on the bank's official letterhead before making any payment. Verbal promises by recovery agents mean nothing.
               </p>
@@ -644,7 +626,7 @@ export default function HandleLoanDefaultPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to End the Panic?</h3>
-                  <p className="opacity-90 text-sm">Our experts have helped thousands navigate the same storm you're in.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

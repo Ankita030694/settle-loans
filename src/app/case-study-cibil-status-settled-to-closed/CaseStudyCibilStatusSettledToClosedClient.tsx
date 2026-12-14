@@ -285,7 +285,7 @@ export default function CaseStudyCibilStatusSettledToClosedClient() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI CICRA 2005 Compliant</span>
+              <span>Covers: RBI CICRA 2005</span>
             </span>
           </div>
 
@@ -938,7 +938,7 @@ export default function CaseStudyCibilStatusSettledToClosedClient() {
                   <Link href="/bank-one-time-settlement-ots-policy" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
                     Bank OTS Settlement Policy
                   </Link>
-                  <Link href="/loan-settlement-vs-debt-consolidation" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
+                  <Link href="/debt-settlement-vs-debt-consolidation" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">
                     Settlement vs Debt Consolidation
                   </Link>
                   <Link href="/check-cibil-defaulter-list" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1F5EFF] hover:text-white transition-colors">

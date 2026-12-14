@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lok Adalat Order Non-Compliance by Bank | SettleLoans',
   description: 'Bank refusing to honor Lok Adalat settlement order? Learn how to enforce Section 21 decree execution and obtain your NDC with SettleLoans.',
   keywords: [
@@ -321,7 +322,7 @@ export default function LokAdalatOrderNonCompliancePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Legal Services Authorities Act &amp; RBI Compliant</span>
+              <span>Covers: Legal Services Authorities Act &amp; RBI</span>
             </span>
           </div>
 

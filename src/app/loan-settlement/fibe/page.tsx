@@ -33,27 +33,6 @@ export default function FibeSettlementPage() {
         }
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can I settle my Fibe loan for 50% of the amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, in cases of genuine financial hardship, Fibe (formerly EarlySalary) often agrees to settlements ranging from 30% to 60% of the total outstanding amount, including waivers on interest and penalties."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Fibe offer an OTS (One-Time Settlement) online?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Fibe typically initiates OTS discussions after 90 days of default. While they may communicate via the app, a formal settlement letter is required before making any payment."
-            }
-          }
-        ]
-      },
-      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {

@@ -4,6 +4,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Bajaj Finance Gold Loan Overdue Payment Rules: Stop Auction',
   description: 'Overdue on your Bajaj Gold Loan? The clock is ticking before your pledged gold is auctioned. Learn your rights to stop the auction and understand NBFC gold auction rules.',
   alternates: {

@@ -676,7 +676,7 @@ export default function IgnoringCallsPage() {
                <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl group-hover:scale-110 transition-transform duration-700"></div>
                <h3 className="text-3xl md:text-4xl font-black mb-6 relative z-10">Stop Being a Victim of Harassment</h3>
                <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto font-medium relative z-10">
-                 You have legal rights and we are here to enforce them. Join thousands of Indians who have reclaimed their peace.
+                 You have legal rights and we are here to enforce them. Talk to our team about your options.
                </p>
                <Link href="/contact" className="inline-flex items-center justify-center bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-xl hover:scale-105 transition-all text-xl shadow-2xl relative z-10">
                  Speak with a Legal Expert

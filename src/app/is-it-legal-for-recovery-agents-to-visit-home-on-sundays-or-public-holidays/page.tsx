@@ -440,7 +440,7 @@ export default function SundayRecoveryRulesPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/recovery-agents-calling-family-members" className="group flex items-center text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
+                    <Link href="/recovery-agents-calling-family-members-law" className="group flex items-center text-sm font-bold text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors">
                       <span className="w-1.5 h-1.5 bg-[#DEDEDE] group-hover:bg-[#1F5EFF] rounded-full mr-3"></span>
                       Can Agents Call Family Members?
                     </Link>

@@ -19,7 +19,7 @@ export default function PunjabLoanSettlementPage() {
         "@type": "WebPage",
         "@id": "https://www.settleloans.in/loan-settlement/punjab#webpage",
         "url": "https://www.settleloans.in/loan-settlement/punjab",
-        "name": "Expert Loan Settlement Services in Punjab | 40-70% Waiver Experts",
+        "name": "Expert Loan Settlement Services in Punjab",
         "description": "Struggling with bank debts in Punjab? Get expert legal representation in Ludhiana, Amritsar & Jalandhar. Settle credit cards & personal loans with 70% waiver.",
         "breadcrumb": { "@id": "https://www.settleloans.in/loan-settlement/punjab#breadcrumb" },
         "mainEntity": { "@id": "https://www.settleloans.in/loan-settlement/punjab#service" },

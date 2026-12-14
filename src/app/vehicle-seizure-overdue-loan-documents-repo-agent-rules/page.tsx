@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Vehicle Seizure Rules: Overdue Loans & Repo Agents",
   description: "Did goons seize your car from the middle of the road? This is completely illegal. Know the strict RBI rules that repo agents must follow and how to stop car repossession.",
   alternates: {

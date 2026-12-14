@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Write-Off vs Settlement: Understanding the Key Differences in India",
   description: "Explore the critical differences between a loan write-off and a loan settlement. Learn about RBI rules, credit score impacts, and legal implications for borrowers in India.",
   alternates: {
@@ -54,93 +55,7 @@ export default function LoanWriteOffVsSettlementPage() {
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
       },
-      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/explain-the-difference-between-a-loan-write-off-and-a-loan-settlement#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Does a loan write-off mean I don't have to pay anymore?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. A loan write-off is an internal accounting entry by the bank to clean its balance sheet. You are still legally liable to repay the debt, and the bank continues its recovery efforts."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which is better for my credit score: write-off or settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Both are negative, but a settlement is generally better as it reflects that you have resolved the debt at a negotiated amount. A write-off suggests a permanent default where no resolution has been reached."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a 'settled' status stay on my CIBIL report?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A 'settled' status remains on your credit report for seven years from the date of the settlement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get a loan after my account is written off?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is extremely difficult to get a new loan with a 'written-off' status. Most lenders view this as a high-risk signal. You would need to settle the debt and wait for your score to recover."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a technical write-off?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A technical write-off is when a bank removes the loan from its balance sheet at a specific branch level but keeps it in its records at the head office level for recovery purposes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a bank sue me after writing off the loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, the bank retains all legal rights to sue for recovery even after the loan has been written off for accounting purposes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the One-Time Settlement (OTS) scheme?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "OTS is a scheme where the bank allows the borrower to pay a single lump sum amount (usually less than the total outstanding) to close the loan account permanently."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why do banks offer settlements?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Banks offer settlements to recover at least a portion of the funds from a non-performing asset (NPA) when the cost of recovery exceeds the potential gain."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does my CIBIL score improve immediately after settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, your CIBIL score might even drop initially after a settlement because the 'Settled' tag is a negative indicator. However, it is better than an active default in the long run."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can SettleLoans help me change a 'written-off' status to 'settled'?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, we can negotiate with your bank to accept a settlement amount, which will then update your account status from 'Written-off' to 'Settled' on your credit report."
-            }
-          }
-        ]
-      }
+      { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } }
     ]
   };
 
@@ -575,7 +490,7 @@ export default function LoanWriteOffVsSettlementPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Start Over?</h3>
-                  <p className="opacity-90 text-sm">Join the thousands we've helped find their way to financial freedom.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

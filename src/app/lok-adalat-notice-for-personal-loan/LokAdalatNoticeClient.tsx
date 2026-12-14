@@ -1070,7 +1070,7 @@ export default function LokAdalatNoticeClient() {
                   Personal Loan Legal Notice Defense
                 </Link>
                 <Link
-                  href="/bank-loan-settlement-rules"
+                  href="/loan-settlement-rules-india"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Bank Loan Settlement Rules
@@ -1088,7 +1088,7 @@ export default function LokAdalatNoticeClient() {
                   Personal Loan Settlement CIBIL Impact
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-letter-format"
+                  href="/loan-settlement-letter-format-noc-format"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Loan Settlement Letter Format
@@ -1100,7 +1100,7 @@ export default function LokAdalatNoticeClient() {
                   Cheque Bounce Defense
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-fees"
+                  href="/faqs/loan-settlement-fees"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Personal Loan Settlement Fees
@@ -1112,7 +1112,7 @@ export default function LokAdalatNoticeClient() {
                   Loan Settlement vs Closure
                 </Link>
                 <Link
-                  href="/personal-loan-settlement-vs-restructuring"
+                  href="/loan-settlement-vs-loan-restructuring-which-is-better"
                   className="py-2 px-3.5 rounded-full bg-slate-100 hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200"
                 >
                   Settlement vs Restructuring

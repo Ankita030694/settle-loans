@@ -40,6 +40,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Best Secured Cards After Settlement | SettleLoans',
   description: 'Compare top FD-backed secured credit cards after loan settlement to rebuild your CIBIL score to 750+. Explore IDFC WOW, Kotak 811, and SBM.',
   keywords: [
@@ -301,7 +302,7 @@ export default function BestSecuredCreditCardsPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Direction &amp; CICRA Compliant</span>
+              <span>Covers: RBI Master Direction &amp; CICRA</span>
             </span>
           </div>
 
@@ -880,7 +881,7 @@ export default function BestSecuredCreditCardsPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>RBI Master Direction Compliant</span>
+                  <span>Covers: RBI Master Direction</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

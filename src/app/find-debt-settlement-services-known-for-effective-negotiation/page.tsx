@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Find Debt Settlement Services Known for Effective Negotiation in India",
   description: "Looking for the best debt settlement companies in India? Explore expert negotiation services from AMA Legal Solutions, CredSettle, and more.",
   alternates: {
@@ -298,7 +299,7 @@ export default function EffectiveNegotiationPage() {
                 {/* Company 2 */}
                 <div className="border border-gray-100 p-8 rounded-3xl bg-white shadow-lg">
                   <h3 className="text-2xl font-black text-slate-800 mb-4">CredSettle</h3>
-                  <p className="text-sm font-bold text-gray-500 mb-6 uppercase tracking-widest italic">RBI-Compliant Structured Plans</p>
+                  <p className="text-sm font-bold text-gray-500 mb-6 uppercase tracking-widest italic">Structured Plans</p>
                   <ul className="space-y-4 text-sm text-gray-600 mb-8">
                     <li>• Focus on stopping harassment immediately.</li>
                     <li>• Structured savings for lump sum payments.</li>

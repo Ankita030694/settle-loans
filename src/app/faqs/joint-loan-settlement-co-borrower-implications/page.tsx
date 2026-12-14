@@ -46,15 +46,6 @@ export default function JointLoanSettlementPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-02-22",
                 "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/faqs/joint-loan-settlement-co-borrower-implications#faq",
-                "mainEntity": [
-                    { "@type": "Question", "name": "Can one co-borrower settle a loan without the other?", "acceptedAnswer": { "@type": "Answer", "text": "While one person can pay, the settlement sanction letter must cover all co-borrowers to ensure the legal liability is extinguished for everyone." } },
-                    { "@type": "Question", "name": "Does a joint loan settlement affect both CIBIL scores?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Since both borrowers are 100% liable, the 'Settled' status will appear on both individuals' credit reports." } },
-                    { "@type": "Question", "name": "What is 'Joint and Several' liability?", "acceptedAnswer": { "@type": "Answer", "text": "It means the bank can recover the full amount from either borrower. They are not limited to 50% from each person." } }
-                ]
             }
         ]
     };

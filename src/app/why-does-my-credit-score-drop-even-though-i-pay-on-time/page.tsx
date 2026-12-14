@@ -7,6 +7,7 @@ import { faArrowRight, faCircleCheck, faShieldHalved, faScaleBalanced, faClock, 
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Why Does My Credit Score Drop Even Though I Pay on Time- India Guide",
   description: "Confused why your CIBIL score is dropping despite timely payments? Discover the hidden factors like utilization, credit mix, and report errors. Expert guide for 2026.",
   alternates: {
@@ -55,92 +56,6 @@ export default function CreditScoreDropPage() {
         "datePublished": "2026-03-28",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/why-does-my-credit-score-drop-even-though-i-pay-on-time#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why did my CIBIL score decrease when I paid everything on time?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Payment history is only 35% of your score. Other factors like high credit utilization (using more than 30% of your limit), hard inquiries from new applications, or closing old accounts can pull your score down even with perfect payment records."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does credit utilization affect my score if I pay the full amount?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Lenders report your balance on a specific 'snapshot' date, often before your bill is due. If you have a high balance on that date (even if you pay it all later), it appears as high utilization, which signals risk to the bureaus."
-            }
-          },
-          {
-              "@type": "Question",
-              "name": "Does closing a credit card lower my score?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, it can. Closing a card reduces your total available credit limit (hiking utilization) and potentially shortens your average credit history length, both of which are negative factors."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "What is a 'hard inquiry' and how many is too many?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A hard inquiry occurs when you apply for a loan or card. Having more than 2 or 3 such inquiries within a 6 month period can make you look credit hungry and lower your score."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Can a co-signed loan drop my score?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Absolutely. If the primary borrower misses a payment on a loan you co-signed, it is reflected exactly the same on your report as if you missed it yourself."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "How long does it take for the credit score to recover after a drop?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "If the drop was due to utilization, it can recover within 1 to 2 months once the reported balance goes down. If it was due to a late payment or hard inquiry, it may take 6 to 12 months of disciplined behavior to see a full recovery."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Why is my CIBIL score different from my Experian score?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Each bureau (CIBIL, Experian, Equifax, CRIF) uses slightly different proprietary algorithms and logic. Also, not all lenders report to every bureau at the same time."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Can an error in my address or name cause a score drop?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "While a minor typo might not drop the score, it can lead to multiple files being created for you (fragmented records), which prevents the bureau from seeing your full positive history."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Does checking my own score lower it?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No. Checking your own score is a 'soft inquiry' and has zero impact on your credit rating. You should monitor it regularly."
-              }
-          },
-          {
-              "@type": "Question",
-              "name": "Can paying a loan off early lower my credit score?",
-              "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Counterintuitively, yes. Closing a loan account changes your credit mix and can occasionally lead to a temporary small dip since that active positive reporting line is gone."
-              }
-          }
-        ]
       }
     ]
   };

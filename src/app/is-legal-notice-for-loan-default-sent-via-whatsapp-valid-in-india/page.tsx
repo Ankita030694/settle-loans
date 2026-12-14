@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Is a Legal Notice Sent via WhatsApp Valid for Loan Defaults?",
   description: "Received a fake FIR copy on WhatsApp from a recovery agent? Understand the validity of a digital legal notice and WhatsApp summons for loan default in India.",
   alternates: {

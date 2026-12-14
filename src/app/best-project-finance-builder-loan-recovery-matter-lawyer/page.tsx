@@ -6,6 +6,7 @@ import { faStar } from "@fortawesome/free-solid-svg-icons";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for Project Finance & Builder Loan Recovery | SettleLoans",
     description: "Expert legal defense for project finance disputes and builder loan recovery in India. Navigate RBI 2025 project finance guidelines, RERA vs IBC conflicts.",
     alternates: {

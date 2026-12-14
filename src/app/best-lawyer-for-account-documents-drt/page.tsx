@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lawyer for DRT Account Documents & Defense',
   description: "Expert legal defense in DRT cases through statement audits. Challenge penal interest, Bankers Books Evidence certification, and bank claims.",
   alternates: {
@@ -39,27 +40,6 @@ export default function DrtAccountDocumentsPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-account-documents-drt" }, "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What are the most important account documents in a DRT case?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The primary documents are the Statement of Account (SOA), the Section 2A certificate under the Bankers' Books Evidence Act, the Sanction Letter, and the Loan Agreement. A forensic audit of these determines the accuracy of the bank's claim."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a DRT case be dismissed if the bank statement is not certified?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under Section 2A of the Bankers' Books Evidence Act, electronic printouts of bank statements are only admissible as evidence if they are accompanied by a valid certificate. Failure to provide this certificate can lead to the statement being rejected as evidence."
-                        }
-                    }
-                ]
             },
             {
                 "@type": "BreadcrumbList",
@@ -425,7 +405,7 @@ export default function DrtAccountDocumentsPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
                                             <span className="w-2 h-2 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors flex-shrink-0"></span>
                                             MSME Loan Defense
                                         </Link>

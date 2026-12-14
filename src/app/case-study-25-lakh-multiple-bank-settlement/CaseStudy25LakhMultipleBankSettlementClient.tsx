@@ -1009,7 +1009,7 @@ Account: Defaulted Credit Facility // Multi-Bank Stressed Portfolio
                   <Link href="/loan-settlement/bajaj-finance" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1886ff] hover:text-white transition-colors">
                     Stop Recovery Harassment Case Study
                   </Link>
-                  <Link href="/loan-settlement-vs-debt-consolidation" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1886ff] hover:text-white transition-colors">
+                  <Link href="/debt-settlement-vs-debt-consolidation" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1886ff] hover:text-white transition-colors">
                     Settlement vs Debt Consolidation
                   </Link>
                   <Link href="/section-138-cheque-bounce-loan-default" className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-[#1886ff] hover:text-white transition-colors">

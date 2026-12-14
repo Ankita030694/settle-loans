@@ -52,36 +52,6 @@ export default function SeniorCitizenLoanSettlementPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-senior-citizens#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-for-senior-citizens#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can senior citizens request a loan settlement in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, senior citizens have the same right as any other borrower to propose a One-Time Settlement (OTS) if they are in genuine financial distress. Banks are often more sympathetic to seniors with medical issues or loss of income."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the RBI rules for recovery agents calling senior citizens?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "According to RBI guidelines, recovery agents must treat all borrowers, especially vulnerable ones like senior citizens, with sensitivity. They cannot call before 8 AM or after 7 PM, and they cannot use threats or abusive language."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the Maintenance and Welfare of Parents Act protect against bank debt?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While it doesn't directly wipe out bank debt, it ensures that children are legally obligated to provide maintenance, which can include help with financial liabilities to ensure the parent's dignity and health."
-            }
-          }
-        ]
       }
     ]
   };
@@ -517,7 +487,7 @@ export default function SeniorCitizenLoanSettlementPage() {
             <section id="dignity" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">Reclaiming Your Financial Dignity</h2>
               <p className="mb-6 text-lg">
-                The final goal of loan settlement is dignity. It's about being able to answer the phone without fear and being able to look forward to the future. At SettleLoans, we have helped thousands of seniors achieve this. We don't just handle the numbers; we handle the anxiety, the legal complexities, and the bank negotiations so you don't have to.
+                The final goal of loan settlement is dignity. It's about being able to answer the phone without fear and being able to look forward to the future. We don't just handle the numbers; we handle the anxiety, the legal complexities, and the bank negotiations so you don't have to.
               </p>
               <div className="bg-[#2E2E2E] text-white p-8 rounded-2xl mb-8">
                 <h3 className="text-2xl font-bold mb-4">Our Promise to Every Senior</h3>
@@ -572,7 +542,7 @@ export default function SeniorCitizenLoanSettlementPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Live Stress-Free?</h3>
-                  <p className="opacity-90 text-sm">Join thousands of seniors who have reclaimed their retirement with SettleLoans.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

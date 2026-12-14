@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Escalate Loan Harassment to Nodal Officer | SettleLoans',
   description: 'Learn how to escalate bank recovery harassment to Principal Nodal Officers under RBI guidelines and freeze illegal recovery via SettleLoans.',
   keywords: [
@@ -319,7 +320,7 @@ export default function PNOEscalationHarassmentPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Ombudsman &amp; Banking Regulations Compliant</span>
+              <span>Covers: RBI Ombudsman &amp; Banking Regulations</span>
             </span>
           </div>
 

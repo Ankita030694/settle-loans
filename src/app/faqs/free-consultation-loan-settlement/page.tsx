@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Free Loan Settlement Consultation | Expert Debt Relief Advice",
   description: "Book a free consultation for loan settlement to understand your rights and options. Stop harassment & settle debt legally with SettleLoans.",
   alternates: {
@@ -638,7 +639,7 @@ export default function FreeConsultationPage() {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/faqs/can-i-get-loan-after-settlement" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                    <Link href="/can-you-get-a-loan-again-after-settling-a-previous-loan" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                       <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                       Post-Settlement Loans
                     </Link>

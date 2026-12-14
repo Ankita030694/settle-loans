@@ -52,92 +52,6 @@ export default function CharitiesDebtReliefPage() {
         "datePublished": "2026-02-26",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/charities-that-pay-off-debt-in-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/charities-that-pay-off-debt-in-india#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Are there charities that directly pay off my bank debt in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While few charities pay off bank debts directly, many provide interest-free loans to clear high-interest informal debts, or offer free legal and financial counseling to help you negotiate a settlement with banks. Organizations like Lifeline Foundation Trust and Moneylife Foundation are key resources."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I get interest-free loans for debt repayment in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Organizations like the Lifeline Foundation Trust offer interest-free microcredit to members who are struggling with debt. These programs are designed to help families escape the cycle of high-interest borrowing from moneylenders."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do religious organizations help with debt relief in India?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, several faith-based organizations like Compass India (Christian perspective) and various Zakat funds (Islamic perspective) provide financial education and sometimes direct aid to individuals in extreme financial distress."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of Moneylife Foundation in debt relief?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Moneylife Foundation offers free one-on-one credit counseling. They help individuals understand their financial rights, prioritize debts, and deal with aggressive recovery agents, guiding them toward legal solutions like loan settlement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can GlobalGiving projects help me with debt?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "GlobalGiving hosts specific community projects in India, such as the initiative for the Arunthathiyar community, which provides affordable credit and promotes micro-enterprise to help marginalized families escape debt traps."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are government schemes considered a form of debt charity?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, government initiatives like the CGTMSE (for small businesses) and PM SVANidhi (for street vendors) act as safety nets, offering collateral-free loans or restructuring options that function similarly to charitable aid for those in need."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I know if a debt relief charity is genuine?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Genuine charities never ask for an upfront 'processing fee' to pay off your debt. They are often registered as Section 8 companies or Trusts and have transparent history. Always research the organization's background before sharing personal details."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will a charity help me if I have credit card debt?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Charities often prioritize essential needs like food or medical debt, but credit counseling NGOs like Moneylife or Abhay provide specialized guidance specifically for credit card and personal loan debt management."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can SettleLoans work with charities to help me?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SettleLoans provides professional negotiation services. While we are a private consultancy, we often guide clients to utilize free resources like NGO counseling alongside our expert legal negotiation to ensure the best possible outcome."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What should I do if I am suicidal due to debt?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Please reach out for help immediately. Organizations like AASRA or Vandrevala Foundation provide 24/7 emotional support. Remember, debt is temporary and can be solved, but your life is invaluable. We are in this together."
-            }
-          }
-        ]
       }
     ]
   };
@@ -234,7 +148,7 @@ export default function CharitiesDebtReliefPage() {
                   If you are reading this because your phone will not stop ringing with collection calls, or because you cannot sleep at night wondering how you will pay the next EMI, please take a deep breath. We want you to know something very important right now. You are more than your debt. Your value as a human being is not defined by a CIBIL score or a bank balance.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 mb-6">
-                  Life happens. Sometimes medical emergencies strike without warning. Sometimes a solid job vanishes due to a global shift. Sometimes a dream business fails despite your best efforts. These are not signs of personal failure; they are simply the unpredictable turns of life. At SettleLoans, we have spoken to thousands of people in your exact shoes. We have heard the tears, the frustration, and the fear. And we are here to tell you that there is a way out.
+                  Life happens. Sometimes medical emergencies strike without warning. Sometimes a solid job vanishes due to a global shift. Sometimes a dream business fails despite your best efforts. These are not signs of personal failure; they are simply the unpredictable turns of life. We have heard the tears, the frustration, and the fear. And we are here to tell you that there is a way out.
                 </p>
                 <p className="text-lg leading-relaxed text-[var(--color-text-body)] relative z-10 font-bold text-[#1F5EFF]">
                   Do not worry. Contact us, and we will get you to a solution. We are in this together, and we will not let you face this storm alone.

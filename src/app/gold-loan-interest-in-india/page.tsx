@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Gold Loan Interest Rates & Settlement | Guide',
   description: 'Guide to gold loan interest rates in India. Compare SBI, HDFC, ICICI, Muthoot, and Manappuram. Learn about per-gram rates and LTV rules.',
   alternates: {
@@ -55,116 +56,6 @@ export default function GoldLoanInterestPage() {
                 "datePublished": "2026-03-05",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/gold-loan-interest-in-india#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/gold-loan-interest-in-india#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Which bank offers the lowest gold loan interest rate in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Typically, public sector banks like SBI, Bank of Baroda, and Canara Bank offer the lowest rates, often starting from 8.5% to 9.5% per annum for specific agricultural or prestige schemes."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why are NBFC gold loan rates higher than banks?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "NBFCs like Muthoot and Manappuram provide instant disbursal, minimal documentation, and flexible repayment, which justifies their higher operating costs and interest rates (12% to 27%)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does the CIBIL score affect gold loan interest rates?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "While gold loans are secured by collateral, many banks now offer 'Pre-approved' lower rates (e.g., a 0.5% discount) for borrowers with a CIBIL score above 750."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between simple and compounding interest in gold loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Most gold loans use simple interest if paid monthly, but many NBFCs apply compounding interest if the interest is not serviced regularly, significantly increasing the total debt over time."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there a processing fee for gold loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, lenders usually charge between 0.25% and 2% as a processing fee. However, during festive seasons, many banks waive this entirely to attract more customers."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does the Loan-to-Value (LTV) ratio impact the interest rate?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Higher LTV loans (closer to the 75% limit) are considered riskier for the bank and may carry a slightly higher interest rate compared to conservative 60% LTV loans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I switch my gold loan to another bank for a lower rate?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, this is known as a Gold Loan Takeover. The new lender pays off your existing loan and issues a new one at a lower rate, but you must account for the valuation and processing costs."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do gold loan rates change if gold prices drop?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The interest rate remains fixed for most tenures, but if gold prices drop significantly, the bank may issue a 'margin call' asking for more collateral or partial payment to maintain the LTV."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are there hidden charges in gold loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Potential hidden costs include valuation fees, SMS charges, notice fees for defaults, and high penal interest rates (often 2% extra) if the tenure is exceeded."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I don't pay the interest on time?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lenders will apply penal interest and, after 90 days of non-payment, may classify the account as an NPA and initiate the auction process for the pledged gold."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are there tax benefits on gold loan interest in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, if the loan is used for business purposes, home improvement, or asset creation, the interest paid can be claimed as a deduction under Section 24 or Section 37 of the Income Tax Act."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How is the 'Effective' interest rate calculated?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The effective rate includes the base interest plus processing fees, valuation charges, and the impact of compounding (if any). Always ask for the Total Cost of Credit (TCC)."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the difference between fixed and floating gold loan rates?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Fixed rates stay constant throughout the tenure, while floating rates change based on the bank's internal benchmark (like MCLR). Most gold loans are fixed for 12 months."
-                        }
-                    }
-                ]
             }
         ]
     };

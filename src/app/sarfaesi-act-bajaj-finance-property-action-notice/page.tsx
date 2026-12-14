@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'SARFAESI Act: NBFC Property Action Notice Guide',
   description: 'Has an NBFC initiated property action under the SARFAESI Act? Learn about NBFC home loan defaults, symbolic possession, and how to secure a stay order.',
   alternates: {

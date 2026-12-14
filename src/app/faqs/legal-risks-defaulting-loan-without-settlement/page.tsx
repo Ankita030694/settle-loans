@@ -6,6 +6,7 @@ import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Legal Risks of Defaulting on a Loan Without Settlement in India | 2026",
     description: "Understand the civil and criminal risks of loan default in India. Learn about SARFAESI, Section 138, Wilful Defaulter status, and legal rights for 2026.",
     alternates: {
@@ -683,7 +684,7 @@ export default function LegalRisksLoanDefaultPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/faqs/income-tax-implications-of-loan-settlement-india" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
+                                        <Link href="/what-are-the-income-tax-implications-of-a-settled-debt-amount" className="group flex items-center text-[var(--color-text-body)] hover:text-[var(--color-primary)] transition-colors">
                                             <span className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-[var(--color-primary)] transition-colors"></span>
                                             Income Tax Risks
                                         </Link>

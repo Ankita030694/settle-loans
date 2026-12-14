@@ -41,91 +41,6 @@ export default function BankLoanSettlementRulesPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/bank-loan-settlement-rules" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What are the latest RBI guidelines for loan settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI's latest framework mandates banks to have board-approved policies for compromise settlements. These policies must ensure transparency, uniformity in treatment of borrowers, and adhere to fair practice codes without arbitrary decisions."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a loan settlement affect my CIBIL score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a settlement is reported as 'Settled' to credit bureaus, which negatively impacts your score. However, it is often a better alternative to remaining in a perpetual state of default or facing legal action."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a One-Time Settlement (OTS)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "OTS is a scheme where the bank agrees to accept a lump sum amount, which is less than the total outstanding debt, to close the loan account permanently."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I settle a secured loan like a home loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, but it is more complex as the bank has collateral. Settlements for secured loans usually happen under the threat of SARFAESI actions or during DRT proceedings."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What percentage of the loan can be settled?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The settlement amount usually ranges between 30% and 70% of the total outstanding, depending on the loan type, age of the NPA, and the borrower's negotiation skills."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does the settlement process take?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The negotiation phase can take 1 to 3 months. Once the settlement letter is issued, the payment is typically made within 30 to 90 days."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is a No Dues Certificate mandatory after settlement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. The NDC is your legal proof that the bank has no further claims against you for that specific loan account."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can recovery agents contact me after a settlement agreement?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Once a formal settlement agreement is signed and payments are made as per the terms, any further recovery action or contact is illegal and can be reported to the RBI Ombudsman."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I miss a settlement payment?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Missing a payment usually voids the settlement agreement, and the bank may reinstate the full outstanding amount including original interest and penalties."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it better to restructure a loan or settle it?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Restructuring is better for your credit score as the account stays 'Current'. Settlement is a last resort when repayment is completely impossible."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
@@ -610,7 +525,7 @@ export default function BankLoanSettlementRulesPage() {
                                     <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-4 rounded-[12px] hover:scale-110 transition-all shadow-md group-hover:shadow-2xl">
                                         Start My Settlement
                                     </Link>
-                                    <p className="mt-6 text-[10px] text-[#DEDEDE]/60 uppercase tracking-[0.3em] font-black">RBI Compliant Process</p>
+                                    <p className="mt-6 text-[10px] text-[#DEDEDE]/60 uppercase tracking-[0.3em] font-black">Settlement, step by step</p>
                                 </div>
                             </div>
 

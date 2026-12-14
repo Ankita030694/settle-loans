@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Canara Bank Personal Loan Settlement: OTS Rules, SAMB Process & Haircut Hierarchy (2026)',
   description: 'Master Canara Bank personal loan settlement under RBI guidelines. Learn tier-based haircut approvals, SAMB escalation, and NDC verification.',
   keywords: [
@@ -327,7 +328,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Master Direction Compliant</span>
+              <span>Covers: RBI Master Direction</span>
             </span>
           </div>
 
@@ -1106,7 +1107,7 @@ export default function CanaraBankPersonalLoanSettlementPage() {
               <div className="space-y-2.5 text-xs text-slate-600">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-                  <span>100% RBI Fair Practices Compliant</span>
+                  <span>Covers: RBI Fair Practices</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-blue-500 flex-shrink-0" />

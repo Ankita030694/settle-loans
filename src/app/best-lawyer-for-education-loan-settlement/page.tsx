@@ -7,6 +7,7 @@ import { faStar, faBalanceScale, faGavel, faBriefcase, faShieldAlt, faHandshake,
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Education Loan Settlement Lawyers | SettleLoans',
   description: 'Expert legal help for education loan settlements in India. Resolve student debt, stop recovery harassment, and negotiate study loan waivers.',
   alternates: {
@@ -58,28 +59,6 @@ export default function EducationLoanSettlementPage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-education-loan-settlement#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-education-loan-settlement#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can an education loan be settled for a lower amount?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, education loans can be resolved through a One-Time Settlement (OTS), especially when the borrower faces genuine financial hardship such as unemployment or medical crises."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the RBI moratorium period for education loans?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The standard moratorium period is the course duration plus 6 to 12 months. However, RBI guidelines allow for further extensions in cases of unemployment or genuine hardship."
-                        }
-                    }
-                ]
             }
         ]
     };

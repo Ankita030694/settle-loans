@@ -52,92 +52,6 @@ export default function DRTNoticeReplyPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/drt-notice-reply#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/drt-notice-reply#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is a DRT Notice and why have I received it?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A DRT Notice is a legal summons issued by the Debt Recovery Tribunal when a bank or financial institution files an application for recovery of dues exceeding 20 lakhs. You receive it so that you can present your side and defend yourself against the recovery claims."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long do I have to reply to a DRT Notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Typically, you have 30 days from the date of receipt of the summons to file your Written Statement (reply) in the DRT. However, under the SARFAESI Act 13(2) notice, you must respond within 60 days to raise objections."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I file a reply to a DRT notice without a lawyer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While legally you can represent yourself, it is highly discouraged. DRT procedures are technical and governed by the Recovery of Debts and Bankruptcy Act. A specialized DRT lawyer can identify procedural lapses and technical defenses that a layman might miss."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if I ignore a DRT Notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ignoring a DRT Notice leads to an 'ex-parte' order. This means the Tribunal will pass a judgment in favor of the bank without hearing your side. This can result in the attachment of your properties and bank accounts without further warning."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle my loan after receiving a DRT Notice?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, absolutely. Most banks prefer a One-Time Settlement (OTS) over long litigation. Receiving a DRT notice is often a prime time to negotiate a settlement, as both parties are under the Tribunal's oversight."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the difference between SARFAESI 13(2) and DRT Summons?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "13(2) is a demand notice issued directly by the bank giving you 60 days to pay. A DRT Summons is issued by the court after the bank files a formal recovery application. Both require immediate legal response to protect your assets."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can the DRT stop a bank from taking possession of my house?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, if you file a Securitisation Application (SA) under Section 17 of the SARFAESI Act, the DRT has the power to stay the possession notice if there are procedural errors in the bank's actions."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are common grounds for defending a DRT case?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Common grounds include incorrect classification of the account as NPA, mathematical errors in interest calculation, failure to serve mandatory notices, and time-barred claims under the Law of Limitation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a 'Written Statement' in DRT?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A Written Statement is your formal legal reply to the bank's Original Application (OA). It must contain specific denials of the bank's claims and your counter-arguments or defenses."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does SettleLoans provide legal drafting for DRT replies?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SettleLoans provides comprehensive support, including legal analysis and connection to specialized DRT advocates who handle the drafting and representation before the Tribunal to ensure your rights are fully protected."
-            }
-          }
-        ]
       }
     ]
   };
@@ -608,7 +522,7 @@ export default function DRTNoticeReplyPage() {
               <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                 <div className="bg-[#1F5EFF] p-6 text-center text-white">
                   <h3 className="text-2xl font-black mb-2">Ready to Defend?</h3>
-                  <p className="opacity-90 text-sm">Join the thousands who've protected their homes and businesses with our help.</p>
+                  <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                 </div>
                 <div className="p-8 text-center text-[#DEDEDE]">
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

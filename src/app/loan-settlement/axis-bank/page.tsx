@@ -61,51 +61,6 @@ export default function AxisBankSettlementPage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-02-14",
         "image": "https://www.settleloans.in/og-image.jpg", "dateModified": "2026-11-11"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How does the Citi-to-Axis migration affect my settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Post-migration, former Citi accounts are fully governed by Axis Bank recovery policies. However, reward point conversions and legacy Citi T&Cs can sometimes be leveraged as technical grounds for dispute during negotiation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Axis Bank offer non-discretionary OTS for MSMEs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, for MSME loans up to ₹10 Crores, Axis Bank follows a standardized, non-discretionary OTS policy in line with RBI circulars, making it easier to predict final settlement figures."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a Burgundy relationship manager help with settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While RMs are usually focused on wealth management, they can serve as a conduit to the 'Service Recovery' team in Mumbai for Burgundy clients facing genuine credit distress."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of the Service Recovery team in Mumbai?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "This team handles high-level escalations from the Banking Ombudsman and RBI. Reaching them is critical for resolving complex disputes that the local branch cannot handle."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does Axis 'Propacity to Pay' modeling affect me?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Axis uses AI to model your likelihood of payment. By documented financial distress and legal representation, we shift your profile to 'Low Propensity,' triggering higher system-suggested discounts."
-            }
-          }
-        ]
       }
     ]
   };

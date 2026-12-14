@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Get a Quote for Credit Card Debt Settlement Services in India | Real Savings",
   description: "Learn how to get a personalized quote for credit card debt settlement. Explore fee models, possible savings, and negotiation strategies. Outcomes depend on your bank and case.",
   alternates: {
@@ -52,92 +53,6 @@ export default function CreditCardQuotePage() {
         "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
         "datePublished": "2026-03-21",
         "dateModified": "2026-12-10", "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/get-a-quote-for-debt-settlement-services-for-my-credit-card-debt#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much can I save on my credit card debt settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Settlement amounts depend on the bank and your case. Many credit card settlements we see fall between 40% and 60% below the total outstanding, and waivers can be higher in cases of severe hardship, but nothing is guaranteed."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the common fee models for settlement services?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Firms usually charge either a percentage of the total enrolled debt (15-25%) or a success fee based on the amount saved (20-35%)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the initial consultation for a quote free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, reputable companies like SettleLoans, Amalegal Solutions, and CredSettle offer a free initial consultation to evaluate your case and provide a preliminary quote."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does requesting a quote affect my credit score?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, simply requesting a quote or a consultation does not impact your credit score. Only the official settlement reporting later will have an effect."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does it take to get a final settlement quote?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can usually get an estimated quote within 24 to 48 hours after providing your debt details and financial proofs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are there hidden charges in the settlement process?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Always ask for an all-inclusive quote. Some firms may charge extra for legal drafting or notice management, so ensure transparency before signing up."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get a quote for multiple credit cards?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, professional services specialize in multi-creditor negotiations and will provide a consolidated quote for your entire debt portfolio."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is the quote legally binding for the bank?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The quote from the service provider is an estimate. The legally binding offer comes from the bank in the form of a formal settlement letter."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why do fees vary between different companies?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Fees vary based on the level of service, legal support provided, and the firm's track record with specific banks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens if I cannot pay the service fee upfront?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Many firms allow you to pay the service fee in monthly installments as you build your settlement corpus."
-            }
-          }
-        ]
       }
     ]
   };
@@ -526,7 +441,7 @@ export default function CreditCardQuotePage() {
                <div className="bg-[#2E2E2E] rounded-2xl shadow-xl overflow-hidden border border-[#1F5EFF]/20">
                  <div className="bg-[#1F5EFF] p-6 text-center text-white">
                    <h3 className="text-2xl font-black mb-2">Ready to Settle?</h3>
-                   <p className="opacity-90 text-sm">Join the thousands who have secured their financial freedom through our expert quotes.</p>
+                   <p className="opacity-90 text-sm">Talk to our team about your options.</p>
                  </div>
                  <div className="p-8 text-center text-[#DEDEDE]">
                    <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg">

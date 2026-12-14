@@ -52,92 +52,6 @@ export default function LoanSettlementMSMEOwnersPage() {
         "datePublished": "2026-04-02",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement-for-msme-owners#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement-for-msme-owners#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is the One-Time Settlement (OTS) for MSMEs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "An OTS is a negotiated settlement where the bank agrees to accept a portion of the total dues as full and final payment, especially for MSME accounts classified as NPAs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does MSME Samadhaan help in loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "MSME Samadhaan helps you recover delayed payments from your buyers with 3x interest. This recovered capital can then be used to settle your own bank loans effectively."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the SMA categories for MSME accounts?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SMA (Special Mention Account) has three stages: SMA-0 (1-30 days overdue), SMA-1 (31-60 days), and SMA-2 (61-90 days). Identifying stress at SMA-0 is the best time for restructuring."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a bank seize MSME machinery under the SARFAESI Act?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, if the loan is secured by machinery and is above 1 lakh, the bank can technically seize it. However, under MSME rehabilitation laws, you can challenge this if the unit is viable."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the interest rate for delayed payments to MSMEs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under the MSMED Act 2006, buyers must pay 3 times the RBI bank rate, compounded monthly, for any delay beyond 45 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need Udyam Registration for loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Udyam Registration is mandatory to access MSME-specific benefits like Samadhaan, priority lending, and specialized settlement frameworks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a private bank refuse to restructure an MSME loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While banks have their own policies, they must follow RBI's broader framework for the 'Revival and Rehabilitation of MSMEs'. They cannot arbitrarily refuse a viable restructuring plan."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the maximum loan limit for the RBI MSME revival framework?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The framework generally applies to MSME accounts with aggregate loan limits of up to ₹25 crore."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it better to restructure or settle as an MSME?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If your business has a future and can generate cash flow, restructuring is better as it saves your credit score. If the business model has failed, settlement is a cleaner exit."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can SettleLoans represent me in the MSEFC for my Samadhaan case?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While we are not an arbitration body, we provide the legal and financial advisory needed to prepare your case for the Facilitation Council and manage the subsequent bank negotiations."
-            }
-          }
-        ]
       }
     ]
   };
@@ -162,7 +76,7 @@ export default function LoanSettlementMSMEOwnersPage() {
             </h1>
 <p className="mt-3 text-sm opacity-80 text-[#DEDEDE]" data-byline="true">By <a href="/editorial-policy" className="underline underline-offset-2">the SettleLoans team</a> · Updated <time dateTime="2026-12-10">10 December 2026</time></p>
             <p className="text-base md:text-2xl text-[#DEDEDE]/80 mb-10 max-w-4xl mx-auto leading-[1.2] font-normal">
-              Is your business suffocating under bank debt or delayed client payments? Navigate the legal maze of NPA resolution, RBI revival frameworks, and the MSME Samadhaan portal with India's leading debt advisors.
+              Is your business suffocating under bank debt or delayed client payments? Navigate the legal maze of NPA resolution, RBI revival frameworks, and the MSME Samadhaan portal.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center bg-[#1F5EFF] text-white font-bold py-4 px-10 rounded-[10px] hover:scale-105 transition-all duration-300 text-lg shadow-lg">
@@ -453,7 +367,7 @@ export default function LoanSettlementMSMEOwnersPage() {
 
             <section id="why-settleloans-msme" className="scroll-mt-32 mb-12">
               <h2 className="text-3xl md:text-4xl font-black text-[#2E2E2E] mt-16 mb-8">How SettleLoans Empowers MSME Owners</h2>
-              <p className="mb-6 leading-relaxed">We don't just 'resolve' debt; we rescue industries. Our team understands the nuances of the MSMED Act, the SARFAESI processes, and the inner workings of bank committees. We have handled thousands of cases for small businesses across India, from textile units in Surat to IT service firms in Pune.</p>
+              <p className="mb-6 leading-relaxed">We don't just 'resolve' debt; we rescue industries. Our team understands the nuances of the MSMED Act, the SARFAESI processes, and the inner workings of bank committees. </p>
               <div className="bg-[#1F5EFF] text-white p-8 rounded-2xl mb-8">
                 <h3 className="text-2xl font-bold mb-4">Our Commitment to Your Business Survival</h3>
                 <ul className="space-y-3 text-sm opacity-90">

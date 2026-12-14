@@ -54,92 +54,6 @@ export default function LoanDefaultNoticePage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-loan-default#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-notice-for-loan-default#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What should I do first after receiving a 13(2) notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The first step is to consult a specialized DRT lawyer. You have 60 days to respond. Do not ignore the notice. You must file a formal representation under Section 13(3A) highlighting any errors in the debt calculation or the NPA classification."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can the bank take my house without a court order?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under the SARFAESI Act, banks can take 'symbolic' possession without a court order. However, for 'physical' possession, they must apply to the District Magistrate or Chief Metropolitan Magistrate under Section 14 to provide police assistance."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is Section 13(3A) of the SARFAESI Act?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Section 13(3A) allows a borrower to raise objections to the demand notice. The bank is legally bound to consider these objections and provide a reasoned, written reply within 15 days. If they fail to do so, their subsequent actions can be set aside."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is a notice for loan default the same as an NPA notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Technically, the 13(2) demand notice is only issued after the account has been classified as an NPA. The notice serves as a final 60-day demand to pay the entire outstanding amount before the bank takes further recovery measures."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How can I stop a scheduled property auction?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "You can stop an auction by filing a Securitisation Application (S.A.) under Section 17 in the DRT and seeking an interim stay order. Grounds for stay include procedural lapses, improper valuation, or failure to give the mandatory 30-day sale notice."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is a Possession Notice under Section 13(4)?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A 13(4) notice is issued when the 60-day period of the demand notice ends without payment. It informs the borrower and the public that the bank has taken possession of the secured asset and has the right to sell or lease it."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer help me negotiate a settlement after receiving a notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a lawyer can draft a compelling One-Time Settlement (OTS) proposal based on your financial capacity and the legal weaknesses in the bank's case. Settlement is often the fastest way to resolve a default notice."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if I cannot pay within 60 days?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "If you cannot pay, the bank will proceed with symbolic possession and issue a sale notice. You should use this time to challenge the bank's actions in the DRT to obtain a stay and seek more time for restructuring or settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Are there any notices required before the bank goes to court?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Under SARFAESI, the bank doesn't need to go to a civil court. They only need to follow the notice sequence: 13(2) for 60 days, followed by 13(4). The borrower is the one who usually takes the matter to the DRT to prevent possession."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the Right of Redemption?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The Right of Redemption is your right to clear the debt and reclaim the property at any time before the auction sale is finalized. The bank cannot legally block you from paying the full dues and getting your property back."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -496,12 +410,12 @@ export default function LoanDefaultNoticePage() {
                                 A notice for loan default is a legal battle, not a moral judgment. You have the right to fight for your property, and you have the right to a fair legal process. The worst thing you can do is wait. Every day of delay gives the bank more power over your life.
                             </p>
                             <p className="text-xl leading-relaxed mb-6">
-                                At SettleLoans, we have helped thousands of families and business owners turn their financial lives around. We bring the expertise, the aggression, and the passion needed to win in the DRT. Let us be your shield. Contact us today for a free review of your default notice and find out exactly what steps you need to take to stay safe.
+                                We bring the expertise, the aggression, and the passion needed to win in the DRT. Let us be your shield. Contact us today for a free review of your default notice and find out exactly what steps you need to take to stay safe.
                             </p>
                             <div className="bg-[#1F5EFF] rounded-3xl p-12 text-center text-white shadow-2xl relative overflow-hidden">
                                 <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
                                 <h3 className="text-4xl font-black mb-6 relative z-10">Don't Let the Bank Win</h3>
-                                <p className="text-xl mb-10 opacity-90 relative z-10">Thousands of borrowers have saved their properties. You can too.</p>
+                                <p className="text-xl mb-10 opacity-90 relative z-10">You can too.</p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-xl relative z-10">
                                     Book Free Notice Review
                                 </Link>

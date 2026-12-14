@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Experian Credit History vs CIBIL | Check & Fix Errors Free',
   description: 'Your CIBIL is fine but your loan got rejected? Learn why banks check your Experian report, how to get your score for free, and fix Experian credit history errors.',
   alternates: {
@@ -393,7 +394,7 @@ export default function ExperianCreditHistoryPage() {
                   {[
                     { title: "Improve CIBIL Fast", link: "/credit-score-improvement" },
                     { title: "Check CIBIL Free", link: "/check-free-cibil-score" },
-                    { title: "CIBIL Defaulter List", link: "/how-to-check-the-cibil-defaulter-list" },
+                    { title: "CIBIL Defaulter List", link: "/check-cibil-defaulter-list" },
                     { title: "Loan Pre-Closure", link: "/receive-documents-after-loan-pre-closure" }
                   ].map((item, i) => (
                     <li key={i}>

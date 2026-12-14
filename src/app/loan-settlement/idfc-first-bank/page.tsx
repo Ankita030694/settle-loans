@@ -58,28 +58,6 @@ export default function IDFCFirstBankSettlementPage() {
         "datePublished": "2026-02-14",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/idfc-first-bank#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/idfc-first-bank#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How to settle IDFC First Bank loan?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "To settle an IDFC First Bank loan: you must show genuine financial hardship: default for 90+ days: and negotiate for a One Time Settlement (OTS) with the bank's recovery department."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does IDFC First Bank offer OTS schemes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes: IDFC First Bank periodically rolls out OTS schemes for chronic defaulters and NPA accounts: allowing for settlement at reduced amounts."
-            }
-          }
-        ]
       }
     ]
   };

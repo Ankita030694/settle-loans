@@ -571,7 +571,7 @@ const ChargesPage = () => {
                 </div>
                 <div className="p-6 text-center">
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold italic">
-                    Understand every charge before you pay. Join thousands who have taken the path to financial clarity.
+                    Understand every charge before you pay. Talk to our team about your options.
                   </p>
                   <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg font-bold italic underline">
                     Talk to an Expert

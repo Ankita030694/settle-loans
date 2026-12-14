@@ -32,6 +32,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Bank Ka Legal Notice Aane Par Kya Kare: 15-Day Action Plan',
   description: 'Bank ka legal notice aane par kya kare? Learn why ignoring notice is dangerous, the 15-day reply window, advocate reply drafting, and OTS loan settlement roadmap.',
   keywords: [
@@ -266,7 +267,7 @@ export default function BankKaLegalNoticeAaneParKyaKarePage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI &amp; CPC Compliant</span>
+              <span>Covers: RBI &amp; CPC</span>
             </span>
           </div>
 
@@ -990,7 +991,7 @@ export default function BankKaLegalNoticeAaneParKyaKarePage() {
               <div className="space-y-2.5 text-xs">
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                  <span><strong>100% Bar Council &amp; RBI Compliant:</strong> Legal rejoinders drafted by seasoned high court and banking advocates.</span>
+                  <span><strong>Drafting:</strong> Legal replies drafted by advocates.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />

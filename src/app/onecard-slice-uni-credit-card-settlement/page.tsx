@@ -36,6 +36,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'OneCard, Slice & Uni Card Settlement | SettleLoans',
   description: 'Learn how to settle OneCard, Slice, and Uni credit card debt legally. Stop late charges and negotiate partner bank OTS with SettleLoans.',
   keywords: [
@@ -363,7 +364,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Digital Lending &amp; Credit Card Master Direction Compliant</span>
+              <span>Covers: RBI Digital Lending &amp; Credit Card Master Direction</span>
             </span>
           </div>
 
@@ -912,7 +913,7 @@ export default function OneCardSliceUniCreditCardSettlementPage() {
                   American Express Credit Card Settlement
                 </Link>
                 <Link
-                  href="/credit-card-settlement-above-1-lakh"
+                  href="/services/credit-card-settlement"
                   className="py-2 px-3.5 rounded-full bg-white hover:bg-[#1F5EFF] hover:text-white text-slate-700 text-xs font-semibold transition-all duration-200 border border-slate-200 shadow-sm"
                 >
                   Credit Card Settlement Above ₹1 Lakh

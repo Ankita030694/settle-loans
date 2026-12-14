@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Lawyer for Loan Agreement Review | SettleLoans',
   description: 'Expert legal review of loan agreements, mortgage deeds, and bank documentation to protect borrowers from predatory clauses and ensure financial safety.',
   alternates: {
@@ -39,35 +40,6 @@ export default function DocumentationReviewPage() {
                 "publisher": { "@type": "Organization", "@id": "https://www.settleloans.in/#organization", "name": "SettleLoans", "url": "https://www.settleloans.in", "logo": { "@type": "ImageObject", "url": "https://www.settleloans.in/logo/logo1.png", "width": 192, "height": 192 } },
                 "datePublished": "2026-03-03",
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/best-lawyer-for-documentation-review-of-loan-agreement" }, "dateModified": "2026-12-10"
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Why do I need a lawyer for loan agreement review?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Banks often use complex legal jargon and boilerplate clauses that heavily favor the lender. A lawyer identifies predatory terms, hidden charges, and ensures the agreement is fair, legally compliant, and protects your assets from arbitrary seizure."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are common predatory clauses in loan agreements?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Predatory clauses include excessive penal interest, unfair acceleration of debt (making the full amount due after one miss), hidden administrative fees, and clauses that allow the bank to change interest rates arbitrarily without notice or consent."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does a legal review take?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "At SettleLoans, a typical loan documentation audit takes between 48 to 72 hours, depending on the complexity of the agreement and the number of supplementary documents like mortgage deeds, guarantees, and hypothecation papers."
-                        }
-                    }
-                ]
             },
             {
                 "@type": "BreadcrumbList",
@@ -470,7 +442,7 @@ export default function DocumentationReviewPage() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="/best-lawyer-for-msme-and-business-loans" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
+                                        <Link href="/best-lawyer-for-msme-business-loan-dispute" className="group flex items-center text-[#2E2E2E] hover:text-[#1F5EFF] transition-colors leading-tight">
                                             <span className="w-2 h-2 bg-[#DEDEDE] rounded-full mr-3 group-hover:bg-[#1F5EFF] transition-colors flex-shrink-0"></span>
                                             Business Loan Defense
                                         </Link>

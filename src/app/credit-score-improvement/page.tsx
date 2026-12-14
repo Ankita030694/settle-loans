@@ -23,6 +23,7 @@ import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmen
 
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Credit Score Improvement: Boost CIBIL Score | SettleLoans",
   description: "Struggling with a low CIBIL score? Learn how to remove 'Settled' status, dispute errors, and use secured cards to rebuild your credit score above 750+.",
   alternates: {

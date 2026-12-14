@@ -6,6 +6,7 @@ import { faGavel, faScaleBalanced, faShieldHalved, faHandshake, faBuildingCircle
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
     title: "Best Lawyer for MSME Business Loan Dispute | Debt Recovery & SARFAESI Defense",
     description: "Are you facing a business loan dispute? Consult the best lawyer for MSME business loan disputes in India. Expert legal help for SARFAESI notices, DRT.",
     alternates: {
@@ -54,92 +55,6 @@ export default function MSMELoanDisputePage() {
                 "datePublished": "2026-03-03",
                 "dateModified": "2026-12-10",
                 "mainEntityOfPage": { "@id": "https://www.settleloans.in/best-lawyer-for-msme-business-loan-dispute#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.settleloans.in/best-lawyer-for-msme-business-loan-dispute#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Why is a specialized MSME lawyer necessary for loan disputes?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "MSMEs have unique legal protections under the MSMED Act 2006 and specific RBI circulars. A specialized lawyer understands how to leverage these laws to challenge bank interest rates, penal charges, and illegal recovery actions like SARFAESI notices."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a lawyer stop a SARFAESI auction for an MSME unit?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, a lawyer can approach the Debt Recovery Tribunal (DRT) through a Securitization Application (SA). If the bank has violated procedures or if the MSME can prove a valid ground for stay, the auction can be halted."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the MSME Samadhaan portal?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "It is a portal where MSMEs can file cases against buyers for delayed payments. A good lawyer can help you coordinate your receivables through this portal to settle your own bank dues."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can MSMEs settle bank loans through OTS?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, One Time Settlement (OTS) is a very common route for MSMEs. A lawyer helps in preparing a robust settlement proposal based on the unit's net worth and future cash flows to get maximum waivers."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What happens if my MSME loan account becomes NPA?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Once an account is NPA, the bank can initiate SARFAESI action by issuing a 13(2) notice. You have 60 days to represent your case. Legal help is crucial at this stage to avoid physical possession by the bank."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does a lawyer help in challenging the Wilful Defaulter tag?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Absolutely. Being tagged as a wilful defaulter ruins your credit forever. A lawyer represents you before the bank's identification committee and argues that the default was due to business factors, not foul play."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a dispute over interest rates be taken to court?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, if the bank has charged interest in violation of the contract or RBI guidelines, it can be challenged in the DRT or higher courts. This often significantly reduces the total outstanding amount."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does a DRT case typically take for MSMEs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "DRT cases can take anywhere from 1 to 3 years. However, the goal for most MSMEs is to use the legal proceeding to create a window for a fair settlement."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the common grounds for challenging a bank notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Common grounds include incorrect classification of NPA, non-disclosure of full account statements, charging of compound interest instead of simple interest, and failure to provide the mandatory 60-day notice period."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can SettleLoans provide legal representation for MSMEs?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "SettleLoans works with top tier lawyers specializing in MSME and banking law. We provide a comprehensive shield that includes both legal defense and professional negotiation for settlement."
-                        }
-                    }
-                ]
             }
         ]
     };
@@ -447,7 +362,7 @@ export default function MSMELoanDisputePage() {
                                 <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
                                 <h2 className="text-3xl md:text-5xl font-black mb-6 relative z-10">Don't Let the Bank Decide Your Future</h2>
                                 <p className="text-xl mb-10 opacity-90 max-w-2xl mx-auto relative z-10">
-                                    Activate your professional legal shield today. Join thousands of MSME owners who have saved their livelihoods with our expert legal and negotiation services.
+                                    Activate your professional legal shield today. Talk to our team about your options.
                                 </p>
                                 <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all shadow-xl text-xl relative z-10">
                                     Get Your Free Case Analysis

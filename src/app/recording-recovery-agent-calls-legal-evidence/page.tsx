@@ -42,6 +42,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How to Record Recovery Agent Calls for Court Evidence: Section 65B Guide',
   description: 'Learn how to legally record recovery agent calls and threats for court evidence in India under Section 65B of the Indian Evidence Act.',
   keywords: [
@@ -805,7 +806,7 @@ export default function RecordingRecoveryAgentCallsLegalEvidencePage() {
                   Recovery Agents Visiting Workplace
                 </Link>
                 <Link
-                  href="/recovery-agents-calling-relatives-friends"
+                  href="/recovery-agents-calling-family-members-law"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Agents Calling Relatives &amp; Friends

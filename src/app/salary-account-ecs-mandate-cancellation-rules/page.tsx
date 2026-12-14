@@ -319,7 +319,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>RBI Regulatory &amp; Wages Act Compliant</span>
+              <span>Covers: RBI Regulatory &amp; Wages Act</span>
             </span>
           </div>
 
@@ -948,7 +948,7 @@ export default function SalaryAccountEcsMandateCancellationPage() {
                   Stop Bank Recovery Harassment
                 </Link>
                 <Link
-                  href="/how-to-get-penal-interest-waived-in-loan-settlement"
+                  href="/loan-penalty-waiver-request"
                   className="py-1.5 px-3 bg-slate-100 hover:bg-blue-50 hover:text-[#1F5EFF] text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 transition-all"
                 >
                   Penal Interest Waiver Guide

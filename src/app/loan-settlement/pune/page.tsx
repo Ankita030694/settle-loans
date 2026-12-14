@@ -58,52 +58,6 @@ export default function PuneLoanSettlementPage() {
         "datePublished": "2026-01-31",
         "dateModified": "2026-12-10",
         "mainEntityOfPage": { "@id": "https://www.settleloans.in/loan-settlement/pune#webpage" }, "image": "https://www.settleloans.in/og-image.jpg"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.settleloans.in/loan-settlement/pune#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is loan settlement legal in Pune?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, loan settlement is a 100% legal process in Pune. It is a mutual commercial agreement between the lender and the borrower, recognized under the Indian Contract Act and RBI guidelines."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I stop recovery agent harassment in Pune?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can appoint SettleLoans to handle your communications. Borrowers in Pune are protected by RBI guidelines which prohibit harassment. We help you file complaints with the local police station if agents cross legal lines."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the role of Lok Adalats in Pune for loan settlement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The Pune District Legal Services Authority (DLSA) organizes Lok Adalats at the District Court in Shivajinagar. These provide a platform for fast, final, and non-appealable settlements for banking disputes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I settle my credit card debt in Hinjewadi IT Park?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, many professionals in Hinjewadi and Magarpatta use our services to settle high-interest credit card debts. Banks often agree to a One Time Settlement (OTS) when genuine financial hardship is proven."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will loan settlement affect my job in a Pune MNC?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Settling a loan is a private financial matter. While it affects your credit score, it doesn't legally impact your employment status in most MNCs. Our anti-harassment shield also prevents agents from contacting your workplace."
-            }
-          }
-        ]
       }
     ]
   };

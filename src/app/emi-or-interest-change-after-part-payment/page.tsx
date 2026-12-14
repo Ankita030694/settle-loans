@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Reduce EMI or Tenure After Part Payment? Make the Right Choice",
   description: "Find out how part payment effects on loan work. Learn whether you should lower EMI vs lower tenure to save the most on interest and clear your debt faster.",
   alternates: {

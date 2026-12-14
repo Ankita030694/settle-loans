@@ -41,91 +41,6 @@ export default function PunishmentPage() {
                 "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.settleloans.in/punishment-for-non-payment-of-personal-loan-in-india" }, "dateModified": "2026-12-10"
             },
             {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "Can I be jailed for non-payment of a personal loan in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "In India, loan default is primarily a civil matter. You cannot be jailed simply for being unable to pay. However, criminal proceedings can start if there is a cheque bounce (Section 138) or if fraud was committed during loan application."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What are the RBI guidelines for recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "RBI mandates that agents can only call between 8 AM and 7 PM, cannot use abusive language, and must respect your privacy. Harassment can lead to heavy penalties for the lending institution."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How does personal loan default affect my credit score?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A default will lead to a significant drop in your CIBIL score, often by 100 points or more. This makes it extremely difficult to secure any future loans or credit cards for several years."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is Section 138 of the Negotiable Instruments Act?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Section 138 deals with cheque bouncing. If your repayment cheque or NACH mandate fails due to insufficient funds, the lender can file a criminal complaint which could lead to imprisonment or fine."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can a bank take my house for an unsecured personal loan?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "For unsecured loans, banks cannot seize your house directly using SARFAESI Act. They must first file a civil suit and get a court decree for attachment of assets, which is a long legal process."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What should I do if I am being harassed by recovery agents?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Record all calls, don't use abusive language back, and file a formal complaint with the bank's nodal officer and the RBI Ombudsman. You can also seek legal protection through firms like SettleLoans."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is it possible to settle a personal loan after receiving a legal notice?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, you can settle at any stage. Most banks prefer a settlement (OTS) over a long legal battle. SettleLoans specializes in negotiating these settlements on behalf of the borrower."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "How long does a loan default stay on a CIBIL report?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "A default remains on your credit report for seven years. Even if you settle, it will show as 'Settled' for that period, though it is better than a 'Written Off' or 'Defaulted' status."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Can I travel abroad with a personal loan default?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes, generally you can. A loan default does not stop you from traveling. Only if a court has issued a specific lookout circular (LOC) in a major fraud case would your travel be restricted."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the limitation period for loan recovery in India?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Lenders generally have 3 years from the date of the last payment or acknowledgment of debt to file a civil recovery suit. However, this period can be extended if you make even a partial payment or sign a balance confirmation."
-                        }
-                    }
-                ]
-            },
-            {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.settleloans.in" },
@@ -462,7 +377,7 @@ export default function PunishmentPage() {
                         <div className="mt-16 p-8 bg-[#1F5EFF] rounded-3xl text-white text-center">
                             <h2 className="text-3xl font-black mb-6">Stop Living in Fear Today</h2>
                             <p className="text-xl mb-8 opacity-90">
-                                Our legal experts have helped thousands of Indians escape the debt trap. Don't wait for a court summons.
+                                Don't wait for a court summons.
                             </p>
                             <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-10 rounded-xl hover:scale-105 transition-all text-lg shadow-2xl">
                                 Request a Free Debt Evaluation

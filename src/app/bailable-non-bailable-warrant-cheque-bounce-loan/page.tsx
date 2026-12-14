@@ -30,6 +30,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Bailable & Non-Bailable Warrant for Cheque Bounce Loan Default: Cancel Warrant & Settle Under Sec 138 NI Act (2026)',
   description: 'Received a bailable or non-bailable warrant for cheque bounce loan default? Stop harassment & settle debt legally with SettleLoans.',
   keywords: [

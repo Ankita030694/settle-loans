@@ -39,6 +39,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Consumer Court Case Against Bank for Harassment | DCDRC Filing & Compensation Guide (2026)',
   description: 'Suffering bank recovery agent harassment? Learn how to file a consumer court complaint in DCDRC for deficiency of service.',
   keywords: [
@@ -319,7 +320,7 @@ export default function ConsumerCourtBankHarassmentPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>CPA 2019 &amp; RBI Regulatory Compliant</span>
+              <span>Covers: CPA 2019 &amp; RBI Regulatory</span>
             </span>
           </div>
 

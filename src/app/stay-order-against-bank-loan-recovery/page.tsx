@@ -40,6 +40,7 @@ import {
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How to Get Stay Order Against Loan Recovery: Civil Injunctions & Legal Guide',
   description: 'Facing unlawful physical harassment by bank recovery agents? Learn how to get a court stay order and interim civil injunction under Order 39 CPC.',
   keywords: [
@@ -321,7 +322,7 @@ export default function StayOrderAgainstBankLoanRecoveryPage() {
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-              <span>CPC Order 39 &amp; RBI Fair Practices Compliant</span>
+              <span>Covers: CPC Order 39 &amp; RBI Fair Practices</span>
             </span>
           </div>
 

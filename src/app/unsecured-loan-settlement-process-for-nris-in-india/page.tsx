@@ -5,6 +5,7 @@ import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Unsecured Loan Settlement for NRIs in India',
   description: 'Resource for NRIs facing personal loan default in India due to overseas hardship. Understand legal rights, POA representation, and OTS steps.',
   alternates: {

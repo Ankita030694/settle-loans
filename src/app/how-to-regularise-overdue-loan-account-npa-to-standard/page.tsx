@@ -5,6 +5,7 @@ import TableOfContents from '@/components/TableOfContents';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "How to Regularise an Overdue Loan Account (NPA to Standard)",
   description: "Has your loan been classified as a Non-Performing Asset (NPA)? Discover the exact mathematical formula to regularise your account back to 'Standard'.",
   alternates: {
