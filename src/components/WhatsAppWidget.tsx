@@ -22,7 +22,8 @@ const WhatsAppWidget: React.FC = () => {
   const phoneNumber = WHATSAPP_NUMBER;
   const message = 'I want to settle my loans';
 
-  if (pathname?.startsWith('/admin')) {
+  // Hidden on the help form and My request: on a phone it covers the form's own buttons.
+  if (pathname?.startsWith('/admin') || pathname?.startsWith('/get-help') || pathname?.startsWith('/my-request')) {
     return null;
   }
 

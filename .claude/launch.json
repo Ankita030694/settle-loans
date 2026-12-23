@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "help-form-trial",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "HELP_FORM_STORE=memory",
+        "FIREBASE_PROJECT_ID=trial-no-database",
+        "FIREBASE_CLIENT_EMAIL=trial@example.invalid",
+        "FIREBASE_PRIVATE_KEY=not-a-key",
+        "npx", "next", "dev", "-p", "3111"
+      ],
+      "port": 3111
+    }
+  ]
+}
