@@ -1,0 +1,269 @@
+/**
+ * What the app's API does. The request (`app_cases`) and its lead (`ContactPageForm`, same id) are always
+ * saved together, both or neither. A later save stamps the lead with `updated`, so the CRM sync picks it up.
+ *
+ * No database code here: the store is passed in, so all of this can be tested without touching Firestore.
+ */
+
+import { buildAppLead } from "./lead";
+import {
+  AppError,
+  agentTroubleText,
+  applyAnswers,
+  isoOf,
+  noAnswers,
+  oldestWeekShown,
+  readProgress,
+  readStep,
+  toDate,
+  weekOf,
+  type AgentWeek,
+  type AppCase,
+  type AppConsent,
+  type AppPatch,
+  type HistoryLine,
+  type WeekAnswer,
+} from "./record";
+import { RESPONSE_PROMISE, readSettings, type AppSettings } from "./settings";
+import type { AppCreate } from "./validate";
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+/** Requests one mobile number may start in 24 hours. */
+export const MAX_REQUESTS_PER_NUMBER_PER_DAY = 10;
+
+export interface Found {
+  id: string;
+  data: AppCase;
+}
+export interface Save {
+  /** Only the request fields that changed, so the team's typing is never overwritten. */
+  fields: Partial<AppCase>;
+  lead?: Record<string, unknown>;
+  history?: HistoryLine[];
+}
+
+export interface AppStore {
+  /** `app_settings/main`, typed by the team, or null. */
+  settings(): Promise<Record<string, unknown> | null>;
+  findByKey(keyHash: string): Promise<Found[]>;
+  findByPhone(contactPhone: string): Promise<Found[]>;
+  newId(): string;
+  create(id: string, c: AppCase, lead: Record<string, unknown>, history: HistoryLine[]): Promise<void>;
+  /**
+   * Reads the request and its weeks from `oldest` on, asks `change` what to write, and saves it in one go: the
+   * team may be typing in the same record at the same moment. `change` may throw to stop.
+   */
+  update(id: string, oldest: string, change: (c: AppCase | null, weeks: AgentWeek[]) => Save): Promise<{ c: AppCase; weeks: AgentWeek[] }>;
+  weeks(id: string, oldest: string): Promise<AgentWeek[]>;
+  saveWeek(id: string, week: string, answer: Record<string, unknown>): Promise<void>;
+}
+
+export interface Clock {
+  now: Date;
+  /** A new 4-digit safety code. */
+  newCode: () => string;
+}
+
+export interface Phone {
+  /** SHA-256 of the key the phone sent, or null when it sent none. */
+  keyHash: string | null;
+  platform: string;
+  appVersion: string;
+}
+
+/** What the person's own phone gets back. */
+export function forApp(id: string, c: AppCase, weeks: AgentWeek[] = []) {
+  return {
+    id,
+    name: c.name,
+    phone: c.contactPhone || c.phone,
+    email: c.email || "",
+    loanType: c.loanType || "",
+    outstandingAmountRange: c.outstandingAmountRange || "",
+    callWindow: c.callWindow || "Within 1 working day",
+    status: c.status || "received",
+    ...readProgress(c),
+    safetyCode: c.safetyCode || null,
+    contactBy: c.contactBy || "call",
+    callDate: c.callDate || null,
+    callSlot: c.callSlot || null,
+    answers: c.answers || null,
+    understood: typeof c.understood === "boolean" ? c.understood : null,
+    doubts: Array.isArray(c.doubts) ? c.doubts : [],
+    decision: c.decision || null,
+    noReason: c.noReason || null,
+    askAgainOn: c.askAgainOn || null,
+    feesSeen: Boolean(c.feesSeenAt),
+    step: readStep(c.step),
+    weeks,
+    agentTroubleSentAt: isoOf(c.agentTroubleSentAt),
+    origin: c.origin || "home_cta",
+    totalDebt: Number(c.totalDebt) || 0,
+    language: c.language || "en",
+    responsePromise: RESPONSE_PROMISE,
+    createdAt: isoOf(c.createdAt),
+    updatedAt: isoOf(c.updatedAt),
+  };
+}
+export type RequestForApp = ReturnType<typeof forApp>;
+
+const timeOf = (f: Found) => toDate(f.data.createdAt)?.getTime() ?? 0;
+
+/** This phone's open requests, newest first. */
+async function openRequests(store: AppStore, keyHash: string | null): Promise<Found[]> {
+  const found = keyHash ? await store.findByKey(keyHash) : [];
+  return found.filter((f) => f.data.status === "received").sort((a, b) => timeOf(b) - timeOf(a));
+}
+
+/** Without the settings, or without the database, the app must still open. */
+export async function getSettings(open: () => Promise<AppStore>): Promise<AppSettings> {
+  try {
+    return readSettings(await (await open()).settings());
+  } catch (err) {
+    console.error("app-request: settings could not be read", err);
+    return readSettings(null);
+  }
+}
+
+export async function getActive(store: AppStore, keyHash: string, now: Date) {
+  const [open] = await openRequests(store, keyHash);
+  const weeks = open ? await store.weeks(open.id, oldestWeekShown(now)) : [];
+  return {
+    active: open ? forApp(open.id, open.data, weeks) : null,
+    responsePromise: RESPONSE_PROMISE,
+    minDebt: readSettings(null).minDebt,
+  };
+}
+
+/**
+ * Saves a new request with its lead. Under ₹3 lakh nothing is saved: the app then shows the free guides. The
+ * same person sending again within 24 hours updates the request they already have, so nobody becomes two leads.
+ */
+export async function createRequest(store: AppStore, input: AppCreate, phone: Phone, clock: Clock) {
+  const { now } = clock;
+  const { minDebt } = readSettings(null);
+  if (input.totalDebt < minDebt) {
+    return { status: 200, body: { eligible: false, selfHelp: true, minDebt, totalDebt: input.totalDebt, responsePromise: RESPONSE_PROMISE } };
+  }
+  if (!input.consentGiven) throw new AppError(400, "CONSENT_REQUIRED", "The person must agree to be contacted first.");
+
+  const consent: AppConsent = {
+    given: true,
+    version: input.consentVersion || "not-given",
+    textHash: input.consentTextHash,
+    timestamp: now.toISOString(),
+  };
+  const sameDay = (f: Found) => now.getTime() - timeOf(f) <= DAY_MS;
+  const fromForm = {
+    name: input.name,
+    phone: input.contactPhone,
+    contactPhone: input.contactPhone,
+    email: input.email,
+    loanType: input.loanType,
+    outstandingAmountRange: input.amountRange,
+    totalDebt: input.totalDebt,
+    language: input.language,
+    callDate: input.callDate ?? null,
+    callSlot: input.callSlot ?? null,
+    callWindow: input.callWindow,
+    latestConsent: consent,
+    origin: input.origin,
+    platform: phone.platform,
+    appVersion: phone.appVersion,
+    status: "received" as const,
+    updatedAt: now,
+  };
+
+  // Another number on the same phone is another person, so that is a new request.
+  const mine = (await openRequests(store, phone.keyHash)).find((f) => sameDay(f) && f.data.contactPhone === input.contactPhone);
+  if (mine) {
+    const { c } = await store.update(mine.id, oldestWeekShown(now), (old) => {
+      if (!old) throw new AppError(404, "CASE_REVIEW_NOT_FOUND", "Request not found.");
+      // Someone who said "no" or "I need time" and now sends the form wants help after all.
+      const again = old.decision === "not_now" || old.decision === "thinking" ? applyAnswers(old, { askAgain: true }, now) : { change: {}, history: [] };
+      const fields: Partial<AppCase> = {
+        ...fromForm,
+        contactBy: input.contactBy ?? old.contactBy ?? "call",
+        answers: input.answers ?? old.answers ?? null,
+        ...again.change,
+      };
+      return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history: again.history };
+    });
+    return { status: 200, body: { eligible: true, deduplicated: true, caseReview: forApp(mine.id, c), responsePromise: RESPONSE_PROMISE } };
+  }
+
+  const today = (await store.findByPhone(input.contactPhone)).filter(sameDay);
+  if (today.length >= MAX_REQUESTS_PER_NUMBER_PER_DAY) throw tooMany();
+
+  const id = store.newId();
+  const c: AppCase = {
+    uid: null,
+    requestKeyHash: phone.keyHash,
+    phoneChecked: false,
+    ...fromForm,
+    contactBy: input.contactBy ?? "call",
+    answers: input.answers,
+    safetyCode: clock.newCode(),
+    stage: "received",
+    adviserName: "",
+    adviserPicture: "",
+    step: 1,
+    ...noAnswers(),
+    consent,
+    createdAt: now,
+  };
+  // `created` is epoch ms and never changes afterwards: the CRM sync selects new leads by it.
+  await store.create(id, c, { ...buildAppLead(c), created: now.getTime() }, []);
+  return { status: 201, body: { eligible: true, deduplicated: false, caseReview: forApp(id, c), responsePromise: RESPONSE_PROMISE } };
+}
+
+export const tooMany = () => new AppError(429, "RATE_LIMITED", "Too many tries. Please wait and try again.");
+
+/** Someone else's request looks the same as one that does not exist. */
+function mineOnly(c: AppCase | null, keyHash: string): AppCase {
+  if (!c || !c.requestKeyHash || c.requestKeyHash !== keyHash) throw new AppError(404, "CASE_REVIEW_NOT_FOUND", "Request not found.");
+  return c;
+}
+const cancelled = () => new AppError(409, "CASE_REVIEW_ALREADY_WITHDRAWN", "This request was cancelled.");
+
+/** A new call time, an answer after the call, "send this to Neha", or a cancel. The consent is always kept. */
+export async function changeRequest(store: AppStore, id: string, keyHash: string, patch: AppPatch, clock: Clock) {
+  const { now } = clock;
+  const cancels = patch.status === "withdrawn";
+  const newTime = patch.callWindow !== undefined || patch.contactBy !== undefined || patch.callDate !== undefined;
+  const feeText = patch.feesSeen ? (await getSettings(async () => store)).feeText.en : "";
+
+  const { c, weeks } = await store.update(id, oldestWeekShown(now), (found, recent) => {
+    const old = mineOnly(found, keyHash);
+    if (old.status === "withdrawn" && !cancels) throw cancelled();
+    const { change, history } = applyAnswers(old, patch, now, feeText);
+    const fields: Partial<AppCase> = {
+      // Picking a new time after a missed call puts the request back in line.
+      ...(newTime && readProgress(old).stage === "missed" ? { stage: "assigned" } : {}),
+      ...change,
+      ...(newTime ? { contactBy: patch.contactBy ?? old.contactBy ?? "call", callDate: patch.callDate ?? null, callSlot: patch.callSlot ?? null } : {}),
+      ...(patch.callWindow !== undefined ? { callWindow: patch.callWindow } : {}),
+      ...(patch.sendAgentTrouble ? { agentTrouble: agentTroubleText(recent), agentTroubleSentAt: now } : {}),
+      ...(old.safetyCode ? {} : { safetyCode: clock.newCode() }),
+      ...(cancels ? { status: "withdrawn" as const, withdrawalReason: patch.reason || old.withdrawalReason || null, withdrawnAt: old.withdrawnAt || now } : {}),
+      updatedAt: now,
+    };
+    return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history };
+  });
+  return { caseReview: forApp(id, c, weeks), responsePromise: RESPONSE_PROMISE };
+}
+
+/** What recovery agents did this week. Answering again replaces this week's answer. The lead gets it only when asked. */
+export async function saveWeek(store: AppStore, id: string, keyHash: string, answer: WeekAnswer, now: Date) {
+  const oldest = oldestWeekShown(now);
+  const { c } = await store.update(id, oldest, (found) => {
+    const old = mineOnly(found, keyHash);
+    if (old.status !== "received") throw cancelled();
+    // This week is new, so what the team was sent before is no longer complete.
+    return { fields: old.agentTroubleSentAt ? { agentTroubleSentAt: null } : {} };
+  });
+  const week = weekOf(now);
+  const nothing = !(answer.calls || answer.homeVisit || answer.notice || answer.threat || answer.family);
+  await store.saveWeek(id, week.id, { weekStart: week.start, ...answer, nothing, savedAt: now });
+  return { caseReview: forApp(id, c, await store.weeks(id, oldest)) };
+}
