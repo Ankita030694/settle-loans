@@ -87,6 +87,15 @@ const nextConfig: NextConfig = {
         source: '/thank-you',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }],
       },
+      // My request shows private things about one person (help form, 2026-12-23).
+      {
+        source: '/my-request',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
+      {
+        source: '/my-request/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
     ];
   },
   async rewrites() {
