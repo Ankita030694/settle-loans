@@ -7,6 +7,7 @@ import Services from "@/components/Services";
 import BankGrid from "@/components/BankGrid";
 import FAQ from "@/components/FAQ";
 import ContactForm from "@/components/ContactForm";
+import GetHelpBanner from "@/components/help/GetHelpBanner";
 
 export const metadata: Metadata = {
   title: "Loan Settlement & Debt Relief Services | SettleLoans",
@@ -55,6 +56,8 @@ export default function Home() {
 
       <div className="relative z-10">
         <Hero />
+        {/* Link to the new picture help form (owner, 2026-12-23). Nothing else on this page changed. */}
+        <GetHelpBanner />
         <SettlementLetters />
         <LoanSettlementAssessmentFunnel variant="full" />
         <ProcessSection />

@@ -119,6 +119,25 @@ export function entry(): Entry {
   return found;
 }
 
+/**
+ * Notes the page a person is on as the page that led them to the form. Call it when they tap a link to
+ * /get-help: moving between pages of this site does not reload the browser, so the form cannot see the
+ * page they came from by itself. An ad noted earlier in the visit is kept if this page's address has none.
+ */
+export function rememberEntry() {
+  try {
+    const here = new URL(window.location.href);
+    if (here.pathname.startsWith("/get-help") || here.pathname.startsWith("/my-request")) return;
+    const kept = read<Entry>(session(), ENTRY_SLOT);
+    write(session(), ENTRY_SLOT, {
+      fullUrl: `${here.origin}${here.pathname}`,
+      utmParameters: utmFrom(here.search) || kept?.utmParameters || { utm_source: "", utm_medium: "", utm_campaign: "", utm_term: "", utm_content: "" },
+    } satisfies Entry);
+  } catch {
+    // Never let this stop the link from opening.
+  }
+}
+
 async function call<T>(url: string, init: RequestInit): Promise<CallResult<T>> {
   let res: Response;
   try {
