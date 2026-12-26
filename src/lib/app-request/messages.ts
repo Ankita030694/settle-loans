@@ -7,7 +7,7 @@
 
 import { isMessageTime, newNotices, phoneMessage, withNew, type Notice, type PhoneMessage } from "./notices";
 import { oldestWeekShown, type AppCase } from "./record";
-import type { AppStore } from "./service";
+import type { AppStore, Found } from "./service";
 import type { PhoneChoice } from "./validate";
 
 /** "gone": the app is not on that phone any more. */
@@ -39,10 +39,16 @@ export async function forgetPhone(store: AppStore, keyHash: string, now: Date) {
  * put in the client's list first and sent after that, so two calls at the same moment can never send it twice.
  */
 export async function sendNewNotices(store: AppStore, send: SendToPhone, now: Date) {
+  if (!isMessageTime(now)) return { sent: 0, gone: 0, failed: 0, resting: true };
+  return sendNewNoticesTo(store, send, await store.findWithMessagesOn(), now);
+}
+
+/** The same for these requests only: used right after the team's news, so the client need not wait for the clock. */
+export async function sendNewNoticesTo(store: AppStore, send: SendToPhone, requests: Found[], now: Date) {
   const count = { sent: 0, gone: 0, failed: 0 };
   if (!isMessageTime(now)) return { ...count, resting: true };
 
-  for (const f of await store.findWithMessagesOn()) {
+  for (const f of requests) {
     try {
       if (!newNotices(f.data, now).length) continue;
       let fresh: Notice[] = [];

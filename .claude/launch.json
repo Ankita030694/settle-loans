@@ -9,9 +9,30 @@
         "FIREBASE_PROJECT_ID=trial-no-database",
         "FIREBASE_CLIENT_EMAIL=trial@example.invalid",
         "FIREBASE_PRIVATE_KEY=not-a-key",
-        "npx", "next", "dev", "-p", "3111"
+        "npx",
+        "next",
+        "dev",
+        "-p",
+        "3111"
       ],
       "port": 3111
+    },
+    {
+      "name": "team-sync-trial",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "HELP_FORM_STORE=memory",
+        "FIREBASE_PROJECT_ID=trial-no-database",
+        "FIREBASE_CLIENT_EMAIL=trial@example.invalid",
+        "FIREBASE_PRIVATE_KEY=not-a-key",
+        "TEAM_SYNC_SECRET=trial-only-not-a-real-secret-0000000000",
+        "npx",
+        "next",
+        "dev",
+        "-p",
+        "3112"
+      ],
+      "port": 3112
     }
   ]
 }

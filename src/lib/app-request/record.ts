@@ -88,6 +88,9 @@ export interface AppCase {
   adviserName: string;
   adviserPicture: string;
   step: unknown;
+  /** When the CRM last changed the three fields above, epoch ms (its clock). Set by team.ts, never typed. */
+  teamChangedAt?: number;
+  teamSyncedAt?: Moment;
   // What the person answered after our call.
   understood: boolean | null;
   doubts: Doubt[];
