@@ -203,3 +203,15 @@ export function checkWeek(body: unknown): WeekAnswer {
   };
   return { calls: calls as number, homeVisit: flag("homeVisit"), notice: flag("notice"), threat: flag("threat"), family: flag("family") };
 }
+
+export type PhoneChoice = { on: true; address: string; language: Language } | { on: false };
+
+/** Yes or no to messages. The address is what Firebase gave the phone. */
+export function checkPhone(body: unknown): PhoneChoice {
+  const b = asObject(body);
+  onlyKnown(b, ["on", "address", "language"]);
+  if (typeof b.on !== "boolean") refuse("on must be true or false.");
+  if (!b.on) return { on: false };
+  const address = typeof b.address === "string" && /^[A-Za-z0-9_:-]{10,400}$/.test(b.address) ? b.address : refuse("The phone's address is not valid.");
+  return { on: true, address, language: choice(LANGUAGES, b.language, "language") || "en" };
+}

@@ -6,6 +6,7 @@
  */
 
 import type { CallSlot, ContactBy, Happening, Language, LoanKind, MissedEmis, Money, Need } from "../help-request/options";
+import type { Notice } from "./notices";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;
@@ -102,6 +103,13 @@ export interface AppCase {
   agentTroubleSentAt?: Moment | null;
   withdrawalReason?: string | null;
   withdrawnAt?: Moment | null;
+  /** The client's notifications, newest first. Made by the server; nobody types these. */
+  notices?: Notice[];
+  /** True after the client said yes to messages on the phone. */
+  messagesOn?: boolean;
+  /** The phone's address for messages (its Firebase installation ID). */
+  messagesTo?: string | null;
+  messagesLanguage?: Language;
   consent: AppConsent;
   latestConsent: AppConsent;
   origin: string;

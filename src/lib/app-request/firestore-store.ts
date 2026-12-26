@@ -14,7 +14,7 @@ export function createFirestoreStore(db: firestore.Firestore): AppStore {
   const cases = db.collection("app_cases");
   const leads = db.collection("ContactPageForm");
   // One filter only in each search, so no extra index is needed; the caller narrows the rest.
-  const find = async (field: string, value: string) =>
+  const find = async (field: string, value: string | boolean) =>
     (await cases.where(field, "==", value).get()).docs.map((d) => ({ id: d.id, data: d.data() as AppCase }));
   const weeksFrom = (id: string, oldest: string) => cases.doc(id).collection("weeks").where("weekStart", ">=", oldest);
   const read = (snap: firestore.QuerySnapshot) =>
@@ -27,6 +27,7 @@ export function createFirestoreStore(db: firestore.Firestore): AppStore {
     },
     findByKey: (keyHash) => find("requestKeyHash", keyHash),
     findByPhone: (contactPhone) => find("contactPhone", contactPhone),
+    findWithMessagesOn: () => find("messagesOn", true),
     newId: () => cases.doc().id,
     async create(id, c, lead, history) {
       const batch = db.batch();

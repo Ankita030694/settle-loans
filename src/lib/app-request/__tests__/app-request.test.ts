@@ -11,9 +11,11 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import { createAppMemoryStore } from "../memory-store";
+import { forgetPhone, savePhone, sendNewNotices, type SendResult } from "../messages";
+import type { PhoneMessage } from "../notices";
 import { AppError, weekOf, type AppPatch } from "../record";
 import { MAX_REQUESTS_PER_NUMBER_PER_DAY, changeRequest, createRequest, getActive, getSettings, saveWeek } from "../service";
-import { checkCreate, checkPatch, checkWeek } from "../validate";
+import { checkCreate, checkPatch, checkPhone, checkWeek } from "../validate";
 
 /** Tue 22 Dec 2026, 3:30 pm Indian time. */
 const TUESDAY = new Date("2026-12-22T10:00:00Z");
@@ -235,4 +237,190 @@ test("settings: typed by the team, blank lines left out, and the app opens even 
   } finally {
     console.error = log;
   }
+});
+
+// ── Notifications ───────────────────────────────────────────────────────────────────────────────────
+
+/** An hour of an Indian day in December 2026. */
+const ist = (day: number, hour: number, minute = 0) => new Date(Date.UTC(2026, 11, day, hour, minute) - 5.5 * 60 * 60 * 1000);
+const ADDRESS = "dGhpc0lzQVRlc3RJZA";
+const phoneYes = (language: "en" | "hi" = "en") => ({ on: true as const, address: ADDRESS, language });
+
+function pretendSender(result: SendResult = "sent") {
+  const out: (PhoneMessage & { to: string })[] = [];
+  return { out, send: async (to: string, m: PhoneMessage) => (out.push({ to, ...m }), result) };
+}
+
+test("the bell: each thing that happens is one line, and it is never added twice", async () => {
+  const { typed, active, send } = await saved();
+  const list = async (now: Date) => (await active(now))!.notices.map((n) => `${n.title.en} | ${n.body.en}`);
+  assert.deepEqual(await list(ist(22, 16)), []);
+
+  typed({ adviserName: "Neha Kapoor" });
+  const first = (await active(ist(22, 17)))!.notices;
+  assert.equal(first.length, 1);
+  assert.deepEqual([first[0].title.en, first[0].body.en, first[0].day, first[0].art, first[0].opens], ["Neha will call you", "{day}, 10 am to 1 pm", "2026-12-23", "call", "request"]);
+  assert.deepEqual([first[0].title.hi, first[0].body.hi], ["आपको Neha का कॉल आएगा", "{day}, सुबह 10 से 1 बजे"]);
+  // A correction of the name and the picture changes the line; it does not add one.
+  typed({ adviserName: "neha kapur", adviserPicture: "woman" });
+  const again = (await active(ist(22, 18)))!.notices;
+  assert.deepEqual([again.length, again[0].art, again[0].at], [1, "adviser_a", first[0].at]);
+
+  assert.equal((await list(ist(23, 8, 59))).length, 1);
+  assert.equal((await list(ist(23, 9, 30)))[0], "neha will call you today | 10 am to 1 pm. Please keep your phone near you.");
+  typed({ adviserName: "Neha Kapoor", stage: "missed" });
+  assert.equal((await list(ist(23, 13)))[0], "Neha called you | You were busy. Choose a new time.");
+  // The client picks the new time, so there is nothing to tell. The first line shows the new day.
+  await send({ contactBy: "call", callWindow: "24 Dec 2026, 4–7 pm", callDate: "2026-12-24", callSlot: "evening" }, ist(23, 14));
+  const moved = (await active(ist(23, 15)))!.notices;
+  assert.equal(moved.length, 3);
+  assert.equal(moved.at(-1)!.day, "2026-12-24");
+  typed({ stage: "talked" });
+  assert.equal((await list(ist(24, 18)))[0], "One easy question for you | Did you understand everything on the call?");
+  await send({ understood: true }, ist(24, 18, 5));
+  await send({ decision: "go_ahead" }, ist(24, 18, 6));
+  assert.equal((await list(ist(24, 19))).length, 4);
+  typed({ step: 2 });
+  assert.equal((await list(ist(26, 12)))[0], "Please send 2 photos | Open the app to see which ones.");
+  typed({ step: "4" });
+  assert.equal((await list(ist(28, 12)))[0], "You are now on step 4 of 6 | See what is done and what comes next.");
+  assert.equal((await list(ist(28, 13))).length, 6);
+});
+
+test("the bell: a call time that is over is not promised, and strange typing does no harm", async () => {
+  const { typed, active } = await saved();
+  typed({ adviserName: "Neha" });
+  assert.equal((await active(ist(23, 13, 1)))!.notices[0].body.en, "Within 1 working day");
+  typed({ callDate: "tomorrow", adviserName: "Arjun" });
+  assert.deepEqual((await active(ist(23, 14)))!.notices.map((n) => n.title.en), ["Arjun will call you", "Neha will call you"]);
+  typed({ notices: "oops" });
+  assert.equal((await active(ist(23, 15)))!.notices.length, 1);
+});
+
+test("the bell: needs time is asked on the day; no, and a cancelled request, bring nothing new", async () => {
+  const { typed, active, send } = await saved();
+  typed({ adviserName: "Neha", stage: "talked" });
+  await active(ist(22, 16));
+  await send({ decision: "thinking" }, ist(22, 17));
+  assert.equal((await active(ist(29, 9, 59)))!.notices.length, 1);
+  assert.equal((await active(ist(29, 10)))!.notices[0].title.en, "Do you want to start now?");
+  await send({ decision: "not_now", noReason: "other" }, ist(29, 11));
+  typed({ step: 3 });
+  assert.equal((await active(ist(30, 12)))!.notices.length, 2);
+  await send({ status: "withdrawn" }, ist(30, 13));
+  assert.equal(await active(ist(30, 14)), null);
+});
+
+test("the words never mention a loan, an amount or the code", async () => {
+  const seen: string[] = [];
+  for (const contactBy of ["call", "whatsapp"]) {
+    for (const change of [
+      { stage: "assigned" }, { stage: "missed" }, { stage: "talked" }, { stage: "assigned", callDate: "2026-12-22", callSlot: "evening" },
+      { decision: "go_ahead", step: 2 }, { decision: "go_ahead", step: 5 }, { decision: "thinking", askAgainOn: "2026-12-21" },
+    ]) {
+      const { typed, active } = await saved();
+      typed({ adviserName: "Neha", contactBy, ...change });
+      for (const n of (await active(ist(22, 12)))!.notices) seen.push(n.title.en, n.title.hi, n.body.en, n.body.hi);
+    }
+  }
+  assert.ok(seen.length >= 50, String(seen.length));
+  for (const words of seen) assert.doesNotMatch(words, /loan|lakh|₹|debt|settle|emi|4827|code|undefined|null|लोन|लाख|कोड|कर्ज/i);
+});
+
+test("to the phone: only after a yes, once, in the right language, from 9 am to 7 pm", async () => {
+  const { store, typed, active } = await saved();
+  const { out, send } = pretendSender();
+  typed({ adviserName: "Neha" });
+  assert.equal((await sendNewNotices(store, send, ist(22, 16))).sent, 0);
+  assert.deepEqual(await savePhone(store, KEY, checkPhone(phoneYes("hi")), ist(22, 20)), { saved: true });
+  assert.deepEqual(await sendNewNotices(store, send, ist(22, 20)), { sent: 0, gone: 0, failed: 0, resting: true });
+  assert.equal((await sendNewNotices(store, send, ist(23, 8, 59))).resting, true);
+
+  await Promise.all([sendNewNotices(store, send, ist(23, 9)), sendNewNotices(store, send, ist(23, 9))]);
+  await sendNewNotices(store, send, ist(23, 9, 5));
+  assert.deepEqual(out.map((m) => [m.to, m.title, m.body]), [[ADDRESS, "आपको Neha का कॉल आएगा", "आज, सुबह 10 से 1 बजे"]]);
+  assert.equal(out[0].until.getTime(), ist(24, 0).getTime());
+  // What the phone got is behind the bell too.
+  assert.equal((await active(ist(23, 10)))!.notices.length, 1);
+
+  // Seen in the open app first: the phone does not ring for it later.
+  typed({ stage: "missed" });
+  await active(ist(23, 13));
+  await sendNewNotices(store, send, ist(23, 13, 5));
+  assert.equal(out.length, 1);
+});
+
+test("to the phone: tomorrow and later days read as in the app, and the call day has its own message", async () => {
+  const { store, typed } = await saved();
+  const { out, send } = pretendSender();
+  await savePhone(store, KEY, phoneYes(), ist(22, 10));
+  typed({ adviserName: "Neha", callDate: "2026-12-26", callSlot: "evening" });
+  await sendNewNotices(store, send, ist(22, 11));
+  await sendNewNotices(store, send, ist(26, 9));
+  typed({ adviserName: "Arjun", callDate: "2026-12-27", callSlot: "morning" });
+  await sendNewNotices(store, send, ist(26, 10));
+  assert.deepEqual(out.map((m) => `${m.title} | ${m.body}`), [
+    "Neha will call you | Sat 26 Dec, 4 to 7 pm",
+    "Neha will call you today | 4 to 7 pm. Please keep your phone near you.",
+    "Arjun will call you | Tomorrow, 10 am to 1 pm",
+  ]);
+  assert.equal(out[1].until.getTime(), ist(26, 19).getTime());
+});
+
+test("to the phone: a removed app and a no stop the messages, and one fault does not stop the others", async () => {
+  const { store, id, typed } = await saved();
+  await savePhone(store, KEY, phoneYes(), ist(22, 10));
+  typed({ adviserName: "Neha" });
+  assert.equal((await sendNewNotices(store, pretendSender("gone").send, ist(22, 11))).gone, 1);
+  assert.deepEqual([store.cases.get(id)!.messagesOn, store.cases.get(id)!.messagesTo], [false, null]);
+
+  await savePhone(store, KEY, phoneYes(), ist(22, 12));
+  await savePhone(store, KEY, checkPhone({ on: false }), ist(22, 13));
+  typed({ stage: "missed" });
+  const no = pretendSender();
+  await sendNewNotices(store, no.send, ist(22, 14));
+  assert.equal(no.out.length, 0);
+
+  await savePhone(store, KEY, phoneYes(), ist(22, 15));
+  const other = await createRequest(store, checkCreate({ ...FORM, phone: "9123456780" }), phone(OTHER), clock());
+  assert.ok("caseReview" in other.body && other.body.caseReview);
+  await savePhone(store, OTHER, phoneYes(), ist(22, 15));
+  store.cases.set(other.body.caseReview.id, { ...store.cases.get(other.body.caseReview.id)!, adviserName: "Arjun" });
+  let calls = 0;
+  const log = console.error;
+  console.error = () => {};
+  try {
+    const result = await sendNewNotices(store, async () => { if (!calls++) throw new Error("line is down"); return "sent"; }, ist(22, 16));
+    assert.deepEqual([result.sent, result.failed], [1, 1]);
+  } finally {
+    console.error = log;
+  }
+});
+
+test("delete my data: the notifications and the address go, the request stays, and other phones are not touched", async () => {
+  const { store, id, typed, active } = await saved();
+  await savePhone(store, KEY, phoneYes(), ist(22, 10));
+  typed({ adviserName: "Neha" });
+  assert.equal((await active(ist(22, 11)))!.notices.length, 1);
+  assert.equal((await active(ist(22, 11)))!.messagesOn, true);
+  await forgetPhone(store, OTHER, ist(22, 12));
+  assert.equal(store.cases.get(id)!.notices!.length, 1);
+  assert.deepEqual(await savePhone(store, OTHER, phoneYes(), ist(22, 12)), { saved: false });
+
+  assert.deepEqual(await forgetPhone(store, KEY, ist(22, 12)), { deleted: true });
+  const c = store.cases.get(id)!;
+  assert.deepEqual([c.notices, c.messagesOn, c.messagesTo, c.name, c.status], [[], false, null, "Rahul", "received"]);
+  assert.equal(store.leads.size, 1);
+  const { out, send } = pretendSender();
+  await sendNewNotices(store, send, ist(22, 13));
+  assert.equal(out.length, 0);
+});
+
+test("a phone's yes must have a real address, and its address is never sent back", async () => {
+  for (const wrong of [{}, { on: "yes" }, { on: true }, { on: true, address: "short" }, { on: true, address: "x".repeat(401) }, { on: true, address: "a b c d e f g h" }, { on: false, more: 1 }, { ...phoneYes(), language: "fr" }]) {
+    assert.throws(() => checkPhone(wrong), refused(400), JSON.stringify(wrong));
+  }
+  const { store, active } = await saved();
+  await savePhone(store, KEY, phoneYes(), TUESDAY);
+  assert.equal(JSON.stringify(await active()).includes(ADDRESS), false);
 });

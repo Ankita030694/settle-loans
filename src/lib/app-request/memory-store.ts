@@ -36,6 +36,7 @@ export function createAppMemoryStore(): AppMemoryStore {
     settings: async () => store.typedSettings,
     findByKey: async (keyHash) => search((c) => c.requestKeyHash === keyHash),
     findByPhone: async (contactPhone) => search((c) => c.contactPhone === contactPhone),
+    findWithMessagesOn: async () => search((c) => c.messagesOn === true),
     newId() {
       counter += 1;
       return `trial${String(counter).padStart(15, "0")}`;

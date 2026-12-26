@@ -6,6 +6,7 @@
  */
 
 import { buildAppLead } from "./lead";
+import { newNotices, noticesForApp, withNew } from "./notices";
 import {
   AppError,
   agentTroubleText,
@@ -47,6 +48,8 @@ export interface AppStore {
   settings(): Promise<Record<string, unknown> | null>;
   findByKey(keyHash: string): Promise<Found[]>;
   findByPhone(contactPhone: string): Promise<Found[]>;
+  /** Requests whose client said yes to messages on the phone. */
+  findWithMessagesOn(): Promise<Found[]>;
   newId(): string;
   create(id: string, c: AppCase, lead: Record<string, unknown>, history: HistoryLine[]): Promise<void>;
   /**
@@ -97,6 +100,8 @@ export function forApp(id: string, c: AppCase, weeks: AgentWeek[] = []) {
     step: readStep(c.step),
     weeks,
     agentTroubleSentAt: isoOf(c.agentTroubleSentAt),
+    notices: noticesForApp(c),
+    messagesOn: c.messagesOn === true,
     origin: c.origin || "home_cta",
     totalDebt: Number(c.totalDebt) || 0,
     language: c.language || "en",
@@ -125,8 +130,21 @@ export async function getSettings(open: () => Promise<AppStore>): Promise<AppSet
   }
 }
 
+/** The app is open, so it shows what is new by itself: it goes in the list, and not to the phone as well. */
+async function addNewNotices(store: AppStore, f: Found, now: Date): Promise<Found> {
+  if (!newNotices(f.data, now).length) return f;
+  try {
+    const { c } = await store.update(f.id, oldestWeekShown(now), (old) => ({ fields: old ? { notices: withNew(old, newNotices(old, now)) } : {} }));
+    return { id: f.id, data: c };
+  } catch (err) {
+    console.error("app-request: notifications could not be saved", err);
+    return f;
+  }
+}
+
 export async function getActive(store: AppStore, keyHash: string, now: Date) {
-  const [open] = await openRequests(store, keyHash);
+  const [found] = await openRequests(store, keyHash);
+  const open = found ? await addNewNotices(store, found, now) : null;
   const weeks = open ? await store.weeks(open.id, oldestWeekShown(now)) : [];
   return {
     active: open ? forApp(open.id, open.data, weeks) : null,
@@ -245,7 +263,7 @@ export async function changeRequest(store: AppStore, id: string, keyHash: string
       ...(patch.callWindow !== undefined ? { callWindow: patch.callWindow } : {}),
       ...(patch.sendAgentTrouble ? { agentTrouble: agentTroubleText(recent), agentTroubleSentAt: now } : {}),
       ...(old.safetyCode ? {} : { safetyCode: clock.newCode() }),
-      ...(cancels ? { status: "withdrawn" as const, withdrawalReason: patch.reason || old.withdrawalReason || null, withdrawnAt: old.withdrawnAt || now } : {}),
+      ...(cancels ? { status: "withdrawn" as const, withdrawalReason: patch.reason || old.withdrawalReason || null, withdrawnAt: old.withdrawnAt || now, messagesOn: false, messagesTo: null } : {}),
       updatedAt: now,
     };
     return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history };
