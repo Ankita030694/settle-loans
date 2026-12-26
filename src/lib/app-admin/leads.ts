@@ -8,7 +8,7 @@ import { lastChange, progressOf } from "./clients";
 export const LEAD_FIELDS = [
   "name", "phone", "contactPhone", "loanType", "createdAt", "adviserName", "adviserPicture", "stage", "safetyCode",
   "status", "platform", "decision", "requestKeyHash", "step", "understood", "doubts", "noReason", "askAgainOn", "contactBy",
-  "callDate", "callSlot", "updatedAt", "teamSyncedAt", "stepChangedAt",
+  "callDate", "callSlot", "updatedAt", "teamSyncedAt", "stepChangedAt", "newHelp",
 ] as const;
 export type LeadCase = Pick<AppCase, (typeof LEAD_FIELDS)[number]>;
 

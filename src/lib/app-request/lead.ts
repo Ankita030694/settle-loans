@@ -4,7 +4,8 @@
  */
 
 import { CALL_SLOTS, HAPPENINGS, LOAN_KINDS, MISSED_EMIS, MONEY, NEEDS, type Happening } from "../help-request/options";
-import { DECISIONS, DOUBTS, NO_REASONS, indianTime, isoOf, type AppCase } from "./record";
+import { formsOf, newHelpOf } from "./forms";
+import { DECISIONS, DOUBTS, NO_REASONS, indianTime, isoOf, type AppAnswers, type AppCase } from "./record";
 
 export const APP_LEAD_SOURCE = "SettleLoans App";
 export const APP_UTM_SOURCE = "settleloans_app";
@@ -14,6 +15,8 @@ const words = <T extends string>(keys: T[] | undefined, table: Record<T, { crm: 
 
 /** The person's latest answer in a few words. */
 export function appAnswerText(c: AppCase): string {
+  const newHelp = newHelpOf(c);
+  if (newHelp) return `Asked for help again: ${NEEDS[newHelp].crm}`;
   if (c.decision) return DECISIONS[c.decision] || "";
   if (c.understood === false) return "Has doubts, call again";
   if (c.understood === true) return "Understood the call, not decided yet";
@@ -21,6 +24,12 @@ export function appAnswerText(c: AppCase): string {
 }
 const doubtsText = (c: AppCase) => (c.doubts || []).map((d) => DOUBTS[d]).filter(Boolean).join(", ");
 const reasonText = (c: AppCase) => (c.noReason ? NO_REASONS[c.noReason] || "" : "");
+
+const answerLines = (a: AppAnswers) => [
+  `Came For: ${(a.need && NEEDS[a.need]?.crm) || "Not specified"} | Loans: ${words(a.loans, LOAN_KINDS) || "Not specified"}`,
+  `EMIs Missed: ${(a.missedEmis && MISSED_EMIS[a.missedEmis]?.crm) || "Not specified"} | Can Arrange Money: ${(a.money && MONEY[a.money]?.crm) || "Not specified"}`,
+  `Happening Now: ${words(a.happening, HAPPENINGS) || "Not specified"}`,
+];
 
 /** The note the sales team reads. Lines appear only for what the person has answered. */
 export function buildAppNote(c: AppCase): string {
@@ -38,12 +47,13 @@ export function buildAppNote(c: AppCase): string {
   if (reason) lines.push(`Reason For No: ${reason}`);
   if (c.askAgainOn) lines.push(`Ask Again On: ${c.askAgainOn}. Do NOT call before that.`);
   if (c.agentTrouble) lines.push(`Recovery Agents, ${c.agentTrouble}`);
-  if (a) {
-    lines.push(
-      `Came For: ${(a.need && NEEDS[a.need]?.crm) || "Not specified"} | Loans: ${words(a.loans, LOAN_KINDS) || "Not specified"}`,
-      `EMIs Missed: ${(a.missedEmis && MISSED_EMIS[a.missedEmis]?.crm) || "Not specified"} | Can Arrange Money: ${(a.money && MONEY[a.money]?.crm) || "Not specified"}`,
-      `Happening Now: ${words(a.happening, HAPPENINGS) || "Not specified"}`,
-    );
+  if (a) lines.push(...answerLines(a));
+  const forms = formsOf(c);
+  for (const f of forms.slice(0, -1).reverse()) {
+    lines.push(`Earlier Form (${indianTime(f.at)}): ${[`Total Debt Amount: ${f.outstandingAmountRange || "Not specified"}`, ...(f.answers ? answerLines(f.answers) : [])].join(" | ")}`);
+  }
+  for (const f of forms) {
+    if (f.typedPhone) lines.push(`Another Number Typed (${indianTime(f.at)}): ${f.typedPhone} by ${f.typedName}. The number of this lead was not changed.`);
   }
   lines.push(
     `Preferred Call Window: ${c.callWindow || "Within 1 working day"}`,

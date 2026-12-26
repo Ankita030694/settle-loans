@@ -5,6 +5,7 @@
  * No database code here: the store is passed in, so all of this can be tested without touching Firestore.
  */
 
+import { formOf, formsOf, formsToday, joinForm, newHelpOf } from "./forms";
 import { buildAppLead } from "./lead";
 import { newNotices, noticesForApp, withNew } from "./notices";
 import {
@@ -29,7 +30,7 @@ import { RESPONSE_PROMISE, readSettings, type AppSettings } from "./settings";
 import type { AppCreate } from "./validate";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
-/** Requests one mobile number may start in 24 hours. */
+/** Forms one mobile number, or one phone, may send in 24 hours. */
 export const MAX_REQUESTS_PER_NUMBER_PER_DAY = 10;
 
 export interface Found {
@@ -102,6 +103,10 @@ export function forApp(id: string, c: AppCase, weeks: AgentWeek[] = []) {
     agentTroubleSentAt: isoOf(c.agentTroubleSentAt),
     notices: noticesForApp(c),
     messagesOn: c.messagesOn === true,
+    /** What they asked for in one more form. Null after our call about it. */
+    newHelp: newHelpOf(c),
+    /** Everything they asked for, the newest first. */
+    forms: formsOf(c).map((f) => ({ need: f.need, at: isoOf(f.at), closed: f.closed === true })).reverse(),
     origin: c.origin || "home_cta",
     totalDebt: Number(c.totalDebt) || 0,
     language: c.language || "en",
@@ -114,10 +119,10 @@ export type RequestForApp = ReturnType<typeof forApp>;
 
 const timeOf = (f: Found) => toDate(f.data.createdAt)?.getTime() ?? 0;
 
-/** This phone's open requests, newest first. */
-async function openRequests(store: AppStore, keyHash: string | null): Promise<Found[]> {
-  const found = keyHash ? await store.findByKey(keyHash) : [];
-  return found.filter((f) => f.data.status === "received").sort((a, b) => timeOf(b) - timeOf(a));
+/** This phone's request: the newest open one, or the newest one they cancelled. */
+async function requestOf(store: AppStore, keyHash: string | null): Promise<Found | null> {
+  const found = (keyHash ? await store.findByKey(keyHash) : []).sort((a, b) => timeOf(b) - timeOf(a));
+  return found.find((f) => f.data.status === "received") ?? found[0] ?? null;
 }
 
 /** Without the settings, or without the database, the app must still open. */
@@ -143,19 +148,23 @@ async function addNewNotices(store: AppStore, f: Found, now: Date): Promise<Foun
 }
 
 export async function getActive(store: AppStore, keyHash: string, now: Date) {
-  const [found] = await openRequests(store, keyHash);
-  const open = found ? await addNewNotices(store, found, now) : null;
+  const mine = await requestOf(store, keyHash);
+  const open = mine?.data.status === "received" ? await addNewNotices(store, mine, now) : null;
   const weeks = open ? await store.weeks(open.id, oldestWeekShown(now)) : [];
   return {
     active: open ? forApp(open.id, open.data, weeks) : null,
+    /** Who this phone belongs to, also after they cancelled: the app does not ask for the number again. */
+    client: mine
+      ? { name: mine.data.name, phone: mine.data.contactPhone || mine.data.phone, safetyCode: mine.data.safetyCode || "" }
+      : null,
     responsePromise: RESPONSE_PROMISE,
     minDebt: readSettings(null).minDebt,
   };
 }
 
 /**
- * Saves a new request with its lead. Under ₹3 lakh nothing is saved: the app then shows the free guides. The
- * same person sending again within 24 hours updates the request they already have, so nobody becomes two leads.
+ * Saves a new request with its lead. Under ₹3 lakh nothing is saved: the app then shows the free guides. One
+ * more form from the same phone goes into the request that is already there, so nobody becomes two leads.
  */
 export async function createRequest(store: AppStore, input: AppCreate, phone: Phone, clock: Clock) {
   const { now } = clock;
@@ -171,7 +180,22 @@ export async function createRequest(store: AppStore, input: AppCreate, phone: Ph
     textHash: input.consentTextHash,
     timestamp: now.toISOString(),
   };
+  const mine = await requestOf(store, phone.keyHash);
+  if (mine) {
+    const { c } = await store.update(mine.id, oldestWeekShown(now), (old) => {
+      if (!old) throw new AppError(404, "CASE_REVIEW_NOT_FOUND", "Request not found.");
+      if (formsToday(old, now) >= MAX_REQUESTS_PER_NUMBER_PER_DAY) throw tooMany();
+      const { fields, history } = joinForm(old, input, phone, consent, now, clock.newCode);
+      return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history };
+    });
+    return { status: 200, body: { eligible: true, deduplicated: true, caseReview: forApp(mine.id, c), responsePromise: RESPONSE_PROMISE } };
+  }
+
   const sameDay = (f: Found) => now.getTime() - timeOf(f) <= DAY_MS;
+  const today = (await store.findByPhone(input.contactPhone)).filter(sameDay);
+  if (today.length >= MAX_REQUESTS_PER_NUMBER_PER_DAY) throw tooMany();
+
+  const id = store.newId();
   const fromForm = {
     name: input.name,
     phone: input.contactPhone,
@@ -184,6 +208,8 @@ export async function createRequest(store: AppStore, input: AppCreate, phone: Ph
     callDate: input.callDate ?? null,
     callSlot: input.callSlot ?? null,
     callWindow: input.callWindow,
+    contactBy: input.contactBy ?? ("call" as const),
+    answers: input.answers,
     latestConsent: consent,
     origin: input.origin,
     platform: phone.platform,
@@ -192,35 +218,12 @@ export async function createRequest(store: AppStore, input: AppCreate, phone: Ph
     updatedAt: now,
   };
 
-  // Another number on the same phone is another person, so that is a new request.
-  const mine = (await openRequests(store, phone.keyHash)).find((f) => sameDay(f) && f.data.contactPhone === input.contactPhone);
-  if (mine) {
-    const { c } = await store.update(mine.id, oldestWeekShown(now), (old) => {
-      if (!old) throw new AppError(404, "CASE_REVIEW_NOT_FOUND", "Request not found.");
-      // Someone who said "no" or "I need time" and now sends the form wants help after all.
-      const again = old.decision === "not_now" || old.decision === "thinking" ? applyAnswers(old, { askAgain: true }, now) : { change: {}, history: [] };
-      const fields: Partial<AppCase> = {
-        ...fromForm,
-        contactBy: input.contactBy ?? old.contactBy ?? "call",
-        answers: input.answers ?? old.answers ?? null,
-        ...again.change,
-      };
-      return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history: [{ what: "form_again", answer: "yes", at: now }, ...again.history] };
-    });
-    return { status: 200, body: { eligible: true, deduplicated: true, caseReview: forApp(mine.id, c), responsePromise: RESPONSE_PROMISE } };
-  }
-
-  const today = (await store.findByPhone(input.contactPhone)).filter(sameDay);
-  if (today.length >= MAX_REQUESTS_PER_NUMBER_PER_DAY) throw tooMany();
-
-  const id = store.newId();
   const c: AppCase = {
     uid: null,
     requestKeyHash: phone.keyHash,
     phoneChecked: false,
     ...fromForm,
-    contactBy: input.contactBy ?? "call",
-    answers: input.answers,
+    forms: [formOf(fromForm, now)],
     safetyCode: clock.newCode(),
     stage: "received",
     adviserName: "",

@@ -112,7 +112,7 @@ test("wrong or unknown words are refused, and a newer app's extra field is not",
   assert.equal(checkCreate({ ...FORM, somethingNew: true }).name, "Rahul");
 });
 
-test("two taps make one lead; another number on the same phone is another lead", async () => {
+test("two taps make one lead, and a name or an answer can be corrected", async () => {
   const { store, id } = await saved();
   const again = await createRequest(store, checkCreate({ ...FORM, name: "Rahul Sharma", contactBy: "whatsapp" }), phone(), clock(later(0.5), "1111"));
   assert.equal(again.status, 200);
@@ -121,7 +121,108 @@ test("two taps make one lead; another number on the same phone is another lead",
   assert.equal(store.leads.get(id)!.Name, "Rahul Sharma");
   assert.equal(store.leads.get(id)!["Safety code"], "4827");
   assert.equal(store.leads.get(id)!.created, TUESDAY.getTime());
-  assert.equal((await createRequest(store, checkCreate({ ...FORM, phone: "9123456780" }), phone(), clock())).status, 201);
+  assert.deepEqual([again.body.caseReview.forms.length, again.body.caseReview.newHelp], [1, null]);
+});
+
+/** One more form, about recovery agents, from the same phone. */
+const agents = (more: Record<string, unknown> = {}) =>
+  checkCreate({ ...FORM, answers: { ...FORM.answers, need: "agents", happening: ["home_visit"] }, callDate: "2026-12-30", callSlot: "evening", callWindow: "30 Dec", ...more });
+
+async function sendAgain(store: AppMemoryStore, now: Date, more: Record<string, unknown> = {}, code = "1111") {
+  const { status, body } = await createRequest(store, agents(more), phone(), clock(now, code));
+  assert.equal(status, 200);
+  assert.ok("caseReview" in body && body.caseReview);
+  return body.caseReview;
+}
+
+test("one more form, days later and with another number: same request, same number, same code, one lead", async () => {
+  const { store, id, typed, lead } = await saved();
+  typed({ adviserName: "Neha Kapoor", adviserPicture: "woman" });
+  const second = await sendAgain(store, later(6), { name: "Ramesh", phone: "9123456780", email: "" });
+  assert.deepEqual([second.id, second.phone, second.name, second.safetyCode], [id, "+919876543210", "Rahul", "4827"]);
+  assert.deepEqual([second.stage, second.adviser?.name, second.callDate, second.newHelp], ["assigned", "Neha Kapoor", "2026-12-30", "agents"]);
+  assert.deepEqual(second.forms, [
+    { need: "agents", at: later(6).toISOString(), closed: false },
+    { need: "loan", at: TUESDAY.toISOString(), closed: false },
+  ]);
+  assert.deepEqual([store.cases.size, store.leads.size], [1, 1]);
+  assert.equal(lead()["Mobile Number"], "9876543210");
+  assert.equal(lead()["App answer"], "Asked for help again: Recovery agents");
+  assert.equal(lead().created, TUESDAY.getTime());
+  assert.equal(lead().updated, later(6).getTime());
+  const note = String(lead().Queries);
+  assert.match(note, /Came For: Recovery agents/);
+  assert.match(note, /Earlier Form \(2026-12-22 15:30\): Total Debt Amount: ₹3 Lakhs to ₹15 Lakhs \| Came For: A loan/);
+  assert.match(note, /Another Number Typed \(2026-12-28 15:30\): \+919123456780 by Ramesh/);
+  // Sent two times by a slow connection: still two forms.
+  assert.equal((await sendAgain(store, new Date(later(6).getTime() + 60_000))).forms.length, 2);
+});
+
+test("one more form while the work goes on: the steps stay, and our call ends the new request for help", async () => {
+  const { store, typed, send, active, lead } = await saved();
+  typed({ adviserName: "Neha", stage: "talked" });
+  await send({ decision: "go_ahead" });
+  typed({ step: 3 });
+  const second = await sendAgain(store, later(6));
+  assert.deepEqual([second.decision, second.step, second.stage, second.newHelp], ["go_ahead", 3, "assigned", "agents"]);
+  assert.equal((await send({ decision: "go_ahead" }, later(7))).caseReview.newHelp, "agents");
+  typed({ stage: "missed" });
+  const moved = await send({ contactBy: "call", callWindow: "31 Dec", callDate: "2026-12-31", callSlot: "morning" }, later(8));
+  assert.deepEqual([moved.caseReview.stage, moved.caseReview.newHelp], ["assigned", "agents"]);
+  typed({ stage: "talked" });
+  const after = (await active(later(9)))!;
+  assert.deepEqual([after.newHelp, after.decision, after.step, after.forms.length], [null, "go_ahead", 3, 2]);
+  assert.equal(lead()["App answer"], "Asked for help again: Recovery agents");
+});
+
+test("one more form after a talk, a no, a closed loan or a cancel starts from the first call, with the same code", async () => {
+  for (const before of [
+    { stage: "talked" }, { stage: "talked", understood: true }, { stage: "talked", decision: "not_now", noReason: "other" },
+    { stage: "talked", decision: "thinking", askAgainOn: "2027-01-05" }, { stage: "talked", decision: "go_ahead", step: 6 },
+    { status: "withdrawn", withdrawnAt: TUESDAY, withdrawalReason: "x", stage: "talked", decision: "go_ahead", step: 3 },
+  ]) {
+    const { store, id, typed, lead } = await saved();
+    typed({ adviserName: "Neha", ...before });
+    const c = await sendAgain(store, later(3));
+    const name = JSON.stringify(before);
+    assert.deepEqual([c.id, c.safetyCode, c.phone, c.status, c.stage, c.decision, c.understood, c.step], [id, "4827", "+919876543210", "received", "assigned", null, null, 1], name);
+    assert.equal(c.forms[1].closed, before.step === 6 && !before.status, name);
+    assert.equal(store.leads.size, 1, name);
+    assert.doesNotMatch(String(lead().Queries), /WITHDRAWN/, name);
+    assert.equal(lead()["Contact by"], "Phone call", name);
+    assert.ok(!Object.values(store.cases.get(id)!).includes(undefined as never), name);
+  }
+});
+
+test("the app knows whose phone it is, also after a cancel, and other phones do not", async () => {
+  const { store, send } = await saved();
+  const me = { name: "Rahul", phone: "+919876543210", safetyCode: "4827" };
+  assert.deepEqual((await getActive(store, KEY, TUESDAY)).client, me);
+  await send({ status: "withdrawn" });
+  const { active, client } = await getActive(store, KEY, TUESDAY);
+  assert.deepEqual([active, client], [null, me]);
+  assert.equal((await getActive(store, OTHER, TUESDAY)).client, null);
+});
+
+test("a request from before forms were kept, and one with two requests on one phone", async () => {
+  const { store, id, typed } = await saved();
+  typed({ forms: undefined, safetyCode: "" });
+  assert.deepEqual((await getActive(store, KEY, TUESDAY)).active!.forms.map((f) => f.need), ["loan"]);
+  const old = { ...store.cases.get(id)!, contactPhone: "+919123456780", createdAt: later(-9), safetyCode: "3333" };
+  store.cases.set("older000000000000001", old);
+  const c = await sendAgain(store, later(3), {}, "5555");
+  assert.deepEqual([c.id, c.forms.map((f) => f.need), c.safetyCode], [id, ["agents", "loan"], "5555"]);
+  assert.equal(store.cases.get("older000000000000001"), old);
+});
+
+test("one phone cannot send forms again and again", async () => {
+  const { store } = await saved();
+  const needs = ["agents", "card"];
+  for (let i = 1; i < MAX_REQUESTS_PER_NUMBER_PER_DAY; i++) await sendAgain(store, new Date(TUESDAY.getTime() + i * 1000), { answers: { need: needs[i % 2] } });
+  await assert.rejects(sendAgain(store, later(0.5)), refused(429));
+  for (let day = 2; day < 40; day++) await sendAgain(store, later(day));
+  const [c] = store.cases.values();
+  assert.deepEqual([c.forms!.length, c.forms![0].need], [20, "loan"]);
 });
 
 test("one number cannot be sent again and again from other phones", async () => {

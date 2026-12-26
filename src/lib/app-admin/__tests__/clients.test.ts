@@ -127,7 +127,7 @@ test("needs time, no, WhatsApp, agents, cancel, and sending the form again", asy
   await r.taps({ status: "withdrawn" }, ist(23, 10)); // cancelled twice, written once
   const { events, weeks, agentTroubleSentAt } = await r.read();
   assert.deepEqual(short(events), [
-    "form: form", "form: form_again", "call: whatsapp", "call: advisor Pooja", "call: talked Pooja", "answer: time 2026-12-26",
+    "form: form", "form: form_again card", "call: whatsapp", "call: advisor Pooja", "call: talked Pooja", "answer: time 2026-12-26",
     "answer: no fees_high", "answer: agent_trouble", "answer: asked_again", "answer: cancelled changed_mind",
   ]);
   assert.deepEqual([weeks.length, weeks[0].calls, agentTroubleSentAt], [1, 6, ist(22, 15, 5).toISOString()]);
@@ -153,4 +153,25 @@ test("only clients of the app, and only a right id", async () => {
   await assert.rejects(markStepDone(web.app, web.id, 1, ADMIN, ist(26, 9)), refused(404, "CLIENT_NOT_FOUND"));
   await assert.rejects(readClient(web.admin, web.app, "nobody0000000000", ist(26, 9)), refused(404, "CLIENT_NOT_FOUND"));
   for (const wrong of ["", "a/b", "../x", "x".repeat(41), 5]) assert.throws(() => checkClientId(wrong), refused(404, "CLIENT_NOT_FOUND"));
+});
+
+test("one more form: one client in the list, both forms, and the work goes on", async () => {
+  const r = await rahul();
+  await r.crm("converted", "Neha", ist(23, 11));
+  await markStepDone(r.app, r.id, 2, ADMIN, ist(24, 12));
+  const more = { ...FORM, name: "Ramesh", phone: "9123456780", answers: { need: "agents", happening: ["home_visit"] }, callDate: "2026-12-27", callSlot: "evening" };
+  await createRequest(r.app, checkCreate(more), { keyHash: KEY, platform: "android", appVersion: "2.0.0" }, { now: ist(26, 11), newCode: () => "9999" });
+  const { leads, clients } = await listLeads(r.admin, ist(26, 12));
+  assert.deepEqual([leads.length, clients], [1, 1]);
+  assert.deepEqual([leads[0].place, leads[0].step, leads[0].newHelp, leads[0].code, leads[0].phone], ["yes", 3, "agents", "4827", "+919876543210"]);
+  const { events, forms, form } = await r.read();
+  assert.deepEqual(short(events).slice(0, 3), ["form: form", "form: form_again agents", "form: other_number Ramesh +919123456780"]);
+  assert.deepEqual(forms.map((f) => [f.need, f.callDate, f.amount, f.typedPhone]), [["agents", "2026-12-27", FORM.outstandingAmountRange, "+919123456780"], ["card", "2026-12-23", FORM.outstandingAmountRange, undefined]]);
+  assert.equal(form.need, "agents");
+
+  await r.crm("talked", "Neha", ist(27, 17));
+  assert.deepEqual([(await r.lead(ist(27, 18))).newHelp, (await r.lead(ist(27, 18))).step], [null, 3]);
+  // A new advisor later does not bring the finished one back.
+  await r.crm("none", "Arjun", ist(28, 10));
+  assert.equal((await r.lead(ist(28, 11))).newHelp, null);
 });

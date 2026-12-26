@@ -53,6 +53,24 @@ export interface AppAnswers {
   money?: Money;
 }
 
+/** One form as the client sent it. The latest one is in the request's own fields too. */
+export interface AppForm {
+  need: Need;
+  answers: AppAnswers | null;
+  loanType: string;
+  outstandingAmountRange: string;
+  contactBy: ContactBy;
+  callDate: string | null;
+  callSlot: CallSlot | null;
+  callWindow: string;
+  at: Moment;
+  /** The work this form was about is finished. */
+  closed?: true;
+  /** Another number was typed in this form, with this name. It is only kept for the team to see. */
+  typedName?: string;
+  typedPhone?: string;
+}
+
 export interface AppConsent {
   given: true;
   version: string;
@@ -69,6 +87,7 @@ export interface AppCase {
   name: string;
   /** "+91" and 10 digits. */
   phone: string;
+  /** The number of the first form. It stays, also when a later form has another one. */
   contactPhone: string;
   phoneChecked: false;
   email: string;
@@ -77,6 +96,10 @@ export interface AppCase {
   totalDebt: number;
   language: Language;
   answers: AppAnswers | null;
+  /** Every form, the oldest first (forms.ts). Requests from before 26 Dec 2026 do not have this list. */
+  forms?: AppForm[];
+  /** What one more form was about, until our call about it. */
+  newHelp?: Need | null;
   contactBy: ContactBy;
   callDate: string | null;
   callSlot: CallSlot | null;
@@ -250,7 +273,12 @@ export function applyAnswers(old: AppCase, patch: AppPatch, now: Date, feeText =
     note("saw_fees", feeText);
   }
 
-  if (patch.askAgain || patch.understood !== undefined || patch.decision) change.appAnswerAt = now;
+  if (patch.askAgain || patch.understood !== undefined || patch.decision) {
+    change.appAnswerAt = now;
+    // Saying "yes" one more time does not end the wait for our call about another problem.
+    const stillWaits = patch.decision === "go_ahead" && old.decision === "go_ahead" && readProgress(old).stage !== "talked";
+    if (!stillWaits || patch.askAgain) change.newHelp = null;
+  }
   return { change, history };
 }
 

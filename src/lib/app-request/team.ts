@@ -75,6 +75,9 @@ export function teamChange(old: AppCase, news: TeamNews, now: Date): { fields: P
   // The picture belongs to the person, so it goes when the name changes.
   if ((old.adviserName || "").trim().split(/\s+/)[0].toLowerCase() !== news.adviser.toLowerCase()) fields.adviserPicture = "";
 
+  // Our call about what they asked for in one more form is done.
+  if (news.outcome === "talked" || news.outcome === "converted") fields.newHelp = null;
+
   const personActedAt = toDate(old.updatedAt)?.getTime() ?? 0;
   switch (news.outcome) {
     case "none":

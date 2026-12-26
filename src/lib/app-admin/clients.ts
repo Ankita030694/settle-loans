@@ -5,6 +5,7 @@
 
 import type { CallSlot } from "../help-request/options";
 import { isFromApp } from "../app-request/audience";
+import { formsOf, newHelpOf } from "../app-request/forms";
 import { noticesForApp } from "../app-request/notices";
 import {
   AppError, LAST_STEP, indianDay, isoOf, oldestWeekShown, readProgress, readStep, toDate,
@@ -20,7 +21,7 @@ import type { AppStore, Found } from "../app-request/service";
  */
 export type Place = "new" | "call" | "answer" | "time" | "yes" | "closed" | "no" | "cancelled";
 
-type PlaceFields = Pick<AppCase, "status" | "decision" | "step" | "stage" | "adviserName" | "adviserPicture">;
+type PlaceFields = Pick<AppCase, "status" | "decision" | "step" | "stage" | "adviserName" | "adviserPicture" | "newHelp">;
 
 export function placeOf(c: PlaceFields): Place {
   if (c.status === "withdrawn") return "cancelled";
@@ -55,6 +56,8 @@ export function progressOf(c: PlaceFields & Pick<AppCase, "understood" | "doubts
     missed: (place === "call" || place === "yes") && readProgress(c).stage === "missed",
     doubts: place === "call" || place === "new" ? (Array.isArray(c.doubts) ? c.doubts : []) : [],
     step: readStep(c.step),
+    /** They sent one more form, about this, and we have not talked about it yet. */
+    newHelp: c.status === "received" ? newHelpOf(c) : null,
     noReason: c.noReason || null,
     askAgainOn: c.askAgainOn || null,
     /** The day to ask "Do you want to start?" has come. */
@@ -70,7 +73,7 @@ export function progressOf(c: PlaceFields & Pick<AppCase, "understood" | "doubts
 /** The four parts of a client's way, as the admin sees them. */
 export type Part = "form" | "call" | "answer" | "work";
 export type What =
-  | "form" | "form_again" | "advisor" | "no_advisor" | "missed" | "talked" | "signed_up" | "call_time" | "whatsapp"
+  | "form" | "form_again" | "other_number" | "advisor" | "no_advisor" | "missed" | "talked" | "signed_up" | "call_time" | "whatsapp"
   | "understood" | "doubts" | "yes" | "time" | "no" | "asked_again" | "agent_trouble" | "cancelled";
 
 export interface ClientEvent {
@@ -81,7 +84,7 @@ export interface ClientEvent {
   name?: string;
   day?: string;
   slot?: CallSlot;
-  /** The doubts, or the reason for "no". */
+  /** The doubts, the reason for "no", what a form was about, or another number. */
   items?: string[];
   /** The client's own words, or older words for the call time. */
   text?: string;
@@ -110,7 +113,8 @@ export function eventsOf(c: AppCase, lines: HistoryLine[]): { events: ClientEven
     const words = String(line.answer ?? "").split(", ").map((w) => w.trim()).filter(Boolean);
     const add = (what: What, more: Partial<Raw> = {}) => raw.push({ what, t, ...more });
     switch (line.what) {
-      case "form_again": add("form_again"); break;
+      case "form_again": add("form_again", { items: words.filter((w) => w !== "yes") }); break;
+      case "other_number": add("other_number", { items: words.slice(0, 1), name: words.slice(1).join(", ") }); break;
       case "asked_again": add("asked_again"); reached = {}; break;
       case "call_time": {
         const day = isDay(words[0]);
@@ -166,7 +170,7 @@ export function eventsOf(c: AppCase, lines: HistoryLine[]): { events: ClientEven
     .sort((a, b) => (a.e.t === b.e.t ? a.i - b.i : a.e.t - b.e.t))
     .map(({ e: { t, noTime, ...e } }): ClientEvent => {
       const at = noTime ? null : new Date(t).toISOString();
-      if (e.what === "form" || e.what === "form_again") return { ...e, at, part: "form" };
+      if (["form", "form_again", "other_number"].includes(e.what)) return { ...e, at, part: "form" };
       if (noTime && e.what !== "cancelled") return { ...e, at, part: "call" };
       if (["understood", "doubts", "yes", "time", "no", "asked_again"].includes(e.what)) part = "answer";
       if (e.what === "signed_up" && part !== "work") part = "answer";
@@ -206,6 +210,8 @@ export async function readClient(cases: Reader, app: Pick<AppStore, "readHistory
       /** When the client said that we may contact them. */
       allowedAt: isoOf(c.consent?.timestamp),
     },
+    /** Every form they sent, the newest first. */
+    forms: formsOf(c).map(({ answers, outstandingAmountRange, at, ...f }) => ({ ...answers, ...f, amount: outstandingAmountRange, at: isoOf(at) })).reverse(),
     ...eventsOf(c, lines),
     weeks,
     agentTroubleSentAt: isoOf(c.agentTroubleSentAt),

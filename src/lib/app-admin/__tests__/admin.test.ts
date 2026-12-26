@@ -117,7 +117,7 @@ test("leads: from the app only, newest first, with the advisor and the code, how
   assert.deepEqual([count, more], [2, false]);
   assert.deepEqual(Object.keys(leads[0]).sort(), [
     "advisor", "askAgainOn", "askNow", "at", "callDate", "callSlot", "canGet", "code", "contactBy", "doubts", "id", "lastAt", "loanType",
-    "missed", "name", "noReason", "parts", "phone", "picture", "place", "step",
+    "missed", "name", "newHelp", "noReason", "parts", "phone", "picture", "place", "step",
   ]);
 
   typed(1, { status: "withdrawn" });
@@ -128,9 +128,11 @@ test("leads: from the app only, newest first, with the advisor and the code, how
 
 test("all clients: each phone once, not the cancelled ones, not \"No, not now\", not the website's own forms", async () => {
   const { app, typed, ids } = await clients(
-    RAHUL, { ...MEENA }, { name: "Rahul again", phone: "9876543212", key: key("a"), at: ist(26, 10) },
+    RAHUL, { ...MEENA }, { name: "Rahul again", phone: "9876543212", key: key("c"), at: ist(26, 10) },
     { name: "Suresh", phone: "9876543213", key: key("d") }, { name: "Sunita", phone: "9876543214", key: key("e") }, { name: "Web", phone: "9876543215", key: key("f") },
   );
+  // From before 26 Dec 2026, when another number on the same phone was a new request.
+  typed(2, { requestKeyHash: key("a") });
   typed(3, { status: "withdrawn" });
   typed(4, { decision: "not_now" });
   typed(5, { platform: "web" });
