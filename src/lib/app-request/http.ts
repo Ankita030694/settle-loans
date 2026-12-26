@@ -10,8 +10,10 @@ import { NextResponse } from "next/server";
 import { hashKey, keyFrom, readBody } from "../help-request/http";
 import { isTrialStore } from "../help-request/store";
 import { createAppMemoryStore, type AppMemoryStore } from "./memory-store";
+import { sendNewNoticesTo } from "./messages";
+import { createPhoneSender } from "./push";
 import { AppError } from "./record";
-import { tooMany, type AppStore, type Clock, type Phone } from "./service";
+import { tooMany, type AppStore, type Clock, type Found, type Phone } from "./service";
 
 /** Replies are private to one person: never stored on the way, never listed by Google. */
 const PRIVATE_HEADERS = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" };
@@ -26,6 +28,17 @@ export async function getAppStore(): Promise<AppStore> {
   const [{ adminDb }, { createFirestoreStore }] = await Promise.all([import("@/lib/firebase-admin"), import("./firestore-store")]);
   if (!adminDb) throw new Error("The database is not set up on this server");
   return createFirestoreStore(adminDb);
+}
+
+/** The team changed these requests: tells the clients now. If that fails, the scheduler in Firebase does it later. */
+export async function tellPhones(store: AppStore, changed: Found[], now: Date) {
+  const withMessages = changed.filter((f) => f.data.messagesOn === true && f.data.messagesTo);
+  if (!withMessages.length) return;
+  try {
+    await sendNewNoticesTo(store, await createPhoneSender(), withMessages, now);
+  } catch (err) {
+    console.error("app-request: the change was saved, but the phone message could not be sent now", err);
+  }
 }
 
 export const clock = (): Clock => ({ now: new Date(), newCode: () => String(randomInt(1000, 10000)) });

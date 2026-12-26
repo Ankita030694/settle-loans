@@ -1,7 +1,11 @@
 /**
  * The notifications a client gets about their request. They are worked out from what the team types in
  * `app_cases` (the caller's name, a missed call, the next step), kept there in the list `notices`, and shown
- * behind the bell in the app. The same words go to the phone when the client said yes to messages.
+ * behind the bell in the app. The same words go to the phone when the client said yes to messages. What the
+ * admin writes in the app is kept in the same list.
+ *
+ * The scheduler in Firebase has a copy of this file: after a change here run `npm run copy-rules` in
+ * `firebase_scheduler/functions` and deploy it again.
  *
  * Anyone near a locked phone can read these words, so they never mention a loan, an amount or the safety code.
  * No database code here.
@@ -13,6 +17,7 @@ import { indianDay, isoOf, readProgress, readStep, toDate, type AppCase, type Mo
 const DAY_MS = 24 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
 const MAX_KEPT = 30;
+const MAX_FROM_ADMIN = 20;
 
 /** Messages go to phones only between these hours, Indian time. */
 export const FIRST_HOUR = 9;
@@ -20,7 +25,7 @@ export const LAST_HOUR = 19;
 const CALL_DAY_HOUR = 9;
 const ASK_AGAIN_HOUR = 10;
 
-type Kind = "caller" | "call_today" | "missed" | "question" | "photos" | "step" | "start";
+type Kind = "caller" | "call_today" | "missed" | "question" | "photos" | "step" | "start" | "admin";
 
 export interface Notice {
   /** What happened, in one line of text. The same key is never added twice. */
@@ -34,6 +39,9 @@ export interface Notice {
   slot: CallSlot | null;
   step: number;
   at: Moment;
+  /** Only for "admin": the admin's own words. They are shown as typed, in every language. */
+  title?: string;
+  body?: string;
 }
 
 type Both = { en: string; hi: string };
@@ -114,7 +122,19 @@ export function newNotices(c: AppCase, now: Date): Notice[] {
   return toldToday ? fresh.filter((n) => n.kind !== "call_today") : fresh;
 }
 
-export const withNew = (c: AppCase, fresh: Notice[]): Notice[] => [...fresh, ...kept(c)].slice(0, MAX_KEPT);
+/** What the admin wrote, as one line in a client's list. `key` holds the message and its time, so it is added once. */
+export const adminNotice = (key: string, title: string, body: string, at: Date): Notice => ({
+  key, kind: "admin", name: "", whatsapp: false, day: null, slot: null, step: 1, at, title, body,
+});
+
+/**
+ * An automatic notification is made again when it is not in the list, so the admin's messages must never push one
+ * out: the two are counted apart.
+ */
+export function withNew(c: AppCase, fresh: Notice[]): Notice[] {
+  let [admin, automatic] = [0, 0];
+  return [...fresh, ...kept(c)].filter((n) => (n.kind === "admin" ? ++admin <= MAX_FROM_ADMIN : ++automatic <= MAX_KEPT));
+}
 
 const HOURS: Record<CallSlot, Both> = {
   morning: { en: "10 am to 1 pm", hi: "सुबह 10 से 1 बजे" },
@@ -154,6 +174,8 @@ function wordsOf(n: Notice, picture: string | null): Words {
       return words("papers", ["Please send 2 photos", "Open the app to see which ones."], ["कृपया 2 फ़ोटो भेजें", "कौन सी फ़ोटो, यह ऐप में देखें।"]);
     case "step":
       return words("plan", [`You are now on step ${n.step} of 6`, "See what is done and what comes next."], [`आप 6 में से कदम ${n.step} पर हैं`, "क्या हो गया और आगे क्या है, देखें।"]);
+    case "admin":
+      return words("wa", [n.title ?? "", n.body ?? ""], [n.title ?? "", n.body ?? ""]);
     case "start":
       return words("morning", ["Do you want to start now?", "You asked for some time to think."], ["क्या हम शुरू करें?", "आपने सोचने का समय मांगा था।"]);
   }

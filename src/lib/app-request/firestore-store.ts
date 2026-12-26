@@ -7,14 +7,16 @@
  */
 
 import type { firestore } from "firebase-admin";
-import { readWeek, type AppCase } from "./record";
+import { readWeek, toDate, type AppCase, type HistoryLine } from "./record";
 import type { AppStore } from "./service";
+
+const MAX_HISTORY = 300;
 
 export function createFirestoreStore(db: firestore.Firestore): AppStore {
   const cases = db.collection("app_cases");
   const leads = db.collection("ContactPageForm");
   // One filter only in each search, so no extra index is needed; the caller narrows the rest.
-  const find = async (field: string, value: string | boolean) =>
+  const find = async (field: string, value: string) =>
     (await cases.where(field, "==", value).get()).docs.map((d) => ({ id: d.id, data: d.data() as AppCase }));
   const weeksFrom = (id: string, oldest: string) => cases.doc(id).collection("weeks").where("weekStart", ">=", oldest);
   const read = (snap: firestore.QuerySnapshot) =>
@@ -27,7 +29,6 @@ export function createFirestoreStore(db: firestore.Firestore): AppStore {
     },
     findByKey: (keyHash) => find("requestKeyHash", keyHash),
     findByPhone: (contactPhone) => find("contactPhone", contactPhone),
-    findWithMessagesOn: () => find("messagesOn", true),
     newId: () => cases.doc().id,
     async create(id, c, lead, history) {
       const batch = db.batch();
@@ -54,6 +55,10 @@ export function createFirestoreStore(db: firestore.Firestore): AppStore {
     weeks: async (id, oldest) => read(await weeksFrom(id, oldest).get()),
     async saveWeek(id, week, answer) {
       await cases.doc(id).collection("weeks").doc(week).set(answer);
+    },
+    async readHistory(id) {
+      const snap = await cases.doc(id).collection("history").orderBy("at").limitToLast(MAX_HISTORY).get();
+      return snap.docs.map((d) => ({ ...(d.data() as HistoryLine), at: toDate(d.get("at")) ?? new Date(0) }));
     },
   };
 }

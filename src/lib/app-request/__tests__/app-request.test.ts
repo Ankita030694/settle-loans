@@ -10,8 +10,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { createAppMemoryStore } from "../memory-store";
-import { forgetPhone, savePhone, sendNewNotices, type SendResult } from "../messages";
+import { createAppMemoryStore, type AppMemoryStore } from "../memory-store";
+import { forgetPhone, savePhone, sendNewNoticesTo, type SendResult, type SendToPhone } from "../messages";
 import type { PhoneMessage } from "../notices";
 import { AppError, weekOf, type AppPatch } from "../record";
 import { MAX_REQUESTS_PER_NUMBER_PER_DAY, changeRequest, createRequest, getActive, getSettings, saveWeek } from "../service";
@@ -159,7 +159,7 @@ test("after the call: doubts bring another call, then yes clears the old time", 
   assert.equal(yes.caseReview.callDate, null);
   assert.equal(yes.caseReview.stage, "talked");
   assert.equal(lead()["App answer"], "Yes, wants to start");
-  assert.deepEqual(store.history.get(id)!.map((h) => `${h.what}: ${h.answer}`), ["understood: no, cibil, fees", "understood: yes", "decision: go_ahead"]);
+  assert.deepEqual(store.history.get(id)!.map((h) => `${h.what}: ${h.answer}`), ["understood: no, cibil, fees", "call_time: 2026-12-24, evening", "understood: yes", "decision: go_ahead"]);
 });
 
 test("needs time: 7 days unless another day is picked, never a past day; no: a reason, and a way back", async () => {
@@ -326,6 +326,10 @@ test("the words never mention a loan, an amount or the code", async () => {
   assert.ok(seen.length >= 50, String(seen.length));
   for (const words of seen) assert.doesNotMatch(words, /loan|lakh|₹|debt|settle|emi|4827|code|undefined|null|लोन|लाख|कोड|कर्ज/i);
 });
+
+/** Sends for every request in the pretend database, as after news from the CRM. */
+const sendNewNotices = (store: AppMemoryStore, send: SendToPhone, now: Date) =>
+  sendNewNoticesTo(store, send, [...store.cases].map(([id, data]) => ({ id, data })), now);
 
 test("to the phone: only after a yes, once, in the right language, from 9 am to 7 pm", async () => {
   const { store, typed, active } = await saved();

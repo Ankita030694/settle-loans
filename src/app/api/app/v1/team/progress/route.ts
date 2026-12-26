@@ -9,9 +9,7 @@
 
 import { timingSafeEqual } from "crypto";
 import { hashKey } from "@/lib/help-request/http";
-import { answer, bodyOf, getAppStore, reply } from "@/lib/app-request/http";
-import { sendNewNoticesTo } from "@/lib/app-request/messages";
-import { createPhoneSender } from "@/lib/app-request/push";
+import { answer, bodyOf, getAppStore, reply, tellPhones } from "@/lib/app-request/http";
 import { AppError } from "@/lib/app-request/record";
 import { applyTeamNews, checkTeamNews } from "@/lib/app-request/team";
 
@@ -36,15 +34,8 @@ export function POST(request: Request) {
     const store = await getAppStore();
     const { found, updated, changed } = await applyTeamNews(store, news, now);
 
-    // "Neha will call you" goes to the phone at once. If it cannot, the clock (/notices/send) sends it later.
-    const withMessages = changed.filter((f) => f.data.messagesOn === true && f.data.messagesTo);
-    if (withMessages.length) {
-      try {
-        await sendNewNoticesTo(store, await createPhoneSender(), withMessages, now);
-      } catch (err) {
-        console.error("app-request: the team's news was saved, but the phone message could not be sent now", err);
-      }
-    }
+    // "Neha will call you" goes to the phone at once. If it cannot, the scheduler in Firebase sends it later.
+    await tellPhones(store, changed, now);
     return reply({ found, updated });
   });
 }

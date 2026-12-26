@@ -2,6 +2,9 @@
  * Messages on the client's phone. The phone tells us its address (its Firebase installation ID) only after the
  * client said yes, and we forget it when they turn messages off, delete their data or remove the app.
  *
+ * Nothing here runs by itself. The scheduler is in Firebase (folder `firebase_scheduler`, outside this
+ * website): every 10 minutes it reads the same requests in `app_cases` and sends what is new.
+ *
  * No database or Firebase code here: the store and the sender are passed in, so this can be tested.
  */
 
@@ -35,15 +38,10 @@ export async function forgetPhone(store: AppStore, keyHash: string, now: Date) {
 }
 
 /**
- * Sends what is new to every phone that said yes. Something must call this every few minutes. A notification is
- * put in the client's list first and sent after that, so two calls at the same moment can never send it twice.
+ * Sends what is new on these requests: used right after the CRM's news, so the client need not wait for the
+ * scheduler. A notification is put in the client's list first and sent after that, so it can never go twice, not
+ * even when the scheduler runs at the same moment.
  */
-export async function sendNewNotices(store: AppStore, send: SendToPhone, now: Date) {
-  if (!isMessageTime(now)) return { sent: 0, gone: 0, failed: 0, resting: true };
-  return sendNewNoticesTo(store, send, await store.findWithMessagesOn(), now);
-}
-
-/** The same for these requests only: used right after the team's news, so the client need not wait for the clock. */
 export async function sendNewNoticesTo(store: AppStore, send: SendToPhone, requests: Found[], now: Date) {
   const count = { sent: 0, gone: 0, failed: 0 };
   if (!isMessageTime(now)) return { ...count, resting: true };

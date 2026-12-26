@@ -48,8 +48,6 @@ export interface AppStore {
   settings(): Promise<Record<string, unknown> | null>;
   findByKey(keyHash: string): Promise<Found[]>;
   findByPhone(contactPhone: string): Promise<Found[]>;
-  /** Requests whose client said yes to messages on the phone. */
-  findWithMessagesOn(): Promise<Found[]>;
   newId(): string;
   create(id: string, c: AppCase, lead: Record<string, unknown>, history: HistoryLine[]): Promise<void>;
   /**
@@ -59,6 +57,8 @@ export interface AppStore {
   update(id: string, oldest: string, change: (c: AppCase | null, weeks: AgentWeek[]) => Save): Promise<{ c: AppCase; weeks: AgentWeek[] }>;
   weeks(id: string, oldest: string): Promise<AgentWeek[]>;
   saveWeek(id: string, week: string, answer: Record<string, unknown>): Promise<void>;
+  /** What happened on this request, line by line, the oldest first. */
+  readHistory(id: string): Promise<HistoryLine[]>;
 }
 
 export interface Clock {
@@ -205,7 +205,7 @@ export async function createRequest(store: AppStore, input: AppCreate, phone: Ph
         answers: input.answers ?? old.answers ?? null,
         ...again.change,
       };
-      return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history: again.history };
+      return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history: [{ what: "form_again", answer: "yes", at: now }, ...again.history] };
     });
     return { status: 200, body: { eligible: true, deduplicated: true, caseReview: forApp(mine.id, c), responsePromise: RESPONSE_PROMISE } };
   }
@@ -244,6 +244,12 @@ function mineOnly(c: AppCase | null, keyHash: string): AppCase {
 }
 const cancelled = () => new AppError(409, "CASE_REVIEW_ALREADY_WITHDRAWN", "This request was cancelled.");
 
+/** The new call time, or WhatsApp, as one line for the `history` list. */
+function newTimeLine(old: AppCase, patch: AppPatch, now: Date): HistoryLine {
+  if ((patch.contactBy ?? old.contactBy) === "whatsapp") return { what: "whatsapp", answer: "yes", at: now };
+  return { what: "call_time", answer: patch.callDate ? [patch.callDate, patch.callSlot].filter(Boolean).join(", ") : patch.callWindow || "", at: now };
+}
+
 /** A new call time, an answer after the call, "send this to Neha", or a cancel. The consent is always kept. */
 export async function changeRequest(store: AppStore, id: string, keyHash: string, patch: AppPatch, clock: Clock) {
   const { now } = clock;
@@ -255,13 +261,17 @@ export async function changeRequest(store: AppStore, id: string, keyHash: string
     const old = mineOnly(found, keyHash);
     if (old.status === "withdrawn" && !cancels) throw cancelled();
     const { change, history } = applyAnswers(old, patch, now, feeText);
+    const trouble = patch.sendAgentTrouble ? agentTroubleText(recent) : "";
+    if (newTime) history.push(newTimeLine(old, patch, now));
+    if (trouble) history.push({ what: "agent_trouble", answer: trouble, at: now });
+    if (cancels && old.status !== "withdrawn") history.push({ what: "cancelled", answer: patch.reason || "", at: now });
     const fields: Partial<AppCase> = {
       // Picking a new time after a missed call puts the request back in line.
       ...(newTime && readProgress(old).stage === "missed" ? { stage: "assigned" } : {}),
       ...change,
       ...(newTime ? { contactBy: patch.contactBy ?? old.contactBy ?? "call", callDate: patch.callDate ?? null, callSlot: patch.callSlot ?? null } : {}),
       ...(patch.callWindow !== undefined ? { callWindow: patch.callWindow } : {}),
-      ...(patch.sendAgentTrouble ? { agentTrouble: agentTroubleText(recent), agentTroubleSentAt: now } : {}),
+      ...(patch.sendAgentTrouble ? { agentTrouble: trouble, agentTroubleSentAt: now } : {}),
       ...(old.safetyCode ? {} : { safetyCode: clock.newCode() }),
       ...(cancels ? { status: "withdrawn" as const, withdrawalReason: patch.reason || old.withdrawalReason || null, withdrawnAt: old.withdrawnAt || now, messagesOn: false, messagesTo: null } : {}),
       updatedAt: now,

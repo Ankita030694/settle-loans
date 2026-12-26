@@ -58,7 +58,7 @@ function day(v: unknown, name: string): string | undefined {
 const PAN = /\b[A-Za-z]{5}\d{4}[A-Za-z]\b/;
 const LONG_NUMBER = /\d(?:[\s-]?\d){11,}/;
 /** PAN, Aadhaar and card or account numbers are never kept, even when someone types one in the name box. */
-function safeText(v: unknown, max: number, name: string): string {
+export function safeText(v: unknown, max: number, name: string): string {
   const t = text(v, max).replace(/\s+/g, " ");
   return PAN.test(t) || LONG_NUMBER.test(t) ? refuse(`${name} must not have a PAN, Aadhaar or account number.`, "PROHIBITED_PII_DETECTED") : t;
 }

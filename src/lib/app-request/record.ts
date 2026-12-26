@@ -91,6 +91,8 @@ export interface AppCase {
   /** When the CRM last changed the three fields above, epoch ms (its clock). Set by team.ts, never typed. */
   teamChangedAt?: number;
   teamSyncedAt?: Moment;
+  /** When the admin last tapped "Mark done" in the app. */
+  stepChangedAt?: Moment;
   // What the person answered after our call.
   understood: boolean | null;
   doubts: Doubt[];
@@ -125,6 +127,8 @@ export interface AppCase {
 export interface HistoryLine {
   what: string;
   answer: string;
+  /** The admin who did it. Left out for the client and the CRM. */
+  by?: string;
   at: Date;
 }
 
