@@ -7,6 +7,7 @@ Guides are general information, not legal advice for a specific case. Legal stat
 ## About
 - [About SettleLoans](https://www.settleloans.in/about): who runs the site, how cases work, how fees work
 - [Editorial policy](https://www.settleloans.in/editorial-policy): sources, dates, corrections
+- [Settle Loans Android app on Google Play](https://play.google.com/store/apps/details?id=com.settleLoans.app): published by AMA Legal Solutions; tell us your loan problem, keep a record of recovery calls, follow your case; English and Hindi
 
 ## Salaried personal-loan guides
 - [Personal loan EMI bounce charges calculator](https://www.settleloans.in/tools/personal-loan-emi-bounce-charges-calculator)

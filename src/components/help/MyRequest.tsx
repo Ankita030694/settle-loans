@@ -16,6 +16,7 @@ import { shortDay } from "@/lib/help-request/slots";
 import { forgetRequest, loadRequest, saveLanguage, savedLanguage, savedRequest, type Problem, type PublicRequest } from "@/lib/help-request/browser";
 import { WORDS, type Words } from "./strings";
 import { MainButton, Page, ProblemLine, SafetyLine, Title } from "./ui";
+import PlayStoreButton from "@/components/PlayStoreButton";
 
 type View = { kind: "loading" } | { kind: "none" } | { kind: "problem"; problem: Problem } | { kind: "open"; request: PublicRequest };
 
@@ -155,6 +156,14 @@ export default function MyRequest() {
             >
               {request.notForUs ? t.notForUs.forgot : t.request.change}
             </Link>
+
+            {/* Android app on Google Play (owner, 2026-12-26). Not shown when the team cannot take the case. */}
+            {!request.notForUs ? (
+              <div className="flex flex-col gap-3 rounded-[28px] border-2 border-[#C7D9FF] bg-white p-5">
+                <p className="text-base leading-relaxed text-[#0A2540]">{t.request.app}</p>
+                <PlayStoreButton place="my-request" look="dark" small={t.request.appSmall} className="w-full" />
+              </div>
+            ) : null}
           </>
         ) : null}
 

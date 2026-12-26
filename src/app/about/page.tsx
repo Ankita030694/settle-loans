@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import { playStoreUrl } from "@/lib/app-links";
 
 export const metadata: Metadata = {
   title: "About SettleLoans | Who We Are and How We Work",
@@ -111,6 +112,7 @@ export default function AboutPage() {
                 <li><strong>Office:</strong> Ground Floor, Platina Tower, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1, Gurugram, Haryana 122002</li>
                 <li><strong>Phone:</strong> <a href="tel:+919821219819" className="text-[#1F5EFF]">+91 98212 19819</a></li>
                 <li><strong>Email:</strong> <a href="mailto:info@settleloans.in" className="text-[#1F5EFF]">info@settleloans.in</a></li>
+                <li><strong>Android app:</strong> <a href={playStoreUrl("about")} target="_blank" rel="noopener noreferrer" className="text-[#1F5EFF]">Settle Loans on Google Play</a> (published by AMA Legal Solutions)</li>
               </ul>
               <p className="mt-6">
                 See also our <Link href="/editorial-policy" className="text-[#1F5EFF]">editorial policy</Link>,{" "}

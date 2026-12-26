@@ -4,6 +4,7 @@ import ContactDiscountBanner from "@/components/ContactDiscountBanner";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Clock, ShieldCheck, HelpCircle } from "lucide-react";
+import PlayStoreButton from "@/components/PlayStoreButton";
 
 export const metadata: Metadata = {
   title: "Contact Us | SettleLoans Debt Relief",
@@ -41,7 +42,7 @@ export default function ContactPage() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Direct Channels for Assistance</h2>
             <p className="text-gray-600 text-base md:text-lg">Reach our legal team directly for urgent notices, debt guidance, or anti-harassment shield.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div className="p-8 rounded-2xl bg-gray-50 border border-gray-100 flex flex-col items-center text-center">
               <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center mb-4">
                 <Mail className="w-6 h-6" />
@@ -73,6 +74,14 @@ export default function ContactPage() {
                 Read Recovery Defense Guidelines &rarr;
               </Link>
             </div>
+          </div>
+
+          {/* Android app on Google Play (owner, 2026-12-26) */}
+          <div className="mb-16 flex flex-col items-center gap-4 rounded-2xl bg-[#E3EDFF] p-6 text-center md:flex-row md:justify-between md:text-left md:px-8">
+            <p className="text-base md:text-lg text-gray-900">
+              <strong>Prefer your phone?</strong> Ask for a free case review, keep a record of recovery calls and read what a notice means in the SettleLoans Android app.
+            </p>
+            <PlayStoreButton place="contact" look="blue" className="w-full shrink-0 md:w-auto" />
           </div>
 
           {/* Educational Content for Borrowers */}

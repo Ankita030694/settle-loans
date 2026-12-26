@@ -2,6 +2,7 @@ import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import HideOnAdmin from './HideOnAdmin';
+import PlayStoreButton from './PlayStoreButton';
 
 // Server component: only the /admin check needs the client (HideOnAdmin), so the footer markup,
 // links and icons ship as HTML instead of client JS.
@@ -56,6 +57,9 @@ export default function Footer() {
                   Ground Floor, PLATINA TOWER, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1, Gurugram, Haryana 122002
                 </p>
               </a>
+
+              {/* Android app on Google Play (owner, 2026-12-26) */}
+              <PlayStoreButton place="footer" className="w-full" />
             </div>
           </div>
 

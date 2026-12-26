@@ -4,6 +4,7 @@ import React, { useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { CheckCircle2, Home, PhoneCall, ArrowRight } from 'lucide-react';
+import PlayStoreButton from '@/components/PlayStoreButton';
 
 export default function ThankYouPage() {
   const router = useRouter();
@@ -67,6 +68,12 @@ export default function ThankYouPage() {
             Call Us Now
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
+        </div>
+
+        {/* Android app on Google Play (owner, 2026-12-26) */}
+        <div className="mt-6 flex flex-col items-center gap-3">
+          <p className="text-[#DEDEDE] text-base">While you wait: keep a record of recovery calls and notices in our Android app.</p>
+          <PlayStoreButton place="thank-you" look="white" className="w-full md:w-auto" />
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/10">

@@ -65,7 +65,7 @@ export interface Words {
     dots: { sent: string; choosing: string; call: string; chat: string; answer: string };
     willCall: string; willCallAt: (when: string) => string; willChat: string;
     change: string; finish: string; loading: string; none: string; noneLead: string; startForm: string;
-    notForUs: string;
+    notForUs: string; app: string; appSmall: string;
   };
 
   days: string[];
@@ -208,6 +208,8 @@ const en: Words = {
     noneLead: "A request opens only in the browser that sent it. If you used another phone or browser, open this page there.",
     startForm: "Get free help",
     notForUs: "From your answers, our team cannot take up this case. If you forgot a loan, you can change your answers.",
+    app: "Keep a record of recovery calls, home visits and notices in our Android app.",
+    appSmall: "Get the Android app on",
   },
 
   days: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
@@ -350,6 +352,8 @@ const hi: Words = {
     noneLead: "रिक्वेस्ट सिर्फ़ उसी ब्राउज़र में खुलती है जिससे भेजी गई थी। अगर आपने दूसरा फ़ोन या ब्राउज़र इस्तेमाल किया था, तो यह पेज वहीं खोलें।",
     startForm: "मुफ़्त मदद लें",
     notForUs: "आपके जवाबों के हिसाब से हमारी टीम यह केस नहीं ले सकती। अगर आप कोई लोन भूल गए हैं, तो अपने जवाब बदल सकते हैं।",
+    app: "रिकवरी कॉल, घर पर आने और नोटिस का रिकॉर्ड हमारे Android ऐप में रखें।",
+    appSmall: "Android ऐप यहाँ से लें",
   },
 
   days: ["रवि", "सोम", "मंगल", "बुध", "गुरु", "शुक्र", "शनि"],

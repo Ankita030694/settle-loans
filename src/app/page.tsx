@@ -8,6 +8,7 @@ import BankGrid from "@/components/BankGrid";
 import FAQ from "@/components/FAQ";
 import ContactForm from "@/components/ContactForm";
 import GetHelpBanner from "@/components/help/GetHelpBanner";
+import AppDownloadBanner from "@/components/AppDownloadBanner";
 
 export const metadata: Metadata = {
   title: "Loan Settlement & Debt Relief Services | SettleLoans",
@@ -64,6 +65,8 @@ export default function Home() {
         <Services />
         <BankGrid />
         <FAQ/>
+        {/* Link to the Android app on Google Play (owner, 2026-12-26). Nothing else on this page changed. */}
+        <AppDownloadBanner place="home" />
 
         <ContactForm />
 
