@@ -361,31 +361,31 @@ test("the bell: each thing that happens is one line, and it is never added twice
   typed({ adviserName: "Neha Kapoor" });
   const first = (await active(ist(22, 17)))!.notices;
   assert.equal(first.length, 2);
-  assert.deepEqual([first[0].title.en, first[0].body.en, first[0].day, first[0].art, first[0].opens], ["Neha will call you", "{day}, 10 am to 1 pm", "2026-12-23", "call", "request"]);
-  assert.deepEqual([first[0].title.hi, first[0].body.hi], ["आपको Neha का कॉल आएगा", "{day}, सुबह 10 से 1 बजे"]);
+  assert.deepEqual([first[0].title.en, first[0].body.en, first[0].day, first[0].art, first[0].opens], ["Neha will call you", "{day}, 10 am - 1 pm", "2026-12-23", "call", "request"]);
+  assert.deepEqual([first[0].title.hi, first[0].body.hi], ["आपको Neha का कॉल आएगा", "{day}, 10 - 1 बजे"]);
   // A correction of the name and the picture changes the line; it does not add one.
   typed({ adviserName: "neha kapur", adviserPicture: "woman" });
   const again = (await active(ist(22, 18)))!.notices;
   assert.deepEqual([again.length, again[0].art, again[0].at], [2, "adviser_a", first[0].at]);
 
   assert.equal((await list(ist(23, 8, 59))).length, 2);
-  assert.equal((await list(ist(23, 9, 30)))[0], "neha will call you today | 10 am to 1 pm. Please keep your phone near you.");
+  assert.equal((await list(ist(23, 9, 30)))[0], "neha will call you | {day}, 10 am - 1 pm");
   typed({ adviserName: "Neha Kapoor", stage: "missed" });
-  assert.equal((await list(ist(23, 13)))[0], "Neha called you | You were busy. Choose a new time.");
+  assert.equal((await list(ist(23, 13)))[0], "Neha called you | Choose a new time");
   // The client picks the new time, so there is nothing to tell. The first line shows the new day.
   await send({ contactBy: "call", callWindow: "24 Dec 2026, 4–7 pm", callDate: "2026-12-24", callSlot: "evening" }, ist(23, 14));
   const moved = (await active(ist(23, 15)))!.notices;
   assert.equal(moved.length, 4);
   assert.equal(moved.at(-2)!.day, "2026-12-24");
   typed({ stage: "talked" });
-  assert.equal((await list(ist(24, 18)))[0], "One easy question for you | Did you understand everything on the call?");
+  assert.equal((await list(ist(24, 18)))[0], "One easy question | Please tap to answer");
   await send({ understood: true }, ist(24, 18, 5));
   await send({ decision: "go_ahead" }, ist(24, 18, 6));
   assert.equal((await list(ist(24, 19))).length, 5);
   typed({ step: 2 });
-  assert.equal((await list(ist(26, 12)))[0], "Please send 2 photos | Open the app to see which ones.");
+  assert.equal((await list(ist(26, 12)))[0], "Please send 2 photos | Tap to see which ones");
   typed({ step: "4" });
-  assert.equal((await list(ist(28, 12)))[0], "You are now on step 4 of 6 | See what is done and what comes next.");
+  assert.equal((await list(ist(28, 12)))[0], "You are on step 4 of 6 | See what comes next");
   assert.equal((await list(ist(28, 13))).length, 7);
   assert.equal((await list(ist(28, 13))).at(-1), FORM_LINE);
 });
@@ -406,7 +406,7 @@ test("the bell: needs time is asked on the day; no, and a cancelled request, bri
   await active(ist(22, 16));
   await send({ decision: "thinking" }, ist(22, 17));
   assert.equal((await active(ist(29, 9, 59)))!.notices.length, 2);
-  assert.equal((await active(ist(29, 10)))!.notices[0].title.en, "Do you want to start now?");
+  assert.equal((await active(ist(29, 10)))!.notices[0].title.en, "Do you want to start?");
   await send({ decision: "not_now", noReason: "other" }, ist(29, 11));
   typed({ step: 3 });
   assert.equal((await active(ist(30, 12)))!.notices.length, 3);
@@ -445,7 +445,7 @@ test("to the phone: only after a yes, once, in the right language, from 9 am to 
 
   await Promise.all([sendNewNotices(store, send, ist(23, 9)), sendNewNotices(store, send, ist(23, 9))]);
   await sendNewNotices(store, send, ist(23, 9, 5));
-  assert.deepEqual(out.map((m) => [m.to, m.title, m.body]), [[ADDRESS, "आपको Neha का कॉल आएगा", "आज, सुबह 10 से 1 बजे"]]);
+  assert.deepEqual(out.map((m) => [m.to, m.title, m.body]), [[ADDRESS, "आपको Neha का कॉल आएगा", "आज, 10 - 1 बजे"]]);
   assert.equal(out[0].until.getTime(), ist(24, 0).getTime());
   // What the phone got is behind the bell too.
   assert.equal((await active(ist(23, 10)))!.notices.length, 2);
@@ -467,9 +467,9 @@ test("to the phone: tomorrow and later days read as in the app, and the call day
   typed({ adviserName: "Arjun", callDate: "2026-12-27", callSlot: "morning" });
   await sendNewNotices(store, send, ist(26, 10));
   assert.deepEqual(out.map((m) => `${m.title} | ${m.body}`), [
-    "Neha will call you | Sat 26 Dec, 4 to 7 pm",
-    "Neha will call you today | 4 to 7 pm. Please keep your phone near you.",
-    "Arjun will call you | Tomorrow, 10 am to 1 pm",
+    "Neha will call you | Sat 26 Dec, 4 - 7 pm",
+    "Neha will call you | Today, 4 - 7 pm",
+    "Arjun will call you | Tomorrow, 10 am - 1 pm",
   ]);
   assert.equal(out[1].until.getTime(), ist(26, 19).getTime());
 });

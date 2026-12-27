@@ -102,7 +102,7 @@ test("after a call the app asks its question; a callback or a reset puts the per
   await news("talked", "Neha", 60);
   const app = await active(61);
   assert.equal(app.stage, "talked");
-  assert.equal(app.notices[0].title.en, "One easy question for you");
+  assert.equal(app.notices[0].title.en, "One easy question");
 
   await news("none", "Neha", 90);
   assert.equal((await active(91)).stage, "assigned");

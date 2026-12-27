@@ -145,8 +145,8 @@ export function withNew(c: AppCase, fresh: Notice[]): Notice[] {
 }
 
 const HOURS: Record<CallSlot, Both> = {
-  morning: { en: "10 am to 1 pm", hi: "सुबह 10 से 1 बजे" },
-  evening: { en: "4 to 7 pm", hi: "शाम 4 से 7 बजे" },
+  morning: { en: "10 am - 1 pm", hi: "10 - 1 बजे" },
+  evening: { en: "4 - 7 pm", hi: "4 - 7 बजे" },
 };
 
 type Words = Pick<NoticeForApp, "art" | "title" | "body">;
@@ -159,36 +159,34 @@ function wordsOf(n: Notice, picture: string | null): Words {
     title: { en: en[0], hi: hi[0] },
     body: { en: en[1], hi: hi[1] },
   });
+  // Every title and every body is one short line, so all boxes behind the bell have the same height (owner, 2026-12-27).
   switch (n.kind) {
     case "form":
-      // One line each, so its box is as high as "Neha will call you" (owner, 2026-12-27).
       return words("reply", ["Congratulations!", "We have your request"], ["बधाई हो!", "आपकी रिक्वेस्ट मिल गई"]);
     case "caller": {
       if (n.whatsapp) {
-        return words("wa", [`${who} will message you on WhatsApp`, "Please reply when you can."], [`WhatsApp पर ${who} का मैसेज आएगा`, "जब हो सके, जवाब दें।"]);
+        return words("wa", [`${who} will message you`, "Please reply on WhatsApp"], [`${who} का मैसेज आएगा`, "WhatsApp पर जवाब दें"]);
       }
       const face = picture === "woman" ? "adviser_a" : picture === "man" ? "adviser_b" : "call";
       const when = n.day ? { en: `{day}, ${hours.en}`, hi: `{day}, ${hours.hi}` } : { en: "Within 1 working day", hi: "1 वर्किंग डे में" };
       return words(face, [`${who} will call you`, when.en], [`आपको ${who} का कॉल आएगा`, when.hi]);
     }
     case "call_today":
-      return words("call", [`${who} will call you today`, `${hours.en}. Please keep your phone near you.`], [`आज आपको ${who} का कॉल आएगा`, `${hours.hi}। फ़ोन अपने पास रखें।`]);
+      return words("call", [`${who} will call you`, `{day}, ${hours.en}`], [`आपको ${who} का कॉल आएगा`, `{day}, ${hours.hi}`]);
     case "missed":
       return n.whatsapp
-        ? words("wa", [`${who} is waiting for your reply`, "Please open WhatsApp and reply."], [`${who} को आपके जवाब का इंतज़ार है`, "WhatsApp खोलकर जवाब दें।"])
-        : words("missed", [`${who} called you`, "You were busy. Choose a new time."], [`${who} का कॉल आया था`, "आप व्यस्त थे। नया समय चुनें।"]);
+        ? words("wa", [`${who} is waiting`, "Please reply on WhatsApp"], [`${who} को जवाब चाहिए`, "WhatsApp पर जवाब दें"])
+        : words("missed", [`${who} called you`, "Choose a new time"], [`${who} का कॉल आया था`, "नया समय चुनें"]);
     case "question":
-      return n.whatsapp
-        ? words("ask", ["One easy question for you", "Did you understand everything on WhatsApp?"], ["आपके लिए एक आसान सवाल", "क्या WhatsApp पर सब समझ आया?"])
-        : words("ask", ["One easy question for you", "Did you understand everything on the call?"], ["आपके लिए एक आसान सवाल", "क्या कॉल पर सब समझ आया?"]);
+      return words("ask", ["One easy question", "Please tap to answer"], ["एक आसान सवाल", "टैप करके जवाब दें"]);
     case "photos":
-      return words("papers", ["Please send 2 photos", "Open the app to see which ones."], ["कृपया 2 फ़ोटो भेजें", "कौन सी फ़ोटो, यह ऐप में देखें।"]);
+      return words("papers", ["Please send 2 photos", "Tap to see which ones"], ["कृपया 2 फ़ोटो भेजें", "कौन सी, टैप करके देखें"]);
     case "step":
-      return words("plan", [`You are now on step ${n.step} of 6`, "See what is done and what comes next."], [`आप 6 में से कदम ${n.step} पर हैं`, "क्या हो गया और आगे क्या है, देखें।"]);
+      return words("plan", [`You are on step ${n.step} of 6`, "See what comes next"], [`6 में से कदम ${n.step}`, "आगे क्या है, देखें"]);
     case "admin":
       return words("wa", [n.title ?? "", n.body ?? ""], [n.title ?? "", n.body ?? ""]);
     case "start":
-      return words("morning", ["Do you want to start now?", "You asked for some time to think."], ["क्या हम शुरू करें?", "आपने सोचने का समय मांगा था।"]);
+      return words("morning", ["Do you want to start?", "You asked for time"], ["क्या हम शुरू करें?", "आपने समय मांगा था"]);
   }
 }
 
