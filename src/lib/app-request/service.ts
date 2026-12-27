@@ -7,7 +7,7 @@
 
 import { formOf, formsOf, formsToday, joinForm, newHelpOf } from "./forms";
 import { buildAppLead } from "./lead";
-import { newNotices, noticesForApp, withNew } from "./notices";
+import { formNotice, lastFormNotice, newNotices, noticesForApp, withNew } from "./notices";
 import {
   AppError,
   agentTroubleText,
@@ -162,6 +162,14 @@ export async function getActive(store: AppStore, keyHash: string, now: Date) {
   };
 }
 
+/** The same form can come two times when the internet is slow. That is one notification. */
+const SAME_TAP_MS = 2 * 60 * 1000;
+
+function withFormNotice(old: AppCase, now: Date) {
+  const last = toDate(lastFormNotice(old)?.at)?.getTime() ?? 0;
+  return now.getTime() - last < SAME_TAP_MS ? {} : { notices: withNew(old, [formNotice(now)]) };
+}
+
 /**
  * Saves a new request with its lead. Under ₹3 lakh nothing is saved: the app then shows the free guides. One
  * more form from the same phone goes into the request that is already there, so nobody becomes two leads.
@@ -185,7 +193,8 @@ export async function createRequest(store: AppStore, input: AppCreate, phone: Ph
     const { c } = await store.update(mine.id, oldestWeekShown(now), (old) => {
       if (!old) throw new AppError(404, "CASE_REVIEW_NOT_FOUND", "Request not found.");
       if (formsToday(old, now) >= MAX_REQUESTS_PER_NUMBER_PER_DAY) throw tooMany();
-      const { fields, history } = joinForm(old, input, phone, consent, now, clock.newCode);
+      const { fields: joined, history } = joinForm(old, input, phone, consent, now, clock.newCode);
+      const fields = { ...joined, ...withFormNotice(old, now) };
       return { fields, lead: { ...buildAppLead({ ...old, ...fields }), updated: now.getTime() }, history };
     });
     return { status: 200, body: { eligible: true, deduplicated: true, caseReview: forApp(mine.id, c), responsePromise: RESPONSE_PROMISE } };
@@ -230,6 +239,7 @@ export async function createRequest(store: AppStore, input: AppCreate, phone: Ph
     adviserPicture: "",
     step: 1,
     ...noAnswers(),
+    notices: [formNotice(now)],
     consent,
     createdAt: now,
   };

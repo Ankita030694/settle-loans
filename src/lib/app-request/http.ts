@@ -10,7 +10,7 @@ import { NextResponse } from "next/server";
 import { hashKey, keyFrom, readBody } from "../help-request/http";
 import { isTrialStore } from "../help-request/store";
 import { createAppMemoryStore, type AppMemoryStore } from "./memory-store";
-import { sendNewNoticesTo } from "./messages";
+import { sendFormNotice, sendNewNoticesTo } from "./messages";
 import { createPhoneSender } from "./push";
 import { AppError } from "./record";
 import { tooMany, type AppStore, type Clock, type Found, type Phone } from "./service";
@@ -38,6 +38,15 @@ export async function tellPhones(store: AppStore, changed: Found[], now: Date) {
     await sendNewNoticesTo(store, await createPhoneSender(), withMessages, now);
   } catch (err) {
     console.error("app-request: the change was saved, but the phone message could not be sent now", err);
+  }
+}
+
+/** "Your form is sent" on the client's phone. The form itself is saved, so a fault here is never shown to them. */
+export async function tellFormCame(store: AppStore, keyHash: string, now: Date) {
+  try {
+    await sendFormNotice(store, createPhoneSender, keyHash, now);
+  } catch (err) {
+    console.error("app-request: the form is saved, but its phone message could not be sent", err);
   }
 }
 

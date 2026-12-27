@@ -1,7 +1,7 @@
 /**
- * The notifications a client gets about their request. They are worked out from what the team types in
- * `app_cases` (the caller's name, a missed call, the next step), kept there in the list `notices`, and shown
- * behind the bell in the app. The same words go to the phone when the client said yes to messages. What the
+ * The notifications a client gets about their request. The first one comes with the form. The others are worked
+ * out from what the team types in `app_cases` (the caller's name, a missed call, the next step). They are kept
+ * there in the list `notices`, and shown behind the bell in the app. The same words go to the phone when the client said yes to messages. What the
  * admin writes in the app is kept in the same list.
  *
  * The scheduler in Firebase has a copy of this file: after a change here run `npm run copy-rules` in
@@ -25,7 +25,7 @@ export const LAST_HOUR = 19;
 const CALL_DAY_HOUR = 9;
 const ASK_AGAIN_HOUR = 10;
 
-type Kind = "caller" | "call_today" | "missed" | "question" | "photos" | "step" | "start" | "admin";
+type Kind = "form" | "caller" | "call_today" | "missed" | "question" | "photos" | "step" | "start" | "admin";
 
 export interface Notice {
   /** What happened, in one line of text. The same key is never added twice. */
@@ -127,6 +127,14 @@ export const adminNotice = (key: string, title: string, body: string, at: Date):
   key, kind: "admin", name: "", whatsapp: false, day: null, slot: null, step: 1, at, title, body,
 });
 
+/** The first one: the form has come. Its key holds the time, so one more form brings a new line. */
+export const formNotice = (now: Date): Notice => ({
+  key: `form:${now.getTime()}`, kind: "form", name: "", whatsapp: false, day: null, slot: null, step: 1, at: now,
+});
+
+/** The one for the newest form. Null for forms from before 27 Dec 2026, and after "Delete my data". */
+export const lastFormNotice = (c: AppCase): Notice | null => kept(c).find((n) => n.kind === "form") ?? null;
+
 /**
  * An automatic notification is made again when it is not in the list, so the admin's messages must never push one
  * out: the two are counted apart.
@@ -152,6 +160,9 @@ function wordsOf(n: Notice, picture: string | null): Words {
     body: { en: en[1], hi: hi[1] },
   });
   switch (n.kind) {
+    case "form":
+      // One line each, so its box is as high as "Neha will call you" (owner, 2026-12-27).
+      return words("reply", ["Congratulations!", "We have your request"], ["बधाई हो!", "आपकी रिक्वेस्ट मिल गई"]);
     case "caller": {
       if (n.whatsapp) {
         return words("wa", [`${who} will message you on WhatsApp`, "Please reply when you can."], [`WhatsApp पर ${who} का मैसेज आएगा`, "जब हो सके, जवाब दें।"]);

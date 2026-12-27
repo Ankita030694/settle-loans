@@ -4,7 +4,8 @@
  * together. Under ₹3 lakh nothing is saved.
  */
 
-import { addressOf, answer, bodyOf, clock, getAppStore, limit, phoneOf, reply } from "@/lib/app-request/http";
+import { after } from "next/server";
+import { addressOf, answer, bodyOf, clock, getAppStore, limit, phoneOf, reply, tellFormCame } from "@/lib/app-request/http";
 import { createRequest } from "@/lib/app-request/service";
 import { checkCreate } from "@/lib/app-request/validate";
 
@@ -15,7 +16,11 @@ export function POST(request: Request) {
   return answer(async () => {
     limit(`new ${addressOf(request)}`, MAX_PER_HOUR);
     const input = checkCreate(await bodyOf(request));
-    const { status, body } = await createRequest(await getAppStore(), input, phoneOf(request), clock());
+    const [store, phone, time] = [await getAppStore(), phoneOf(request), clock()];
+    const { status, body } = await createRequest(store, input, phone, time);
+    // One more form from a phone we know. A new phone gives its address a moment later (phone/route.ts).
+    const { keyHash } = phone;
+    if (keyHash && "caseReview" in body) after(() => tellFormCame(store, keyHash, time.now));
     return reply(body, status);
   });
 }

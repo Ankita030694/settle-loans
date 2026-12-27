@@ -228,11 +228,11 @@ test("the admin's words are in the bell and on the phone exactly as typed, in bo
   const line = adminNotice(`admin:${id(1)}:1`, "Our office is closed tomorrow", "We will call you on Monday.", NOON);
   typed(0, { adviserName: "Neha", language: "hi", notices: withNew(app.cases.get(ids[0])!, [line]) });
   const { notices } = (await getActive(app, key("a"), ist(26, 13))).active!;
-  assert.equal(notices.length, 2);
+  assert.equal(notices.length, 3);
   const mine = notices.find((n) => n.id === `admin:${id(1)}:1`)!;
   assert.deepEqual([mine.title.en, mine.title.hi, mine.body.hi, mine.art, mine.opens, mine.day], ["Our office is closed tomorrow", "Our office is closed tomorrow", "We will call you on Monday.", "wa", "request", null]);
   const c = app.cases.get(ids[0])!;
-  assert.equal(noticesForApp(c).length, 2);
+  assert.equal(noticesForApp(c).length, 3);
   const m = phoneMessage(line, c, NOON);
   assert.deepEqual([m.title, m.body, m.until.getTime()], ["Our office is closed tomorrow", "We will call you on Monday.", ist(28, 12).getTime()]);
 });

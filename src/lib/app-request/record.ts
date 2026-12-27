@@ -133,6 +133,8 @@ export interface AppCase {
   withdrawnAt?: Moment | null;
   /** The client's notifications, newest first. Made by the server; nobody types these. */
   notices?: Notice[];
+  /** Key of the last "Your form is sent" that went to the phone, so it goes only once. */
+  formTold?: string;
   /** True after the client said yes to messages on the phone. */
   messagesOn?: boolean;
   /** The phone's address for messages (its Firebase installation ID). */

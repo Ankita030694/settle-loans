@@ -69,7 +69,7 @@ test("one client from the form to the closed loan, every line with its time", as
   assert.deepEqual([events[0].at, events[4].at, events[8].at], [ist(22, 10, 5), ist(24, 16, 20), ist(25, 11, 31)].map((d) => d.toISOString()));
   assert.deepEqual([reached[1], reached[2], reached[6]], [ist(25, 11, 31), ist(26, 10), ist(26, 14)].map((d) => d.toISOString()));
   assert.deepEqual([form.need, form.amount, form.allowedAt], ["card", "₹3 Lakhs to ₹15 Lakhs", ist(22, 10, 5).toISOString()]);
-  assert.deepEqual(notices, []);
+  assert.deepEqual(notices.map((n) => [n.title.en, n.at, n.byAdmin]), [["Congratulations!", ist(22, 10, 5).toISOString(), false]]);
   assert.deepEqual([(await r.lead()).place, (await r.lead()).lastAt], ["closed", ist(26, 14).toISOString()]);
 });
 
