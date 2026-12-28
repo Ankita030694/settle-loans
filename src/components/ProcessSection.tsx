@@ -1,7 +1,4 @@
-"use client";
-
 import Image from 'next/image';
-import React from 'react';
 
 const processItems = [
   {
@@ -33,7 +30,7 @@ const processItems = [
 
 export default function ProcessSection() {
   return (
-    <section id="process" className="relative bg-[#2E2E2E] py-16 md:py-[12vh] overflow-hidden">
+    <section id="process" className="cv-auto relative scroll-mt-24 bg-[#2E2E2E] py-14 md:py-24">
       <div className="relative z-10 mx-auto max-w-8xl px-4 sm:px-6 lg:px-24 w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-start">
           
@@ -41,32 +38,33 @@ export default function ProcessSection() {
           <div className="flex flex-col space-y-8 md:sticky md:top-24">
             <div className="space-y-6">
               <h3 
-                className="font-black leading-[1.1] tracking-tight text-[#DEDEDE] text-[clamp(35px,5vh,50px)] sm:text-[clamp(40px,6vh,60px)] md:text-[clamp(50px,7.5vh,75px)] transition-all duration-700 ease-in-out"
+                className="font-black leading-[1.1] tracking-tight text-[#DEDEDE] text-[clamp(35px,5vh,50px)] sm:text-[clamp(40px,6vh,60px)] md:text-[clamp(50px,7.5vh,75px)] ease-in-out"
                 style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}
               >
                 Settlement, <br /> Backed by Process
               </h3>
               <p 
-                className="font-normal leading-[1.07] text-[#DEDEDE] text-[clamp(18px,2.5vh,22px)] md:text-[clamp(22px,3vh,27px)] transition-opacity duration-700"
+                className="font-normal leading-[1.07] text-[#DEDEDE] text-[clamp(18px,2.5vh,22px)] md:text-[clamp(22px,3vh,27px)]"
                 style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}
               >
                 A secure, compliant system built to deliver real outcomes at every stage.
               </p>
             </div>
             
-            <div className="relative w-full max-w-md mx-auto md:mx-0">
+            <div className="relative mx-auto hidden w-full max-w-md md:mx-0 md:block">
                <Image 
                   src="/man.png" 
                   alt="Process illustration" 
                   width={600} 
                   height={600} 
+                  sizes="(min-width: 768px) 448px, 0px"
                   className="w-full h-auto object-contain"
                />
             </div>
           </div>
 
           {/* Right Column */}
-          <div className="flex flex-col space-y-12">
+          <div className="flex flex-col space-y-8 md:space-y-12">
             {processItems.map((item, index) => (
               <div key={index} className="flex gap-6 group">
                 <div className="flex-shrink-0 w-12 h-12 md:w-16 md:h-16 relative">
@@ -75,7 +73,7 @@ export default function ProcessSection() {
                     alt={item.title} 
                     width={64}
                     height={64}
-                    className="w-full h-full object-contain filter transition-all duration-300 group-hover:scale-110"
+                    className="w-full h-full object-contain"
                   />
                 </div>
                 <div className="space-y-2">

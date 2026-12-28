@@ -72,34 +72,14 @@ body {
   animation: float 6s ease-in-out infinite;
 }
 
-@keyframes pulse-glow {
-  0%, 100% { transform: scale(1); opacity: 0.5; }
-  50% { transform: scale(1.5); opacity: 0.2; }
-}
-
-.animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
-}
-
-@keyframes amoeba {
-  0% { border-radius: 50%; transform: translate(0, 0) scale(1); }
-  33% { border-radius: 58% 42% 48% 52% / 52% 48% 52% 48%; transform: translate(1px, -1px) scale(1.02); }
-  66% { border-radius: 42% 58% 52% 48% / 48% 52% 48% 52%; transform: translate(-1px, 1px) scale(0.98); }
-  100% { border-radius: 50%; transform: translate(0, 0) scale(1); }
-}
-
-.animate-amoeba {
-  animation: amoeba 4s ease-in-out infinite;
-}
-
-/* Swiper Custom Styles */
-.settlement-swiper .swiper-slide {
-  transition: all 0.5s ease;
-  width: auto; /* Ensure consistent width behavior */
-}
-.settlement-swiper {
-  overflow: visible !important;
-  padding-bottom: 2rem;
+/*
+ * Sections far below the first screen: the browser skips laying out and painting them until they come
+ * near the viewport. The size is a first guess; after a section has been drawn once the browser
+ * remembers its real height ("auto"), so the scrollbar does not jump.
+ */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }
 
 /* Hide scrollbar for elements with .no-scrollbar */

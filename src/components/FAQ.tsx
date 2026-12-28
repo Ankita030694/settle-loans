@@ -1,8 +1,10 @@
-"use client";
+import React from 'react';
 
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import Image from 'next/image';
+/*
+ * The answers open and close with the browser's own <details>, so this block needs no JavaScript and no
+ * animation library (it used to load framer-motion for a height animation). Same questions, answers and
+ * FAQPage data as before. "Request help" now goes to the help form at the top of the page.
+ */
 
 interface FAQItem {
   question: string;
@@ -39,8 +41,6 @@ const FAQ: React.FC<FAQProps> = ({
   title = "Frequently Asked Questions",
   description = "Clear answers to help you understand our process, pricing, and what to expect at every step."
 }) => {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
-
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -55,73 +55,58 @@ const FAQ: React.FC<FAQProps> = ({
   };
 
   return (
-    <section id="faq" className="bg-white py-16 relative overflow-hidden">
+    <section id="faq" className="cv-auto scroll-mt-24 bg-[#F3F7FF] py-14 md:py-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      {/* Background Top Gradient/Blur */}
-      <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-[#E0EDFF] to-white pointer-events-none opacity-60" />
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 items-start">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-start gap-10 lg:flex-row lg:gap-20">
 
           {/* Left Column */}
-          <div className="lg:w-[45%] space-y-6">
-            <h3 className="text-[#2E2E2E] text-[48px] md:text-[60px] font-bold leading-[0.95] tracking-tight" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
-              {title.split(' ').map((word, i, arr) => (
+          <div className="space-y-5 lg:w-[45%]">
+            <h3 className="text-[34px] font-black leading-[1.05] tracking-tight text-[#0A2540] sm:text-5xl lg:text-[56px]">
+              {title.split(' ').map((word, i) => (
                 <React.Fragment key={i}>
                   {word}{' '}
                   {i === 1 && <br className="hidden md:block" />}
                 </React.Fragment>
               ))}
             </h3>
-            <p className="text-[#6D6D6D] text-[18px] md:text-[22px] font-normal leading-[1.2] max-w-md transition-all duration-300" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
+            <p className="max-w-md text-[17px] leading-relaxed text-[#0A2540]/75 md:text-xl">
               {description}
             </p>
 
-
-            <button className="bg-[#1F5EFF] text-white px-8 py-3 rounded-[10px] text-lg font-medium transition-all duration-300 hover:bg-[#1648CC] hover:shadow-lg active:scale-[0.98]">
+            <a
+              href="#get-help-start"
+              className="inline-flex h-[52px] items-center justify-center rounded-full bg-[#1F5EFF] px-8 text-[17px] font-bold text-white transition-colors duration-150 hover:bg-[#1648CC] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1F5EFF]/30"
+            >
               Request help
-            </button>
+            </a>
           </div>
 
           {/* Right Column (Accordion) */}
-          <div className="lg:w-[55%] w-full space-y-4">
+          <div className="w-full space-y-3 lg:w-[55%]">
             {items.map((faq, index) => (
-              <div
+              <details
                 key={index}
-                className="overflow-hidden transition-all duration-300"
+                name="faq"
+                open={index === 0}
+                className="group rounded-2xl border border-[#C7D9FF] bg-white open:border-[#1F5EFF]"
               >
-                <button
-                  onClick={() => setOpenIndex(index === openIndex ? null : index)}
-                  className={`w-full text-left min-h-[80px] px-8 py-3 flex items-center justify-between gap-4 transition-all duration-300 rounded-[15px] ${openIndex === index ? 'bg-[#C7D9FF] text-black shadow-sm' : 'bg-[#E3EDFF] hover:bg-[#D4E4FF] text-[#2E2E2E]'}`}
-                >
-                  <span className="text-[18px] md:text-[21px] font-bold leading-tight" style={{ fontFamily: 'var(--font-satoshi), Satoshi, sans-serif' }}>
+                <summary className="flex min-h-[68px] cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-3 text-[#0A2540] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1F5EFF]/30 sm:px-7 [&::-webkit-details-marker]:hidden">
+                  <span className="text-[17px] font-bold leading-snug md:text-xl">
                     {faq.question}
                   </span>
-                  <span className={`flex-shrink-0 transition-transform duration-300 ${openIndex === index ? 'rotate-90' : ''}`}>
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M9 5L16 12L9 19" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </span>
-                </button>
-
-                <AnimatePresence>
-                  {openIndex === index && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: "easeInOut" }}
-                    >
-                      <div className="px-8 py-4 text-[#4A4A4A] text-[17px] leading-relaxed bg-white/50 backdrop-blur-sm rounded-b-[15px] -mt-1 border-x border-b border-[#C7D9FF]">
-                        {faq.answer}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
+                  <svg className="shrink-0 text-[#1F5EFF] transition-transform duration-150 group-open:rotate-90" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M9 5L16 12L9 19" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </summary>
+                <div className="px-5 pb-5 text-[16px] leading-relaxed text-[#0A2540]/80 sm:px-7 md:text-[17px]">
+                  {faq.answer}
+                </div>
+              </details>
             ))}
           </div>
 

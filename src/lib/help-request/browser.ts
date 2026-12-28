@@ -55,6 +55,7 @@ export function savedRequest(): SavedRequest | null {
 export function forgetRequest() {
   try {
     local()?.removeItem(REQUEST_SLOT);
+    announceRequestChange();
   } catch {
     // nothing to forget
   }
@@ -66,6 +67,31 @@ export function savedLanguage(): Language {
 
 export function saveLanguage(language: Language) {
   write(local(), LANGUAGE_SLOT, language);
+}
+
+/**
+ * Lets a page know, without a reload, whether this browser holds a request (for useSyncExternalStore).
+ * Other tabs fire "storage"; this tab is told by `announceRequestChange`.
+ */
+const REQUEST_EVENT = "sl-help-request-change";
+
+export function watchSavedRequest(onChange: () => void): () => void {
+  window.addEventListener("storage", onChange);
+  window.addEventListener(REQUEST_EVENT, onChange);
+  return () => {
+    window.removeEventListener("storage", onChange);
+    window.removeEventListener(REQUEST_EVENT, onChange);
+  };
+}
+
+export const hasSavedRequest = (): boolean => savedRequest() !== null;
+
+function announceRequestChange() {
+  try {
+    window.dispatchEvent(new Event(REQUEST_EVENT));
+  } catch {
+    // Only a hint for the page; never worth failing for.
+  }
 }
 
 /** 32 random bytes as text: the secret key for one request. */
@@ -166,6 +192,8 @@ export interface BasicDetails {
   need?: Need;
   consent: { agreed: true; version: string; text: string };
   recaptchaToken: string;
+  /** Which form sent this: "get_help" (the default), "home_hero", "page_funnel" and so on. Letters, digits and _ only. */
+  origin?: string;
 }
 
 /** Saves the basic details. The browser keeps the id and the key only after the server says "saved". */
@@ -175,10 +203,11 @@ export async function sendBasicDetails(details: BasicDetails): Promise<CallResul
   const result = await call<{ id: string; request: PublicRequest; isNew: boolean }>("/api/help-request", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ ...details, ...entry(), key, origin: "get_help" }),
+    body: JSON.stringify({ ...details, ...entry(), key, origin: details.origin || "get_help" }),
   });
   if (!result.ok) return result;
   write(local(), REQUEST_SLOT, { id: result.value.id, key });
+  announceRequestChange();
   return { ok: true, value: { request: result.value.request, isNew: result.value.isNew } };
 }
 
@@ -205,10 +234,10 @@ type Tags = Window & { gtag?: (...args: unknown[]) => void; fbq?: (...args: unkn
  * Tells Google and Facebook "one lead", with no name, number or answers. Call it only after the server
  * has said the request is saved, and only for a new request.
  */
-export function countLead() {
+export function countLead(form = "get_help") {
   try {
     const w = window as Tags;
-    w.gtag?.("event", "generate_lead", { form: "get_help" });
+    w.gtag?.("event", "generate_lead", { form });
     w.fbq?.("track", "Lead");
   } catch {
     // An ad tag that fails must never break the form.

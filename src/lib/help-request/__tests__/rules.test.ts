@@ -3,7 +3,7 @@
  *
  * The site has no test runner, so run them with Node's own:
  *   npx tsc src/lib/help-request/__tests__/rules.test.ts --outDir /tmp/help-request-tests \
- *     --module commonjs --target es2022 --strict --skipLibCheck --types node
+ *     --module commonjs --target es2022 --strict --skipLibCheck --types node --esModuleInterop
  *   node --test /tmp/help-request-tests/__tests__/rules.test.js
  */
 

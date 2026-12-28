@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import SettlementLetters from "@/components/SettlementLetters";
-import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
 import ProcessSection from "@/components/ProcessSection";
 import Services from "@/components/Services";
 import BankGrid from "@/components/BankGrid";
 import FAQ from "@/components/FAQ";
-import ContactForm from "@/components/ContactForm";
-import GetHelpBanner from "@/components/help/GetHelpBanner";
+import HelpStarter from "@/components/help/HelpStarter";
+import StickyHelpBar from "@/components/help/StickyHelpBar";
 import AppDownloadBanner from "@/components/AppDownloadBanner";
 
 export const metadata: Metadata = {
@@ -45,33 +44,45 @@ const homeJsonLd = {
   "publisher": { "@id": "https://www.settleloans.in/#organization" }
 };
 
+/*
+ * Home (owner, 2026-12-28 redesign). One way to ask for help on the whole page: the start of the help form,
+ * in the hero and again at the end. Both save the same request that /get-help saves and then open it.
+ * Order: hero + form, settlement letters, process, services, banks, FAQ, form again, Android app.
+ */
 export default function Home() {
   return (
-    <main className="min-h-screen relative overflow-hidden bg-[var(--background)] selection:bg-[var(--color-primary)] selection:text-white">
+    <main className="min-h-screen bg-white selection:bg-[#1F5EFF] selection:text-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
-      
-      {/* Premium Background Effects - Removed for Monochrome Theme */}
-      <div className="absolute inset-0 z-0">
-         {/* Clean White Background */}
-      </div>
 
-      <div className="relative z-10">
+      <div data-help-start="">
         <Hero />
-        {/* Link to the new picture help form (owner, 2026-12-23). Nothing else on this page changed. */}
-        <GetHelpBanner />
-        <SettlementLetters />
-        <LoanSettlementAssessmentFunnel variant="full" />
-        <ProcessSection />
-        <Services />
-        <BankGrid />
-        <FAQ/>
-        {/* Link to the Android app on Google Play (owner, 2026-12-26). Nothing else on this page changed. */}
-        <AppDownloadBanner place="home" />
-
-        <ContactForm />
-
-       
       </div>
+      <SettlementLetters />
+      <ProcessSection />
+      <Services />
+      <BankGrid />
+      <FAQ />
+
+      <section className="cv-auto bg-[#2E2E2E] px-4 py-14 sm:px-6 md:py-20 lg:px-8" aria-label="Get free help">
+        <div className="mx-auto grid w-full max-w-5xl items-center gap-8 lg:grid-cols-2 lg:gap-16">
+          <div className="flex flex-col gap-4 text-center lg:text-left">
+            <p className="text-[30px] font-black leading-[1.1] text-[#F2F2F2] sm:text-4xl lg:text-5xl">Tell us your problem in a minute</p>
+            <p className="text-[17px] leading-relaxed text-[#DEDEDE] md:text-xl">
+              Tap a few pictures. No sign-in and no SMS code. We never ask for PAN, Aadhaar or a bank OTP.
+            </p>
+          </div>
+          <div data-help-start="" className="mx-auto w-full max-w-[460px] lg:mx-0 lg:justify-self-end">
+            <HelpStarter origin="home_bottom" askNeed />
+          </div>
+        </div>
+      </section>
+
+      {/* Link to the Android app on Google Play (owner, 2026-12-26). */}
+      <div className="bg-white pt-14 md:pt-20">
+        <AppDownloadBanner place="home" />
+      </div>
+
+      <StickyHelpBar />
     </main>
   );
 }

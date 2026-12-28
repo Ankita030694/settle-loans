@@ -125,7 +125,10 @@ export default function HelpForm() {
   // What this browser remembers: the language, and a request from an earlier visit.
   useEffect(() => {
     let live = true;
-    const wanted = new URLSearchParams(window.location.search).get("step");
+    const query = new URLSearchParams(window.location.search);
+    const wanted = query.get("step");
+    // Sent here by a starter block on another page (HelpStarter), right after it saved the details.
+    const fromStarter = query.get("saved") === "1";
     const remembered = savedRequest();
     // Reading the browser's storage has to wait until the page is on screen.
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -142,7 +145,10 @@ export default function HelpForm() {
       setLoans(found.value.answers.loans || []);
       setHappening(found.value.answers.happening || []);
       if (wanted === "contact" && !found.value.notForUs) setStep("contact");
-      else if (wanted === "continue") setStep(stepAfter(found.value));
+      else if (wanted === "continue") {
+        setJustSaved(fromStarter);
+        setStep(stepAfter(found.value));
+      }
       else setEarlier(found.value);
     });
     return () => { live = false; };

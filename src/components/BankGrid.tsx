@@ -1,5 +1,11 @@
 import Link from "next/link";
-import Image from "next/image";
+import { ArrowRight } from "lucide-react";
+
+/*
+ * Home "banks" block (owner, 2026-12-28 redesign): a compact logo grid, two per row on phones, in place of
+ * twelve tall cards (4,525 px on a phone). Same banks and same links. The one-line description is shown
+ * from tablet width up. Brand blue and navy in place of the old dark blue and red.
+ */
 
 const banks = [
   {
@@ -79,62 +85,52 @@ const banks = [
 
 export default function BankGrid() {
   return (
-    <section className="py-24 px-4 md:px-8 lg:px-16 bg-[#f8faff] relative overflow-hidden">
-      <div className="max-w-7xl mx-auto relative z-10">
-        <div className="text-center mb-16">
-          <span className="inline-block py-1 px-4 rounded-full bg-[#004c94]/10 text-[#004c94] text-xs font-bold mb-4 tracking-widest uppercase">
+    <section className="cv-auto bg-white px-4 py-14 sm:px-6 md:py-20 lg:px-8">
+      <div className="mx-auto max-w-7xl">
+        <div className="mx-auto mb-10 max-w-3xl text-center md:mb-14">
+          <span className="mb-4 inline-block rounded-full bg-[#E3EDFF] px-4 py-1 text-xs font-bold uppercase tracking-widest text-[#1F5EFF]">
             Bank Wise Settlement
           </span>
-          <h3 className="text-4xl md:text-5xl font-black text-[#1a202c] mb-6 leading-tight">
+          <h3 className="mb-4 text-[30px] font-black leading-tight text-[#0A2540] sm:text-4xl md:text-5xl">
             Select Your Bank For <br className="hidden md:block" /> Specialized Settlement
           </h3>
-          <p className="text-lg text-[#4a5568] max-w-2xl mx-auto">
+          <p className="text-[17px] leading-relaxed text-[#0A2540]/75">
             Each bank has unique settlement policies and OTS frameworks. Select your bank below to learn the exact step-by-step process we use to settle their debts.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {banks.map((bank, i) => (
-            <Link 
-              key={i} 
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
+          {banks.map((bank) => (
+            <Link
+              key={bank.link}
               href={bank.link}
-              className="group bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:border-[#004c94]/20 transition-all duration-500 flex flex-col items-center text-center relative overflow-hidden"
+              className="group flex flex-col items-center rounded-2xl border border-[#C7D9FF] bg-white p-3 text-center transition-colors duration-150 hover:border-[#1F5EFF] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#1F5EFF]/30 sm:p-6"
             >
-              <div className="absolute top-0 right-0 w-24 h-24 bg-[#004c94]/5 rounded-bl-full transform translate-x-8 -translate-y-8 group-hover:translate-x-4 group-hover:-translate-y-4 transition-transform duration-500"></div>
-              
-              <div className="h-16 w-full flex items-center justify-center mb-8 transition-all duration-500 transform group-hover:scale-110">
-                <img 
-                  src={bank.logo} 
-                  alt={bank.name} 
+              <span className="mb-3 flex h-12 w-full items-center justify-center sm:mb-4">
+                <img
+                  src={bank.logo}
+                  alt={bank.name}
                   width={200}
                   height={48}
                   loading="lazy"
                   decoding="async"
-                  className="max-h-12 max-w-[200px] object-contain"
+                  className="max-h-10 max-w-[130px] object-contain sm:max-h-12 sm:max-w-[170px]"
                 />
-              </div>
-              
-              <h3 className="text-xl font-bold text-[#1a202c] mb-4 group-hover:text-[#004c94] transition-colors">{bank.name}</h3>
-              <p className="text-sm text-[#4a5568] leading-relaxed mb-6">
-                {bank.description}
-              </p>
-              
-              <div className="mt-auto flex items-center text-[#ed232a] font-bold text-sm tracking-wide">
+              </span>
+              <h3 className="text-[15px] font-bold leading-snug text-[#0A2540] sm:text-lg">{bank.name}</h3>
+              <p className="mt-2 hidden text-sm leading-relaxed text-[#0A2540]/70 md:block">{bank.description}</p>
+              <span className="mt-auto flex items-center gap-1 whitespace-nowrap pt-3 text-xs font-bold text-[#1F5EFF] sm:text-sm">
                 View Settlement Guide
-                <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </div>
+                <ArrowRight className="hidden h-4 w-4 shrink-0 sm:block" aria-hidden="true" />
+              </span>
             </Link>
           ))}
         </div>
-        
-        <div className="mt-16 text-center">
-          <p className="text-[#718096] text-sm font-medium">
-            Don't see your bank? We settle loans for almost all major Indian banks and NBFCs. 
-            <Link href="/contact" className="ml-2 text-[#ed232a] hover:underline font-bold">Inquire More →</Link>
-          </p>
-        </div>
+
+        <p className="mt-10 text-center text-sm font-medium text-[#0A2540]/70">
+          Don&apos;t see your bank? We settle loans for almost all major Indian banks and NBFCs.
+          <Link href="/contact" className="ml-2 font-bold text-[#1F5EFF] hover:underline">Inquire More →</Link>
+        </p>
       </div>
     </section>
   );

@@ -1,25 +1,20 @@
 "use client";
 
-import React, { useState, useEffect, useId } from 'react';
-import { 
-  ArrowRight, 
-  ArrowLeft, 
-  CheckCircle2, 
-  AlertTriangle, 
-  Loader2,
-  ShieldCheck
-} from 'lucide-react';
-import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
+import React, { useState, useEffect } from 'react';
+import { ArrowRight, ArrowLeft, ShieldCheck } from 'lucide-react';
 import {
-  ContactDetails,
-  sanitizeIndianPhoneNumber,
-  isValidIndianPhone,
-  validateEmail,
   getFunnelStorageKey,
   loadFunnelDraft,
   saveFunnelDraft,
   clearFunnelDraft
 } from '@/lib/lead-funnel-utils';
+import HelpStarter from '@/components/help/HelpStarter';
+import type { AmountBand, HelpAnswers, LoanKind } from '@/lib/help-request/options';
+
+/*
+ * Step 3 is the start of the help form (owner, 2026-12-28: every form starts a Get Help request).
+ * The two answers tapped here are added to that request, so /get-help opens at the next question.
+ */
 
 interface LoanSettlementAssessmentFunnelProps {
   className?: string;
@@ -35,6 +30,21 @@ const LOAN_TYPE_OPTIONS = [
   { id: 'business_loan', label: 'Business Loan' }
 ];
 
+/** The same answers in the help form's own words (src/lib/help-request/options.ts). */
+const HELP_LOANS: Record<string, LoanKind[]> = {
+  personal_loan: ['loan'],
+  credit_card: ['card'],
+  payday_loans: ['app'],
+  multiple_loans: ['card', 'loan'],
+  business_loan: ['shop']
+};
+const HELP_AMOUNT: Record<string, AmountBand> = {
+  '3_to_15_lakh': '3_15',
+  '15_to_30_lakh': '15_30',
+  '30_to_50_lakh': '30_50',
+  'above_50_lakh': 'over_50'
+};
+
 // Question 2 Options: Simple radio options for debt bracket
 const DEBT_AMOUNT_OPTIONS = [
   { id: '3_to_15_lakh', label: '₹3 Lakhs to ₹15 Lakhs' },
@@ -47,31 +57,14 @@ export default function LoanSettlementAssessmentFunnel({
   className = '',
   variant = 'inline'
 }: LoanSettlementAssessmentFunnelProps) {
-  const phoneInputId = useId();
-  const nameInputId = useId();
-  const emailInputId = useId();
-
-  const { executeRecaptcha } = useGoogleReCaptcha();
   const storageKey = getFunnelStorageKey('home_settlement_funnel');
 
-  // Step 1 (Loan Type), Step 2 (Loan Amount), Step 3 (Contact Info), Step 4 (Success)
+  // Step 1 (Loan Type), Step 2 (Loan Amount), Step 3 (first name and mobile number: the help form's start)
   const [currentStep, setCurrentStep] = useState<number>(1);
 
   // Selected MCQ state
   const [selectedLoanType, setSelectedLoanType] = useState<string>('');
   const [selectedDebtAmount, setSelectedDebtAmount] = useState<string>('');
-
-  // Contact Info state
-  const [contact, setContact] = useState<ContactDetails>({
-    fullName: '',
-    phone: '',
-    email: '',
-    state: ''
-  });
-
-  const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
-  const [submitError, setSubmitError] = useState<string>('');
-  const [isSuccess, setIsSuccess] = useState<boolean>(false);
 
   // Helper to ensure global popup does not interrupt while interacting
   const markInteraction = () => {
@@ -128,127 +121,12 @@ export default function LoanSettlementAssessmentFunnel({
     setCurrentStep(3);
   };
 
-  // Step 3: Phone input with mobile autofill sanitizer
-  const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const cleaned = sanitizeIndianPhoneNumber(e.target.value);
-    setContact(prev => ({ ...prev, phone: cleaned }));
-  };
-
-  // Step 3: Full Name input
-  const handleNameChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const cleanName = e.target.value.replace(/[^a-zA-Z\s]/g, '');
-    setContact(prev => ({ ...prev, fullName: cleanName }));
-  };
-
-  // Final Form Submission
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitError('');
-
-    if (!contact.fullName.trim()) {
-      setSubmitError('Please enter your full name.');
-      return;
-    }
-
-    const cleanPhone = sanitizeIndianPhoneNumber(contact.phone);
-    if (!isValidIndianPhone(cleanPhone)) {
-      setSubmitError('Please enter a valid 10-digit mobile number.');
-      return;
-    }
-
-    if (!contact.email.trim() || !validateEmail(contact.email)) {
-      setSubmitError('Please enter a valid email address.');
-      return;
-    }
-
-    setIsSubmitting(true);
-
-    try {
-      let recaptchaToken = '';
-      if (executeRecaptcha) {
-        recaptchaToken = await executeRecaptcha('loan_settlement_funnel_submit');
-      }
-
-      // Bundled message string for zero backend schema changes
-      const bundledMessage = `[Loan Settlement Assessment] Loan Type: ${selectedLoanType || 'Loan Settlement'} | Total Debt Amount: ${selectedDebtAmount || 'Not specified'}`;
-
-      let utmParameters = {
-        utm_source: '',
-        utm_medium: '',
-        utm_campaign: '',
-        utm_term: '',
-        utm_content: ''
-      };
-
-      if (typeof window !== 'undefined') {
-        const searchParams = new URLSearchParams(window.location.search);
-        utmParameters = {
-          utm_source: searchParams.get('utm_source') || '',
-          utm_medium: searchParams.get('utm_medium') || '',
-          utm_campaign: searchParams.get('utm_campaign') || '',
-          utm_term: searchParams.get('utm_term') || '',
-          utm_content: searchParams.get('utm_content') || ''
-        };
-      }
-
-      const isCard = selectedLoanType.toLowerCase().includes('card');
-      const isPersonal = selectedLoanType.toLowerCase().includes('personal');
-
-      const payload = {
-        fullName: contact.fullName.trim(),
-        phone: cleanPhone,
-        mobile: cleanPhone,
-        email: contact.email.trim(),
-        state: contact.state,
-        message: bundledMessage,
-        queries: bundledMessage,
-        legalNotice: '',
-        recoveryPressure: '',
-        totalPersonalLoanDues: isPersonal ? selectedDebtAmount : '',
-        totalCreditCardDues: isCard ? selectedDebtAmount : '',
-        monthlyIncome: '',
-        setupFee: '',
-        fullUrl: typeof window !== 'undefined' ? window.location.href : 'https://www.settleloans.in',
-        utmParameters,
-        recaptchaToken
-      };
-
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-
-      const data = await res.json();
-
-      if (!res.ok || !data.success) {
-        setSubmitError(data.error || 'Failed to submit. Please try again.');
-        setIsSubmitting(false);
-        return;
-      }
-
-      // Cleanup local draft and set session flags
-      clearFunnelDraft(storageKey);
-      if (typeof window !== 'undefined') {
-        localStorage.setItem('formSubmitted', 'true');
-        sessionStorage.setItem('formSubmitted', 'true');
-        sessionStorage.setItem('sl_lead_modal_dismissed', 'true');
-        localStorage.setItem(`lastSubmission_${cleanPhone}`, Date.now().toString());
-      }
-
-      setIsSuccess(true);
-      setIsSubmitting(false);
-
-      setTimeout(() => {
-        window.location.href = '/thank-you';
-      }, 1500);
-
-    } catch (err: any) {
-      console.error('Submission failed', err);
-      setSubmitError(err.message || 'Something went wrong. Please try again.');
-      setIsSubmitting(false);
-    }
-  };
+  // What the help form already knows once step 3 is sent.
+  const loanId = LOAN_TYPE_OPTIONS.find((o) => o.label === selectedLoanType)?.id || '';
+  const amountId = DEBT_AMOUNT_OPTIONS.find((o) => o.label === selectedDebtAmount)?.id || '';
+  const helpAnswers: HelpAnswers = {};
+  if (HELP_LOANS[loanId]) helpAnswers.loans = HELP_LOANS[loanId];
+  if (HELP_AMOUNT[amountId]) helpAnswers.amount = HELP_AMOUNT[amountId];
 
   return (
     <section 
@@ -297,7 +175,7 @@ export default function LoanSettlementAssessmentFunnel({
           </div>
 
           {/* QUESTION 1: MCQ with clean Radio Buttons */}
-          {currentStep === 1 && !isSuccess && (
+          {currentStep === 1 && (
             <div className="space-y-4 animate-in fade-in duration-200">
               <h3 className="text-lg sm:text-xl font-bold text-slate-900 mb-4">
                 1. What type of loan do you want to settle?
@@ -355,7 +233,7 @@ export default function LoanSettlementAssessmentFunnel({
           )}
 
           {/* QUESTION 2: MCQ with clean Radio Buttons */}
-          {currentStep === 2 && !isSuccess && (
+          {currentStep === 2 && (
             <div className="space-y-4 animate-in fade-in duration-200">
               <div className="flex items-center justify-between mb-2">
                 <h3 className="text-lg sm:text-xl font-bold text-slate-900">
@@ -433,10 +311,9 @@ export default function LoanSettlementAssessmentFunnel({
             </div>
           )}
 
-          {/* STEP 3: Autofillable Contact Fields (Mobile Friendly) */}
-          {currentStep === 3 && !isSuccess && (
-            <form onSubmit={handleSubmit} className="space-y-4 animate-in fade-in duration-200">
-              
+          {/* STEP 3: first name and mobile number. Saves a help request, then opens /get-help. */}
+          {currentStep === 3 && (
+            <div className="space-y-4 animate-in fade-in duration-200">
               <div className="bg-slate-50 border border-slate-200 p-3 rounded-xl text-xs flex items-center justify-between text-slate-600 mb-2">
                 <div className="truncate pr-2">
                   <span className="font-bold text-slate-900">{selectedLoanType}</span>
@@ -452,141 +329,23 @@ export default function LoanSettlementAssessmentFunnel({
                 </button>
               </div>
 
-              {submitError && (
-                <div className="p-3 bg-red-50 border border-red-200 rounded-xl text-xs sm:text-sm text-red-700 flex items-center gap-2">
-                  <AlertTriangle className="w-4 h-4 text-red-600 shrink-0" />
-                  <span>{submitError}</span>
-                </div>
-              )}
+              <HelpStarter
+                bare
+                origin="page_funnel"
+                need={loanId === 'credit_card' ? 'card' : 'loan'}
+                answers={helpAnswers}
+                button="Get Settlement Plan"
+                onSaved={() => clearFunnelDraft(storageKey)}
+              />
 
-              {/* Full Name */}
-              <div>
-                <label htmlFor={nameInputId} className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                  Full Name <span className="text-red-500">*</span>
-                </label>
-                <input
-                  id={nameInputId}
-                  name="fullName"
-                  type="text"
-                  required
-                  autoComplete="name"
-                  placeholder="Enter your name"
-                  value={contact.fullName}
-                  onChange={handleNameChange}
-                  className="w-full bg-white border border-slate-300 rounded-xl py-3 px-4 text-slate-900 placeholder:text-slate-400 text-base focus:outline-none focus:border-[#1F5EFF] focus:ring-2 focus:ring-[#1F5EFF]/20 transition-all"
-                />
-              </div>
-
-              {/* Phone with Autofill Sanitizer */}
-              <div>
-                <div className="flex items-center justify-between mb-1.5">
-                  <label htmlFor={phoneInputId} className="block text-xs font-bold text-slate-700 uppercase tracking-wider">
-                    Mobile Number <span className="text-red-500">*</span>
-                  </label>
-                  <span className="text-[11px] font-semibold text-slate-400">
-                    {contact.phone.length}/10 digits
-                  </span>
-                </div>
-
-                <div className="relative flex items-center">
-                  <div className="absolute left-3.5 flex items-center gap-1.5 pointer-events-none select-none text-slate-700 font-bold text-sm">
-                    <span className="text-base" role="img" aria-label="India Flag">🇮🇳</span>
-                    <span>+91</span>
-                    <span className="text-slate-300 font-normal">|</span>
-                  </div>
-
-                  <input
-                    id={phoneInputId}
-                    name="phone"
-                    type="tel"
-                    inputMode="tel"
-                    autoComplete="tel"
-                    pattern="[0-9]{10}"
-                    required
-                    placeholder="98765 43210"
-                    value={contact.phone}
-                    onChange={handlePhoneChange}
-                    className="w-full bg-white border border-slate-300 rounded-xl py-3 pl-20 pr-10 text-slate-900 placeholder:text-slate-400 text-base font-medium tracking-wide focus:outline-none focus:border-[#1F5EFF] focus:ring-2 focus:ring-[#1F5EFF]/20 transition-all"
-                  />
-
-                  {isValidIndianPhone(contact.phone) && (
-                    <CheckCircle2 className="absolute right-3.5 w-5 h-5 text-emerald-600 pointer-events-none" />
-                  )}
-                </div>
-              </div>
-
-              {/* Email Address */}
-              <div>
-                <label htmlFor={emailInputId} className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">
-                  Email Address <span className="text-red-500">*</span>
-                </label>
-                <input
-                  id={emailInputId}
-                  name="email"
-                  type="email"
-                  inputMode="email"
-                  autoComplete="email"
-                  required
-                  placeholder="name@example.com"
-                  value={contact.email}
-                  onChange={(e) => setContact(prev => ({ ...prev, email: e.target.value }))}
-                  className="w-full bg-white border border-slate-300 rounded-xl py-3 px-4 text-slate-900 placeholder:text-slate-400 text-base focus:outline-none focus:border-[#1F5EFF] focus:ring-2 focus:ring-[#1F5EFF]/20 transition-all"
-                />
-              </div>
-
-              {/* Confidentiality Notice */}
-              <div className="text-[11px] text-slate-500 leading-normal pt-1">
-                🔒 100% Confidential. Your details are never shared with recovery agents or banks.
-              </div>
-
-              {/* Buttons */}
-              <div className="flex items-center gap-3 pt-3">
-                <button
-                  type="button"
-                  disabled={isSubmitting}
-                  onClick={() => setCurrentStep(2)}
-                  className="inline-flex items-center gap-1.5 text-slate-600 hover:text-slate-900 font-bold text-sm py-3 px-4 rounded-xl border border-slate-200 hover:border-slate-300 transition-colors cursor-pointer"
-                >
-                  <ArrowLeft className="w-4 h-4" />
-                  <span>Back</span>
-                </button>
-
-                <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="flex-1 inline-flex items-center justify-center gap-2 bg-[#1F5EFF] hover:bg-[#1648CC] disabled:bg-slate-400 text-white font-bold py-3.5 px-6 rounded-xl text-base shadow-md hover:shadow-lg active:scale-[0.98] transition-all cursor-pointer"
-                >
-                  {isSubmitting ? (
-                    <>
-                      <Loader2 className="w-5 h-5 animate-spin" />
-                      <span>Submitting...</span>
-                    </>
-                  ) : (
-                    <>
-                      <span>Get Settlement Plan</span>
-                      <ArrowRight className="w-4 h-4" />
-                    </>
-                  )}
-                </button>
-              </div>
-            </form>
-          )}
-
-          {/* Success State */}
-          {isSuccess && (
-            <div className="py-8 text-center animate-in zoom-in-95 duration-300">
-              <div className="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-3">
-                <CheckCircle2 className="w-8 h-8" />
-              </div>
-              <h3 className="text-xl font-black text-slate-900 mb-1">
-                Assessment Submitted!
-              </h3>
-              <p className="text-sm text-slate-600 max-w-sm mx-auto mb-4">
-                Thank you, {contact.fullName}. We have received your settlement details and will review your case shortly.
-              </p>
-              <div className="text-xs text-slate-400 font-medium">
-                Redirecting you...
-              </div>
+              <button
+                type="button"
+                onClick={() => setCurrentStep(2)}
+                className="inline-flex items-center gap-1.5 text-slate-600 hover:text-slate-900 font-bold text-sm py-2.5 px-4 rounded-xl border border-slate-200 hover:border-slate-300 transition-colors cursor-pointer"
+              >
+                <ArrowLeft className="w-4 h-4" />
+                <span>Back</span>
+              </button>
             </div>
           )}
 
