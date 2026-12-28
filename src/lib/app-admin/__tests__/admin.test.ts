@@ -159,13 +159,12 @@ test("send now: saved one time as \"sending\", for Firebase to send", async () =
   await assert.rejects(cancelMessage(store, id(1), NOON), refused(409, "MESSAGE_IS_GONE"));
 });
 
-test("send now is not possible at night", async () => {
+test("send now is possible at any hour, also at night", async () => {
   const { store } = await clients(RAHUL);
-  for (const night of [ist(26, 19), ist(26, 23), ist(27, 8, 59)]) {
-    await assert.rejects(createMessage(store, id(1), checkMessage(TO_ALL, night), ADMIN, night), refused(409, "NIGHT_TIME"));
+  for (const [n, at] of [ist(26, 19), ist(26, 23, 59), ist(27, 0), ist(27, 3), ist(27, 8, 59), ist(27, 9)].entries()) {
+    const m = await createMessage(store, id(n), checkMessage(TO_ALL, at), ADMIN, at);
+    assert.deepEqual([m.status, m.sendAt], ["sending", at.toISOString()]);
   }
-  assert.equal(store.messages.size, 0);
-  assert.equal((await createMessage(store, id(1), checkMessage(TO_ALL, ist(27, 9)), ADMIN, ist(27, 9))).status, "sending");
 });
 
 test("schedule: waits, can be changed and cancelled, and the next one to go is first", async () => {
@@ -207,6 +206,40 @@ test("a client who has no open request in the app cannot be chosen", async () =>
   typed(1, { platform: "web" });
   await assert.rejects(to(ids[1]), refused(404, "CLIENT_NOT_FOUND"));
   assert.equal(store.messages.size, 0);
+});
+
+test("some clients: each one time, with their names, and still right in the app that knows only one client", async () => {
+  const { app, store, ids } = await clients(RAHUL, MEENA, { name: "Suresh", phone: "9876543213", key: key("d") });
+  const input = (more: object) => checkMessage({ ...TO_ALL, to: "some", ...more }, NOON);
+  const all = ids.map((caseId) => ({ id: caseId, name: app.cases.get(caseId)!.name }));
+  const m = await createMessage(store, id(1), input({ caseIds: [...ids, ids[0]] }), ADMIN, NOON);
+  assert.deepEqual([m.to, m.clients, m.caseId, m.clientName], ["some", all, ids[0], "Rahul and 2 more"]);
+  const saved = store.messages.get(id(1))!;
+  assert.deepEqual([saved.to, saved.caseId, saved.clients, saved.status], ["some", null, all, "sending"]);
+
+  // One chosen client is the same as before. Changing the message forgets who was chosen first.
+  const later = { sendAt: ist(28, 11).toISOString() };
+  await createMessage(store, id(2), input({ caseIds: ids, ...later }), ADMIN, NOON);
+  const one = await changeMessage(store, id(2), input({ caseIds: [ids[1]], ...later }), NOON);
+  assert.deepEqual([one.to, one.caseId, one.clientName, one.clients], ["one", ids[1], "Meena", [all[1]]]);
+  assert.deepEqual([store.messages.get(id(2))!.caseId, store.messages.get(id(2))!.clients], [ids[1], []]);
+  const everyone = await changeMessage(store, id(2), checkMessage({ ...TO_ALL, ...later }, NOON), NOON);
+  assert.deepEqual([everyone.to, everyone.caseId, everyone.clientName, everyone.clients], ["all", null, "", []]);
+
+  // Saved before 28 Dec 2026, without `clients`.
+  const { clients: _none, ...old } = { ...store.messages.get(id(2))!, to: "one" as const, caseId: ids[0], clientName: "Rahul" };
+  store.messages.set(id(3), old);
+  assert.deepEqual((await readMessage(store, id(3))).clients, [all[0]]);
+
+  // One of them has cancelled: the admin is told who, and nothing is saved.
+  await changeRequest(app, ids[1], key("b"), checkPatch({ status: "withdrawn" }), { now: NOON, newCode: () => "1111" });
+  await assert.rejects(createMessage(store, id(4), input({ caseIds: ids }), ADMIN, NOON), { message: "Meena has no open request. Please remove this client." });
+  await assert.rejects(createMessage(store, id(4), input({ caseIds: [ids[0], "trial999999999999999"] }), ADMIN, NOON), refused(404, "CLIENT_NOT_FOUND"));
+  assert.equal(store.messages.has(id(4)), false);
+
+  const many = (n: number) => Array.from({ length: n }, (_, i) => `trial${String(i).padStart(15, "0")}`);
+  assert.equal(input({ caseIds: many(100) }).caseIds.length, 100);
+  for (const caseIds of [undefined, [], "x", ids[0], [5], [ids[0], "../x"], [ids[0], null], many(101)]) assert.throws(() => input({ caseIds }), refused(400), JSON.stringify(caseIds));
 });
 
 test("wrong messages are refused", () => {

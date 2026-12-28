@@ -1,6 +1,7 @@
 /**
  * /api/app/v1/admin/messages/{id}. The app makes the id, so asking twice never sends a message twice.
- * PUT:    a new message, { title, body, to, caseId, sendAt, repeat }. Without `sendAt` it goes now.
+ * PUT:    a new message, { title, body, to, sendAt, repeat }, with `caseId` for one client or `caseIds` for some.
+ *         Without `sendAt` it goes now.
  * PATCH:  changes a message that has not gone yet. The same fields.
  * DELETE: cancels a message that has not gone yet.
  * GET:    one message, to see how many clients got it.

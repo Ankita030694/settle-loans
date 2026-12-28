@@ -1,5 +1,5 @@
 /**
- * The messages the admin writes in the app: "Send now" and "Schedule", for one client or for all clients.
+ * The messages the admin writes in the app: "Send now" and "Schedule", for one client, some clients or all clients.
  *
  * Here they are only checked and saved in `app_messages`. Firebase sends them (folder `firebase_scheduler`,
  * outside this website): "Send now" as soon as it is saved, a scheduled one when its time comes.
@@ -18,13 +18,22 @@ import { safeText } from "../app-request/validate";
 export type MessageStatus = "waiting" | "sending" | "sent" | "cancelled" | "missed";
 export type Repeat = "once" | "week" | "month";
 
+/** A client the admin chose: the request in `app_cases`, and the name at that time. */
+export interface ChosenClient {
+  id: string;
+  name: string;
+}
+
 /** One document in `app_messages`. */
 export interface AdminMessage {
   title: string;
   body: string;
-  to: "one" | "all";
-  /** The client's request in `app_cases`, or null for all clients. */
+  to: "one" | "some" | "all";
+  /** For one client: the request in `app_cases`. */
   caseId: string | null;
+  /** For some clients: all of them. Messages from before 28 Dec 2026 do not have this field. */
+  clients?: ChosenClient[];
+  /** "Rahul", or "Rahul and 2 more". Empty for all clients. */
   clientName: string;
   sendAt: Moment;
   repeat: Repeat;
@@ -63,8 +72,9 @@ export interface MessageStore {
 export interface MessageInput {
   title: string;
   body: string;
-  to: "one" | "all";
-  caseId: string | null;
+  to: "one" | "some" | "all";
+  /** The chosen clients, each one time. Empty for all clients. */
+  caseIds: string[];
   /** Null means now. */
   sendAt: Date | null;
   repeat: Repeat;
@@ -72,12 +82,15 @@ export interface MessageInput {
 
 const TITLE_MAX = 60;
 const BODY_MAX = 160;
+/** Each of them is read from the database when the message is saved. The app has the same number. */
+const CLIENTS_MAX = 100;
+const CASE_ID = /^[A-Za-z0-9]{10,40}$/;
 const YEAR_MS = 366 * 24 * 60 * 60 * 1000;
 const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000;
 /** The scheduler looks every 10 minutes, the last time at 6:50 pm. */
 const STEP_MINUTES = 10;
 const REPEATS: Record<Repeat, true> = { once: true, week: true, month: true };
-const KNOWN = ["title", "body", "to", "caseId", "sendAt", "repeat"];
+const KNOWN = ["title", "body", "to", "caseId", "caseIds", "sendAt", "repeat"];
 
 function refuse(message: string, code = "VALIDATION_ERROR"): never {
   throw new AppError(400, code, message);
@@ -107,27 +120,43 @@ function checkTime(v: unknown, now: Date): Date {
   return at;
 }
 
+/** One client comes as `caseId`, some clients as `caseIds`. */
+function checkClients(b: Record<string, unknown>): string[] {
+  if (b.to === "all") return [];
+  const ids = b.to === "one" ? [b.caseId] : b.caseIds;
+  if (!Array.isArray(ids) || !ids.length || ids.some((id) => typeof id !== "string" || !CASE_ID.test(id))) refuse("Choose a client.");
+  const each = [...new Set(ids as string[])];
+  return each.length > CLIENTS_MAX ? refuse(`You can choose up to ${CLIENTS_MAX} clients.`) : each;
+}
+
 export function checkMessage(body: unknown, now: Date): MessageInput {
   if (!body || typeof body !== "object" || Array.isArray(body)) refuse("The message could not be read.", "INVALID_JSON");
   const b = body as Record<string, unknown>;
   if (Object.keys(b).some((k) => !KNOWN.includes(k))) refuse("There is a field in the message that is not known.");
-  if (b.to !== "one" && b.to !== "all") refuse("Choose one client or all clients.");
-  const caseId = b.to === "one" ? (typeof b.caseId === "string" && /^[A-Za-z0-9]{10,40}$/.test(b.caseId) ? b.caseId : refuse("Choose a client.")) : null;
+  if (b.to !== "one" && b.to !== "some" && b.to !== "all") refuse("Choose who should get it.");
+  const caseIds = checkClients(b);
+  const to = b.to === "some" && caseIds.length === 1 ? "one" : b.to;
   const sendAt = b.sendAt === undefined || b.sendAt === null ? null : checkTime(b.sendAt, now);
   const repeat = b.repeat ?? "once";
   if (typeof repeat !== "string" || !Object.prototype.hasOwnProperty.call(REPEATS, repeat)) refuse("repeat is not one of the choices.");
   if (!sendAt && repeat !== "once") refuse("A message that goes now goes one time.");
-  return { title: words(b.title, TITLE_MAX, "Title"), body: words(b.body, BODY_MAX, "Message"), to: b.to, caseId, sendAt, repeat: repeat as Repeat };
+  return { title: words(b.title, TITLE_MAX, "Title"), body: words(b.body, BODY_MAX, "Message"), to, caseIds, sendAt, repeat: repeat as Repeat };
 }
 
-/** What the app shows. */
+const chosenIn = (m: AdminMessage): ChosenClient[] => (m.clients?.length ? m.clients : m.caseId ? [{ id: m.caseId, name: m.clientName }] : []);
+
+/**
+ * What the app shows. Apps up to 2.0.1 (25) know only `caseId`, and without it they show "All clients".
+ * So with some clients they get the first one, and the name says how many more there are.
+ */
 export const messageForApp = (id: string, m: AdminMessage) => ({
   id,
   title: m.title,
   body: m.body,
   to: m.to,
-  caseId: m.caseId,
+  caseId: chosenIn(m)[0]?.id ?? null,
   clientName: m.clientName,
+  clients: chosenIn(m),
   sendAt: isoOf(m.sendAt),
   repeat: m.repeat,
   status: m.status,
@@ -137,11 +166,22 @@ export const messageForApp = (id: string, m: AdminMessage) => ({
   lastSentAt: isoOf(m.lastSentAt),
 });
 
-async function nameOf(store: MessageStore, input: MessageInput): Promise<string> {
-  if (!input.caseId) return "";
-  const c = await store.readCase(input.caseId);
-  if (!c || !canGet({ id: input.caseId, data: c })) throw new AppError(404, "CLIENT_NOT_FOUND", "This client has no open request.");
-  return c.name;
+/** Who gets it, as it is saved. Every chosen client must have an open request now. */
+async function receivers(store: MessageStore, { to, caseIds }: MessageInput): Promise<Pick<AdminMessage, "to" | "caseId" | "clients" | "clientName">> {
+  const clients = await Promise.all(
+    caseIds.map(async (id) => {
+      const c = await store.readCase(id);
+      if (c && canGet({ id, data: c })) return { id, name: c.name };
+      const who = to === "one" ? "This client" : c?.name || "One of these clients";
+      throw new AppError(404, "CLIENT_NOT_FOUND", `${who} has no open request.${to === "one" ? "" : " Please remove this client."}`);
+    }),
+  );
+  return {
+    to,
+    caseId: to === "one" ? clients[0].id : null,
+    clients: to === "some" ? clients : [],
+    clientName: !clients.length ? "" : to === "one" ? clients[0].name : `${clients[0].name} and ${clients.length - 1} more`,
+  };
 }
 
 const timing = (input: MessageInput, now: Date): Pick<AdminMessage, "sendAt" | "repeat" | "monthDay" | "status" | "startedAt"> => ({
@@ -152,15 +192,15 @@ const timing = (input: MessageInput, now: Date): Pick<AdminMessage, "sendAt" | "
   startedAt: input.sendAt ? null : now,
 });
 
-/** Saves a new message. `id` is made by the app, so a second try after a bad connection never sends it twice. */
+/**
+ * Saves a new message. `id` is made by the app, so a second try after a bad connection never sends it twice.
+ * "Send now" goes at any hour, also at night: the admin decides. Only a scheduled one has its hours (see checkTime).
+ */
 export async function createMessage(store: MessageStore, id: string, input: MessageInput, admin: string, now: Date) {
-  if (!input.sendAt && !isMessageTime(now)) throw new AppError(409, "NIGHT_TIME", "Messages go only from 9 am to 7 pm.");
   const m: AdminMessage = {
     title: input.title,
     body: input.body,
-    to: input.to,
-    caseId: input.caseId,
-    clientName: await nameOf(store, input),
+    ...(await receivers(store, input)),
     ...timing(input, now),
     inBell: 0,
     onPhone: 0,
@@ -187,10 +227,10 @@ function stillOpen(m: AdminMessage | null): AdminMessage {
 
 export async function changeMessage(store: MessageStore, id: string, input: MessageInput, now: Date) {
   if (!input.sendAt) refuse("Choose a day and a time.");
-  const clientName = await nameOf(store, input);
+  const who = await receivers(store, input);
   const m = await store.updateMessage(id, (old) => {
     stillOpen(old);
-    return { title: input.title, body: input.body, to: input.to, caseId: input.caseId, clientName, ...timing(input, now), updatedAt: now };
+    return { title: input.title, body: input.body, ...who, ...timing(input, now), updatedAt: now };
   });
   return messageForApp(id, m);
 }
