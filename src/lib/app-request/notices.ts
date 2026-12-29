@@ -12,7 +12,7 @@
  */
 
 import type { CallSlot } from "../help-request/options";
-import { indianDay, isoOf, readProgress, readStep, toDate, type AppCase, type Moment } from "./record";
+import { indianDay, isoOf, LAST_STEP, readProgress, readStep, toDate, weekOf, type AppCase, type Moment } from "./record";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
@@ -24,8 +24,9 @@ export const FIRST_HOUR = 9;
 export const LAST_HOUR = 19;
 const CALL_DAY_HOUR = 9;
 const ASK_AGAIN_HOUR = 10;
+const WEEK_HOUR = 10;
 
-type Kind = "form" | "caller" | "call_today" | "missed" | "question" | "photos" | "step" | "start" | "admin";
+type Kind = "form" | "caller" | "call_today" | "missed" | "question" | "photos" | "step" | "week" | "start" | "admin";
 
 export interface Notice {
   /** What happened, in one line of text. The same key is never added twice. */
@@ -53,7 +54,7 @@ export interface NoticeForApp {
   /** A picture in the app: assets/art/<art>.png. */
   art: string;
   /** The page a tap opens. */
-  opens: "request";
+  opens: "request" | "week";
   day: string | null;
   title: Both;
   body: Both;
@@ -108,6 +109,14 @@ export function dueNotices(c: AppCase, now: Date): Notice[] {
     const at = atHour(about.day, CALL_DAY_HOUR);
     if (now >= at) due.push({ ...about, key: `call_today:${about.day}`, kind: "call_today", at });
   }
+
+  // "Did recovery agents trouble you this week?": every Monday from the first one after the client said yes, until the
+  // work is finished. Only on the Monday itself, and not to someone who has told us already.
+  const monday = weekOf(now).start;
+  const askAt = atHour(monday, WEEK_HOUR);
+  if (saidYes && step < LAST_STEP && monday === indianDay(now) && now >= askAt && answered < askAt.getTime() && c.lastWeekStart !== monday) {
+    due.push({ ...about, key: `week:${monday}`, kind: "week", at: askAt });
+  }
   return due;
 }
 
@@ -141,7 +150,9 @@ export const lastFormNotice = (c: AppCase): Notice | null => kept(c).find((n) =>
  */
 export function withNew(c: AppCase, fresh: Notice[]): Notice[] {
   let [admin, automatic] = [0, 0];
-  return [...fresh, ...kept(c)].filter((n) => (n.kind === "admin" ? ++admin <= MAX_FROM_ADMIN : ++automatic <= MAX_KEPT));
+  // Last Monday's "this week" is over.
+  const old = fresh.some((n) => n.kind === "week") ? kept(c).filter((n) => n.kind !== "week") : kept(c);
+  return [...fresh, ...old].filter((n) => (n.kind === "admin" ? ++admin <= MAX_FROM_ADMIN : ++automatic <= MAX_KEPT));
 }
 
 const HOURS: Record<CallSlot, Both> = {
@@ -182,7 +193,10 @@ function wordsOf(n: Notice, picture: string | null): Words {
     case "photos":
       return words("papers", ["Please send 2 photos", "Tap to see which ones"], ["कृपया 2 फ़ोटो भेजें", "कौन सी, टैप करके देखें"]);
     case "step":
+      if (n.step === LAST_STEP) return words("closed", ["Congratulations!", "All 6 steps are done"], ["बधाई हो!", "सभी 6 कदम पूरे हुए"]);
       return words("plan", [`You are on step ${n.step} of 6`, "See what comes next"], [`6 में से कदम ${n.step}`, "आगे क्या है, देखें"]);
+    case "week":
+      return words("ask", ["This week's question", "It takes only 1 minute"], ["इस हफ़्ते का सवाल", "सिर्फ़ 1 मिनट लगेगा"]);
     case "admin":
       return words("wa", [n.title ?? "", n.body ?? ""], [n.title ?? "", n.body ?? ""]);
     case "start":
@@ -201,7 +215,7 @@ function asItIsNow(n: Notice, c: AppCase): { notice: Notice; picture: string | n
 
 function forApp(n: Notice, c: AppCase): NoticeForApp {
   const { notice, picture } = asItIsNow(n, c);
-  return { id: n.key, at: isoOf(n.at) ?? "", opens: "request", day: notice.day, ...wordsOf(notice, picture) };
+  return { id: n.key, at: isoOf(n.at) ?? "", opens: n.kind === "week" ? "week" : "request", day: notice.day, ...wordsOf(notice, picture) };
 }
 
 /** The client's list for the bell, newest first. */

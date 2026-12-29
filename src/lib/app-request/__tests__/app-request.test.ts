@@ -386,8 +386,48 @@ test("the bell: each thing that happens is one line, and it is never added twice
   assert.equal((await list(ist(26, 12)))[0], "Please send 2 photos | Tap to see which ones");
   typed({ step: "4" });
   assert.equal((await list(ist(28, 12)))[0], "You are on step 4 of 6 | See what comes next");
-  assert.equal((await list(ist(28, 13))).length, 7);
+  // The 28th is a Monday, so that week's question is there too.
+  assert.equal((await list(ist(28, 13))).length, 8);
   assert.equal((await list(ist(28, 13))).at(-1), FORM_LINE);
+});
+
+test("the bell: every Monday from 10 am the question for this week, only after a yes and until the work is finished", async () => {
+  const { store, id, typed, active, send } = await saved();
+  const WEEK = "This week's question";
+  const NOTHING = { calls: 0, homeVisit: false, notice: false, threat: false, family: false };
+  const weeks = async (now: Date) => (await active(now))!.notices.filter((n) => n.title.en === WEEK);
+  typed({ adviserName: "Neha", stage: "talked" });
+  assert.equal((await weeks(ist(28, 11))).length, 0, "no yes yet");
+  // The yes came on this Monday after 10 am, so the first question is on the next one.
+  await send({ decision: "go_ahead" }, ist(28, 12));
+  assert.equal((await weeks(ist(28, 13))).length, 0);
+  assert.equal((await weeks(ist(35, 9, 59))).length, 0);
+  const first = await weeks(ist(35, 10, 1));
+  assert.deepEqual([first.length, first[0].opens, first[0].at, first[0].body.en], [1, "week", ist(35, 10).toISOString(), "It takes only 1 minute"]);
+  assert.equal((await weeks(ist(37, 12))).length, 1);
+  // A week later the old line goes and the new one comes, so there is never more than one.
+  const second = await weeks(ist(42, 11));
+  assert.deepEqual([second.length, second[0].at], [1, ist(42, 10).toISOString()]);
+
+  // Someone who told us before 10 am is not asked. A Tuesday brings nothing.
+  await saveWeek(store, id, KEY, NOTHING, ist(49, 9));
+  assert.equal((await weeks(ist(49, 11)))[0].at, ist(42, 10).toISOString());
+  assert.equal((await weeks(ist(50, 11)))[0].at, ist(42, 10).toISOString());
+  // All steps are done: nobody is asked any more.
+  typed({ step: 6 });
+  assert.equal((await weeks(ist(56, 11)))[0].at, ist(42, 10).toISOString());
+});
+
+test("the bell: the last step says that all is done, and not that something comes next", async () => {
+  const { typed, active, send } = await saved();
+  typed({ adviserName: "Neha", stage: "talked" });
+  await send({ decision: "go_ahead" }, ist(22, 17));
+  typed({ step: 5 });
+  assert.equal((await active(ist(23, 11)))!.notices[0].title.en, "You are on step 5 of 6");
+  typed({ step: 6 });
+  const [done] = (await active(ist(24, 11)))!.notices;
+  assert.deepEqual([done.title.en, done.body.en, done.title.hi, done.body.hi, done.art, done.opens],
+    ["Congratulations!", "All 6 steps are done", "बधाई हो!", "सभी 6 कदम पूरे हुए", "closed", "request"]);
 });
 
 test("the bell: a call time that is over is not promised, and strange typing does no harm", async () => {
@@ -419,11 +459,12 @@ test("the words never mention a loan, an amount or the code", async () => {
   for (const contactBy of ["call", "whatsapp"]) {
     for (const change of [
       { stage: "assigned" }, { stage: "missed" }, { stage: "talked" }, { stage: "assigned", callDate: "2026-12-22", callSlot: "evening" },
-      { decision: "go_ahead", step: 2 }, { decision: "go_ahead", step: 5 }, { decision: "thinking", askAgainOn: "2026-12-21" },
+      { decision: "go_ahead", step: 2 }, { decision: "go_ahead", step: 5 }, { decision: "go_ahead", step: 6 }, { decision: "thinking", askAgainOn: "2026-12-21" },
     ]) {
       const { typed, active } = await saved();
       typed({ adviserName: "Neha", contactBy, ...change });
-      for (const n of (await active(ist(22, 12)))!.notices) seen.push(n.title.en, n.title.hi, n.body.en, n.body.hi);
+      // A Monday, for the question of the week.
+      for (const n of (await active(ist(28, 12)))!.notices) seen.push(n.title.en, n.title.hi, n.body.en, n.body.hi);
     }
   }
   assert.ok(seen.length >= 50, String(seen.length));

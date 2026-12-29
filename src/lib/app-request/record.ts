@@ -127,6 +127,8 @@ export interface AppCase {
   appAnswerAt?: Moment | null;
   feesSeenAt?: Moment | null;
   feesShown?: string;
+  /** The Monday of the last week the client told us about recovery agents, "YYYY-MM-DD". */
+  lastWeekStart?: string;
   agentTrouble?: string;
   agentTroubleSentAt?: Moment | null;
   withdrawalReason?: string | null;

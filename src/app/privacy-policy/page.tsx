@@ -137,6 +137,17 @@ export default function PrivacyPolicyPage() {
               </ul>
             </section>
 
+            {/* What Meta gets from the Android app. Keep the same as privacy_sheet.dart in the app and Google Play's Data safety form. */}
+            <section className="mb-12">
+              <h2 className="text-2xl md:text-3xl font-black mb-6">Ads and App Installs</h2>
+              <p className="mb-6">
+                Our Android app uses a tool from Meta (Facebook) to count how many people install the app because of our ads. Meta receives your phone&apos;s advertising ID, basic details of the phone and the app, and the fact that you installed or opened the app, or sent the help form.
+              </p>
+              <p className="mb-6">
+                The app never gives Meta your name, mobile number, email, loan details or answers. You can delete or reset the advertising ID in your phone&apos;s settings, under Google &gt; Ads.
+              </p>
+            </section>
+
             {/* Information Security */}
             <section className="mb-12">
               <h2 className="text-2xl md:text-3xl font-black mb-6">Information Security</h2>

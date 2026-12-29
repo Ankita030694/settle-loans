@@ -297,13 +297,13 @@ export async function changeRequest(store: AppStore, id: string, keyHash: string
 /** What recovery agents did this week. Answering again replaces this week's answer. The lead gets it only when asked. */
 export async function saveWeek(store: AppStore, id: string, keyHash: string, answer: WeekAnswer, now: Date) {
   const oldest = oldestWeekShown(now);
+  const week = weekOf(now);
   const { c } = await store.update(id, oldest, (found) => {
     const old = mineOnly(found, keyHash);
     if (old.status !== "received") throw cancelled();
     // This week is new, so what the team was sent before is no longer complete.
-    return { fields: old.agentTroubleSentAt ? { agentTroubleSentAt: null } : {} };
+    return { fields: { lastWeekStart: week.start, ...(old.agentTroubleSentAt ? { agentTroubleSentAt: null } : {}) } };
   });
-  const week = weekOf(now);
   const nothing = !(answer.calls || answer.homeVisit || answer.notice || answer.threat || answer.family);
   await store.saveWeek(id, week.id, { weekStart: week.start, ...answer, nothing, savedAt: now });
   return { caseReview: forApp(id, c, await store.weeks(id, oldest)) };
