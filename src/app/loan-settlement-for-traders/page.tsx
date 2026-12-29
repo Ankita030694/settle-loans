@@ -1,3 +1,4 @@
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
@@ -567,8 +568,8 @@ export default function LoanSettlementForTradersPage() {
                         <Link href="/contact" className="bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl">
                             Start Your Free Case Check
                         </Link>
-                        <a href="tel:+919821219819" className="border-2 border-white/30 text-white font-black py-5 px-12 rounded-2xl hover:bg-white/10 transition-all text-xl">
-                            Call +91 98212 19819
+                        <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="border-2 border-white/30 text-white font-black py-5 px-12 rounded-2xl hover:bg-white/10 transition-all text-xl">
+                            Chat on WhatsApp
                         </a>
                     </div>
                 </div>

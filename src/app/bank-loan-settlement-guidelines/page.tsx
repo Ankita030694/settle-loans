@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: 'Bank Loan Settlement Guidelines & RBI Rules',
@@ -562,8 +563,8 @@ export default function BankLoanSettlementGuidelinesPage() {
                                     <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-5 px-12 rounded-2xl hover:scale-105 transition-all text-xl shadow-xl">
                                         Start Your Free Evaluation
                                     </Link>
-                                    <a href="tel:+919821219819" className="inline-block bg-transparent border-2 border-white text-white font-black py-5 px-12 rounded-2xl hover:bg-white hover:text-[#1F5EFF] transition-all text-xl">
-                                        Speak to an Expert
+                                    <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block bg-transparent border-2 border-white text-white font-black py-5 px-12 rounded-2xl hover:bg-white hover:text-[#1F5EFF] transition-all text-xl">
+                                        Chat on WhatsApp
                                     </a>
                                 </div>
                             </div>

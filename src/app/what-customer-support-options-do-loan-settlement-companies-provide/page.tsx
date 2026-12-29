@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -464,9 +465,9 @@ export default function SupportOptionsPage() {
                   <p className="opacity-90 text-sm leading-snug">Empower your financial future with India's most empathetic and tech-driven support team.</p>
                 </div>
                 <div className="p-8 text-center">
-                    <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg uppercase tracking-widest">
-                        Support Call
-                    </Link>
+                    <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg uppercase tracking-widest">
+                        Chat on WhatsApp
+                    </a>
                 </div>
               </div>
             </div>

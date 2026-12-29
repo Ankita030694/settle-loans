@@ -1,24 +1,30 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Menu, Smartphone, X } from 'lucide-react';
+import { Smartphone } from 'lucide-react';
 import { playStoreUrl } from '@/lib/app-links';
+import { isAppStylePath } from '@/lib/app-style';
+import AppHeader from './app-style/AppHeader';
+import PhoneMenu from './PhoneMenu';
 
 export default function Navbar() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
 
   if (pathname?.startsWith('/admin')) {
     return null;
   }
 
+  // The app-style pages have the app's blue header (owner, 2026-12-29).
+  if (isAppStylePath(pathname)) {
+    return <AppHeader />;
+  }
+
   const navLinks = [
     { name: 'Home', href: '/' },
-    { name: 'Process', href: '/#process' },
-    { name: 'Services', href: '/#services' },
+    { name: 'Process', href: '/how-it-works' },
+    { name: 'Services', href: '/services' },
     { name: 'FAQ', href: '/faqs' },
   ];
 
@@ -105,7 +111,7 @@ export default function Navbar() {
       */}
       <div className="md:hidden px-4 pt-4">
         <div 
-          className="bg-white overflow-hidden transition-all duration-300"
+          className="bg-white"
           style={{
             borderRadius: '15px',
             boxShadow: '0 4px 15px rgba(0, 0, 0, 0.1)'
@@ -113,7 +119,7 @@ export default function Navbar() {
         >
           {/* Main Bar */}
           <div className="flex items-center justify-between px-4 h-16">
-            <Link href="/" className="flex items-center" onClick={() => setIsMenuOpen(false)}>
+            <Link href="/" className="flex items-center">
               <Image 
                 src="/logo/logo.svg" 
                 alt="SettleLoans Logo" 
@@ -124,64 +130,7 @@ export default function Navbar() {
               />
             </Link>
 
-            <button 
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="p-2 text-[#2E2E2E] focus:outline-none"
-              aria-label="Toggle menu"
-            >
-              {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
-            </button>
-          </div>
-
-          {/* Expandable Menu */}
-          <div 
-            className={`transition-all duration-300 ease-in-out ${
-              isMenuOpen ? 'max-h-[480px] opacity-100' : 'max-h-0 opacity-0 overflow-hidden'
-            }`}
-          >
-            <div className="px-4 pb-6 flex flex-col gap-4 border-t border-gray-50 pt-4">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.name}
-                  href={link.href}
-                  className="text-lg font-medium py-1"
-                  style={{ color: '#2E2E2E' }}
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  {link.name}
-                </Link>
-              ))}
-              <div className="mt-2">
-                <Link
-                  href="/contact"
-                  className="flex items-center justify-center w-full py-3 text-base font-medium"
-                  style={{
-                    borderRadius: '10px',
-                    background: '#1F5EFF',
-                    color: '#FFFFFF'
-                  }}
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  Contact Us
-                </Link>
-              </div>
-              <a
-                href={playStoreUrl('navbar')}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Get the SettleLoans Android app on Google Play (opens in a new tab)"
-                className="flex items-center justify-center gap-2 w-full py-3 text-base font-medium"
-                style={{
-                  borderRadius: '10px',
-                  border: '2px solid #1F5EFF',
-                  color: '#1F5EFF'
-                }}
-                onClick={() => setIsMenuOpen(false)}
-              >
-                <Smartphone size={18} aria-hidden="true" />
-                Get the Android App
-              </a>
-            </div>
+            <PhoneMenu className="pm-dark pm-until-md" />
           </div>
         </div>
       </div>

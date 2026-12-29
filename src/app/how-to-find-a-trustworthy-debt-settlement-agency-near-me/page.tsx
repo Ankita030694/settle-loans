@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "How to Find a Trustworthy Debt Settlement Agency Near Me in India",
@@ -448,9 +449,9 @@ export default function FindAgencyNearMePage() {
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
                     Need an agency you can trust? Our experts are standing by to offer a free, confidential consultation.
                   </p>
-                  <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg uppercase tracking-wider">
-                    Call an Expert
-                  </Link>
+                  <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg uppercase tracking-wider">
+                    Chat on WhatsApp
+                  </a>
                 </div>
               </div>
 

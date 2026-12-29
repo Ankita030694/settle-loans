@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -582,9 +583,9 @@ export default function ConsultantQuestionsPage() {
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
                     The first step to freedom is a single conversation. Speak to a legal expert today.
                   </p>
-                  <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
-                    Book Free Call
-                  </Link>
+                  <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
+                    Chat on WhatsApp
+                  </a>
                 </div>
               </div>
 

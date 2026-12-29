@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "How to Identify Fake Recovery Agents in India | RBI Guidelines & Safety Tips",
@@ -642,9 +643,9 @@ export default function FakeRecoveryAgentsPage() {
                  <p className="text-gray-400 text-sm mb-8 leading-relaxed relative z-10">
                    Stop the harassment and start your journey towards a debt free life with our expert legal team.
                  </p>
-                 <Link href="/contact" className="inline-flex items-center justify-center w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-[0_0_20px_rgba(31,94,255,0.3)]">
-                   Schedule Call
-                 </Link>
+                 <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-[0_0_20px_rgba(31,94,255,0.3)]">
+                   Chat on WhatsApp
+                 </a>
                </div>
 
                {/* Related Pages */}

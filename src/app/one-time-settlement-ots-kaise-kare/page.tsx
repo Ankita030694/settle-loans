@@ -17,7 +17,6 @@ import {
   BookOpen,
   UserCheck,
   Calendar,
-  PhoneCall,
   ChevronDown,
   ArrowRight,
   Landmark,
@@ -1007,7 +1006,6 @@ export default function OneTimeSettlementOtsKaiseKarePage() {
                 href="/contact"
                 className="w-full bg-[#1F5EFF] hover:bg-blue-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2 shadow-sm text-center"
               >
-                <PhoneCall className="w-3.5 h-3.5" />
                 <span>Start OTS Settlement Representation</span>
               </Link>
             </div>

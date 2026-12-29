@@ -13,7 +13,6 @@ import {
   ChevronDown,
   Calendar,
   Award,
-  PhoneCall,
   ExternalLink,
   Lock,
   Building2,
@@ -42,6 +41,7 @@ import {
   AlertCircle
 } from 'lucide-react';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 // Interactive Collapsible FAQ Item Component
 const FAQItem = ({
@@ -935,13 +935,12 @@ export default function UnsecuredBusinessLoanSettlementClient() {
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
                 Get senior advocate intervention to defend Section 138 / Section 25 notices, stop recovery harassment, and negotiate an OTS that seeks discharge of personal guarantees. Outcomes depend on the lender and your case.
               </p>
-              <Link
-                href="/contact"
+              <a
+                href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer"
                 className="w-full bg-[#1F5EFF] hover:bg-blue-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2 shadow-sm text-center"
               >
-                <PhoneCall className="w-3.5 h-3.5" />
-                <span>Request Urgent Advocate Callback</span>
-              </Link>
+                Chat on WhatsApp
+              </a>
             </div>
 
             {/* Trust Signals Card */}

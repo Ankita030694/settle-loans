@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Can I Get a Loan After Settlement? | Expert Guide - SettleLoans",
@@ -554,9 +555,9 @@ export default function LoanAfterSettlementPage() {
                 <p className="opacity-90 text-sm">Don't let debt trap you forever. Talk to our legal experts today.</p>
               </div>
               <div className="p-8 text-center text-[#DEDEDE]">
-                <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg text-center">
-                  Book Free Call
-                </Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-4 px-6 rounded-xl hover:scale-105 transition-all shadow-lg text-lg text-center">
+                  Chat on WhatsApp
+                </a>
                 <div className="mt-6 flex items-center justify-center gap-4 text-xs font-bold opacity-60 uppercase tracking-widest">
                   <span className="flex items-center gap-1">
                     <svg className="w-3 h-3 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd"></path></svg>
@@ -585,9 +586,9 @@ export default function LoanAfterSettlementPage() {
                 <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
                   Don't let debt trap you forever. Talk to our legal experts today.
                 </p>
-                <Link href="/contact" className="inline-flex items-center justify-center bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
-                  Book Free Call
-                </Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
+                  Chat on WhatsApp
+                </a>
                 <p className="mt-4 text-xs text-[#DEDEDE]/60 text-center"> Confidential & Secure</p>
               </div>
             </div>

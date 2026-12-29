@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "How to Manage Loan With No Job in India: Ultimate Survival Guide 2026",
@@ -509,9 +510,9 @@ export default function HowToManageLoanNoJobPage() {
               <div className="relative z-10">
                 <h3 className="text-4xl md:text-5xl font-black mb-6">Reclaim Your Freedom Today</h3>
                 <p className="text-white/80 mb-12 max-w-2xl mx-auto text-xl font-medium">Don't let debt define your life. Talk to our team about your options.</p>
-                <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-6 px-16 rounded-3xl hover:bg-[#DEDEDE] transition-all text-2xl shadow-xl shadow-black/10">
-                  Book a Legal Shield Call
-                </Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block bg-white text-[#1F5EFF] font-black py-6 px-16 rounded-3xl hover:bg-[#DEDEDE] transition-all text-2xl shadow-xl shadow-black/10">
+                  Chat on WhatsApp
+                </a>
               </div>
               <div className="absolute top-0 left-0 w-96 h-96 bg-white/10 rounded-full blur-3xl -ml-48 -mt-48"></div>
               <div className="absolute bottom-0 right-0 w-96 h-96 bg-black/10 rounded-full blur-3xl -mr-48 -mb-48"></div>

@@ -1,0 +1,113 @@
+/* The full-screen phone menu (PhoneMenu.tsx). It opens as a circle out of the round button. */
+.pm-btn {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.2);
+  color: #fff;
+  cursor: pointer;
+}
+.pm-btn svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.pm-btn path { transform-origin: 12px 12px; transition: transform 0.4s cubic-bezier(0.3, 1.4, 0.5, 1), opacity 0.2s; }
+.pm-btn.pm-dark { background: #e3edff; color: #0a2540; }
+@media (min-width: 768px) { .pm-btn.pm-until-md { display: none; } }
+@media (min-width: 1024px) { .pm-btn.pm-until-lg { display: none; } }
+
+.pm {
+  position: fixed;
+  inset: 0;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0 20px max(18px, env(safe-area-inset-bottom));
+  border: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  background: linear-gradient(175deg, #cfe0ff, #eef4ff 48%, #fffef5);
+  color: #0a2540;
+  clip-path: circle(24px at var(--x) var(--y));
+  transition: clip-path 0.45s cubic-bezier(0.5, 0, 0.2, 1), display 0.45s allow-discrete, overlay 0.45s allow-discrete;
+}
+.pm[open] { display: flex; clip-path: circle(150vmax at var(--x) var(--y)); }
+.pm::backdrop { background: none; }
+.pm :is(a, button):focus-visible, .pm-btn:focus-visible { outline: 3px solid #ff9f1c; outline-offset: 2px; }
+html:has(.pm[open]) { overflow: hidden; }
+
+.pm-top { display: flex; flex: none; align-items: center; justify-content: space-between; padding-top: 12px; }
+.pm-top .pm-btn { background: #1f5eff; }
+.pm[open] .pm-btn path:nth-child(1) { transform: rotate(45deg) translateY(6px); }
+.pm[open] .pm-btn path:nth-child(2) { opacity: 0; }
+.pm[open] .pm-btn path:nth-child(3) { transform: rotate(-45deg) translateY(-6px); }
+.pm-logo { display: flex; align-items: center; gap: 10px; padding-right: 12px; border-radius: 30px; font-size: 18px; font-weight: 700; }
+.pm-logo span { display: grid; place-items: center; width: 44px; height: 44px; overflow: hidden; border-radius: 50%; background: #fff; }
+.pm-logo img { width: auto; height: 36px; }
+
+.pm nav { margin-block: 16px 18px; }
+.pm nav p { margin-bottom: 10px; font-size: 20px; line-height: 1.25; font-weight: 700; }
+.pm-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.pm-tiles a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 6px;
+  border-radius: 24px;
+  background: #1f5eff;
+  color: #fff;
+  box-shadow: 0 8px 20px rgb(31 94 255 / 0.28);
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-align: center;
+}
+@media (max-width: 349px) { .pm-tiles a { font-size: 13px; } }
+.pm-pic { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: #fff; }
+.pm-pic img { width: 42px; height: 42px; object-fit: contain; }
+.pm-list { display: grid; gap: 8px; margin-top: 14px; }
+.pm-list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 6px 14px 6px 7px;
+  border-radius: 26px;
+  background: #fff;
+  box-shadow: 0 3px 14px rgb(10 37 64 / 0.08);
+  font-size: 17px;
+  font-weight: 700;
+}
+.pm-list a > svg { margin-left: auto; color: #1f5eff; }
+.pm-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #e3edff; color: #1f5eff; }
+.pm a[aria-current] { background: #0a2540; color: #fff; }
+.pm-list a[aria-current] > svg { color: #fff; }
+
+.pm-end { display: grid; gap: 4px; margin-top: auto; }
+.pm-end a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; border-radius: 26px; font-size: 17px; font-weight: 700; }
+.pm-end .pm-chat { background: #0b7f49; color: #fff; }
+.pm-end .pm-app { min-height: 44px; color: #004c94; font-size: 16px; }
+.pm-wa { width: 24px; height: 24px; }
+
+/* The cards come in one after another. */
+.pm nav :is(p, a), .pm-end { opacity: 0; transform: translateY(24px) scale(0.95); transition: opacity 0.2s, transform 0.4s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.pm[open] nav :is(p, a), .pm[open] .pm-end { opacity: 1; transform: none; transition-delay: calc(130ms + 45ms * var(--n, 7)); }
+@starting-style {
+  .pm[open] { clip-path: circle(24px at var(--x) var(--y)); }
+  .pm[open] .pm-btn path:nth-child(n) { opacity: 1; transform: none; }
+  .pm[open] nav :is(p, a), .pm[open] .pm-end { opacity: 0; transform: translateY(24px) scale(0.95); }
+}
+
+/* Phones with animations switched off: a soft fade, nothing moves. */
+@media (prefers-reduced-motion: reduce) {
+  .pm, .pm[open] { clip-path: none; }
+  .pm { opacity: 0; transition: opacity 0.25s, display 0.25s allow-discrete, overlay 0.25s allow-discrete; }
+  .pm[open] { opacity: 1; }
+  .pm-btn path { transition: none; }
+  .pm nav :is(p, a), .pm-end, .pm[open] nav :is(p, a), .pm[open] .pm-end { opacity: 1; transform: none; transition: none; }
+  @starting-style { .pm[open] { clip-path: none; opacity: 0; } }
+}

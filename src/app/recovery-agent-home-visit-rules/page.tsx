@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faStar, faShieldAlt, faGavel, faScaleBalanced, faHandshake, faCheckCircle, faExclamationTriangle, faClock, faIdCard, faDoorOpen, faUserShield } from "@fortawesome/free-solid-svg-icons";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Recovery Agent Home Visit Rules | RBI Guidelines & Borrower Rights",
@@ -541,9 +542,9 @@ export default function RecoveryHomeVisitRulesPage() {
                   <Link href="/contact" className="bg-[#1F5EFF] text-white font-black py-4 px-12 rounded-xl text-lg hover:bg-blue-600 transition-all shadow-xl uppercase tracking-widest">
                     Consult For Free
                   </Link>
-                  <Link href="tel:+919821219819" className="bg-white text-[#2E2E2E] font-black py-4 px-12 rounded-xl text-lg hover:bg-gray-100 transition-all shadow-xl uppercase tracking-widest">
-                    Call Legal Team
-                  </Link>
+                  <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="bg-white text-[#2E2E2E] font-black py-4 px-12 rounded-xl text-lg hover:bg-gray-100 transition-all shadow-xl uppercase tracking-widest">
+                    Chat on WhatsApp
+                  </a>
                 </div>
               </div>
             </section>

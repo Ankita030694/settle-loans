@@ -14,7 +14,6 @@ import {
   ChevronDown,
   Calendar,
   Award,
-  PhoneCall,
   ExternalLink,
   Lock,
   Building2,
@@ -43,6 +42,7 @@ import {
   AlertCircle
 } from 'lucide-react';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: 'Personal Loan Settle Kaise Kare: Bank Se Baat Karne Ka Tarika, Haircut Formula & Legal Rules (2026)',
@@ -1041,13 +1041,12 @@ export default function PersonalLoanSettleKaiseKarePage() {
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
                 Get immediate advocate intervention to respond to Section 25 PSSA / Section 138 notices, stop unauthorized harassment, and negotiate a 40%–60% OTS haircut.
               </p>
-              <Link
-                href="/contact"
+              <a
+                href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer"
                 className="w-full bg-[#1F5EFF] hover:bg-blue-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2 shadow-sm text-center"
               >
-                <PhoneCall className="w-3.5 h-3.5" />
-                <span>Request Urgent Advocate Callback</span>
-              </Link>
+                Chat on WhatsApp
+              </a>
             </div>
 
             {/* Trust Signals Card */}

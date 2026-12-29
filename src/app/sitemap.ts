@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.settleloans.in';
 
   const entries: MetadataRoute.Sitemap = [
-    { url: `${baseUrl}`, lastModified: '2026-09-29' },
+    { url: `${baseUrl}`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/1-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/10-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/10-lakhs-loan-settlement`, lastModified: '2026-12-10' },
@@ -19,11 +19,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/5-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/5-lakhs-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/50-lakhs-loan-settlement`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/about`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/about`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/abroad-education-loan-default-settlement-process`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/aditya-birla-finance-emi-bounce-charges`, lastModified: '2026-11-11' },
     { url: `${baseUrl}/aditya-birla-finance-loan-settlement`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/all-queries`, lastModified: '2026-09-19' },
+    { url: `${baseUrl}/all-queries`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/american-express-amex-credit-card-settlement-india`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/app-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/application-to-unblock-bank-account-for-loan-emi`, lastModified: '2026-12-10' },
@@ -162,7 +162,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/compare-different-debt-management-and-settlement-programs-available-to-indian-consumers`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/compare-features-of-loan-settlement-services-offered-by-major-financial-apps`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/consumer-court-complaint-against-bank-harassment`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/contact`, lastModified: '2026-10-27' },
+    { url: `${baseUrl}/contact`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/cooperative-bank-loan-settlement-rules`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/cred-cash-personal-loan-settlement-process`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/credit-card-bill-na-bharne-ke-nuksan`, lastModified: '2026-12-10' },
@@ -308,7 +308,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/how-to-settle-7-day-loan-apps`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/how-to-settle-credit-card-debt`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/how-to-settle-loan-with-bank`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/how-to-stop-loan-recovery-harassment`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/how-to-stop-loan-recovery-harassment`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/how-to-verify-authentic-bank-settlement-letter`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/hsbc-personal-loan-credit-card-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/icici-personal-loan-emi-bounce-charges`, lastModified: '2026-11-11' },
@@ -591,9 +591,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/section-25-pssa-notice-loan-default`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/section-60-cpc-salary-property-attachment-exemptions`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/senior-citizen-pensioner-loan-settlement-relief`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/services/credit-card-settlement`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/services/credit-card-settlement`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/services/nbfc-loan-settlement`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/services/personal-loan-settlement`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/services/personal-loan-settlement`, lastModified: '2026-12-29' },
     { url: `${baseUrl}/settle-loans-plan-for-building-debt-free-future-after-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/settle-loans-support-for-avoiding-aggressive-recovery-practices`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/settlement-of-personal-loan-immediately-with-low-funds`, lastModified: '2026-12-10' },
@@ -679,6 +679,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/will-loan-settlement-cause-banks-to-block-or-cancel-my-existing-credit-cards`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/working-capital-loan-legal-help`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/zestmoney-dmi-loan-settlement-process`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/services`, lastModified: '2026-12-29' },
+    { url: `${baseUrl}/how-it-works`, lastModified: '2026-12-29' },
   ];
 
   return entries.filter((entry) => !pruned.has(entry.url.slice(baseUrl.length)));

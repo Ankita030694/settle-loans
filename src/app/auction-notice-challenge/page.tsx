@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Auction Notice Challenge | Your Legal Shield Against Bank Auctions in India",
@@ -606,9 +607,9 @@ export default function AuctionNoticeChallengePage() {
             <p className="text-white/80 text-lg md:text-xl max-w-3xl mx-auto mb-10">
                 The hammer hasn't fallen yet. Our team is ready to identify procedural lapses, file your DRT stay application, and protect your sanctuary. Talk to our team about your options.
             </p>
-            <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
-                Get Your Emergency Call Now
-            </Link>
+            <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block bg-white text-[#1F5EFF] font-black py-4 px-12 rounded-xl text-xl hover:scale-105 transition-all shadow-2xl">
+                Chat on WhatsApp
+            </a>
         </section>
 
       </main>

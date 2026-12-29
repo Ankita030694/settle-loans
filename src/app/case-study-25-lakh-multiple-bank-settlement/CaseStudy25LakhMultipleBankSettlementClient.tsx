@@ -36,6 +36,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 // Interactive Collapsible FAQ Item Component
 const FAQItem = ({
@@ -1068,10 +1069,10 @@ Account: Defaulted Credit Facility // Multi-Bank Stressed Portfolio
                   Stop recovery harassment immediately. Let SettleLoans evaluate your multi-bank portfolio and negotiate structured debt waivers.
                 </p>
                 <a
-                  href="tel:+918800226635"
+                  href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer"
                   className="w-full py-3 px-4 rounded-xl bg-white text-[#2452ae] font-bold text-sm text-center block shadow-md hover:bg-blue-50 transition-colors"
                 >
-                  Call +91-8800226635
+                  Chat on WhatsApp
                 </a>
               </div>
 

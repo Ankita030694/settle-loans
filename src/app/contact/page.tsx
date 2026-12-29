@@ -1,147 +1,114 @@
-import ContactForm from "@/components/ContactForm";
-import SettlementLetters from "@/components/SettlementLetters";
-import ContactDiscountBanner from "@/components/ContactDiscountBanner";
-import type { Metadata } from "next";
-import Link from "next/link";
-import { Phone, Mail, MapPin, Clock, ShieldCheck, HelpCircle } from "lucide-react";
-import PlayStoreButton from "@/components/PlayStoreButton";
+import {
+  AppPage, Arrow, Art, Faqs, Hero,
+} from "@/components/app-style/parts";
+import { pageJsonLd, pageMetadata } from "@/lib/app-style";
 
-export const metadata: Metadata = {
-  title: "Contact Us | SettleLoans Debt Relief",
-  description: "Get in touch with SettleLoans for legal debt settlement, loan resolution, and protection against bank recovery agent harassment across India.",
-  alternates: {
-    canonical: "https://www.settleloans.in/contact",
-  },
+const PAGE = {
+  title: "Contact SettleLoans | Free Loan Settlement Advice",
+  description: "WhatsApp, email or visit SettleLoans in Gurugram for help with a personal loan, credit card or recovery agent. The first talk is free.",
+  path: "/contact",
 };
 
-const contactJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "ContactPage",
-  "@id": "https://www.settleloans.in/contact#webpage",
-  "url": "https://www.settleloans.in/contact",
-  "name": "Contact SettleLoans",
-  "inLanguage": "en-IN",
-  "about": { "@id": "https://www.settleloans.in/#organization" }
-};
+export const metadata = pageMetadata(PAGE);
+
+const jsonLd = pageJsonLd({
+  ...PAGE,
+  type: "ContactPage",
+  crumbs: [["Contact", "/contact"]],
+  published: "2026-10-27",
+  modified: "2026-12-29",
+});
+
+const FAQS = [
+  { q: "Is my information safe?", a: "Yes. We do not share your details with recovery agents." },
+  { q: "Do you help people outside Gurugram?", a: "Yes. We help people across India. You can chat with us on WhatsApp." },
+  { q: "What should I keep ready?", a: "Your loan or card statement and any notice from the bank. You can also start without them." },
+];
 
 export default function ContactPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-white">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd) }} />
-      <main className="flex-grow">
-        <ContactForm
-          titleAs="h1"
-          className="mt-24 md:mt-28"
-          asideContent={<ContactDiscountBanner />}
-        />
-        <SettlementLetters />
+    <AppPage jsonLd={jsonLd}>
+      <Hero
+        origin="contact_form"
+        title="Talk to us about your loan or card"
+        lead="Personal loan, credit card or recovery agents: tell us in a minute, or chat with us on WhatsApp. The first talk is free."
+        points={["No sign-in and no SMS code", "We never ask for PAN, Aadhaar or a bank OTP", "A SettleLoans adviser gets back to you"]}
+      />
 
-        {/* Contact Information and Consultation Guidelines Section */}
-        <section className="py-16 px-4 md:px-8 max-w-7xl mx-auto w-full">
-          <div className="text-center max-w-3xl mx-auto mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Direct Channels for Assistance</h2>
-            <p className="text-gray-600 text-base md:text-lg">Reach our legal team directly for urgent notices, debt guidance, or anti-harassment shield.</p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-            <div className="p-8 rounded-2xl bg-gray-50 border border-gray-100 flex flex-col items-center text-center">
-              <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center mb-4">
-                <Mail className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Email Support</h3>
-              <p className="text-sm text-gray-600 mb-4">Send us your loan documents, legal notices, or settlement inquiries for confidential review.</p>
-              <a href="mailto:help@settleloans.in" className="text-[#1F5EFF] font-semibold hover:underline">
-                help@settleloans.in
+      <section>
+        <div className="wrap">
+          <h2>Message or visit us</h2>
+          <ul className="link-cards three">
+            <li>
+              <a href="https://wa.me/919289622596?text=I%20want%20to%20settle%20my%20loans" target="_blank" rel="noopener noreferrer">
+                <span className="art-circle"><Art name="wa" /></span>
+                <div><b>WhatsApp</b><p>Chat with us</p></div>
+                <Arrow size={22} />
               </a>
-            </div>
+            </li>
+            <li>
+              <a href="mailto:help@settleloans.in">
+                <span className="art-circle">
+                  <svg className="art" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-hidden="true">
+                    <rect x="6" y="14" width="52" height="38" rx="6" fill="#1F5EFF" />
+                    <path d="M9 18l23 19 23-19" stroke="#fff" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </span>
+                <div><b>Email</b><p>help@settleloans.in</p></div>
+                <Arrow size={22} />
+              </a>
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/Uqcz1TTYyiqjcQC7A" target="_blank" rel="noopener noreferrer">
+                <span className="art-circle">
+                  <svg className="art" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-hidden="true">
+                    <ellipse cx="32" cy="57" rx="14" ry="3.500" fill="#0A2540" />
+                    <path d="M32 54C20 40 14 33 14 24a18 18 0 0 1 36 0c0 9-6 16-18 30z" fill="#1F5EFF" />
+                    <circle cx="32" cy="24" r="7.500" fill="#fff" />
+                  </svg>
+                </span>
+                <div><b>Visit</b><p>Platina Tower, DLF Phase 1, Gurugram</p></div>
+                <Arrow size={22} />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-            <div className="p-8 rounded-2xl bg-gray-50 border border-gray-100 flex flex-col items-center text-center">
-              <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center mb-4">
-                <Clock className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Advisory Hours</h3>
-              <p className="text-sm text-gray-600 mb-4">Our legal associates and debt negotiators are available six days a week to support you.</p>
-              <p className="text-gray-900 font-semibold">Monday – Saturday: 9:00 AM – 7:00 PM</p>
-              <p className="text-xs text-gray-500 mt-1">Closed on Sundays & National Holidays</p>
-            </div>
-
-            <div className="p-8 rounded-2xl bg-gray-50 border border-gray-100 flex flex-col items-center text-center">
-              <div className="w-12 h-12 rounded-full bg-[#1F5EFF]/10 text-[#1F5EFF] flex items-center justify-center mb-4">
-                <ShieldCheck className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Harassment Hotline</h3>
-              <p className="text-sm text-gray-600 mb-4">Are recovery agents violating RBI guidelines or threatening you? Contact us immediately for legal protection.</p>
-              <Link href="/can-recovery-agents-shame-defaulters-on-social-media-or-society-whatsapp-groups" className="text-[#1F5EFF] font-semibold hover:underline">
-                Read Recovery Defense Guidelines &rarr;
-              </Link>
-            </div>
+      <section>
+        <div className="wrap">
+          <h2>When we are open</h2>
+          <div className="week" role="img" aria-label="Open Monday to Saturday, 9 am to 7 pm. Closed on Sunday">
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+            <span className="off">Sun</span>
           </div>
+          <p className="week-text"><b>Monday to Saturday, 9 am to 7 pm</b><br />Closed on Sundays and national holidays</p>
+        </div>
+      </section>
 
-          {/* Android app on Google Play (owner, 2026-12-26) */}
-          <div className="mb-16 flex flex-col items-center gap-4 rounded-2xl bg-[#E3EDFF] p-6 text-center md:flex-row md:justify-between md:text-left md:px-8">
-            <p className="text-base md:text-lg text-gray-900">
-              <strong>Prefer your phone?</strong> Ask for a free case review, keep a record of recovery calls and read what a notice means in the SettleLoans Android app.
-            </p>
-            <PlayStoreButton place="contact" look="blue" className="w-full shrink-0 md:w-auto" />
-          </div>
+      <section>
+        <div className="wrap">
+          <h2>What happens next</h2>
+          <ol className="how-steps three">
+            <li><b className="art-circle"><Art name="plan" /><i>1</i></b><div><h3>You send the form</h3><p>It takes about a minute.</p></div></li>
+            <li>
+              <b className="art-circle"><Art name="wa" /><i>2</i></b>
+              <div><h3>We get back to you</h3><p>We ask about your loans and income.</p></div>
+            </li>
+            <li>
+              <b className="art-circle"><Art name="ask" /><i>3</i></b>
+              <div><h3>You get honest advice</h3><p>We tell you if settlement suits you.</p></div>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-          {/* Educational Content for Borrowers */}
-          <div className="max-w-4xl mx-auto space-y-12 text-gray-800">
-            <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">What to Expect During Your Free Consultation</h2>
-              <p className="leading-relaxed mb-4">
-                When you contact SettleLoans, our team reviews your complete loan history. We check your total balance, principal dues, and any unfair bank penalties or extra charges.
-              </p>
-              <p className="leading-relaxed">
-                Next, we assess your financial situation. We check if your debt qualifies for a One-Time Settlement (OTS) under RBI rules. Then, we create a legal plan to stop agent harassment and negotiate the highest possible waiver on your debt.
-              </p>
-            </div>
-
-            <div className="border-t border-gray-200 pt-8">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-                <HelpCircle className="w-7 h-7 text-[#1F5EFF]" />
-                Frequently Asked Consultation Questions
-              </h2>
-              
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">1. Is my financial information kept confidential?</h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    Yes, absolutely. We follow strict client privacy rules. Your contact numbers, salary details, and loan records are never shared with third parties or recovery agencies.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">2. What documents should I have ready before speaking with an advocate?</h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    Please keep your latest loan statements, sanction letters, and any bank legal notices ready. These include Section 138 cheque bounce notices, Lok Adalat summons, or demand letters. Having these documents helps our team review your case faster and calculate accurate waiver estimates.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">3. How quickly can SettleLoans intervene if recovery agents visit my home?</h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    Under the RBI Fair Practices Code, recovery agents cannot use abusive language. They cannot call before 8:00 AM or after 7:00 PM. They are also barred from contacting your family, neighbors, or workplace. Once you retain our services, our legal team sends formal representation notices to bank Nodal Officers right away.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">4. What happens immediately after I submit this consultation form?</h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    After you submit your inquiry, our team reviews your loan details. We schedule a confidential call with a legal associate. We review your financial hardship, check any court notices, and share a realistic settlement plan within 24 hours.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">5. Can I schedule an emergency consultation outside business hours?</h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    Yes. If recovery agents visit your home or workplace, please mark your inquiry as urgent. You should also do this if you have an upcoming Lok Adalat date. Our emergency consumer defense desk reviews urgent cases on priority, even outside normal office hours.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-    </div>
+      <Faqs items={FAQS} />
+    </AppPage>
   );
 }

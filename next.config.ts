@@ -283,11 +283,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: '/services',
-        destination: '/#services',
-        permanent: true,
-      },
-      {
         source: '/services/anti-harassment',
         destination: '/ignoring-calls-of-recovery-agent',
         permanent: true,
@@ -2382,11 +2377,6 @@ const nextConfig: NextConfig = {
       {
         source: '/can-i-go-to-jail-for-not-paying-personal-loan',
         destination: '/can-i-go-to-jail-for-loan-default',
-        permanent: true,
-      },
-      {
-        source: '/how-it-works',
-        destination: '/#process',
         permanent: true,
       },
       {

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Best Vehicle Loan Settlement Guide India | Car & Bike Loan Relief",
@@ -472,9 +473,9 @@ export default function VehicleLoanSettlementPage() {
               <div className="bg-white rounded-2xl p-6 border border-[#DEDEDE] shadow-lg">
                 <div className="text-xl font-bold mb-4 text-[#2E2E2E]">Free Consultation</div>
                 <p className="text-sm text-gray-500 mb-6">Our experts are ready to review your case and provide immediate guidance on your vehicle loan.</p>
-                <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white text-center font-bold py-3 rounded-lg hover:bg-blue-600 transition-colors mb-4">
-                  Call Us Today
-                </Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="block w-full bg-[#1F5EFF] text-white text-center font-bold py-3 rounded-lg hover:bg-blue-600 transition-colors mb-4">
+                  Chat on WhatsApp
+                </a>
               </div>
 
               {/* Related Pages */}

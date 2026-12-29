@@ -1,3 +1,4 @@
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
@@ -494,7 +495,7 @@ export default function HandlingLoanDefaultMaternityPage() {
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[#1F5EFF]/20 rounded-bl-full group-hover:scale-150 transition-transform"></div>
                 <div className="text-2xl font-black mb-4 relative z-10">Emergency Help?</div>
                 <p className="text-white/70 text-sm mb-6 relative z-10">If agents are at your door or threatening you, contact us immediately for a legal intervention.</p>
-                <Link href="/contact" className="block w-full bg-[#1F5EFF] text-white font-black py-4 rounded-xl hover:bg-[#1F5EFF]/90 transition-colors shadow-lg">Request Callback</Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="block w-full bg-[#1F5EFF] text-white font-black py-4 rounded-xl hover:bg-[#1F5EFF]/90 transition-colors shadow-lg">Chat on WhatsApp</a>
              </div>
 
              <div className="bg-white rounded-3xl p-8 border border-[#DEDEDE] shadow-sm">

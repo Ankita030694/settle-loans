@@ -90,3 +90,8 @@ body {
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
 }
+
+/* The WhatsApp button has the bottom-right corner, so the reCAPTCHA badge sits just above it. */
+.grecaptcha-badge {
+  bottom: 88px !important;
+}

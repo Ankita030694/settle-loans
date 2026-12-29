@@ -1,20 +1,23 @@
-import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, Mail, MapPin } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
+import FooterFrame from './FooterFrame';
+import FooterGroup from './FooterGroup';
 import HideOnAdmin from './HideOnAdmin';
-import PlayStoreButton from './PlayStoreButton';
+import WhatsAppIcon from './WhatsAppIcon';
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
-// Server component: only the /admin check needs the client (HideOnAdmin), so the footer markup,
+// Server component: only the /admin check (HideOnAdmin) and the app-style look (FooterFrame, FooterGroup) need the client, so the footer markup,
 // links and icons ship as HTML instead of client JS.
 export default function Footer() {
   return (
     <HideOnAdmin>
-    <footer className="w-full bg-white pt-8 md:pt-[60px] px-4 md:px-[50px] pb-8 md:pb-[60px] mb-0 rounded-t-[20px] md:rounded-t-[40px] overflow-hidden overflow-x-hidden max-w-full">
+    <FooterFrame>
       <div className="w-full max-w-7xl mx-auto">
-        <div className="flex flex-col lg:flex-row justify-between gap-8 md:gap-12 lg:gap-[60px]">
+        <div className="footer-columns flex flex-col lg:flex-row justify-between gap-8 md:gap-12 lg:gap-[60px]">
 
           {/* Column 1: Logo, Description, Contact Cards */}
-          <div className="flex flex-col gap-6 w-full lg:w-[350px] shrink-0">
+          <div className="footer-first flex flex-col gap-6 w-full lg:w-[350px] shrink-0">
             <div className="relative w-36 h-36">
               <Image
                 src="/logo/logo.svg"
@@ -37,13 +40,13 @@ export default function Footer() {
                 <ArrowRight className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </a>
 
-              {/* Phone Card */}
-              <a href="tel:+919821219819" className="flex items-center justify-between p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+              {/* WhatsApp Card (chat only, no calls: owner, 2026-12-29) */}
+              <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
                 <div className="flex items-center gap-3">
                   <div className="text-blue-500 bg-blue-50 p-2 rounded-lg">
-                    <Phone className="w-4 h-4" aria-hidden="true" />
+                    <WhatsAppIcon className="w-4 h-4" />
                   </div>
-                  <span className="text-sm font-medium text-gray-700">+91 98212 19819</span>
+                  <span className="text-sm font-medium text-gray-700">Chat on WhatsApp</span>
                 </div>
                 <ArrowRight className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </a>
@@ -57,15 +60,11 @@ export default function Footer() {
                   Ground Floor, PLATINA TOWER, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1, Gurugram, Haryana 122002
                 </p>
               </a>
-
-              {/* Android app on Google Play (owner, 2026-12-26) */}
-              <PlayStoreButton place="footer" className="w-full" />
             </div>
           </div>
 
           {/* Column 2: Services */}
-          <div className="flex flex-col gap-4 w-full lg:w-auto">
-            <div className="text-xl font-bold text-gray-900 mb-2">Services</div>
+          <FooterGroup title="Services" className="flex flex-col gap-4 w-full lg:w-auto" titleClassName="text-xl font-bold text-gray-900 mb-2">
             <div className="flex flex-col gap-3">
               <Link href="/contact" className="text-blue-600 hover:text-blue-800 text-base font-base">Contact Us</Link>
               <Link href="/loan-settlement" className="text-blue-600 hover:text-blue-800 text-base">Loan Settlement</Link>
@@ -79,14 +78,16 @@ export default function Footer() {
               <Link href="/best-loan-settlement-company-in-bangalore-mumbai-delhi" className="text-blue-600 hover:text-blue-800 text-base">Best Settlement Company (Metros)</Link>
               <Link href="/settlement-of-personal-loan-immediately-with-low-funds" className="text-blue-600 hover:text-blue-800 text-base">Immediate Personal Loan Settlement (Low Funds)</Link>
               <Link href="/does-settlement-erase-the-debt-completely" className="text-blue-600 hover:text-blue-800 text-base">Does Settlement Erase Debt Completely?</Link>
+              <Link href="/services" className="text-blue-600 hover:text-blue-800 text-base">All Services</Link>
+              <Link href="/how-it-works" className="text-blue-600 hover:text-blue-800 text-base">How Loan Settlement Works</Link>
+              <Link href="/how-to-stop-loan-recovery-harassment" className="text-blue-600 hover:text-blue-800 text-base">Stop Recovery Agent Harassment</Link>
               
 
             </div>
-          </div>
+          </FooterGroup>
 
           {/* Column 3: FAQs */}
-          <div className="flex flex-col gap-4 w-full lg:w-auto">
-            <div className="text-xl font-bold text-gray-900 mb-2">FAQs</div>
+          <FooterGroup title="FAQs" className="flex flex-col gap-4 w-full lg:w-auto" titleClassName="text-xl font-bold text-gray-900 mb-2">
             <div className="flex flex-col gap-3">
               <Link href="/faqs/how-to-settle-loan" className="text-blue-600 hover:text-blue-800 text-base">How to Settle Loan</Link>
               <Link href="/faqs/ots-full-form" className="text-blue-600 hover:text-blue-800 text-base">OTS Full Form</Link>
@@ -97,11 +98,10 @@ export default function Footer() {
               <Link href="/faqs/loan-settlement-fees" className="text-blue-600 hover:text-blue-800 text-base">Settlement Fees</Link>
               
             </div>
-          </div>
+          </FooterGroup>
 
           {/* Column 4: Legal & Compliance */}
-          <div className="flex flex-col gap-4 w-full lg:w-auto">
-            <div className="text-xl font-bold text-gray-900 mb-2">Legal & Compliance</div>
+          <FooterGroup title="Legal & Compliance" className="flex flex-col gap-4 w-full lg:w-auto" titleClassName="text-xl font-bold text-gray-900 mb-2">
             <div className="flex flex-col gap-3">
               <Link href="/terms-and-conditions" className='text-blue-600 hover:text-blue-800 text-base'>Terms & Conditions</Link>
               <Link href="/privacy-policy" className='text-blue-600 hover:text-blue-800 text-base'>Privacy Policy</Link>
@@ -113,13 +113,12 @@ export default function Footer() {
               <Link href="/editorial-policy" className='text-blue-600 hover:text-blue-800 text-base'>Editorial Policy</Link>
               <Link href="/html-sitemap" className='text-blue-600 hover:text-blue-800 text-base'>All Guides (Sitemap)</Link>
             </div>
-          </div>
+          </FooterGroup>
 
         </div>
 
         {/* States Grid Section */}
-        <div className="w-full mt-16 pt-12 border-t border-gray-100">
-          <div className="text-xl font-bold text-gray-900 mb-8 uppercase tracking-wider text-sm opacity-70">States & Cities We Serve</div>
+        <FooterGroup title="States & Cities We Serve" className="w-full mt-16 pt-12 border-t border-gray-100" titleClassName="text-xl font-bold text-gray-900 mb-8 uppercase tracking-wider text-sm opacity-70">
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-x-4 gap-y-3">
             {[
               { name: "Bengaluru", href: "/loan-settlement/bengaluru" },
@@ -182,7 +181,7 @@ export default function Footer() {
               )
             ))}
           </div>
-        </div>
+        </FooterGroup>
 
 
 
@@ -192,7 +191,7 @@ export default function Footer() {
           © 2022 SettleLoans. All rights reserved.
         </p>
       </div>
-    </footer>
+    </FooterFrame>
     </HideOnAdmin>
   );
 }

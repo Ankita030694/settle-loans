@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faTriangleExclamation, faStar, faCheck } from "@fortawesome/free-solid-svg-icons";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -650,9 +651,9 @@ export default function SettleCreditCardDuesPage() {
                                     Our expert negotiators have saved thousands of Indians from the debt trap. Join the SettleLoans program today and start your journey to a debt-free life.
                                 </p>
                                 <div className="text-center">
-                                    <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
-                                        Free Debt Analysis Call
-                                    </Link>
+                                    <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block bg-white text-[#1F5EFF] font-bold py-5 px-12 rounded-[10px] text-xl hover:bg-gray-100 transition-all shadow-xl hover:-translate-y-1">
+                                        Chat on WhatsApp
+                                    </a>
                                 </div>
                             </div>
                         </section>

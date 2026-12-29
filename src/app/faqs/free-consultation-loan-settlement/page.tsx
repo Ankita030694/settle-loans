@@ -1,3 +1,4 @@
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
@@ -615,9 +616,9 @@ export default function FreeConsultationPage() {
                   <p className="mb-8 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-normal">
                     Harassment calls? Legal notices? Don't face them alone.
                   </p>
-                  <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-bold py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md">
-                    Book Free Call
-                  </Link>
+                  <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-[#1F5EFF] text-white font-bold py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md">
+                    Chat on WhatsApp
+                  </a>
                   <p className="mt-4 text-xs text-[#DEDEDE]/50"> Limited Slots Daily</p>
                 </div>
               </div>

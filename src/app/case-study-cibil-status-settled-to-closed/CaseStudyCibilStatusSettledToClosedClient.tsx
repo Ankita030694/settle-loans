@@ -42,6 +42,7 @@ import {
   Home
 } from 'lucide-react';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 // Interactive Collapsible FAQ Item Component
 const FAQItem = ({
@@ -997,10 +998,10 @@ export default function CaseStudyCibilStatusSettledToClosedClient() {
                   Clear your credit report for home loan approval. Let SettleLoans negotiate your residual waiver payment and upgrade your status to &quot;Closed&quot;.
                 </p>
                 <a
-                  href="tel:+918800226635"
+                  href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer"
                   className="w-full py-3 px-4 rounded-xl bg-white text-[#2452ae] font-bold text-sm text-center block shadow-md hover:bg-blue-50 transition-colors"
                 >
-                  Call +91-8800226635
+                  Chat on WhatsApp
                 </a>
               </div>
 

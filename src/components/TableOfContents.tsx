@@ -146,7 +146,8 @@ export function TableOfContents({ items = [] }: TableOfContentsProps) {
       </div>
 
       {/* Mobile Floating Section Navigator */}
-      <div className="lg:hidden fixed bottom-6 left-4 right-4 z-[999]">
+      {/* Closed, it leaves the bottom-right corner to the WhatsApp button. */}
+      <div className={`lg:hidden fixed bottom-6 left-4 z-[999] ${isMobileMenuOpen ? "right-4" : "right-[92px]"}`}>
         <div className={`bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden transition-all duration-300 ${isMobileMenuOpen ? 'mb-4' : 'mb-0'}`}>
           {isMobileMenuOpen && (
             <div className="max-h-[60vh] overflow-y-auto p-4 bg-gray-50 border-b border-gray-100">

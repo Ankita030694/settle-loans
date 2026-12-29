@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Best Loan Settlement Services in Bengaluru | Legal Debt Relief Specialists - SettleLoans",
@@ -345,8 +346,8 @@ export default function BengaluruLoanSettlementPage() {
                   <Link href="/contact" className="w-full sm:w-auto bg-[#1F5EFF] text-white font-black py-5 px-14 rounded-2xl hover:scale-105 transition-all shadow-2xl text-xl uppercase tracking-widest">
                     Free Consultation
                   </Link>
-                  <a href="tel:+919821219819" className="w-full sm:w-auto border-2 border-white/20 text-white font-black py-5 px-14 rounded-2xl hover:bg-white/5 transition-all text-xl uppercase tracking-widest">
-                    Call Legal Desk
+                  <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto border-2 border-white/20 text-white font-black py-5 px-14 rounded-2xl hover:bg-white/5 transition-all text-xl uppercase tracking-widest">
+                    Chat on WhatsApp
                   </a>
                </div>
             </section>

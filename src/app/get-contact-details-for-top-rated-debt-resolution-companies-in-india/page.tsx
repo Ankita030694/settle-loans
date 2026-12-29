@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import ReviewSnippets from "@/components/ReviewSnippets";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Contact Details for Top-Rated Debt Resolution Companies in India | Verified",
@@ -438,9 +439,9 @@ export default function ContactDetailsPage() {
                   <p className="mb-6 text-sm text-[#DEDEDE] opacity-80 leading-relaxed font-bold">
                     Talk to a certified financial planner from SettleLoans for a clear exit strategy.
                   </p>
-                  <Link href="/contact" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
-                    Request a Call Back
-                  </Link>
+                  <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block w-full bg-[#1F5EFF] text-white font-black py-3 px-4 rounded-[10px] hover:scale-105 transition-all shadow-md group-hover:shadow-lg">
+                    Chat on WhatsApp
+                  </a>
                   <p className="mt-4 text-xs text-[#DEDEDE]/60 uppercase tracking-widest font-black">Fast Response Time</p>
                 </div>
               </div>

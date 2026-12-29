@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 import TableOfContents from "@/components/TableOfContents";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   title: "Unable to Pay Bank Loan EMI? What to Do | SettleLoans",
@@ -492,9 +493,9 @@ export default function UnableToPayEMIPage() {
               <div className="absolute inset-0 bg-blue-600 opacity-0 group-hover:opacity-10 transition-opacity duration-700"></div>
               <h2 className="text-4xl md:text-5xl font-black mb-8 text-white relative z-10">Stop the Silence. Start the Recovery.</h2>
               <p className="mb-12 text-xl text-white/70 max-w-3xl mx-auto relative z-10 leading-relaxed font-bold">Don't wait for the legal notice to arrive. Our legal roadmap is built to help borrowers exit the debt cycle with dignity.</p>
-              <Link href="/contact" className="inline-block bg-[#1F5EFF] text-white font-black py-6 px-16 rounded-[25px] text-2xl hover:scale-105 transition-all shadow-2xl relative z-10 ring-4 ring-blue-500/30">
-                 Call an Expert for a Free Audit
-              </Link>
+              <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block bg-[#1F5EFF] text-white font-black py-6 px-16 rounded-[25px] text-2xl hover:scale-105 transition-all shadow-2xl relative z-10 ring-4 ring-blue-500/30">
+                 Chat on WhatsApp
+              </a>
             </div>
 
           </article>

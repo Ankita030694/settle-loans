@@ -5,6 +5,7 @@ import ReviewSnippets from "@/components/ReviewSnippets";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight, faCircleCheck, faShieldHalved, faScaleBalanced, faClock, faAddressCard, faHandHoldingDollar, faExclamationTriangle } from "@fortawesome/free-solid-svg-icons";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -561,9 +562,9 @@ export default function CreditScoreDropPage() {
                 </div>
                 <div className="text-2xl font-black mb-4 leading-tight">Protect Your Financial Identity</div>
                 <p className="text-sm opacity-70 mb-8 leading-relaxed">Early detection of score drops can save you lakhs in future interest costs. Don't wait for a loan rejection to act.</p>
-                <Link href="/contact" className="block w-full text-center bg-[#1F5EFF] text-white font-bold py-4 rounded-xl hover:bg-[#1f5eff]/90 transition-all flex items-center justify-center gap-2">
-                    Book Free Call <FontAwesomeIcon icon={faArrowRight} />
-                </Link>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-[#1F5EFF] text-white font-bold py-4 rounded-xl hover:bg-[#1f5eff]/90 transition-all flex items-center justify-center gap-2">
+                    Chat on WhatsApp
+                </a>
             </div>
 
             {/* Related Pages Sidebar Container */}

@@ -4,6 +4,7 @@ import TableOfContents from "@/components/TableOfContents";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCoins, faFileInvoiceDollar, faBuildingColumns, faGavel, faScaleBalanced, faCalculator, faSection, faHandHoldingDollar, faStar, faChartLine, faCheck } from "@fortawesome/free-solid-svg-icons";
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
     title: "Income Tax Implications of Loan Settlement in India | 2026 Expert Guide",
@@ -382,9 +383,9 @@ export default function TaxImplicationsPage() {
                                 <p className="text-lg md:text-2xl opacity-90 max-w-2xl mx-auto mb-12 leading-tight font-normal text-[#DEDEDE] text-pretty">
                                     Structure your settlement the right way. Get a legal and tax-focused review of your settlement offer before you pay.
                                 </p>
-                                <Link href="/contact" className="inline-block bg-white text-[#1F5EFF] font-black py-6 px-14 rounded-[12px] text-2xl hover:bg-gray-100 transition-all shadow-[0_20px_50px_rgba(31,94,255,0.3)] hover:-translate-y-2 active:scale-95">
-                                    Book a Tax Compliance Call
-                                </Link>
+                                <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="inline-block bg-white text-[#1F5EFF] font-black py-6 px-14 rounded-[12px] text-2xl hover:bg-gray-100 transition-all shadow-[0_20px_50px_rgba(31,94,255,0.3)] hover:-translate-y-2 active:scale-95">
+                                    Chat on WhatsApp
+                                </a>
                             </div>
                         </section>
 

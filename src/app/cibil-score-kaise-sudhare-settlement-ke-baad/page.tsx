@@ -19,7 +19,6 @@ import {
   BookOpen,
   UserCheck,
   Calendar,
-  PhoneCall,
   ChevronDown,
   Lock,
   ArrowRight,
@@ -32,6 +31,7 @@ import {
   AlertTriangle
 } from 'lucide-react';
 import LoanSettlementAssessmentFunnel from "@/components/LoanSettlementAssessmentFunnel";
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
@@ -1088,13 +1088,12 @@ export default function CibilScoreKaiseSudhareSettlementKeBaadPage() {
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
                 Consult SettleLoans advocates to audit your No Dues Certificate, rectify illegal bureau flags, and execute an authentic roadmap to 750+ CIBIL score.
               </p>
-              <Link
-                href="/contact"
+              <a
+                href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer"
                 className="w-full bg-[#1F5EFF] hover:bg-blue-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-2 shadow-sm text-center"
               >
-                <PhoneCall className="w-3.5 h-3.5" />
-                <span>Request Credit Advocate Callback</span>
-              </Link>
+                Chat on WhatsApp
+              </a>
             </div>
 
             {/* Trust Signals Card */}

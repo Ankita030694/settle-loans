@@ -3,8 +3,9 @@
 import React, { useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { CheckCircle2, Home, PhoneCall, ArrowRight } from 'lucide-react';
+import { CheckCircle2, Home } from 'lucide-react';
 import PlayStoreButton from '@/components/PlayStoreButton';
+import { WHATSAPP_HREF } from '@/lib/whatsapp';
 
 export default function ThankYouPage() {
   const router = useRouter();
@@ -60,14 +61,12 @@ export default function ThankYouPage() {
             Back to Home
           </Link>
           
-          <Link 
-            href="tel:+919821219819"
+          <a 
+            href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 bg-[#1F5EFF] text-white font-bold py-4 px-8 rounded-2xl hover:bg-[#1648CC] transition-all duration-300 group shadow-lg shadow-[#1F5EFF]/20"
           >
-            <PhoneCall className="w-5 h-5" />
-            Call Us Now
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </Link>
+            Chat on WhatsApp
+          </a>
         </div>
 
         {/* Android app on Google Play (owner, 2026-12-26) */}
