@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {
-  AppPage, Arrow, Art, EndHelp, Faqs, Hero, No, WrittenBy, Yes,
+  AppPage, Arrow, Art, Faqs, Hero, No, WrittenBy, Yes,
 } from "@/components/app-style/parts";
 import { playStoreUrl } from "@/lib/app-links";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
@@ -17,7 +17,7 @@ const jsonLd = pageJsonLd({
   ...PAGE,
   crumbs: [["Services", "/services"]],
   published: "2026-12-29",
-  modified: "2026-12-29",
+  modified: "2026-12-30",
 });
 
 const FAQS = [
@@ -71,7 +71,10 @@ export default function ServicesPage() {
         <div className="wrap">
           <h2>Other loans we can help with</h2>
           <ul className="tiles cols-4">
-            <li><span className="art-circle"><Art name="shop" /></span><div><b>Business loans</b><p>For a shop or a company</p></div></li>
+            <li>
+              <span className="art-circle"><Art name="shop" /></span>
+              <div><b>Business loans</b><p><Link href="/unsecured-business-loan-settlement">Read the guide</Link></p></div>
+            </li>
             <li>
               <span className="art-circle"><Art name="coin" /></span>
               <div><b>NBFC loans</b><p><Link href="/services/nbfc-loan-settlement">Read the guide</Link></p></div>
@@ -80,7 +83,10 @@ export default function ServicesPage() {
               <span className="art-circle"><Art name="phone-app" /></span>
               <div><b>App loans</b><p><Link href="/app-loan-settlement">Read the guide</Link></p></div>
             </li>
-            <li><span className="art-circle"><Art name="papers" /></span><div><b>More than one loan</b><p>Tell us about all of them</p></div></li>
+            <li>
+              <span className="art-circle"><Art name="papers" /></span>
+              <div><b>More than one loan</b><p><Link href="/multiple-personal-loan-settlement">Read the guide</Link></p></div>
+            </li>
           </ul>
         </div>
       </section>
@@ -137,7 +143,6 @@ export default function ServicesPage() {
 
       <Faqs items={FAQS} />
       <WrittenBy />
-      <EndHelp origin="services_bottom" />
     </AppPage>
   );
 }

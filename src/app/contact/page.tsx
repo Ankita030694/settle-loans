@@ -2,6 +2,7 @@ import {
   AppPage, Arrow, Art, Faqs, Hero,
 } from "@/components/app-style/parts";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
+import { OFFICE_MAP_HREF, OFFICE_SHORT } from "@/lib/office";
 
 const PAGE = {
   title: "Contact SettleLoans | Free Loan Settlement Advice",
@@ -16,7 +17,7 @@ const jsonLd = pageJsonLd({
   type: "ContactPage",
   crumbs: [["Contact", "/contact"]],
   published: "2026-10-27",
-  modified: "2026-12-29",
+  modified: "2026-12-30",
 });
 
 const FAQS = [
@@ -59,7 +60,7 @@ export default function ContactPage() {
               </a>
             </li>
             <li>
-              <a href="https://maps.app.goo.gl/Uqcz1TTYyiqjcQC7A" target="_blank" rel="noopener noreferrer">
+              <a href={OFFICE_MAP_HREF} target="_blank" rel="noopener noreferrer">
                 <span className="art-circle">
                   <svg className="art" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-hidden="true">
                     <ellipse cx="32" cy="57" rx="14" ry="3.500" fill="#0A2540" />
@@ -67,7 +68,7 @@ export default function ContactPage() {
                     <circle cx="32" cy="24" r="7.500" fill="#fff" />
                   </svg>
                 </span>
-                <div><b>Visit</b><p>Platina Tower, DLF Phase 1, Gurugram</p></div>
+                <div><b>Visit</b><p>{OFFICE_SHORT}</p></div>
                 <Arrow size={22} />
               </a>
             </li>

@@ -4,7 +4,7 @@ import { useEffect, useRef, type CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronRight, House, LayoutGrid, ListChecks, Mail, Smartphone, Users } from "lucide-react";
+import { ChevronRight, House, LayoutGrid, ListChecks, Mail, Smartphone } from "lucide-react";
 import { playStoreUrl } from "@/lib/app-links";
 import { WHATSAPP_HREF } from "@/lib/whatsapp";
 import WhatsAppIcon from "./WhatsAppIcon";
@@ -21,7 +21,6 @@ const PAGES = [
   { name: "Home", href: "/", Icon: House },
   { name: "All services", href: "/services", Icon: LayoutGrid },
   { name: "How it works", href: "/how-it-works", Icon: ListChecks },
-  { name: "About us", href: "/about", Icon: Users },
   { name: "Contact us", href: "/contact", Icon: Mail },
 ];
 

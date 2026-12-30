@@ -6,6 +6,7 @@ import FooterGroup from './FooterGroup';
 import HideOnAdmin from './HideOnAdmin';
 import WhatsAppIcon from './WhatsAppIcon';
 import { WHATSAPP_HREF } from '@/lib/whatsapp';
+import { OFFICE_ADDRESS, OFFICE_MAP_HREF } from "@/lib/office";
 
 // Server component: only the /admin check (HideOnAdmin) and the app-style look (FooterFrame, FooterGroup) need the client, so the footer markup,
 // links and icons ship as HTML instead of client JS.
@@ -52,12 +53,12 @@ export default function Footer() {
               </a>
 
               {/* Address Card */}
-              <a href="https://maps.app.goo.gl/Uqcz1TTYyiqjcQC7A" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+              <a href={OFFICE_MAP_HREF} target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 p-3 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow">
                 <div className="text-blue-500 bg-blue-50 p-2 rounded-lg shrink-0 mt-0.5">
                   <MapPin className="w-4 h-4" aria-hidden="true" />
                 </div>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  Ground Floor, PLATINA TOWER, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1, Gurugram, Haryana 122002
+                  {OFFICE_ADDRESS}
                 </p>
               </a>
             </div>
@@ -96,6 +97,7 @@ export default function Footer() {
               <Link href="/faqs/eligibility-checker-for-loan-settlement" className="text-blue-600 hover:text-blue-800 text-base">Eligibility Checker</Link>
               <Link href="/faqs/free-consultation-loan-settlement" className="text-blue-600 hover:text-blue-800 text-base">Free Consultation</Link>
               <Link href="/faqs/loan-settlement-fees" className="text-blue-600 hover:text-blue-800 text-base">Settlement Fees</Link>
+              <Link href="/faqs" className="text-blue-600 hover:text-blue-800 text-base">All Questions</Link>
               
             </div>
           </FooterGroup>

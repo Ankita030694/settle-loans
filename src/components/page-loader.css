@@ -1,0 +1,45 @@
+/* The small loader between two pages (PageLoader.tsx). Taps go through it, so it never blocks anyone. */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgb(255 253 244 / 0.72);
+  pointer-events: none;
+}
+.page-loader[data-on] { display: grid; animation: page-loader-in 0.12s ease-out; }
+.page-loader span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 6px 24px rgb(10 37 64 / 0.18);
+}
+.page-loader img { width: auto; height: 40px; }
+.page-loader span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 5px solid #c7d9ff;
+  border-top-color: #1f5eff;
+  border-radius: 50%;
+  animation: page-loader-turn 0.7s linear infinite;
+}
+@keyframes page-loader-turn { to { transform: rotate(1turn); } }
+@keyframes page-loader-in { from { opacity: 0; } }
+/* With animations switched off the ring still turns, slowly: it is what says "loading". */
+@media (prefers-reduced-motion: reduce) {
+  .page-loader[data-on] { animation: none; }
+  .page-loader span::after { animation-duration: 1.4s; }
+}

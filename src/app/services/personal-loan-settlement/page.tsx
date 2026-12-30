@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {
-  AppPage, Arrow, EndHelp, Faqs, Hero, No, Papers, SettlementSources, SettlementSteps, WrittenBy, Yes,
+  AppPage, Arrow, Faqs, Hero, No, Papers, SettlementSources, SettlementSteps, WrittenBy, Yes,
 } from "@/components/app-style/parts";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
 
@@ -119,7 +119,6 @@ export default function PersonalLoanSettlementPage() {
 
       <Faqs items={FAQS} />
       <WrittenBy><SettlementSources /></WrittenBy>
-      <EndHelp origin="personal_loan_bottom" />
     </AppPage>
   );
 }

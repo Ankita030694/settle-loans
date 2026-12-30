@@ -144,28 +144,6 @@
     font-size: 14px;
     line-height: 1.4;
   }
-  .sl-page .more summary {
-    list-style: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    min-height: 52px;
-    font-weight: 700;
-    font-size: 17px;
-    border: 2px solid #C7D9FF;
-    border-radius: 999px;
-    justify-content: center;
-    gap: 8px;
-    color: #004C94;
-    background: #fff;
-    margin-top: 8px;
-  }
-  .sl-page .more summary::-webkit-details-marker {
-    display: none;
-  }
-  .sl-page .more[open] summary .icon {
-    transform: rotate(90deg);
-  }
   .sl-page .see-more .results {
     margin-top: 0;
   }
@@ -240,9 +218,6 @@
     line-height: 1.4;
     margin-top: 16px;
     font-weight: 700;
-  }
-  .sl-page .more {
-    border: 0;
   }
   .sl-page .source-note a {
     color: #004C94;
@@ -341,6 +316,9 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 14px 20px;
     margin-top: 16px;
+  }
+  .sl-page .banks .copy {
+    display: none;
   }
   .sl-page .banks a {
     display: flex;
@@ -464,6 +442,12 @@
   /* Home: what waiting costs */
   .sl-page .split-bar {
     display: flex;
+  }
+  /* Headings in the middle (owner, 2026-12-30) */
+  .sl-page #wait h2,
+  .sl-page #rights h2,
+  .sl-page .faq h2 {
+    text-align: center;
   }
   .sl-page .wait-card {
     margin-top: 14px;
@@ -853,7 +837,7 @@
   }
   .sl-page .letter-parts {
     display: grid;
-    margin: 6px 0 20px;
+    margin-top: 16px;
     gap: 16px;
   }
   .sl-page .letter-parts figure {
@@ -863,10 +847,10 @@
     background: #fff;
     padding: 0;
     border-radius: 20px;
-    overflow: hidden;
   }
   .sl-page .letter-parts img {
     display: block;
+    border-radius: 19px;
     width: 100%;
     height: auto;
   }
@@ -887,7 +871,7 @@
     font-style: normal;
     font-size: 15px;
     position: absolute;
-    right: -9px;
+    right: -13px;
     top: 50%;
     transform: translateY(-50%);
     width: 28px;
@@ -918,9 +902,6 @@
   .sl-page .letter-parts h3 {
     padding-top: 3px;
     font-size: 16px;
-  }
-  .sl-page .letters-check {
-    margin-top: 12px;
   }
 
   /* Common questions */
@@ -970,22 +951,6 @@
     background: #C7D9FF;
   }
 
-  /* Blue block at the end with the form */
-  .sl-page .end-help .end-grid {
-    display: grid;
-    gap: 16px;
-  }
-  .sl-page section.end-help {
-    color: #fff;
-    background: #1F5EFF;
-    border-radius: 40px;
-    margin: 12px 0 0;
-    padding: 32px 0 34px;
-  }
-  .sl-page .end-help h2 {
-    color: #fff;
-  }
-  .sl-page .end-help .lead,
   .sl-page .hero .points .icon {
     color: #fff;
   }
@@ -1380,7 +1345,11 @@
     display: grid;
     gap: 12px;
   }
+  .sl-page .link-cards.three {
+    grid-auto-rows: 1fr;
+  }
   .sl-page .link-cards a {
+    height: 100%;
     display: grid;
     gap: 14px;
     align-items: center;
@@ -1678,6 +1647,27 @@
     .sl-page .banks img {
       max-width: 88px;
     }
+    /* The logos run from left to right. Holding a finger on them stops them. With animations off: swipe. */
+    @media (prefers-reduced-motion: no-preference) {
+      .sl-page .banks .wrap {
+        overflow: hidden;
+      }
+      .sl-page .banks-run {
+        display: flex;
+        width: max-content;
+        animation: banks-run 32s linear infinite;
+      }
+      .sl-page .banks-run:is(:active, :has(:focus-visible)) {
+        animation-play-state: paused;
+      }
+      .sl-page .banks ul,
+      .sl-page .banks .copy {
+        display: flex;
+        flex: none;
+        overflow: visible;
+        padding: 0 28px 0 0;
+      }
+    }
 
     /* Credit card: minimum due chart, paying in parts */
     .sl-page .five-parts ol {
@@ -1869,7 +1859,7 @@
     /* Home: what waiting costs */
     .sl-page .wait-card {
       max-width: 760px;
-      margin-top: 26px;
+      margin: 26px auto 0;
       padding: 30px 32px;
     }
     .sl-page .wait-card b {
@@ -2050,14 +2040,14 @@
     /* Home: settlement letters */
     .sl-page .letter-parts {
       align-items: center;
-      margin: 20px 0 36px;
+      margin-top: 28px;
       gap: 56px;
       grid-template-columns: 1.1fr 1fr;
     }
     .sl-page .letter-parts figure b {
       width: 36px;
       height: 36px;
-      right: -18px;
+      right: -20px;
       font-size: 17px;
     }
     .sl-page .letters {
@@ -2070,9 +2060,6 @@
     .sl-page .letters-arrows {
       display: flex;
     }
-    .sl-page .letters-check {
-      margin-top: 24px;
-    }
     .sl-page .letter-parts ol {
       gap: 20px;
     }
@@ -2081,18 +2068,13 @@
     }
 
     /* Common questions */
-    .sl-page .faq .wrap {
-      display: grid;
-      grid-template-columns: 1fr 1.5fr;
-      gap: 80px;
-      align-items: start;
-    }
     .sl-page .faq-list details p,
     .sl-page .results-amounts {
       font-size: 17px;
     }
     .sl-page .faq-list {
-      margin: 0;
+      max-width: 820px;
+      margin: 28px auto 0;
       gap: 14px;
     }
     .sl-page .faq-list summary {
@@ -2104,17 +2086,6 @@
       padding: 0 26px;
     }
 
-    /* Blue block at the end with the form */
-    .sl-page .end-help .end-grid {
-      display: grid;
-      grid-template-columns: 1fr 460px;
-      align-items: center;
-    }
-    .sl-page section.end-help {
-      border-radius: 64px;
-      padding: 64px 0;
-      margin-top: 24px;
-    }
 
     /* Home: Android app */
     .sl-page .app-title {
@@ -2506,4 +2477,9 @@
       transition: none;
     }
   }
+}
+
+@keyframes banks-run {
+  from { transform: translateX(-50%); }
+  to { transform: none; }
 }

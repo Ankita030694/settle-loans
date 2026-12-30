@@ -1,5 +1,5 @@
 import {
-  AppPage, Art, EndHelp, Faqs, Hero, Papers, SettlementSources, WrittenBy, Yes,
+  AppPage, Art, Faqs, Hero, Papers, SettlementSources, WrittenBy, Yes,
 } from "@/components/app-style/parts";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
 
@@ -116,7 +116,6 @@ export default function HowItWorksPage() {
 
       <Faqs items={FAQS} />
       <WrittenBy><SettlementSources /></WrittenBy>
-      <EndHelp origin="how_it_works_bottom" />
     </AppPage>
   );
 }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {
-  AppPage, EndHelp, Faqs, Hero, No, RESULTS, Results, SettlementSources, SettlementSteps, WrittenBy, Yes,
+  AppPage, Faqs, Hero, No, RESULTS, Results, SettlementSources, SettlementSteps, WrittenBy, Yes,
 } from "@/components/app-style/parts";
 import SeeMore from "@/components/app-style/SeeMore";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
@@ -139,7 +139,6 @@ export default function CreditCardSettlementPage() {
 
       <Faqs items={FAQS} />
       <WrittenBy><SettlementSources /></WrittenBy>
-      <EndHelp origin="credit_card_bottom" />
     </AppPage>
   );
 }

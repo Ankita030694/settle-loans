@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Clock, Smartphone } from "lucide-react";
 import Letters from "@/components/app-style/Letters";
 import {
-  AppPage, Arrow, Art, EndHelp, Faqs, Hero, No, RecoveryRules, RESULTS, Results, Yes,
+  AppPage, Arrow, Art, Faqs, Hero, No, RecoveryRules, RESULTS, Results, Yes,
 } from "@/components/app-style/parts";
 import SeeMore from "@/components/app-style/SeeMore";
 import { playStoreUrl } from "@/lib/app-links";
@@ -49,6 +49,21 @@ const FAQS = [
   { q: "Is SettleLoans a bank?", a: "No. We are a loan settlement and legal advisory firm. We speak to the bank for you." },
 ];
 
+/** On phones the logos run by themselves. The copy makes the loop seamless; screen readers and the keyboard skip it. */
+function BankLogos({ copy = false }: { copy?: boolean }) {
+  return (
+    <ul className={copy ? "copy" : undefined} aria-hidden={copy || undefined}>
+      {BANKS.map(([name, logo, slug]) => (
+        <li key={slug}>
+          <Link href={`/loan-settlement/${slug}`} tabIndex={copy ? -1 : undefined}>
+            <Image src={`/banks/${logo}`} alt={copy ? "" : name} width={112} height={34} unoptimized loading="eager" fetchPriority="low" className="w-auto" />
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function Home() {
   return (
     <AppPage jsonLd={jsonLd}>
@@ -63,11 +78,10 @@ export default function Home() {
       <section className="banks" aria-label="Banks">
         <div className="wrap">
           <p>Tap your bank to read its guide</p>
-          <ul>
-            {BANKS.map(([name, logo, slug]) => (
-              <li key={slug}><Link href={`/loan-settlement/${slug}`}><Image src={`/banks/${logo}`} alt={name} width={112} height={34} unoptimized className="w-auto" /></Link></li>
-            ))}
-          </ul>
+          <div className="banks-run">
+            <BankLogos />
+            <BankLogos copy />
+          </div>
         </div>
       </section>
 
@@ -203,33 +217,33 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="letters">
-        <div className="wrap"><h2>Settlement letters from banks</h2><p className="lead">Our clients received these. Names are hidden.</p></div>
-        <Letters />
-        <div className="wrap letters-check">
-          <details className="more">
-            <summary>How to check a settlement letter<Arrow /></summary>
-            <div className="letter-parts">
-              <figure>
-                <Image src="/home/letter-parts.jpg" alt="Part of a settlement letter from ICICI Bank, with four parts marked" width={800} height={680} sizes="(max-width: 1023px) 100vw, 600px" />
-                <i style={{ top: "20.8%", height: "7.2%" }}><b>1</b></i>
-                <i style={{ top: "40.8%", height: "7.2%" }}><b>2</b></i>
-                <i style={{ top: "67.4%", height: "4.2%" }}><b>3</b></i>
-                <i style={{ top: "88%", height: "10%" }}><b>4</b></i>
-              </figure>
-              <ol>
-                <li><b>1</b><div><h3>What you owe</h3></div></li>
-                <li><b>2</b><div><h3>The lower amount agreed</h3></div></li>
-                <li><b>3</b><div><h3>Last date to pay</h3></div></li>
-                <li><b>4</b><div><h3>What CIBIL will show: “Settled”</h3></div></li>
-              </ol>
-            </div>
-          </details>
+      <section id="letter-check">
+        <div className="wrap">
+          <h2>How to check a settlement letter</h2>
+          <div className="letter-parts">
+            <figure>
+              <Image src="/home/letter-parts.jpg" alt="Part of a settlement letter from ICICI Bank, with four parts marked" width={800} height={680} sizes="(max-width: 1023px) 100vw, 600px" />
+              <i style={{ top: "20.8%", height: "7.2%" }}><b>1</b></i>
+              <i style={{ top: "40.8%", height: "7.2%" }}><b>2</b></i>
+              <i style={{ top: "67.4%", height: "4.2%" }}><b>3</b></i>
+              <i style={{ top: "88%", height: "10%" }}><b>4</b></i>
+            </figure>
+            <ol>
+              <li><b>1</b><div><h3>What you owe</h3></div></li>
+              <li><b>2</b><div><h3>The lower amount agreed</h3></div></li>
+              <li><b>3</b><div><h3>Last date to pay</h3></div></li>
+              <li><b>4</b><div><h3>What CIBIL will show: “Settled”</h3></div></li>
+            </ol>
+          </div>
         </div>
       </section>
 
+      <section id="letters">
+        <div className="wrap"><h2>Settlement letters from banks</h2><p className="lead">Our clients received these. Names are hidden.</p></div>
+        <Letters />
+      </section>
+
       <Faqs items={FAQS} />
-      <EndHelp origin="home_bottom" />
 
       <section className="app-block" aria-label="SettleLoans Android app">
         <div className="wrap">

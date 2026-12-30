@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import PageLoader from "@/components/PageLoader";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
@@ -11,6 +12,7 @@ import PageViewTracker from "@/components/PageViewTracker";
 import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 import ReCaptchaWrapper from "@/components/ReCaptchaWrapper";
+import { OFFICE_PIN, OFFICE_STREET } from "@/lib/office";
 
 // GA4 property previously initialised through Firebase Analytics on every page.
 const GA_MEASUREMENT_ID = "G-RJHYN1MW8T";
@@ -88,10 +90,10 @@ export default function RootLayout({
     "telephone": "+91-98212-19819",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Ground Floor, Platina Tower, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1",
+      "streetAddress": OFFICE_STREET,
       "addressLocality": "Gurugram",
       "addressRegion": "Haryana",
-      "postalCode": "122002",
+      "postalCode": OFFICE_PIN,
       "addressCountry": "IN"
     },
     "contactPoint": {
@@ -126,6 +128,7 @@ export default function RootLayout({
       >
         <ReCaptchaWrapper>
           <PageViewTracker />
+          <PageLoader />
           <Navbar />
           <div>
              {children}

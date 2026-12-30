@@ -319,7 +319,7 @@ export default function ContactDetailsFAQ() {
                                             <FontAwesomeIcon icon={faMapMarkerAlt} className="text-blue-600 mt-1 mr-4" />
                                             <div>
                                                 <p className="font-bold text-[#2E2E2E]">Corporate Address</p>
-                                                <p className="text-lg">Ground Floor, PLATINA TOWER, Mehrauli-Gurgaon Rd, A Block, DLF Phase 1, Gurugram, Haryana 122002</p>
+                                                <p className="text-lg">4th Floor, 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011</p>
                                             </div>
                                         </div>
                                     </div>

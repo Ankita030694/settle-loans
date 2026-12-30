@@ -246,7 +246,7 @@ export default function ContactDetailsPage() {
                   </div>
                   <div>
                     <h4 className="font-bold text-white uppercase tracking-tighter">Office Headquarters</h4>
-                    <p className="opacity-80">Ground Floor, Platina Tower, MG Road, DLF Phase 1, Gurugram, Haryana 122002</p>
+                    <p className="opacity-80">4th Floor, 2493AP, Block G, Sushant Lok 2, Sector 57, Gurugram, Haryana 122011</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4 pt-4 border-t border-[#1F5EFF]/20">

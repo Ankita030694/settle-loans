@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Check, ChevronRight, X } from "lucide-react";
 import HelpStarter from "@/components/help/HelpStarter";
 import "./app-style.css";
@@ -67,7 +68,7 @@ export function AboutHero({ title, lead }: { title: string; lead: string }) {
         <div>
           <h1>{title}</h1>
           <p className="lead">{lead}</p>
-          <a className="main-button" href="#get-help-start">Talk to us free</a>
+          <Link className="main-button" href="/contact#get-help-start">Talk to us free</Link>
           <Rope />
         </div>
         <div className="logo-spot"><Image src="/logo/logo.svg" alt="SettleLoans logo" width={210} height={210} className="h-[66%] w-[66%] object-contain" /></div>
@@ -100,21 +101,6 @@ export function WrittenBy({ children }: { children?: ReactNode }) {
   return (
     <section className="written-by">
       <div className="wrap"><p>Written by the SettleLoans team. {children}General information, not legal advice.</p></div>
-    </section>
-  );
-}
-
-/** The blue block at the end with the form again. */
-export function EndHelp({ origin, id }: { origin: string; id?: string }) {
-  return (
-    <section className="end-help" aria-label="Get help" id={id}>
-      <div className="wrap end-grid">
-        <div>
-          <h2>Tell us your problem</h2>
-          <p className="lead">It takes a minute. We will get back to you.</p>
-        </div>
-        <div className="form-spot" data-help-start=""><HelpStarter origin={origin} askNeed /></div>
-      </div>
     </section>
   );
 }

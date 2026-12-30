@@ -80,7 +80,7 @@ export default function StatsStrip({ className = '' }: StatsStripProps) {
   const facts = [
     { title: 'In-house advocates', text: 'Your case is handled by our own legal team' },
     { title: 'Free first consultation', text: 'Know your options before you pay anything' },
-    { title: 'Gurugram office', text: 'Platina Tower, DLF Phase 1, Haryana' },
+    { title: 'Gurugram office', text: 'Sushant Lok 2, Sector 57, Haryana' },
   ];
   return (
     <section className={`w-full bg-white border-b border-slate-200 py-4 px-3 sm:px-4 md:px-6 lg:px-8 xl:px-10 text-slate-900 ${className}`}>

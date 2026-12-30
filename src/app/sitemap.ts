@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.settleloans.in';
 
   const entries: MetadataRoute.Sitemap = [
-    { url: `${baseUrl}`, lastModified: '2026-12-29' },
+    { url: `${baseUrl}`, lastModified: '2026-12-30' },
     { url: `${baseUrl}/1-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/10-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/10-lakhs-loan-settlement`, lastModified: '2026-12-10' },
@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/5-crore-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/5-lakhs-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/50-lakhs-loan-settlement`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/about`, lastModified: '2026-12-29' },
+    { url: `${baseUrl}/about`, lastModified: '2026-12-30' },
     { url: `${baseUrl}/abroad-education-loan-default-settlement-process`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/aditya-birla-finance-emi-bounce-charges`, lastModified: '2026-11-11' },
     { url: `${baseUrl}/aditya-birla-finance-loan-settlement`, lastModified: '2026-12-10' },
@@ -162,7 +162,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/compare-different-debt-management-and-settlement-programs-available-to-indian-consumers`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/compare-features-of-loan-settlement-services-offered-by-major-financial-apps`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/consumer-court-complaint-against-bank-harassment`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/contact`, lastModified: '2026-12-29' },
+    { url: `${baseUrl}/contact`, lastModified: '2026-12-30' },
     { url: `${baseUrl}/cooperative-bank-loan-settlement-rules`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/cred-cash-personal-loan-settlement-process`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/credit-card-bill-na-bharne-ke-nuksan`, lastModified: '2026-12-10' },
@@ -216,7 +216,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/faqs/best-settlement-deal-vehicle-loan-online-services`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/faqs/can-i-get-loan-after-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/faqs/can-i-use-online-platforms-to-settle-my-home-loan`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/faqs/contact-details-top-rated-debt-resolution-companies-india`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/faqs/contact-details-top-rated-debt-resolution-companies-india`, lastModified: '2026-12-30' },
     { url: `${baseUrl}/faqs/difference-between-loan-write-off-and-loan-settlements`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/faqs/eligibility-checker-for-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/faqs/find-debt-settlement-services-known-for-effective-negotiation`, lastModified: '2026-12-10' },
@@ -254,7 +254,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/freo-moneytap-credit-line-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/full-and-final-settlement-vs-compromise-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/get-a-quote-for-debt-settlement-services-for-my-credit-card-debt`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/get-contact-details-for-top-rated-debt-resolution-companies-in-india`, lastModified: '2026-12-10' },
+    { url: `${baseUrl}/get-contact-details-for-top-rated-debt-resolution-companies-in-india`, lastModified: '2026-12-30' },
     { url: `${baseUrl}/getting-home-loan-after-personal-loan-settlement`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/gold-loan-auction-process-after-default`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/gold-loan-interest-in-india`, lastModified: '2026-12-10' },
@@ -679,7 +679,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/will-loan-settlement-cause-banks-to-block-or-cancel-my-existing-credit-cards`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/working-capital-loan-legal-help`, lastModified: '2026-12-10' },
     { url: `${baseUrl}/zestmoney-dmi-loan-settlement-process`, lastModified: '2026-12-10' },
-    { url: `${baseUrl}/services`, lastModified: '2026-12-29' },
+    { url: `${baseUrl}/services`, lastModified: '2026-12-30' },
     { url: `${baseUrl}/how-it-works`, lastModified: '2026-12-29' },
   ];
 

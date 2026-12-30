@@ -1,8 +1,9 @@
 import Link from "next/link";
 import {
-  AboutHero, AppPage, Arrow, Art, EndHelp, No, Yes,
+  AboutHero, AppPage, Arrow, Art, No, Yes,
 } from "@/components/app-style/parts";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
+import { OFFICE_ADDRESS, OFFICE_MAP_HREF } from "@/lib/office";
 
 const PAGE = {
   title: "About SettleLoans | Loan Settlement Company",
@@ -17,7 +18,7 @@ const jsonLd = pageJsonLd({
   type: "AboutPage",
   crumbs: [["About", "/about"]],
   published: "2026-12-10",
-  modified: "2026-12-29",
+  modified: "2026-12-30",
 });
 
 export default function AboutPage() {
@@ -76,9 +77,9 @@ export default function AboutPage() {
           <ul className="facts">
             <li><span>Our team</span><b>In-house advocates and a settlement team</b></li>
             <li><span>Our group</span><b>The same team runs AMA Legal Solutions and CredSettle</b></li>
-            <li><span>Our office</span><b>Ground Floor, Platina Tower, Mehrauli-Gurgaon Road, DLF Phase 1, Gurugram</b></li>
+            <li><span>Our office</span><b>{OFFICE_ADDRESS}</b></li>
           </ul>
-          <a className="text-link" href="https://maps.app.goo.gl/Uqcz1TTYyiqjcQC7A" target="_blank" rel="noopener noreferrer">Open in Google Maps <Arrow /></a>
+          <a className="text-link" href={OFFICE_MAP_HREF} target="_blank" rel="noopener noreferrer">Open in Google Maps <Arrow /></a>
         </div>
       </section>
 
@@ -101,8 +102,6 @@ export default function AboutPage() {
           </ul>
         </div>
       </section>
-
-      <EndHelp origin="about_bottom" id="get-help-start" />
     </AppPage>
   );
 }

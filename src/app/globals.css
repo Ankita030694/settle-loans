@@ -95,3 +95,15 @@ body {
 .grecaptcha-badge {
   bottom: 88px !important;
 }
+
+/*
+ * The site header. Older pages that open with a big empty space at the top (made for the old floating menu) get
+ * the header over that space; on every other page it takes its own room, so it never covers the first line.
+ */
+.site-header:has(~ * > div:is(.pt-20, .pt-24, .pt-28, .pt-32)),
+.site-header:has(~ * main:is(.pt-20, .pt-24, .pt-28, .pt-32)),
+.site-header:has(~ * main > section:is(.pt-20, .pt-24, .pt-28, .pt-32, .py-20.md\:py-32):not(:is(div, section, nav, header, article) ~ *)) {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 50;
+}

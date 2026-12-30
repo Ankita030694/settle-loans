@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  AppPage, Art, EndHelp, Faqs, Hero, No, RecoveryRules, WrittenBy, Yes,
+  AppPage, Art, Faqs, Hero, No, RecoveryRules, WrittenBy, Yes,
 } from "@/components/app-style/parts";
 import { pageJsonLd, pageMetadata } from "@/lib/app-style";
 
@@ -199,7 +199,6 @@ export default function RecoveryHarassmentPage() {
 
       <Faqs items={FAQS} />
       <WrittenBy>Sources: RBI recovery rules for <RecoveryRules /> and the <a href="https://rbi.org.in/Scripts/FAQView.aspx?Id=153" target="_blank" rel="noopener noreferrer">RBI Ombudsman</a>. </WrittenBy>
-      <EndHelp origin="harassment_bottom" />
     </AppPage>
   );
 }
